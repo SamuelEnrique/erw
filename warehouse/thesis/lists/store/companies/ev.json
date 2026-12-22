@@ -3,7 +3,7 @@
  "key": "ev",
  "niche": "Public EV fast charging in the US",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/ev_try1.md",
   "docs/state/c930/reports/ev_try2.md",
@@ -187,8 +187,22 @@
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "subsidiary"
+    "value": "equity investment by its owner Volkswagen and by Siemens, its first outside investor, at a valuation of USD 2.45 billion after the money, USD 450 million",
+    "pages": [
+     "https://press.siemens.com/global/en/pressrelease/volkswagen-and-siemens-invest-electrify-americas-ambitious-growth-plan"
+    ],
+    "said": "Wolfsburg, June 28, 2022 ... Volkswagen together with Siemens, the leading global technology company, is investing $450 million, valuing Electrify America at $2.45 billion. Through its financing arm Siemens Financial Services (SFS), Siemens becomes a minority shareholder in Electrify America with a low triple-digit million USD investment and will hold a seat on the board. ... Siemens is first external investor in Electrify America LLC ... $2.45 billion post-money valuation",
+    "publisher": "Siemens",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
+    },
+    "date": "2022-06-28",
+    "kind": "equity investment by its owner Volkswagen and by Siemens, its first outside investor, at a valuation of USD 2.45 billion after the money",
+    "amount": "USD 450 million",
+    "investors": "Volkswagen and Siemens (through Siemens Financial Services, for a minority stake)",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [
@@ -254,16 +268,16 @@
     }
    },
    "owner": {
-    "value": "A joint venture of eight automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota (the page gives no shares)",
+    "value": "A joint venture of eight automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota",
     "pages": [
      "https://www.ionna.com/news/toyota-invests-in-ionnas-ev-charging-network/"
     ],
     "said": "Toyota has joined seven other automakers as an investor in IONNA ... Toyota is the latest manufacturer to join in its support of the EV charging company, with BMW, GM, Honda, Hyundai, Kia, Mercedes-Benz and Stellantis also pledging support.",
     "publisher": "IONNA",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -466,38 +480,38 @@
     "as": "investors"
    },
    "round": {
-    "value": "securities sold, Form D: the boxes ticked are Debt and Option, Warrant or Other Right to Acquire Another Security, not Equity, USD 8,879,990 sold of USD 15,000,000 offered",
+    "value": "private sale of debt and of options or warrants, reported to the SEC on Form D, USD 8,879,990 sold of USD 15,000,000 offered",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1823119/000182311925000002/xslFormDX01/primary_doc.xml"
     ],
     "said": "Name of Issuer Electric Era Technologies, Inc. ... Date of First Sale 2025-08-08 ... X Debt Tenant-in-Common Securities X Option, Warrant or Other Right to Acquire Another Security ... Total Offering Amount $15,000,000 USD or Indefinite Total Amount Sold $8,879,990 USD",
     "publisher": "Electric Era Technologies, Inc. (Form D, SEC)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_last",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
     "date": "2025-08-08",
-    "kind": "securities sold, Form D: the boxes ticked are Debt and Option, Warrant or Other Right to Acquire Another Security, not Equity",
+    "kind": "private sale of debt and of options or warrants, reported to the SEC on Form D",
     "amount": "USD 8,879,990 sold of USD 15,000,000 offered",
-    "investors": "not named on the form",
+    "investors": "not named",
     "class": "debt"
    },
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes battery-backed DC fast chargers and installs them for retailers, among them Costco and Love's.",
+    "value": "Makes battery-backed fast chargers and puts them in for retailers, with 30 deployments active in May 2026; since then it also offers data centers battery systems, under the name CoPower.",
     "pages": [
-     "https://www.prnewswire.com/news/electric-era/"
+     "https://www.prnewswire.com/news-releases/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits-302778587.html"
     ],
-    "said": "Electric Era EV Chargers Go Live at Love's ... Electric Era Sets New Industry Standard With 54-day DC Fast Charger Installation at Florida Costco Wholesale Location ... Electric Era, the Seattle-based full-service EV charging solutions provider with patented battery-backed technology",
+    "said": "today announced the CoPower Platform, enabling data center operators to ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... a leader in battery-backed EV fast charging infrastructure with 30 active deployments today. ... Electric Era, America's leading retail-first EV charging company",
     "publisher": "Electric Era (PR Newswire)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-10-07"
+    "as_of": "2026-05-21"
    }
   },
   {
@@ -649,18 +663,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Designs and makes DC fast charging systems, sold in North America to charge point operators and retail sites as well as fleets.",
+    "value": "Makes and services DC fast charging systems; North America brought 15% of its orders in the first nine months of 2026, against 20% a year earlier.",
     "pages": [
-     "https://kempower.com/america/"
+     "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf"
     ],
-    "said": "Kempower offers cutting-edge charging solutions in North America. ... Kempower designs and manufactures reliable and user-friendly DC fast-charging solutions for electric vehicles. ... Experience the fastest public EV charging solutions for CPOs and retail",
+    "said": "In January-September 2026, Europe outside Nordics accounted for 56 (52) ... percent, the Nordics accounted for 20 (22) percent, North America for 15 ... (20) percent and APAC & MEA for 9 (6) percent of Kempower's order intake. ... Kempower's product portfolio covers DC charging solutions and services.",
     "publisher": "Kempower",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -913,18 +927,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Provides, owns and operates EV charging equipment, made for it by contract manufacturers since January 2026, and is investing in DC fast charging; its energy management platform runs at 52 sites it owns.",
+    "value": "Sells, owns and operates charging equipment, most of it slower Level 2: of about 45,833 chargers on its network at the end of September 2026 about 2,069 were fast chargers, and it owned about 6,582 of the whole.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1429764/000149315226050225/ex99-1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1429764/000143774926035322/blnk20260930_10q.htm"
     ],
-    "said": "Expanded EnergyConnectTM deployment to 52 Blink-owned sites ... a leading global owner, operator, and provider of electric vehicle (EV) charging equipment and energy management solutions ... Following the completion of its transition to contract manufacturing in January 2026 ... Blink continues to invest in high-quality DC fast charging infrastructure and energy management solutions, such as the EnergyConnect platform.",
-    "publisher": "Blink Charging",
-    "read": "2026-12-21",
+    "said": "As of September 30, 2026, there were approximately 45,833 chargers connected to the Blink Network. Of those, approximately 42,571 were Level 2 commercial chargers and approximately 2,069 were DCFC commercial chargers. Included on Blink Network are approximately 6,582 chargers owned by us.",
+    "publisher": "Blink Energy (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_mend",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-11-05"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -943,16 +957,16 @@
     }
    },
    "owner": {
-    "value": "A joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC (the page gives no shares)",
+    "value": "A joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC",
     "pages": [
      "https://group.mercedes-benz.com/company/north-america/mercedes-benz-high-power-charging.html"
     ],
     "said": "Mercedes-Benz High-Power-Charging is a joint venture between subsidiaries of Mercedes-Benz Group and MN8 Energy LLC.",
     "publisher": "Mercedes-Benz Group",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1159,16 +1173,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Brings mobile fast charging from batteries, at 320 kW and more, to the sites of its customers without a grid upgrade, and runs it for them.",
+    "value": "Brings batteries, generators and mobile fast charging, at 320 kW and more, to the sites of vehicle fleets and runs them there; it now sells the same on-site power to data centers and industry as well.",
     "pages": [
      "https://www.sparkcharge.io/"
     ],
-    "said": "High-power DC fast charging without the grid upgrades. ... 320+ kW DCFC speeds ... SparkCharge deploys, operates, and manages your mobile EV charging infrastructure.",
+    "said": "SparkCharge deploys intelligent microgrids that deliver grid-scale power in days, not years. Battery storage, PowerHub generation, and 24/7 intelligence in one turnkey system. ... Electric Vehicle Fleets Autonomous Vehicles Data Centers Ports & Logistics Construction & Industrial ... 320+ kW DCFC speeds ... SparkCharge deploys, operates, and manages your mobile EV charging infrastructure.",
     "publisher": "SparkCharge",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -1223,16 +1237,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Supplies off-grid DC fast charging to fleets as a service, more than 10 GWh and 250,000 sessions delivered by July 2026.",
+    "value": "Charges fleets on their own sites without the grid, as a service, from fuel-burning generators with batteries beside them: more than 10 GWh and 250,000 sessions delivered by July 2026.",
     "pages": [
      "https://l-charge.net/news/press-release-l-charge-surpasses-10-gwh-delivered-and-250000-charging-sessions-for-fleet-electrification/"
     ],
-    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... intelligent off-grid EV charging and microgrid solutions that deliver DC fast charging",
+    "said": "L-Charge today announced that its solutions have delivered more than 10 GWh of energy to fleets and completed over 250,000 charging sessions. ... The power hub coordinates generators, battery energy storage, and charging stations for optimized power use, and can reduce fuel costs by up to 50%. ... Fleets can charge on their own sites",
     "publisher": "L-Charge",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
     "as_of": "2026-07-29"
    }
@@ -1395,21 +1409,21 @@
     "as": "investors"
    },
    "round": {
-    "value": "equity offering reported on Form D by EnviroSpark Holdings, Inc., USD 3,013,128 sold of USD 11,500,000 offered",
+    "value": "equity offering by its holding company, EnviroSpark Holdings, Inc., reported to the SEC on Form D, USD 3,013,128 sold of USD 11,500,000 offered",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1909649/000190964926000001/xslFormDX01/primary_doc.xml"
     ],
     "said": "Name of Issuer EnviroSpark Holdings, Inc. ... Date of First Sale 2026-03-26 ... X Equity ... Total Offering Amount $11,500,000 USD or Indefinite Total Amount Sold $3,013,128 USD",
     "publisher": "EnviroSpark Holdings (SEC Form D)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_mend",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
     "date": "2026-03-26",
-    "kind": "equity offering reported on Form D by EnviroSpark Holdings, Inc.",
+    "kind": "equity offering by its holding company, EnviroSpark Holdings, Inc., reported to the SEC on Form D",
     "amount": "USD 3,013,128 sold of USD 11,500,000 offered",
-    "investors": "not named on the form",
+    "investors": "not named",
     "class": "investment"
    },
    "gaps": [],
@@ -1594,17 +1608,17 @@
     "pages": [
      "https://wattupusa.com/press-release"
     ],
-    "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion.",
+    "said": "On March 12, 2026, WattUp USA announced a minimum $130 million structured capital facility arranged by Founders First Advisory, positioning the company to deploy charging infrastructure at 100 commercial sites in its first phase of expansion. ... the integration of onsite battery storage with the fast chargers ... Founders First Advisory partners with infrastructure providers, operating companies, and advisory professionals to help business owners identify and act on opportunities",
     "publisher": "WattUp USA",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v4",
+     "day": "2026-12-22"
     },
     "date": "2026-03-12",
     "kind": "structured capital facility",
     "amount": "at least USD 130 million",
-    "investors": "arranged by Founders First Advisory",
+    "investors": "lender not named; arranged by Founders First Advisory, an adviser to business owners",
     "class": "debt"
    },
    "gaps": [

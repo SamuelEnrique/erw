@@ -551,6 +551,55 @@
    }
   },
   {
+   "date": "2026-11-30",
+   "what": "The uranium spot price ended November 2026 at USD 89.78 a pound of U3O8, up from USD 75.80 a year before, and the long-term contract price at USD 98.50, up from USD 86.00, on Cameco's averages of the month-end prices of UxC and TradeTech. The spot price's highest month-end of the year was USD 94.28 in January.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Cameco, UxC, TradeTech",
+   "sources": [
+    {
+     "url": "https://www.cameco.com/invest/markets/uranium-price",
+     "title": "Uranium Price (Cameco)",
+     "page_age": "",
+     "passages": [
+      "Cameco calculates industry average prices from the month-end prices published by UxC and TradeTech. ... Uranium Spot Price Long-term Uranium Price ... 2025/11/30 75.80 86.00 ... 2026/01/31 94.28 89.00 ... 2026/11/30 89.78 98.50"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Cameco calculates industry average prices from the month-end prices published by UxC and TradeTech. ... Uranium Spot Price Long-term Uranium Price ... 2025/11/30 75.80 86.00 ... 2026/01/31 94.28 89.00 ... 2026/11/30 89.78 98.50",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "It is the latest month-end price published.",
+    "pages": [
+     "https://www.cameco.com/invest/markets/uranium-price"
+    ],
+    "said": "2026/11/30 89.78 98.50",
+    "publisher": "Cameco",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-25",
    "what": "The NRC issued for public comment its draft environmental impact statement for the Project IKE enrichment plant of Orano near Oak Ridge, Tennessee.",
    "kind": "licence or permit",
@@ -909,8 +958,155 @@
    }
   },
   {
+   "date": "2026-11-05",
+   "what": "Centrus reported that its orders for enriched uranium had more than doubled in nine months, to USD 6.2 billion on 30 September 2026 from USD 2.9 billion at the end of 2025, running to 2040. USD 5.4 billion of them depend on new capacity it may build at Piketon, Ohio, and USD 5.1 billion of that is under signed contracts.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Centrus Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026070557/leu-20260930.htm",
+     "title": "Centrus's quarterly report for the three months to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "Our backlog in the LEU segment extends to 2040. As of September 30, 2026 and December 31, 2025, our backlog was approximately $6.2 billion and $2.9 billion, respectively. ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments, $5.1 billion of which are under definitive agreements, in support of potential construction of LEU and HALEU production capacity at Piketon"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Our backlog in the LEU segment extends to 2040. As of September 30, 2026 and December 31, 2025, our backlog was approximately $6.2 billion and $2.9 billion, respectively. ... Of the $6.2 billion, approximately $5.4 billion represents contingent LEU and HALEU sales contracts and commitments, $5.1 billion of which are under definitive agreements, in support of potential construction of LEU and HALEU production capacity at Piketon",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "Oklo signed definitive contracts to buy HALEU for up to five powerhouses.",
+    "pages": [
+     "https://www.centrusenergy.com/news/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio/"
+    ],
+    "said": "FOR IMMEDIATE RELEASE: November 12, 2026 ... it has signed multiple definitive, multi-year contracts with Centrus Energy Corp. ... Oklo will make prepayments for future HALEU deliveries ... include enough HALEU to support up to five Aurora powerhouses for multiple years, with fuel deliveries from Centrus' American Centrifuge Plant in Pike County, Ohio, scheduled to begin in 2029. The HALEU purchase is supported by Meta's prepayment for future Oklo power production",
+    "publisher": "Centrus Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "The National Nuclear Security Administration has outlined a need for 4 million pounds a year of US-origin uranium free of peaceful-use limits, with deliveries as soon as 2030, Uranium Energy Corp said.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "National Nuclear Security Administration, Uranium Energy Corp",
+   "sources": [
+    {
+     "url": "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1143",
+     "title": "Uranium Energy Corp release of 5 November 2026 on two sales contracts with US utilities",
+     "page_age": "",
+     "passages": [
+      "The National Nuclear Security Administration has outlined a need for 4 million pounds per year of unobligated U.S.-origin uranium, with deliveries as soon as 2030"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The National Nuclear Security Administration has outlined a need for 4 million pounds per year of unobligated U.S.-origin uranium, with deliveries as soon as 2030",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-05",
+    "what": "It is a need outlined, not an order.",
+    "pages": [
+     "https://www.uraniumenergy.com/news/releases/2026/index.php?content_id=1143"
+    ],
+    "said": "has outlined a need for 4 million pounds per year of unobligated U.S.-origin uranium",
+    "publisher": "Uranium Energy Corp",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "The venture capital firm Blockchain Capital said it had invested in Uranium Digital, which is building a platform where miners, utilities and financial investors would trade physical uranium.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Uranium Digital, Blockchain Capital",
+   "sources": [
+    {
+     "url": "https://www.blockchaincapital.com/blog/uranium-digital-a-modern-market-for-modern-fuel",
+     "title": "Uranium Digital: A Modern Market for Modern Fuel (Blockchain Capital)",
+     "page_age": "",
+     "passages": [
+      "11.5.2026 · Portfolio ... We invested in Uranium Digital because we believe it can modernize that market. ... Uranium Digital is building a uranium trading platform for physical participants and financial investors."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "11.5.2026 · Portfolio ... We invested in Uranium Digital because we believe it can modernize that market. ... Uranium Digital is building a uranium trading platform for physical participants and financial investors.",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The investment is made.",
+    "pages": [
+     "https://www.blockchaincapital.com/blog/uranium-digital-a-modern-market-for-modern-fuel"
+    ],
+    "said": "We invested in Uranium Digital",
+    "publisher": "Blockchain Capital (an investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-02",
-   "what": "Urenco USA said it had produced its first cylinder of LEU+ at Eunice, New Mexico, and will begin building a new enrichment plant there in 2029, adding 2.1 million SWU with the first cascades producing in 2032.",
+   "what": "Urenco USA said it had produced its first cylinder of LEU+ at Eunice, New Mexico: uranium enriched to between 5% and 10%, against 3% to 5% in the LEU that most reactors burn today and 10% to 20% in HALEU. It plans more than 7 million SWU a year of capacity there over the next decade, 2.1 million of it in a new plant to be built from 2029 and to produce from 2032.",
    "kind": "construction, first operation or restart step",
    "rank": 1,
    "parties": "Urenco USA",
@@ -920,26 +1116,26 @@
      "title": "Urenco USA Produces First Commercial Cylinder of LEU+",
      "page_age": "",
      "passages": [
-      "EUNICE, N.M. - Urenco USA announced today that it has successfully completed production of its first product cylinder of low-enriched uranium plus (LEU+). ... Urenco will begin construction of a new enrichment plant at the facility in 2029 and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032"
+      "to expand its domestic enrichment production capacity to more than 7 million separative work units (SWU) over the next decade. ... Urenco will begin construction of a new enrichment plant at the facility in 2029 and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032 ... Most commercial nuclear reactors operating today use fuel fabricated with low-enriched uranium (LEU), where the level of U-235 is raised to between 3-5%. In LEU+, the level of U-235 will be between 5-10%. HALEU will be enriched to between 10-20%"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_events",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "EUNICE, N.M. - Urenco USA announced today that it has successfully completed production of its first product cylinder of low-enriched uranium plus (LEU+). ... Urenco will begin construction of a new enrichment plant at the facility in 2029 and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032",
+   "read": "2026-12-22",
+   "said": "to expand its domestic enrichment production capacity to more than 7 million separative work units (SWU) over the next decade. ... Urenco will begin construction of a new enrichment plant at the facility in 2029 and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032 ... Most commercial nuclear reactors operating today use fuel fabricated with low-enriched uranium (LEU), where the level of U-235 is raised to between 3-5%. In LEU+, the level of U-235 will be between 5-10%. HALEU will be enriched to between 10-20%",
    "checked": {
-    "by": "second reader, uranium_events",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -950,10 +1146,10 @@
     ],
     "said": "In 2029, Urenco USA will begin construction of a new enrichment plant at the facility and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032 and additional cascades installed through 2036.",
     "publisher": "Urenco",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_events",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1248,6 +1444,55 @@
     "checked": {
      "by": "second reader, uranium_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "The price of turning uranium into hexafluoride in North America stood at USD 62.00 per kilogram of uranium on the spot market on 30 September 2026, down from USD 63.50 a year before, and at USD 54.00 under long-term contracts, up from USD 52.25, on the averages of UxC and TradeTech that Cameco reports.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Cameco, UxC, TradeTech",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex992.htm",
+     "title": "Cameco's third quarter 2026 management's discussion and analysis",
+     "page_age": "",
+     "passages": [
+      "SEP 30 JUN 30 MAR 31 DEC 31 SEP 30 JUN 30 2026 2026 2026 2025 2025 2025 ... Fuel services (US$/kgU as UF6)1 Average spot market price North America 62.00 64.50 62.50 61.50 63.50 69.00 ... Average long-term price North America 54.00 55.50 55.25 53.63 52.25 50.50 ... Average of prices reported by TradeTech and UxC"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "SEP 30 JUN 30 MAR 31 DEC 31 SEP 30 JUN 30 2026 2026 2026 2025 2025 2025 ... Fuel services (US$/kgU as UF6)1 Average spot market price North America 62.00 64.50 62.50 61.50 63.50 69.00 ... Average long-term price North America 54.00 55.50 55.25 53.63 52.25 50.50 ... Average of prices reported by TradeTech and UxC",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The price is that of the quarter's last day.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex992.htm"
+    ],
+    "said": "At the end of the third quarter, the average reported conversion spot price for North America was US$62.00 per kilogram uranium (kgU) as UF6",
+    "publisher": "Cameco (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1598,7 +1843,7 @@
    "date": "2026-09-09",
    "what": "Centrus and Radiant announced a definitive multi-year contract to supply HALEU for multiple Kaleidos microreactors, with deliveries before the end of the decade and prepayments by Radiant.",
    "kind": "agreement with a buyer or a supplier",
-   "rank": 3,
+   "rank": 2,
    "parties": "Centrus Energy Corp.; Radiant",
    "sources": [
     {
@@ -1609,23 +1854,23 @@
       "today announced a definitive multi-year contract to supply high-assay, low-enriched uranium (HALEU) fuel needed to deploy multiple Kaleidos microreactors. Under the agreement, Centrus will begin delivering HALEU before the end of the decade ... The agreement includes Radiant prepayments to Centrus"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_events",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "today announced a definitive multi-year contract to supply high-assay, low-enriched uranium (HALEU) fuel needed to deploy multiple Kaleidos microreactors. Under the agreement, Centrus will begin delivering HALEU before the end of the decade ... The agreement includes Radiant prepayments to Centrus",
    "checked": {
-    "by": "second reader, uranium_events",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -1636,10 +1881,10 @@
     ],
     "said": "today announced a definitive multi-year contract to supply high-assay, low-enriched uranium (HALEU) fuel needed to deploy multiple Kaleidos microreactors. Under the agreement, Centrus will begin delivering HALEU before the end of the decade ... The agreement includes Radiant prepayments to Centrus",
     "publisher": "Centrus Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_events",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1792,7 +2037,7 @@
   },
   {
    "date": "2026-08-19",
-   "what": "IsoEnergy and DISA Technologies formed DISA Uranium: IsoEnergy put in its past-producing Utah uranium mines for shares, and a USD 105 million private placement closed the same day, USD 33 million of it from IsoEnergy, which owns about 33% of the company.",
+   "what": "IsoEnergy and DISA Technologies formed DISA Uranium: IsoEnergy put in its past-producing Utah uranium mines for shares, and a USD 105 million private placement closed the same day, USD 33 million of it from IsoEnergy, which owns about 33% of the company, the rest from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "DISA Uranium Corporation; IsoEnergy; DISA Technologies; Tembo Capital; BHP Ventures; Galvanize Climate Solutions",
@@ -1802,26 +2047,26 @@
      "title": "IsoEnergy and DISA Technologies Announce Closing of Transaction to Form DISA Uranium Corporation",
      "page_age": "",
      "passages": [
-      "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares of Common Stock of the Company ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing ... IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis"
+      "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing (the \"Financing\"), with participation from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten. IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares of Common Stock of the Company ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing ... IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis",
+   "read": "2026-12-22",
+   "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing (the \"Financing\"), with participation from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten. IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis",
    "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1832,10 +2077,10 @@
     ],
     "said": "TORONTO, Dec. 14, 2026 ... DISA Uranium secured more than US$45 million in additional investment commitments",
     "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1885,6 +2130,55 @@
     "checked": {
      "by": "second reader, uranium_evmend",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-10",
+   "what": "The Department of Energy published the plan by which uranium miners, converters and enrichers may work together under the Defense Production Act to make enough nuclear material at home. It counts uranium enriched to less than 10% as low-enriched (LEU) and to between 10% and 19.75% as HALEU, and calls for a report within 60 days on the gaps in US conversion and enrichment.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-10/html/2026-16226.htm",
+     "title": "Plan of Action Under the Defense Production Act (Material Sufficiency Committee), Federal Register, 10 August 2026",
+     "page_age": "",
+     "passages": [
+      "This notice publishes the plan of action for the Material Sufficiency Committee ... how to produce enough nuclear material domestically to sustain existing and projected domestic reactor fleet operations independent of geopolitical supply disruption. ... low-enriched uranium (LEU--< 10.0 w/o) and high-assay, low-enriched uranium (HALEU--10.0 to 19.75 w/o) ... Conversion & Enrichment Gap Assessment Within 60 days, the Committee will develop a report"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "This notice publishes the plan of action for the Material Sufficiency Committee ... how to produce enough nuclear material domestically to sustain existing and projected domestic reactor fleet operations independent of geopolitical supply disruption. ... low-enriched uranium (LEU--< 10.0 w/o) and high-assay, low-enriched uranium (HALEU--10.0 to 19.75 w/o) ... Conversion & Enrichment Gap Assessment Within 60 days, the Committee will develop a report",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-10",
+    "what": "The plan was published in its final version.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-08-10/html/2026-16226.htm"
+    ],
+    "said": "Set forth below is the full text of the final version of the plan of action for the Material Sufficiency Committee.",
+    "publisher": "US Department of Energy (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1988,36 +2282,36 @@
   },
   {
    "date": "2026-07-29",
-   "what": "EIA reported that US reactor owners bought 13 million SWU of enrichment in 2025 at an average USD 108.70 per SWU, up 11% from 2024; 77% of it was of foreign origin, with 26% from Russia, 18% from France, 14% from the United Kingdom and 8% from the Netherlands. They bought 46.9 million pounds of U3O8 equivalent at an average USD 58.46 a pound.",
+   "what": "EIA reported that US reactor owners bought 13 million SWU of enrichment in 2025 at an average USD 108.70 per SWU, up 11% from USD 97.66 in 2024; 23% of it was of US origin and 77% foreign, with 26% from Russia, 18% from France, 14% from the United Kingdom and 8% from the Netherlands.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "US Energy Information Administration",
    "sources": [
     {
      "url": "https://www.eia.gov/uranium/marketing/",
-     "title": "Uranium Marketing Annual Report, data for 2025",
+     "title": "EIA's 2025 Uranium Marketing Annual Report",
      "page_age": "",
      "passages": [
-      "Release Date: July 29, 2026 ... purchased a total of 46.9 million pounds U3O8e (equivalenta) of deliveries from U.S. suppliers and foreign suppliers during 2025 at a weighted-average price of $58.46 per pound U3O8e. ... The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%, and the foreign-origin SWU accounted for the remaining 77%. Foreign-origin SWU included 26% from Russia, 18% from France, 14% from the United Kingdom, and 8% from the Netherlands"
+      "The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%, and the foreign-origin SWU accounted for the remaining 77%. Foreign-origin SWU included 26% from Russia, 18% from France, 14% from the United Kingdom, and 8% from the Netherlands"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Release Date: July 29, 2026 ... purchased a total of 46.9 million pounds U3O8e (equivalenta) of deliveries from U.S. suppliers and foreign suppliers during 2025 at a weighted-average price of $58.46 per pound U3O8e. ... The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%, and the foreign-origin SWU accounted for the remaining 77%. Foreign-origin SWU included 26% from Russia, 18% from France, 14% from the United Kingdom, and 8% from the Netherlands",
+   "read": "2026-12-22",
+   "said": "The average price paid by the COOs for the 13 million SWU was $108.70 per SWU in 2025, up 11% from the $97.66 per SWU paid in 2024. In 2025, the U.S.-origin SWU share was 23%, and the foreign-origin SWU accounted for the remaining 77%. Foreign-origin SWU included 26% from Russia, 18% from France, 14% from the United Kingdom, and 8% from the Netherlands",
    "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -2028,10 +2322,255 @@
     ],
     "said": "Re-release date August 13, 2026 (Revision Notice)",
     "publisher": "EIA",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-29",
+   "what": "US reactor owners bought more enrichment from Russia in 2025, not less: 3,284 thousand SWU, up from 3,043 thousand in 2024, EIA reported. Their purchases from all countries fell from 15,159 thousand SWU to 12,710 thousand, so Russia's part rose from about 20% to about 26%, more than the 2,930 thousand SWU of US origin.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/marketing/table16.php",
+     "title": "Table 16 of EIA's 2025 Uranium Marketing Annual Report: enrichment purchased by country of origin",
+     "page_age": "",
+     "passages": [
+      "Russia 3,953 3,409 4,141 3,043 3,284 ... United States 2,736 3,876 4,313 2,892 2,930 ... Total 14,217 14,176 15,240 15,159 12,710"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Russia 3,953 3,409 4,141 3,043 3,284 ... United States 2,736 3,876 4,313 2,892 2,930 ... Total 14,217 14,176 15,240 15,159 12,710",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-13",
+    "what": "EIA re-released the report with a revision notice.",
+    "pages": [
+     "https://www.eia.gov/uranium/marketing/"
+    ],
+    "said": "Re-release date August 13, 2026 (Revision Notice)",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-29",
+   "what": "Reactor owners paid an average USD 58.46 a pound for the uranium delivered to them in 2025, up from USD 52.71 in 2024, EIA reported: USD 76.01 for the 13% bought on the spot market, USD 55.91 for the 87% under long-term contracts, and USD 70.46 under the purchase contracts signed during 2025.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/marketing/",
+     "title": "EIA's 2025 Uranium Marketing Annual Report",
+     "page_age": "",
+     "passages": [
+      "The 2025 weighted-average price U3O8e of $58.46 per pound U3O8e was 11% higher than the 2024 weighted-average price of $52.71 per pound ... During 2025, 13% of the uranium delivered was purchased under spot contracts at a weighted-average price of $76.01 per pound. The remaining 87% was purchased under long-term contracts at a weighted-average price of $55.91 per pound ... In 2025, COOs signed 22 new purchase contracts with deliveries in 2025 of 4 million pounds U3O8e at a weighted-average price of $70.46 per pound"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The 2025 weighted-average price U3O8e of $58.46 per pound U3O8e was 11% higher than the 2024 weighted-average price of $52.71 per pound ... During 2025, 13% of the uranium delivered was purchased under spot contracts at a weighted-average price of $76.01 per pound. The remaining 87% was purchased under long-term contracts at a weighted-average price of $55.91 per pound ... In 2025, COOs signed 22 new purchase contracts with deliveries in 2025 of 4 million pounds U3O8e at a weighted-average price of $70.46 per pound",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-13",
+    "what": "EIA re-released the report with a revision notice.",
+    "pages": [
+     "https://www.eia.gov/uranium/marketing/"
+    ],
+    "said": "Re-release date August 13, 2026 (Revision Notice)",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-29",
+   "what": "US reactor owners had yet to contract for 186 million pounds of the 360 million pounds of uranium they expect to need at most over the ten years to 2035, EIA reported; the other 174 million were under contract at the end of 2025. All US commercial holders together had 170 million pounds in stock, up from 156 million a year before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "EIA",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/uranium/marketing/",
+     "title": "EIA's 2025 Uranium Marketing Annual Report",
+     "page_age": "",
+     "passages": [
+      "under existing purchase contracts for COOs totaled 174 million pounds U3O8e ... unfilled uranium market requirements for 2025 through 2035 totaled 186 million pounds U3O8e ... represent the maximum anticipated market requirements of 360 million pounds U3O8e over the next 10 years ... were 170 million pounds U3O8e at the end of 2025, a 9% increase from the 156 million pounds at the end of 2024"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "under existing purchase contracts for COOs totaled 174 million pounds U3O8e ... unfilled uranium market requirements for 2025 through 2035 totaled 186 million pounds U3O8e ... represent the maximum anticipated market requirements of 360 million pounds U3O8e over the next 10 years ... were 170 million pounds U3O8e at the end of 2025, a 9% increase from the 156 million pounds at the end of 2024",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-13",
+    "what": "EIA re-released the report with a revision notice.",
+    "pages": [
+     "https://www.eia.gov/uranium/marketing/"
+    ],
+    "said": "Re-release date August 13, 2026 (Revision Notice)",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-27",
+   "what": "Antares, a microreactor developer that buys enriched uranium, raised a USD 470 million Series C, USD 370 million of it equity and USD 100 million debt, co-led by Paradigm and Caffeinated Capital, with Point72 Ventures, Shine Capital and Industrious Ventures.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Antares, Paradigm, Caffeinated Capital",
+   "sources": [
+    {
+     "url": "https://www.antaresindustries.com/updates/antares-raises-470m-series-c-to-deploy-nuclear-microreactors-for-critical-missions",
+     "title": "Antares Raises $470M Series C to Deploy Nuclear Microreactors for Critical Missions",
+     "page_age": "",
+     "passages": [
+      "Antares has raised $470 million in Series C funding, co-led by Paradigm and Caffeinated Capital, with participation from Point72 Ventures, Shine Capital, Industrious Ventures, and others. ... The capital, which includes $370 million in equity and $100 million in debt"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Antares has raised $470 million in Series C funding, co-led by Paradigm and Caffeinated Capital, with participation from Point72 Ventures, Shine Capital, Industrious Ventures, and others. ... The capital, which includes $370 million in equity and $100 million in debt",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-14",
+    "what": "Antares raised a Series D of USD 465 million at a valuation of USD 4 billion.",
+    "pages": [
+     "https://www.antaresindustries.com/updates/series-d"
+    ],
+    "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation",
+    "publisher": "Antares",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-20",
+   "what": "Solstice Advanced Materials told investors that its Metropolis, Illinois, conversion plant can turn out more than 10 thousand tonnes a year and that this capacity is largely contracted through 2030.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Solstice Advanced Materials",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2064953/000121390026079407/ea029850001ex99-1.htm",
+     "title": "Solstice Advanced Materials' investor update of 20 July 2026",
+     "page_age": "",
+     "passages": [
+      "10+ kt/yr Annual Conversion Capacity $2+ billion High - Quality Order Backlog Production Capacity Largely Contracted Through 2030"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "10+ kt/yr Annual Conversion Capacity $2+ billion High - Quality Order Backlog Production Capacity Largely Contracted Through 2030",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-04",
+    "what": "Solstice put the orders of its nuclear business at USD 2.6 billion.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000098/exhibit991-earningsrelease.htm"
+    ],
+    "said": "Demand for the Company's conversion services continues to be robust, with the backlog for Nuclear now at $2.6 billion.",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2233,36 +2772,36 @@
   },
   {
    "date": "2026-06-23",
-   "what": "EIA reported that US facilities produced about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024.",
+   "what": "EIA reported that US facilities produced about 2.1 million pounds of uranium concentrate in 2025, up from 657,000 pounds in 2024. The five in situ recovery plants at work at the end of 2025 could make 13.3 million pounds a year, and five more, on standby, 8.8 million.",
    "kind": "record or published count",
-   "rank": 2,
+   "rank": 1,
    "parties": "US Energy Information Administration",
    "sources": [
     {
      "url": "https://www.eia.gov/uranium/production/annual/",
-     "title": "Domestic Uranium Production Report, annual, data for 2025",
+     "title": "EIA's 2025 Domestic Uranium Production Report",
      "page_age": "",
      "passages": [
-      "Release Date: June 23, 2026 ... U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024."
+      "U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024. ... were operating with a combined capacity of 13.3 million pounds U3O8 per year ... Five in-situ recovery plants were on standby as of the end of 2025 with a combined annual production capacity of 8.8 million pounds U3O8."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Release Date: June 23, 2026 ... U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024.",
+   "read": "2026-12-22",
+   "said": "U.S. uranium production facilities produced about 2.1 million pounds of triuranium octoxide (U3O8) concentrate in 2025, a significant increase from the 657,000 pounds produced in 2024. ... were operating with a combined capacity of 13.3 million pounds U3O8 per year ... Five in-situ recovery plants were on standby as of the end of 2025 with a combined annual production capacity of 8.8 million pounds U3O8.",
    "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -2273,10 +2812,10 @@
     ],
     "said": "Re-release date August 27, 2026 (Revision Notice)",
     "publisher": "EIA",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2344,37 +2883,37 @@
       "is issuing a revised environmental assessment (EA) and finding of no significant impact (FONSI) for an exemption request submitted by Louisiana Energy Services, LLC (LES) also doing business as (dba) Urenco USA (UUSA) ... certain limited shipments of uranium hexafluoride (UF6) up to 10 weight (wt.) percent enrichment ... Currently, CoC No. 9362, Revision No. 5, allows for transport of UF6 with U-235 mass percentage not to exceed 5 wt. percent."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_events",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "is issuing a revised environmental assessment (EA) and finding of no significant impact (FONSI) for an exemption request submitted by Louisiana Energy Services, LLC (LES) also doing business as (dba) Urenco USA (UUSA) ... certain limited shipments of uranium hexafluoride (UF6) up to 10 weight (wt.) percent enrichment ... Currently, CoC No. 9362, Revision No. 5, allows for transport of UF6 with U-235 mass percentage not to exceed 5 wt. percent.",
    "checked": {
-    "by": "second reader, uranium_events",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-05-26",
-    "what": "The notice is the environmental finding only; it says the NRC is still reviewing the exemption request itself.",
+    "is": "followed",
+    "date": "2026-05-29",
+    "what": "The NRC issued the exemption, for about 40 to 50 cylinders shipped to a single customer in 2026 and 2027.",
     "pages": [
-     "https://www.govinfo.gov/content/pkg/FR-2026-05-26/html/2026-10374.htm"
+     "https://www.govinfo.gov/content/pkg/FR-2026-06-04/html/2026-11192.htm"
     ],
-    "said": "The NRC is reviewing an exemption request from LES, also dba UUSA ... If approved, the exemption would allow UUSA to use 30B cylinders within certified DN30 transportation packages",
-    "publisher": "Federal Register (NRC)",
-    "read": "2026-12-21",
+    "said": "in approximately 40 to 50 30B cylinders of UF6 in calendar years 2026 through 2027 to a single customer ... The exemption was issued on May 29, 2026.",
+    "publisher": "NRC (Federal Register)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_events",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2820,6 +3359,55 @@
    }
   },
   {
+   "date": "2026-02-17",
+   "what": "ASP Isotopes said its subsidiary Quantum Leap Energy would set up its head office in Austin, Texas, and work with Fermi America on the joint venture outlined in their memorandum of understanding, for a HALEU enrichment research and production plant at Fermi's campus in Amarillo, Texas.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Quantum Leap Energy, ASP Isotopes, Fermi America",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226000834/aspi_ex991.htm",
+     "title": "ASP Isotopes Announces Quantum Leap Energy to Establish Global Headquarters in Austin, TX",
+     "page_age": "",
+     "passages": [
+      "Quantum Leap Energy to Establish Global Headquarters in Austin, TX ... focused on working with Fermi America to implement the joint venture outlined in the Joint Venture Memorandum of Understanding (MOU) ... includes a joint venture between QLE and Fermi America focused on the development of a high-assay-low enriched uranium (\"HALEU\") enrichment research and commercial production facility ... both to be affiliated with Fermi America's hypergrid campus in Amarillo, Texas."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Quantum Leap Energy to Establish Global Headquarters in Austin, TX ... focused on working with Fermi America to implement the joint venture outlined in the Joint Venture Memorandum of Understanding (MOU) ... includes a joint venture between QLE and Fermi America focused on the development of a high-assay-low enriched uranium (\"HALEU\") enrichment research and commercial production facility ... both to be affiliated with Fermi America's hypergrid campus in Amarillo, Texas.",
+   "checked": {
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-15",
+    "what": "Quantum Leap Energy signed a binding agreement with the South African state company Necsa for a joint venture to make HALEU at Pelindaba.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1921865/000119312526422325/aspi-ex99_1.htm"
+    ],
+    "said": "has signed a Heads of Agreement (the \"Agreement\") with the Nuclear Energy Corporation of South Africa SOC Limited (\"Necsa\"). The Agreement establishes a binding commercial framework for a joint venture between QLE and Necsa",
+    "publisher": "ASP Isotopes (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-02-04",
    "what": "General Matter said it had signed a lease with DOE for the 190,000 square foot Fuels and Materials Examination Facility at the Hanford Site in Washington, never used in any nuclear capacity, to support advanced fuel production.",
    "kind": "agreement with a buyer or a supplier",
@@ -2872,7 +3460,7 @@
    "date": "2026-01-31",
    "what": "The uranium spot price ended January 2026 at USD 94.28 a pound, up from USD 81.55 a month before, the highest month-end of the year to November on Cameco's average of the UxC and TradeTech prices.",
    "kind": "record or published count",
-   "rank": 2,
+   "rank": 3,
    "parties": "Cameco (publisher)",
    "sources": [
     {
@@ -2883,23 +3471,23 @@
       "Cameco calculates industry average prices from the month-end prices published by UxC and TradeTech. ... 2025/12/31 81.55 86.50 2026/01/31 94.28 89.00 2026/02/28 86.95 90.00 2026/03/31 84.25 91.50 2026/04/30 86.35 91.50 2026/05/31 84.18 94.00 2026/06/30 85.00 95.50 2026/07/31 86.38 95.50 2026/08/31 89.68 96.50 2026/09/30 89.63 96.50 2026/10/30 91.55 98.00 2026/10/30 91.55 98.00 2026/11/30 89.78 98.50"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_events",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "Cameco calculates industry average prices from the month-end prices published by UxC and TradeTech. ... 2025/12/31 81.55 86.50 2026/01/31 94.28 89.00 2026/02/28 86.95 90.00 2026/03/31 84.25 91.50 2026/04/30 86.35 91.50 2026/05/31 84.18 94.00 2026/06/30 85.00 95.50 2026/07/31 86.38 95.50 2026/08/31 89.68 96.50 2026/09/30 89.63 96.50 2026/10/30 91.55 98.00 2026/10/30 91.55 98.00 2026/11/30 89.78 98.50",
    "checked": {
-    "by": "second reader, uranium_events",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -2910,10 +3498,10 @@
     ],
     "said": "Uranium Spot Price Long-term Uranium Price ... 2026/11/30 89.78 98.50",
     "publisher": "Cameco",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_events",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v4",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3115,51 +3703,39 @@
   },
   {
    "date": "2024-05-13",
-   "what": "The Prohibiting Russian Uranium Imports Act became law: from 90 days later it bans imports of low-enriched uranium from Russia, lets the Secretary of Energy waive the ban within yearly limits (464,183 kilograms in 2026 and 459,083 in 2027), and ends every waiver by 1 January 2028.",
+   "what": "The Prohibiting Russian Uranium Imports Act became law: from 90 days later it bans imports of low-enriched uranium from Russia until the end of 2040. The Secretary of Energy may waive the ban within yearly limits (464,183 kilograms in 2026 and 459,083 in 2027), but every waiver ends by 1 January 2028, so from that day none may come in for US power reactors.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "US Congress; US Department of Energy",
    "sources": [
     {
      "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/html/PLAW-118publ62.htm",
-     "title": "Public Law 118-62",
+     "title": "Prohibiting Russian Uranium Imports Act (Public Law 118-62)",
      "page_age": "",
      "passages": [
-      "May 13, 2024 ... Beginning on the date that is 90 days after the date of the enactment of this subsection ... the following may not be imported into the United States: ``(A) Unirradiated low-enriched uranium that is produced in the Russian Federation or by a Russian entity. ... the Secretary of Energy ... may waive the application of paragraph (1) ... (III) in calendar year 2026, 464,183 kilograms; and ``(IV) in calendar year 2027, 459,083 kilograms. ... Any waiver issued under subparagraph (A) shall terminate not later than January 1, 2028."
+      "Beginning on the date that is 90 days after the date of the enactment of this subsection ... may not be imported into the United States ... Unirradiated low-enriched uranium that is produced in the Russian Federation ... (III) in calendar year 2026, 464,183 kilograms; and ... in calendar year 2027, 459,083 kilograms. ... Any waiver issued under subparagraph (A) shall terminate not later than January 1, 2028. ... The provisions of this subsection shall terminate on December 31, 2040. ... Approved May 13, 2024."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
+      "by": "second reader, uranium_v4",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "May 13, 2024 ... Beginning on the date that is 90 days after the date of the enactment of this subsection ... the following may not be imported into the United States: ``(A) Unirradiated low-enriched uranium that is produced in the Russian Federation or by a Russian entity. ... the Secretary of Energy ... may waive the application of paragraph (1) ... (III) in calendar year 2026, 464,183 kilograms; and ``(IV) in calendar year 2027, 459,083 kilograms. ... Any waiver issued under subparagraph (A) shall terminate not later than January 1, 2028.",
+   "read": "2026-12-22",
+   "said": "Beginning on the date that is 90 days after the date of the enactment of this subsection ... may not be imported into the United States ... Unirradiated low-enriched uranium that is produced in the Russian Federation ... (III) in calendar year 2026, 464,183 kilograms; and ... in calendar year 2027, 459,083 kilograms. ... Any waiver issued under subparagraph (A) shall terminate not later than January 1, 2028. ... The provisions of this subsection shall terminate on December 31, 2040. ... Approved May 13, 2024.",
    "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
+    "by": "second reader, uranium_v4",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-09-18",
-    "what": "The Graham Act told the President to take all necessary steps to carry out the ban, imports from Rosatom included.",
-    "pages": [
-     "https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm"
-    ],
-    "said": "Sept. 18, 2026 ... the President shall take all necessary steps to implement the requirements of section 3112A(d) of the USEC Privatization Act ... including the importation of any uranium from Rosatom State Atomic Energy Corporation",
-    "publisher": "US Congress (Public Law 119-111)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   }
  ],
@@ -3241,6 +3817,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2024-05-13 The Prohibiting Russian Uranium Imports Act became law: from: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): January 2026 spot price peak missing from the timeline (uranium_try3 a)",

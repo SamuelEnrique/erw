@@ -188,7 +188,7 @@ def owner_words(row):
     head = "Backed by " if row["owner_as"] == "investors" else "Owned by "
     who = re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".")
     who = re.sub(r"^(Local|Regional|Private|Funds|Members|Former|Individual|Farmers?|Employees|Several|Other|Most|All|Unit holders|Shareholders)\b(?= [a-z])", lambda m: m.group(1)[:1].lower() + m.group(1)[1:], who)
-    return head + re.sub(r"^(The|An?|Its|Their)(?= [a-z]| [A-Z][A-Za-z]* (?:government|state|family|public)\b| State of)", lambda m: m.group(1).lower(), who) + "."
+    return head + re.sub(r"^(?:(?=An? )(An?)|(The|Its|Their)(?= [a-z]| [A-Z][A-Za-z]* (?:government|state|family|public)\b| (?:State|Government|Republic|Kingdom) of))", lambda m: m.group(0).lower(), who) + "."
 
 
 def notes(r, lst):
@@ -352,6 +352,8 @@ def figures(key, events, checked_ids, folder=None):
         if e is None:
             continue
         what, now = sy.plain(e["what"]), sy.stands(e)
+        if not re.search(r"\b20\d\d\b", what):      # queue try 3: "Texas's interconnection rule for large loads took effect.", with no day
+            what = what.rstrip(". ") + f" ({sy.in_words(e['date'])})."
         add = bool(now) and not sy.told(what, now)
         out.append({"text": what + (" " + now if add else ""), "sources": list(dict.fromkeys(list(e["ids"]) + (list((e.get("state") or {}).get("ids") or []) if add else []))), "ev": e})
     return out

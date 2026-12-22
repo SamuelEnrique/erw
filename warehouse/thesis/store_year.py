@@ -18,7 +18,7 @@ import events as ev
 MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
 _TOK = re.compile(r"\d[\d,.]*\d|\d|[a-z]{4,}")
 _AGENCY = re.compile(r"\b(?:Department|Commission|Courts?|Agency|Administration|Bureau|Board|Congress|House|Senate|Treasury|President|Governor|Legislature|Council|Parliament|"
-                     r"[Gg]overnments?|Ministry|Office of|Revenue Service|Cooperative Service|Federal Register|White House|EPA|FERC|NRC|DOE|USDA|IRS|PUCT?|CPUC|CARB|ERCOT|CAISO|California ISO|"
+                     r"[Gg]overnments?|General Assembly|Ministry|Office of|Revenue Service|Cooperative Service|Federal Register|White House|EPA|FERC|NRC|DOE|USDA|IRS|PUCT?|CPUC|CARB|ERCOT|CAISO|California ISO|"
                      r"Independent System Operator|Reliability Council|PJM|SPP|Southwest Power Pool|MISO|NYISO|ISO New England|European Union|Ofgem|Attorneys? General|Interior|States? of|states?)\b")
 # a company's own affair, whatever body it stands before
 _NOT_PUBLIC = re.compile(r"\b(?:Defense Council|Club|Alliance|Association|Coalition|Manufacturers|Foundation|Energy Council|Trade Council|Ltd|LLC|Inc|Corp|announces?|approves?|issues?|orders?|signed|proposes?|suing|sues?)\b", re.I)
@@ -48,6 +48,11 @@ def told(text, state):
     # for its repeat; EV: "no decision had been made" on the offer): a state that says it happened, or did not, is news
     if any(re.search(x, str(state), re.I) and not re.search(x, str(text), re.I) for x in _HAPPENED):
         return share(text, state) >= 0.95
+    # biodiesel try 2: "971 million gallons in the first eight months of 2026, against 775 million" taken for a repeat of the
+    # yearly counts: figures the line does not hold are news
+    figs = lambda t: {n.rstrip(".,") for n in re.findall(r"(?<![\w.])\d[\d,.]*", str(t))} - {str(y) for y in range(2000, 2100)}      # noqa: E731
+    if len({n for n in figs(state) - figs(text) if len(n) >= 3}) >= 2:
+        return False
     if share(text, state) >= 0.6:
         return True
     ws, run = (re.findall(r"[a-z0-9]+", str(t).lower()) for t in (state, text))
@@ -75,6 +80,7 @@ def plain(t):
     t = re.sub(r",? beside a noncontrolling interest the page does not name", ", beside a noncontrolling interest", t)
     t = re.sub(r"(?:^|(?<=[.!?]))\s*[^.!?]*\b(?:no (?:later|further|newer) [^.!?]* (?:was|were|is) found|stands? on [^.!?]* page)\b[^.!?]*[.!?]", "", t, flags=re.I)
     t = re.sub(r",? of which [^,;]*conversion of SAFEs", "", t)
+    t = re.sub(r",? (?:is|are) (?:its|the)(?: only)?(?: named)? (?:backers?|investors?|owners?)(?: it names| it named| named)?(?: in its latest round)?(?=[.,;]|$)", "", t)      # "Backed by TSG ..., is its named backer"
     return "" if re.fullmatch(r"\s*not named on the (?:page|form)\.?\s*", t, re.I) else re.sub(r"\s{2,}", " ", t).strip()
 
 
@@ -100,7 +106,10 @@ def same_event(a, b):
     near = a["date"][:7] == b["date"][:7]
     one_state = bool((a.get("state") or {}).get("what")) and (a.get("state") or {}).get("what") == (b.get("state") or {}).get("what")
     alike = max(share(a["what"], b["what"]), share(b["what"], a["what"]))
-    return (near and set(a["ids"]) & set(b["ids"]) and alike >= 0.6) or (one_state and alike >= 0.45)
+    # (an act and the act that answers it weeks later share a present state and are two: biodiesel, the exemptions of 31
+    # August and the proposal of 13 October)
+    days = abs((_day(a["date"]) - _day(b["date"])).days)
+    return (near and set(a["ids"]) & set(b["ids"]) and alike >= 0.6) or (one_state and alike >= 0.45 and days <= 31)
 
 
 def lines(events, checked_ids, since, most_rank=2):
@@ -138,8 +147,10 @@ def lines(events, checked_ids, since, most_rank=2):
 def agency(e, line, publisher):
     """The body an act is by: the event's own maker when it is a public body or a grid operator, else its page's publisher
     (pellets: a state's penalty on a company stood under the company's name), else ""."""
-    for x in (ev.opens_with(line), e.get("actor"), publisher):
+    for x in (ev.opens_with(line), e.get("actor"), *[p.strip() for p in str(e.get("parties") or "").split(";")][:1], publisher):
         x = re.sub(r"^[Tt]he ", "", str(x or "").strip())
+        if re.search(r"\b(?:Bill|Note|Enrolled|Resolution|Docket|Act)\b|\d", x):      # home solar try 1: "Fiscal and Policy Note, House Bill 1532" is a paper, no body
+            continue
         own = re.match(r"(.+?)['\u2019]s\b", x)      # "Bureau of Land Management's Utah" is the bureau; "California's Air Resources Board" the board
         x = own.group(1) if own and _AGENCY.search(own.group(1)) else x
         if x and _AGENCY.search(x) and len(x.split()) <= 12 and not _NOT_PUBLIC.search(x):
@@ -206,6 +217,9 @@ def policy(changed, actions, fact, by_src, log, most=14):
             twin["sources"] = list(dict.fromkeys(twin["sources"] + a["sources"]))
             continue
         out.append(a)
+    # where the act stands now is part of its line, as in the year's list: under "why" it read as a reason (five writers of try 3)
+    for a in out:
+        a["title"], a["why"] = (a["title"].rstrip() + " " + a["why"]).strip(), ""
     if told_:
         if len(out) >= 4:      # biodiesel: four laws of the store, each told again under its Federal Register title
             actions = [a for a in actions if "federalregister.gov" not in str(a.get("url"))]

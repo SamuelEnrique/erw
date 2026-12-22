@@ -603,7 +603,7 @@ def capital_checked(r, x, log):
 # listed when the report's own incumbents give it a ticker or a kind that says public or listed, or when the SEC's list of
 # tickers (warehouse/raw/sec_edgar/company_tickers_exchange_*.json, the newest, written by connectors/sec_edgar.py) has it
 # on an exchange.
-VENTURE = re.compile(r"\b(pre-?seed|seed|series|venture)\b", re.I)
+VENTURE = re.compile(r"\b(pre-?seed|seed|series|(?<!joint )venture)\b", re.I)
 LISTED_KIND = re.compile(r"\b(public(ly)?|listed|exchange|NASDAQ|NYSE|TSX|LSE)\b", re.I)
 NOT_LISTED = re.compile(r"\b(private(ly)?|not (publicly )?(listed|traded)|unlisted|pre-IPO)\b", re.I)
 TICKER = re.compile(r"(?:[A-Za-z]+\s*:\s*)?[A-Z][A-Z0-9.\-]{0,9}")

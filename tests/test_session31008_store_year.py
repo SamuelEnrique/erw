@@ -58,7 +58,7 @@ class ThePolicy(unittest.TestCase):
         deal = event("2026-08-01", "Alpha bought Beta for USD 5 million.", 4, pages=("S3",))
         acts, rest = self.run_(law, deal, actions=[{"date": "2026-10-03", "agency": "USDA", "title": "Chargers ineligible for Department of Agriculture energy grants", "why": "", "url": "u", "read": ""}])
         self.assertEqual([(a["agency"], a["title"], a["why"], a["sources"]) for a in acts],
-                         [("Department of Agriculture", law["what"], "The rule took effect (as of 16 October 2026).", ["S1", "S2"])])
+                         [("Department of Agriculture", law["what"] + " The rule took effect (as of 16 October 2026).", "", ["S1", "S2"])])
         self.assertEqual([x["ev"]["what"] for x in rest], [deal["what"]])
 
     def test_the_body_an_act_is_by(self):
@@ -254,6 +254,47 @@ class TheYearsBefore(unittest.TestCase):
         store, day = {"events": [law, minor, year]}, dt.date(2026, 12, 22)
         self.assertEqual([e["date"] for e in ev.register(R(), store, day)], ["2026-06-01"])
         self.assertEqual([e["date"] for e in ev.register(R(), store, day, older=True)], ["2024-05-13"])
+
+
+class WhatTheWritersOfTryThreeListed(unittest.TestCase):
+    def test_a_backers_tail_is_not_said_twice(self):
+        self.assertEqual(SY.plain("TSG Consumer Partners, a private equity firm, is its named backer"), "TSG Consumer Partners, a private equity firm")
+        self.assertEqual(SY.plain("Titanium Ventures, Google and 2150 Sustainability Fund are the backers it names"), "Titanium Ventures, Google and 2150 Sustainability Fund")
+        self.assertEqual(SY.plain("MSD Partners and Davidson Kempner are the backers it names in its latest round, beside its earlier shareholders"),
+                         "MSD Partners and Davidson Kempner, beside its earlier shareholders")
+
+    def test_a_paper_is_no_body(self):
+        e = {"kind": ev.KINDS[0], "actor": "", "parties": "Maryland General Assembly; Maryland Public Service Commission"}
+        self.assertEqual(SY.agency(e, "Maryland passed the Utility RELIEF Act.", "Fiscal and Policy Note, House Bill 1532, Enrolled - Revised"), "Maryland General Assembly")
+
+    def test_a_joint_venture_is_no_venture_round(self):
+        import build as tb
+        self.assertIsNone(tb.VENTURE.search("joint venture equity for more than 40,000 home systems"))
+        self.assertIsNotNone(tb.VENTURE.search("venture round"))
+
+    def test_a_state_with_figures_of_its_own_is_news(self):
+        self.assertFalse(SY.told("US plants made 1,151 million gallons of biodiesel in 2025, down from 1,671 million in 2024.",
+                                 "US plants made 971 million gallons of biodiesel in the first eight months of 2026, against 775 million a year before."))
+
+    def test_the_owner_opens_small(self):
+        row = {"owner": "The Government of Singapore's fund GIC", "owner_as": "owner"}
+        self.assertEqual(SR.owner_words(row), "Owned by the Government of Singapore's fund GIC.")
+        self.assertEqual(SR.owner_words(dict(row, owner="A Global Infrastructure Partners vehicle")), "Owned by a Global Infrastructure Partners vehicle.")
+
+    def test_the_lead_names_the_largest_of_each_kind(self):
+        import run as R
+        def x(company, kind, amount, investors, date="2026-06"):
+            return {"company": company, "kind": kind, "amount": amount, "investors": investors, "date": date, "sources": ["S1"]}
+        text = R.lead_of_rows([x("LanzaJet", "first close of an equity round, counted together with a UK government grant", "47 million USD", "IAG, Shell, UK Department for Transport"),
+                               x("LanzaJet", "Series A preferred stock, a later closing", "about 1.0 million USD", "LanzaTech"),
+                               x("Montana Renewables", "federal loan, its maximum cut by amendment", "up to 815.8 million USD", "US Department of Energy")], lambda *_: None)["text"]
+        self.assertIn("The largest private round below is LanzaJet's: first close of an equity round, USD 47 million", text)
+        self.assertIn("public commitment below, which was cut in the year, is Montana Renewables': federal loan, up to USD 815.8 million", text)
+        text = R.lead_of_rows([x("Rio Grande LNG, LLC", "6.72% senior secured notes due December 2047, private placement", "575.0 million USD", "buyers of the notes, none named"),
+                               x("Alaska LNG", "announced national investment, terms not settled", "more than 50 billion USD", "South Korea"),
+                               x("Commonwealth LNG", "project financing for construction", "9.75 billion USD", "a bank group")], lambda *_: None)["text"]
+        self.assertNotIn("private round", text)
+        self.assertIn("Commonwealth LNG's: project financing for construction, USD 9.75 billion", text)
 
 
 if __name__ == "__main__":

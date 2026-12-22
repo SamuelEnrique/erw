@@ -3,7 +3,7 @@
  "key": "crude",
  "niche": "US crude oil exports",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "primary pages, each named in its cell"
  ],
@@ -119,19 +119,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs crude docks on the Houston Ship Channel that can load up to 2.9 million barrels a day, and holds the federal license for the Sea Port Oil Terminal, an offshore port it has not decided to build.",
+    "value": "Runs crude docks on the Houston Ship Channel that can load up to 2.9 million barrels a day.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
     ],
-    "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation's Maritime Administration. While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project.",
+    "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil.",
     "publisher": "Enterprise Products Partners (10-K)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31",
-    "part": "Marine terminals"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -356,19 +355,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Leads the development of Texas GulfLink, a deepwater crude export port proposed about 30 miles off Freeport, Texas, to load very large crude carriers full at sea.",
+    "value": "Leads the development of Texas GulfLink, a planned port about 30 miles off Freeport, Texas, that would load very large crude carriers full at sea. It announced the start of construction in May 2026.",
     "pages": [
      "https://www.texasgulflink.com/sentinel-midstream-advances-texas-gulflink-deepwater-port/"
     ],
-    "said": "Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal. ... will be located approximately 30 miles off the coast west of Freeport, Texas, in the Gulf of America. Once complete, it will have the capability to fully load Very Large Crude Carriers (VLCCs) offshore",
+    "said": "Sentinel will lead the development of Texas GulfLink, overseeing construction, commercial operations, and long-term management of the terminal. ... Upon this commencement, Texas GulfLink will immediately begin construction of its deepwater crude oil export terminal ... will be located approximately 30 miles off the coast west of Freeport, Texas, in the Gulf of America. Once complete, it will have the capability to fully load Very Large Crude Carriers (VLCCs) offshore",
     "publisher": "Sentinel Midstream",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 3",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-05-05",
-    "part": "Deepwater ports"
+    "as_of": "2026-05-05"
    }
   },
   {
@@ -523,19 +521,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "An oil producer whose marketing arm sells its own crude and crude it buys, and whose marketing results move with demand for export sales and the price gap between Midland and the Gulf Coast.",
+    "value": "An oil producer with contracted pipeline capacity of about 750 thousand barrels a day of crude to the Gulf Coast, and capacity of about 525 thousand barrels a day at the crude terminal there.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm"
     ],
-    "said": "The marketing group markets substantially all of the Company's oil, NGL and natural gas production and optimizes its transportation and storage capacity. The Company's third-party marketing activities focus on purchasing oil, NGL and natural gas for resale ... Midstream and marketing segment results can experience volatility depending on commodity price changes, demand impacting export sales, the Midland-to-Gulf-Coast oil spreads and Waha-to-Gulf-Coast gas spreads.",
+    "said": "The Company has crude pipeline take-or-pay capacity of approximately 750 Mbbl/d to the Gulf Coast, leased crude storage capacity of approximately 9 MMbbl and capacity at the crude terminal of approximately 525 Mbbl/d.",
     "publisher": "Occidental (10-K)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31",
-    "part": "Producers, exporters and traders"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -574,19 +571,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "A commodity trading house that buys, ships and sells crude; in its year to September 2026 it was awarded a major share of the barrels released from the US Strategic Petroleum Reserve.",
+    "value": "A commodity trading house that ships US crude to Europe and Asia. In its year to September 2026 it was awarded a major share of the barrels released from the US Strategic Petroleum Reserve, close to USD 3.5 billion of transactions on its balance sheet.",
     "pages": [
      "https://www.trafigura.com/media/miadal41/2026_trafigura_annual_report.pdf"
     ],
-    "said": "We were also awarded a major allocation of barrels ... released from the US Strategic Petroleum Reserve",
+    "said": "We were also awarded a major allocation of barrels ... released from the US Strategic Petroleum Reserve, ... representing close to USD3.5 billion in transaction ... value on our balance sheet as of 30 September 2026. ... the US market to increase exports to Europe and Asia",
     "publisher": "Trafigura (2026 annual report)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30",
-    "part": "Producers, exporters and traders"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -689,18 +685,18 @@
     }
    },
    "owner": {
-    "value": "Sixth Street, Insight Partners, the founders François Cazor and Jean Maynier, and the management team",
+    "value": "Its management, which holds the majority, with Sixth Street and Insight Partners as shareholders",
     "pages": [
-     "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+     "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street"
     ],
-    "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team. Five Arrows has exited its investment.",
-    "publisher": "Kpler",
-    "read": "2026-12-21",
+    "said": "it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company.",
+    "publisher": "Sixth Street (release)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 2",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
     },
-    "as": "investors"
+    "as": "owner"
    },
    "round": {
     "value": "Purchase of shares by a new investor, over $1.5bn",
@@ -819,16 +815,16 @@
     }
    },
    "owner": {
-    "value": "Motion Ventures",
+    "value": "Motion Ventures, Phaze Ventures and ScOp Venture Capital, among others",
     "pages": [
-     "https://www.voyagerportal.com/resources/voyager-portal-funding-motion-ventures/"
+     "https://www.voyagerportal.com/company/"
     ],
-    "said": "Maritime software company Voyager Portal has secured strategic funding from Singapore-based venture capital firm Motion Ventures",
+    "said": "This includes the support of leading venture capital funds as founding partners, including Motion Ventures, Phaze Ventures, ScOp Venture Capital, and more.",
     "publisher": "Voyager Portal",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -884,16 +880,16 @@
     }
    },
    "owner": {
-    "value": "Its employee shareholders and General Atlantic",
+    "value": "Adrian Binks, who leads it, as majority owner since 2024; General Atlantic holds a large minority and Argus management are also shareholders",
     "pages": [
-     "https://www.argusmedia.com/en/about-argus"
+     "https://www.argusmedia.com/en/about-argus/media-centre/press-releases/argus-announces-strategic-agreement-to-support-next-phase-of-growth"
     ],
-    "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic.",
+    "said": "Adrian Binks, who has built the Company since taking management control in 1984, will continue to lead Argus and as a result of the transaction, will become the majority owner of the Company ... General Atlantic will own a large minority of the Company, with Argus management also remaining as shareholders.",
     "publisher": "Argus Media",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1188,6 +1184,56 @@
     "as_of": "2025-12-31",
     "part": "Pipelines to the coast"
    }
+  },
+  {
+   "name": "Bluewater Texas Terminal LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2020/phillips-66-and-trafigura-form-joint-venture-to-develop-deepwater-port/"
+    ],
+    "said": "announce they have formed a 50/50 joint venture, Bluewater Texas Terminal LLC",
+    "publisher": "Trafigura (release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Phillips 66 (50%) and Trafigura (50%), as formed in February 2020",
+    "pages": [
+     "https://www.trafigura.com/news-and-insights/press-releases/2020/phillips-66-and-trafigura-form-joint-venture-to-develop-deepwater-port/"
+    ],
+    "said": "Houston, February 28, 2020 - Phillips 66 (NYSE:PSX) and Trafigura Group Pte. Ltd announce they have formed a 50/50 joint venture, Bluewater Texas Terminal LLC",
+    "publisher": "Trafigura (release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Has applied for a license to build and run a deepwater port off Corpus Christi, Texas, that would export domestic crude.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-01-23/html/2026-01255.htm"
+    ],
+    "said": "Deepwater Port License Application: Bluewater Texas Terminal LLC--Supplemental Draft Environmental Impact Statement ... The Bluewater application proposes the construction and operation of a deepwater port terminal in the Gulf of America off the coast of Corpus Christi, Texas, and near Aransas and San Patricio Counties to export domestically produced crude oil.",
+    "publisher": "Maritime Administration (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-01-23"
+   }
   }
  ],
  "plants": [
@@ -1354,7 +1400,5 @@
    }
   }
  ],
- "gaps": [
-  "plant Texas GulfLink, offshore Freeport, Texas (being built): this name is wrong and the line is to be left out: the port is proposed, and stands as \"Texas GulfLink, offshore Freeport, Texas (proposed)\"; no primary page read shows building under way, and the Maritime Administration reopened its application area on 18 December 2026"
- ]
+ "gaps": []
 }
