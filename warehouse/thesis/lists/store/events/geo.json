@@ -1695,6 +1695,55 @@
    }
   },
   {
+   "date": "2026-05-08",
+   "what": "Amazon said it is working with NV Energy to add 100 MW of geothermal power from Zanskar to the grid for its future data centers near Reno, Nevada, beside 600 MW of solar and 600 MW of batteries from Primergy, and that it pays all costs of powering its data centers, new generation included.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Amazon; NV Energy; Zanskar; Primergy",
+   "sources": [
+    {
+     "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+     "title": "Amazon invests in new geothermal and solar projects to power future Nevada data centers",
+     "page_age": "",
+     "passages": [
+      "May 8, 2026 8:00 AM ... Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar, and 600 MW of solar plus 600 MW of battery storage from Primergy to the power grid. Amazon covers all costs associated with powering its data centers, including any new energy infrastructure and generation"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "May 8, 2026 8:00 AM ... Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar, and 600 MW of solar plus 600 MW of battery storage from Primergy to the power grid. Amazon covers all costs associated with powering its data centers, including any new energy infrastructure and generation",
+   "checked": {
+    "by": "second reader, geo_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-01",
+    "what": "The Nevada commission's decision on NV Energy's resource plan was still to come in December 2026, and its decision on the utility's agreements with large customers in the first quarter of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/90144/000110465926133116/tm2630582-1_424b5.htm"
+    ],
+    "said": "SUBJECT TO COMPLETION, DATED DECEMBER 1, 2026 ... executed large-load electric service agreements representing approximately 3.4 gigawatts (“GW”) of load. These agreements are subject to PUCN approval, and a PUCN decision on these agreements is anticipated in the first quarter of 2027, following a PUCN decision on the companies’ joint integrated resource plan filing in December 2026.",
+    "publisher": "Sierra Pacific Power Company, doing business as NV Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-04-28",
    "what": "The Department of the Interior added a categorical exclusion under the National Environmental Policy Act for geothermal exploration approved by the Bureau of Land Management that disturbs no more than 10 acres.",
    "kind": "law, tax guidance or tariff",
@@ -2283,6 +2332,55 @@
    }
   },
   {
+   "date": "2026-01-13",
+   "what": "The Sacramento Municipal Utility District (SMUD) and Calpine announced that they had extended their contract for geothermal power from The Geysers in California through 2042 and raised it in steps from 100 MW to 150 MW.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "SMUD; Calpine",
+   "sources": [
+    {
+     "url": "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+     "title": "SMUD and Calpine extend geothermal power agreement",
+     "page_age": "",
+     "passages": [
+      "January 13, 2026 Contract increases from 100 MW to 150 MW ... SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v8",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "January 13, 2026 Contract increases from 100 MW to 150 MW ... SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042.",
+   "checked": {
+    "by": "second reader, geo_v8",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-01-13",
+    "what": "The agreement is reached: SMUD's purchase rises in steps from 100 MW to 150 MW, and the contract runs through 2042.",
+    "pages": [
+     "https://www.smud.org/about-smud/company-info/news-and-media/2026/SMUD-and-Calpine-extend-geothermal-power-agreement"
+    ],
+    "said": "SMUD and Calpine LLC have reached a long-term extension and expansion of their existing power purchase agreement for geothermal energy from The Geysers ... The new agreement progressively increases SMUD's geothermal power purchase from 100 megawatts to 150 megawatts and extends the contract through 2042.",
+    "publisher": "Sacramento Municipal Utility District",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v8",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-01-07",
    "what": "Constellation Energy completed its purchase of Calpine, whose fleet is natural gas and geothermal, from Energy Capital Partners.",
    "kind": "acquisition or merger",
@@ -2391,6 +2489,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, geo_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-07-04",
+   "what": "The One Big Beautiful Bill Act (Public Law 119-21) ended the federal clean electricity production credit, section 45Y, for wind and solar plants begun more than 12 months after the act and placed in service after 2027. It set no such end for other plants, geothermal among them, whose phase-out is counted from calendar year 2032.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Congress",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+     "title": "Public Law 119-21, section 70512",
+     "page_age": "",
+     "passages": [
+      "Public Law 119-21 ... July 4, 2025 ... SEC. 70512. TERMINATION AND RESTRICTIONS ON CLEAN ELECTRICITY PRODUCTION CREDIT. ... Termination for Wind and Solar Facilities.--Section 45Y(d) is amended-- ... the term `applicable year' means calendar year 2032. ... This section shall not apply with respect to any applicable facility placed in service after December 31, 2027. ... the term `applicable facility' means a qualified facility which-- ``(i) uses wind to produce electricity ... Termination for wind and solar facilities.--The amendments made by subsection (a) shall apply to facilities the construction of which begins after the date which is 12 months after the date of enactment of this Act."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v7",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Public Law 119-21 ... July 4, 2025 ... SEC. 70512. TERMINATION AND RESTRICTIONS ON CLEAN ELECTRICITY PRODUCTION CREDIT. ... Termination for Wind and Solar Facilities.--Section 45Y(d) is amended-- ... the term `applicable year' means calendar year 2032. ... This section shall not apply with respect to any applicable facility placed in service after December 31, 2027. ... the term `applicable facility' means a qualified facility which-- ``(i) uses wind to produce electricity ... Termination for wind and solar facilities.--The amendments made by subsection (a) shall apply to facilities the construction of which begins after the date which is 12 months after the date of enactment of this Act.",
+   "checked": {
+    "by": "second reader, geo_v7",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05-14",
+    "what": "Under both credits, for production (45Y) and for investment (48E), a geothermal project whose construction begins by the end of 2033 can earn the full credit, one begun in 2034 earns 75%, one begun in 2035 earns 50%, and one begun in 2036 or later earns none.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm"
+    ],
+    "said": "Pursuant to recently enacted amendments to Internal Revenue Code Sections 45Y and 48E under the “One Big Beautiful Bill Act,” projects that begin construction by the end of 2033 will receive the full tax credit; those beginning in 2034-2035 get a reduced credit of 75% and 50%, respectively; and projects that begin construction in 2036 or later lose the tax credits entirely.",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v7",
      "day": "2026-12-22"
     }
    }

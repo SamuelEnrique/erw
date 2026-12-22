@@ -1324,7 +1324,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Will take geothermal power for its future data centers near Reno, Nevada: it is working with NV Energy to add 100 MW from Zanskar to the grid, and calls this its first data center powered in part by dedicated geothermal power.",
+    "pages": [
+     "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates"
+    ],
+    "said": "Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar, and 600 MW of solar plus 600 MW of battery storage from Primergy to the power grid. ... This is Amazon’s first data center powered in part by dedicated geothermal power",
+    "publisher": "Amazon",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-08"
+   }
   },
   {
    "name": "Cyrq Energy",
@@ -1748,23 +1762,38 @@
     }
    },
    "owner": {
-    "value": "Backed by MaC Venture Capital, the only backer named on the page",
+    "value": "Backed by MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
     "pages": [
-     "https://criticalenergy.com/"
+     "https://michaelpalank.substack.com/p/power-through-critical-energy"
     ],
-    "said": "06.18.26 MaC Venture Capital is excited to announce investment into Critical",
-    "publisher": "Critical Energy",
-    "read": "2026-12-21",
+    "said": "Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital.",
+    "publisher": "Michael Palank, general partner of MaC Venture Capital (investor)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v3",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: criticalenergy.com lists only a press headline on USD 22 million (18 June 2026); the pages of Susa Ventures and Upfront Ventures came back almost empty (18 and 337 characters), Underground Ventures' site cannot be read, Humba Ventures' post of October 2025 gives no round. Only the press gives the seed's size and leads."
-   ],
+   "round": {
+    "value": "seed rounds, with a new debt facility, USD 22 million, debt included",
+    "pages": [
+     "https://michaelpalank.substack.com/p/power-through-critical-energy"
+    ],
+    "said": "Jun 17, 2026 ... Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital.",
+    "publisher": "Michael Palank, general partner of MaC Venture Capital (investor)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v3",
+     "day": "2026-12-22"
+    },
+    "date": "2026-06-17",
+    "kind": "seed rounds, with a new debt facility",
+    "amount": "USD 22 million, debt included",
+    "investors": "MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Builds modular power plants for geothermal and waste heat, in sizes of 2.5 MW and 5 MW. Its first demonstration system made over 50 kW in testing.",
@@ -2041,7 +2070,6 @@
   }
  ],
  "gaps": [
-  "Critical Energy: round: criticalenergy.com lists only a press headline on USD 22 million (18 June 2026); the pages of Susa Ventures and Upfront Ventures came back almost empty (18 and 337 characters), Underground Ventures' site cannot be read, Humba Ventures' post of October 2025 gives no round. Only the press gives the seed's size and leads.",
   "AlterG Resources: status: altergresources.com, its only site, names its board and managers and does not say how it is held; no filer of that name at the SEC",
   "AlterG Resources: round: altergresources.com names no financing",
   "GreenFire Energy: status: the second reader marked what was found wrong: The SEC's list holds one filing, a Form D of 10 June 2015, and no ticker: that shows an exempt offering eleven years ago, not that the company is privately held today; the company's own site could not be read (its robots file answers 403).",
