@@ -17,7 +17,7 @@
 15. Mended: Cameco's two sites told apart, as counted by EIA and called not producing by Cameco. Nebraska is gone.
 16. Mended in sections 7 and 9: the shares had already fallen from USD 242.76 at the end of 2025.
 17. Mended: both sentences reworded as proposed.
-18. Mended: Boss Energy, IsoEnergy and X-energy's Dow site. IsoEnergy's three countries are left out: the store does not hold them.
+18. Mended: Boss Energy, IsoEnergy with its three countries, and X-energy's Dow site.
 19. Mended: Nusano's planned first unit is named as outside the totals.
 
 To hold the length, these went: Ur-Energy's put-off deliveries, General Matter's Hanford lease, the Korean stake in TerraPower, the April mine starts in section 4.4 (they stay in section 9), the note on the offering's price, and Axios on page one (it stays in section 7).

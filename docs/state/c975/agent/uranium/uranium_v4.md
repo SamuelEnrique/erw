@@ -300,7 +300,7 @@ Radiant and Antares plan reactors in 2028, a year before Centrus's new cascades 
 | Ur-Energy | Public (NYSE American: URG) | Lost Creek and, since April, Shirley Basin, Wyoming, licensed for 4.2 million pounds a year [S27] | USD 28.7 million from warrants in nine months; USD 120.0 million of convertible notes on 15 December 2025, before the twelve months [S27] |
 | Peninsula Energy | Public (ASX: PEN) | Lance, Wyoming: 15,588 pounds in the September quarter, after a write-off of USD 50.1 million, not a cash cost [S39]; stopped by a cyber security incident in November; on 30 November it expected to extract again within 3 to 5 days and to run in full over the next 4 to 6 weeks [S40] | USD 56 million package, May 2026 [S171]; USD 33.6 million of cash on 30 September [S39] |
 | Cameco | Public (NYSE: CCJ) | Crow Butte and Smith Ranch-Highland, both curtailed since 2016 [S130]; 49% of Global Laser Enrichment, whose whole output it is to buy [S48] | Listed; it calls its US mines not producing, while EIA still lists both as producing [S23] |
-| DISA Uranium | Private; IsoEnergy (NYSE American: ISOU), a uranium company, holds about 33% [S73] | Licensed to recover uranium from abandoned mine waste. Wants to build a mill at Lisbon Valley, Utah, on a site it does not own: it has access and a memorandum that does not bind, and is weighing whether to buy [S8] | USD 105 million closed in August; more than USD 45 million committed [S7] [S8] |
+| DISA Uranium | Private; IsoEnergy (NYSE American: ISOU), a uranium company with resources in Canada, the United States and Australia, holds about 33% [S73] | Licensed to recover uranium from abandoned mine waste. Wants to build a mill at Lisbon Valley, Utah, on a site it does not own: it has access and a memorandum that does not bind, and is weighing whether to buy [S8] | USD 105 million closed in August; more than USD 45 million committed [S7] [S8] |
 | Anfield Energy | Public (NASDAQ: AEC) | Shootaring Canyon mill, Utah: draft renewed licence in October [S45]; on 16 December it expected a provisional one within weeks, and production in early 2028 [S151] | USD 6.9 million of shares, July 2026, Uranium Energy among the buyers [S167] |
 | Fluxnium | Private | A fibre to draw uranium from seawater, before pilot testing [S62] | USD 7 million seed, September 2026 [S62] |
 
@@ -334,7 +334,7 @@ US reactor owners sent 32.1 million pounds of uranium to be enriched in 2025, th
 |---|---|---|
 | Constellation Energy | Public (NASDAQ: CEG) | Largest US nuclear fleet, about 22 GW; buys some fuel from Russia [S134]; invests in DISA [S7] and Fluxnium [S62] |
 | Oklo; X-energy | Public (NYSE: OKLO; NASDAQ: XE) | Reactor developers and HALEU buyers (section 5); X-energy has purchase commitments of USD 312.2 million, enrichment and other supplies together [S80] |
-| TerraPower | Private; Bill Gates, NVentures and HD Hyundai among its investors [S176] | Reactor developer and HALEU buyer; last fundraise USD 650 million, June 2025, before the twelve months [S176]. |
+| TerraPower | Private; Bill Gates, NVentures and HD Hyundai among its investors [S176] | Reactor developer and HALEU buyer; last fundraise USD 650 million, June 2025, before the twelve months [S176] |
 | Uranium Digital | Private | Trading platform for physical uranium, closed to persons in the United States [S149] |
 
 ### The private companies side by side
@@ -386,7 +386,7 @@ From 22 December 2025 to 22 December 2026; anything earlier is marked.
 
 Centrus's enriched uranium orders rose from USD 2.9 billion to USD 6.2 billion in nine months, but 87% [a] of the latter depends on capacity it has not built [S29].
 
-**Centrus's shares.** They had already fallen from USD 242.76 at the end of 2025 to USD 185.53 on 8 September 2026, the day before the offering [S180]. They last sold at USD 103.29 on 30 October [S165], and shares its chief executive gave up for tax were priced at USD 83.50 on 4 December [S166], 55% [a] below September's close. Centrus's filings cited here give no cause for it. On 7 December the company raised its planned capital spending for 2026 to between USD 500 million and USD 650 million, from USD 350 million to USD 500 million [S11]; Stocktwits reported that the shares fell again that day.
+**Centrus's shares.** They had already fallen from USD 242.76 at the end of 2025 to USD 185.53 on 8 September 2026, the day before the offering [S180]. They last sold at USD 103.29 on 30 October [S165], and shares its chief executive gave up for tax were priced at USD 83.50 on 4 December [S166], 55% [a] below September's close. Centrus's filings cited here give no cause for the fall. On 7 December the company raised its planned capital spending for 2026 to between USD 500 million and USD 650 million, from USD 350 million to USD 500 million [S11]; Stocktwits reported that the shares fell again that day.
 
 **Uranium held by funds.** Sprott Physical Uranium Trust (TSX: U.UN) holds 81,697,348 pounds [S1] and Yellow Cake (AIM: YCA) 24.37 million [S150]: together 106.1 million [a], 2.3 times [a] what US reactor owners bought in 2025. They are in talks to combine [S2].
 
@@ -413,7 +413,7 @@ A Russian decree, extended through 2027, makes every shipment to Centrus need an
 6. **7 December.** Centrus aimed for all 96 cascades by 2033, 13 years ahead of its earlier estimate [S11].
 7. **27 October and 25 November.** The NRC put back the end of its review of Orano's plant to June 2027 [S164], then issued a draft environmental statement with a preliminary recommendation to license it [S19].
 8. **28 September.** General Matter applied for its Paducah licence, HALEU to follow in 2027 [S189]; the NRC estimated its review would end in April 2028 [S61].
-9. **9 September to 4 December.** Centrus raised about USD 500 million [S67]; its shares, falling since the end of 2025, then lost 55% [a] of their price of the day before [S180] [S166].
+9. **9 September to 4 December.** Centrus raised about USD 500 million [S67]; its shares, already below their price at the end of 2025, then lost 55% [a] of their price of the day before [S180] [S166].
 10. **30 September to 12 November.** Oklo signed two HALEU contracts with Centrus [S34] [S25], the first backed by Meta's money; X-energy, Radiant and Antares had signed before [S29].
 11. **17 March.** The US Export-Import Bank issued letters of interest for up to USD 4.2 billion of financing for General Matter's sales to Japan and South Korea [S182].
 12. **5 November.** Centrus's quarterly report showed orders of USD 7.0 billion, USD 6.2 billion of them for enriched uranium, and a Piketon lease that ends on 1 October 2027 [S29].
