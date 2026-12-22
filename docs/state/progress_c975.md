@@ -5,12 +5,12 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (02:34, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
-fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then the key figures go in
-`warehouse/thesis/lists/store/figures.json` and the events a year cannot be told without in `must.json`. Out now: menders of geo_v2;
-homesolar_v13, queue_v12 and curt_v13; lng_v13; tc_v11; ev_v15; biodiesel_v13; the second reader of rng_v14. Part B: done. Part C:
-the b readers of EV and renewable diesel try 5; being written on copy r19: uranium 6, pellets 5, crude 4. Next, on a new `freeze.sh`
-once their stores are merged: RNG 5, geo 3, homesolar 4, then the last try of LNG, EV, curt, queue, tc and renewable diesel.
+**If this window stops here:** (02:51, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
+`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: see the last row of the
+table. Part B: done. Part C: after the writers of RNG 5, queue 6 and time to connect 6, replay with HEAD's code, save `KEY_tNb.md`,
+two fresh readers each; then home solar 4, curtailment 6, EV 6, renewable diesel 6, LNG 6, pellets 6, crude 5, geo 3. Five read tries
+at most. Uranium has had its five.
 Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is re-assembled with
 `docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from and says when it did not finish.
 
@@ -30,7 +30,7 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | queue | rehearsal | 6, 5 | 6, 6 | 6, 6 | 6, 6 |
 | pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | 6, 6 | 6, 6 |
 | biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 | 6, 6 |
-| crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | |
+| crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | | 6, 5 |
 | homesolar | 5, 5 | 6, 6 | 6, 5 | |
 
 | UTC | Session | Step |
@@ -54,3 +54,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 02:23 | 31008 | Verdicts: home solar 3 (6 and 5: Base Power "no round found" beside its own page on the Series C; a year told by one month). Six reports of try 5 written on r18, and their writers' 80 remarks sorted. Mended with tests: the money lead called a private raise of USD 4 billion public, and passed over the largest deal of its table; a total only anticipated stood as raised; monthly shares were averaged as if every month weighed the same (now the months are counted); true sentences on what left the queues were cut under a chart of what entered; two orders of one day, and two sections of one bill, were told as one; a risk that gives its size was dropped as unsized; a round takes the month and lead its Capital row gives. Kept after second readers: 61 cells (crude 8, uranium 5, renewable gas 45, pellets 3); 4 refused. |
 | 02:34 | 31008 | Verdicts of try 5: LNG 6 and 6, time to connect 6 and 6, queue withdrawals 6 and 6, curtailment 5 and 6, EV 6, renewable diesel 6. The figures hold; the points go to what a cited page says and the report leaves out (exits of the first half of 2026, the end of Stage 3, SunZia, breakage in EVgo's fees), and to titles that compare unlike years. Mended with tests: a title on a share says how much of its last year is undecided; growth from a trough gives the year before the trough; "no venture round found" is not said over an equity raise; a loan's second part is told as a part; the Policy sentence's page was missing from the references. A dated error of the store: GridUnity's grant is of October 2024, not October 2026 (its mender is out). |
 | 02:43 | 31008 | Try 6 of uranium: 6 and 7. Try 5 of wood pellets: 6 and 6; of EV: 6 and 5.5; of renewable diesel: 6 and 6. Mended with tests: a company no page calls public or private stands with "No US listing", from the SEC's own list; the money lead counts growth equity, names what it leaves aside first, and names the largest deal agreed and not closed; an amount written "USD104" is read; a year so far is told once. home solar v13 merged (27 of 29). Out: second readers of queue_v12 and curt_v13; menders of geo_v2, lng_v13, tc_v11, ev_v15, biodiesel_v13, uranium_v14, pellets_v14; readers of crude 4 |
+| 02:51 | 31008 | Crude 4: 6 and 5. Merged: home solar 30, queue 36, curtailment 39, time to connect 22, EV 37, renewable diesel 52 (commit 671cc2b79c says 142 more cells; the ones it holds come to 125). Found: checked events that name a held grid beside any digit were never offered; mended by the sentence, with a test and `reach.py`. Copy r20 = 671cc2b79c. Writers out: RNG 5, queue 6, time to connect 6. Menders out: geo_v2, crude_v13, uranium_v14, pellets_v14. Second readers out: lng_v13; four small fills (homesolar_v15, curt_v15, biodiesel_v14, ev_v16) |

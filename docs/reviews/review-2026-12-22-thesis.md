@@ -2,8 +2,8 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 02:43 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
-of them four or five times. No niche has reached the bar of 8 and 8. The best are uranium (6 and 7) and crude exports (7 and 6.5).
+**Where it stands at 02:51 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them four or five times. No niche has reached the bar of 8 and 8. The best is uranium (6 and 7). Crude exports had 7 and 6.5 on its second try and 6 and 5 on its latest.
 Uranium has used its five tries without reaching the bar. In each of its last two, one reader said "show it", narrowly, and the
 other did not. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
@@ -41,6 +41,11 @@ points, nearly the same in every niche:
   notice, and 17 took a page that was not theirs. Berkeley Lab's totals and Cameco's uranium prices were among them, and
   readers had marked both as missing. Mended, with a test. Reports written before about 00:50 suffer from it.
 
+**A third loss, found at 02:46 by an agent that asked why its own cells did not show.** The tool dropped any event that named a grid
+whose data we may not republish beside any digit, even a year. Fourteen checked events went that way with no notice, among them Berkeley Lab's finding that 41
+percent of signed capacity still left the queue. The rule now looks at the sentence, not the whole event. A small check
+(`docs/state/c975/reach.py`) names every checked event a run is not offered: four now, none of them needed.
+
 **A false label of ours, found by an agent that read the source's note.** The tool called DOE's count of fast charging ports "public".
 It counts public and private ones: 68,599, against 66,985 public ones by DOE's own page. The chart now says so.
 
@@ -66,7 +71,7 @@ that count each niche may have five.
 | Curtailment, California | 5 and 5 | 5 and 6 | 4 | SunZia's new wind, and what the state's largest buyer signed, missing; now found, and with the second reader |
 | Projects that leave the queue | refused | 6 and 6 | 4 | Why projects leave is told without counts by reason; the first half of 2026 told thinly. New cells are with the second reader |
 | Wood pellets | refused | 6 and 6 | 4 | TTEP's price called "not disclosed", though a cited page gives it in shares; the Tees station's contract to 2038 missing; three buyers described from 2023 |
-| US crude oil exports (new) | none | 7 and 6.5 | 2 | Who stands behind the port projects; the gap between Brent and US crude, now a chart |
+| US crude oil exports (new) | none | 6 and 5 (7 and 6.5 before) | 3 | The story of the port projects: who owns two of them, one approved in November and not told, one whose license a court voided but whose builder goes on. The Japanese loan told at three sizes. The store is being mended |
 | Home solar after the tax credit (new) | none | 6 and 5 | 3 | Base Power stood as "no round found" although a page the report cites names its Series C, and it is one of the sector's largest raises; a headline on one month (both mended in the tool); no permitted source shows the share of leases |
 | Renewable diesel and biodiesel (new) | none | 6 and 6 | 4 | The money section led with USD 10 million of notes above a USD 34 million federal loan (mended in code); LanzaJet's February round called "not disclosed", though the cited page gives USD 47 million |
 
@@ -81,17 +86,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (02:43 UTC, 22 December)
+## What the store holds (02:51 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 398, of which 367 have a status, an owner and a round, or "no round applies" | 31 |
+| Companies | 405, of which 374 have a status, an owner and a round, or "no round applies" | 31 |
 | Plants with an owner | 100 of 101 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 781, of which 779 say where they stand now | 2 |
+| Events of the year | 826, of which 821 say where they stand now | 5 |
 
-Among the 367, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 374, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
