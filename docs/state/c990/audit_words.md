@@ -53,24 +53,22 @@ Each was looked for in your decided rulings and is not answered there.
 3. **May the map show its 278 datacenters?** They are rows of the table held for a license, the same reason the Datacenters
    tracker waits. It was asked on 11 and 16 November. Window 1 has now taken them off the map (landing 34) and they return by
    themselves when the license is settled. Say so only if you want them shown before that.
-4. **Which reports does Thesis Builder show?** Today it shows none, and it is a form nobody may use. **There is now something to
-   choose from:** chain 995 had an agent write four reports from the tool's store (EV fast charging, LNG export terminals, wood
-   pellets, geothermal). Two fresh readers read each alone: all eight said show, at 7 or 8, none with a blocking fault. Your bar
-   is 8 and 8, and none has it. LNG and pellets came nearest, at 7 and 8 each; mended once and read by
-   four new readers they had 7, 7, 7 and 7. So the choice is yours: show one or two at 7, or keep the bar and leave the tool shut on
-   4 January. Recommended: keep it shut as a tool, and open LNG alone as a sample report if you like it on reading it. The page also needs a public kind of viewer: a visitor gets 404 whatever the release line
-   says. Read `docs/reviews/review-2026-12-22-thesis-judgment.md` on `wip/c995-judgment`; this audit did not read the reports.
+4. **May the LNG report be the one Thesis Builder shows?** Today the tool shows none, and it is a form nobody may use. Chain 995 had
+   an agent write four reports from the tool's store. After two passes of mending, **the one on LNG export terminals has met your
+   bar: two fresh readers, each alone, gave it 8 and 8** (15:15 UTC). The readers are AI agents, and chain 995 names its own doubt: these two had only 13
+   web searches and 1, and a reader who searches less finds less missing. A third, with its searches back, is reading it now.
+   Wood pellets stayed at 7 and 7; EV charging and geothermal had 7 and 7. Recommended: read the LNG report yourself
+   (`docs/state/c995/agent/lng_agent3.md` on `wip/c995-judgment`); if you like it, show that one and keep the button that writes a new
+   one shut. The page also needs a public kind of viewer: a visitor gets 404 whatever the release line says. This audit did not
+   read the reports.
 5. **More findings for Research.** The 14 you approved ended on 17 December, so on 4 January "Today's finding" would be 18
    days old. Recommended: approve at least 14 more before the day.
 6. **Ask's ceiling.** USD 3 a day and USD 30 a month, at about USD 0.043 a question, is about 70 questions a day for
    everybody, and the month's money lasts ten full days. Decide whether launch month gets more.
 
-7. **Pick the designs before the first-screen mends land.** Chain 985 drew directions for the home page, Thesis Builder,
-   Research, Ask, the two Grid views, Datacenters, Batteries, Generators, the price board, Storage, Curtailment, Queues,
-   Policy, the map, Companies and the two games
-   (`docs/reviews/design-2026-12-21/README.md` on `wip/c985-launch`). A direction you pick redraws the first screen, so a mend of
-   that screen made first may be done twice. Mends of figures, charts and downloads hold either way.
-
+7. **Pick the designs before the first-screen mends land.** Chain 985 has drawn directions for the home page, About and nearly every
+   tool, the list growing by the hour (`docs/reviews/design-2026-12-21/README.md` on `wip/c985-launch`). A direction you pick redraws the first screen, so a mend of that
+   screen made first may be done twice. Mends of figures, charts and downloads hold either way.
 8. **Your own paragraph on About.** It names you, Ben Domingue and Khalid Osman, with no role beside a name, no word on who pays,
    no address to write to, and nothing on how much of the site AI agents build. A reporter would ask all four. Nobody else
    can write it. Recommended: About waits for it.

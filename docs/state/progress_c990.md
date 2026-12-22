@@ -46,6 +46,8 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
 - 15:06 the stack to landing 37 (39 rows) built here and read: every mend holds, C990-38 in part. `tools/after_landings.mjs` says
   what each page still needs. **When a landing is on main: set its pages' verdicts (`patch_verdicts.mjs`), and its rows to "on
   main".** The site's files in this worktree are now `wip/c970-land37`'s, uncommitted; the same command puts them back.
+- 15:26 chain 995's LNG report has 8 and 8, read alone: question 4 rewritten. A third reader's score is awaited there. The local
+  server on 3990 was stopped for low memory and stays off until a landing needs a read.
 
 ## Settled, so that nobody looks again
 
