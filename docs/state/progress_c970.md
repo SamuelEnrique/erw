@@ -6,10 +6,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## If this window stops here (kept current)
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
-0b. **In order: 18 to 59,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land59` holds the
+0b. **In order: 18 to 60,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land61` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
-   gated from its own branch (`task/c970-land-18` to `-59` on the data machine; the session numbers are below).
+   gated from its own branch (`task/c970-land-18` to `-60` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -17,7 +17,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 3. **The health gate is open** since GitHub's run of 22 December (0 failed tables; `python warehouse/metadata/build_status.py --gate`
    exit 0 at 18:09 UTC). Look again after each day's push, about 18:10 UTC.
 4. `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
-5. The oil reserve (Part 1, item 1) on or after 23 December.
+5. The oil reserve (Part 1, item 1): no fetch by hand is needed (below); read the table again before the post of 30 December.
 
 ## 21 December
 
@@ -270,3 +270,11 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   CAISO's own report was last revised on 9 October (read on 20 December). The peak premium's "computed on 12 December" was the
   repository's list, eight days behind until 21 December; the table itself was built on 20 December.
 - 18:40 Landing 18's gate on the new main: clean. Pushed 18:42.
+- 18:48 GitHub's second push of the day: yesterday's health summary, two files, half an hour after the day's data. It moves main's tree
+  too, so gate 19 (clean on the tree before it) was made again, and GitHub ran its suite twice for landing 18. From tomorrow the first
+  gate after the daily run starts after this second push, about 18:50 UTC.
+- 19:12 The nightly run's sync: 40 tables restored, 0 failed. Its first try met another fetch of the same moment; its own second try passed.
+- 19:15 **The oil reserve needs no fetch by hand.** `eia_petroleum_stocks_weekly` (weekly since 1982) is asked every day by GitHub's run:
+  retrieved today, newest week 11 December, 263.108 million barrels in the reserve. The ruling's "ends 4 December" was its state on
+  17 December. The week of 18 December comes with the run after EIA publishes it.
+- 19:30 30069, landing 60: the Learn pages told file paths of this repository; now words, and a link to the method.
