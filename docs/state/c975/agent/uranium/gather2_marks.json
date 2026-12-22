@@ -1,0 +1,174 @@
+{
+ "by": "second reader, uranium 2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "The page is of June 2025 (\"will continue to be a privately held company\"); TerraPower's news list to autumn 2026 and a web search show no listing since."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The page says KHNP's investment is made \"through SK's previously announced $250 million investment into TerraPower\", and World Nuclear News (2026-01-21) says SK Innovation transferred part of its own stake to KHNP: it is a sale of an existing holding, not a new funding round of the company; the latest round seen on the company's own pages is the USD 650 million closed on 2025-06-18."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The White House page holds the signing on 2026-12-03, but nothing on uranium enrichment or nuclear licensing: it names environmental and historic preservation reviews, interstate transmission, onshore and offshore energy and a tax point. The second sentence is true, but stands only in section 1502 of the enrolled bill (the page of e1.state), which should be cited for it."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "True, and still so on 2026-12-10 (Orano: mid-2027), but the state's day, 2026-10-27, is before the event's own month, November 2026."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "The release day is not on the table's page as read; the report's front page gives July 29, 2026."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "EIA re-released the report on 2026-08-13; its revision notice does not list Table 17."
+  },
+  "e11": {
+   "mark": "right",
+   "why": "The release day is not on the table's page as read; the report's front page gives July 29, 2026."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "EIA re-released the report on 2026-08-13; its revision notice does not list Table 11."
+  },
+  "e12": {
+   "mark": "right",
+   "why": "The release day is not on the table's page as read; the report's front page gives July 29, 2026. The fall holds for each year from 2026 to 2033; for 2034 the plan rose, from 20,238 to 29,352 thousand pounds."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "EIA re-released the report on 2026-08-13; its revision notice does not list Table 15 (it lists Figure 14, for readability only)."
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": "The Form D holds the sums, the 40 investors and the day; that Radiant buys HALEU is not on it, but Centrus's 10-Q to 2026-09-30 says it signed a long-term agreement to supply Radiant with HALEU."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": "The USD 4,055 total also holds spent fuel, depleted uranium, fabrication and transport costs, and the figures are for a PWR at today's burnup."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

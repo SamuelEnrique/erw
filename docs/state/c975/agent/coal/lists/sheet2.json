@@ -1,0 +1,219 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "question": "How much coal power capacity is still in operation in the US, and how hard is it being run?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "NorthWestern Energy: what it does in the niche: Utility that took over the Avista and Puget shares of Colstrip Units 3 and 4 for USD 0 on 1 January 2026 and now bears their operating cost. (as of 2026-09-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000057/nwe-20260930.htm",
+   "said": "In January 2023, and July 2024, we entered into definitive agreements with Avista Corporation (Avista) and Puget Sound Energy (Puget), respectively, to acquire their respective interests in Colstrip Units 3 and 4 for $0 and completed these 12 acquisitions on January 1, 2026. Accordingly, we are responsible for the associated operating costs beginning on January 1, 2026"
+  },
+  {
+   "id": "c1.status",
+   "claim": "NorthWestern Energy: is Subsidiary, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000072/nwe-20261113.htm",
+   "said": "On November 13, 2026, the Merger closed and became effective ... Following the Merger, NorthWestern became a wholly owned subsidiary of Bright Horizon ... Effective as of the Merger, Black Hills changed its name to Bright Horizon Energy Corporation"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "NorthWestern Energy: is owned by Bright Horizon Energy Corporation, the former Black Hills",
+   "url": "https://www.sec.gov/Archives/edgar/data/1993004/000199300426000072/nwe-20261113.htm",
+   "said": "On November 13, 2026, the Merger closed and became effective ... Following the Merger, NorthWestern became a wholly owned subsidiary of Bright Horizon ... Effective as of the Merger, Black Hills changed its name to Bright Horizon Energy Corporation"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Omnis Pleasants (Pleasants Power Station): what it does in the niche: Owner of the 1,278 MW Pleasants coal plant in West Virginia, in Chapter 11 since July 2026 and up for sale. (as of 2026-07-27)",
+   "url": "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html",
+   "said": "has filed a voluntary petition for relief under Chapter 11 of the U.S. Bankruptcy Code in the District of Delaware. Pleasants is taking this action to facilitate restructuring negotiations between stakeholders and to support a sale process. ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant that provides critical generation capacity to the regional market, supports grid reliability and employs a dedicated workforce of nearly 140 West Virginians."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Omnis Pleasants (Pleasants Power Station): is Subsidiary, today",
+   "url": "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf",
+   "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Omnis Pleasants (Pleasants Power Station): is owned by Quantum Pleasants, LLC",
+   "url": "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf",
+   "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Gecko Robotics: what it does in the niche: Gathers data on power plant equipment with robots and joins it in one software system, so that plants can spend less and run more safely. (as of 2026-12-22)",
+   "url": "https://www.geckorobotics.com/power",
+   "said": "integrates robot-collected data layers with disparate data sources into one system. ... is helping power plants optimize CapEx, enhance safety"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Gecko Robotics: is Private, today",
+   "url": "https://www.geckorobotics.com/news/gecko-reaches-unicorn-status",
+   "said": "doubled its valuation from its previous funding round, with a Series D valuation of $1.25 Billion. The round was led by new investors Cox Enterprises, and continuing investors USIT, XN, Founders Fund, and YCombinator."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Gecko Robotics: its named investors include Cox Enterprises, USIT, XN, Founders Fund, YCombinator",
+   "url": "https://www.geckorobotics.com/news/gecko-reaches-unicorn-status",
+   "said": "The round was led by new investors Cox Enterprises, and continuing investors USIT, XN, Founders Fund, and YCombinator."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Gecko Robotics: its latest funding round is Series D, USD 125 million, 2025-06",
+   "url": "https://www.geckorobotics.com/about-us",
+   "said": "with its latest Series D round taking place in June 2025, raising $125M and valuing the company at $1.25B."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Charah Solutions: what it does in the niche: Works at over 40 coal plant sites and handles or recycles more than 20 million tons of coal ash each year. (as of 2026-12-22)",
+   "url": "https://charah.com/about-us/",
+   "said": "Today, we have operations in over 40 coal-fired generation sites nationwide and routinely handle or beneficiate more than 20 million tons of ash each year."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Charah Solutions: is Private, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730346/000114036123035286/brhc20055816_8k.htm",
+   "said": "each holder of Company common stock ceased to have any rights as a stockholder of the Company ... at the Effective Time, the Company became a wholly owned subsidiary of Parent and, accordingly, a change in control of the Company occurred. ... Ms. Graziano, age 40, serves as Partner and as Chair of the Investment Committee at SER Capital Partners"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Charah Solutions: is owned by Investment funds affiliated with SER Capital Partners",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730346/000114036123029267/ny20008842x2_defm14a.htm",
+   "said": "Upon completion of the transactions contemplated thereby, Charah will be a direct wholly owned subsidiary of Parent. The Parent is a wholly owned subsidiary of investment funds affiliated with SER Capital Partners, LLC (\"SER\"), a private investment firm focused on sustainable investment."
+  },
+  {
+   "id": "c5.role",
+   "claim": "PHNX Materials: what it does in the niche: Start-up that refines landfilled coal ash into cement material and metals; it has a pilot plant in Ohio. (as of 2026-12-22)",
+   "url": "https://www.phnxmaterials.com/",
+   "said": "we transform unusable landfilled coal ash into sustainable products. Join our journey as we leverage cutting-edge chemistry to create a cleaner planet by producing a green SCM, titanium, aluminum and rare-earth elements. ... from our pilot plant in Ohio to our labs in California"
+  },
+  {
+   "id": "c5.status",
+   "claim": "PHNX Materials: is Private, today",
+   "url": "https://www.phnxmaterials.com/",
+   "said": "$15M+ Total Funding Raised"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "PHNX Materials: its named investors include KdT Ventures",
+   "url": "https://www.kdtvc.com/portfolio",
+   "said": "The KdT Ventures portfolio ... PHNX Materials"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-12-23: The Department of Energy ordered two Indiana coal plants, Schahfer and Culley, to stay available past their planned shutdown at the end of 2025.",
+   "url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
+   "said": "The orders direct the Northern Indiana Public Service Company (NIPSCO), CenterPoint Energy, and the Midcontinent Independent System Operator, Inc. (MISO) to take all measures necessary to ensure specified generation units at both the R.M. Schahfer and F.B. Culley electric generating facilities in Indiana are available to operate. ... Certain generation units at these coal plants were scheduled to shut down at the end of 2025. ... Since the U.S. Department of Energy's original orders were issued on December 23, 2025"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Department of Energy ordered two Indiana coal plants, Schahfer and Culley, to stay available past their planned shutdown at the end of 2025.\" was followed on 2026-12-18: On 18 December 2026 the Department of Energy ordered Schahfer Units 17 and 18 and Culley Unit 2 to stay available again, from 19 December 2026 through 18 March 2027.",
+   "url": "https://www.energy.gov/ceser/2026-doe-202c-orders",
+   "said": "On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-57 ... ensure that Unit 2 at the F.B. Culley Generating Station in Warrick County, Indiana is available to operate ... On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-56 ... ensure that Units 17 and 18 at the R.M. Schahfer Generating Station in Wheatfield, Indiana are available to operate ... This order is in effect beginning on December 19, 2026, through March 18, 2027."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-12-31: EPA put off by five years, to no later than 31 December 2034, the date by which coal plants must meet the 2024 zero-discharge limits on bottom ash transport water.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-31/html/2025-24102.htm",
+   "said": "An Extension of the Latest Compliance Deadlines for the 2024 Rule's Zero-Discharge Limitations Until 2034 Is Warranted Based on the Adverse Impacts on Customer Rates Resulting From the Cumulative Costs of Complying With Multiple Rules in Short Succession ... BA Transport Water No later than No later than Yes. (Generally Applicable December 31, 2029. December 31, 2034."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"EPA put off by five years, to no later than 31 December 2034, the date by which coal plants must meet the 2024 zero-discharge limits on bottom ash transport water.\" was followed on 2026-05-13: EPA proposed to rescind the limits on one other waste stream of the 2024 rule, unmanaged combustion residual leachate, and to let permit writers set them case by case; it puts the saving at as much as USD 1.1 billion a year.",
+   "url": "https://www.epa.gov/newsreleases/epa-reinforces-commitment-supporting-reliable-affordable-coal-fired-electricity",
+   "said": "May 13, 2026 ... If finalized, EPA's proposal is estimated to reduce electricity generation costs by as much as $1.1 billion annually ... reverse prescriptive treatment requirements for a highly unique waste stream called unmanaged combustion residual leachate. EPA's proposal would rescind certain one-size-fits-all limits and instead provide needed flexibility for permit writers to set case-by-case, data-driven discharge limits based on treatment requirements for this unique waste stream."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-01-20: Craig Unit 1 in Colorado was ready to run again after a valve failed on 19 December 2025, so that its owners could obey a federal order that reached them on 30 December.",
+   "url": "https://tristate.coop/tri-state-makes-craig-generating-station-unit-1-available-operate-compliance-doe-emergency-order",
+   "said": "On Dec. 30, 2025, owners of the Craig Station received the emergency order ... Unit 1 went into an outage on Dec. 19, 2025, due to a mechanical failure of a valve. Tri-State and the other co-owners took the necessary steps to repair the valve in a timely manner and as noted, the unit was available to operate by Tuesday, Jan. 20, 2026."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Craig Unit 1 in Colorado was ready to run again after a valve failed on 19 December 2025, so that its owners could obey a federal order that reached them on 30 December.\" was followed on 2026-12-18: On 18 December 2026 the Department of Energy ordered Craig Unit 1 to stay available again, from 26 December 2026 through 24 March 2027.",
+   "url": "https://www.energy.gov/ceser/2026-doe-202c-orders",
+   "said": "On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-58 ... ensure that Unit 1 at the Craig Station in Craig, Colorado is available to operate. ... This order is in effect beginning on December 26, 2026 through March 24, 2027."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-02: The Tennessee Valley Authority board authorized the Kingston and Cumberland coal plants to keep running along with the new gas units at those sites.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376986/000137698626000041/tve-20260930.htm",
+   "said": "In February 2026, TVA published final supplemental EISs with the preferred alternatives of continued operations of KIF and CUF in conjunction with the other capacity projects being constructed at the Kingston and Cumberland sites. In addition, in February 2026, the TVA Board separately authorized TVA, at the direction and discretion of the Chief Executive Officer (\"CEO\"), to operate KIF and CUF in accordance with all applicable laws and regulatory requirements, including all requirements imposed by any applicable permits, and directed TVA staff to apply for any permits that may be applicable for TVA to continue to operate the coal units along with the new gas units"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The Tennessee Valley Authority board authorized the Kingston and Cumberland coal plants to keep running along with the new gas units at those sites.\" was followed on 2026-12-14: On 14 December 2026, at the request of the Tennessee Valley Authority, the Department of Energy ordered that both Cumberland units be able to run at once as needed, from 15 December 2026 through 14 March 2027.",
+   "url": "https://www.energy.gov/documents/202-26-55-order",
+   "said": "TVA \"requests that the Secretary issue an order requiring TVA to simultaneously operate both of its coal units at the Cumberland Fossil Plant.\" ... TVA shall take all measures necessary to ensure that Cumberland Units 1 and 2 are available to operate simultaneously as necessary to meet the emergency. ... This Order shall be effective from December 15, 2026, through March 14, 2027 ... Issued in Washington, D.C. on this 14th day of December 2026."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-06-04: The Department of Energy set aside up to USD 425 million of Defense Production Act money for twelve projects at coal plants.",
+   "url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-coal-capacity-13-plants-and",
+   "said": "June 4, 2026 ... The DPA funding includes up to $425 million for twelve projects selected to expand and reinvigorate America's coal fleet"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Department of Energy set aside up to USD 425 million of Defense Production Act money for twelve projects at coal plants.\" was followed on 2026-10: Kentucky approved a new cooling tower at Mitchell Unit 2 (780 MW) on conditions, one of them that the federal money arrives, and West Virginia approved its construction; the job costs USD 191 million, with USD 51 million of federal money awarded in June 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+   "said": "construct a new mechanical draft cooling tower which would allow for continued operation of the 780 MW Mitchell Plant Unit 2 and (b) recover the related estimated investment of $191 million. ... In June 2026, the Department of Energy awarded $51 million to support the WPCo and KPCo Mitchell Plant Cooling Tower investment. In October 2026, the KPSC issued an order conditionally approving construction and cost recovery through a rider, subject to WVPSC CPCN approval and receipt of funding related to the June 2026 Department of Energy award. ... Additionally in October 2026, the WVPSC issued an order approving construction. Cost recovery will be addressed in a future filing."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-10-01: Navajo Transitional Energy Company said that Arizona Public Service had decided to run the Four Corners coal plant beyond 2031.",
+   "url": "https://navenergy.com/aps-extends-four-corners-power-plant-operations-beyond-2031/",
+   "said": "FARMINGTON, N.M., Oct. 1, 2026 - Navajo Transitional Energy Company, LLC (NTEC) welcomed the decision by Arizona Public Service to extend the operation of the ... of the Four Corners Power Plant (FCPP) beyond 2031."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Navajo Transitional Energy Company said that Arizona Public Service had decided to run the Four Corners coal plant beyond 2031.\" was followed on 2026-11-02: Arizona Public Service filed a resource plan which finds that running Four Corners beyond 2031 could save customers close to USD 1 billion; it will choose a closing date between 2031 and 2038, the last year its lease allows.",
+   "url": "https://newsroom.aps.com/aps-2026-integrated-resource-plan-focused-on-reliability-affordability/",
+   "said": "02 November 2026 ... Arizona Public Service (APS) has filed its 2026 Integrated Resource Plan (IRP) with the Arizona Corporation Commission ... continued operation of Four Corners Power Plant beyond 2031 could save customers close to $1 billion compared with replacing the plant with new resources. ... operates under a lease that requires retirement no later than 2038. The company will continue to evaluate the appropriate time to cease operations between 2031 and 2038"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-12-11: The Department of Energy again ordered Centralia Unit 2 in Washington to stay available, a coal unit of 729.9 MW that was due to shut in December 2025.",
+   "url": "https://www.energy.gov/documents/202-26-54-202c-centralia-order",
+   "said": "Unit 2, with a nameplate capacity of 729.9 MW ... Unit 2 began operations in 1973 and was slated to cease operations in December 2025. ... From December 12, 2026, TransAlta shall take all measures necessary to ensure that Centralia Unit 2 is available to operate ... this 11th day of December 2026"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"The Department of Energy again ordered Centralia Unit 2 in Washington to stay available, a coal unit of 729.9 MW that was due to shut in December 2025.\" is still open as of 2026-12-11: The order runs from 12 December 2026 through 11 March 2027.",
+   "url": "https://www.energy.gov/documents/202-26-54-202c-centralia-order",
+   "said": "This Order shall be effective from December 12, 2026, through March 11, 2027 ... this 11th day of December 2026"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-12-14: The Department of Energy ordered that both units of the Cumberland coal plant in Tennessee, 1,155 MW and 1,055 MW, be able to run at the same time this winter, at the request of the Tennessee Valley Authority.",
+   "url": "https://www.energy.gov/documents/202-26-55-order",
+   "said": "Cumberland consists of two coal-fired electric generating units, Unit 1 (1,155 MW) and Unit 2 (1,055 MW) ... TVA \"requests that the Secretary issue an order requiring TVA to simultaneously operate both of its coal units at the Cumberland Fossil Plant.\" ... TVA shall take all measures necessary to ensure that Cumberland Units 1 and 2 are available to operate simultaneously as necessary to meet the emergency. ... this 14th day of December 2026"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The Department of Energy ordered that both units of the Cumberland coal plant in Tennessee, 1,155 MW and 1,055 MW, be able to run at the same time this winter, at the request of the Tennessee Valley Authority.\" is still open as of 2026-12-14: The order runs from 15 December 2026 through 14 March 2027.",
+   "url": "https://www.energy.gov/documents/202-26-55-order",
+   "said": "This Order shall be effective from December 15, 2026, through March 14, 2027 ... Issued in Washington, D.C. on this 14th day of December 2026"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-18: The Department of Energy ordered Unit 1 of the Sherco coal plant in Minnesota, 765 MW and due to retire on 31 December 2026, to stay available.",
+   "url": "https://www.energy.gov/documents/202-26-59-order-sherco-1",
+   "said": "Sherco consists of two coal-fired generating units, Unit 1 (765 megawatts (MW)) ... its planned retirement date is December 31, 2026 ... NSP and MISO shall take all measures necessary to ensure that Sherco Unit 1 is available to operate. ... this 18th Day of December, 2026"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The Department of Energy ordered Unit 1 of the Sherco coal plant in Minnesota, 765 MW and due to retire on 31 December 2026, to stay available.\" is still open as of 2026-12-18: The order runs from 31 December 2026 through 31 March 2027.",
+   "url": "https://www.energy.gov/documents/202-26-59-order-sherco-1",
+   "said": "This Order shall be effective from December 31, 2026, through March 31, 2027 ... this 18th Day of December, 2026"
+  }
+ ],
+ "series": [
+  {
+   "id": "s3",
+   "claim": "This series measures the niche's own question, and is what its title says: US electricity generated from coal in the month (EIA). It counts: The net electricity, in megawatt-hours, made from coal in the month at US utility-scale power plants in all sectors. (electricity generated from coal)",
+   "series": "erw:state_generation_mix_monthly|eia:US|net_generation_coal_mwh"
+  }
+ ]
+}

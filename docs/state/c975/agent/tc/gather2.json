@@ -42,7 +42,7 @@
    "role": {
     "value": "Sells software that shows utilities how much spare capacity their networks have, mostly to connect new demand and small plants; Xcel Energy and United Illuminating are US customers",
     "url": "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html",
-    "said": "Sept. 1, 2026 ... Our platform helps utilities quantify that capacity, connect customers faster ... connecting a surge of data centers, EVs and distributed energy resources ... Gridsight is already working with leading US utilities, including Xcel Energy and United Illuminating, an Avangrid subsidiary.",
+    "said": "Sept. 1, 2026 ... connecting a surge of data centers, EVs and distributed energy resources ... Our platform helps utilities quantify that capacity, connect customers faster ... Gridsight is already working with leading US utilities, including Xcel Energy and United Illuminating, an Avangrid subsidiary.",
     "publisher": "Gridsight",
     "as_of": "2026-09-01"
    },
@@ -72,7 +72,7 @@
   {
    "name": "Fermi America",
    "role": {
-    "value": "Plans about 17 GW of its own power, much of it gas, for a data center campus in Texas, delivered on a private grid on the site and not through the public one; it signed its first customer, for 222 MW, in August 2026",
+    "value": "Plans about 17 GW of power, a large gas plant included, for a data center campus in Texas, delivered behind the meter on a private grid on the site; it signed its first customer, for 222 MW, in August 2026",
     "url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/correction-from-source-fermi-announces-binding-lease-agreement-with-tensorwave-1205913",
     "said": "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... covers a facility supported by 222 megawatts (MW) ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW ... expected to integrate the nation's biggest combined-cycle natural gas project",
     "publisher": "Fermi America",
@@ -92,20 +92,6 @@
     "applies": false,
     "why": "listed"
    }
-  },
-  {
-   "name": "CTC Global",
-   "status": {
-    "value": "Private",
-    "url": "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html",
-    "said": "Greenbelt Capital Partners (\"Greenbelt\") (collectively, the \"Investors\") are pleased to announce the close of a strategic investment in CTC Global Corporation ... Endeavour Capital was founded in 1991 to be a patient source of capital and long-term partner to leading private businesses ... Greenbelt Capital Partners is a growth-oriented middle-market private equity firm focused on control and significant minority investments",
-    "publisher": "Greenbelt Capital Partners"
-   },
-   "not_found": {
-    "role": "the store's cell stands",
-    "owner": "the store's cell stands",
-    "round": "the store's cell stands"
-   }
   }
  ],
  "plants": [],
@@ -113,7 +99,7 @@
   {
    "gap": "",
    "date": "2026-06-06",
-   "what": "The U.S. District Court for the District of Columbia struck down IRS Notice 2025-42, which since September 2025 had let most wind and solar projects show that they had begun construction only by physical work. The court vacated the notice in full, for everyone, and sent it back to the IRS, four weeks before the deadline of 4 July 2026.",
+   "what": "The U.S. District Court for the District of Columbia struck down IRS Notice 2025-42, which had let most wind and solar projects show that they had begun construction only by physical work. The court vacated the notice in full, for everyone, and sent it back to the IRS, four weeks before the deadline of 4 July 2026.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "U.S. District Court for the District of Columbia; Internal Revenue Service; Oregon Environmental Council",
    "law": true,
@@ -146,7 +132,7 @@
    "state": {
     "is": "final",
     "date": "2026-07-04",
-    "what": "The clock runs from the start of construction, not from the request to connect. Under the IRS's guidance of 2022, which the court's ruling of June 2026 on a later notice leaves in place, a plant may count as built without a break if it is in service no more than four calendar years after the year it was begun.",
+    "what": "The clock runs from the start of construction, not from the request to connect. Under the IRS's guidance of 2022 for these credits, a plant may count as built without a break if it is in service no more than four calendar years after the year it was begun.",
     "url": "https://www.irs.gov/irb/2022-52_IRB",
     "said": "Similar principles to those under section 3 of Notice 2016-31 regarding the Continuity Safe Harbor also apply for purposes of §§ 30C, 45V, 45Y, and 48E. Taxpayers may rely on the Continuity Safe Harbor provided the facility is placed in service no more than four calendar years after the calendar year during which construction began.",
     "publisher": "Internal Revenue Service (Notice 2022-61)"
@@ -176,7 +162,7 @@
   {
    "gap": "",
    "date": "2026-03-05",
-   "what": "Crux, which runs a market in clean energy tax credits, estimated that developers had secured the tax credits for about 170 GW of wind and solar by an early start of construction: 147 GW of solar and 23 GW of wind.",
+   "what": "Crux, a finance platform for clean energy, estimated that developers had secured the tax credits for about 170 GW of wind and solar by an early start of construction: 147 GW of solar and 23 GW of wind.",
    "kind": "record or published count",
    "parties": "Crux",
    "law": false,
@@ -204,7 +190,7 @@
    "rank": 1,
    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
    "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
-   "said": "PAC statistics heavily influence the \"All BA\" statistics, as this region has the most cost observations. At the same time, PAC interconnection costs tend to be higher than in other regions. ... Among all recent interconnection requests ... (right pale bar) solar ($509/kW), wind ($504/kW), and storage projects ($437/kW) have higher interconnection costs than natural gas ($150/kW).",
+   "said": "PAC statistics heavily influence the ... \"All BA\" statistics, as this region has the most cost observations. At the same time, PAC interconnection costs tend to be higher than in other regions. ... Among all recent interconnection requests ... (right pale bar) solar ($509/kW), wind ($504/kW), and storage projects ($437/kW) have higher interconnection costs than natural gas ($150/kW).",
    "publisher": "Lawrence Berkeley National Laboratory",
    "state": {
     "is": "final",
@@ -225,14 +211,14 @@
    "rank": 1,
    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
    "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
-   "said": "Recent interconnection costs in our BA sample are higher than in ISOs ... Past Berkeley Lab research collected interconnection data from five ISOs ... Costs in the non-ISO regions are higher across all recent projects and for each request status (complete projects costing more than twice as much).",
+   "said": "Recent interconnection costs in our BA sample are higher than in ISOs ... Past Berkeley Lab research collected interconnection data ... from five ISOs ... Costs in the non-ISO regions are higher across all recent ... projects and for each request status (complete projects costing more than twice as much).",
    "publisher": "Lawrence Berkeley National Laboratory",
    "state": {
     "is": "final",
     "date": "2026-02",
     "what": "Most of the difference is work on the shared network.",
     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
-    "said": "Network upgrade costs explain most of the differences, although POI costs are also greater in the non-ISO BAs.",
+    "said": "Network upgrade costs explain most of the differences, ... although POI costs are also greater in the non-ISO BAs.",
     "publisher": "Lawrence Berkeley National Laboratory"
    }
   },
@@ -260,7 +246,7 @@
   {
    "gap": "The U.S. Energy Information Administration published what power plants installed",
    "date": "2026-07-06",
-   "what": "The U.S. Energy Information Administration published what power plants installed in 2024 cost to build, on average per kW: USD 1,882 for wind, USD 1,865 for solar, USD 1,469 for batteries and USD 1,004 for gas. The gas figure is a small sample of simple plants: combustion turbines at USD 841 and engines at USD 1,522, for 1,866 MW in all (computed).",
+   "what": "The U.S. Energy Information Administration published what power plants installed in 2024 cost to build, on average per kW: USD 1,882 for wind, USD 1,865 for solar, USD 1,469 for batteries and USD 1,004 for gas. The gas figure rests on 1,866 MW (computed) of combustion turbines, at USD 841, and engines, at USD 1,522.",
    "kind": "record or published count",
    "parties": "U.S. Energy Information Administration",
    "law": false,
@@ -297,12 +283,12 @@
    "said": "April 2026 ... resulting in about a 40% increase in simple-cycle turbine costs and a 20% increase in combined- cycle plant costs. ... Combined-cycle-single-shaft 2028 627 3 $1,086 1.00 $1,086 $3.49 $16.23 6,226 Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226 ... Overnight capital cost includes contingency factors and excludes regional multipliers (except as noted for wind and solar PV) and learning effects. Interest charges are also excluded.",
    "publisher": "U.S. Energy Information Administration",
    "state": {
-    "is": "followed",
-    "date": "2026-11-17",
-    "what": "A plant approved in West Virginia is to cost about twice that: USD 2.5 billion for 1,200 MW, by its owner's account.",
-    "url": "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000148/ex991-investorpresentati.htm",
-    "said": "Order Issued 11/17/26 ... Total Investment(2) $2.7B ($2.5B / $0.2B) ... regulatory approval to build 1,200 MW combined cycle gas turbine (CCGT) facility in Maidsville, WV",
-    "publisher": "FirstEnergy"
+    "is": "final",
+    "date": "2026-04",
+    "what": "The reason it gives is that supply shortages and tight markets for materials and labor have made new gas plants much dearer in recent years.",
+    "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+    "said": "This study found that the costs for new natural gas-fired plants have increased significantly in recent years due to supply shortages and tight markets for both materials and labor for combustion turbines.",
+    "publisher": "U.S. Energy Information Administration"
    }
   },
   {
@@ -342,16 +328,16 @@
    "rank": 1,
    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
    "title": "Utility-Scale Solar, 2026 Edition",
-   "said": "The wholesale energy and capacity market value of solar increased 32% in 2025 to $41/MWh on a national-average basis ... ERCOT had the lowest standalone solar value at $23/MWh ... The cumulative net capacity factor across the full sample is 23%",
+   "said": "The wholesale energy and capacity market value of solar increased 32% in 2025 to $41/MWh on a national-average basis ... The cumulative net capacity factor across the full sample is 23% ... ERCOT had the lowest standalone solar value at $23/MWh",
    "publisher": "Lawrence Berkeley National Laboratory",
    "computed": [
     {
      "figure": "82,607",
-     "how": "0.01 * 23 * 8760 * 41"
+     "how": "8760 * 23 / 100 * 41"
     },
     {
      "figure": "46,340",
-     "how": "0.01 * 23 * 8760 * 23"
+     "how": "8760 * 23 / 100 * 23"
     }
    ],
    "state": {
@@ -401,7 +387,7 @@
     "date": "2026-06",
     "what": "The Texas connection is not the same thing: Berkeley Lab calls it similar in theory to ERIS, but often different in practice. In Texas a power plant does not pay for upgrades to the wider grid, which the Lab gives as a likely reason why more requests there reach an agreement.",
     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
-    "said": "utilizes a 'connect and manage' approach, which is similar in theory to ERIS but often differs in practice ... Generators do not pay for network upgrades under ERCOT's \"connect and manage\" approach to interconnection. This approach differs from other regions, and is likely one reason for the higher IA rates seen in ERCOT.",
+    "said": "Generators do not pay for network upgrades under ERCOT's \"connect and manage\" approach to interconnection. This approach differs from other regions, and is likely one reason for the higher IA rates seen in ERCOT. ... utilizes a 'connect and manage' approach, which is similar in theory to ERIS but often differs in practice",
     "publisher": "Lawrence Berkeley National Laboratory"
    }
   },
@@ -429,7 +415,7 @@
   {
    "gap": "",
    "date": "2026-08-10",
-   "what": "Fermi America signed the first binding lease at Project Matador, its data center campus in Texas: TensorWave, an AI cloud provider, takes 222 MW for 15 years. The company plans about 17 GW of its own power there, delivered on a private grid built on the site and not over the public one.",
+   "what": "Fermi America signed the first binding lease at Project Matador, its data center campus in Texas: TensorWave, an AI cloud provider, takes 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.",
    "kind": "agreement with a buyer or a supplier",
    "parties": "Fermi America; TensorWave",
    "law": false,
@@ -575,7 +561,7 @@
   },
   {
    "gap": "",
-   "date": "2026-06-16",
+   "date": "2026-06",
    "what": "Verse, whose software steers batteries at data centers so that they can be connected to the grid sooner, raised a USD 54 million Series B led by Bessemer Venture Partners.",
    "kind": "private round or project finance",
    "parties": "Verse; Bessemer Venture Partners",
@@ -583,11 +569,11 @@
    "rank": 1,
    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
    "title": "Powering the AI energy revolution with Verse",
-   "said": "Published on Jun 16, 2026 ... Bessemer Venture Partners leads Verse's $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence. ... By using battery systems and other technologies to reduce grid utilization during specific periods, developers accelerate interconnection approvals by years",
+   "said": "Bessemer Venture Partners leads Verse's $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence. ... Published on Jun 16, 2026 ... By using battery systems and other technologies to reduce grid utilization during specific periods, developers accelerate interconnection approvals by years",
    "publisher": "Bessemer Venture Partners",
    "state": {
     "is": "final",
-    "date": "2026-06-16",
+    "date": "2026-06",
     "what": "It serves the buyers of power, not the plants that wait to sell it.",
     "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
     "said": "Verse built Aria, an AI-powered energy management platform that gives buyers of power a centralized hub to both manage total electricity spend and intelligently dispatch BTM storage assets.",
@@ -597,35 +583,35 @@
   {
    "gap": "",
    "date": "2026-08-24",
-   "what": "E Source, a portfolio company of Align Capital Partners that serves utilities, bought Aneden Consulting, an engineering firm for connection studies and compliance.",
+   "what": "E Source, which serves utilities, bought Aneden Consulting, an engineering firm for connection studies and compliance, whose clients are grid operators, utilities and developers.",
    "kind": "acquisition or merger",
    "parties": "E Source; Align Capital Partners; Aneden Consulting",
    "law": false,
    "rank": 1,
-   "url": "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/",
-   "title": "Taft Acts as Legal Counsel to Aneden Consulting in Acquisition by E Source",
-   "said": "Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source, a utilities-focused portfolio company of Align Capital Partners. ... Aneden Consulting is a power systems engineering firm ... The acquisition expands E Source's grid engineering and interconnection capabilities.",
-   "publisher": "Taft Stettinius & Hollister, counsel to Aneden Consulting",
+   "url": "https://www.prnewswire.com/news-releases/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities-302857854.html",
+   "title": "E Source Acquires Aneden Consulting to Deepen Interconnection Engineering Capabilities",
+   "said": "Aug. 24, 2026 ... E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers.",
+   "publisher": "E Source",
    "state": {
     "is": "final",
     "date": "2026-08-24",
-    "what": "The purchase was announced as done on 24 August 2026; the release gives no price.",
-    "url": "https://www.prnewswire.com/news-releases/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities-302857854.html",
-    "said": "Aug. 24, 2026 ... has acquired Aneden Consulting, an interconnection and compliance firm",
-    "publisher": "E Source"
+    "what": "E Source is a portfolio company of the private equity firm Align Capital Partners. Neither its release nor the seller's lawyers give a price.",
+    "url": "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/",
+    "said": "Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source, a utilities-focused portfolio company of Align Capital Partners.",
+    "publisher": "Taft Stettinius & Hollister, counsel to Aneden Consulting"
    }
   },
   {
    "gap": "",
    "date": "2026-01-29",
-   "what": "Electric Power Engineers, a US consultancy for grid studies, bought Estudios Electricos, a power systems engineering firm with offices in Argentina, Chile and Colombia.",
+   "what": "Electric Power Engineers, an advisory and engineering firm in Austin, Texas, bought Estudios Electricos, a power systems engineering firm with offices in Argentina, Chile and Colombia.",
    "kind": "acquisition or merger",
    "parties": "Electric Power Engineers; Estudios Electricos",
    "law": false,
    "rank": 2,
    "url": "https://www.prnewswire.com/news-releases/electric-power-engineers-acquires-estudios-electricos-expanding-grid-solutions-capabilities-across-latin-america-302674434.html",
    "title": "Electric Power Engineers Acquires Estudios Electricos, Expanding Grid Solutions Capabilities Across Latin America",
-   "said": "Jan. 29, 2026 ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia",
+   "said": "AUSTIN, Texas, Jan. 29, 2026 ... a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia",
    "publisher": "Electric Power Engineers",
    "state": {
     "is": "final",
