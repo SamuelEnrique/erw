@@ -2736,6 +2736,30 @@
    }
   },
   {
+   "name": "four",
+   "figure": "2,530",
+   "what": "four of the eight, USD million",
+   "how": "a+b+d+e",
+   "in": {
+    "a": [
+     550,
+     "S73"
+    ],
+    "b": [
+     1000,
+     "S68 gives it as 1 billion"
+    ],
+    "d": [
+     750,
+     "S69"
+    ],
+    "e": [
+     230,
+     "S62"
+    ]
+   }
+  },
+  {
    "name": "debt",
    "figure": "4,666",
    "what": "project and corporate lending, USD million",
@@ -3038,10 +3062,6 @@
    "why": "The word not disclosed is of H&M Group's amount: S173 gives none. 'Only' is S172's own: powered exclusively by an on-site array."
   },
   {
-   "said": "WeaveGrid | Private",
-   "why": "S169 announces a strategic investment and gives no amount."
-  },
-  {
    "said": "Emerald AI and GridCARE are listed on the strength",
    "why": "Searched S60 and S100 for private, Inc. and LLC: neither word stands there."
   },
@@ -3064,6 +3084,10 @@
   {
    "said": "Cormorant's own contract price with MCE is not",
    "why": "Searched S4 and S120: a long-term offtake agreement is named, with no price."
+  },
+  {
+   "said": "ERCOT publishes no monthly figure of curtailment",
+   "why": "T7's own header says that ERCOT publishes no curtailment figure; the gatherer's note says ERCOT's own PDF for 2026 holds none; S105 is the yearly count."
   }
  ]
 }
