@@ -13,6 +13,7 @@ import datetime as dt
 import io
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -312,7 +313,16 @@ class TheLongerBacktest(unittest.TestCase):
                 # a place whose own inputs stop at EIA (region-car with its member SC, whose demand ends at 04:00 UTC on 4
                 # December 2026 in EIA's six-month file) is behind every other place in both files; its place file then
                 # makes no forecast and says so, and the rule below still holds it to its own row
-                self.assertTrue(str(pf.get("tomorrow_held") or "").startswith("no data"), (p["place"], gap))
+                # session 30021: or its filing broke off and came back (SC, 4 to 16 December 2026; PSCO, 9 to 12 December, and the
+                # Northwest with it): then the days after its last scored day have a hole in EIA's own hours, and the regression,
+                # which reads the days before the day it forecasts, scores nothing until the hole is behind it
+                if not str(pf.get("tomorrow_held") or "").startswith("no data"):
+                    whole = {}
+                    for r in rows:
+                        whole[r["local_day"]] = whole.get(r["local_day"], 0) + (r["actual"] is not None)
+                    newest = dt.date.fromisoformat(max(whole))
+                    between = [(place_last + dt.timedelta(days=i)).isoformat() for i in range(1, (newest - place_last).days)]
+                    self.assertTrue([d for d in between if whole.get(d, 0) < 23], (p["place"], gap))
             self.assertLessEqual(dt.date.fromisoformat(p["all"]["last_day"]), place_last, p["place"])
 
 
@@ -567,8 +577,18 @@ class TheFiles(unittest.TestCase):
                 # 11 days behind on 16 December through no fault of the build. Then the place file must run to the last
                 # whole day of its own inputs (the inputs' UTC day less one at most) and say it makes no forecast.
                 through = dt.date.fromisoformat(s["inputs_through_utc"][:10])
-                self.assertGreaterEqual(dt.date.fromisoformat(b["last_day"]), through - dt.timedelta(days=1), p)
-                self.assertTrue(str(s.get("tomorrow_held") or "").startswith("no data"), p)
+                held = str(s.get("tomorrow_held") or "")
+                if held.startswith("no forecast"):
+                    # session 30021: the filing resumed after a gap (SC, 4 to 16 December 2026). The backtest stops at the gap,
+                    # the reason names missing days after it, and no day since is scored
+                    missing = [d for d in re.findall(r"\d{4}-\d{2}-\d{2}", held) if d > b["last_day"]]
+                    self.assertTrue(missing, p)
+                    hc = s["history_columns"]
+                    since = [r for r in (dict(zip(hc, x)) for x in s["history"]) if r["local_day"] > b["last_day"]]
+                    self.assertTrue(all(r["erw"] is None for r in since), p)
+                else:
+                    self.assertGreaterEqual(dt.date.fromisoformat(b["last_day"]), through - dt.timedelta(days=1), p)
+                    self.assertTrue(held.startswith("no data"), p)
                 self.assertFalse(s.get("tomorrow"), p)
             span = (dt.date.fromisoformat(b["last_day"]) - dt.date.fromisoformat(b["first_day"])).days
             self.assertGreaterEqual(span, 730, p)
