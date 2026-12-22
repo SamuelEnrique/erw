@@ -1,0 +1,10 @@
+clean
+LOOK AT
+- a constant: sum 'days': 31, days from 2 October to 2 November
+- a constant: sum 'days': 30, days to 2 December
+- a constant: sum 'days': 31, days to 2 January
+- a constant: sum 'days': 31, days to 2 February
+- a constant: sum 'c59': 5.9e+09, Elliott's headline price in USD, page S15
+- a constant: sum 'c80': 8e+09, Elliott's price with the bondholders' part in USD, page S15
+- a constant: sum 'c121': 1.21e+10, Gold Reserve's bid in USD, page S15
+- a constant: sum 'cwg': 5e+09, the project's value in USD, page S47

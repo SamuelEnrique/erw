@@ -6162,6 +6162,42 @@
    }
   },
   {
+   "name": "rus25",
+   "figure": "900",
+   "what": "Russian seaborne diesel exports in 2025, 900,000 barrels a day written in thousands",
+   "how": "a / 1000",
+   "in": {
+    "a": [
+     900000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "days",
+   "figure": "123",
+   "what": "days from 2 October 2026 to 2 February 2027, four months",
+   "how": "a + b + c + d",
+   "in": {
+    "a": [
+     31,
+     "days from 2 October to 2 November"
+    ],
+    "b": [
+     30,
+     "days to 2 December"
+    ],
+    "c": [
+     31,
+     "days to 2 January"
+    ],
+    "d": [
+     31,
+     "days to 2 February"
+    ]
+   }
+  },
+  {
    "name": "grus",
    "figure": "490",
    "what": "Russian seaborne diesel in November 2026 below its 2025 average, thousand barrels a day",
@@ -6333,11 +6369,14 @@
    "name": "iea",
    "figure": "813",
    "what": "100 million barrels over the 123 days from 2 October 2026, thousand barrels a day",
-   "how": "a * 1000 / 123",
+   "how": "a * 1000 / b",
    "in": {
     "a": [
      100,
      "S36"
+    ],
+    "b": [
+     "days"
     ]
    }
   },
@@ -6507,5 +6546,34 @@
   }
  ],
  "counts": [],
- "answers": []
+ "answers": [
+  {
+   "said": "Valero does not give a margin for diesel alone after its costs",
+   "why": "S29, S31, S25 and S26 read whole: the margin a barrel is over all products; diesel appears only as a market guide over Brent and as a USD 5.5 billion gain in total."
+  },
+  {
+   "said": "It bought shares in the company, and the page does not say",
+   "why": "S81 and S82: S81 says Sixth Street acquired over USD 1.5bn worth of shares; S82 calls it a growth equity investment of over USD 1bn; neither splits new money from shares bought from holders."
+  },
+  {
+   "said": "3 December 2026 H R 2347 federal permitting",
+   "why": "S14's passages name four acts and no pipeline or refinery; the store's event line says the same."
+  },
+  {
+   "said": "EIA s next weekly count of exports is due on 23 December",
+   "why": "S5 is one national total a week with no destination; S44, by country, is monthly and ends in September."
+  },
+  {
+   "said": "Valero gives a price a date and a crude oil rate",
+   "why": "S25 gives USD 320.5 million, 165,000 barrels a day of crude capacity and year-end 2027; S26 the closing. No restart cost and no product split in either passage."
+  },
+  {
+   "said": "What will Houston make and at what cost",
+   "why": "S25 and S26 as above: no restart cost and no product split in either passage."
+  },
+  {
+   "said": "The notice does not say what follows",
+   "why": "S19: the action is suspended through 9 January 2027; its passages give no step after that day."
+  }
+ ]
 }

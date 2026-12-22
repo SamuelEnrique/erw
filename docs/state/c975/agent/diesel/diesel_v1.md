@@ -15,7 +15,7 @@ Volumes are in thousand barrels a day (kb/d) unless another unit is named. The U
 
 5. **Gulf Coast refineries are full, and the new capacity on paper is small beside the gap.** They used 100.2% of their capacity in the week ending 27 November, the most since the weekly count began in June 2010 [T4]. A restart at Houston by the end of 2027 and seven upgrades with federal money would add at most about 90 kb/d of diesel [a], a tenth of the 880 [a] (sections 4.5 and 5).
 
-6. **The bill that would stop exports has not moved, but its own price test would have held a ban in place since the end of March.** H.R. 10422 bans exports once diesel has cost more than USD 5 a gallon for fourteen days, until it has been under USD 4.50 for thirty [S42]. The weekly pump price has not been under USD 4.578 since [T5]. The bill dates from 16 September and is in committee [S42]. Agence France-Presse reported in October 2026 that the president said there would be no ban on diesel exports (section 8).
+6. **The bill that would stop exports has not moved, but its own price test would have held a ban in place since the end of March.** The Diesel Price Reduction Act, a House bill, bans exports once diesel has cost more than USD 5 a gallon for fourteen days, until it has been under USD 4.50 for thirty [S42]. The weekly pump price has not been under USD 4.578 since [T5]. The bill dates from 16 September and is in committee [S42]. Agence France-Presse reported in October 2026 that the president said there would be no ban on diesel exports (section 8).
 
 7. **The year's large purchases were of refineries that already stand.** CVR Energy paid USD 4,844 million for two inland plants [S6], and Valero USD 320.5 million for a shut one at Houston [S26]. For Citgo's parent there are two prices, USD 5.9 billion and USD 12.1 billion [S15], and neither has been paid. Hydrocarbon Processing reported in October 2026 that a federal appeals court had heard the appeal over that sale. The one large new pipeline, at about USD 5.0 billion, would carry fuel to Arizona and California, not to a port [S47] (section 7).
 
@@ -65,7 +65,7 @@ Valero is the refiner that publishes the parts most fully. The table is for its 
 
 Two checks can be made on it. Valero's guide, with the credit cost added back, should come close to the market price EIA publishes for the same coast. In 2025 the two agree to within cents. In 2026 EIA's price is USD 3.32 a barrel higher [a], and the two pages do not explain the difference.
 
-The second check is why a diesel margin of USD 72.27 leaves only USD 37.55. The refinery sells more than diesel, and the other products earned less. The operating income is 5.5 times that of a year before [a], but it is a figure for a barrel of oil put through the plant, not for a barrel of diesel. It is also before head office costs, interest and income tax. Valero does not give a margin for diesel alone after its costs.
+The second check is why a diesel margin of USD 72.27 leaves only USD 37.55. The first is a market guide for one fuel; the second is what the plants kept on all they sold. The operating income is 5.5 times that of a year before [a], but it is a figure for a barrel of oil put through the plant, not for a barrel of diesel. It is also before head office costs, interest and income tax. Valero does not give a margin for diesel alone after its costs.
 
 ### 3.2 The credit that an export does not carry
 
@@ -81,7 +81,7 @@ The voyage from the US Gulf Coast to northern Europe is the one for which both t
 
 | Kpler's page | Ship, USD a barrel | Margin left on a cargo to Europe | In USD a barrel |
 |---|---|---|---|
-| 21 October 2026 [S32] | not given in this unit | a loss | about 1 below zero |
+| 21 October 2026 [S32] | over 400 on the Worldscale index of freight, from about 250 | a loss | about 1 below zero |
 | Week before 4 December 2026 [S13] | 9.67 [a] | USD 25.50 a tonne | 3.45 [a] |
 | 4 December 2026 [S13] | 11.74 | USD 4.75 a tonne | 0.64 [a] |
 | 11 December 2026 [S7] | 16.16 | the page gives none | |
@@ -191,7 +191,7 @@ Table T4: EIA's weekly estimate of distillate exports. The series begins in June
 
 Source: T4.
 
-The highest week on record is the one ending 7 August, at 1,935 kb/d. From July to November the average fell by 412 kb/d [a], and in November it was 7% below the year before [a]. In the first two weeks of December it recovered.
+The highest week on record is the one ending 7 August, at 1,935 kb/d. From July to November the average fell by 412 kb/d [a], and in November it was 7% below the year before [a]. In the first two weeks of December it recovered, to 1,751 kb/d in the week ending 11 December.
 
 A weekly figure is an estimate and moves by hundreds from one week to the next, so a single month proves little. The monthly count, which is firmer, ends in September. By that count July was the highest month since July 2017, at 1,745 kb/d against 1,750 [S49]. EIA's article gives 1.4 million barrels a day from March to November, 22% more than a year before [S2]. It counts diesel; the tables count all distillate, which is one reason why they are higher.
 
@@ -270,9 +270,7 @@ Table T4: the share of refinery capacity in use on the Gulf Coast, for all fuels
 
 Source: T4.
 
-The coast ran at 100.2% in the week ending 27 November, 100.0% the week after and 99.4% in the week ending 11 December. The share is of the capacity EIA counts as operable, so it can pass 100 for a time. It does not say how much diesel was drawn from the crude oil.
-
-For that there is a second reading. Each barrel of crude oil run gave 30.5% of a barrel of distillate in March to September 2026 and 30.4% a year before [a] [T1, T4]. The yield hardly moved: the extra output came from 1.8% more crude oil [a]. Kpler wrote on 11 December that refiners had reached the limit of how far a barrel can be bent towards diesel. It added that 300 to 500 kb/d of refining in Europe and the United States could be cut if margins fall further, though it does not expect wide cuts [S8].
+The coast ran at 100.2% in the week ending 27 November, 100.0% the week after and 99.4% in the week ending 11 December. The share is of the capacity EIA counts as operable, so it can pass 100 for a time. It covers all fuels. For diesel there is a second reading: each barrel of crude oil run gave 30.5% of a barrel of distillate in March to September 2026 and 30.4% a year before [a] [T1, T4]. The yield hardly moved: the extra output came from 1.8% more crude oil [a]. Kpler wrote on 11 December that refiners had reached the limit of how far a barrel can be bent towards diesel. It added that 300 to 500 kb/d of refining in Europe and the United States could be cut if margins fall further, though it does not expect wide cuts [S8].
 
 ## 5. The sum that decides the market
 
@@ -303,7 +301,7 @@ The 50 kb/d for Houston uses the national yield of section 4.5. Valero gives the
 
 **Third reading: EIA expects the first outcome in part.** It has net exports falling in 2027 while stocks end that year at 113.9 million barrels [S11], about where they were on 11 December. In that outlook the United States ships less and does not rebuild its tanks.
 
-The table does not balance the world. It leaves out demand that fell with the price, other exporters, and the diesel in the emergency release, whose size the G7 statement does not state.
+The table does not balance the world. It leaves out demand that fell with the price, other exporters, and the diesel in the emergency release, which the G7 statement calls substantial.
 
 ## 6. Who is where
 
@@ -414,12 +412,12 @@ The two prices for Citgo are 2.05 times apart [a] for the same three refineries.
 | 13 October 2026 | EPA proposal on biofuel duties | Would add duties carried over from 2025 to the rule for 2026 and 2027 | Proposed; the refiners call it unlawful [S51] |
 | 5 October 2026 | Executive Order 14435 | Defers some federal tax on diesel and waives the dyed diesel penalty | In force; its text does not mention exports [S34] |
 | 2 October 2026 | G7 statement | Releases 100 million barrels; no export limits between G7 countries | In force [S36] |
-| 16 September 2026 | H.R. 10422 | Bans diesel exports by a price test | In the Committee on Foreign Affairs [S42] |
-| 16 September 2026 | H.R. 10423 | Bans diesel exports outright until 31 December 2026 | In the same committee; it would lapse with the year [S43] |
+| 16 September 2026 | Diesel Price Reduction Act of 2026, House bill | Bans diesel exports by a price test | In the Committee on Foreign Affairs [S42] |
+| 16 September 2026 | H.R. 10423, by the same members | Bans diesel exports outright until 31 December 2026 | In the same committee; it would lapse with the year [S43] |
 | July 2026 | Russia's curbs on fuel exports | Cut its seaborne diesel | Some exemptions since October [S2] |
 | 29 May 2026 | Refiners' suit over the 2026 and 2027 biofuel rule | Asks the federal appeals court in Washington to review it | Filed [S50] |
 
-**The price test, run on the real prices.** H.R. 10422 starts a ban on the fourteenth day in a row with the average retail price above USD 5 a gallon and ends it on the thirtieth in a row below USD 4.50 [S42]. EIA surveys the price on Mondays [T5].
+**The price test, run on the real prices.** The Diesel Price Reduction Act starts a ban on the fourteenth day in a row with the average retail price above USD 5 a gallon and ends it on the thirtieth in a row below USD 4.50 [S42]. EIA surveys the price on Mondays [T5].
 
 | Monday | USD a gallon [T5] | What the test would have done |
 |---|---|---|
@@ -457,7 +455,7 @@ This is a test of the rule, not of history: the bill came in September, and a ba
 19. **April 2026.** Valero finished shutting its refinery at Benicia, California [S29].
 20. **21 December 2026.** The Department of Energy chose seven refineries for upgrades worth about 40 kb/d [S1].
 
-## 10. What is not known
+## 10. Open questions
 
 - **Is the trade with Europe still open?** The last margin given is of 4 December, before the ship rose by USD 4.42 a barrel. EIA's next weekly count of exports is due on 23 December [S5], but it does not say where the cargoes go.
 - **How soon do Russia and the Gulf come back?** November is the last month given. Russia's exemptions date from October, and nothing in EIA's article says how long they hold [S2].

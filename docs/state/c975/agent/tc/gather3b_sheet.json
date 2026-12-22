@@ -1,0 +1,19 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-01-01: In Texas a new power plant began to carry part of what its transmission company spends to connect it. For agreements signed after 31 December 2025, the generator pays the company's costs of installing interconnection facilities above an allowance: USD 14 million at 138 kV or less and USD 20 million at a higher voltage, both in amounts of 2024 that are adjusted each year. For agreements signed by that day the transmission company pays for all new transmission facilities. Under both, the generator pays for its own step-up transformers and the protective devices at the point of connection.",
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.195/25.195.pdf",
+   "said": "A new transmission-level generator seeking interconnection to a TSP's transmission network is responsible for the cost of installing step-up transformers and protective devices at the point of interconnection ... is executed on or before December 31, 2025, then the TSP is responsible for the cost of installing any new transmission facilities. ... is executed after December 31, 2025, then the interconnecting transmission-level generator is responsible for all costs of installing interconnection facilities that are incurred by the TSP that exceed the allowance ... 138 kV or less, the allowance beginning on January 1, 2026, is based on the 2024 amount of $14,000,000 ... higher than 138kV, the allowance beginning on January 1, 2026, is based on the 2024 amount of $20,000,000"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"In Texas a new power plant began to carry part of what its transmission company spends to connect it. For agreements signed after 31 December 2025, the generator pays the company's costs of installing interconnection facilities above an allowance: USD 14 million at 138 kV or less and USD 20 million at a higher voltage, both in amounts of 2024 that are adjusted each year. For agreements signed by that day the transmission company pays for all new transmission facilities. Under both, the generator pays for its own step-up transformers and the protective devices at the point of connection.\" is done, and nothing later changed it: Upgrades to the wider grid stay with the transmission company. The company may collect the cost above the allowance before it builds, and the allowance follows the US consumer price index.",
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.195/25.195.pdf",
+   "said": "The TSP is responsible for the costs of installing any transmission system upgrades deemed necessary by the TSP. ... The annual adjustment will be proportional to the third quarter to third quarter percentage change in the national Consumer Price Index ... The TSP may collect such costs as a contribution in aid to construction prior to procuring, designing, and constructing"
+  }
+ ]
+}
