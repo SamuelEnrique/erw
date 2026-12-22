@@ -9,6 +9,7 @@ import { policyActions, policyReads, renderTime } from "@/lib/data";
 import { FIRST_VIEW_METHOD, METHOD, VIEWS, chosenOf, tagOf, viewHref, viewOf, type View } from "@/lib/policyweek";
 import { allTags, pausedSources, weekData } from "@/lib/policyweekdata";
 import { PausedLine } from "./Paused";
+import { licenseNeededTables } from "@/lib/license";
 import { attempt } from "@/lib/supabase";
 import { PolicyTable, type Row } from "./PolicyTable";
 import { TableDownloads } from "@/components/tool/TableDownloads";
@@ -80,7 +81,7 @@ async function Week({ q }: { q: Record<string, string | undefined> }) {
 export default async function PolicyPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const sp = await searchParams;
   const q = Object.fromEntries(Object.entries(sp).map(([k, v]) => [k, typeof v === "string" ? v : undefined]));
-  const view = viewOf(q);
+  const view = viewOf(q, licenseNeededTables().includes("policy_actions"));
   if (view === "monitor") {
     // session 3060 (chain 166): the monitor, from data/policy/monitor.json alone (warehouse/policy/monitor_site.py)
     const m = monitorFile as unknown as MonitorFile;

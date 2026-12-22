@@ -379,11 +379,24 @@ def research_status(st):
     return "not yet read", f"the ERW's large-load research has not yet read {PLACES[st]}'s laws"
 
 
+def reader_words(st, status, words):
+    """Session 30038 (chain 970, row C990-20): the sentence a visitor reads where a state has no law in the table. The
+    research's own words name robots files, search addresses and sessions; they stay in the file, under research_detail."""
+    place = PLACES[st]
+    if status == "withheld":
+        return f"{place}'s {words.split(' was found but is withheld')[0]} is not listed, because an official copy that may be read automatically has not been found"
+    if status == "not read":
+        return f"{place}'s laws could not be read automatically on an official site, so a law on large loads is not ruled out"
+    if status == "none found":
+        return f"a search found no law on large loads in {place}; it did not reach every source, so one is not ruled out"
+    return words
+
+
 def build_laws(laws, st):
     rows = laws[laws["x_state"] == st]
     if rows.empty:
         status, words = research_status(st)
-        return {"table": "state_large_load_laws", "laws": [], "research_status": status, "reason": words}
+        return {"table": "state_large_load_laws", "laws": [], "research_status": status, "reason": reader_words(st, status, words), "research_detail": words}
     out = []
     for _, r in rows.sort_values("event_date").iterrows():
         out.append({"law_id": r["x_law_id"], "bill": r["x_bill"], "session": r["x_session"], "title": r["x_title"], "status": r["status"],
