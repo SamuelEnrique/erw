@@ -2025,6 +2025,8 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     if figs_:
         comp_block += ("\n\nThe niche's key figures, checked, which the report prints under Timing. A risk, a trend or an open question that turns on one of them gives it, "
                        "and nothing given here is called unknown:\n" + "\n".join(f"- {x['text']} [{', '.join(x['sources'])}]" for x in figs_))
+    checked_ = {x["id"] for x in r.sources.values() if x.get("checked")}
+    owns_year = bool(r.store_rows) and sum(1 for e in offered if int(e.get("rank") or 3) <= 2 and set(e["ids"]) & checked_) >= 13
     if store_list:
         log(f"  the niche's store: {len(r.store_rows)} of {len(store_list['companies'])} companies hold a checked cell; they head the notes")
     if research_from:
@@ -2103,6 +2105,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "The policy sentence says what the act does for the niche's projects (a credit and its years, a lease, a fee, a "
         "deadline); never the agency's own account of why it acted (that it follows an order or meets the nation's needs). "
         # session 14500: the last twelve months and the open questions
+        # chain 975 (all nine writers of tries 2 and 3: 22 to 39 events told again by the rules below, then not used, since a
+        # checked store's own lines are the year's list): with such a store the list is not asked for
+        + ("Leave timing's field changed an empty list: the tool prints the checked events of the year itself, each with where it "
+           "stands now. " if owns_year else
         f"In timing's field changed, write what changed in the niche from {day_words(since.isoformat())} to {day_words(today.isoformat())}, "
         "as the notes give it: at most ten events, newest first, each one sentence with its number as the source gives it, its date "
         "as YYYY-MM (or YYYY-MM-DD) taken from the cited source, and its sources; an event the notes do not date inside that span is "
@@ -2148,7 +2154,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
            # chain 975 (all four writers of rehearsal 1: "a line of rank 1 is never left out" beside "the most is twelve",
            # with 16 to 21 lines of rank 1): the count follows the list
            f"any other event of the notes; with that list the most is {n_events} events, not ten, and a line of rank 1 is never "
-           "left out for a later event of lower rank. " if block else "")
+           "left out for a later event of lower rank. " if block else ""))
         + ONE_STATE
         + "An out-of-scope line names a neighbouring subject and why it is left "
         "out, never the geography again. In open_questions, name the three to six questions about this market that the sources leave open (what is not yet "
@@ -2321,7 +2327,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         + (f"Every company of the niche's store has its row, {n_store} of them, and a company the store lacks only when the notes say much of it" if n_store
            else "At most eighteen companies (when the notes name more, those the notes say most about, with every private "
                 "venture-backed one that has a round)") +
-        " and at most twelve capital rows (the largest and the latest, private rounds "
+        f" and at most {'twenty' if n_store else 'twelve'} capital rows (the largest and the latest, private rounds "
         "among them). Where the notes give a company two rounds, latest_round is the later one; where two sources give one "
         "round, cite the company's release or the established press before a list or a blog. "
         f"Risks: what could go wrong for the market as it stands on {day_words(today.isoformat())}, each cited: a risk that a "

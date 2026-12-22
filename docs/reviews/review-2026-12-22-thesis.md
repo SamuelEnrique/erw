@@ -43,9 +43,9 @@ that no reader saw.
 | EV fast charging | 5 and 5 | 6 and 6 | 3 | A fall in energy per charger told without its cause; no figure for use or price |
 | Curtailment, California | 5 and 5 | 5 and 4 | 2 | Heat storage plants understated; lenders and buyers not named. Same error of mine in its page numbers |
 | Projects that leave the queue | refused | 6 and 5 | 2 | A title that said the opposite of its chart (mended in code); exemptions left out |
-| Wood pellets | refused | 5.5 and 5 | 2 | Charts stop in May 2026; Drax's contract from April 2027 never sized |
+| Wood pellets | refused | 5 and 5 | 3 | Page numbers wrong again through my own error, worth about two points to one reader. Also: old facts on Enviva, and no customs data |
 | US crude oil exports (new) | none | 5 and 4 | 1 | A terminal shown as alive that its owner had given up; no buyers by country |
-| Home solar after the tax credit (new) | none | not read yet | 0 | Lists done; first report being written |
+| Home solar after the tax credit (new) | none | with its readers | 1 | First report written |
 | Renewable diesel and biodiesel (new) | none | 5 and 4 | 1 | Charts count imported fuel; the year's volumes and margins missing |
 
 ## The three new niches, and why
