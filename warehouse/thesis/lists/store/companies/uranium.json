@@ -1923,10 +1923,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: The sum, the day and the investors stand on the page, and no later round of the company's own was found, but the page never says equity or shares: it says \"fundraise\", \"round\" and \"capital raise\", names \"current investors\", and ends \"Further terms of the fundraise were not disclosed\". Written as \"fundraise, terms not disclosed\", with \"current investors\" for \"who already held shares\", the cell would be right."
-   ],
+   "round": {
+    "value": "fundraise, terms not disclosed, USD 650 million",
+    "pages": [
+     "https://www.terrapower.com/terrapower-announces-650-million-fundraise"
+    ],
+    "said": "June 18, 2025 - TerraPower, a leading nuclear innovation company, announced today the close of a $650 million fundraise. ... This fundraise was comprised of both new investors, including NVentures, the venture capital arm of NVIDIA, and current investors, including TerraPower-founder Bill Gates and HD Hyundai ... Further terms of the fundraise were not disclosed.",
+    "publisher": "TerraPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2c",
+     "day": "2026-12-22"
+    },
+    "date": "2025-06-18",
+    "kind": "fundraise, terms not disclosed",
+    "amount": "USD 650 million",
+    "investors": "new investors, including NVentures (NVIDIA's venture arm), and current investors, including Bill Gates and HD Hyundai",
+    "class": "investment"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Reactor developer that needs HALEU for its first Natrium plant, in Wyoming. It has two agreements to buy it from the plant that ASP Isotopes plans in South Africa, one of them for up to 150 metric tons over ten years from 2028, and has promised that plant a conditional loan of USD 22.0 million, none of it drawn by 30 September 2026.",
@@ -2199,7 +2214,6 @@
   }
  ],
  "gaps": [
-  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
-  "TerraPower: round: the second reader marked what was found wrong: The sum, the day and the investors stand on the page, and no later round of the company's own was found, but the page never says equity or shares: it says \"fundraise\", \"round\" and \"capital raise\", names \"current investors\", and ends \"Further terms of the fundraise were not disclosed\". Written as \"fundraise, terms not disclosed\", with \"current investors\" for \"who already held shares\", the cell would be right."
+  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
  ]
 }

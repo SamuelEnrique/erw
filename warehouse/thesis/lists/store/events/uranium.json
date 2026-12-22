@@ -698,6 +698,55 @@
    }
   },
   {
+   "date": "2026-12-03",
+   "what": "The President signed into law H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, which reforms the federal permitting process.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "The President; Congress; NRC",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+     "title": "Congressional Bill H.R. 2347 Signed into Law",
+     "page_age": "",
+     "passages": [
+      "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\" which reforms the Federal permitting process"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 2c",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026,\" which reforms the Federal permitting process",
+   "checked": {
+    "by": "second reader, uranium 2c",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "Section 1502 allows the building of a uranium enrichment plant to start before the NRC grants its licence, on the terms that hold for other fuel plants. The NRC can still refuse the licence, and has 180 days from the law's enactment to write the rules.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    ],
+    "said": "SEC. 1502. LICENSING OF URANIUM ENRICHMENT FACILITIES. ... Construction of a uranium enrichment facility prior to the issuance of a license under sections 53 and 63 for that facility shall be permitted under the same terms and conditions applicable to other fuel cycle facilities licensed under those sections. ... including the authority to deny an application for such a license ... Not later than 180 days after the date of enactment of this Act, the Commission shall issue or revise regulations to carry out this section",
+    "publisher": "US Congress (the enrolled bill, govinfo)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 2c",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-02",
    "what": "Antares signed an agreement with ConverDyn for natural uranium to fuel more than 20 of its microreactors and for its conversion to uranium hexafluoride.",
    "kind": "agreement with a buyer or a supplier",

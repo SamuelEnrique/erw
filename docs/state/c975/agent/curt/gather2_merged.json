@@ -1,0 +1,30 @@
+{
+ "kept": 29,
+ "dropped": [
+  {
+   "id": "c1.status",
+   "claim": "Rune: is Private, today",
+   "mark": "wrong",
+   "why": "The page is a March 2025 Form D of Liitto Technology, Inc.; it never names Rune, is over a year old, and a private placement notice does not say the company is private today (rune.energy/privacy gives 'Liitto Technology, Inc. dba Rune' and SiliconANGLE of 16 September 2026 reports its USD 40 million round led by Spark Capital, a better page for the same claim)."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Rondo Energy: its latest funding round is Equity investment by the International Finance Corporation, USD 15.0 million approved, the most it was to invest, 2025-05-06, from International Finance Corporation",
+   "mark": "wrong",
+   "why": "The IFC page, last updated 8 May 2025, shows IFC's own equity investment of 6 May 2025 but not that it is Rondo's latest round; CB Insights' page (a vendor page) lists a later one, of 22 May 2025, from Aramco Ventures."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-03-26: The Public Utility Commission of Texas adopted rule 25.205, which carries out Senate Bill 6 for a large user that moves in behind the meter of an existing plant. ERCOT has 120 days to study each plan, and the commission then has 60 days to approve it, set conditions or refuse it.",
+   "mark": "wrong",
+   "why": "The page as read holds no adoption date (its text stops near page 99 of 141 and '2026' is nowhere in it), so 26 March 2026 does not stand on it; the rule, the 120 days and the 60 days do, and ERCOT's notice M-F073126-01 (https://www.ercot.com/services/comm/mkt_notices/M-F073126-01) gives the date."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-04-02: On buying the Briscoe Wind Farm, Soluna Holdings projected adjusted EBITDA, a measure of earnings, of USD 6 million to USD 11 million and revenue of USD 20.0 million to USD 24.4 million from it in the first twelve months.",
+   "mark": "wrong",
+   "why": "The page ties only the adjusted EBITDA of USD 6 million to 11 million to the first twelve months; the USD 20.0 million to 24.4 million is an 'annualized revenue contribution', not revenue projected for the first twelve months."
+  }
+ ],
+ "pointers": []
+}

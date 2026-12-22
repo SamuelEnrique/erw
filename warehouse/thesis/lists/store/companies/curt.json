@@ -2552,7 +2552,100 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "One of the largest owners of clean power plants in the U.S., with about 11.1 GW of wind, solar and storage in its portfolio; the output it reports includes 1,099 thousand MWh associated with curtailment in the first nine months of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1567683/000162828026072177/exhibit991-clearwayenergyi.htm"
+    ],
+    "said": "MWh generated/sold includes 72 and 62 MWh (in thousands) associated with curtailment activities for the three months ended September 30, 2026 and 2025, respectively, and 1,099 and 852 for the nine months ended September 30, 2026 and 2025, respectively. ... one of the largest owners of clean energy generation assets in the US ... approximately 13.9 GW of gross capacity in 27 states, including 11.1 GW of wind, solar, and energy storage",
+    "publisher": "Clearway Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-09"
+   }
+  },
+  {
+   "name": "Rune",
+   "status": null,
+   "owner": {
+    "value": "Spark Capital, Union Square Ventures, Lowercarbon Capital, Activate Capital, Timeless Partners, Committed Capital, Logos Fund and Vestas Ventures",
+    "pages": [
+     "https://www.rune.energy/careers"
+    ],
+    "said": "Backed by ... Spark Capital ... Union Square Ventures ... Lowercarbon Capital ... Activate Capital ... Timeless Partners ... Committed Capital ... Logos Fund ... Vestas Ventures",
+    "publisher": "Rune",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "status: the second reader marked what was found wrong: The page is a March 2025 Form D of Liitto Technology, Inc.; it never names Rune, is over a year old, and a private placement notice does not say the company is private today (rune.energy/privacy gives 'Liitto Technology, Inc. dba Rune' and SiliconANGLE of 16 September 2026 reports its USD 40 million round led by Spark Capital, a better page for the same claim).",
+    "round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Puts computers for AI at solar plants, wired to the plant's own direct-current line, on what it calls stranded solar power; its site gives more than 80 MW of contracted power",
+    "pages": [
+     "https://www.rune.energy/"
+    ],
+    "said": "Bare-metal compute co-located on the DC bus of utility-scale solar. Compute at the point of generation. ... Purpose-built capacity on stranded solar. ... Contracted power 80 MW+",
+    "publisher": "Rune",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "ChronoScale",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+    ],
+    "said": "ChronoScale Holdings Corporation (Nasdaq: CHRN)",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: CHRN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "AI computing company, majority-owned by Applied Digital, that leased the planned data center of 52.8 MW beside the Briscoe Wind Farm in Texas for 10 years; Applied Digital also owns 51% of the landlord",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+    ],
+    "said": "ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease for 52.8 MW of critical IT capacity between a subsidiary of the joint venture, as landlord, and a subsidiary of ChronoScale, as tenant",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-11"
+   }
   }
  ],
  "plants": [
@@ -2629,5 +2722,8 @@
    }
   }
  ],
- "gaps": []
+ "gaps": [
+  "Rune: status: the second reader marked what was found wrong: The page is a March 2025 Form D of Liitto Technology, Inc.; it never names Rune, is over a year old, and a private placement notice does not say the company is private today (rune.energy/privacy gives 'Liitto Technology, Inc. dba Rune' and SiliconANGLE of 16 September 2026 reports its USD 40 million round led by Spark Capital, a better page for the same claim).",
+  "Rune: round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
+ ]
 }

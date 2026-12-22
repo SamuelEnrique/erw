@@ -1,0 +1,146 @@
+{
+ "by": "second reader, coal 2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "The release of 27 July 2026 says a sale process, but the plant is no longer simply up for sale: the bankruptcy court approved its sale to Pleasants Power Generation LLC, a Rockland Power Partners V company, for a base price of USD 422 million in November 2026, and the buyer awaits FERC and other approvals (https://www.newsbreak.com/news/5070678349142-bankruptcy-court-grants-expanded-funding-for-omnis-pleasants-while-sale-is-finalized)."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": "The chart's text is jumbled, but the debtor's own petition of 26 July 2026 says that Quantum Pleasants, LLC owns 100% of its membership interests (https://wvpublic.org/wp-content/uploads/2026/07/072626-Omnis-Chapter-11-Bankruptcy-Petition-60342286.1.pdf); the sale to a Rockland company is approved and had not closed in mid December 2026."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The page says that certain generation units at the two plants were scheduled to shut down at the end of 2025, not the two plants: at Culley the orders cover one unit (Unit 2 in DOE's list of orders), so 'two Indiana coal plants ... past their planned shutdown' says more than the page; the date, 23 December 2025, is right."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "s3": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

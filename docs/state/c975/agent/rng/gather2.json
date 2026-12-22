@@ -1,0 +1,668 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "editor, rng 2",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Maas Energy Works",
+   "round": {
+    "date": "2022-10",
+    "kind": "Preferred equity in its affiliates, with more put in during 2023",
+    "amount": "about USD 200 million committed",
+    "investors": "Stonepeak",
+    "url": "https://stonepeak.com/wp-content/uploads/2024/08/Global-Renewables-Strategy-Impact-Report_2023_vF.pdf",
+    "said": "In 2022, Stonepeak made its first investment into RNG ... through a preferred equity investment into affiliates of Maas Energy Works Inc (\"Maas\"). In 2023, Stonepeak directed additional investment into Maas across seven ... Investment Maas: October 2022 ... Equity Maas: ~$200m committed55",
+    "publisher": "Stonepeak"
+   },
+   "not_found": {
+    "role": "not looked for: the cell of the store stands",
+    "status": "not looked for: the cell of the store stands",
+    "owner": "not looked for: the cell of the store stands"
+   }
+  },
+  {
+   "name": "Vision RNG",
+   "round": {
+    "date": "2024-10-16",
+    "kind": "Project financing for two landfill RNG plants in Ohio, a loan of USD 130 million to build them and one of USD 77 million against their tax credits",
+    "amount": "USD 207 million",
+    "investors": "HASI",
+    "url": "https://investors.hasi.com/news/press-releases/detail/294/vision-rng-secures-207-million-in-financing-from-hasi-to",
+    "said": "October 16, 2024 ... Vision RNG (VRNG), a leader in renewable natural gas (RNG) production, has closed on an aggregate $207 million in project financing with HASI, a leading investor in climate solutions. ... The financing package includes both a $130 million construction facility and a $77 million investment tax credit (ITC) bridge loan",
+    "publisher": "HASI"
+   },
+   "not_found": {
+    "role": "not looked for: the cell of the store stands",
+    "status": "not looked for: the cell of the store stands",
+    "owner": "not looked for: the cell of the store stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-09-21",
+   "what": "Diesel, the fuel RNG competes with in heavy trucks, reached a US average of USD 6.529 a gallon at the pump, the highest week of the government's series, which goes back to 1994. On 12 January 2026 it was USD 3.459, so it rose by 88.8% (computed) in eight months.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMD_EPD2D_PTE_NUS_DPG&f=W",
+   "title": "Weekly U.S. No 2 Diesel Retail Prices",
+   "said": "1994-Mar 03/21 ... 2026-Jan 01/05 3.477 01/12 3.459 ... 2026-Sep 09/07 5.967 09/14 6.285 09/21 6.529 09/28 6.382",
+   "publisher": "EIA",
+   "state": {
+    "date": "2026-12-21",
+    "what": "The average had come down to USD 4.786 a gallon, still USD 1.242 above a year before.",
+    "url": "https://www.eia.gov/petroleum/gasdiesel/",
+    "said": "U.S. On-Highway Diesel Fuel Prices*(dollars per gallon) ... 12/21/26 ... U.S. 5.286 5.015 4.786 1.310 1.242 -0.229",
+    "publisher": "EIA",
+    "is": "followed"
+   },
+   "computed": [
+    {
+     "figure": "88.8",
+     "how": "(6.529 - 3.459) / 3.459 * 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The US government's energy statisticians put the average retail price of diesel at USD 5.21 a gallon for 2026, against USD 3.66 in 2025, and forecast USD 4.66 for 2027.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/report/petro_prod.php",
+   "title": "Short-Term Energy Outlook, December 2026",
+   "said": "Release Date: December 8, 2026 ... Petroleum Products 2024 2025 2026projected 2027projected ... Retail diesel fuel price (dollars per gallon) 3.76 3.66 5.21 4.66",
+   "publisher": "EIA",
+   "state": {
+    "date": "2026-12-08",
+    "what": "It is the latest issue; the next comes on 12 January 2027.",
+    "url": "https://www.eia.gov/outlooks/steo/report/petro_prod.php",
+    "said": "Release Date: December 8, 2026 | Forecast Completed: December 3, 2026 | Next Release Date: January 12, 2027",
+    "publisher": "EIA",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-31",
+   "what": "Compressed natural gas at the pump was cheaper than diesel by USD 1.36 for the energy of a gallon of diesel on average across the United States in July 2026, by the prices the Energy Department's coalitions reported. The gap ran from USD 0.56 in New England to USD 2.12 on the West Coast. The report counts all compressed gas, RNG or not.",
+   "kind": "record or published count",
+   "parties": "US Department of Energy; Clean Cities and Communities",
+   "law": false,
+   "rank": 1,
+   "url": "https://afdc.energy.gov/files/u/publication/alternative-fuel-price-report-july-2026",
+   "title": "Alternative Fuel Price Report, July 2026",
+   "said": "This issue summarizes prices that were provided between July 1 and July 31, 2026 ... National average CNG prices were $0.74/GGE (gasoline gallon equivalent) lower than gasoline and $1.36/DGE (diesel gallon equivalent) lower than diesel, during this period. ... Differences between CNG and diesel prices were smallest in the New England region at $0.56/DGE lower than diesel, and highest in the West Coast region, where price differences were at $2.12/DGE lower than diesel",
+   "publisher": "US Department of Energy",
+   "state": {
+    "date": "2026-07-31",
+    "what": "Diesel had fallen by USD 0.69 a gallon from April to July 2026 in the same count, while compressed gas rose.",
+    "url": "https://afdc.energy.gov/files/u/publication/alternative-fuel-price-report-july-2026",
+    "said": "average prices increased for: CNG and B99/B100. National average retail prices for gasoline and diesel reported by coalition directors decreased by $0.25/gallon and decreased by $0.69/gallon, respectively, during this period.",
+    "publisher": "US Department of Energy",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-05",
+   "what": "Clean Energy Fuels says the take-up of natural gas vehicles, heavy trucks among them, has been slower than it anticipated.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Quarterly report, third quarter 2026",
+   "said": "to date, adoption and deployment of natural gas vehicles, both in general and in certain of our key customer markets, including heavy-duty trucking, have been slower than we anticipated.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "date": "2026-11-05",
+    "what": "Its annual report for 2025 gives one cause: vehicles that burn gas cost more to buy than diesel ones, and the owner must earn that back through cheaper fuel.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
+    "said": "Generally, vehicles that use our fuels cost more initially than diesel-powered vehicles because the components needed for a vehicle to use our fuels add to the vehicle’s base cost. Operators then seek to recover the additional base cost over time through a lower cost to use our fuels.",
+    "publisher": "Clean Energy Fuels (SEC filing)",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "Hexagon Composites, whose unit Hexagon Agility makes the fuel systems of natural gas trucks,",
+   "date": "2026-11-06",
+   "what": "Hexagon Composites, whose unit Hexagon Agility makes the fuel systems of natural gas trucks, said the revenue of that segment rose by 41% in the third quarter of 2026 to NOK 526 million, mainly on heavy trucks for Mexico and more demand in the US. It counts tighter emission rules, the price gap between gas and diesel and a shorter payback as support for later years. It expects truck volumes to improve into 2027 and to stay moderate, as buyers take diesel trucks ahead of EPA's 2027 rules on nitrogen oxides.",
+   "kind": "record or published count",
+   "parties": "Hexagon Composites; Hexagon Agility",
+   "law": false,
+   "rank": 1,
+   "url": "https://cdn.craft.cloud/019eca08-c95c-72b6-9736-9e4591d230e4/assets/HEX-Q3-2026-Report.pdf",
+   "title": "Third quarter 2026 report",
+   "said": "the Fuel Systems segment recorded revenues of NOK 526 (372) million ... increase of 41% compared to the same period last year ... deliveries to Mexico and a general uptick in demand in ... the US. ... For natural gas vehicle adoption, t ightening emission regulations, attractive fuel spread s and shorter payback supports a positive medium - to long -term outlook as well. Truck volumes are expected to improve moving into 2027 , although remaining at moderate levels due to expected continued diesel pre -buy activity alongside the implementation of the EPA 2027 NOx regulations",
+   "publisher": "Hexagon Composites",
+   "state": {
+    "date": "2026-12-18",
+    "what": "EPA finalized changes to those 2027 truck rules: it keeps the shorter warranties and puts off the longer useful life until model year 2031.",
+    "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model",
+    "said": "On December 18, 2026, EPA finalized targeted amendments to the emission-related requirements for model year 2027 and later heavy-duty highway engines and vehicles. ... EPA is retaining shorter emission-related warranty periods, delaying the implementation of longer regulatory useful life requirements until MY 2031",
+    "publisher": "EPA",
+    "is": "followed"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-18",
+   "what": "EPA finalized softer rules for the engines of heavy trucks from model year 2027. Warranties stay short, the longer useful life waits until model year 2031, and penalties are set for the diesel engines of heavy trucks that do not conform. EPA says nearly 90% of the cut in nitrogen oxides stays and that a new diesel vehicle may cost up to USD 6,000 less.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Environmental Protection Agency",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model",
+   "title": "Final Rule: Amendments and Nonconformance Penalties for Model Year 2027 and Later",
+   "said": "On December 18, 2026, EPA finalized targeted amendments ... while retaining nearly 90% of the nitrogen oxides emission reductions projected under the 2023 rule. ... EPA is retaining shorter emission-related warranty periods, delaying the implementation of longer regulatory useful life requirements until MY 2031, and establishing nonconformance penalties for medium heavy-duty and heavy heavy-duty diesel engines beginning in MY 2027. ... EPA estimates that the final rule will result in $18 billion in cost savings, including savings of up to $6,000 per new diesel vehicle.",
+   "publisher": "EPA",
+   "state": {
+    "date": "2026-12-18",
+    "what": "The rule is signed, and EPA has posted the text ahead of its publication.",
+    "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-amendments-and-nonconformance-penalties-model",
+    "said": "(6.11 MB, pre-publication, signed December 18, 2026)",
+    "publisher": "EPA",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-10",
+   "what": "The ethanol (D6) RIN traded at USD 2.37 and the biomass diesel (D4) RIN at USD 2.41 on 4 June 2026, both close to the records of 2021. The Energy Information Administration says RIN prices rose in 2026 mainly because EPA's rule of March 2026 raised the volumes of biofuel that must be blended.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration; US Environmental Protection Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67765",
+   "title": "Today in Energy, 10 June 2026",
+   "said": "As of June 4, biomass-based diesel (D4) RINs traded at $2.41 and ethanol (D6) RINs traded at $2.37, both close to their all-time highs set in 2021. ... RIN prices increased in 2026 primarily because of higher blending mandates. On March 27, the EPA announced the final RFS rule for 2026 and 2027, establishing significantly higher RVOs than in 2025.",
+   "publisher": "EIA",
+   "state": {
+    "date": "2026-06-10",
+    "what": "EIA named rising gasoline and diesel prices beside the RIN as what made blending pay.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67765",
+    "said": "The combination of high RIN prices and rising motor gasoline and diesel fuel prices has created an especially favorable market for producing and blending biofuels.",
+    "publisher": "EIA",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-04",
+   "what": "OPAL Fuels' Class A shares last sold at USD 1.99 on 2 September 2026, by the prospectus it filed to keep its right to sell securities to the public.",
+   "kind": "listing or filing to list",
+   "parties": "OPAL Fuels",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026060724/opalfuelss-32026.htm",
+   "title": "Registration statement on Form S-3",
+   "said": "On September 2, 2026, the last reported sale price of our Class A common stock was $1.99 per share.",
+   "publisher": "OPAL Fuels (SEC filing)",
+   "state": {
+    "date": "2026-11-25",
+    "what": "A director paid USD 0.61 a share for 25,000 of them.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026076213/xslF345X06/wk-form4_1796072592.xml",
+    "said": "Class A common stock 11/25/2026 P 25,000 A $0.61(1) 342785 D",
+    "publisher": "Nadeem Nisar (SEC filing)",
+    "is": "followed"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-24",
+   "what": "OPAL Fuels' shares fell sharply in late November 2026. Nadeem Nisar, a director, bought 15,000 Class A shares at USD 1.17 each on 23 November and 15,000 more at USD 0.94 the next day, about 20% lower (computed).",
+   "kind": "other",
+   "parties": "OPAL Fuels; Nadeem Nisar",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026075960/xslF345X06/wk-form4_1795640742.xml",
+   "title": "Statement of changes in beneficial ownership, Form 4",
+   "said": "Class A common stock 11/23/2026 P 15,000 A $1.17(1) 302785 D Class A common stock 11/24/2026 P 15,000 A $0.94(1) 317785 D",
+   "publisher": "Nadeem Nisar (SEC filing)",
+   "state": {
+    "date": "2026-12-14",
+    "what": "The controlling owner, Fortistar, paid USD 0.69 a share on average for 28,281 of them.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026079454/xslF345X06/wk-form4_1797423204.xml",
+    "said": "Class A common stock 12/14/2026 P 28,281 A $0.69(1) 991806 I Through Fortistar LLC",
+    "publisher": "Fortistar (SEC filing)",
+    "is": "followed"
+   },
+   "computed": [
+    {
+     "figure": "20",
+     "how": "(1.17 - 0.94) / 1.17 * 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "OPAL Fuels drew USD 128.4 million of its bank term loan in the first nine months of 2026 and used part of it to repay USD 20.0 million of its revolving loan. The loan balance, the revolver included, stood at USD 396.7 million on 30 September 2026, against USD 341.6 million at the end of 2025.",
+   "kind": "private round or project finance",
+   "parties": "OPAL Fuels; Bank of America as agent of the lenders",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "title": "Quarterly report, third quarter 2026",
+   "said": "During the nine months ended September 30, 2026, the Company drew $128.4 million under its term loan facility pursuant to its existing credit agreement. A portion of the proceeds from the borrowing was used to repay $20.0 million outstanding under the revolving loan facility. ... As of September 30, 2026 and December 31, 2025, the outstanding loan balance (current and non-current) excluding deferred financing costs and including revolving borrowings was $396.7 million and $341.6 million, respectively.",
+   "publisher": "OPAL Fuels (SEC filing)",
+   "state": {
+    "date": "2026-09-30",
+    "what": "The right to draw more for new plants ended in March 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+    "said": "During the delayed draw availability period, which expired in March 2026, we had the ability ... to join other newly acquired subsidiaries with comparable renewable projects in development under the credit facility for comparable funding. This delayed draw feature was no longer available as a source of liquidity as of September 30, 2026",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "OPAL Fuels sold investment tax credits of its Atlantic RNG plant for USD 23 million in the first quarter of 2026, its fifth such sale.",
+   "kind": "private round or project finance",
+   "parties": "OPAL Fuels",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026033124/opalfuels1q26earningsrelea.htm",
+   "title": "First quarter 2026 results",
+   "said": "In the first quarter we completed our fifth sale of IRA Investment Tax Credits for $23 million for our Atlantic facility.",
+   "publisher": "OPAL Fuels (SEC filing)",
+   "state": {
+    "date": "2026-04",
+    "what": "OPAL signed a master agreement of USD 100 million for the sale of its Section 45Z production credits.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026033124/opalfuels1q26earningsrelea.htm",
+    "said": "In April we entered into a $100 million Master Agreement to monetize section 45Z Production Tax Credits.",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "is": "followed"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "Aemetis received USD 22.4 million from a sale of Section 45Z production tax credits.",
+   "kind": "private round or project finance",
+   "parties": "Aemetis",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "title": "Third quarter 2026 results",
+   "said": "In September 2026, Aemetis received $22.4 million from the sale of Section 45Z production tax credits.",
+   "publisher": "Aemetis (SEC filing)",
+   "state": {
+    "date": "2026-11-05",
+    "what": "Aemetis settles with its senior lender how such money is split between paying debt and running the business.",
+    "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+    "said": "Upon the sale of tax credits, we work collaboratively with our senior lender to determine the allocation of tax credit sale proceeds between debt repayment and the Company's operational and other business needs",
+    "publisher": "Aemetis (SEC filing)",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-05",
+   "what": "The cost Aemetis reports for what it sells already takes in the wear of its plants. Its dairy RNG business booked USD 1,216 thousand of depreciation and amortization in the third quarter of 2026, about USD 7.69 for each of the 158.2 thousand MMBtu (million British thermal units) it sold (computed).",
+   "kind": "record or published count",
+   "parties": "Aemetis",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+   "title": "Quarterly report, third quarter 2026",
+   "said": "For the three months ended September 30, 2026 California Ethanol California Dairy Renewable Natural Gas India Biodiesel All Other Total ... Depreciation and amortization 1,112 1,216 181 72 2,581 ... During the three months ended September 30, 2026, we sold 158.2 thousand MMBtu ... Cost of goods sold also includes the cost of electricity and natural gas, chemicals, maintenance, direct labor, depreciation, and freight.",
+   "publisher": "Aemetis (SEC filing)",
+   "state": {
+    "date": "2026-11-05",
+    "what": "It is the latest quarter Aemetis has reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+    "said": "For the three months ended September 30, 2026 California Ethanol California Dairy Renewable Natural Gas India Biodiesel All Other Total",
+    "publisher": "Aemetis (SEC filing)",
+    "is": "final"
+   },
+   "computed": [
+    {
+     "figure": "7.69",
+     "how": "1216 / 158.2"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "Seven dairies of Aemetis won carbon scores of their own from California in 2025, minus 385 on average, against the default of minus 150 its other dairies still use. Aemetis says the approvals let it generate 160% more Low Carbon Fuel Standard credits from its RNG sales. It also made more RNG that year, which raised the number of credits too.",
+   "kind": "record or published count",
+   "parties": "Aemetis; California Air Resources Board",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926008289/amtx20251231_10k.htm",
+   "title": "Annual report for 2025",
+   "said": "The increase in production also increased the number of D3 RINs and LCFS credits generated and sold. In 2025, we also received our first provisional LCFS pathway approvals from the California Air Resources Board (\"CARB\"), which allowed us to generate 160% more LCFS credits from RNG sales based on an average carbon intensity (\"CI\") of negative 385 for the seven dairies with approved pathways, while continuing to use the default pathway of negative 150 for the remaining dairies while their pathways are pending approval.",
+   "publisher": "Aemetis (SEC filing)",
+   "state": {
+    "date": "2026-11-05",
+    "what": "Five more digesters were running on temporary scores, with their applications pending.",
+    "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+    "said": "We generate LCFS credits under lower temporary pathways at five operating digesters that have applications for provisional pathways pending with CARB.",
+    "publisher": "Aemetis (SEC filing)",
+    "is": "still open"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "The Renewable Fuels segment of Ameresco, substantially all of which is now Neogenyx Fuels, earned an adjusted EBITDA of USD 53.3 million in the first nine months of 2026 and USD 69.1 million in 2025. After interest, depreciation and the rest it lost USD 3.2 million and USD 5.5 million (computed from thousands).",
+   "kind": "record or published count",
+   "parties": "Ameresco; Neogenyx Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072159/amrc_20260930x8-kxexx991.htm",
+   "title": "Ameresco third quarter 2026 results",
+   "said": "Renewable Fuels (2) Adjusted EBITDA: Nine Months Ended September 30, 2026 Year Ended December 31, 2025 As Adjusted (3) Net loss (1) $ (3,168) $ (5,456) ... Adjusted EBITDA $ 53,284 $ 69,063 ... Substantially all of the business reported in our Renewable Fuels segment is now Neogenyx Fuels.",
+   "publisher": "Ameresco (SEC filing)",
+   "state": {
+    "date": "2026-11-09",
+    "what": "They are the latest figures Ameresco has reported for the segment.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072159/amrc_20260930x8-kxexx991.htm",
+    "said": "Renewable Fuels (2) Adjusted EBITDA: Nine Months Ended September 30, 2026 Year Ended December 31, 2025 As Adjusted (3) Net loss (1) $ (3,168) $ (5,456) ... Adjusted EBITDA $ 53,284 $ 69,063 ... Substantially all of the business reported in our Renewable Fuels segment is now Neogenyx Fuels.",
+    "publisher": "Ameresco (SEC filing)",
+    "is": "final"
+   },
+   "computed": [
+    {
+     "figure": "53.3",
+     "how": "53284 / 1000"
+    },
+    {
+     "figure": "69.1",
+     "how": "69063 / 1000"
+    },
+    {
+     "figure": "3.2",
+     "how": "3168 / 1000"
+    },
+    {
+     "figure": "5.5",
+     "how": "5456 / 1000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "Montauk Renewables as a whole ran at an operating loss of USD 966 thousand in the third quarter of 2026, though its RNG plants earned USD 9,864 thousand. Its electricity segment lost USD 2,992 thousand, and its head office and other activity lost USD 7,838 thousand.",
+   "kind": "record or published count",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Quarterly report, third quarter 2026",
+   "said": "Three months ended September 30, 2026 RNG REG Total ... Operating segment income (loss) $ 9,864 $ (2,992 ) $ 6,872 Corporate and other operating loss (7,838 ) Total consolidated operating loss $ (966 )",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "date": "2026-11-16",
+    "what": "It is the latest quarter Montauk has reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "Three months ended September 30, 2026 RNG REG Total ... Operating segment income (loss) $ 9,864 $ (2,992 ) $ 6,872 Corporate and other operating loss (7,838 ) Total consolidated operating loss $ (966 )",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "Montauk Renewables sold 13,927 thousand RINs in the third quarter of 2026 and made 1,542 thousand MMBtu (million British thermal units) of RNG, about 9.0 RINs sold for each MMBtu made (computed). At that rate each ten cents off the price of a RIN takes about USD 0.90 off every MMBtu (computed).",
+   "kind": "record or published count",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Quarterly report, third quarter 2026",
+   "said": "2026 Third Quarter 14,063 13,927 99.0% 136 1.0% ... CY RNG production volumes (MMBtu) 1,542 1,445 97 6.7 %",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "date": "2026-11-16",
+    "what": "It sold 99.0% of the RINs it had for sale in the quarter.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "2026 Third Quarter 14,063 13,927 99.0% 136 1.0%",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "is": "final"
+   },
+   "computed": [
+    {
+     "figure": "9.0",
+     "how": "13927 / 1542"
+    },
+    {
+     "figure": "0.90",
+     "how": "13927 / 1542 / 10"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "Montauk Renewables' plant in Turkey, North Carolina, ran into difficulty with engineering reviews and operating requirements in October 2026, which hurt its ability to draw more of its loan. That is what sent it back to its lender.",
+   "kind": "other",
+   "parties": "Montauk Renewables; HASI",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Quarterly report, third quarter 2026",
+   "said": "In October 2026, the Company experienced difficulty in meeting certain engineering review and operational requirements in placing our Turkey, North Carolina facility in service, which has impacted our ability to draw down additional debt under our New Senior Credit Facility. As a result, ... the Company is engaged in active discussions with the Lender of the New Senior Credit Facility and executed a non-binding term sheet to renegotiate the terms",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "date": "2026-11-16",
+    "what": "Montauk says the changes the plant needs will cost about USD 15.0 million and take about three months, and that they start once the loan is amended.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm",
+    "said": "We anticipate these enhancements to take approximately three months to complete from the placement of componentry orders, and cost approximately $15.0 million. We expect to commence these enhancement projects immediately upon execution of the amendment to our New Senior Credit Facility.",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "is": "still open"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-24",
+   "what": "Montauk Renewables counted its shares at USD 1.06 each when it withheld 2,748 of an officer's for tax.",
+   "kind": "other",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526497950/xslF345X06/ownership.xml",
+   "title": "Statement of changes in beneficial ownership, Form 4",
+   "said": "Common Stock 11/24/2026 F 2,748(1) D $1.06 36527 D ... Represents shares withheld by the issuer to satisfy tax withhholding obligations in connection with the vesting of restricted stock units.",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "date": "2026-11-24",
+    "what": "An insider had paid USD 1.45 a share in May 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000095010326007157/xslF345X06/ownership.xml",
+    "said": "Common Stock 05/11/2026 P 17,506 A $1.45(1) 17506 I",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-18",
+   "what": "The Senate passed the farm bill of 2026, H.R. 11270. The American Biogas Council says it recognizes biogas across a broader range of policy, food waste recycling and domestic fertilizer among them.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "US Congress; American Biogas Council",
+   "law": true,
+   "rank": 2,
+   "url": "https://americanbiogascouncil.org/american-biogas-council-applauds-senate-passage-of-farm-bill/",
+   "title": "American Biogas Council Applauds Senate Passage of Farm Bill",
+   "said": "December 18, 2026 – The American Biogas Council (ABC) today applauds the U.S. Senate for passing the bipartisan Farm, Food, and National Security Act of 2026 (H.R. 11270, commonly known as the Farm Bill). ... We’re pleased to see the value of biogas recognized across a broader range of policy areas, including food waste recycling and domestic fertilizer production.",
+   "publisher": "American Biogas Council",
+   "state": {
+    "date": "2026-12-18",
+    "what": "The Agriculture Department praised Congress for passing it, the first full five-year farm bill since 2018.",
+    "url": "https://content.govdelivery.com/accounts/USDAOC/bulletins/436e835",
+    "said": "U.S. Secretary of Agriculture Brooke L. Rollins praised Congress for passing the Farm, Food, and National Security Act of 2026, the first full five-year farm bill since 2018.",
+    "publisher": "US Department of Agriculture",
+    "is": "still open"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-23",
+   "what": "Waga Energy signed an agreement with the owners of the Randolph Farms landfill in Modoc, Indiana, to finance, build and run an RNG plant there for at least 20 years, of up to 407,000 MMBtu (million British thermal units) a year. The two share the revenue.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Waga Energy; Randolph Farms Landfill; Best Way Disposal",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/wp-content/uploads/2023-11-23_PR-Randolph_Farms_WagaEnergy_EN.pdf",
+   "title": "Waga Energy, Randolph Farms Landfill, and Best Way Disposal Launch Second RNG Project in Indiana",
+   "said": "has signed an agreement with Randolph Farms Landfill and Best Way Disposal ... to build an RNG production unit in Modoc, Indiana. ... Waga Energy will finance, build, own, and operate the RNG facility for at least 20 years. ... Waga Energy and Randolph Farms will share the revenues generated by the sale of the RNG. ... produce up to 407,000 MMBtu (120 GWh) of RNG per year at full capacity.",
+   "publisher": "Waga Energy",
+   "state": {
+    "date": "2026-11-23",
+    "what": "The plant is to start in early 2028.",
+    "url": "https://waga-energy.com/wp-content/uploads/2023-11-23_PR-Randolph_Farms_WagaEnergy_EN.pdf",
+    "said": "Commissioning is scheduled for early 2028.",
+    "publisher": "Waga Energy",
+    "is": "still open"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-15",
+   "what": "Waga Energy was chosen to finance, own and run an RNG plant at the Eco-Hill landfill in Atkinson, Illinois, of up to about 610,000 MMBtu (million British thermal units) a year. The gas is burned off today.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Waga Energy; Lakeshore Recycling Systems (LRS)",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/wp-content/uploads/2026-09-15_PR-LRS_Waga-Energy_EN.pdf",
+   "title": "Waga Energy to Produce Renewable Natural Gas at the Eco-Hill Landfill",
+   "said": "Waga Energy has been selected to build, own and operate a Renewable Natural Gas (RNG) production unit at the Eco-Hill Landfill in Atkinson, Illinois ... the facility will be able to produce up to approximately 610,000 MMBtu of RNG per year. ... Waga Energy will finance the unit and market the RNG it produces ... gas captured by the landfill’s existing gas collection system, which is currently flared.",
+   "publisher": "Waga Energy",
+   "state": {
+    "date": "2026-09-15",
+    "what": "The plant is to start in 2028.",
+    "url": "https://waga-energy.com/wp-content/uploads/2026-09-15_PR-LRS_Waga-Energy_EN.pdf",
+    "said": "The unit is expected to reach commercial operation in 2028.",
+    "publisher": "Waga Energy",
+    "is": "still open"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-06",
+   "what": "Waga Energy and Casella Waste Systems started an RNG plant at the Hyland landfill in Angelica, New York, that can make up to 610,000 MMBtu (million British thermal units) a year.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Waga Energy; Casella Waste Systems",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/wp-content/uploads/2026-08-06_PR-Hyland-Commissioning_EN-1.pdf",
+   "title": "Start of Operations of Large-Capacity RNG Facility at Hyland Landfill",
+   "said": "announced the start of operations of the RNG production facility at the Hyland Landfill in Angelica, New York. ... Hyland can generate up to 610,000 MMBtu (180 GWh) of renewable gas annually",
+   "publisher": "Waga Energy",
+   "state": {
+    "date": "2026-08-06",
+    "what": "Waga paid for the plant and runs it for 20 years; the two share the revenue.",
+    "url": "https://waga-energy.com/wp-content/uploads/2026-08-06_PR-Hyland-Commissioning_EN-1.pdf",
+    "said": "Waga Energy deployed the capital required to fully fund the construction of the facility and will own and operate it for 20 years, while Casella and Waga Energy share the revenue generated from RNG sales.",
+    "publisher": "Waga Energy",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-30",
+   "what": "Randolph County, North Carolina, signed a 20-year agreement with Waga Energy, which will finance, own and run an RNG plant at the county's Great Oak landfill, of about 610,000 MMBtu (million British thermal units) a year.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Waga Energy; Randolph County, North Carolina",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/wp-content/uploads/2026-06-30_PR-Randolph-County_Waga-Energy_EN-1.pdf",
+   "title": "Randolph County Selects Waga Energy to Convert Landfill Gas into RNG in North Carolina",
+   "said": "Under this 20-year agreement, Waga Energy will finance, construct, own, and operate an RNG production unit ... The WAGABOX® unit will produce about 610,000 MMBtu (179 GWh) of RNG per year ... The Great Oak Landfill is owned by Randolph County and operated by Waste Management of Carolinas, Inc.",
+   "publisher": "Waga Energy",
+   "state": {
+    "date": "2026-06-30",
+    "what": "The agreement covers development, construction and running of the plant, which is yet to be built.",
+    "url": "https://waga-energy.com/wp-content/uploads/2026-06-30_PR-Randolph-County_Waga-Energy_EN-1.pdf",
+    "said": "announce the signing of a long-term agreement for the development, construction, and operation of an RNG production facility at the Great Oak Landfill",
+    "publisher": "Waga Energy",
+    "is": "still open"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-15",
+   "what": "Lane County, Oregon, chose Waga Energy to build and run an RNG plant at its Short Mountain landfill in Eugene for a first 25 years, of about 407,000 MMBtu (million British thermal units) a year. It replaces engines that have made electricity from the gas.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Waga Energy; Lane County; Emerald People's Utility District",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/wp-content/uploads/2026-01-15_PR_RNG-Project_ShortMountain_WagaEnergy-1.pdf",
+   "title": "Lane County and Emerald People's Utility District Select Waga Energy",
+   "said": "has selected Waga Energy to build, own, operate, and maintain a renewable natural gas (RNG) production unit at the Short Mountain Landfill in Eugene, Oregon. When in operation, the plant is designed to produce about 407,000 MMBtu of RNG per year. ... EPUD selected Waga Energy to generate RNG, replacing the engines at the site. ... for an initial 25- year period.",
+   "publisher": "Waga Energy",
+   "state": {
+    "date": "2026-01-15",
+    "what": "The plant is yet to be built.",
+    "url": "https://waga-energy.com/wp-content/uploads/2026-01-15_PR_RNG-Project_ShortMountain_WagaEnergy-1.pdf",
+    "said": "Once operational, it is able to process up to 2,000 standard cubic feet per minute (scfm) of landfill gas",
+    "publisher": "Waga Energy",
+    "is": "still open"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-12",
+   "what": "Hillsborough County, Florida, chose Waga Energy to build, own and run an RNG plant at its Southeast County landfill for at least 20 years, of up to 610,000 MMBtu (million British thermal units) a year.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Waga Energy; Hillsborough County, Florida",
+   "law": false,
+   "rank": 2,
+   "url": "https://waga-energy.com/wp-content/uploads/2026-01-12_PR_RNG-Project_Hillsborough_WagaEnergyVF-1.pdf",
+   "title": "Hillsborough County Selects Waga Energy to Upgrade Landfill Gas to RNG in Florida",
+   "said": "Hillsborough County has selected Waga Energy to build, own, operate, and maintain a renewable natural gas (RNG) production unit at the Southeast County Landfill in Lithia, Florida. When in operation, the plant will be able to produce up to 610,000 MMBtu of RNG per year. ... delivering gas to the local pipeline for at least 20 years.",
+   "publisher": "Waga Energy",
+   "state": {
+    "date": "2026-01-12",
+    "what": "The plant is yet to be built.",
+    "url": "https://waga-energy.com/wp-content/uploads/2026-01-12_PR_RNG-Project_Hillsborough_WagaEnergyVF-1.pdf",
+    "said": "Once operational, it will be able to process up to 3,000 standard cubic feet per minute (scfm) of landfill gas",
+    "publisher": "Waga Energy",
+    "is": "still open"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://investors.opalfuels.com",
+   "why": "robots answer HTTP 403: OPAL Fuels' own releases; its SEC filings were read instead"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260401234905/en/",
+   "why": "robots timed out: OPAL Fuels' release of 1 April 2026 on its tax credit sale; its first quarter report gives the sale"
+  },
+  {
+   "url": "https://www.cummins.com/news",
+   "why": "HTTP 403: Cummins' releases on the X15N engine, where a count of orders might stand"
+  },
+  {
+   "url": "https://www.aemetis.com/news",
+   "why": "robots shuts the reader out: Aemetis' releases on its tax credit sales of December 2025 and July 2026"
+  },
+  {
+   "url": "https://www.globenewswire.com",
+   "why": "robots answer HTTP 403: the releases of Aemetis and Clean Energy Fuels"
+  },
+  {
+   "url": "https://energy-vision.org",
+   "why": "robots answer HTTP 202: its study of what a gas tractor costs more than a diesel one"
+  },
+  {
+   "url": "https://www.wastedive.com/news/divert-acquires-anaergia-anaerobic-digesters-north-carolina-rhode-island/833110/",
+   "why": "HTTP 403: press on who bought Anaergia's two plants"
+  }
+ ]
+}
