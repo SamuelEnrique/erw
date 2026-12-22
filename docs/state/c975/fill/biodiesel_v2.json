@@ -1,0 +1,172 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "by": "mender of the cells refused in biodiesel_v1",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Western Dubuque Biodiesel",
+   "role": {
+    "value": "Iowa biodiesel maker with one plant, at Farley. The plant can make 45 million gallons a year from soybean oil and made its 500th million gallon in October 2026.",
+    "url": "https://www.iowabiodiesel.org/the-newsroom/ibb-news-releases/western-dubuque-biodiesel-celebrates-a-half-billion-gallons-of-production/",
+    "said": "Western Dubuque Biodiesel, a biodiesel plant in Farley, Iowa, on producing its 500th million gallon of biodiesel in October. ... It has the nameplate capacity to produce 45 million gallons per year, using soybean oil, a locally grown resource.",
+    "publisher": "Iowa Biodiesel Board",
+    "as_of": "2026-11-05"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The same EPA rule cut the standard credit",
+   "date": "2026-04-01",
+   "what": "EPA's rule for 2026 and 2027, published on 1 April 2026, cut the default credit for a gallon of renewable diesel from 1.7 RINs to 1.5, the same as biodiesel, from 1 January 2027. EPA expects most renewable diesel to earn 1.6 in 2027 all the same, since a maker can apply for a higher value.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "EPA",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/04/01/2026-06275.txt",
+   "title": "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027",
+   "said": "[Federal Register Volume 91, Number 62 (Wednesday, April 1, 2026)] ... we expect most renewable diesel will generate 1.6 RINs/gallon in 2027 through the equivalence value application process. ... we are reducing the equivalence value for renewable diesel specified in 40 CFR 80.1415(b) from 1.7 to 1.5 ... We are therefore delaying the effective date for the new equivalence values in this action for renewable diesel (1.5), renewable jet fuel (1.5), and renewable naphtha (1.4) to January 1, 2027. ... an equivalence value of 1.5 for biodiesel",
+   "publisher": "EPA (Federal Register)",
+   "state": {
+    "is": "final",
+    "date": "2026-04-01",
+    "what": "EPA's rule for 2026 and 2027, published on 1 April 2026, cut the default credit for a gallon of renewable diesel from 1.7 RINs to 1.5, the same as biodiesel, from 1 January 2027. EPA expects most renewable diesel to earn 1.6 in 2027 all the same, since a maker can apply for a higher value.",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2026/04/01/2026-06275.txt",
+    "said": "[Federal Register Volume 91, Number 62 (Wednesday, April 1, 2026)] ... we expect most renewable diesel will generate 1.6 RINs/gallon in 2027 through the equivalence value application process. ... we are reducing the equivalence value for renewable diesel specified in 40 CFR 80.1415(b) from 1.7 to 1.5 ... We are therefore delaying the effective date for the new equivalence values in this action for renewable diesel (1.5), renewable jet fuel (1.5), and renewable naphtha (1.4) to January 1, 2027. ... an equivalence value of 1.5 for biodiesel",
+    "publisher": "EPA (Federal Register)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-29",
+   "what": "Senators Grassley and Klobuchar proposed (S. 5583) to extend through 2029 the credit that pays makers of up to 60 million gallons of biodiesel a year USD 0.20 a gallon on their first 15 million gallons.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Chuck Grassley; Amy Klobuchar",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.iowabiodiesel.org/the-newsroom/ibb-news-releases/iowa-biodiesel-producers-and-soybean-farmers-welcome-credit-extension-legislation/",
+   "title": "Iowa Biodiesel Producers and Soybean Farmers Welcome Credit Extension Legislation",
+   "said": "September 29, 2026 ... Today, Sens. Chuck Grassley (R-IA) and Amy Klobuchar (D-MN) introduced bipartisan legislation (S. 5583) to extend the Small Agri-Biodiesel Producer Credit through 2029. U.S. companies that produce up to 60 million gallons of biodiesel per year using domestic agricultural feedstocks can claim this income tax credit of $0.20 per gallon on the first 15 million gallons of production.",
+   "publisher": "Iowa Biodiesel Board",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The credit ends on 31 December 2026 unless Congress extends it.",
+    "url": "https://cleanfuels.org/clean-fuels-applauds-proposal-to-extend-the-small-agri-biodiesel-producer-credit/",
+    "said": "The credit will expire on December 31 this year unless Congress adopts the extension introduced today.",
+    "publisher": "Clean Fuels Alliance America"
+   }
+  },
+  {
+   "gap": "Phillips 66 gave notice to end its supply",
+   "date": "2026-04-02",
+   "what": "Phillips 66 gave notice to end its supply and offtake agreement with XCF Global's Reno plant.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Phillips 66; XCF Global",
+   "law": false,
+   "rank": 2,
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The agreement ended on 1 May 2026. The two sides still disagree over who owns the feedstock and how much Phillips 66 is owed for it, and are in settlement talks.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+    "said": "the P66 Agreement was terminated as of May 1, 2026. ... The parties disagree over whether title to the feedstock has transferred to New Rise Renewables and over the amount that Phillips 66 is owed in connection with the feedstock. As of the date of this filing, New Rise Renewables and Phillips 66 continue to discuss the settlement of this matter. ... Date: November 16, 2026",
+    "publisher": "XCF Global"
+   }
+  },
+  {
+   "gap": "XCF Global announced letters",
+   "date": "2026-12-10",
+   "what": "Two lenders arranged by CFDD gave commitment letters for XCF Global's plants: New Rise CFO SPV 1 for up to USD 191,000,000 at Reno, and Paramount CFO SPV 1 for up to USD 110,000,000 at Paramount and a bridge loan of USD 12,240,000 to buy it.",
+   "kind": "private round or project finance",
+   "parties": "XCF Global; EEME Energy; New Rise CFO SPV 1; Paramount CFO SPV 1; CFDD Advisory Group",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+   "title": "XCF Global report of December 14, 2026",
+   "said": "each dated December 10, 2026 and amending and restating commitment letters entered into on December 7, 2026 ... issued by Paramount CFO SPV 1 LLC ... with CFDD as arranger, for a $12,240,000 bridge loan (the “Bridge Loan”) for the acquisition of the renewable fuels facility at 14700 Downey Avenue, Paramount, California (the “Paramount Facility”), and an up to $110,000,000 take-out sale-leaseback and restart facility ... issued by New Rise CFO SPV 1 LLC (the “New Rise Lender”), with CFDD Advisory Group Inc. (“CFDD”) as arranger, for an up to $191,000,000 New Rise Reno Acquisition, Lease Continuation and Reinstatement Facility",
+   "publisher": "XCF Global",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The company is not a party to the commitment letters and cannot enforce them, and the agreement that would give it rights had not been signed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+    "said": "The Company is not a party to the Commitment Letters and may not rely on or enforce them; its rights will arise only under the Mirror Agreement, which has not yet been entered into. ... Dated: December 14, 2026",
+    "publisher": "XCF Global"
+   }
+  },
+  {
+   "gap": "LanzaJet secured at least USD 20 million",
+   "date": "2026-10-14",
+   "what": "LanzaJet was recapitalized. Future Solution Investments, an affiliate of a large LanzaTech shareholder, bought USD 10,000,000 of senior secured notes. LanzaTech received warrants that would give it 66.67 percent of LanzaJet's fully diluted shares if USD 20,000,000 of the notes is funded, and fewer shares if less is. LanzaTech's chief executive became LanzaJet's interim chief executive.",
+   "kind": "private round or project finance",
+   "parties": "LanzaJet; LanzaTech; Future Solution Investments",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm",
+   "title": "LanzaTech report of October 14, 2026",
+   "said": "Future Solution Investments LLC (“FSI”), an entity affiliated with a large existing stockholder of the Company, as purchaser ... pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date ... LanzaTech would own 66.67% of LanzaJet’s fully diluted shares, assuming $20,000,000 of the Senior Secured Notes is funded ... If less than $20,000,000 of the Senior Secured Notes has been funded, the number of shares of Class Y Stock issuable upon LanzaTech’s exercise of the Class Y Warrant will be reduced ... Jennifer Holmgren, the Company’s Chief Executive Officer, was appointed interim Chief Executive Officer of LanzaJet",
+   "publisher": "LanzaTech",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "On 16 November 2026 the first USD 10.0 million of the notes had been issued. The second USD 10.0 million was still a commitment, on conditions, to be bought by 1 December 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm",
+    "said": "LanzaJet issued $10.0 million aggregate principal amount of senior secured notes (the “FSI Senior Secured Notes”) to FSI on the Tranche 1 Closing Date ... FSI has committed, subject to certain conditions ... to purchase an additional $10.0 million aggregate principal amount of FSI Senior Secured Notes at a subsequent closing to occur on or before December 1, 2026 ... Dated: November 16, 2026",
+    "publisher": "LanzaTech"
+   }
+  },
+  {
+   "gap": "Montana Renewables and the Department of Energy cut",
+   "date": "2026-08-28",
+   "what": "Montana Renewables and the Department of Energy cut the second part of their loan from USD 658.0 million to USD 34.0 million, after a first part of about USD 781.8 million. The whole loan is now at most USD 815.8 million, and the plant's expansion is split into smaller steps.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Montana Renewables; US Department of Energy; Calumet",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+   "title": "Calumet quarterly report for the third quarter of 2026",
+   "said": "the first tranche of approximately $781.8 million disbursed on February 18, 2025 ... On August 28, 2026, MRL and the DOE entered into the First Amendment to the DOE Loan (the \"First Amendment to DOE Loan\"), which reduced the amount available under the second tranche from $658.0 million to $34.0 million ... the project is now structured as a series of smaller, defined scopes of work. ... the Company and DOE reduced the maximum principal amount under the DOE Loan to $815.8 million.",
+   "publisher": "Calumet",
+   "state": {
+    "is": "final",
+    "date": "2026-08-28",
+    "what": "The change is done and the last USD 34.0 million was paid out.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+    "said": "The Company received proceeds of $34.0 million upon completion of the First Amendment to DOE Loan.",
+    "publisher": "Calumet"
+   }
+  },
+  {
+   "gap": "EPA let Chevron's Geismar plant",
+   "date": "2026-07-14",
+   "what": "EPA let Chevron's Geismar plant earn credits on fuels made from CoverCress oil: D4 credits for renewable diesel and jet fuel, and D5 credits only for renewable naphtha and LPG.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "EPA; Chevron; CoverCress",
+   "law": true,
+   "rank": 3,
+   "url": "https://www.epa.gov/system/files/documents/2026-07/reg-chevron-geismar-covercress-renewable-fuel-determination-ltr-2026-07.pdf",
+   "title": "EPA determination letter on the Chevron Geismar CoverCress pathways",
+   "said": "July 14, 2026 ... renewable diesel and jet fuel produced through the Chevron Geismar CoverCress Pathways qualify under the Clean Air Act (CAA) for D code 4 RINs, and renewable naphtha and LPG produced through the Chevron Geismar CoverCress Pathways qualify under the CAA for D code 5 RINs, assuming the fuel meets the definitional and other criteria for renewable fuel",
+   "publisher": "EPA",
+   "state": {
+    "is": "final",
+    "date": "2026-07-14",
+    "what": "EPA let Chevron's Geismar plant earn credits on fuels made from CoverCress oil: D4 credits for renewable diesel and jet fuel, and D5 credits only for renewable naphtha and LPG.",
+    "url": "https://www.epa.gov/system/files/documents/2026-07/reg-chevron-geismar-covercress-renewable-fuel-determination-ltr-2026-07.pdf",
+    "said": "July 14, 2026 ... renewable diesel and jet fuel produced through the Chevron Geismar CoverCress Pathways qualify under the Clean Air Act (CAA) for D code 4 RINs, and renewable naphtha and LPG produced through the Chevron Geismar CoverCress Pathways qualify under the CAA for D code 5 RINs, assuming the fuel meets the definitional and other criteria for renewable fuel",
+    "publisher": "EPA"
+   }
+  }
+ ],
+ "press_only": [],
+ "permission": []
+}

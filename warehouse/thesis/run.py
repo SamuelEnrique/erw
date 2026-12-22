@@ -1780,6 +1780,9 @@ def lead_of_rows(rounds, log):
         when = when.split(" ", 1)[1] if re.match(r"\d{1,2} [A-Z]", when) else when
         who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named", x["investors"]) else ""
         who = f", from {who}" if who and len(who) <= 90 else ""
+        now_ = re.search(r"\b(?:raised|enlarged|increased) to ((?:about |up to |more than )?USD [\d.,]+ (?:million|billion))(?: on (\d{1,2} [A-Z][a-z]+ \d{4}))?", str(x["kind"]))
+        if now_:      # both crude readers: Japan's loan led at its first USD 104 million, "raised to about USD 283 million" in its own row
+            when += f", since raised to {now_.group(1)}"
         kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0].split(",")[0].strip()
         # chain 975 (both renewable gas readers: "the largest deal" of USD 180 million above a row of no stated amount, USD 400 million)
         silent = " with its amount stated" if any(not isinstance(y.get("amount"), str) or not usd_amounts(y["amount"]) for y in rounds) else ""
@@ -3589,6 +3592,28 @@ def says_open(text, s, log, where):
     return text.rstrip() + " " + add
 
 
+_SPAN = r"from (?:[A-Z][a-z]+ )?\d{4} to (?:[A-Z][a-z]+ )?\d{4}"
+
+
+def whole_record(text, s, log, where):
+    """Chain 975 (both crude readers): "the highest of any week from May 2022 to December 2026" of a value that is the highest
+    of the whole series, held since 1991: the high or low is said against all of it."""
+    rec = (s or {}).get("record")
+    pts = [p for p in (s or {}).get("points") or [] if p[1] is not None]
+    if not rec or not pts or not text:
+        return text
+    since = str(rec["from"])[:4]
+    out = text
+    for word, pick, whole in ((r"highest|largest|most", max, rec["high"]), (r"lowest|smallest|fewest", min, rec["low"])):
+        top = pick(pts, key=lambda p: p[1])
+        if str(top[0]) == str(whole[0]):
+            out = re.sub(rf"\b(the (?:{word}) of any (?:week|month|day)) {_SPAN}", rf"\1 since {since}", out)
+            out = re.sub(rf"\b(the (?:{word})) of (?:that|the same) span\b", rf"\1 since {since}", out)
+    if out != text:
+        log(f"    {where}: its high or low is that of the whole series, held from {since}; said so")
+    return out
+
+
 def says_high(text, s, log, where):
     """Chain 975 (both queue readers: a share that "rose" on two of its lowest years, under a chart that falls from 92% to 70%):
     a yearly series far from its highest value, whose Fact names no high, says it."""
@@ -4762,6 +4787,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = says_gaps(said, s, log, f"trend {n} fact")
             said = says_open(said, s, log, f"trend {n} fact")
             said = says_high(said, s, log, f"trend {n} fact")
+            said = whole_record(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
         fact = {"text": said or "not confirmed", "sources": ids}

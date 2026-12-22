@@ -1131,6 +1131,9 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
         raise RuntimeError(f"{len(pts)} values: too few to draw")
     keep = MAX_YEARS if entry.get("freq") in ("annual", "P1Y") else MAX_POINTS
     cut = len(pts) > keep
+    # chain 975 (both crude readers: April 2026's 6,438, the highest week since the count began in 1991, told as "the highest
+    # of any week from May 2022", where the drawn span opens): what the whole of a cut series holds
+    record = {"from": str(pts[0][0]), "high": max(pts, key=lambda p: p[1]), "low": min(pts, key=lambda p: p[1])} if cut else None
     pts = pts[-keep:]
     if counts is not None:      # session 12410 (T9): after the cut, so the first year drawn is never a thin one
         pts = thin_ends(pts, counts, log, entry["id"])
@@ -1140,7 +1143,7 @@ def pull(entry, count, table_dir=None, log=None, raw_dir=None):
     pts, unit, note = ratio_as_percent(pts, unit, note)
     unit = UNIT_WORDS.get(unit, unit)
     return {"id": entry["id"], "source": src, "title": entry["title"], "unit": unit, "freq": entry["freq"], "url": redact(url),
-            "retrieved": retrieved, "points": pts, "cut": cut, "note": note}
+            "retrieved": retrieved, "points": pts, "cut": cut, "note": note, **({"record": record} if record and unit == UNIT_WORDS.get(entry.get("unit") or "", entry.get("unit") or "") else {})}
 
 
 def ratio_as_percent(pts, unit, note=""):
@@ -1233,6 +1236,9 @@ def describe(s, for_writer=False):
             left = f"; the latest is {abs(b[1] / a[1]) * 100:.2g}% of it, say \"less than 1% of\"" if round(c) <= -99 and abs(b[1] / a[1]) < 0.01 else ""
             extra.append(f"{words} {a[0]} to {b[0]}: {c:.0f}% ({c:.1f}%), a difference of {plain(round(b[1] - a[1], 6))}{left}")
     vals = [p for p in pts if p[1] is not None]
+    if s.get("record"):
+        rec = s["record"]
+        extra.append(f"the values above are the latest of a longer series, held from {rec['from'][:10]}; of all of it the highest is {plain(rec['high'][1])} ({str(rec['high'][0])[:10]}) and the lowest {plain(rec['low'][1])} ({str(rec['low'][0])[:10]})")
     recent = annual = False
     if len(vals) >= 3:
         # within the year (monthly, weekly) the period before is a season away: only the year-earlier change is given

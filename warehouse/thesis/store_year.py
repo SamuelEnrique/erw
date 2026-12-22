@@ -119,6 +119,9 @@ def lines(events, checked_ids, since, most_rank=2):
                 twin["what"] = twin["what"].rstrip() + " " + plain(y["what"])
             continue
         what, now = plain(y["what"]), stands(y)
+        due = re.search(r",? with [^.,;]{3,60} due (?:by|on) (\d{1,2} [A-Z][a-z]+ \d{4})\.$", what)
+        if due and due.group(1) in now:      # crude try 1: the day notices are due, told in the event and again in the sentence after it
+            what = what[:due.start()] + "."
         s = y.get("state") or {}
         add = bool(now) and not told(what, now)
         out.append({"date": y["date"], "what": what + (" " + now if add else ""), "sources": list(dict.fromkeys(list(y["ids"]) + (list(s.get("ids") or []) if add else []))), "ev": y})

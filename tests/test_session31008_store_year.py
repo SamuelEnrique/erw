@@ -187,6 +187,12 @@ class AfterTheReaders(unittest.TestCase):
         out = SR.capital(held, got, lambda n: {n.lower()}, "2025-12-21", {"missing": "not_disclosed"}, lambda *_: None)
         self.assertEqual([(x["company"], x["amount"]) for x in out], [("Epsilon", "4 million USD"), ("Beta", {"missing": "not_disclosed"}), ("Alpha", "28 million USD")])
 
+    def test_a_high_of_the_whole_series_is_said_against_all_of_it(self):
+        import run
+        s = {"points": [["2022-05-13", 3000.0], ["2026-04-17", 6438.0], ["2026-12-11", 3900.0]], "record": {"from": "1991-02-08", "high": ["2026-04-17", 6438.0], "low": ["1995-01-06", 0.0]}}
+        said = "It was 6,438, the highest of any week from May 2022 to December 2026, and 3,000 was the lowest of any week from May 2022 to December 2026."
+        self.assertEqual(run.whole_record(said, s, lambda *_: None, ""), "It was 6,438, the highest of any week since 1991, and 3,000 was the lowest of any week from May 2022 to December 2026.")
+
     def test_a_state_that_says_it_happened_is_told(self):
         text = "Energy Fuels said it plans to begin a processing campaign at the White Mesa Mill in Utah in December 2026."
         self.assertFalse(SY.told(text, "Energy Fuels said the campaign had begun in December 2026 and was the mill's current one."))

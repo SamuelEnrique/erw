@@ -1,0 +1,94 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "mender of the cells refused in lng_v2",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Glenfarne",
+   "round": {
+    "date": "2026-07-13",
+    "kind": "investment in its subsidiary Texas LNG Brownsville, for development and early construction, on usual conditions",
+    "amount": "USD 500 million",
+    "investors": "Funds and accounts managed by HPS Investment Partners, part of BlackRock, as lead investors",
+    "url": "https://www.texaslng.com/companynews/news-and-announcements.html",
+    "said": "July 13, 2026: ... Glenfarne Group, LLC (“Glenfarne”) today announced a $500 million investment with lead investors being investment funds and accounts managed by global investment firm, HPS Investment Partners, a part of BlackRock. The investment, which is subject to usual and customary conditions, will support the continued development and early construction works of Texas LNG ... Texas LNG Brownsville LLC (“Texas LNG”), its subsidiary developing the Texas LNG export terminal at the Port of Brownsville",
+    "publisher": "Texas LNG Brownsville LLC (Glenfarne releases)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the releases of 20 January, 13 July and 30 September 2026 call it privately held and name no holder; its own site's robots file could not be read (HTTP 403)"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Rio Grande LNG terminal",
+   "owner": "NextDecade, which operates it, and its partners, with these shares as of 26 January 2026. Train 4: NextDecade 40%, a vehicle of Global Infrastructure Partners 50%, TotalEnergies 10%. Train 5: NextDecade 50%, a vehicle of Global Infrastructure Partners 50%. Trains 1 to 3: a vehicle of Global Infrastructure Partners has at least 46.12% of the economic interest, and ADNOC holds 11.7% through its share of that vehicle",
+   "url": "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf",
+   "said": "a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively, in Rio Grande LNG Train 4 ... NextDecade LNG remains the owner of a 40% membership interest ... acquired a 22.79% interest in GIP V Velocity Acquisition Partners, L.P. ... a minimum of 46.12% economic interest in Rio Grande LNG Intermediate Holdings, LLC ... resulted in ADNOC, through its affiliates, acquiring an 11.7% equity stake in RGLNG ... acquired a 50% membership interest in Rio Grande LNG Train 5 Intermediate Holdings, LLC ... NextDecade LNG remains the owner of a 50% membership interest in RGIH 5 ... NextDecade LNG will continue to operate the Rio Grande LNG Terminal",
+   "publisher": "US Department of Energy"
+  }
+ ],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-10-28",
+   "what": "NextDecade's report for the third quarter of 2026 puts the whole cost of Rio Grande LNG at about USD 18.0 billion for Trains 1 to 3 and about USD 6.7 billion each for Trains 4 and 5, with construction, owner's, contingency and financing costs counted.",
+   "kind": "record or published count",
+   "parties": "NextDecade Corporation",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+   "title": "NextDecade Form 10-Q for the quarter ended 30 September 2026",
+   "said": "Total expected capital costs for Phase 1 are estimated to be approximately $18.0 billion, including estimated EPC costs, owner’s costs, contingencies, and financing costs ... Total expected capital costs for Train 4 are estimated to be approximately $6.7 billion ... Total expected capital costs for Train 5 are estimated to be approximately $6.7 billion ... Date: October 28, 2026",
+   "publisher": "NextDecade Corporation (Form 10-Q)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-28",
+    "what": "All five trains are under construction.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+    "said": "The first five liquefaction trains and related infrastructure (together, “Phase 1”, “Train 4”, and “Train 5”) at the Rio Grande LNG Facility are currently under construction. ... Date: October 28, 2026",
+    "publisher": "NextDecade Corporation (Form 10-Q)"
+   }
+  },
+  {
+   "gap": "Cheniere Energy priced USD 1.2 billion",
+   "date": "2026-11-02",
+   "what": "Cheniere Energy priced USD 1.2 billion of 5.800% senior notes due 2037, for general corporate purposes that may include repaying debt.",
+   "kind": "private round or project finance",
+   "parties": "Cheniere Energy, Inc.",
+   "law": false,
+   "rank": 2,
+   "state": {
+    "is": "followed",
+    "date": "2026-11-17",
+    "what": "Cheniere closed the sale of the USD 1.2 billion of notes, issued at 99.313% of par.",
+    "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526465510/d169303d8k.htm",
+    "said": "On November 17, 2026 (the “Issue Date”), Cheniere Energy, Inc. (“Cheniere”) closed the sale of its previously announced offering of $1.2 billion aggregate principal amount of 5.800% Senior Notes due 2037 (the “Notes”). The Notes were issued at 99.313% of par.",
+    "publisher": "Cheniere Energy, Inc. (Form 8-K)"
+   }
+  },
+  {
+   "gap": "Intervenors asked the US Court of Appeals",
+   "date": "2025-12",
+   "what": "Intervenors asked the US Court of Appeals for the D.C. Circuit to review FERC's renewed authorization of the first five trains of Rio Grande LNG.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; NextDecade Corporation",
+   "law": false,
+   "rank": 2,
+   "state": {
+    "is": "still open",
+    "date": "2026-10-28",
+    "what": "The appeal is undecided; FERC upheld its order again in March 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+    "said": "issued a substantive order on rehearing in March 2026 that reaffirmed its authorization for the first five liquefaction trains ... that appeal remains pending. ... Date: October 28, 2026",
+    "publisher": "NextDecade Corporation (Form 10-Q)"
+   }
+  }
+ ],
+ "press_only": [],
+ "permission": []
+}

@@ -369,7 +369,10 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
             added += [s_ for i in unsaid[c] for s_ in rounds[i].get("sources") or []]
     # 4. no venture round found: say so, and where the tool looked. A sentence on the money, never on the rows (chain
     # 905: "The rows hold no public money" reads as a machine's). A section with no row at all is the writer's (C98)
-    if rounds and not any(ok and is_venture(x) for x, ok in zip(rounds, inside)) and not any(_round_told(s, today) for s in sents):
+    # chain 975 (both crude readers: "No venture or growth round ... was found" two lines above Sixth Street's purchase of over
+    # USD 1.5 billion of Kpler's shares): money for a private company's own shares is told by its row, whatever it is called
+    shares_ = re.compile(r"\bshares? by (?:a |an )?new investors?\b", re.I)
+    if rounds and not any(ok and (is_venture(x) or shares_.search(str(x.get("kind") or ""))) for x, ok in zip(rounds, inside)) and not any(_round_told(s, today) for s in sents):
         at = next((j for j, s in enumerate(sents) if _NONE_FOUND.search(s)), None)
         if at is None:
             line = "No venture or growth round of the twelve months was found." + (f" {looked}" if looked else "")

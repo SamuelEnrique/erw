@@ -1,0 +1,134 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "mender after the second reader's marks on queue_v2",
+ "day": "2026-12-21",
+ "companies": [
+  {
+   "name": "Current Hydro",
+   "role": {
+    "value": "Develops run-of-river hydropower projects at existing dams that make no power today. Its program is to add about 500 MW at dams of the US Army Corps of Engineers.",
+    "url": "https://www.currenthydro.com/",
+    "said": "Current Hydro develops run-of-river hydropower projects at existing non-powered dams ... Current Hydro is advancing a multi-year development program to add approximately 500 MW of new hydropower capacity at existing U.S. Army Corps of Engineers non-powered dams.",
+    "publisher": "Current Hydro",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "its home, about and news pages do not say",
+    "owner": "the same pages name its managers and no owner",
+    "round": "its news page to 20 November 2026 names no financing"
+   }
+  },
+  {
+   "name": "Clearway Energy Group",
+   "role": {
+    "value": "Develops, owns and operates clean power projects, and handles their permitting and interconnection as part of its own development work. It reports 14 GW of gross operating capacity, of which it owns 11 GW, and develops or operates projects in 35 states.",
+    "url": "https://www.clearwayenergygroup.com/",
+    "said": "We develop, own, and operate a growing fleet of clean energy projects across the country. ... 35 States where we develop or operate projects Impact 14 GW Gross operating capacity (we own 11 GW) ... we control all stages of the value chain, from greenfield development to decades of project operations. ... Project development Site diligence, project management, permitting and interconnection",
+    "publisher": "Clearway Energy Group",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Cleanview",
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "its home and about pages name its founder, Michael Thomas, and call it a small, bootstrapped team; neither names an owner",
+    "round": "its home and about pages name no financing"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "FERC ordered CAISO to show why its tariff is still fair with",
+   "date": "2026-06-18",
+   "what": "FERC ordered CAISO to show why its tariff is still fair without rules for studying and serving large loads such as data centers, or to say how it would change it.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "FERC; California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
+   "title": "California Independent System Operator Corporation, Order Instituting Proceeding under Section 206 of the Federal Power Act, Docket No. EL26-71-000",
+   "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable and not unduly discriminatory or preferential without provisions addressing: (a) the application process, study procedures, and ongoing operational requirements that apply to Eligible Customers seeking transmission service on behalf of large loads",
+   "publisher": "Federal Energy Regulatory Commission",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "CAISO answered with a tariff amendment for large loads and asked for it to take effect on 16 February 2027, except for two sections that would start later. California's transmission owners are to set the deposits and security in their own tariffs, and CAISO expects them to deal with study procedures and speculative requests in filings of their own.",
+    "url": "https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf",
+    "said": "November 16, 2026 ... the PTOs will implement just and reasonable deposit, security, reimbursement, and cost-recovery provisions in their own tariffs. ... The PTOs will therefore respond to the Order's findings in their PTO filings. The CAISO expects the PTOs to develop consistent study procedures to be completed within 60 to 90 days, as required by the Commission. The CAISO also expects the PTOs to address network upgrade considerations and deterring speculative requests. ... With the exception of the two sections described below, the CAISO requests that the Commission accept the tariff revisions contained in this filing effective February 16, 2027",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "CAISO held meetings on the results of its Cluster 15 restudy",
+   "date": "2026-05",
+   "what": "CAISO held meetings on the results of its Cluster 15 restudy and told developers what leaving before the next study, expected to begin on 3 July 2026, would cost: the greater of the study deposit or 5% of their estimated network upgrades and, for a project in a merchant zone, 50% of its Merchant Option Deposit as well. A project leaves without penalty if its assigned upgrade costs rose by more than 25% or if its exit does not materially affect the cost or timing of others in the cluster.",
+   "kind": "market design or grid operator's rule",
+   "parties": "CAISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/presentation-2025-reassessment-and-cluster-15-restudy-results-meetings-may-2026.pdf",
+   "title": "2025 Reassessment, Cluster 15 Restudy, Report Meetings by Study Area, May 2026",
+   "said": "Cluster 15 Restudy ... Prior to Interconnection Facilities Study commencement (anticipated date 7/3/26) • Greater of: Study Deposit or 5% of estimated NU, and • 50% of Merchant Option Deposit (for projects in a Merchant Zone) Withdrawals exempt from penalties per Appendix KK Section 3.8.1 • Assigned Network Upgrade costs increased by more than 25% compared to costs identified in the Cluster Study Report, or • Withdrawal does not have a material impact on the cost or timing of any Interconnection Request in the same Cluster",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "By CAISO's count for its present interconnection rules, developers withdrew 8 requests in the second quarter of 2026 and 15 in the third.",
+    "url": "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf",
+    "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... 3.6.1.4 Interconnection Requests Withdrawn (A) IRs Withdrawn during Quarter 0 25 0 37 0 8 15",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05",
+   "what": "GridCARE, whose software looks for spare capacity in the grid so that data centers can connect sooner, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr. National Grid Partners and Future Energy Ventures also took part.",
+   "kind": "private round or project finance",
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "law": false,
+   "rank": 1,
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "title": "FEV participates in GridCARE's $64M Series A led by Sutter Hill Ventures and John Doerr",
+   "said": "15.05.2026 ... The oversubscribed round led by Sutter Hill Ventures and John Doerr ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... GridCARE delivers affordable, sustainable energy by unlocking capacity in the grid we've already built. ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures",
+   "publisher": "Future Energy Ventures (an investor in GridCARE)",
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The round is closed.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures (an investor in GridCARE)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.gridcare.ai/newsroom",
+   "why": "its robots file shuts out Claude's reader by name: not read"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260514546216/en/",
+   "why": "GridCARE's own release of 14 May 2026; the site's robots file did not answer (timeout, several tries): not read"
+  },
+  {
+   "url": "https://www.nationalgridpartners.com/",
+   "why": "its robots file could not be read; the investor's other site, ngpartners.com, was read and does not tell the round"
+  }
+ ],
+ "press_only": [
+  {
+   "what": "The day of GridCARE's Series A, 14 May 2026. The press page of Overture, an investor in it, lists that day a USD 64 million raise by a startup it does not name",
+   "url": "https://www.latitudemedia.com/news/gridcare-raises-oversubscribed-64-million-series-a/"
+  }
+ ]
+}
