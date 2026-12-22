@@ -59,7 +59,7 @@ def aside(key, folder=None):
         return {"companies": [], "ranks": [], "neighbors": {}}
     with open(path, encoding="utf-8") as f:
         got = json.load(f).get(key) or {}
-    return {"companies": got.get("companies") or [], "ranks": got.get("ranks") or [], "neighbors": got.get("neighbors") or {}}
+    return {"companies": got.get("companies") or [], "ranks": got.get("ranks") or [], "neighbors": dict(got.get("neighbors") or {}, **({"offers": got["offers"]} if got.get("offers") else {}))}
 
 
 def set_aside(lst, ev_store, log, folder=None):

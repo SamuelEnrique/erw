@@ -780,6 +780,28 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                     self.assertIn(w, got)
         self.assertIsNone(SR.unlisted(None, "Yellow Cake", {"OTHER": "OTH on NYSE, SEC list of tickers 20261221"}, lambda n: {n.upper()}, "a fund listed on AIM"))
 
+    def test_an_offer_leads_and_a_long_day_is_not_one_line(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        rounds = [{"date": "2026-11-02", "company": "EVgo", "kind": "offer to take the company private, non-binding", "amount": "USD 2.00 per share", "investors": "LS Power Equity Advisors", "sources": ["S1"]},
+                  {"date": "2026-03-12", "company": "WattUp USA", "kind": "structured capital facility", "amount": "at least 130 million USD", "investors": {"missing": "not disclosed"}, "sources": ["S2"]}]
+        lead = R.lead_of_rows(rounds, no, {"offers": {"EVgo": {"millions": 270, "note": "; it is not binding"}}})
+        self.assertTrue(lead["text"].startswith("The largest deal below is the offer for EVgo, by LS Power Equity Advisors: USD 2.00 per share in November 2026, about USD 270 million"), lead["text"])
+        self.assertNotIn("not compared", lead["text"])
+        long_ = "EPA projected what a gallon would cost at the plant gate in 2026 by raw material " + "and in many words " * 12
+        ev_ = lambda what: {"date": "2026-03-27", "what": what + ".", "rank": 1, "ids": ["S5"], "actor": "EPA", "kind": "x"}      # noqa: E731
+        import datetime
+        got = SY.lines([ev_("EPA counted the credits left over from 2024 that could still be used"), ev_(long_.strip())], {"S5"}, datetime.date(2025, 12, 22))
+        self.assertEqual(len(got), 2)
+
+    def test_nearly_all_holds_in_every_month(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        s = {"unit": "pct", "freq": "P1M", "points": [("2025-12-01", 90.0), ("2026-01-01", 47.7), ("2026-02-01", 83.0), ("2026-11-01", 97.0)]}
+        t = "CAISO puts nearly all its curtailed solar down to local congestion"
+        self.assertEqual(R.nearly_all(t, s, no, "t"), "CAISO puts most of its curtailed solar down to local congestion")
+        self.assertEqual(R.nearly_all(t, dict(s, points=[("2026-01-01", 91.0), ("2026-11-01", 97.0)]), no, "t"), t)
+
     def test_one_form_for_the_money(self):
         import run as R
         for old, new in (("2,970,672,573 USD", "2.971 billion USD"), ("400.0 million USD", "400 million USD"), ("up to 191,000,000 USD", "up to 191 million USD"), ("499,000 USD", "499,000 USD"),

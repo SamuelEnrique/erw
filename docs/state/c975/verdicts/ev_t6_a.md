@@ -96,13 +96,13 @@ How I checked: web search worked for two queries, then its shared allowance ran 
 | Voltera | Right | 26 sites, 822 stalls; the release says "expects to end the year with" 26 |
 | LS Power | Right | Family and employee owned |
 | Kempower | Right | North America: EUR 6.9 million, down 59%; 15% against 20% |
-| BTC Power | Could not verify owner | Product launch of 21 December 2026 confirmed; I did not open the page on E.ON |
+| BTC Power | Right | Its own page says it is part of the E.ON group; product launch of 21 December 2026 confirmed |
 | Alpitronic Americas | Right | USD 33.94 million, Fort Mill, February 2027 |
-| Rivian | Could not verify | Filing not opened; the listing is well known |
+| Rivian | Right | Third quarter 2026 filing: over 95% open to other makers |
 | bp pulse | Could not verify owner today | Port count is right within a day (902 now); the ownership sources date from 2024 |
 | Blink Energy | Right | Name, ticker, share merger and charger counts confirmed |
 | Mercedes-Benz High-Power Charging | Right | Joint venture with MN8 confirmed |
-| Pilot | Could not verify owner | Megacharger sites confirmed; Berkshire filing not opened |
+| Pilot | Right | Berkshire bought the last 20% on 16 January 2024; Megacharger sites confirmed |
 | General Motors | Right, badly worded | See fault 10 |
 | Costco | Could not verify | Pages not opened in full; the row is dated June 2025 |
 | SparkCharge | Right, outside the niche | Series A-1 and loan confirmed |

@@ -124,6 +124,10 @@ def lines(events, checked_ids, since, most_rank=2):
         if any(same_event(y, z["ev"]) for z in out):
             continue
         twin = next((z for z in out if len(y["date"]) == 10 and z["date"] == y["date"] and z["ev"]["ids"][:1] == y["ids"][:1] and y.get("actor") and z["ev"].get("actor") == y["actor"]), None)
+        # (renewable diesel try 6, writer and both readers: four of EPA's facts of 27 March 2026 on one line of 200 words): two short
+        # lines are joined; a longer one is a line of its own, which stands or falls by its own weight
+        if twin is not None and not told(twin["what"], plain(y["what"])) and len(f"{twin['what']} {plain(y['what'])}".split()) > 60:
+            twin = None
         if twin is not None:      # EV: one announcement of IONNA and Circle K on two lines
             if not told(twin["what"], plain(y["what"])):
                 twin["what"] = twin["what"].rstrip() + " " + plain(y["what"])

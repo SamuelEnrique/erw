@@ -38,14 +38,14 @@ The sentence before it is close to unreadable: "Leaving aside the companies that
 - EVgo's cut is given without the old range: 1,350 to 1,625 stalls and USD 400 to 430 million of revenue (S20, cited). "By about a fifth" is right (21% at the midpoints).
 
 **F4. Two counts for one thing, not reconciled. Should be mended. (Writer, checks)**
-- Public fast ports at the end of September 2026: 77,269 (Department of Energy) and 80,547 (Transportation Energy Institute), printed two bullets apart with no word on why they differ by 3,278.
+- Public fast ports at the end of September 2026: 77,269 (Department of Energy) and 80,547 (Transportation Energy Institute), the first in the trends and timeline, the second in the timing evidence, with no word on why they differ by 3,278.
 - EVgo: "5,360 ports in the Department of Energy's count" beside "4,020 public stalls" of its own. The difference is mostly the 1,390 eXtend stalls built for partners (S19 gives 5,530 stalls in all). The report does not explain it.
 - The DOE network table (S3) counts charging ports of every level, and Tesla's row was last imported on 11 December 2026, not 21 December. The report calls them all the "count of 21 December 2026" and does not say that they are not fast ports only.
 - Walmart is the odd one out: S3 is cited but its 1,381 ports, more than Rivian's 1,261, are not given.
 
 **F5. Repetition and machine-made wording. Should be mended. (Writer, checks)**
 - LS Power's offer is told five times: capital row, open question, company row, and two timeline entries with the same date, both repeating the special committee. One entry is enough.
-- The 262,649 sales figure and its 39.5% fall appear in full in two timeline entries (12 October and 13 January), and the 39.5% again in the risks. The 77,269 count appears four times. The utility bill example appears twice nearly word for word. Alliance's write-down appears in the risks and in the timeline.
+- The 262,649 sales figure and its 39.5% fall appear in full in two timeline entries (12 October and 13 January), and the 39.5% again in the risks. The 77,269 count appears three times. The utility bill example appears twice nearly word for word. Alliance's write-down appears in the risks and in the timeline.
 - Three "events" are not events: "The Department of Energy's station table counted 77,269", "counted 66,985", "counted 66,700".
 - Numbers spelled out: "about five thousand one hundred ports", "a little over ten thousand ports", "about two hundred and seventy million dollars". No analyst writes this way.
 - "Also an owner or a backer of IONNA" (General Motors). The IONNA row states plainly that GM is one of the eight joint venture partners. The hedge looks like a template.

@@ -170,7 +170,14 @@
    "as": "which charge vehicle fleets and not the public"
   },
   "companies": [],
-  "ranks": []
+  "ranks": [],
+  "offers": {
+   "EVgo": {
+    "millions": 270,
+    "note": "; it is not binding",
+    "why": "the checked event of 2 November 2026: 141,715,720 Class A shares less the 5,882,352 it holds, at USD 2.00"
+   }
+  }
  },
  "queue": {
   "companies": [
@@ -191,7 +198,14 @@
  },
  "biodiesel": {
   "companies": [],
-  "ranks": [],
+  "ranks": [
+   {
+    "date": "2026-03-27",
+    "event": "Biodiesel and renewable diesel are two fuels",
+    "rank": 3,
+    "why": "a definition, told in the scope; no event of the year (both readers of try 6)"
+   }
+  ],
   "neighbors": {
    "names": [
     "LanzaJet"

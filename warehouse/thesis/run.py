@@ -1893,7 +1893,15 @@ def lead_of_rows(rounds, log, neighbors=None):
             ids = list(dict.fromkeys([*ids, *more_[1]["sources"][:2]]))
     # both EV readers of try 5: a facility of USD 130 million led as the largest deal, above an offer for the whole of EVgo at USD 2.00 a share
     by_share = list(dict.fromkeys(str(x["company"]) for x in rounds if isinstance(x.get("amount"), str) and re.search(r"\bper share\b|\ba share\b", x["amount"])))
-    if by_share:
+    whole_ = (neighbors or {}).get("offers") or {}
+    if len(by_share) == 1 and by_share[0] in whole_ and not any(v > whole_[by_share[0]]["millions"] for v in [most_(other), most_(private)]):
+        # both EV readers of try 6: "the largest deal" of USD 130 million above an offer the report itself sizes at about USD 270 million
+        x_ = next(x for x in rounds if x["company"] == by_share[0] and re.search(r"\bshare\b", str(x["amount"])))
+        buyer_ = x_["investors"] if isinstance(x_.get("investors"), str) else ""
+        first_ = (f"The largest deal below is the offer for {by_share[0]}{', by ' + buyer_ if buyer_ else ''}: {x_['amount']} in {iso_in_words(str(x_['date'])[:7])}, about USD {whole_[by_share[0]]['millions']:,} million for the shares it does not hold{whole_[by_share[0]].get('note') or ''}.", x_)
+        said = [first_] + [(t.replace("The largest deal below", "The largest other deal below").replace("the largest deal below", "the largest other deal below"), y) for t, y in said]
+        ids = list(dict.fromkeys([*x_["sources"][:2], *ids]))
+    elif by_share:
         said.append((f"The offer for {' and '.join(by_share)} is priced by the share, so its whole size is not compared here.", None))
     return {"text": " ".join(t for t, _ in said), "sources": ids}
 
@@ -4115,6 +4123,23 @@ def longer_run(title, way, span):
     return f"{subject} {'rose' if way == 'higher' else 'fell'} over {span} from a year before"
 
 
+def nearly_all(title, s, log, where):
+    """Chain 975 (reader b of curtailment try 6: "CAISO puts nearly all its curtailed solar down to local congestion", true of July to
+    November and not of January's 47.7%): "nearly all" stands over a monthly share only when every month of the latest year holds it."""
+    m = re.search(r"\b(?:nearly|almost|virtually) all(?: of)?\b", title or "")
+    pts = [p for p in (s or {}).get("points") or [] if p[1] is not None]
+    if not m or not pts or clean(s.get("unit") or "").lower() not in ("pct", "percent", "%", "ratio") or str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m"):
+        return title
+    big = 1 if clean(s["unit"]).lower() == "ratio" else 100
+    year = [100 * float(p[1]) / big for p in pts if str(p[0])[:4] == str(pts[-1][0])[:4]]
+    if min(year) >= 85:
+        return title
+    word = "most of" if sum(year) / len(year) > 50 else "much of"
+    new = title[:m.start()] + (word[:1].upper() + word[1:] if m.start() == 0 else word) + title[m.end():]
+    log(f"    {where}: {m.group(0)!r} of a share that stood at {min(year):.1f}% in one month of the latest year; written: {new!r}")
+    return new
+
+
 def quarter_so_far(title, fact, s, log, where):
     """Chain 975 (both renewable gas readers of try 4: "The D3 credit's price is below its level of a year before", one week of
     November against one, while the thirteen weeks to it stood 13% above those of the year before): a weekly series whose last
@@ -5348,6 +5373,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             item["title"], told_ = year_so_far(item["title"], item["fact"]["text"], s, log, f"trend {n} title")
             # "1.9 months shorter than in 2024, the highest of any year from 2004 to 2025" reads as if the later year were the highest
             told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?\d{4}), the (highest|lowest|longest|shortest|most|least)\b", r"\1, which was the \2", told_)
+            item["title"] = nearly_all(item["title"], s, log, f"trend {n} title")
             item["title"], told_ = title_says_open(item["title"], told_, [x["fact"]["text"] for x in trends], log, f"trend {n} title")
             item["fact"] = dict(item["fact"], text=told_)
         trends.append(item)
@@ -6415,8 +6441,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         more = [] if len(figs_) >= 4 else [e for e in timing["evidence"] if max(sy_.share(f_["text"], e["text"]) for f_ in figs_) < 0.5]
         timing["evidence"] = [{"text": f_["text"], "sources": f_["sources"]} for f_ in figs_] + more[:3]
         used.update(i for f_ in figs_ for i in f_["sources"])
-    if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
-        log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
+    if getattr(r, "year_events", None) and len(changed) > len(timing["changed"]):      # (wood pellets try 6: five lines gone and no word of it)
+        log(f"    last twelve months: {len(changed)} lines stand, the {len(timing['changed'])} of most weight are listed")
         listed_ = {(x["date"], x["text"]["text"]) for x in timing["changed"]}
         for x in changed:
             if (x["date"], x["text"]["text"]) not in listed_:
