@@ -205,6 +205,54 @@ Figures: `site/data/board.json`, the board's own file as built on 21 December, t
 
 **Two feeds are behind in that file:** ERCOT's day-ahead price stops on 29 November (22 days) and Henry Hub on 24 November (27 days). That is the data's fault, not the design's, and it will show on whichever page is picked.
 
+## Storage, two directions (session 33009)
+
+What the audit found on today's page: 56,772.20 MW to the hundredth, tables cut on a phone, and no short answer first. Both directions open on one sentence and one drawing, and nothing is cut at 390 px.
+
+| | A, "Who has the batteries?" | B, "The night shift." |
+|---|---|---|
+| First screen | Eight places in order, with Texas first by power | The average day of Texas's batteries: filling below the line, giving back above it |
+| The motion is | The fleet growing month by month since January 2015 | The same day growing month by month since December 2024 |
+| Pictures | [1280](storage-a_1280.png), [390](storage-a_390.png), [film](storage-a.mp4) | [1280](storage-b_1280.png), [390](storage-b_390.png), [film](storage-b.mp4) |
+| Strong at | One switch, MW to MWh, moves the lead from Texas to California, which most readers do not expect | Shows what a battery is for without a word of explanation |
+| Weak at | A bar chart of eight rows, five of them small | Texas and California only; California's record here starts in September 2025 |
+
+**Recommendation: A, with B as its second figure.** The page is asked "how much and where" first.
+
+Figures: `storage_buildout_monthly` (EIA-860M of October 2026), `eia930_all_storage` (Texas) and `caiso_battery_storage` (California), through `docs/state/c985/tools/design_infra_data.py`. The eight places add to the US total, 56,772.2 MW. "Would last about 1.7 hours" is MWh over MW, the page's own division, and reads a little low where a plant does not report its MWh. Months under 95 percent of their hours are left out: Texas November 2024, December 2025 and November 2026; California August 2025 and November 2026.
+
+## Curtailment, two directions (session 33010)
+
+What the audit found on today's page: the answer is there but under a long headline, and the charts are too small on both screens.
+
+| | A, "Too much of a good thing." | B, "The season of waste." |
+|---|---|---|
+| First screen | The average day of 2026, hour by hour, sun over wind | A calendar: years down, months across, darker for a larger share turned away |
+| The motion is | The midday hump growing year by year from 2019 | The months filling in order from May 2014 |
+| Pictures | [1280](waste-a_1280.png), [390](waste-a_390.png), [film](waste-a.mp4) | [1280](waste-b_1280.png), [390](waste-b_390.png), [film](waste-b.mp4) |
+| Strong at | Says at a glance that it is a midday, solar matter | Twelve years, two grids and the spring pattern in one picture, with every figure printed on a wide screen |
+| Weak at | California only | On a phone the cells are colour alone; the slider gives each month's figure |
+
+**Recommendation: B, with A under it.** B holds both grids and the share, which is what the audit's sentence needs.
+
+Figures: `site/data/curtailment_profile.json` and `site/data/curtailment/shares.json`, the page's own files, copied. California's January to October 2026 comes to 6.52 percent, as on the page. The same months come to 5.30 million MWh in the hour-of-day file and 5.29 million in the monthly one, 0.2 percent apart; A shows the first.
+
+## Queues, two directions (session 33011)
+
+What the audit found on today's page: all three charts are cut at about 2013 on a phone, so the years that carry the story are missing.
+
+| | A, "Of every hundred." | B, "The wait." |
+|---|---|---|
+| First screen | A hundred squares: 19 built, 71 withdrawn, 10 still open | Eighteen columns, 1.8 years in 2008 to 5.4 in 2025 |
+| The motion is | The hundred being decided one by one | The years arriving one by one |
+| Pictures | [1280](queue-a_1280.png), [390](queue-a_390.png), [film](queue-a.mp4) | [1280](queue-b_1280.png), [390](queue-b_390.png), [film](queue-b.mp4) |
+| Strong at | The one figure people quote, made countable | Shows the wait getting longer, with every year on a phone |
+| Weak at | The order the squares are decided in is only a drawing, and the note says so | Counts only the few that were built |
+
+**Recommendation: A, with B under it.** Both have the same two choosers (where, and what kind of plant) and refuse a group too small to speak for.
+
+Figures: `site/data/queues.json`, the page's own file, from Berkeley Lab's Queued Up, copied. The shares of 18.78, 70.89 and 10.33 percent are rounded to whole squares that add to a hundred.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
