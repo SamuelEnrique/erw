@@ -21,7 +21,10 @@ read.
 
 3. **The gatherer's note**: what was looked for and not found, and what only the press tells. No figure of it may enter the report. When it says that the
    press reports a later turn of a thing the store tells, do not write that the thing still stands: give the store's line with its day, and say in the last
-   section, in one plain line, that a later turn is reported in the press and was not read on a primary page.
+   section, in one plain line, that a later turn is reported in the press and was not read on a primary page. A round or a price whose own page
+   gives no sum is "no sum on the company's own page", never "undisclosed" or "not disclosed": the press may well give one, and where the note
+   says that it does, the row says "a sum is reported in the press and is not used here". Any total of rounds says that it counts only those
+   whose sum a primary page gives, and no ratio is built on a total that a reported round would move.
 
 4. **The cells the second reader refused**, with why. None of them is in the store and no figure of them or of the reader's reason may enter the report.
    They are a warning: where the reason says that a thing has moved on or was counted wrongly, write nothing that the reason contradicts.

@@ -22,10 +22,14 @@ never a guess; to rewrite an event of the store, `gap` is its first eight to twe
 6. **Every figure made by dividing**: what the page says its top includes and its bottom leaves out.
 7. **Every cell the second reader refused last time.** The reason says what the page really says or what came later: open the page and write the cell right,
    with its passage, or leave it out and say why in your note.
-8. **Everything the verdicts name as missing or wrong in fact.** Never take a figure from a verdict: open the page. What only the press tells is listed in
+8. **The law and the courts.** For each rule, notice, tax provision or order the report leans on: was it vacated, stayed, replaced or added to since? One
+   search each, by the rule's own number with "vacated", "rehearing" or "final rule", and one for laws signed in the last 90 days that touch the niche.
+9. **Every round, price or sum the report calls not given.** One search each. When the company's, an investor's or an adviser's own page gives it, it
+   goes in the fill; when only the press does, it is listed in your note, so that the report never calls it undisclosed.
+10. **Everything the verdicts name as missing or wrong in fact.** Never take a figure from a verdict: open the page. What only the press tells is listed in
    your note with its address, and stays out.
 
-About 30 web searches at most (when they are refused, go to pages directly and say how many you had), about 60 minutes.
+About 40 web searches at most (when they are refused, go to pages directly and say how many you had), about 60 minutes.
 
 ## What you write
 

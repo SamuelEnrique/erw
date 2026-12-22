@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; written 21:40 UTC, 22 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 22:01 UTC, 22 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -16,14 +16,14 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Home solar | 6, 6 | 8, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | EV fast charging | 6, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
-| Uranium | 7, 6 | version 1 is being written | Not yet read |
+| Uranium | 7, 6 | 6.5, 6.5 | Not yet: a December law on enrichment plants is missing, and a round is called undisclosed that the press reports. Version 2 under way |
 | Renewable gas | 7, 7 | the store is being brought to today | Not yet read |
-| Time to connect | 7, 6 | version 1 is being written | Not yet read |
-| Curtailment | 6, 6 | version 1 is being written | Not yet read |
-| Queue withdrawals | 6, 6 | the store is being brought to today | Not yet read |
-| Crude exports | 7, 6 | the store is being brought to today | Not yet read |
-| US diesel exports (new) | never seen | its lists are being filled | Not yet read |
-| US coal plants kept open (new) | never seen | its lists are being filled | Not yet read |
+| Time to connect | 7, 6 | 6.5, 6.5 | Not yet: a court struck down the tax notice the report leans on, and the first page sets the tax date against the wrong wait. Version 2 under way |
+| Curtailment | 6, 6 | version 1 is with its readers | Not yet read |
+| Queue withdrawals | 6, 6 | version 1 is with its readers | Not yet read |
+| Crude exports | 7, 6 | version 1 is with its readers | Not yet read |
+| US diesel exports (new) | never seen | its lists are with their second reader | Not yet read |
+| US coal plants kept open (new) | never seen | its lists are with their second reader | Not yet read |
 
 - **One rule is stricter than chain 995's.** Its writers could add a page they opened themselves. You asked for every figure from the store or
   a table, so here a new page goes into the store first and a second reader opens it before a report may use it.
