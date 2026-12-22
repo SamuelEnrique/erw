@@ -2380,7 +2380,7 @@
   },
   {
    "date": "2026-07-14",
-   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and a study group of the Southwest Power Pool that left on seeing its results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. Those that began operating had waited a median of 4.8 years, down from 5.5.",
+   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and projects of a Southwest Power Pool study group that left once they saw their study results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. GridTracker reads this as weak projects leaving earlier, which FERC's Order No. 2023 was meant to bring about. Those that began operating had waited a median of 4.8 years, down from 5.5.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "GridTracker; PJM Interconnection; Southwest Power Pool; Midcontinent ISO",
@@ -2390,13 +2390,13 @@
      "title": "Queues Are Healing: What's Happened So Far In 2026",
      "page_age": "",
      "passages": [
-      "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals"
+      "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 4.8 years from queue entry, down from 5.5 years ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals ... Studies are flagging non-viable projects earlier, and developers are cutting their losses sooner. That was the design intent of FERC Order 2023. It appears to be working."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 2",
+      "by": "second reader, queue 3pb",
       "day": "2026-12-22"
      }
     }
@@ -2406,9 +2406,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals",
+   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 4.8 years from queue entry, down from 5.5 years ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals ... Studies are flagging non-viable projects earlier, and developers are cutting their losses sooner. That was the design intent of FERC Order 2023. It appears to be working.",
    "checked": {
-    "by": "second reader, queue 2",
+    "by": "second reader, queue 3pb",
     "day": "2026-12-22"
    },
    "state": {
@@ -2422,7 +2422,7 @@
     "publisher": "GridTracker (Interconnection.fyi)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 3p",
+     "by": "second reader, queue 3pb",
      "day": "2026-12-22"
     }
    }
@@ -2585,6 +2585,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, queue 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-29",
+   "what": "Duke Energy agreed with the Interior Department to give up its offshore wind lease in the Carolina Long Bay area, valued at USD 129 million, for a partial reimbursement. It is to put the same amount into more generating capacity for its customers in the Carolinas.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "US Department of the Interior; Duke Energy",
+   "sources": [
+    {
+     "url": "https://www.doi.gov/node/67266",
+     "title": "Interior Announces an Energy Agreement to Strengthen American Energy Security and Lower Costs in North Carolina",
+     "page_age": "",
+     "passages": [
+      "06/29/2026 ... Today, the Department of the Interior announced a settlement agreement with Duke Energy ... As part of the settlement agreement, Duke will voluntarily terminate its offshore wind lease located in the Carolina Long Bay area valued at $129 million and reinvest that same amount in additional generating capacity to better serve its customers in the Carolinas. ... This landmark settlement agreement provides partial reimbursement for an offshore wind lease"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 3pb",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "06/29/2026 ... Today, the Department of the Interior announced a settlement agreement with Duke Energy ... As part of the settlement agreement, Duke will voluntarily terminate its offshore wind lease located in the Carolina Long Bay area valued at $129 million and reinvest that same amount in additional generating capacity to better serve its customers in the Carolinas. ... This landmark settlement agreement provides partial reimbursement for an offshore wind lease",
+   "checked": {
+    "by": "second reader, queue 3pb",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-22",
+    "what": "The eight states that sued on 22 September 2026 over other offshore wind leases name this agreement in their complaint among those they call unlawful.",
+    "pages": [
+     "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf"
+    ],
+    "said": "Filed 09/22/26 ... C. Other Settlement Agreements ... this time for Duke Energy’s former lease in the Carolina Long Bay ... In total, as of September 22, 2026, Federal Defendants have unlawfully agreed to pay more than $4 billion of taxpayer money",
+    "publisher": "State of New York and seven other states (their complaint)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 3pb",
      "day": "2026-12-22"
     }
    }
@@ -3779,7 +3828,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 3p",
+      "by": "second reader, queue 3pb",
       "day": "2026-12-22"
      }
     }
@@ -3791,11 +3840,23 @@
    "read": "2026-12-22",
    "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... closing 60 days after the date that SPP posts the initial GRID-C rate ... SPP states that it expects to post the initial GRID-C rate by the end of 2026. ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually.",
    "checked": {
-    "by": "second reader, queue 3p",
+    "by": "second reader, queue 3pb",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The first charge has been posted: the operator's page on the process, as read on 22 December 2026, lists the official rates among its documents. The page does not show the day of the posting.",
+    "pages": [
+     "https://www.spp.org/engineering/consolidated-planning-process/"
+    ],
+    "said": "SPP Consolidated Planning Process (CPP) ... RELATED DOCUMENTS ... GRID-C_Official_Rates_Posting",
+    "publisher": "Southwest Power Pool",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 3pb",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4208,7 +4269,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 3p",
+      "by": "second reader, queue 3pb",
       "day": "2026-12-22"
      }
     }
@@ -4220,11 +4281,23 @@
    "read": "2026-12-22",
    "said": "no recent natural gas projects completed all studies in our ... sample ... Natural gas projects that have ... recently withdrawn from the interconnection ... queue do not seem to do so primarily for cost ... reasons ($219/kW), especially as projects ... that completed the study process in 2011- ... 2017 have similar costs ($213/kW)",
    "checked": {
-    "by": "second reader, queue 3p",
+    "by": "second reader, queue 3pb",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-02",
+    "what": "The report stands as published. Its mean for the gas projects that withdrew lately is from studies of 2018 to 2024.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
+    ],
+    "said": "Averages represent 2018-2024 studies for complete (left) and all (right) projects.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 3pb",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4595,8 +4668,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-03-13 FERC accepted the Southwest Power Pool's Consolidated Planning Process: told once, and no later held line says where it stands",
-  "2026-02 Gas projects that left the queue lately do not: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

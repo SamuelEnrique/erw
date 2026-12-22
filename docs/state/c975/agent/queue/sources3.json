@@ -451,11 +451,13 @@
   "read": "2026-12-22",
   "said": [
    "As of September 22, 2026, Federal Defendants have, in violation of law, committed to pay more than $4 billion in taxpayer money from the Judgment Fund to cancel offshore wind leases in return for reinvestment of the money in oil and gas development and other energy projects",
+   "Filed 09/22/26 ... C. Other Settlement Agreements ... this time for Duke Energy’s former lease in the Carolina Long Bay ... In total, as of September 22, 2026, Federal Defendants have unlawfully agreed to pay more than $4 billion of taxpayer money",
    "Filed 09/22/26 ... UNITED STATES DISTRICT COURT FOR THE DISTRICT OF MAINE STATE OF NEW YORK ... STATE OF NEW JERSEY ... STATE OF CONNECTICUT ... STATE OF DELAWARE ... STATE OF MAINE ... COMMONWEALTH OF MASSACHUSETTS ... STATE OF RHODE ISLAND ... STATE OF VERMONT ... OCS-A 0542, OCS-A 0562, and OCS-A 0567 (the Leases) ... one lease comprising approximately 84,000 acres in the New York Bight ... two leases comprising approximately 216,000 acres in the Gulf of Maine ... Vacating the Lease cancellations and Settlement Agreements",
    "with French energy company TotalEnergies to terminate both of its offshore wind leases on the Outer Continental Shelf in exchange for a payment of $928 million ... the amount the company’s subsidiaries originally paid for the leases ... and a commitment by TotalEnergies to reinvest that $928 million in oil and gas development. ... In March 2026, Interior announced that it had reached an agreement with TotalEnergies to cancel its wind leases off the coast of New York and North Carolina."
   ],
   "claims": [
    "Eight states that sued over offshore wind leases said that by 22 September 2026 the federal government had agreed to pay developers more than USD 4 billion to cancel such leases. The count is theirs, and so is the claim that the payments, from a fund for judgments and settlements, are unlawful.",
+   "The eight states that sued on 22 September 2026 over other offshore wind leases name this agreement in their complaint among those they call unlawful.",
    "Eight states, New York first among them, sued on 22 September 2026 in the federal court in Maine to undo the cancellation of three of the leases: one in the New York Bight and two in the Gulf of Maine.",
    "The Interior Department announced its first agreement to pay an offshore wind developer to give up its leases. TotalEnergies is to be paid USD 928 million, what its subsidiaries had paid for two leases off New York and North Carolina, and to put as much into oil and gas development. The eight states that sued over later agreements tell it so in their complaint."
   ]
@@ -737,13 +739,13 @@
   "publisher": "GridTracker (Interconnection.fyi)",
   "read": "2026-12-22",
   "said": [
-   "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals",
+   "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 4.8 years from queue entry, down from 5.5 years ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals ... Studies are flagging non-viable projects earlier, and developers are cutting their losses sooner. That was the design intent of FERC Order 2023. It appears to be working.",
    "Offshore wind, already cut nearly in half last year, fell another 58% and now totals 6.9 GW nationwide.",
    "Jul 14, 2026 ... Active gas capacity climbed from 247 GW to 305 GW ... And while gas projects grow in abundance, they also tend to be the most resilient, completing at much higher rates than solar, storage, and wind projects.",
    "Jul 14, 2026 ... Withdrawals slowed to 245 GW across 1,319 projects. ... the half-year total of 245 GW runs well behind 2025, when 283 GW exited in the first six months"
   ],
   "claims": [
-   "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and a study group of the Southwest Power Pool that left on seeing its results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. Those that began operating had waited a median of 4.8 years, down from 5.5.",
+   "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and projects of a Southwest Power Pool study group that left once they saw their study results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. GridTracker reads this as weak projects leaving earlier, which FERC's Order No. 2023 was meant to bring about. Those that began operating had waited a median of 4.8 years, down from 5.5.",
    "The offshore wind capacity waiting in US queues was cut nearly in half in 2025 and fell another 58% in the first half of 2026, to 6.9 GW nationwide, GridTracker reported.",
    "GridTracker reported in July 2026 that gas projects are completed at much higher rates than solar, storage and wind projects. The gas capacity in the queues grew from 247 GW to 305 GW in the first half of 2026.",
    "Withdrawals slowed in the first half of 2026: GridTracker counted 245 GW, against 283 GW a year before."
@@ -807,6 +809,18 @@
   ],
   "claims": [
    "The construction deadline that Public Law 119-21 set for wind and solar projects passed. A project that had not begun construction by 4 July 2026 earns the clean electricity credits only if it is in service by the end of 2027."
+  ]
+ },
+ "S133": {
+  "url": "https://www.doi.gov/node/67266",
+  "title": "Interior Announces an Energy Agreement to Strengthen American Energy Security and Lower Costs in North Carolina",
+  "publisher": "",
+  "read": "2026-12-22",
+  "said": [
+   "06/29/2026 ... Today, the Department of the Interior announced a settlement agreement with Duke Energy ... As part of the settlement agreement, Duke will voluntarily terminate its offshore wind lease located in the Carolina Long Bay area valued at $129 million and reinvest that same amount in additional generating capacity to better serve its customers in the Carolinas. ... This landmark settlement agreement provides partial reimbursement for an offshore wind lease"
+  ],
+  "claims": [
+   "Duke Energy agreed with the Interior Department to give up its offshore wind lease in the Carolina Long Bay area, valued at USD 129 million, for a partial reimbursement. It is to put the same amount into more generating capacity for its customers in the Carolinas."
   ]
  },
  "S38": {
@@ -1190,6 +1204,18 @@
    "FERC accepted the Southwest Power Pool's Consolidated Planning Process, under which a developer knows its main grid charge before it applies. The charge, called GRID-C, is set per megawatt and published before each year's requests. Once a project has passed the decision point, the security it posted for the charge is not refunded. FERC expects the higher security to reduce speculative requests. The first charge was still to come: the operator expected to post it by the end of 2026, and its first window for requests is to close 60 days after that."
   ]
  },
+ "S134": {
+  "url": "https://www.spp.org/engineering/consolidated-planning-process/",
+  "title": "",
+  "publisher": "Southwest Power Pool",
+  "read": "2026-12-22",
+  "said": [
+   "SPP Consolidated Planning Process (CPP) ... RELATED DOCUMENTS ... GRID-C_Official_Rates_Posting"
+  ],
+  "claims": [
+   "The first charge has been posted: the operator's page on the process, as read on 22 December 2026, lists the official rates among its documents. The page does not show the day of the posting."
+  ]
+ },
  "S59": {
   "url": "https://www.energy.gov/oe/grid-resilience-and-innovation-partnerships-grip-program",
   "title": "Grid Resilience and Innovation Partnerships (GRIP) Program",
@@ -1276,14 +1302,16 @@
    "Recent average interconnection costs ... for complete projects are lowest in BPA ($56/kW) and highest in DEC ($497/kW).",
    "The cost sample analyzed here represents 55% of all recent generators and storage requesting interconnection in 5 BAs (Pacificorp, BPA, Duke Progress/Carolinas/Florida) from 2020 to 2024. ... We rely on mean statistics ... as they allow for summation of partial data (e.g. POI and Network costs). Most trends presented here also hold when looking at typical (median) projects.",
    "Aggregate interconnection cost sample has 41% coverage relative to all interconnection requests since ... 2000, ranging from 18% in BPA to 76% in DEC",
-   "no recent natural gas projects completed all studies in our ... sample ... Natural gas projects that have ... recently withdrawn from the interconnection ... queue do not seem to do so primarily for cost ... reasons ($219/kW), especially as projects ... that completed the study process in 2011- ... 2017 have similar costs ($213/kW)"
+   "no recent natural gas projects completed all studies in our ... sample ... Natural gas projects that have ... recently withdrawn from the interconnection ... queue do not seem to do so primarily for cost ... reasons ($219/kW), especially as projects ... that completed the study process in 2011- ... 2017 have similar costs ($213/kW)",
+   "Averages represent 2018-2024 studies for complete (left) and all (right) projects."
   ],
   "claims": [
    "Projects that left the queue had been quoted more than three times the connection cost of those that completed their studies, Berkeley Lab found in five areas outside the regional grid operators: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. In studies of 2018 to 2024 the mean quoted cost was USD 671 per kilowatt (kW) for withdrawn projects, USD 294 for active ones and USD 194 for completed ones, all in dollars of 2024. PacifiCorp's projects weigh most in these means. The quote is not the developer's final cost: the part for the wider network, 85% of the total in those years, is often paid back over up to 20 years, but only to a project that is built.",
    "The report stands as published. The areas differ widely: for projects with completed studies the recent mean was lowest at Bonneville, USD 56 per kW, and highest at Duke Energy Carolinas, USD 497.",
    "Berkeley Lab's cost figures by project status rest on a sample. It holds 55% of the recent generation and storage requests, those of 2020 to 2024, in five areas: PacifiCorp, the Bonneville Power Administration and three Duke Energy areas. The lab uses means because its data are partly incomplete, and says that most of the trends also hold for the median project.",
    "Over all requests since 2000 the sample covers 41%, from 18% at Bonneville to 76% at Duke Energy Carolinas.",
-   "Gas projects that left the queue lately do not seem to have gone mainly over cost, Berkeley Lab found in the same five areas. They had been quoted USD 219 per kilowatt in the mean, about what gas projects that completed their studies in 2011 to 2017 were, USD 213. No gas project of its recent sample completed all its studies."
+   "Gas projects that left the queue lately do not seem to have gone mainly over cost, Berkeley Lab found in the same five areas. They had been quoted USD 219 per kilowatt in the mean, about what gas projects that completed their studies in 2011 to 2017 were, USD 213. No gas project of its recent sample completed all its studies.",
+   "The report stands as published. Its mean for the gas projects that withdrew lately is from studies of 2018 to 2024."
   ]
  },
  "S66": {

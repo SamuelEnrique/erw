@@ -1,0 +1,52 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "gatherer, rng 3pb",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "EPA's percentage standards for 2026 and 2027 do allow for exempted small",
+   "date": "2026-04-01",
+   "what": "EPA's percentage standards for 2026 and 2027 do allow for exempted small refineries. They take out the average of 2022 to 2024, 4.35 billion gallons of gasoline and 3.20 billion gallons of diesel, as the exempt fuel of each year. EPA does not plan to revise the percentages if the exemptions turn out otherwise.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Environmental Protection Agency",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+   "title": "Renewable Fuel Standard: standards for 2026 and 2027, final rule, 91 FR, 1 April 2026",
+   "said": "a three-year average of the actual exempted gasoline and diesel volumes from 2022-2024 (4.35 billion gallons of gasoline and 3.20 billion gallons of diesel). We believe this projection is an appropriate estimate of exempted gasoline and diesel for 2026 and 2027 as well ... we do not plan to revise the percentage standards for 2026 and 2027 to account for any subsequent changes to our approach to evaluating SRE petitions or other inaccuracies in the projection of exempt volumes of gasoline and diesel.",
+   "publisher": "Environmental Protection Agency (Federal Register)",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-16",
+    "what": "EPA proposed revised percentages for 2026 and 2027 after the exemptions of 2025 came out larger than it had projected. The proposal changes only the volumes added back for exemptions and keeps the other values; the cellulosic percentages stay at 0.79% for 2026 and 0.84% for 2027. It is still a proposal.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+    "said": "(Friday, October 16, 2026) ... in response to an unanticipated event--the significantly higher-than- projected volume of 2025 SREs ... The EPA used the same values from the Set 2 Rule for the variables in these formulas other than the SRE reallocation volume (SRERV) to calculate the co-proposed revised percentage standards for 2026 and 2027 ... Existing RFS standards Equal reallocation 2027 reallocation ... Cellulosic biofuel................ 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%",
+    "publisher": "Environmental Protection Agency (Federal Register)"
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "OPAL Fuels' adjusted earnings for the third quarter of 2025, the quarter it compares 2026 with, add back an expense for renewable energy certificates (RECs) that belonged to the Section 45Z output of the first and second quarters. The note stands under the table of 2025, not of 2026, and does not state the amount apart.",
+   "kind": "record or published count",
+   "parties": "OPAL Fuels",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+   "title": "OPAL Fuels third quarter 2026 results",
+   "said": "Reconciliation of GAAP Net Income (Loss) to Adjusted EBITDA For the Three and Nine Months Ended September 30, 2025 ... Fair value changes and non-recurring charges (3) ... (3) Includes changes in the fair value and one-time, non-recurring charges and REC expense recognized in Q3 related to Q1/Q2 45Z generation",
+   "publisher": "OPAL Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "The figures of 2025 were published again beside those of 2026 in the results of 9 November 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm",
+    "said": "(November 9, 2026) ... For the Three and Nine Months Ended September 30, 2025 ... (3) Includes changes in the fair value and one-time, non-recurring charges and REC expense recognized in Q3 related to Q1/Q2 45Z generation",
+    "publisher": "OPAL Fuels (SEC filing)"
+   }
+  }
+ ]
+}

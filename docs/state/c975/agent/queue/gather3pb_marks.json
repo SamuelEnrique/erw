@@ -1,0 +1,38 @@
+{
+ "by": "second reader, queue 3pb",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Note: the complaint tells of this agreement under \"Other Settlement Agreements\" and puts it in its total of payments \"unlawfully agreed\"; it does not ask the court to undo it. It misstates the day of the agreement, which is 29 June 2026 by Interior's release."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Note: that the charge is published before each year's requests stands in a commissioner's concurrence, not in the order's own findings."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "Note: the page shows only the file's name; the file itself could not be read, so neither the charge nor the day is confirmed."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
