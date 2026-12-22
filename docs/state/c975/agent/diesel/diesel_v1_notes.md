@@ -15,4 +15,4 @@ Unsure of:
 - Barrels in a tonne (7.38) come from two rounded prices on one Kpler page (S32).
 - Valero's guide with the credit added back is USD 3.32 under EIA's third-quarter price; not explained by either page.
 - The 880 kb/d gap sets November against 2025 averages; the US +260 is March to November. The report says so.
-- Three things from the press (president on a ban, the Citgo appeal, Spot Ship) are told with paper and month. The first two also stand on the first page. The terminal at Pascagoula was left out: the gatherer's note gives no month.
+- Two things from the press (president on a ban, the Citgo appeal) are told with paper and month, also on the first page. Spot Ship was taken out after the proof: neither the store nor the note says what it does. Pascagoula was left out: no month.
