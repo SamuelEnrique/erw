@@ -537,7 +537,7 @@ def tell_later(trends, later, events, checked_ids, log):
     return trends
 
 
-NO_ROUND_FOUND = "no round found on its own pages"
+NO_ROUND_FOUND = "none found"      # (six readers of geothermal: "on its own pages" is the tool talking of itself)
 
 
 # (all four readers of queue and time to connect try 6: "No US listing" reports a lookup, and the reader wants public or private)

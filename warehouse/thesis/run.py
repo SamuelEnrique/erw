@@ -1947,7 +1947,7 @@ def buyers_words(row):
     elif re.search(r"\bsales? of tax credits\b", kind):
         who = "buyers of the credits, none named"
     elif row.get("sources"):
-        who = "not named on the page cited" if len(row["sources"]) == 1 else "not named on the pages cited"
+        who = "not named"      # (all six readers of geothermal tries 3 to 5: "on the page cited" is the tool talking of itself)
     else:
         return row
     return dict(row, investors=who)
@@ -2817,7 +2817,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         n, new = x.get("n"), clean(x.get("title") or "").rstrip(".")
         if isinstance(n, int) and n in series and 1 <= n <= len(m1["trends"]) and 12 <= len(new) <= 110 and not re.search(r"\d", re.sub(r"\b(?:19|20)\d\d\b", "", new)) \
                 and not NOT_SHOWN_SUBJECT.search(new) and since_first(new, series[n]) and since_first(new, series[n]) != m1["trends"][n - 1]["title"]:
-            new = since_first(new, series[n])
+            new = year_before_named(since_first(new, series[n]), series[n])
             log(f"  trend {n}: titled again beside its series: {m1['trends'][n - 1]['title']!r} -> {new!r}")
             m1["trends"][n - 1]["title"] = new
     # policy: the policy monitor's tables first (policy_actions), the small model picks those that bear on the niche
@@ -4947,6 +4947,16 @@ def since_first(title, s):
         return ""
     per = "year" if str(s.get("freq", "")).upper() == "P1Y" else "month" if str(s.get("freq", "")).upper() in ("P1M", "MONTHLY") else "period"
     return re.sub(r"\bthan ever(?: before)?\b", f"than in any {per} since {str(pts[0][0])[:4]}", title, flags=re.I)
+
+
+def year_before_named(title, s):
+    """Chain 975 (reader a of geothermal try 5: "Less new geothermal capacity started than in the year before" names no year): the
+    year before is told by its number, after the year it is set against."""
+    pts = [p for p in s.get("points") or [] if p[1] is not None]
+    if len(pts) < 2 or str(s.get("freq", "")).upper() != "P1Y" or re.search(r"\b20\d\d\b", title or ""):
+        return title
+    last = int(str(pts[-1][0])[:4])
+    return re.sub(r"\bthan (?:in )?(?:the|a) year (?:before|earlier)\b", f"in {last} than in {last - 1}", title or "")
 
 
 def last_year_words(text, points_of, year):

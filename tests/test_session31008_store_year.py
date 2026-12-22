@@ -1100,12 +1100,14 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.since_first("Projects asked for far more connections than ever before", s), "Projects asked for far more connections than in any year since 2001")
         self.assertEqual(R.since_first("Bids are higher than ever", {"freq": "P1Y", "points": [["2008-01-01", 28], ["2024-01-01", 1], ["2025-01-01", 18]]}), "")
         self.assertEqual(R.since_first("Bids rose", s), "Bids rose")
+        self.assertEqual(R.year_before_named("Less new capacity started than in the year before", s), "Less new capacity started in 2025 than in 2024")
+        self.assertEqual(R.year_before_named("Less started in 2025 than in the year before", s), "Less started in 2025 than in the year before")
         self.assertEqual(R.last_year_words("Requests reached a high in 2025.", [s["points"]], 2026), "Requests reached a high last year.")
         self.assertEqual(R.last_year_words("Requests reached a high in 2024.", [s["points"]], 2026), "Requests reached a high in 2024.")
         said = "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020, and 36% less than in 2008, the highest year. More came."
         self.assertEqual(R.without_far_percent(said), "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020. More came.")
         row = {"kind": "debt financing", "investors": "not disclosed; BBVA is the arranger", "sources": ["S1"]}
-        self.assertEqual(R.buyers_words(row)["investors"], "not named on the page cited; BBVA is the arranger")
+        self.assertEqual(R.buyers_words(row)["investors"], "not named; BBVA is the arranger")
 
         class Run:
             def texts_of(self, ids):
