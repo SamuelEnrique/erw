@@ -28,8 +28,8 @@ thing only, step 4's sentences. About 25 minutes.
    itself may say it. Open each page the sentence cites (`python warehouse/thesis/read_page.py ADDRESS --find "word|word"`, the address from the sources file; most
    are read from the copy kept) and look. Diesel's first report said a pipeline had "no date given" and that "the pages cited give no cause" for a fall: the cited
    release gave 2029, and the cited forecast gave two causes. Its first reader stopped at both. Look also at the title of each page a first-page finding rests on:
-   a report that leaves out its main source's headline fails too. What the page says and the store does not: quote it with its address, for the next gathering;
-   the smallest true rewording now is to take the "not given" out.
+   a report that leaves out its main source's headline fails too. What the page says and the store does not: quote it with its address and the words
+   NOT IN THE STORE, so that it is gathered before the report is mended; the smallest true rewording without it is to take the "not given" out.
 5. Any sentence that a stranger must read twice, and any name or term used before it is explained: quote it.
 
 ## What to write

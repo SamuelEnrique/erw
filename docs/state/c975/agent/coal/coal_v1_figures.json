@@ -4113,36 +4113,6 @@
    }
   },
   {
-   "name": "tva2",
-   "figure": "1,942.0",
-   "what": "Kingston 1 to 6 and Cumberland 1, MW",
-   "how": "a+b",
-   "in": {
-    "a": [
-     "mw_kingston16",
-     "all"
-    ],
-    "b": [
-     "mw_cumb1",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "two_left",
-   "figure": "16,336.5",
-   "what": "listed for 2027 and 2028 without them, MW",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "two"
-    ],
-    "b": [
-     "tva2"
-    ]
-   }
-  },
-  {
    "name": "soft",
    "figure": "7,592.8",
    "what": "listed capacity under an order or with a date since passed, MW",

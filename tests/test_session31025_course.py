@@ -212,7 +212,18 @@ class TheCourse(unittest.TestCase):
                 put(at("zz_v2.md"), report("It sold 120 MW [S1]."))
                 put(at("zz_v2_figures.json"), FIG)
                 self.step(c)
-                put(at("zz_v2_proof.md"), "CLEAN\n")
+                put(at("zz_v2_proof.md"), "1 TO MEND\n\n1. The cost is not given: its page says $600 million. NOT IN THE STORE\n")
+                self.assertIn("more2p.md", self.step(c)[0][0])      # a fact the proof found on a cited page goes into the store first, by the same door
+                late = json.loads(json.dumps(again))
+                late["what"] = "On 2 May the agency approved the Baytown plant, of 480 MW, at a cost of USD 600 million."
+                put(at("gather2p.json"), dict(fill, by="editor", events=[late]))
+                self.assertIn("mark2p.md", self.step(c)[0][0])
+                put(at("gather2p_marks.json"), {"by": "second reader", "day": "2026-12-22", "marks": {"e1": {"mark": "right"}, "e1.state": {"mark": "right"}}})
+                self.assertIn("answer2.md", self.step(c)[0][0])
+                self.assertIn("at a cost of USD 600 million", open(at("store2.md"), encoding="utf-8").read())
+                self.assertIn("gather2p.json", open(at("answer2.md"), encoding="utf-8").read())
+                self.assertIn("answer2.md", self.step(c)[0][0])      # and once only
+                put(at("zz_v2_proof_done.md"), "1. mended\n")
                 for t in self.step(c):
                     put(t[1], "**SHOW, 8 of 10**\n")
                 got = self.step(c)

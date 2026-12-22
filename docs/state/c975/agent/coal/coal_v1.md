@@ -5,7 +5,7 @@ Geography United States | written 22 December 2026 | 108 sources cited | every f
 
 1. **The coal fleet has almost stopped shrinking.** Capacity in operation fell from 286,082.7 MW in 2015 to 169,851.7 MW in 2025, on average 11,623 MW a year [a] [T1]. From December 2025 to October 2026, ten months, it fell by 808.0 MW, on preliminary figures [a] [T2, S1]; the pages do not say which units that is. Owners had planned to close 8.5 GW in 2025 and closed 2.6 GW [S42]; they planned to close 6.4 GW in 2026 [S47], and the federal list of units retired from January to October names no coal unit [S48]. One plant did stop burning coal in September, to become a gas plant, and is not on that list (section 5).
 
-2. **Federal orders hold a small part of the fleet, but most of what was about to close.** Orders that keep units past a closing or a long shutdown cover ten units at seven plants, 4,372.9 MW or 2.6 percent of the fleet [a] [T4]; an eighth order, which the Tennessee Valley Authority asked for, covers both units of Cumberland this winter [S8]. Of the capacity listed to close in November and December 2026, 91 percent is under an order [a]. The five plants first ordered in 2025 are equal in size to 67 percent of the 4.8 GW of closures that slipped out of that year [a] [S42]. By their own choice, the Tennessee Valley Authority has allowed two plants to run on and WEC Energy has put off a closing by a year; Arizona Public Service is weighing it for Four Corners; and Talen runs on by contract (section 5).
+2. **Federal orders hold a small part of the fleet, but most of what was about to close.** Orders that keep units past a closing or a long shutdown cover ten units at seven plants, 4,372.9 MW or 2.6 percent of the fleet [a] [T4]; an eighth order, which the Tennessee Valley Authority asked for, covers both units of Cumberland this winter [S8]. Of the capacity listed to close in November and December 2026, 91 percent is under an order [a]. The five plants first ordered in 2025 are equal in size to 67 percent of the 4.8 GW of closures that slipped out of that year [a] [S42]. By their own choice, the Tennessee Valley Authority has allowed two plants to run on and WEC Energy has put off a closing by a year; Talen runs on by contract (section 5).
 
 3. **Kept open does not mean run: of six plants held by order, four made less power in 2026 and two made more.** In January to October, against the same months of 2025, Campbell in Michigan made 37 percent less, Craig 34 percent less and Schahfer 76 percent less [a]; Centralia made nothing, after 2,681 GWh; Stanton made 14 percent more and Culley 69 percent more [a] [T6]. These figures are for whole plants. At Craig, Culley and Stanton the order covers one unit of several, so they do not show what that unit did; Craig Unit 1 has its own figure, 2.8 percent of full output over nine months [a] [S4, T4]. The orders ask for units to be "available to operate" [S5, S9]. Low output leaves fewer MWh to carry the cost.
 
@@ -75,11 +75,11 @@ Revenue a MWh did not move. More than half of the fall is power that Hallador bo
 
 Source: S18, position at 30 September 2026.
 
-If Merom makes in 2029 what it made in 2025, 4,806 GWh [T6], that year's capacity is worth USD 27.23 a MWh [a], about the whole of today's fuel cost. The energy sold ahead is at USD 42.93 to USD 50.91 a MWh depending on the year [S18], so most of the rise is in payment for being there. The larger part of it rests on one buyer: a 12-year agreement with a subsidiary of a utility, worth more than USD 1 billion through mid-2040, which takes about two thirds of the plant's accredited capacity, the part of its rating that a grid operator counts, from 2029. Indiana's commission approved it on 18 November 2026, and Hallador puts all its sales ahead at about USD 3 billion [S14]. Duke Energy Indiana agreed in October to buy an average of 200 MW of energy, and capacity credits, for six years from June 2029; the energy falls in proportion when a unit is out [S18].
+If Merom makes in 2029 what it made in 2025, 4,806 GWh [T6], that year's capacity is worth USD 27.23 a MWh [a], about the whole of today's fuel cost. The energy sold ahead is at USD 42.93 to USD 50.91 a MWh depending on the year [S18], so most of the rise is in payment for being there. The larger part of it rests on one buyer: a 12-year agreement with a subsidiary of a utility, worth more than USD 1 billion through mid-2040, which takes about two thirds of the plant's accredited capacity, the part of its rating that a grid operator counts, from 2029. Indiana's commission approved it on 18 November 2026, and Hallador puts all its sales ahead at about USD 3 billion [S14]. Duke Energy Indiana agreed in October to buy an average of 200 MW of energy, and capacity credits, for six years from June 2029 [S18].
 
 ### What a MW-day of coal costs to keep
 
-The figures below are of different kinds, and the third column says which. They show the range and are not prices for one thing.
+The figures are of different kinds, as the third column says, and are not prices for one thing.
 
 | Plant | USD a MW-day | What the figure is |
 |---|---|---|
@@ -193,7 +193,7 @@ Coal made 51 percent of US utility-scale power in 2001 [a] and 16.6 percent in 2
 
 Source: T7, the plain average of each year's months for the electric power sector, times the average heat rate, the fuel burned for each MWh, of coal and of gas plants, T8; 2026 is January to September at the heat rates of 2025.
 
-This is a national average of fuel alone; a large new gas plant is assumed to need 6,226 Btu a kWh [S44], against the average of 7,781 used here for 2025 [T8]. Coal's fuel cost stayed between USD 20.3 and USD 26.8 a MWh in every year, while gas moved between USD 18.8 and USD 54.9. The advantage of coal in 2026 comes from the winter. In January gas fuel cost USD 79.0 a MWh and coal fuel USD 26.0 [a]; from March to September gas was the cheaper, USD 24.0 against USD 26.2 [a]. Coal's own price is edging up. All users together paid USD 48.50 a ton in October 2026, up 6.8 percent in a year [a], while the tons delivered fell 6.2 percent [a] [S2].
+Coal's fuel cost stayed between USD 20.3 and USD 26.8 a MWh in every year, while gas moved between USD 18.8 and USD 54.9. The advantage of coal in 2026 comes from the winter. In January gas fuel cost USD 79.0 a MWh and coal fuel USD 26.0 [a]; from March to September gas was the cheaper, USD 24.0 against USD 26.2 [a]. All users together paid USD 48.50 a ton in October 2026, up 6.8 percent in a year [a], while the tons delivered fell 6.2 percent [a] [S2].
 
 ### 4.4 The running cost of steam plants against gas turbines
 
@@ -213,7 +213,7 @@ This is a national average of fuel alone; a large new gas plant is assumed to ne
 
 Source: T9, large investor-owned utilities; fuel, operation and maintenance, without capital cost. The steam row takes in plants that burn oil or gas in a boiler as well as coal [S16].
 
-The gap was USD 3.84 a MWh in 2015, closed to USD 0.58 in 2022 when gas was dear, and was USD 13.90 in 2025, after USD 18.38 in 2024 [a]. Fuel explains less than half of it: in 2025 a steam plant paid USD 30.62 a MWh for fuel against USD 24.61, and USD 6.08 for operation and USD 5.42 for maintenance [S16]. A steam plant spends more on operation and repair for each MWh, and the fewer MWh it makes, the more of its standing cost falls on each.
+The gap was USD 3.84 a MWh in 2015, closed to USD 0.58 in 2022 when gas was dear, and was USD 13.90 in 2025, after USD 18.38 in 2024 [a]. Fuel explains less than half of it [S16]. A steam plant spends more on operation and repair for each MWh, and the fewer MWh it makes, the more of its standing cost falls on each.
 
 ## 5. The sum that decides the market: what is due to close, and what will not
 
@@ -256,9 +256,9 @@ Source: T4, issue of October 2026, published on 22 December 2026, with S3 for th
 
 Three readings of it:
 
-- **The dated part is small:** 38,691.3 MW, 23 percent of the coal fleet [a]. A separate federal paper of April counts 36.2 GW of closures after 2025 [S44].
+- **The dated part is small:** 38,691.3 MW, 23 percent of the coal fleet [a].
 - **A fifth of the dated part is already doubtful.** Beside the 3,249.5 MW under orders, 4,343.3 MW has a date that the owner or a regulator has put off, Brandon Shores and Columbia, or allowed to slip, Kingston 1 to 6 and Cumberland 1 [a]. Together that is 7,592.8 MW, 20 percent [a]. The extension of Brandon Shores is not beyond challenge: Maryland's consumer advocate asked for a rehearing in September 2026 [S30].
-- **2027 and 2028 are where the list meets the fleet.** The two years hold 18,278.5 MW [a]. Take away the Tennessee Valley Authority's units and 16,336.5 MW is left [a]. The record gives little reason to take a list at its word: in 2025 owners closed 2.6 GW of the 8.5 GW they had planned, 31 percent [a], put off 4.8 GW and cancelled 1.1 GW [S42].
+- **2027 and 2028 are where the list meets the fleet.** The two years hold 18,278.5 MW [a]. The record gives little reason to take a list at its word: in 2025 owners closed 2.6 GW of the 8.5 GW they had planned, 31 percent [a], put off 4.8 GW and cancelled 1.1 GW [S42].
 
 The list also misses closings. Vistra expects to stop burning coal at Miami Fort, 1,020 MW, by early 2028, and says that its dates may change with the economics or if it is required to run on [S29]; the federal list has no date for the plant [T4].
 
@@ -299,7 +299,7 @@ The bill can be read at two owners. Campbell cost USD 647 million to keep and ru
 
 Source: T6 for output, T4 for summer capacity. The fleet's average in 2025 was 48.8 percent [T1]. Newton's figures for 2026 lack a month and are left out.
 
-How hard a plant runs does not decide whether it stays. Three of Vistra's four plants with a coal end date ran well above the national rate in 2025. Schahfer, which is held open, ran at 22 percent, less than half of it [a]. Longview, which is being sold, was among the hardest worked. Pleasants hardly ran in 2025 and made far more in 2026, the year its owner went into bankruptcy.
+How hard a plant runs does not decide whether it stays. Three of Vistra's four plants with a coal end date ran well above the national rate in 2025. Schahfer, which is held open, ran at 22 percent, less than half of it [a]. Pleasants hardly ran in 2025 and made far more in 2026, the year its owner went into bankruptcy.
 
 ## 6. Who is where
 
@@ -398,9 +398,9 @@ E&E News has reported doubts about whether the Alaska plant stands on firm groun
 What it shows:
 
 - **Federal programmes are the largest source, up to USD 950 million together [a]; the largest single sum is KOREIT's USD 500 million, a commitment.** Two of the three programmes are limits [S37, S39], and none is shown here as paid out. The four jobs whose own federal sum is on a cited page come to USD 253 million [a]. The federal part is half at Warrior Run, 27 percent at Mitchell [a] and 19 percent at Ghent [a]; the rest is for the owners to find. At Mitchell, Kentucky's approval depends on the federal money arriving [S32].
-- **The money mends and designs; it does not yet build.** The Alaska award is for engineering and design, and West Virginia's for a study and first design [S38]. At the federal cost assumption for a new coal plant with capture, 1,250 MW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44]. KOREIT's USD 500 million is for Terra Energy Center, which appears to be the same plant.
-- **Two trades have a price.** Keystone's share came to USD 348 a kW [a]; Colstrip's shares went for nothing. The two are not like for like: at Colstrip the taker took on the operating cost, and the price had been agreed in January 2023 and July 2024 [S56].
-- **Venture money is thin.** The one round, USD 18 million, went to a maker of carbon capture. The table counts only rounds whose sum a company's or an agency's own page gives.
+- **The money mends and designs; it does not yet build.** The Alaska award is for engineering and design [S38]. At the federal cost assumption for a new coal plant with capture, 1,250 MW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44]. KOREIT's USD 500 million is for Terra Energy Center, which appears to be the same plant.
+- **Two trades have a price.** Keystone's share came to USD 348 a kW [a]; Colstrip's shares went for nothing. At Colstrip the taker took on the operating cost [S56].
+- **Venture money is thin.** The one round, USD 18 million, went to a maker of carbon capture.
 
 ## 8. Policy
 
@@ -418,7 +418,7 @@ What it shows:
 | 8 December 2026 | Ohio, Senate Bill 151 | A coal plant that agreed in a settlement to shut must run on, if certain conditions are met; covers earlier settlements and plants of cooperatives, by the bill's analysis [S12] | Takes effect on 9 March 2027 [S13] |
 | 4 June 2026 | Colorado, act on units held open by federal order | A utility with a unit held open by federal order must report its cost and output after 150 days, then every 90 [S40] | Law |
 
-The states pull in two directions. Ohio's law can hold a plant past the date its owner agreed to; the one Ohio unit with a date in the federal list is Cardinal 3, 620 MW, December 2028 [T4], which Buckeye Power owns [T11]. Miami Fort, 1,020 MW, also in Ohio, is to stop burning coal by early 2028 by its owner's word [S29]; the pages do not say that a settlement binds either. Colorado's law stops nothing and makes the cost visible. The EPA repeals and the delay on ash water cut what a plant must spend to stay; they bring no revenue to a unit that seldom runs.
+The states pull in two directions. Ohio's law can hold a plant past the date its owner agreed to; the one Ohio unit with a date in the federal list is Cardinal 3, 620 MW, December 2028 [T4], which Buckeye Power owns [T11]. Miami Fort, 1,020 MW, also in Ohio, is to stop burning coal by early 2028 by its owner's word [S29]; the pages do not say that a settlement binds either. Colorado's law only makes the cost visible. The EPA repeals and the delay on ash water cut what a plant must spend to stay; they bring no revenue to a unit that seldom runs.
 
 ## 9. The last twelve months, in order of weight
 
@@ -441,23 +441,21 @@ The states pull in two directions. Ohio's law can hold a plant past the date its
 17. **September 2026.** Vistra retires Coleto Creek as a coal plant [S29], and Talen sells its share of Keystone [S30].
 18. **19 February 2026.** EPA repeals most of the 2024 tightening of the mercury limits [S49, S50].
 19. **11 February 2026.** The President seeks military contracts for coal power [S51]; USD 175 million goes to six coal projects [S52].
-20. **1 January 2026.** NorthWestern takes over two owners' shares of Colstrip for USD 0 [S56].
 
 ## 10. Open questions
 
-- **Will the orders be renewed after the winter?** They end between 12 February and 31 March 2027. The Department says that the new ones fit the ruling [S9]; a court has yet to say so on the pages cited here.
+- **Will the orders be renewed after the winter?** They end between 12 February and 31 March 2027. The Department says that the new ones fit the ruling [S9]; challenges to several of the later Campbell orders are still in court [S22].
 - **What becomes of cost already run up under an order that was struck down?** The first Campbell order's USD 42 million of net cost, after USD 78 million of revenue, was before FERC when the order was vacated and was still pending in late October [S22].
 - **Who pays for Centralia?** Its owner asked that half fall on California's grid operator and half on Bonneville, the federal power agency of the Northwest [S41]. California's operator protested, FERC rejected the request, and a new one may follow.
 - **Will Schahfer run?** It has made no net power since February 2026 [T6]. On 18 December one unit was in a planned outage and the other in a forced one; the order speaks of when both "resume operations as planned in the near future" [S6].
-- **Does 2028 hold?** Rockport, 2,600.0 MW, is the largest item on that year's list [T4].
 - **Does the Longview sale close?** American Electric Power expects it in the fourth quarter of 2026 or the first quarter of 2027, once FERC approves [S32].
 
 ## 11. What this report leaves out
 
-- Market prices of power and capacity in the regions where most of these plants stand are not shown, so no plant's margin is set against its market here. The one plant told in full, Merom, is told from its owner's filing and is not the fleet's average.
-- Output is shown for whole plants, and for a single unit at Craig alone. What the orders cost the owners of Craig, Culley and Stanton is not given.
+- Market prices of power and capacity in the regions where most of these plants stand are not shown, so no plant's margin is set against its market here. Merom, the one plant told in full, is not the fleet's average.
+- Output is shown for whole plants, and for a single unit at Craig alone. The cost of the orders to the owners of Craig, Culley and Stanton is left out: Tri-State gave no estimate [S54], and CenterPoint is to file for Culley's later [S33].
 - Carbon and health effects, jobs, the cost of cleaning up a closed site, and whether the grid would have been short without the orders are left aside.
-- Two things are told from the press alone, the offer for Pleasants and the doubts about the Alaska plant. They carry no figure, since figures here come from a company's or an agency's own page, and nothing is built on them.
+- Two things are told from the press alone, the offer for Pleasants and the doubts about the Alaska plant. Nothing is built on them.
 - Figures for 2026 from the Energy Information Administration, plant output included, are preliminary, and its forecast of coal use is its own.
 
 ## References

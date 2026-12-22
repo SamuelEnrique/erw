@@ -181,6 +181,13 @@ class Course:
                               "both. An event whose state alone was refused is in the store: write it whole again with `gap` set to its first eight to twelve words. A company is written under its own name with the "
                               "refused cells only. When the reason is a judgment you cannot answer from a page, leave the cell out. `fill.py check` says clean; with nothing to write, a fill with empty lists. No new "
                               "finds here, at most 6 searches, about 15 minutes, no commit. Reply in at most five lines.")
+            elif str(n).endswith("p"):
+                m = str(n)[:-1]
+                t = self.task(f"more{n}.md", fill_p, f"You wrote `{rel(self.v(m, '.md'))}`. A proof reader opened pages it cites and found words that bear on its claims and that the store does not hold: `{rel(self.v(m, '_proof.md'))}`, the entries "
+                              f"that say NOT IN THE STORE or give a page's words with its address. Bring those facts into the store, and nothing else: no new finds, no search.\n\n{where}- write the fill: `{rel(fill_p)}` (\"by\": \"editor, {k} {n}\"), in the form at the top of "
+                              "`warehouse/thesis/fill.py` and by `docs/state/c975/fill_instructions.md`\n\nOpen each page yourself and write the cell with its address and words. A fact that completes an event the store holds: write that event whole again with "
+                              "`gap` set to its first eight to twelve words. An entry the store does hold already: leave it out. `fill.py check` says clean; with nothing to write, a fill with empty lists. Do not change the report yet: its task comes "
+                              "when a second reader has marked the cells. About 10 minutes, no commit. Reply in at most four lines.")
             elif n == 1:
                 again = fl.look_again(fl.store_companies(k), fl.store_events(k), self.today)
                 put(self.w(f"again{n}.txt"), "\n".join("- " + x for x in again) + "\n")
@@ -228,9 +235,9 @@ class Course:
         put(done, {"kept": kept, "dropped": dropped, "pointers": lost})
         self.log(f"gather {n}: {kept} of {len(cells)} cells kept" + (f"; pointers that name no event: {'; '.join(lost)}" if lost else ""))
 
-    def store(self, n):
+    def store(self, n, again=False):
         path = self.w(f"store{n}.md")
-        if os.path.exists(path):
+        if os.path.exists(path) and not again:
             return
         series, tables = self.series(self.a) if self.series else ([], [])
         text, src = cs.text(self.a.key, fl.store_companies(self.a.key), fl.store_events(self.a.key), self.today, self.w("ids.json"), series, tables, self.folder)
@@ -299,7 +306,17 @@ class Course:
             return
         if not re.match(r"\d+ TO MEND", first, re.I):
             raise Waiting([("mend", rel(said), "its first line is neither CLEAN nor N TO MEND")])
-        raise Waiting([self.task(f"answer{n}.md", done, f"You wrote `{rel(self.v(n, '.md'))}`. A proof reader tried its claims against its own tables and the store's passages: `{rel(said)}`. For each entry, open the table or "
+        more = ""
+        if re.search(r"not in the store|neither [\w ]{1,30} is in the store", open(said, encoding="utf-8").read(), re.I):
+            # what a cited page says and the store lacks goes in by the same door as every fact, before the version is mended (session 31031, crude 3: a page-one claim on what a sale to
+            # Europe paid failed on two pages the report cited, and neither figure was in the store)
+            if not os.path.exists(self.w(f"gather{n}p_merged.json")):
+                self.take(f"{n}p")
+                if load(self.w(f"gather{n}p_merged.json"))["kept"]:
+                    self.store(n, again=True)
+            if load(self.w(f"gather{n}p_merged.json"))["kept"]:
+                more = f"What it found on the pages and the store lacked has been gathered and marked: the kept cells of `{rel(self.w(f'gather{n}p.json'))}` are in the store now (`{rel(self.w(f'gather{n}p_merged.json'))}` lists any refused), so use them. "
+        raise Waiting([self.task(f"answer{n}.md", done, f"You wrote `{rel(self.v(n, '.md'))}`. A proof reader tried its claims against its own tables and the store's passages: `{rel(said)}`. {more}For each entry, open the table or "
                                  "the passage and mend the report in place, or keep the words and say why. A rewording keeps the rules of "
                                  f"`{BRIEFS}/writer.md`: no new figure that is not in the store or a table, no longer than before. A claim mended on the first page is mended in its section too.\n\n{k}"
                                  f"- the check, clean before you finish: `python {BRIEFS.rsplit('/', 1)[0]}/course_check.py {rel(self.v(n, '.md'))} {rel(self.v(n, '_figures.json'))} {rel(self.w(f'sources{n}.json'))}`\n"
