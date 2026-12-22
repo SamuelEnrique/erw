@@ -10,7 +10,7 @@ has four tries left. One reader in two said
 gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 108 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 110 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
