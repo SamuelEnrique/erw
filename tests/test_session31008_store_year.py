@@ -1106,6 +1106,10 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.last_year_words("Requests reached a high in 2024.", [s["points"]], 2026), "Requests reached a high in 2024.")
         said = "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020, and 36% less than in 2008, the highest year. More came."
         self.assertEqual(R.without_far_percent(said), "Companies paid USD 17.9 million in 2025, against USD 0.8 million in 2024 and USD 0.1 million in 2020. More came.")
+        bids = {"id": "erw:onrr_revenue_monthly|onrr_geothermal_bonus:US|geothermal_bonus_bids"}
+        self.assertIn("total receipts, which is more than the bonus bids", R.bids_and_receipts("Bids were 17.9. The Bureau reported USD 42.4 million in geothermal lease sales.", bids))
+        self.assertEqual(R.bids_and_receipts("Bids were 17.9.", bids), "Bids were 17.9.")
+        self.assertEqual(R.bids_and_receipts("USD 42.4 million in geothermal lease sales.", s), "USD 42.4 million in geothermal lease sales.")
         row = {"kind": "debt financing", "investors": "not disclosed; BBVA is the arranger", "sources": ["S1"]}
         self.assertEqual(R.buyers_words(row)["investors"], "not named; BBVA is the arranger")
 

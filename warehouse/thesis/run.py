@@ -1942,7 +1942,7 @@ def buyers_words(row):
         who = "buyers of the notes, none named"
     elif re.search(r"\b(?:term loan|loan|credit (?:facility|agreement)|project financing)\b", kind):
         who = "lenders, none named"
-    elif re.search(r"\bpublic (?:share |stock )?offering\b|\b(?:new )?shares sold on the market\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
+    elif re.search(r"\bpublic (?:share |stock )?offering\b|(?<!private )\b(?:share|stock) offering\b|\b(?:new )?shares sold on the market\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
         who = "buyers in a public offering"
     elif re.search(r"\bsales? of tax credits\b", kind):
         who = "buyers of the credits, none named"
@@ -4949,6 +4949,14 @@ def since_first(title, s):
     return re.sub(r"\bthan ever(?: before)?\b", f"than in any {per} since {str(pts[0][0])[:4]}", title, flags=re.I)
 
 
+def bids_and_receipts(text, s):
+    """Chain 975 (both readers of geothermal tries 4 and 5: the chart's bonus bids set beside "USD 42.4 million in geothermal lease
+    sales"): the Bureau of Land Management tells a sale's total receipts, a wider count than the bonus bids alone, and the Fact says so."""
+    if "geothermal_bonus_bids" not in str(s.get("id") or "") or not re.search(r"\blease sales?\b", text or "") or "total receipts, " in text:
+        return text
+    return text.rstrip() + " The Bureau counts a sale's total receipts, which is more than the bonus bids of the chart."
+
+
 def year_before_named(title, s):
     """Chain 975 (reader a of geothermal try 5: "Less new geothermal capacity started than in the year before" names no year): the
     year before is told by its number, after the year it is set against."""
@@ -5625,7 +5633,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # (and geothermal try 4: "3,361 MW more than in 2015, the highest of any year", where the year just told is the highest)
             told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?(\d{4})), the (highest|lowest|longest|shortest|most|least)\b",
                            lambda m: f"{m.group(1)}, {'and' if latest_is(s, m.group(3)) else 'which was'} the {m.group(3)}", told_)
-            told_ = whole_span(told_, s)
+            told_ = bids_and_receipts(whole_span(told_, s), s)
             item["title"] = nearly_all(item["title"], s, log, f"trend {n} title")
             item["title"], told_ = title_says_open(item["title"], told_, [x["fact"]["text"] for x in trends], log, f"trend {n} title")
             item["fact"] = dict(item["fact"], text=told_)
