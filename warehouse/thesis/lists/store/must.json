@@ -218,5 +218,43 @@
    "date": "2025-12",
    "event": "Energy Transfer suspended development"
   }
+ ],
+ "tc": [
+  {
+   "date": "2026-01-14",
+   "event": "FERC accepted the Southwest Power Pool's study process"
+  },
+  {
+   "date": "2026-03-13",
+   "event": "FERC approved the Southwest Power Pool's Consolidated"
+  },
+  {
+   "date": "2026-06-09",
+   "event": "FERC accepted PJM's Expedited"
+  },
+  {
+   "date": "2026-06-18",
+   "event": "The Federal Energy Regulatory Commission (FERC) issued six orders"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "The U.S. Court of Appeals for the D.C. Circuit upheld"
+  },
+  {
+   "date": "2026-08-03",
+   "event": "PJM announced which new generation projects"
+  },
+  {
+   "date": "2026-08-04",
+   "event": "FERC accepted in part and rejected in part the California ISO"
+  },
+  {
+   "date": "2026-11-16",
+   "event": "PJM asked FERC to approve Fast Energization"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "The Bipartisan American Affordability and Jobs Act of 2026 changes"
+  }
  ]
 }

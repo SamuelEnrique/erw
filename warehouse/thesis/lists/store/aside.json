@@ -71,6 +71,12 @@
     "event": "The California Public Utilities Commission issued Decision 26-02-057",
     "rank": 3,
     "why": "the same decision as the line of 26 February 2026"
+   },
+   {
+    "date": "2026-09-08",
+    "event": "The U.S. Environmental Protection Agency announced the last phase of the battery",
+    "rank": 3,
+    "why": "a fire's cleanup, not surplus power"
    }
   ]
  },

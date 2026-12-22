@@ -163,144 +163,23 @@
   },
   {
    "date": "2026-12-03",
-   "what": "The President signed the Bipartisan American Affordability and Jobs Act of 2026, which reforms Federal permitting and expands Federal authority over interstate electricity transmission.",
-   "kind": "law, tax guidance or tariff",
-   "rank": 1,
-   "parties": "U.S. Congress; President of the United States; Federal Energy Regulatory Commission",
-   "sources": [
-    {
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-     "title": "Congressional Bill H.R. 2347 Signed into Law",
-     "page_age": "",
-     "passages": [
-      "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process ... expanding Federal authority over interstate electricity transmission under the Federal Power Act"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, tc_v5",
-      "day": "2026-12-22"
-     }
-    },
-    {
-     "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
-     "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
-     "page_age": "",
-     "passages": [
-      "**BAAJA signed into law by Trump** Signed by the President on 3 December, the bill was passed by the Senate on 19 November and by the House of Represe..."
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
-    },
-    {
-     "url": "https://www.congress.gov/crs-product/R49506",
-     "title": "Bipartisan American Affordability and Jobs Act (BAAJA) of 2026: Summary of All Sections",
-     "page_age": "",
-     "passages": [
-      "** Section 2110 would direct FERC to initiate a rulemaking within one year after enactment of BAAJA to require utilities to share and employ, as appro...",
-      "Section 2111 would direct FERC and DOE to publish a reference specification identifying data needed to fully automate interconnection studies, includi..."
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "agency or regulator"
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": true,
-   "read": "2026-12-22",
-   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process ... expanding Federal authority over interstate electricity transmission under the Federal Power Act",
-   "checked": {
-    "by": "second reader, tc_v5",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-12-03",
-    "what": "The Act leaves two rules for FERC to make on new plants' connections. Within 18 months it must order grid organizations to publish planned connection locations with one fixed fee per megawatt for each, and to study requests with a single decision point, nonrefundable security and withdrawal penalties. Within a year it must start a rule on the use of artificial intelligence and automation in those studies.",
-    "pages": [
-     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
-    ],
-    "said": "Not later than 18 months after the date of enactment ... shall issue a rule requiring each Transmission Organization to file a consolidated interconnection and regional transmission planning process ... planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests",
-    "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc_v5",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "what": "Section 2110 of the Bipartisan American Affordability and Jobs Act of 2026, titled \"Expediting generator interconnection queues\", orders the Federal Energy Regulatory Commission to start a rulemaking within a year to require transmission providers to use computing technologies, artificial intelligence, machine learning and automation among them, so that studies of connection requests finish sooner.",
-   "kind": "law, tax guidance or tariff",
-   "rank": 1,
-   "parties": "U.S. Congress; Federal Energy Regulatory Commission; public utility transmission providers",
-   "sources": [
-    {
-     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2110",
-     "page_age": "",
-     "passages": [
-      "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": true,
-   "read": "2026-12-21",
-   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests.",
-   "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-12-03",
-    "what": "The rulemaking is due to start within a year of enactment, and the Commission must run another at least every 4 years. Section 2111 adds a duty on grid owners and operators to hand over the data a connection study needs within 15 days of a request, unless the Commission sets another time.",
-    "pages": [
-     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
-    ],
-    "said": "The Federal Energy Regulatory Commission shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years ... SEC. 2111. GRID DATA ACCESS. ... A transmission provider may request the grid data necessary to complete a covered study from any relevant user, owner, or operator of the bulk-power system that possesses or controls such data. ... Subject to subparagraph (C), any person from whom grid data is requested under subparagraph (A) shall provide requested grid data not later than 15 days after receiving the request. ... The Commission may establish, by data category, alternative timelines",
-    "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "what": "Section 2106 of the Bipartisan American Affordability and Jobs Act of 2026 changes what a developer of a new plant is to face: each grid organization must publish planned connection locations, with one upfront fixed fee per megawatt for each, and run a study process with a single decision point, nonrefundable security, and penalties for withdrawing once the total costs are known that are high enough to deter speculative projects.",
+   "what": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power plants connect to the grid. Section 2106 gives the Federal Energy Regulatory Commission (FERC) 18 months to order each grid organization to publish planned connection locations, with one upfront fixed fee per megawatt for each. Requests are then to be studied with a single decision point, security that is not refunded, and penalties for withdrawing once the costs are known. Section 2110 gives FERC one year to start a rule on the use of artificial intelligence and automation in those studies. Section 2111 gives grid owners and operators 15 days to hand over the data that a study needs.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "U.S. Congress; Federal Energy Regulatory Commission; Transmission Organizations",
    "sources": [
     {
      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2106",
+     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: sections 2106, 2110 and 2111",
      "page_age": "",
      "passages": [
-      "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... routinely identifies and publishes-- ... resource and fuel-neutral planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection and any limitations from contingencies are provided to the customer that are sufficient to deter speculative projects"
+      "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026 ... resource and fuel-neutral planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection ... SEC. 2110. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking ... including artificial intelligence, machine learning, and automation ... SEC. 2111. ... any person from whom grid data is requested under subparagraph (A) shall provide requested grid data not later than 15 days after receiving the request"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc_v10",
       "day": "2026-12-22"
      }
     }
@@ -310,60 +189,123 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... routinely identifies and publishes-- ... resource and fuel-neutral planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection and any limitations from contingencies are provided to the customer that are sufficient to deter speculative projects",
+   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026 ... resource and fuel-neutral planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection ... SEC. 2110. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking ... including artificial intelligence, machine learning, and automation ... SEC. 2111. ... any person from whom grid data is requested under subparagraph (A) shall provide requested grid data not later than 15 days after receiving the request",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-03",
-    "what": "None of it is in force yet: FERC has 18 months from the signing to issue the rule, and the new processes must be filed within two years of the signing. FERC may also find that a grid organization already meets the aims with its present process.",
+    "what": "The grid organizations must file their new processes with FERC within two years of the Act becoming law. FERC may find that a grid organization's present process already meets the aims of the law.",
     "pages": [
      "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
     ],
-    "said": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission ... shall issue a rule ... filed with the Commission not later than 2 years after the date of enactment ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule issued under subsection (a)",
+    "said": "filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026 ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule ... or ... that a Transmission Organization achieves the objectives of this section through comparable processes",
     "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
   },
   {
-   "date": "2026-11-20",
-   "what": "The Federal Energy Regulatory Commission approved the Midcontinent Independent System Operator's plan for clearing its legacy interconnection queue, including a chance for developers to withdraw nonviable projects without penalty.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "date": "2026-12-03",
+   "what": "Section 2109 of the Bipartisan American Affordability and Jobs Act of 2026 makes utilities use equipment that gets more from power lines whenever its benefits exceed its costs. It names dynamic line rating, advanced power flow control, transmission topology optimization and high-performance conductors. The duty falls on public utilities when they build, upgrade or rewire lines under the authority of the Federal Energy Regulatory Commission (FERC). FERC must issue the order or rule within one year. It must also set a penalty for a utility that fails to deploy the equipment, which can include a lower return on equity.",
+   "kind": "law, tax guidance or tariff",
    "rank": 1,
-   "parties": "Midcontinent Independent System Operator, Inc. (MISO)",
+   "parties": "U.S. Congress; Federal Energy Regulatory Commission; public utilities",
    "sources": [
     {
-     "url": "https://www.utilitydive.com/news/ferc-miso-interconnection-queue-study/875449/",
-     "title": "FERC approves MISO plan to speed legacy interconnection study process",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2109",
      "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/packets/final/tc.md; its passage names a held grid beside a figure and is not held here",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
+     "passages": [
+      "SEC. 2109. GRID-ENHANCING ADVANCED TRANSMISSION TECHNOLOGIES. ... dynamic line rating; ... advanced power flow control; ... transmission topology optimization; and ... high-performance transmission conductors. ... when carrying out covered projects, use grid-enhancing advanced transmission technologies ... whenever the benefits of doing so would exceed the costs. ... The requirements of this section apply only to public utilities and only with respect to covered projects. ... Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section. ... determine a penalty for any public utility that fails to deploy the relevant grid-enhancing advanced transmission technologies ... including a reduction of the effective return on equity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v10",
+      "day": "2026-12-22"
+     }
     }
    ],
-   "found_by": "chain 950, from the documents chain 930 stored",
+   "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-18",
+   "day": "2026-12-22",
    "law": true,
-   "from": "docs/state/c930/packets/final/tc.md",
-   "said": "The Federal Energy Regulatory Commission approved the Midcontinent Independent System Operator's plan for clearing its legacy interconnection queue, including a chance for developers to withdraw nonviable projects without penalty.",
-   "told_in": [
-    "docs/state/c930/packets/final/tc.md",
-    "docs/state/c930/reports/tc_try4.md",
-    "docs/state/c930/reports/tc_try3.md",
-    "docs/state/c930/reports/tc_try2.md",
-    "docs/state/c930/reports/tc_try1.md"
+   "read": "2026-12-22",
+   "said": "SEC. 2109. GRID-ENHANCING ADVANCED TRANSMISSION TECHNOLOGIES. ... dynamic line rating; ... advanced power flow control; ... transmission topology optimization; and ... high-performance transmission conductors. ... when carrying out covered projects, use grid-enhancing advanced transmission technologies ... whenever the benefits of doing so would exceed the costs. ... The requirements of this section apply only to public utilities and only with respect to covered projects. ... Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section. ... determine a penalty for any public utility that fails to deploy the relevant grid-enhancing advanced transmission technologies ... including a reduction of the effective return on equity",
+   "checked": {
+    "by": "second reader, tc_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The year that FERC has for its order or rule runs from the day the Act became law. When a utility asks to recover the cost of this equipment in its rates, FERC must presume that using it is prudent and that its costs are just and reasonable.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    ],
+    "said": "In any filing seeking to recover the cost of a grid-enhancing advanced transmission technology for a covered project ... the Commission shall presume that-- ... the use of a grid-enhancing advanced transmission technology is a prudent practice; ... the costs associated with the use of a grid-enhancing advanced transmission technology are just and reasonable ... Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section.",
+    "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Section 2102 of the Bipartisan American Affordability and Jobs Act of 2026 frees work that keeps up or raises the capacity of power lines in existing corridors from review under the National Environmental Policy Act. It covers rewiring a line, raising its voltage, adding a circuit and installing grid-enhancing equipment.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "U.S. Congress; owners of transmission lines",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2102",
+     "page_age": "",
+     "passages": [
+      "SEC. 2102. ... Activities to maintain or increase the transmission capacity of the electric grid within a covered area, and any Federal agency action authorizing such activities shall not be considered to be-- ... a major Federal action for purposes of the National Environmental Policy Act of 1969 ... reconductoring; ... an increase in operating voltage; ... a circuit addition or adjustment; ... installation of grid-enhancing advanced transmission technologies"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v10",
+      "day": "2026-12-22"
+     }
+    }
    ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2102. ... Activities to maintain or increase the transmission capacity of the electric grid within a covered area, and any Federal agency action authorizing such activities shall not be considered to be-- ... a major Federal action for purposes of the National Environmental Policy Act of 1969 ... reconductoring; ... an increase in operating voltage; ... a circuit addition or adjustment; ... installation of grid-enhancing advanced transmission technologies",
+   "checked": {
+    "by": "second reader, tc_v10",
+    "day": "2026-12-22"
+   },
    "state": {
     "is": "final",
-    "by": "approved"
+    "date": "2026-12-03",
+    "what": "The President signed the Act on 3 December 2026.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+    ],
+    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v10",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -443,37 +385,37 @@
       "Fast Energization As filed November 16, 2026 Docket No. ER27-531 ... Transmission enhancements are identified through separate processes ... Consolidate generation and merchant transmission interconnection along with long-term firm and Large Load transmission service studies into a singular 12-month process. ... Annual 12-month process that provides developers with an opportunity to quickly assess project viability"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "Fast Energization As filed November 16, 2026 Docket No. ER27-531 ... Transmission enhancements are identified through separate processes ... Consolidate generation and merchant transmission interconnection along with long-term firm and Large Load transmission service studies into a singular 12-month process. ... Annual 12-month process that provides developers with an opportunity to quickly assess project viability",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-11",
-    "what": "The new process cannot start until FERC approves it. Under the proposal the requests in PJM's second cycle would then be withdrawn, and their developers could submit them again under the new process.",
+    "what": "The new process cannot start until FERC approves it. On PJM's planned dates it would open in late November 2027, take applications for its first round until August 2028 and finish that round in 2029. The requests in PJM's second cycle would be withdrawn, and their developers could submit them again under the new process.",
     "pages": [
      "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261215/20261215-fast-energization-stakeholder-faq---informational-only.pdf"
     ],
-    "said": "Version: Draft 001, Dec. 11, 2026 ... At that time, Cycle 02 New Service Requests are terminated and withdrawn without prejudice to resubmission; deposits roll over and CIR claims in existing applications carry over into the new process. ... so a Commission order is needed before that start date",
+    "said": "Version: Draft 001, Dec. 11, 2026 ... Fast Energization submission window begins on the next Business Day after the close of Decision Point II of Cycle 01 (expected late November 2027). At that time, Cycle 02 New Service Requests are terminated and withdrawn without prejudice to resubmission ... so a Commission order is needed before that start date ... if events proceed on anticipated timelines, the first Fast Energization Cycle is planned to have a Soft Close in May 2028 and an Application Deadline in August 2028, with the Cycle finishing in 2029.",
     "publisher": "PJM Interconnection",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -639,23 +581,23 @@
   },
   {
    "date": "2026-10-13",
-   "what": "GridUnity, whose software manages requests to connect to the grid, announced an industry award, and said that most U.S. regional grid operators use its platform and that it is being deployed to more than 70 transmission owners and utilities.",
+   "what": "GridUnity, whose software manages requests to connect to the grid, said that it is investing an additional USD 100 million to develop its platform faster, supported by a matching grant of USD 45 million from the U.S. Department of Energy.",
    "kind": "other",
-   "rank": 3,
-   "parties": "GridUnity",
+   "rank": 2,
+   "parties": "GridUnity; U.S. Department of Energy",
    "sources": [
     {
      "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
      "title": "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition",
      "page_age": "",
      "passages": [
-      "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities"
+      "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc_v10",
       "day": "2026-12-22"
      }
     }
@@ -665,23 +607,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities",
+   "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-10-13",
-    "what": "GridUnity said the same day that it is investing an additional USD 100 million to develop its platform faster, supported by a matching grant of USD 45 million from the U.S. Department of Energy.",
+    "what": "GridUnity said the same day that most U.S. regional grid operators use its platform and that it is being deployed to more than 70 transmission owners and utilities.",
     "pages": [
      "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
     ],
-    "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "said": "October 13, 2026 ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities",
     "publisher": "GridUnity",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v6",
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
@@ -1242,7 +1184,7 @@
   },
   {
    "date": "2026-07-08",
-   "what": "AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to new loads, with agreements signed for up to 41 GW by 2030, and says it will also help connect new power plants.",
+   "what": "AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to growth in demand: it has signed letters of agreement that support up to 41 GW of potential new load through 2030. It says the work will also help connect new power plants.",
    "kind": "loan, guarantee, award or programme",
    "rank": 2,
    "parties": "U.S. Department of Energy; AEP Texas",
@@ -1258,7 +1200,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc_v10",
       "day": "2026-12-22"
      }
     },
@@ -1297,7 +1239,7 @@
    "read": "2026-12-22",
    "said": "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) ... to finance a portfolio of nearly 100 projects ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030. ... to strengthen reliability, connect new load and generation resources ... to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles.",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -1311,7 +1253,7 @@
     "publisher": "AEP Texas (SEC filing, the loan guarantee agreement)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
@@ -1576,11 +1518,26 @@
   },
   {
    "date": "2026-06-18",
-   "what": "FERC issued six show cause orders on how large loads are connected and served, one to each electric market under its jurisdiction. The one to PJM gave it and its transmission owners 60 days to defend their rules or propose changes; it notes that PJM studies new power plants' requests and requests for long-term firm transmission service in a single queue.",
+   "what": "The Federal Energy Regulatory Commission (FERC) issued six orders, one to each electric market under its authority, on how large loads are connected and served. The order to the California ISO finds, as a first view, that its rules appear unjust and unreasonable, and gave it and its transmission owners 60 days to defend them or propose changes. One fault it names touches new power plants: the rules offer no connection service suited to a plant that serves a large load close to it. FERC says that without one, plants that are ready to build may face unnecessary delays.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
+   "rank": 1,
    "parties": "Federal Energy Regulatory Commission; California ISO; ISO New England; Midcontinent Independent System Operator; New York ISO; PJM Interconnection; Southwest Power Pool",
    "sources": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
+     "title": "FERC order in Docket EL26-71-000, with the Chairman's concurrence",
+     "page_age": "",
+     "passages": [
+      "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v10",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-67-000.pdf",
      "title": "FERC order in Docket EL26-67-000, with the Chairman's concurrence",
@@ -1602,15 +1559,15 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "(Issued June 18, 2026) ... we direct PJM and the Transmission Owners,13 within 60 days of the date of this order, to either: (1) show cause as to why the Tariff remains just and reasonable ... PJM studies all New Service Requests including generator interconnection requests, merchant transmission interconnection requests, and long-term firm transmission service requests77 in a single queue ... Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction find that the status quo across much of the country is not good enough.",
+   "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-23",
-    "what": "PJM's answer is before FERC: its proposed rules for large loads, filed on 16 November 2026, are open for comment until 15 January 2027.",
+    "what": "The proceedings run on. PJM's answer, filed on 16 November 2026, is open for comment until 15 January 2027.",
     "pages": [
      "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23765.htm"
     ],
@@ -1618,7 +1575,7 @@
     "publisher": "Federal Energy Regulatory Commission (Federal Register)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
@@ -1783,7 +1740,7 @@
   },
   {
    "date": "2026-06",
-   "what": "Projects that signed an interconnection agreement in 2025 had waited a median of 45 months since their request, and projects that began operating in 2025 took a median of 31 months from agreement to operation, against 21 months in 2008, Berkeley Lab found.",
+   "what": "Projects that signed an interconnection agreement in 2025 had waited a median of 45 months since their request, Berkeley Lab found. Projects that began operating in 2025 took a median of 31 months from agreement to operation, a wait that has trended upwards.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Lawrence Berkeley National Laboratory",
@@ -1793,13 +1750,13 @@
      "title": "Queued Up: 2026 Edition, the slides",
      "page_age": "",
      "passages": [
-      "June 2026 ... Duration from interconnection request to interconnection agreement sustaining high values over the past several years, with median time of nearly four years (45 months) ... The median was 21 months in 2008 ... The median was 31 months in 2025 ... The full interconnection process timeline (from IR to IA) has also increased to a median of 45 months in 2025."
+      "The median IA to COD duration has trended upwards ... The median was 31 months in 2025 ... The full interconnection process timeline (from IR to IA) has also increased to a median of 45 months in 2025."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc_v10",
       "day": "2026-12-22"
      }
     }
@@ -1809,9 +1766,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "June 2026 ... Duration from interconnection request to interconnection agreement sustaining high values over the past several years, with median time of nearly four years (45 months) ... The median was 21 months in 2008 ... The median was 31 months in 2025 ... The full interconnection process timeline (from IR to IA) has also increased to a median of 45 months in 2025.",
+   "said": "The median IA to COD duration has trended upwards ... The median was 31 months in 2025 ... The full interconnection process timeline (from IR to IA) has also increased to a median of 45 months in 2025.",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -1825,7 +1782,7 @@
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
@@ -2030,7 +1987,7 @@
    "date": "2026-06",
    "what": "Larger plants wait longer: among US projects that began operating since 2010, the median time from request to operation was 20 months for those under 5 MW, 34 months from 5 MW to under 20 MW, 54 months from 100 MW to under 200 MW and 59 months at 200 MW or more, Berkeley Lab found.",
    "kind": "record or published count",
-   "rank": 2,
+   "rank": 3,
    "parties": "Lawrence Berkeley National Laboratory",
    "sources": [
     {
@@ -2044,7 +2001,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc_v10",
       "day": "2026-12-22"
      }
     }
@@ -2056,7 +2013,7 @@
    "read": "2026-12-22",
    "said": "June 2026 ... the median project came online less than 2 years (20 months) after the interconnection request ... The median 5 - <20 MW project takes ... nearly 3 years (34 months) from IR to COD ... with the median 100 - <200 MW project taking >4 years (54 months) and the median 200+ MW project taking nearly 5 years (59 months) from IR to COD ... Sample includes 2,864 projects from 6 ISOs and 19 non-ISO BAs that came online since 2010.",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -2070,7 +2027,7 @@
     "publisher": "Lawrence Berkeley National Laboratory",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
@@ -2120,6 +2077,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, tc_v6",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Berkeley Lab's three median waits for 2025 do not rest on the same grids. The 61 months from request to operation and the 31 months from agreement to operation include no project of the Midcontinent ISO, which had some in 2024, and none of the New York ISO. The 45 months from request to signed agreement include no project of PJM, which has had none since 2022, and none of the New York ISO or of utilities in the Southeast. The Texas grid, where that step is usually shorter, gives 225 of its projects.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "(45 months) ... by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ... NYISO 14 24 35 8 23 0 0 PJM 29 26 35 10 0 0 0 ... Southeast 33 12 10 5 1 0 0 ... came from ERCOT, which typically has relatively shorter durations ... The median was 31 months in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... MISO 19 33 20 22 22 36 0 NYISO 8 1 4 9 4 0 0 ... 61 mo. for projects completed in 2025 ... MISO 29 36 21 26 27 45 0 NYISO 10 1 4 9 5 0 0"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "(45 months) ... by region and IA year Region 2019 2020 2021 2022 2023 2024 2025 ... ERCOT 53 93 90 109 148 153 225 ... NYISO 14 24 35 8 23 0 0 PJM 29 26 35 10 0 0 0 ... Southeast 33 12 10 5 1 0 0 ... came from ERCOT, which typically has relatively shorter durations ... The median was 31 months in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 ... MISO 19 33 20 22 22 36 0 NYISO 8 1 4 9 4 0 0 ... 61 mo. for projects completed in 2025 ... MISO 29 36 21 26 27 45 0 NYISO 10 1 4 9 5 0 0",
+   "checked": {
+    "by": "second reader, tc_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Berkeley Lab says that for several regions the dates of agreements completed from 2023 to 2025 were not available in a database. It prints the count for each grid so that its charts can be read beside them.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "date of IA execution for projects with IA agreement completed in 2023-2025 was not accessible in database format from several regions ... This table is included to provide transparency on the data sample with available COD dates and to contextualize the chart at left.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
@@ -2219,6 +2225,55 @@
     "checked": {
      "by": "second reader, tc_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05-13",
+   "what": "TS Conductor, whose advanced conductor lets a power line carry more, announced the opening of its new USD 134 million factory in South Carolina.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "TS Conductor",
+   "sources": [
+    {
+     "url": "https://tsconductor.com/news/",
+     "title": "TS Conductor: news",
+     "page_age": "",
+     "passages": [
+      "05/13/26 ... TS Conductor Opens New $134M South Carolina Manufacturing Facility for AECC Advanced Conductors to Boost Grid Capacity and Resilience"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "05/13/26 ... TS Conductor Opens New $134M South Carolina Manufacturing Facility for AECC Advanced Conductors to Boost Grid Capacity and Resilience",
+   "checked": {
+    "by": "second reader, tc_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05-13",
+    "what": "The factory is open.",
+    "pages": [
+     "https://tsconductor.com/news/"
+    ],
+    "said": "05/13/26 ... TS Conductor Opens New $134M South Carolina Manufacturing Facility for AECC Advanced Conductors to Boost Grid Capacity and Resilience",
+    "publisher": "TS Conductor",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2324,7 +2379,7 @@
    "date": "2026-05",
    "what": "GridCARE, whose software looks for spare capacity in the existing grid so that datacenters can connect sooner, closed a USD 64 million Series A led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures among the investors.",
    "kind": "private round or project finance",
-   "rank": 2,
+   "rank": 3,
    "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
    "sources": [
     {
@@ -2338,7 +2393,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v5",
+      "by": "second reader, tc_v10",
       "day": "2026-12-22"
      }
     }
@@ -2350,7 +2405,7 @@
    "read": "2026-12-22",
    "said": "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures ... to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months",
    "checked": {
-    "by": "second reader, tc_v5",
+    "by": "second reader, tc_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -2364,7 +2419,7 @@
     "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v5",
+     "by": "second reader, tc_v10",
      "day": "2026-12-22"
     }
    }
@@ -2807,6 +2862,55 @@
     "checked": {
      "by": "second reader, tc_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02",
+   "what": "Connecting a new power plant was estimated to cost USD 194 per kilowatt (kW) on average for projects that completed their studies, Berkeley Lab found. The average was USD 294 per kW for projects still being studied and USD 671 per kW for those that withdrew. The averages come from studies done from 2018 to 2024 in five areas outside the organized grid markets: PacifiCorp, the Bonneville Power Administration and three Duke Energy utilities.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; PacifiCorp; Bonneville Power Administration; Duke Energy",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+     "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
+     "page_age": "",
+     "passages": [
+      "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects.",
+   "checked": {
+    "by": "second reader, tc_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The figures are estimates from the studies, in 2024 dollars, and a plant's final bill can be higher. The developer pays first, but in these areas the cost of upgrades to the wider network is often refunded over up to 20 years. Those upgrades were 85% of the estimated cost in 2018 to 2024, against 35% in the 2000s.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
+    ],
+    "said": "should be interpreted as preliminary estimates rather than final, settled amounts. ... realized interconnection costs may exceed the amounts reported here ... up-front expenses that provide system-wide benefits (e.g., network upgrade costs) are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... real $2024-terms/kW ... rising from 35% in ... the 2000s to 85% in",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v10",
+     "day": "2026-12-22"
     }
    }
   },

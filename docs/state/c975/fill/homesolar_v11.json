@@ -1,0 +1,105 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "mender of the five cells of homesolar_v10 marked wrong (v11)",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "SolarMax Technology",
+   "role": {
+    "value": "Sells and installs solar and batteries for homes and businesses, which brought in USD 19.4 million of its USD 31.8 million of revenue in the first nine months of 2026; a large battery project it is building in Texas is on hold until its owner finds the money. It reports substantial doubt that it can stay in business for another year",
+    "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_10q.htm",
+    "said": "there is substantial doubt regarding the Company's ability to continue as a going concern within one year ... The Company sells solar energy and battery storage systems to residential and commercial customers ... Revenues for the nine months ended September 30, 2026 were $31.8 million ... the large-scale EPC contract with Longfellow to develop a BESS facility in Texas ... As a result of the delay in funding from Longfellow in 2026, the project is currently on hold until the funding is received ... Our revenue from residential and commercial solar energy and battery sales increased from $16.6 million for the nine months ended September 30, 2025 to $19.4 million for the nine months ended September 30, 2026",
+    "publisher": "SolarMax Technology",
+    "as_of": "2026-09-30"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "EverBright",
+   "role": {
+    "value": "Offers homes a lease or a power purchase agreement for solar and batteries, with nothing to pay up front, installed by local companies; it works in 16 states",
+    "url": "https://www.goeverbright.com/",
+    "said": "16 Active States ... EverBright connects you with trusted local installers ... Whether you choose a solar lease or a power purchase agreement (PPA), you can upgrade to solar today with zero upfront costs.",
+    "publisher": "EverBright",
+    "as_of": "2026-12-21"
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands"
+   }
+  },
+  {
+   "name": "Base Power",
+   "not_found": {
+    "role": "not looked at again in this fill: the store's cell stands",
+    "status": "not looked at again in this fill: the store's cell stands",
+    "owner": "not looked at again in this fill: the store's cell stands",
+    "round": "the press alone tells of the latest one, a Series D of USD 1 billion announced on 3 August 2026; the company's own site, its investors Lightspeed, Andreessen Horowitz, Ribbit and Valor, JPMorganChase's newsroom and PR Newswire show no page on it, and Business Wire's robots file could not be read. Lightspeed's page gives only the Series C of 8 October 2025, USD 1 billion"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The solar trade group counted 870 MW of home solar installed",
+   "date": "2026-12-08",
+   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, measured in dc, the panels' own rating. That is down 24 percent in a year and 14 percent in a quarter, and the least since the third quarter of 2020. The group expects 3.8 GW dc in the whole of 2026, 20 percent less than in 2025, and growth again from 2027.",
+   "kind": "record or published count",
+   "parties": "SEIA",
+   "law": false,
+   "rank": 1,
+   "state": {
+    "is": "still open",
+    "date": "2026-11-24",
+    "what": "The Energy Information Administration counts something else, the net summer capacity of all the solar standing on homes. By its estimate that grew from 42,189.3 MW at the end of June 2026 to 42,896.8 MW at the end of September; in the same months of 2025 it grew from 38,245.0 MW to 39,125.8 MW.",
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01_b",
+    "said": "Data for September 2026 Release Date: November 24, 2026 ... Estimated Net Summer Solar Photovoltaic Capacity From Small Scale Facilities by Sector (Megawatts) ... June 38,245.0 ... Sept 39,125.8 ... June 42,189.3 ... Sept 42,896.8",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "Prepaid leases, in which the home pays for the lease at the start and not by the month, had a market share of 7 percent in 2026, and the solar trade group expects 28 percent by 2028. Homeowners who buy lost their own credit, Section 25D; a company that owns the panels on a home can still claim another one, the investment tax credit, through 2030.",
+   "kind": "record or published count",
+   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "law": false,
+   "rank": 1,
+   "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+   "title": "Solar Market Insight Report Q4 2026",
+   "said": "lower customer urgency after the expiration of the 25D tax credit. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. The TPO market is expanding as new OEMs, installers and traditional financiers launch or expand TPO products and prepaid leases gain market share (7% in 2026, 28% by 2028).",
+   "publisher": "SEIA, the solar trade group",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "On the marketplace EnergySage in the first half of 2026, prepaid leases were 39 percent cheaper than a cash purchase, and prepaid power purchase agreements 57 percent cheaper, the largest savings of any way to pay.",
+    "url": "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/",
+    "said": "Sep 30, 2026 ... between January 1 and June 30, 2026 ... Pre-paid \"lease-to-own\" options delivered the biggest savings of any financing type: compared with a cash purchase, pre-paid PPAs and leases were 57% and 39% cheaper, respectively.",
+    "publisher": "EnergySage"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/newsroom",
+   "why": "its robots file could not be read (timed out): it may carry the release on the Series D of Base Power"
+  }
+ ],
+ "not_found": [
+  "Base Power's Series D on a page of the company or of an investor: looked for on the company's site, blog, press page and engineering blog, and at Lightspeed, Andreessen Horowitz, Ribbit, Valor, JPMorganChase and PR Newswire."
+ ],
+ "press_only": [
+  {
+   "what": "Base Power's Series D: USD 1 billion at a USD 13 billion valuation after the money, announced on 3 August 2026, led by Ribbit, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group (nacleanenergy.com, 3 August 2026; evertiq.com, 5 August 2026, as the second reader found them)",
+   "url": "",
+   "note": "the mark names the sites and gives no full address"
+  }
+ ]
+}

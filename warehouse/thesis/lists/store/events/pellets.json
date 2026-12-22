@@ -1331,7 +1331,7 @@
   },
   {
    "date": "2026-03",
-   "what": "Drax's annual report gave 14.98 TWh of biomass power from Drax Power Station in 2025; the contract that starts in April 2027 supports about 6 TWh a year.",
+   "what": "Drax Power Station in England made 14.98 TWh in 2025 from 7,739,645 tonnes of biomass, counted as finished wood pellets, of which all but 210,409 tonnes was wood; 5,812,544 tonnes came from the United States (161,562 of them not wood), 899,351 from Canada and 863,034 from Latvia, and the UK subsidy behind it ends in March 2027.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Drax Group plc",
@@ -1341,26 +1341,26 @@
      "title": "Annual report and accounts 2025",
      "page_age": "",
      "passages": [
-      "In November 2025, Drax signed a low carbon dispatchable CfD ... to provide c.6TWh of biomass ... This is an important measure of the renewable power 2025 14.98 ... Biomass generation plays a (TWh) generation at Drax Power Station"
+      "This is an important measure of the renewable power 2025 14.98 ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544 Canada 737,790 74,562 - 77,222 9,777 - 899,351 Latvia 111,997 16,212 9 734,816 - - 863,034 ... Total 3,470,594 207,230 1,127,530 2,698,339 25,543 210,409 7,739,645(1) ... The above tables display tonnages of finished wood pellet equivalents. ... through to the end of the current ... subsidy regime in March 2027."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, pellets_v2",
-      "day": "2026-12-21"
+      "by": "second reader, pellets_v11",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "In November 2025, Drax signed a low carbon dispatchable CfD ... to provide c.6TWh of biomass ... This is an important measure of the renewable power 2025 14.98 ... Biomass generation plays a (TWh) generation at Drax Power Station",
+   "read": "2026-12-22",
+   "said": "This is an important measure of the renewable power 2025 14.98 ... Drax Power Station sources of fibre (material used at Drax Power Station) ... Non-woody ... total (t) US 2,608,195 116,112 1,096,284 1,819,805 10,586 161,562 5,812,544 Canada 737,790 74,562 - 77,222 9,777 - 899,351 Latvia 111,997 16,212 9 734,816 - - 863,034 ... Total 3,470,594 207,230 1,127,530 2,698,339 25,543 210,409 7,739,645(1) ... The above tables display tonnages of finished wood pellet equivalents. ... through to the end of the current ... subsidy regime in March 2027.",
    "checked": {
-    "by": "second reader, pellets_v2",
-    "day": "2026-12-21"
+    "by": "second reader, pellets_v11",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1373,7 +1373,7 @@
     "publisher": "Drax Group plc",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v10",
+     "by": "second reader, pellets_v11",
      "day": "2026-12-22"
     }
    }
@@ -2110,6 +2110,104 @@
     "checked": {
      "by": "second reader, pellets_all",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2024-12-06",
+   "what": "Enviva left bankruptcy owned by its creditors, with a new secured credit facility of USD 1.05 billion and USD 250 million of new equity, having removed about USD 1 billion of debt.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Enviva, LLC; ad hoc group of creditors",
+   "sources": [
+    {
+     "url": "https://www.davispolk.com/experience/enviva-emerges-chapter-11",
+     "title": "Enviva emerges from chapter 11",
+     "page_age": "",
+     "passages": [
+      "a $250 million new-money equity financing. ... providing a new $1.05 billion secured credit facility to support the restructuring. ... As a result of the plan, creditors will own substantially all of reorganized Enviva's equity of reorganization, and Enviva eliminated approximately $1 billion of debt from its balance sheet."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v11",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a $250 million new-money equity financing. ... providing a new $1.05 billion secured credit facility to support the restructuring. ... As a result of the plan, creditors will own substantially all of reorganized Enviva's equity of reorganization, and Enviva eliminated approximately $1 billion of debt from its balance sheet.",
+   "checked": {
+    "by": "second reader, pellets_v11",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2024-12-06",
+    "what": "The plan took effect on 6 December 2024, when Enviva's shares became interests in Enviva, LLC; funds of American Industrial Partners reported 43.0 percent.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
+    ],
+    "said": "American Industrial Partners ... AIPCF VIII (Cayman), L.P. ... PERCENT OF CLASS REPRESENTED BY AMOUNT IN ROW (11) 43.0%(1) ... on December 6, 2024 (the \"Effective Date\"), the Plan became effective",
+    "publisher": "American Industrial Partners, Schedule 13D, SEC",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v11",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-10-04",
+   "what": "Enviva told its creditors that it was bound to supply MGT's Tees station in England with about 1 million tonnes of pellets a year to the end of 2034, a contract it called highly profitable to the extent MGT performs, and that the two meant to amend its volume and pricing after MGT fell about USD 13 million behind.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Enviva Inc.; MGT Teesside Ltd",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001592057/000110465924106183/tm2424871d1_ex99-2.htm",
+     "title": "Disclosure statement for the joint chapter 11 plan of Enviva Inc.",
+     "page_age": "",
+     "passages": [
+      "the MGT Agreement continues until the end of December 31, 2034, unless earlier terminated ... approximately 1 million metric tons of wood pellets each year for use at MGT’s biomass power station. The MGT Agreement is a large, and to the extent MGT performs, highly profitable supply contract. ... as of March 1, 2024, owed EWH approximately $13 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing, security, and accounts receivable owed by MGT to EWH."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, pellets_v11",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "the MGT Agreement continues until the end of December 31, 2034, unless earlier terminated ... approximately 1 million metric tons of wood pellets each year for use at MGT’s biomass power station. The MGT Agreement is a large, and to the extent MGT performs, highly profitable supply contract. ... as of March 1, 2024, owed EWH approximately $13 million. ... EWH and MGT intend to amend the MGT Agreement on terms mutually acceptable to EWH and MGT, including to incorporate certain contemplated provisions regarding volume, pricing, security, and accounts receivable owed by MGT to EWH.",
+   "checked": {
+    "by": "second reader, pellets_v11",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12",
+    "what": "The Tees station still names Enviva as its long-term supplier of biomass.",
+    "pages": [
+     "https://teesrep.co.uk/our-responsibilities/"
+    ],
+    "said": "Our biomass is provided by our long-term supplier, Enviva. The Fuel is certified under the Sustainable Biomass Program (SBP) scheme.",
+    "publisher": "TeesREP",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v11",
+     "day": "2026-12-22"
     }
    }
   },

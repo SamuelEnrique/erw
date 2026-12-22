@@ -23,7 +23,7 @@
   {
    "name": "RWE Americas",
    "role": {
-    "value": "Asked to connect 22 projects in PJM's Cycle 1, the first cycle of its reformed interconnection process. PJM accepted 16 of the applications and removed six. RWE contested five of the removals, and FERC denied its complaint in December 2026.",
+    "value": "Asked to connect 22 projects, of which 16 were accepted and six removed. RWE contested five of the removals, which PJM had made from the first cycle of its reformed interconnection process, and FERC denied its complaint in December 2026.",
     "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
     "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE states that it submitted 22 Applications ... PJM accepted 16 project Applications but withdrew the remaining six projects, and RWE presently contests the withdrawal of five projects.",
     "publisher": "Federal Energy Regulatory Commission",
@@ -71,7 +71,7 @@
   {
    "gap": "Withdrawals from US interconnection queues slowed in the fir",
    "date": "2026-07-14",
-   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported, and part of it was housekeeping. PJM closed its old queue: 353 projects, for 43.1 GW, were withdrawn after it made them apply again for Cycle 1, its first reformed cycle. In SPP the cause was the study: 126 projects, for 28.5 GW, left once they saw their results. New requests added 224 GW. The projects that left had spent a median of 21 months in the queue, against 35 months for those that left in 2025.",
+   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported, and part of it was housekeeping. PJM closed its old queue, and the projects left in it were withdrawn after it made them apply again for Cycle 1, its first reformed cycle. In SPP the cause was the study: projects left once they saw their results. New requests added 224 GW. The projects that left had spent a median of 21 months in the queue, against 35 months for those that left in 2025.",
    "kind": "record or published count",
    "parties": "GridTracker; PJM Interconnection; Southwest Power Pool",
    "law": false,
@@ -83,7 +83,7 @@
    "state": {
     "is": "followed",
     "date": "2026-11-05",
-    "what": "Larger waves followed in the second half. In the last two weeks of October 2026 alone GridTracker counted 35.8 GW in 204 projects, 31.2 GW of it from MISO, almost all from its group of 2022 requests after a study had set each project's share of grid upgrade costs.",
+    "what": "Larger waves followed in the second half. In the last two weeks of October 2026 alone GridTracker counted 35.8 GW in 204 projects. MISO accounted for most of it, after a study had set each project's share of grid upgrade costs.",
     "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
     "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) MISO: 31.2 GW across 167 projects. 166 are DPP-2022 requests ... About 30 GW entered the queues and about 36 GW withdrew between October 17 and 30 ... after Phase 2 study results had assigned each project its share of network upgrade costs.",
     "publisher": "GridTracker (Interconnection.fyi)"
@@ -108,7 +108,7 @@
    "state": {
     "is": "followed",
     "date": "2026-10-07",
-    "what": "After two quieter periods of 5 to 6 GW each, about 30 GW left in the two weeks that GridTracker reported on 7 October 2026, about 21 GW of it from PJM's queue.",
+    "what": "After two quieter periods of 5 to 6 GW each, about 30 GW left in the two weeks that GridTracker reported on 7 October 2026. PJM's queue accounted for most of it.",
     "url": "https://newsletter.interconnection.fyi/p/queue-update",
     "said": "Oct 07, 2026 ... This period saw the most withdrawals since mid-August. About 30 GW left the queues and about 17 GW entered ... The two prior periods each saw only between 5 and 6 GW of withdrawals. ... PJM accounts for about 21 GW of withdrawals",
     "publisher": "GridTracker (Interconnection.fyi)"
@@ -117,7 +117,7 @@
   {
    "gap": "PJM began the first study phase of Cycle 01, the first cycle",
    "date": "2026-09-28",
-   "what": "PJM began the first study phase of Cycle 1, the first cycle of its reformed interconnection process. In the days before, 51 requests for about 15 GW withdrew, just ahead of the last day to leave without penalty, GridTracker reported; about 7 GW of that was gas. Of the 715 projects accepted into the cycle, 617, for about 169 GW, went on into the study.",
+   "what": "PJM began the first study phase of Cycle 1, the first cycle of its reformed interconnection process. Developers withdrew a group of requests in the days before, just ahead of the last day to leave without penalty, GridTracker reported. Gas made up the largest share of what left.",
    "kind": "market design or grid operator's rule",
    "parties": "PJM Interconnection; GridTracker",
    "law": false,
@@ -141,52 +141,31 @@
   },
   {
    "gap": "",
-   "date": "2026-11-05",
-   "what": "The cost of grid upgrades separated the projects that left MISO's queue in October 2026 from those that stayed, GridTracker found: a median of about USD 530 per kW against about USD 90. After a study had set each project's share, 166 requests of the 2022 group, for 31 GW, were withdrawn. They made up about 43% of the group's capacity and nearly 80% of its upgrade costs, USD 20.8 billion of about USD 27 billion. Cost was not the only cause: about a fifth of the capacity that faced less than USD 150 per kW left as well.",
+   "date": "2026-06-09",
+   "what": "The cost of grid upgrades separated the projects that left the queues in 2026 from those that stayed, GridTracker found. In one region, after the first study results, the projects that left faced a median of USD 655 per kW, against USD 244 for those that stayed. They had been charged about two-thirds of the upgrade costs of their study group.",
    "kind": "record or published count",
-   "parties": "GridTracker; MISO",
+   "parties": "GridTracker",
    "law": false,
    "rank": 1,
-   "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
-   "title": "Queue Update: 25 GW Withdraws from MISO, Fast-track Gas Grows, and More",
-   "said": "Nov 05, 2026 ... MISO's October 28 data update showed 166 DPP-2022 requests (31 GW) as withdrawn. ... with about $27 billion in allocated network upgrade costs. The 166 projects that withdrew account for about 43% of that capacity but nearly 80% of the costs ($20.8 billion). ... On a per-kW basis, the median withdrawn project faced about $530/kW in upgrade costs, compared with about $90/kW for projects that remained in the queue. ... cost was not the only factor that contributed to developer withdrawal decisions. Even among projects with allocations under $150/kW, about a fifth of capacity withdrew",
-   "publisher": "GridTracker (Interconnection.fyi)",
-   "state": {
-    "is": "still open",
-    "date": "2026-11-18",
-    "what": "GridTracker saw no more withdrawals from the group in the two weeks after. The group's next study milestone was set for 18 December 2026.",
-    "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
-    "said": "Nov 18, 2026 ... We did not see further DPP-2022 withdrawals this period. The next DPP-2022 study milestone is Dec 18.",
-    "publisher": "GridTracker (Interconnection.fyi)"
-   }
-  },
-  {
-   "gap": "",
-   "date": "2026-06-09",
-   "what": "In SPP too the projects that left were those with the highest grid upgrade costs, GridTracker reported: a median of USD 655 per kW, against USD 244 for those that stayed. Nearly half the projects of SPP's 2024 study group withdrew after the first study results. Roughly USD 19.3 billion of the group's USD 30.2 billion of upgrade costs had been charged to projects that then left.",
-   "kind": "record or published count",
-   "parties": "GridTracker; Southwest Power Pool",
-   "law": false,
-   "rank": 2,
    "url": "https://newsletter.interconnection.fyi/p/gridtracker-update-massive-spp-withdrawals",
    "title": "GridTracker Update: Massive SPP Withdrawals, 5% Safe Harbor is Back (Maybe?), and More",
    "said": "Jun 09, 2026 ... After Phase 1 results were posted, they had 15 business days to advance into the next study phase or withdraw. ... Nearly half the cluster's projects ... withdrew. As we predicted in our March report, the withdrawn projects were largely those which faced the highest upgrade costs. Withdrawn projects had a median allocated cost of $655/kW versus $244/kW for those that stayed. ... Of the cluster's $30.2 billion in allocated costs, roughly $19.3 billion, about two-thirds, was allocated to projects that have now exited.",
    "publisher": "GridTracker (Interconnection.fyi)",
    "state": {
     "is": "followed",
-    "date": "2026-08-27",
-    "what": "By late August 2026 the group had lost 63.2% of its capacity, before the second study phase had begun.",
-    "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
-    "said": "Aug 27, 2026 ... The SPP DISIS-2024-001 cluster has now shed 63.2% of its capacity before reaching Phase 2 of the study process.",
+    "date": "2026-11-05",
+    "what": "The gap was wider in another region in October 2026: a median of about USD 530 per kW for the projects that left, against about USD 90 for those that stayed. Cost was not the only cause: about a fifth of the capacity that faced less than USD 150 per kW left as well.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+    "said": "Nov 05, 2026 ... MISO's October 28 data update showed 166 DPP-2022 requests (31 GW) as withdrawn. ... with about $27 billion in allocated network upgrade costs. The 166 projects that withdrew account for about 43% of that capacity but nearly 80% of the costs ($20.8 billion). ... On a per-kW basis, the median withdrawn project faced about $530/kW in upgrade costs, compared with about $90/kW for projects that remained in the queue. ... cost was not the only factor that contributed to developer withdrawal decisions. Even among projects with allocations under $150/kW, about a fifth of capacity withdrew",
     "publisher": "GridTracker (Interconnection.fyi)"
    }
   },
   {
    "gap": "",
    "date": "2026-09-30",
-   "what": "Projects that left the last of PJM's transition groups, which hold requests made mostly in 2020 and 2021, faced a median grid upgrade cost of about USD 356 per kW, against about USD 102 for those still in study, GridTracker reported. In this wave seventy-five projects, for about 6 GW, withdrew by 30 September 2026, about three months after PJM posted study results and asked for a deposit tied to each project's share of the costs. The group has now lost about two thirds of its capacity.",
+   "what": "In a third region too the projects that left had the higher grid upgrade costs, GridTracker reported: a median of about USD 356 per kW, against about USD 102 for those still in study. They withdrew by 30 September 2026, about three months after their study results were posted and a deposit tied to each project's share of the costs was asked for.",
    "kind": "record or published count",
-   "parties": "GridTracker; PJM Interconnection",
+   "parties": "GridTracker",
    "law": false,
    "rank": 2,
    "url": "https://newsletter.interconnection.fyi/p/queue-update",
@@ -196,7 +175,7 @@
    "state": {
     "is": "still open",
     "date": "2026-10-07",
-    "what": "The costs of the projects that remain may change, because PJM is to study the group again without those that left.",
+    "what": "The costs of the projects that remain may change, because the group is to be studied again without those that left.",
     "url": "https://newsletter.interconnection.fyi/p/queue-update",
     "said": "Oct 07, 2026 ... The projects that remain may see their allocations change in Phase III, as PJM restudies the cluster without the recently withdrawn projects.",
     "publisher": "GridTracker (Interconnection.fyi)"
@@ -332,7 +311,7 @@
   {
    "gap": "A signed interconnection agreement does not mean that a proj",
    "date": "2026-06",
-   "what": "A signed interconnection agreement does not mean that a project stays: 41% of the capacity that signed one from 2000 to 2022, or 296 GW, had withdrawn by the end of 2025, Berkeley Lab found. Another 43%, or 309 GW, was operating and 15%, or 105 GW, was still active. This is not a rate for the whole country: requests in MISO (31%) and ERCOT (22%) dominate the sample, and the signing date is known for only 9% of PJM's agreements.",
+   "what": "A signed interconnection agreement does not mean that a project stays: 41% of the capacity that signed one from 2000 to 2022, or 296 GW, had withdrawn by the end of 2025, Berkeley Lab found. Another 43%, or 309 GW, was operating and 15%, or 105 GW, was still active. This is not a rate for the whole country: two regions make up most of the sample. One is ERCOT, with 22% of it. The other is MISO. For most of PJM's agreements the signing date is not known.",
    "kind": "record or published count",
    "parties": "Lawrence Berkeley National Laboratory",
    "law": false,
@@ -524,7 +503,7 @@
   {
    "gap": "FERC denied RWE Americas' complaint against PJM's removal of",
    "date": "2026-12-17",
-   "what": "FERC denied RWE Americas' complaint against PJM's removal of five projects from the interconnection process: batteries of 149, 51, 200 and 200 MW and a wind farm of 100 MW. PJM had accepted 16 of RWE's 22 applications and removed six, and RWE contested five of the removals. The case turned on faults left after the one chance to correct them, and on the wind farm's proof of site control, which another RWE request also used.",
+   "what": "FERC denied RWE Americas' complaint against PJM's removal of five projects from the interconnection process. They are batteries of 149, 51, 200 and 200 MW and a wind farm of 100 MW. Of RWE's 22 applications 16 had been accepted and six removed, and RWE contested five of the removals. The case turned on faults left after the one chance to correct them, and on the wind farm's proof of site control, which another RWE request also used.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "parties": "FERC; RWE Americas; PJM Interconnection",
    "law": false,
@@ -557,8 +536,8 @@
    "event": "Over 750 GW of capacity withdrew from US interconnection que"
   },
   {
-   "date": "2026-11-05",
-   "event": "The cost of grid upgrades separated the projects that left M"
+   "date": "2026-06-09",
+   "event": "The cost of grid upgrades separated the projects that left t"
   },
   {
    "date": "2026-06",

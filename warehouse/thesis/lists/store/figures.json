@@ -129,6 +129,14 @@
    "event": "Projects that signed an interconnection agreement in 2025"
   },
   {
+   "date": "2026-06",
+   "event": "Berkeley Lab's three median waits for 2025 do not rest"
+  },
+  {
+   "date": "2026-02",
+   "event": "Connecting a new power plant was estimated to cost"
+  },
+  {
    "date": "2026-05",
    "event": "Berkeley Lab counted about 8,200 projects waiting"
   },
@@ -138,15 +146,7 @@
   },
   {
    "date": "2026-06",
-   "event": "Gas capacity seeking a connection to the US"
-  },
-  {
-   "date": "2026-06",
    "event": "A signed agreement is no guarantee of a plant"
-  },
-  {
-   "date": "2026-05-19",
-   "event": "The California ISO's Board of Governors approved the 2025-2026"
   }
  ],
  "ev": [
@@ -229,6 +229,10 @@
  ],
  "pellets": [
   {
+   "date": "2026-03",
+   "event": "Drax Power Station in England made 14.98 TWh"
+  },
+  {
    "date": "2026-11-23",
    "event": "Drax said its power station will need"
   },
@@ -243,6 +247,10 @@
   {
    "date": "2024-10-03",
    "event": "Enviva reported a gross loss"
+  },
+  {
+   "date": "2024-12-06",
+   "event": "Enviva left bankruptcy"
   },
   {
    "date": "2026-07-07",
