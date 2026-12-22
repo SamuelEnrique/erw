@@ -2356,8 +2356,94 @@
      "S130"
     ]
    }
+  },
+  {
+   "name": "left26",
+   "figure": "1,199.1",
+   "what": "D3 RINs of the ten months less those retired for other uses to the end of November, million",
+   "how": "a-b/1000000",
+   "in": {
+    "a": [
+     "tenm"
+    ],
+    "b": [
+     69538532,
+     "S19"
+    ]
+   }
+  },
+  {
+   "name": "rngmm25",
+   "figure": "103",
+   "what": "the gas behind the RNG RINs of 2025, million MMBtu",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "rng25"
+    ],
+    "b": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "capuse",
+   "figure": "46",
+   "what": "the same, percent of the plants' yearly capacity",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "rngmm25"
+    ],
+    "b": [
+     226,
+     "S118"
+    ]
+   }
+  },
+  {
+   "name": "face",
+   "figure": "26.8",
+   "what": "face value of the credits Clean Energy itself sold, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     26.0,
+     "S40"
+    ],
+    "b": [
+     0.8,
+     "S40"
+    ]
+   }
   }
  ],
  "counts": [],
- "answers": []
+ "answers": [
+  {
+   "said": "What is not known",
+   "why": "A heading. Each item under it was searched for in the passages of all 176 sources."
+  },
+  {
+   "said": "Many plants changed hands in the year, and the pages cited here state no price for a single US RNG plant",
+   "why": "Searched all passages for 'purchase price', 'total consideration' and 'for USD': in the twelve months only DTE Vantage (S41, a whole company) and Anaergia's two plants together, in shares (S51), carry an amount; S12, S23, S58, S61, S62 and S85 hold none."
+  },
+  {
+   "said": "Six of the seven completed purchases of plants",
+   "why": "Same search; the seven are S12, S23, S51, S58, S61, S62 and S85."
+  },
+  {
+   "said": "The pages read here state no price at the pump",
+   "why": "Searched all passages for 'per gallon', 'a gallon' and 'pump': only EPA's 1.5 cents a gallon and its 45Z estimates (S106) come up, and no price of RNG at a station."
+  },
+  {
+   "said": "bp gives no separate figure for its write-down",
+   "why": "S101 gives USD 3,537 million for the transition businesses, principally Archaea and Lightsource bp, and the sensitivity of USD 0.5 billion; no passage of S70, S71, S101 or S102 splits out Archaea."
+  },
+  {
+   "said": "The table does not show why either moved",
+   "why": "T1 holds prices and volumes alone."
+  }
+ ]
 }
