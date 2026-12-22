@@ -2,9 +2,9 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 10:56 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 11:30 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
-to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: four. One reader in two said
+to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: three. One reader in two said
 "show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
 gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
@@ -71,7 +71,7 @@ that count each niche may have five.
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
-| Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
+| Geothermal | 6 and 6 | 6 and 6 | 2 | TerraWave's investors, a 115 MW Nevada contract for Google, what contracts pay per MWh, Eavor's setback; three of four charts show the old plants. Two menders are filling these, and a chart of lease bids is added |
 | Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (both being mended); figures spelled in words (mended in code since) |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (being mended) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |

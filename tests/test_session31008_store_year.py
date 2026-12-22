@@ -684,6 +684,8 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
                               row("2026-08-26", "Salt Creek Midstream", "Acquisition, closed October 2026", "600 million USD", "Enbridge"),
                               row("2026-09-09", "Tallgrass Energy", "acquisition, agreed and not closed", "2.55 billion USD", "Enbridge")], lambda *_: None)["text"]
         self.assertIn("The largest equity round below is Kpler's: growth equity, over USD 1.5 billion", got)
+        ipo = R.lead_of_rows([row("2026-08-01", "Alpha", "Series B", "180 million USD", "x"), row("2026-05-13", "Gamma", "initial public offering", "2.2 billion USD", "public investors")], lambda *_: None)["text"]
+        self.assertIn("The largest public sale of shares below is Gamma's: initial public offering", ipo)      # not an "other" deal beside a round a tenth of its size
         self.assertIn("The largest other closed deal below is the acquisition of Salt Creek Midstream by Enbridge, USD 600 million", got)
         self.assertIn("The largest deal agreed and not closed below is the acquisition of Tallgrass Energy by Enbridge, USD 2.55 billion in September 2026.", got)
 

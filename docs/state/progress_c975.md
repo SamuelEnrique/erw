@@ -5,10 +5,10 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (11:20, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+**If this window stops here:** (11:30, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
 `figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: two
-fresh readers on geothermal 3 (`geo_t3b.md`). Part B: done. Part C: only geothermal has tries left (four). For try 4: mend what they name, `freeze.sh`, a writer (`writer.md`),
+menders of geothermal (`fill/geo_v9.json`, `fill/geo_v10.json`). Part B: done. Part C: only geothermal has tries left (three). For try 4: check and merge both, `freeze.sh`, a writer (`writer.md`),
 `last.sh geo N` twice with a fresh agent between (`last_reader.md`), then two fresh readers (`reader_brief.md`) on `geo_tNb.md`.
 
 **Tries and scores** (readers a and b, of 10)
@@ -19,7 +19,7 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 |---|---|---|---|---|---|
 | uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 | 6, 7 (SHOW) | t6: 6, 7 (SHOW) |
 | lng | rehearsal | 4, 5 | 6, 6 | 6, 6 | 6, 6; t6: 6.5, 6.5 |
-| geo | rehearsal | 5, 5 | | |
+| geo | rehearsal | 5, 5 | 6, 6 | |
 | rng | rehearsal | 4, 5 | 6, 6 | 6, 6 | t5: 7, 7 (both SHOW); t6: 7, 7 (both SHOW) |
 | tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 | 6, 5 | 6, 6 | t6: 6, 7 (SHOW) |
 | ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 | 6, 5.5; t6: 6, 6 |
@@ -61,3 +61,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 10:56 | 31008, 31022 | Kept: crude exports 44 (the four marked wrong rewritten in the second reader's words and marked right), geothermal 36, seven statuses, owners and rounds, EverBright's owner from NextEra's own page. A computed figure may now use the 8,760 hours of a year. The second reader stopped one: Fervo's price per MWh is a floor, not the price. Nothing ran from 04:27 to 10:51: the geothermal mender's answer came only then |
 | 11:05 | 31008, 31023 | Geothermal: nine more cells kept (Amazon behind Zanskar's 100 MW, The Geysers' contract with Sacramento's utility, Critical Energy's round, the federal credit); three were marked wrong first and reworded. New chart, session 31023: capacity that asked for a grid connection, 3,451 MW in 2025 against 154 in 2024 (Berkeley Lab). The writer of try 3 is at work |
 | 11:20 | 31008 | Geothermal 3 written, last-read (15 faults named, 13 mended) and with its two readers. Mended in code, with tests, from its writer: the largest public commitment leads Capital when it is not closed; a finished law tells what it sets; a role does not say its kind twice; a contract's size is no second count of a series; a question or an unknown is kept without the figure no source holds; a sum a page writes out whole ("$6,300,000") is the same sum |
+| 11:30 | 31008, 31024 | Geothermal 3: 6 and 6. Both name the same gaps: TerraWave's investors, a 115 MW Nevada contract for Google, contract prices, Eavor's setback, the decline dispute without its numbers, and charts of the old plants. New chart, session 31024: what companies paid for federal geothermal leases, USD 17.94 million in 2025 against 0.83 million in 2024 (ONRR). Capital names the public share sale as one; four state auctions are told once, in the bureau's total. Two menders fill the rest |
