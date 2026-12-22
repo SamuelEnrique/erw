@@ -6,15 +6,18 @@ set -u
 REF=$1; TASK=$2; PORT=$3; WHO=$4; OUT=$5
 ROOT=/c/Users/Shared/Documents/erw
 PY=$ROOT/.venv/Scripts/python.exe
-mkdir -p "$OUT"
 cd "$ROOT" || exit 9
+mkdir -p "$OUT"; OUT=$(cd "$OUT" && pwd)      # absolute: the hand checks run from another folder
 say() { echo "$(date -u +%H:%M:%S) $*"; }
 say "acquire $WHO"
+[ "$(git -C "$WT" config --worktree core.sparseCheckout 2>/dev/null)" = true ] && { say "refused: $WT is a sparse checkout, and the gate copy would lack the same folders"; exit 8; }
 $PY "$WT/scripts/buildlock.py" acquire "$WHO"; say "lock=$?"
 release() { $PY "$WT/scripts/buildlock.py" release "$WHO"; say "release=$?"; }
 ( cd "$WT" && git fetch -q origin && git merge -q --no-edit origin/main && git push -q origin "HEAD:refs/heads/$REF" ) > "$OUT/merge.out" 2>&1
 m=$?; say "merge=$m"
 [ "$m" -ne 0 ] && { release; exit 8; }
+# the database probe reads this one setting; a worktree has no .env, and the gate keeps every key from the suite's environment
+SUPABASE_DB_URL=$(sed -n -E "s/^SUPABASE_DB_URL=[\"']?([^\"'\r]*)[\"']?\r?$/\1/p" "$ROOT/.env" | head -n 1); export SUPABASE_DB_URL
 SHA=$(git -C "$WT" rev-parse HEAD); S8=${SHA:0:8}; say "sha=$SHA"
 $PY "$WT/scripts/land_check.py" --ref "$SHA" --task "$TASK" --port "$PORT" --keep-worktree --lock-as "$WHO" --suite-jobs "${JOBS:-4}" > "$OUT/gate.out" 2>&1
 g=$?; say "gate=$g"

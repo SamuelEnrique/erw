@@ -29,7 +29,9 @@ class TheSourceLine(unittest.TestCase):
     def test_the_line_says_so(self):
         page = src("site", "app", "page.tsx")
         self.assertNotIn("Every number on this page is read from the ERW", page)
-        self.assertIn("Every figure of the strip and the five groups is read from the ERW&apos;s tables and checked against them, and today&apos;s chart from its table; the analyses are counted from the library&apos;s own catalogue; the Digest&apos;s stories are the news as each source reported it.", page)
+        self.assertIn("Every figure of the strip and the five groups is read from the ERW&apos;s tables and checked against them, and today&apos;s chart from its table; the analyses are counted from the library&apos;s own catalogue; ", page)
+        # session 30006: the words on the Digest's stories stand beside the stories, so not while the newsletters are paused
+        self.assertIn("{NEWSLETTERS_PAUSED ? null : <>the Digest&apos;s stories are the news as each source reported it. </>}", page)
 
 
 if __name__ == "__main__":
