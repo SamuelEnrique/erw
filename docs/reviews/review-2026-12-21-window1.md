@@ -53,6 +53,11 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - It is a finding, so the words are yours to approve. The page is in review: no visitor reads it before you answer.
 - **My default: yes, keep the new line.** With your no, session 30050 is reverted and the card is held.
 
+## Part B: the health gate is open
+
+- Since GitHub's daily run of 22 December: 0 failed tables, five days before your date of 27 December. All four tables you named are green.
+- It is read again after each daily run. Command: `python warehouse/metadata/build_status.py --gate`.
+
 ## Part A: the two branches, and what the other two hold
 
 - **Deleted from GitHub on 21 December at 21:40 UTC, on your yes:** `wip/c900-notes` and `wip/c940-large-load`. No other
@@ -167,3 +172,10 @@ Each can be undone with one commit, or as said.
 48. **The car game opens with "Yes" or "No",** from its own net present value, and says what it does not count. Undo: revert session 30065.
 49. **"(passed)" is added to a date in a policy summary** when the date came after the document and is before today. A date something starts on is
     left alone. The CSV keeps the summary as the model wrote it. Undo: revert session 30066.
+50. **The oil reserve is not fetched by hand** (Part 1, item 1). The table is asked every day by itself: it was read on 22 December and ends
+    on 11 December, at 263.1 million barrels. EIA's next weeks come the same way, in time for the post of 30 December. The post's own
+    figures and stills are not touched by this window.
+51. **The landings run one after another by a script** (`runs/c970/drive.sh`, on the data machine). It takes the same steps with the same
+    checks, stops at the first thing not clean, and starts none after 13:10 UTC, so none can finish inside the closed hours.
+52. **Fourteen older tests that fail on this machine are left as they are.** They compare a page with a copy kept on the day it was built, and
+    the data has moved since. The gate does not run them. None of them shows a fault on a page.
