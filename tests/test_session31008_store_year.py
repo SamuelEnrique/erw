@@ -292,7 +292,9 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
         base = {"role": "x", "status": "Private", "owner_as": "", "round": "", "ids": {}}
         got = [dict(base, name="Port Arthur LNG, LLC", owner="Sempra Infrastructure Partners, KKR (42%) and ConocoPhillips"), dict(base, name="KKR", owner="")]
         out = SR.named_as_owner([{"name": "KKR", "value": "Buys a stake in Sempra Infrastructure."}, {"name": "Port Arthur LNG, LLC", "value": "Builds a plant."}], got, None, lambda *_: None)
-        self.assertEqual(out[0]["value"], "Buys a stake in Sempra Infrastructure. Also an owner or a backer of Port Arthur LNG, LLC, as that row says.")
+        self.assertEqual(out[0]["value"], "Buys a stake in Sempra Infrastructure. Also an owner or a backer of Port Arthur LNG, LLC.")
+        import run as R
+        self.assertEqual(R.cited_ids({"policy": {"fact": "x", "fact_sources": ["S23"], "actions": []}, "sources": [{"id": "S9"}]}), {"S23"})
         self.assertEqual(out[1]["value"], "Builds a plant.")
 
     def test_a_series_cut_to_its_latest_values_says_so(self):

@@ -565,7 +565,7 @@ def named_as_owner(players, got, corp_keys, log):
                 rows_.append(x["name"])
         if rows_ and value:
             said = ", ".join(rows_[:-1]) + (" and " if len(rows_) > 1 else "") + rows_[-1] if len(rows_) <= 5 else ", ".join(rows_[:4]) + f" and {len(rows_) - 4} more"
-            p = dict(p, value=value.rstrip() + f" Also an owner or a backer of {said}, as {'that row says' if len(rows_) == 1 else 'their rows say'}.")
+            p = dict(p, value=value.rstrip() + f" Also an owner or a backer of {said}.")      # ("as that row says", nine times in LNG try 5: a machine's words)
             log(f"    store: {p['name']}: named as an owner in {len(rows_)} other row(s), and its own row says so")
         out.append(p)
     return out

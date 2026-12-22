@@ -4640,9 +4640,9 @@ def cited_ids(report):
     def walk(x, key=""):
         if isinstance(x, dict):
             for k, v in x.items():
-                if k == "sources" and isinstance(v, list) and all(isinstance(i, str) for i in v):
+                if k in ("sources", "fact_sources") and isinstance(v, list) and all(isinstance(i, str) for i in v):
                     out.update(i for i in v if re.fullmatch(r"[SE]\d+", i))
-                elif k != "sources":
+                elif k not in ("sources", "fact_sources"):      # LNG try 5: the Policy sentence cited S23, which no reference listed
                     walk(v, k)
         elif isinstance(x, list):
             for v in x:

@@ -78,7 +78,15 @@
     "rank": 3,
     "why": "the purchase of a fund, not surplus power"
    }
-  ]
+  ],
+  "neighbors": {
+   "names": [
+    "Crusoe",
+    "Lunar Energy",
+    "Emerald AI"
+   ],
+   "as": "which run computing sites or home devices, for which surplus power is one source among several"
+  }
  },
  "tc": {
   "companies": [
@@ -97,9 +105,23 @@
    {
     "name": "GridCARE",
     "why": "it finds power for datacenters, which connect as load; the niche is power plants (both readers of time to connect try 4)"
+   },
+   {
+    "name": "Avangrid",
+    "why": "its cited work is a long-distance line, which the scope leaves out (both readers of time to connect try 5)"
+   },
+   {
+    "name": "Pattern Energy",
+    "why": "the same: a long-distance line"
    }
   ],
-  "ranks": []
+  "ranks": [],
+  "neighbors": {
+   "names": [
+    "AEP Texas"
+   ],
+   "as": "which build the grid's own lines and not a plant's connection"
+  }
  },
  "lng": {
   "companies": [],
@@ -150,8 +172,22 @@
    {
     "name": "Clearway Energy Group",
     "why": "its cited pages tell of plants it builds, not of leaving a queue (reader b of queue try 4)"
+   },
+   {
+    "name": "Lanyard Power Holdings",
+    "why": "its cited order is a review of its sellers' market rates; nothing ties it to a queue (both readers of queue try 5)"
    }
   ],
   "ranks": []
+ },
+ "biodiesel": {
+  "companies": [],
+  "ranks": [],
+  "neighbors": {
+   "names": [
+    "LanzaJet"
+   ],
+   "as": "which make jet fuel from ethanol and not from fats and oils"
+  }
  }
 }
