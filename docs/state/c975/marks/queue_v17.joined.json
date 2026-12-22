@@ -1,0 +1,14 @@
+{
+ "by": "second reader, queue_v17",
+ "day": "2026-12-22",
+ "marks": {
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "wrong",
+   "why": "The page names Michael Thomas as the founder and calls the team bootstrapped, but names no owner and gives no share; the company's careers page says every hire owns a meaningful part of the company, so the founder cannot be given as its owner from these pages."
+  }
+ }
+}

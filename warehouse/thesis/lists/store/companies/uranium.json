@@ -1445,12 +1445,39 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "owner: the store holds this cell; not one to mend",
-    "round: the store holds this cell; not one to mend"
-   ],
+   "owner": {
+    "value": "The Wasatch Group, S32, Verily and the American Cancer Society's BrightEdge",
+    "pages": [
+     "https://nusano.com/series-c/"
+    ],
+    "said": "The round was led by The Wasatch Group, with additional participation by S32. Previous investors in Nusano include Verily and the American Cancer Society's BrightEdge.",
+    "publisher": "Nusano",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v15",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series C, as funding commitments, over USD 115 million",
+    "pages": [
+     "https://nusano.com/series-c/"
+    ],
+    "said": "Oct. 1, 2024 ... today announced a Series C financing round with funding commitments of over $115 million in total proceeds. ... The round was led by The Wasatch Group, with additional participation by S32.",
+    "publisher": "Nusano",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v15",
+     "day": "2026-12-22"
+    },
+    "date": "2024-10-01",
+    "kind": "Series C, as funding commitments",
+    "amount": "over USD 115 million",
+    "investors": "The Wasatch Group (lead) and S32",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Maker of radioisotopes that is developing a process to enrich uranium as metal into HALEU, chosen in 2026 for the federal Nuclear Energy Launch Pad programme. It expects each unit to make 5.9 metric tons of HALEU a year, the first of them from 2031, against US demand that the Department of Energy puts at up to 50 tons a year by 2035.",
@@ -1603,7 +1630,7 @@
    },
    "round": null,
    "gaps": [
-    "round: the only first-hand page found that tells of it, Blockchain Capital's post of 5 November 2026, gives neither the round, its amount nor its closing day; a Series A of USD 16.5 million is told by the press alone"
+    "round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
    ],
    "leads": [],
    "role": {
@@ -2041,8 +2068,6 @@
   }
  ],
  "gaps": [
-  "Nusano: owner: the store holds this cell; not one to mend",
-  "Nusano: round: the store holds this cell; not one to mend",
-  "Uranium Digital: round: the only first-hand page found that tells of it, Blockchain Capital's post of 5 November 2026, gives neither the round, its amount nor its closing day; a Series A of USD 16.5 million is told by the press alone"
+  "Uranium Digital: round: uraniumdigital.com names its press alone, and the posts of Blockchain Capital (dated 11.5.2026) and Framework Ventures' portfolio give no round, sum or closing day; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
  ]
 }

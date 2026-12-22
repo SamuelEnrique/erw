@@ -1,0 +1,34 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "session 31008, after the second reader of queue_v17",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Cleanview",
+   "owner": {
+    "value": "its staff in part, since every hire owns a part of it; the shares are not published, and it calls itself bootstrapped",
+    "as": "owner",
+    "url": "https://www.cleanview.co/careers",
+    "publisher": "Cleanview",
+    "said": "We're a small, profitable, bootstrapped team growing fast. Every hire owns a meaningful part of the company from day one."
+   },
+   "not_found": {
+    "status": "not looked at again in this fill: the store's cell stands",
+    "round": "not looked at again in this fill: the store's cell stands",
+    "role": "not looked at again in this fill: the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [],
+ "press_only": [],
+ "permission": [
+  {
+   "url": "https://sosnc.gov/online_services/search/Business_Registration_profile/9657633",
+   "why": "HTTP 403; North Carolina's register of companies may name SunEnergy1's members"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "mender, status, owner and round",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Gravity",
+   "status": {
+    "value": "Private",
+    "url": "https://www.gv.com/portfolio/",
+    "said": "GV (formerly Google Ventures) is the venture capital arm of Alphabet Inc. ... GV Portfolio ... Gravity Website Investors Erik Nordlander",
+    "publisher": "GV (an investor in Gravity)"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "gravitytechnologies.com, its press room and GV's portfolio give neither the day nor the sum of a round; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  },
+  {
+   "name": "Terawatt Infrastructure",
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1944328/000194432822000003/xslFormDX01/primary_doc.xml",
+    "said": "Notice of Exempt Offering of Securities ... Name of Issuer Terawatt Infrastructure, Inc. ... X Rule 506(b) ... X Equity ... Total Amount Sold $5,000,000 USD",
+    "publisher": "US Securities and Exchange Commission (Form D of Terawatt Infrastructure, Inc.)"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "Francis Energy",
+   "round": {
+    "date": "2024-09-05",
+    "kind": "debt facility to build stations, its second, repaid from federal charging grants (grant anticipation notes)",
+    "amount": "over USD 30 million",
+    "investors": "Foundation Infrastructure Opportunities, a significant investor; Truist Securities was sole manager",
+    "url": "https://www.newswire.com/news/francis-energy-secures-an-additional-30m-construction-financing-for-22419581",
+    "said": "TULSA, OK, September 5, 2024 (Newswire.com) - Francis Energy, the largest awardee of National Electric Vehicle Infrastructure (NEVI) Formula Program funds, closed its second grant anticipation notes (GANs) debt facility in the municipal market to finance electric vehicle (EV) charging infrastructure with NEVI grants. Truist Securities (\"Truist\") served as Sole Manager on the transaction. ... this second GANs facility will provide over $30 million in additional proceeds ... Foundation Infrastructure Opportunities (\"Foundation\") was a significant investor in both the initial GANs and the latest round of financing",
+    "publisher": "Francis Energy (its release on Newswire.com)"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands"
+   }
+  },
+  {
+   "name": "Red E Charge",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "redecharge.com (home, about, news, careers, terms, privacy) does not say; its privacy policy names Red E Charging LLC, a Michigan company; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner": "redecharge.com (home, about, news, careers, terms, privacy) does not say; its privacy policy names Red E Charging LLC, a Michigan company; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "round": "redecharge.com (home, about, news, careers, terms, privacy) does not say; its privacy policy names Red E Charging LLC, a Michigan company; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  },
+  {
+   "name": "EVCS",
+   "round": {
+    "date": "2023-12-06",
+    "kind": "private sale of equity; the date is that of the first sale",
+    "amount": "USD 9,236,050 sold by 3 January 2024, of USD 20,000,000 offered",
+    "investors": "40 investors, not named",
+    "url": "https://www.sec.gov/Archives/edgar/data/1936659/000193665924000001/xslFormDX01/primary_doc.xml",
+    "said": "Notice of Exempt Offering of Securities ... Name of Issuer EVCS Holdings, Inc. ... Date of First Sale 2023-12-06 ... X Amendment ... X Equity ... Total Offering Amount $20,000,000 USD ... Total Amount Sold $9,236,050 USD ... enter the total number of investors who already have invested in the offering: 40",
+    "publisher": "US Securities and Exchange Commission (Form D/A of EVCS Holdings, Inc., filed 3 January 2024)"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [
+  "Gravity, round: gravitytechnologies.com, its press room and GV's portfolio give neither the day nor the sum of a round; the SEC's bulk list of filers of 26 November 2026 has no filer of that name.",
+  "Red E Charge, status, owner and round: redecharge.com (home, about, news, careers, terms, privacy) does not say; its privacy policy names Red E Charging LLC, a Michigan company; the SEC's bulk list of filers of 26 November 2026 has no filer of that name."
+ ],
+ "press_only": [
+  "Gravity: a seed round led by GV in November 2023, its sum undisclosed: https://www.citybiz.co/article/490929/google-ventures-leads-seed-funding-round-in-gravity/"
+ ],
+ "permission": []
+}

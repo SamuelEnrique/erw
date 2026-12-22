@@ -213,7 +213,19 @@
   },
   {
    "name": "Delfin Midstream Inc.",
-   "status": null,
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf"
+    ],
+    "said": "Delfin LNG has been, and remains, a wholly-owned subsidiary of Delfin Midstream, Inc. (\"DMI\"). The ownership of DMI was detailed in a notice submitted to DOE/FE pursuant to the CIC Procedures on July 10, 2018. ... In June 2023, DMI did enter into a strategic investment agreement with Mitsui O.S.K. Lines, Ltd. ... acquired a 3.18% ownership interest in DMI.",
+    "publisher": "US Department of Energy (filing of Delfin LNG, 1 July 2026)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v17",
+     "day": "2026-12-22"
+    }
+   },
    "owner": {
     "value": "Mitsui O.S.K. Lines, Vitol and Diameter Capital Partners",
     "pages": [
@@ -246,9 +258,7 @@
     "investors": "Diameter Capital Partners",
     "class": "debt"
    },
-   "gaps": [
-    "status: no page read says that it is privately held or unlisted: Delfin's release of 3 June 2026, its site, its letter of March 2024 and its filings of July and October 2026 with the Department of Energy"
-   ],
+   "gaps": [],
    "leads": [
     {
      "cell": "round",
@@ -1841,7 +1851,7 @@
    },
    "round": null,
    "gaps": [
-    "round: kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies"
+    "round: kimmeridge.com and its SEC filings name no round of the firm; they name its managing members and do not say whether anyone else holds a share, so closely held is not shown; the SEC's adviser register, which lists owners, refuses the reader"
    ],
    "leads": [],
    "role": {
@@ -2776,7 +2786,7 @@
    },
    "round": null,
    "gaps": [
-    "status: its investor pages give no text (samsungshi.com/En/ir_stock.aspx), its news pages do not say it is listed, kind.krx.co.kr gives no text, global.krx.co.kr answers 403 and the regulator's company page (englishdart.fss.or.kr) returns an error. Samsung Electronics' interim report counts it among listed equity securities but gives no exchange or ticker",
+    "status: samsungshi.com's stock pages give no text and its news pages 150 to 160 do not say that it is listed; Korea Exchange's company site and the regulator's filing viewer shut readers out by robots file; the US Department of Justice's case page does not say it; Samsung Electronics' interim report counts it among listed equity securities but names no exchange or ticker",
     "round: follows from the status, which is not filled"
    ],
    "leads": [],
@@ -3209,9 +3219,8 @@
   }
  ],
  "gaps": [
-  "Delfin Midstream Inc.: status: no page read says that it is privately held or unlisted: Delfin's release of 3 June 2026, its site, its letter of March 2024 and its filings of July and October 2026 with the Department of Energy",
-  "Kimmeridge: round: kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies",
-  "Samsung Heavy Industries: status: its investor pages give no text (samsungshi.com/En/ir_stock.aspx), its news pages do not say it is listed, kind.krx.co.kr gives no text, global.krx.co.kr answers 403 and the regulator's company page (englishdart.fss.or.kr) returns an error. Samsung Electronics' interim report counts it among listed equity securities but gives no exchange or ticker",
+  "Kimmeridge: round: kimmeridge.com and its SEC filings name no round of the firm; they name its managing members and do not say whether anyone else holds a share, so closely held is not shown; the SEC's adviser register, which lists owners, refuses the reader",
+  "Samsung Heavy Industries: status: samsungshi.com's stock pages give no text and its news pages 150 to 160 do not say that it is listed; Korea Exchange's company site and the regulator's filing viewer shut readers out by robots file; the US Department of Justice's case page does not say it; Samsung Electronics' interim report counts it among listed equity securities but names no exchange or ticker",
   "Samsung Heavy Industries: round: follows from the status, which is not filled",
   "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
  ]

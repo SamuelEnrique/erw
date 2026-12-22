@@ -132,9 +132,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: framfuels.com, Albioma's release, the Sustainable Biomass Program's audit: none tells it; Georgia's register of companies refuses the reader (HTTP 403)",
-    "owner: the same pages: none names an owner",
-    "round: the second reader marked what was found wrong: The page tells of Fram selling 80 percent of its mill, Archer Forest Products, to Albioma: a sale of an asset by Fram, not equity raised by Fram Renewable Fuels, LLC, and the page speaks of no round of Fram."
+    "status: framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner: framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "round: framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
    ],
    "leads": [
     {
@@ -199,7 +199,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: OIC's page and the Arkansas permits: none says how it is held"
+    "status: the second reader marked what was found wrong: The page is an investor's undated profile of a 2020 investment, marked Unrealized: it shows that OIC still holds its position, but says nothing of who owns Highland Pellets, nor that it is private or not a subsidiary today; the company's own site gave no text to check."
    ],
    "leads": [],
    "role": {
@@ -1055,9 +1055,9 @@
   }
  ],
  "gaps": [
-  "Fram Renewable Fuels, LLC: status: framfuels.com, Albioma's release, the Sustainable Biomass Program's audit: none tells it; Georgia's register of companies refuses the reader (HTTP 403)",
-  "Fram Renewable Fuels, LLC: owner: the same pages: none names an owner",
-  "Fram Renewable Fuels, LLC: round: the second reader marked what was found wrong: The page tells of Fram selling 80 percent of its mill, Archer Forest Products, to Albioma: a sale of an asset by Fram, not equity raised by Fram Renewable Fuels, LLC, and the page speaks of no round of Fram.",
-  "Highland Pellets, LLC: status: OIC's page and the Arkansas permits: none says how it is held"
+  "Fram Renewable Fuels, LLC: status: framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+  "Fram Renewable Fuels, LLC: owner: framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+  "Fram Renewable Fuels, LLC: round: framfuels.com, Albioma's release of July 2026, the Sustainable Biomass Program's audits, a Georgia air permit and Enviva's SEC filings name no owner, holder or round of Fram; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+  "Highland Pellets, LLC: status: the second reader marked what was found wrong: The page is an investor's undated profile of a 2020 investment, marked Unrealized: it shows that OIC still holds its position, but says nothing of who owns Highland Pellets, nor that it is private or not a subsidiary today; the company's own site gave no text to check."
  ]
 }

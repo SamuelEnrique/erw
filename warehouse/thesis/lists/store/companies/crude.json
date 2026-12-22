@@ -1494,10 +1494,26 @@
     },
     "as": "investors"
    },
-   "round": null,
+   "round": {
+    "value": "increase of a co-financed loan for its investment in a US crude export project, about USD 850 million in all, about USD 283 million of it from the Japan Bank for International Cooperation",
+    "pages": [
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
+    ],
+    "said": "November 13, 2026 ... increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. Nippon Export and Investment Insurance (NEXI) will provide the insurance for the loan by the private financial institutions.",
+    "publisher": "Japan Bank for International Cooperation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v16",
+     "day": "2026-12-22"
+    },
+    "date": "2026-10-20",
+    "kind": "increase of a co-financed loan for its investment in a US crude export project",
+    "amount": "about USD 850 million in all, about USD 283 million of it from the Japan Bank for International Cooperation",
+    "investors": "Japan Bank for International Cooperation and private financial institutions, whose loan Nippon Export and Investment Insurance insures",
+    "class": "debt"
+   },
    "gaps": [
-    "status: JBIC's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with JBIC's equity and do not say how the rest is held",
-    "round: JBIC's three releases of 2026 give its loans, told in the role, and no amount of equity"
+    "status: the Japan Bank for International Cooperation's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with the bank's equity and do not say what share the bank holds or who holds the rest, so private, state-owned or subsidiary cannot be told apart"
    ],
    "leads": [],
    "role": {
@@ -1768,7 +1784,6 @@
  ],
  "gaps": [
   "STAX Engineering: owner: not looked at again in this fill: the store's cell stands",
-  "Japan Invest 2 LLC: status: JBIC's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with JBIC's equity and do not say how the rest is held",
-  "Japan Invest 2 LLC: round: JBIC's three releases of 2026 give its loans, told in the role, and no amount of equity"
+  "Japan Invest 2 LLC: status: the Japan Bank for International Cooperation's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with the bank's equity and do not say what share the bank holds or who holds the rest, so private, state-owned or subsidiary cannot be told apart"
  ]
 }

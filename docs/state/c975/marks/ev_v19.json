@@ -1,0 +1,7 @@
+{"by": "second reader, ev v19", "day": "2026-12-22",
+ "marks": {
+  "c1.status": {"mark": "wrong", "why": "The page gives only the name Gravity (linked to gravitytechnologies.com) and an investor's name, says its list holds active and past investments, and leaves unmarked companies that are listed (Denali Therapeutics, Compass Therapeutics), so it does not bear that Gravity is private today; the company's own home page does not say either, and no sale or listing was found."},
+  "c2.status": {"mark": "wrong", "why": "The page is a Form D signed 16 September 2022 for USD 5,000,000 of equity and cannot say what is so in December 2026; no sale or listing was found on the company's news page (to 24 November 2026), whose about page says only that it is backed by leading climate and infrastructure investors."},
+  "c3.round": {"mark": "right", "why": ""},
+  "c5.round": {"mark": "right", "why": ""}
+ }}

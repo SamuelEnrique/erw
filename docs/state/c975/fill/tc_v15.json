@@ -1,0 +1,35 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "mender, status, owner and round",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridUnity",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "gridunity.com (home, about, careers, innovation, privacy, terms, resources) names GridUnity, Inc. and no shareholder or outside investor; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
+    "owner": "the store's cell stands",
+    "round": "the store's cell stands"
+   }
+  },
+  {
+   "name": "Grid United",
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands",
+    "round": "gridunited.com, its Texas filings, its North Dakota testimony of 2026 and the energy department's pages give no equity round of Grid United itself, only of its projects; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "not_found": [
+  "GridUnity, status: gridunity.com (home, about, careers, innovation, privacy, terms, resources) names GridUnity, Inc. and no shareholder or outside investor; the SEC's bulk list of filers of 26 November 2026 has no filer of that name.",
+  "Grid United, round: gridunited.com, its Texas filings, its North Dakota testimony of 2026 and the energy department's pages give no equity round of Grid United itself, only of its projects; the SEC's bulk list of filers of 26 November 2026 has no filer of that name."
+ ],
+ "press_only": [],
+ "permission": []
+}
