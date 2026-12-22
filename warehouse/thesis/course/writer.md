@@ -21,11 +21,12 @@ read.
 
 3. **The gatherer's note**: what was looked for and not found, and what only the press tells. No figure of it may enter the report. When it says that the
    press reports a later turn of a thing the store tells, do not write that the thing still stands: give the store's line with its day and, in the same place, one plain sentence that
-   says what the turn is, which paper reports it, in which month, and that no primary page of it could be read ("The Oil & Gas Journal reports that the
-   license was approved in November 2026; the government's own page could not be read"). No figure of the press goes with it, and nothing is built on it.
+   says what the turn is, which paper reports it and in which month ("The Oil & Gas Journal reported in November 2026 that the license was approved").
+   No figure of the press goes with it, and nothing is built on it. Do not add that a page could not be read, or that a sum "is not used here": a reader
+   takes that for a number known and withheld (uranium, 22 December, both readers). Say it once in the whole report, in the last section, in a sentence on
+   what is told from the press and why it carries no figure.
    A reader who knows of the turn must not find it hidden or missing: when it bears on a first-page finding, the sentence stands there too. A round or a price whose own page
-   gives no sum is "no sum on the company's own page", never "undisclosed" or "not disclosed": the press may well give one, and where the note
-   says that it does, the row says "a sum is reported in the press and is not used here". Any total of rounds says that it counts only those
+   gives no sum is "no sum on the company's own page", never "undisclosed" or "not disclosed": the press may well give one. Any total of rounds says that it counts only those
    whose sum a primary page gives, and no ratio is built on a total that a reported round would move.
 
 4. **The cells the second reader refused**, with why. None of them is in the store and no figure of them or of the reader's reason may enter the report.
@@ -101,6 +102,12 @@ The order of sections is yours, but each must be there.
   its own page names in the next line.
 - A company's trouble, or its gain, told without the cause its own filing gives.
 - A price between two companies one of which controls the other, given as what the market pays.
+- Money promised told as money paid (an award due by milestones over ten years beside a round that closed), or set against it in one total.
+- A price for a share sold with warrants, or for any bundle, set against the price of the share alone.
+- Two prices for one thing in one month that do not agree, left without a word: say which counts what, or that it cannot be explained.
+- A first-page date that a section below doubts: the first page carries the doubt.
+- A planned plant told without its buyer, or a round without its sum, when a passage of the store gives it.
+- "Has restarted", "has closed" on the strength of a headline: the word is the one in the page's text.
 - What is counted "in California" or "in the country" when the page counts a region, a balancing area or a sample that is wider or narrower.
 
 ## The figures file

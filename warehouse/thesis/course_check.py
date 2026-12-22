@@ -31,6 +31,7 @@ HELD_GRID = re.compile(r"\b(PJM|MISO|Midcontinent I(?:SO|ndependent System Opera
 ABSENT = re.compile(r"\b(?:not (?:given|stated|found|disclosed|published|reported|known|named)|no (?:page|source|company|figure|price)\b[^.|]{0,60}\b(?:gives?|states?|names?|publish\w*|found)|"
                     r"none (?:of|is|was|has|gives?|states?)|the only|(?:does|do|did) not (?:say|state|give|name|disclose|publish))\b", re.I)
 WORKINGS = re.compile(r"\b(?:the (?:checked )?store|the tool|the brief|the notes|this session|second reader)\b", re.I)
+WITHHELD = re.compile(r"\bno primary page|not used here|\bcould(?: not)? be read\b", re.I)      # once, on the method, at the report's end
 MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
 WORDS = (5000, 7500)
 
@@ -236,6 +237,10 @@ def check(md, fig, src, values=tab.values, today=None):
         faults.append(f"{n} words before the references: {WORDS[0]:,} to {WORDS[1]:,} are wanted")
     for m in WORKINGS.finditer(body):
         faults.append(f"it speaks of its own workings: ...{body[max(0, m.start() - 60):m.end() + 40]!r}")
+    told = [m for m in WITHHELD.finditer(body)]
+    lines = {body.count("\n", 0, m.start()): m for m in told}
+    for m in list(lines.values())[:-1]:
+        faults.append(f"it tells the reader of a page it could not read or a sum it does not use: once is enough, at the end: ...{body[max(0, m.start() - 60):m.end() + 30]!r}")
     for l in body.split("\n"):
         if l.startswith("#") and re.search(r"(?i)\b(?:battery|batteries|storage)\b", l):
             faults.append(f"a title about batteries or storage: {l.strip()}")

@@ -23,6 +23,7 @@
 
 - President Trump favoring export limits on 22 September, and Secretary Wright preferring voluntary limits: argusmedia.com (news 2882140); hydrocarbonprocessing.com/news/2026/09/us-energy-secretary-wright-says-diesel-export-ban-wont-work/
 - The Third Circuit hearing the Citgo appeal in October, no ruling: hydrocarbonprocessing.com/news/2026/10/long-fight-over-refiner-citgo-progresses-at-us-appeals-court/
+- The president saying on 2 October that there would be no diesel export ban (AFP, 3 October 2026, in malaymail.com, named by the second reader). No primary page found: the White House fact sheet of 5 October, its October release and its lists of releases and statements, and the Energy Department's newsroom and exports page do not say it. No search could be run for it: the session's web searches were used up.
 - Spot Ship's round of about GBP 1 million, January 2026 (tech.eu); the opening of BWC's Pascagoula terminal for Chevron (progressiverailroading.com).
 
 ## Refused pages (in `permission`)

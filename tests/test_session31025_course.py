@@ -244,6 +244,14 @@ class PointerTwice(unittest.TestCase):
         self.assertTrue(old["what"].startswith(got["event"]) and not new["what"].startswith(got["event"]))
 
 
+class Withheld(unittest.TestCase):
+    """Session 31029 (uranium, version 2): "no primary page could be read" and "is not used here" read as a number known and kept back."""
+    def test_it_is_said_once(self):
+        said = lambda md: " ".join(cc.check(md, {"tables": [], "sums": []}, {}, lambda s: [])[0])      # noqa: E731
+        self.assertNotIn("once is enough", said("A round. No primary page of it could be read.\n"))
+        self.assertIn("once is enough", said("A round. No primary page of it could be read.\n\nA sum is reported and is not used here.\n"))
+
+
 class TwoThatOpenAlike(unittest.TestCase):
     """Session 31029 (crude, 22 December): the rewrite of April's loan took the place of October's raise, which opens with the same 66 characters."""
     def test_a_rewrite_takes_the_place_of_the_event_it_names(self):
