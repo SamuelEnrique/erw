@@ -1,0 +1,100 @@
+{
+ "note": "Chain 975. Companies and events of the checked store that a niche's report leaves aside, each with its reason, by the readers' verdicts. Nothing is deleted: the store keeps the cells, and another niche may use them.",
+ "curt": {
+  "companies": [
+   {
+    "name": "PG&E Corporation",
+    "why": "the holding company of Pacific Gas and Electric Company, which has its own row; nothing on surplus power"
+   },
+   {
+    "name": "Vistra",
+    "why": "its row tells of a battery site that burned, not of surplus power"
+   },
+   {
+    "name": "Black Hills Corp.",
+    "why": "the former name of Bright Horizon Energy, which has its own row"
+   },
+   {
+    "name": "Leap",
+    "why": "its cited work is relief at the evening peak, when the solar surplus is gone"
+   },
+   {
+    "name": "Emerald AI",
+    "why": "its cited work cut use at the evening peak, when the solar surplus is gone"
+   }
+  ],
+  "ranks": [
+   {
+    "date": "2026-09-08",
+    "event": "The U.S. Environmental Protection Agency announced the start of the final phase of battery clea",
+    "rank": 3,
+    "why": "a fire's cleanup, not surplus power"
+   },
+   {
+    "date": "2026-12-01",
+    "event": "MN8 Energy, owner of the Pome battery",
+    "rank": 3,
+    "why": "the purchase of a fund, not surplus power"
+   },
+   {
+    "date": "2026-04-21",
+    "event": "Chief Judge Denise Casper",
+    "rank": 3,
+    "why": "permits of wind and solar projects at large, not surplus power"
+   },
+   {
+    "date": "2026-04-27",
+    "event": "The U.S. Department of the Interior announced an agreement under which Golden State Wind",
+    "rank": 3,
+    "why": "an offshore lease given up; it bears on no surplus of today"
+   },
+   {
+    "date": "2026-01-22",
+    "event": "The U.S. Department of Energy announced that its Office of Energy Dominance Financing",
+    "rank": 3,
+    "why": "federal loans at large"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "The President signed H.R. 2347",
+    "rank": 2,
+    "why": "a law on affordability at large, below the events of the surplus itself"
+   },
+   {
+    "date": "2026-04",
+    "event": "CAISO curtailed 1,415,500 MWh",
+    "rank": 2,
+    "why": "the month before May, which leads"
+   },
+   {
+    "date": "2025-05-31",
+    "event": "CAISO's curtailment report put the wind and solar power",
+    "rank": 2,
+    "why": "the year before, told as background"
+   },
+   {
+    "date": "2026-03-05",
+    "event": "The California Public Utilities Commission issued Decision 26-02-057",
+    "rank": 3,
+    "why": "the same decision as the line of 26 February 2026"
+   }
+  ]
+ },
+ "tc": {
+  "companies": [
+   {
+    "name": "California ISO",
+    "why": "the same operator as California Independent System Operator Corporation (CAISO), which has its own row"
+   },
+   {
+    "name": "Emerald AI",
+    "why": "serves datacenters, not power plants"
+   },
+   {
+    "name": "Critical Loop",
+    "why": "serves industrial power users, not power plants"
+   }
+  ],
+  "ranks": []
+ }
+}

@@ -219,8 +219,10 @@ class FitPicks(unittest.TestCase):
     def test_lng_draws_no_two_trends_on_one_terminal(self):
         entry = FIT.match("US LNG export terminals")
         rules = entry["own"]
-        self.assertEqual(rules[1].get("order"), "grew_most")
-        self.assertTrue(FIT.rule_matches(rules[1], {"source": "ERW", "table": "eia_lng_exports_monthly", "entity": "eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF", "variable": "export_volume"}))
+        # chain 975 (session 31016): what the plants can make stands second, before the terminals
+        self.assertEqual(rules[1]["table"], "us_lng_capacity_annual")
+        self.assertEqual(rules[2].get("order"), "grew_most")
+        self.assertTrue(FIT.rule_matches(rules[2], {"source": "ERW", "table": "eia_lng_exports_monthly", "entity": "eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF", "variable": "export_volume"}))
 
     def test_the_queue_draws_the_nation_s_flows_not_caiso_s_counts(self):
         """C8, queue try 2 of chain 930 (all four readers): CAISO's withdrawn count fell while its screening cut requests."""

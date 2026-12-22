@@ -35,19 +35,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Puts solar and batteries on homes with no upfront cost and owns the systems, which homes pay for by subscription; its new subscribers fell 24 percent in the third quarter of 2026",
+    "value": "Puts solar and batteries on homes with no upfront cost, for a subscription; its own installations grew 9 percent in a year in the third quarter of 2026, while new subscribers were 24 percent fewer, and 75 percent took a battery",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm"
     ],
-    "said": "In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. As of September 30, 2026, Sunrun had 1,057,695 Subscribers. ... As the pioneer of home energy systems offered through a no-upfront-cost subscription model",
+    "said": "Sunrun has returned its direct business to growth, with installations increasing 9% year-over-year. ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Storage Attachment Rate was 75% in the third quarter of 2026 compared to 70% in the prior year period. ... As the pioneer of home energy systems offered through a no-upfront-cost subscription model",
     "publisher": "Sunrun",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30",
-    "part": "Lessors and loan funders"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -77,19 +76,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells and installs home solar; its third quarter 2026 revenue was USD 65.1 million",
+    "value": "Installs home solar and batteries; it was named Complete Solaria until 2025, and in August 2026 it reported substantial doubt that it can stay in business for another year",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/ea031290001ex99-1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1838987/000121390026092710/ea0298477-10q_sunpower.htm"
     ],
-    "said": "a solar technology, services, and installation company ... Our Q3'26 revenue was $65.1 million ... is a leading residential solar services provider in North America",
+    "said": "is the rebranded name of Complete Solaria, Inc. (\"Complete Solaria\"). The rebranding was effective April 22, 2025 ... is a residential solar installer that offers storage and home energy solutions to customers in North America. ... there is substantial doubt about the Company's ability to continue as a going concern within one year after the date that the unaudited condensed consolidated financial statements are issued",
     "publisher": "SunPower",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-11-19",
-    "part": "Installers"
+    "as_of": "2026-08-21"
    }
   },
   {
@@ -161,19 +159,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Installs solar and batteries on homes and businesses in New York and Hawaii; its revenue fell 41 percent in a year in the third quarter of 2026, after the homeowner's credit ended",
+    "value": "Installs solar and batteries in New York and Hawaii; in November 2026 it reported substantial doubt that it can stay in business",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/22701/000121390026122798/ea031315501ex99-1.htm"
+     "https://www.sec.gov/Archives/edgar/data/22701/000002270126000012/sune-20260930x10q.htm"
     ],
-    "said": "a leading provider of residential and commercial solar energy systems, battery storage solutions and comprehensive energy services ... reflecting higher revenue across the Company's New York and Hawaii operations ... Consolidated revenue declined 41% year over year",
+    "said": "Our current business units, Hawaii Energy Connection, LLC (\"HEC\"), and New York-based subsidiaries, the SUNation entities (collectively, \"SUNation NY\") are engaged in the design, installation, and maintenance of solar energy systems across residential, commercial, and municipal sectors. ... substantial doubt exists around the Company's ability to continue as a going concern for a reasonable period of time",
     "publisher": "SUNation Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-30",
-    "part": "Installers"
+    "as_of": "2026-11-23"
    }
   },
   {
@@ -192,16 +189,16 @@
     }
    },
    "owner": {
-    "value": "TSG Consumer Partners, a private equity firm, is its named backer",
+    "value": "TSG Consumer Partners",
     "pages": [
      "https://www.trinitysolar.com/about-us"
     ],
     "said": "2023 TSG Consumer Partners backs Trinity Solar for continued growth ... In 2023, we partnered with TSG Consumer Partners, giving us the stability and resources to keep serving homeowners for generations to come",
     "publisher": "Trinity Solar",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -257,53 +254,52 @@
     }
    },
    "owner": {
-    "value": "Main Street Advisors, for clients including LeBron James and Arnold Schwarzenegger, is the latest backer it has announced; it came in after a USD 375 million Series C round",
+    "value": "TPG Rise Climate",
     "pages": [
-     "https://www.prnewswire.com/news-releases/clean-energy-technology-platform-palmetto-receives-investment-from-maverick-carter-governor-arnold-schwarzenegger-lebron-james-bono-and-more-via-main-street-advisors-301529142.html"
+     "https://palmetto.com/about/media-center/press-release/palmetto-closes-150-million-investment-from-tpg-rise-climate"
     ],
-    "said": "NEW YORK, April 20, 2022 /PRNewswire/ -- Palmetto, a clean energy platform ... today announced that Main Street Advisors, whose clients include Maverick Carter, LeBron James, Governor Arnold Schwarzenegger, Billie Eilish, Finneas O'Connell, Jimmy Iovine, Drake, and Bono have invested in the company ... The announcement of Main Street Advisors' investment follows news of Palmetto's $375M Series C funding round, which was completed in 2021.",
+    "said": "announced it has raised $150 million to continue spurring the adoption of clean energy and access to residential solar across the United States. The investment was provided by TPG Rise Climate, the dedicated climate investing strategy of TPG's global impact investing platform TPG Rise.",
     "publisher": "Palmetto",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "private equity investment, after the Series C, not disclosed",
+    "value": "private equity investment, USD 150 million",
     "pages": [
-     "https://www.prnewswire.com/news-releases/clean-energy-technology-platform-palmetto-receives-investment-from-maverick-carter-governor-arnold-schwarzenegger-lebron-james-bono-and-more-via-main-street-advisors-301529142.html"
+     "https://palmetto.com/about/media-center/press-release/palmetto-closes-150-million-investment-from-tpg-rise-climate"
     ],
-    "said": "NEW YORK, April 20, 2022 /PRNewswire/ -- Palmetto, a clean energy platform ... today announced that Main Street Advisors, whose clients include Maverick Carter, LeBron James, Governor Arnold Schwarzenegger, Billie Eilish, Finneas O'Connell, Jimmy Iovine, Drake, and Bono have invested in the company ... The announcement of Main Street Advisors' investment follows news of Palmetto's $375M Series C funding round, which was completed in 2021.",
+    "said": "March 6, 2023 - Palmetto, a leading technology enabled clean energy platform, today announced it has raised $150 million to continue spurring the adoption of clean energy ... The investment was provided by TPG Rise Climate, the dedicated climate investing strategy of TPG's global impact investing platform TPG Rise. Additional terms of the investment were not disclosed.",
     "publisher": "Palmetto",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
-    "date": "2022-04-20",
-    "kind": "private equity investment, after the Series C",
-    "amount": "not disclosed",
-    "investors": "Main Street Advisors",
-    "class": "equity round"
+    "date": "2023-03-06",
+    "kind": "private equity investment",
+    "amount": "USD 150 million",
+    "investors": "TPG Rise Climate",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Funds home solar leases and power purchase agreements under its LightReach name, sold through more than 600 installers and partners",
+    "value": "Funds home solar leases and power purchase agreements under its LightReach name, sold through more than 600 installers and partners; it raised over USD 1.2 billion for its 2024 and 2025 plans",
     "pages": [
      "https://www.prnewswire.com/news-releases/palmetto-secures-1-2b-to-supercharge-us-residential-clean-energy-financing-302353891.html"
     ],
-    "said": "Palmetto's LightReach energy plans enable homeowners to install rooftop solar and storage systems with $0 upfront investment and stable monthly payments. ... any of Palmetto's network of over 600 small- and medium-sized businesses and enterprise partners.",
+    "said": "it has raised over $1.2 billion in capital to support 2024 and 2025 Palmetto LightReach residential clean energy plans, in partnership with prominent financial institutions and corporate partners ... Palmetto's LightReach energy plans enable homeowners to install rooftop solar and storage systems with $0 upfront investment and stable monthly payments. ... any of Palmetto's network of over 600 small- and medium-sized businesses and enterprise partners. ... a Palmetto LightReach solar lease or PPA energy plan",
     "publisher": "Palmetto",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-01-17",
-    "part": "Lessors and loan funders"
+    "as_of": "2025-01-17"
    }
   },
   {
@@ -322,16 +318,16 @@
     }
    },
    "owner": {
-    "value": "MSD Partners, BDT Capital Partners and Davidson Kempner are the backers it names in its latest round, beside its earlier shareholders",
+    "value": "MSD Partners, BDT Capital Partners and Davidson Kempner",
     "pages": [
      "https://www.prnewswire.com/news-releases/goodleap-closes-800-million-investment-round-led-by-msd-partners-along-with-bdt-capital-partners-and-davidson-kempner-301398970.html"
     ],
     "said": "today announced an investment round of more than $800 million, placing its valuation at $12 billion. The round was led by MSD Partners, with funds managed by BDT Capital Partners, LLC, Davidson Kempner Capital Management LP and additional investors, including current shareholders. The secondary transaction brings a new set of investors",
     "publisher": "GoodLeap",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -522,7 +518,7 @@
     }
    },
    "owner": {
-    "value": "GoodFinch, an investment adviser, together with another investor in sustainable infrastructure that it does not name; shares not given",
+    "value": "GoodFinch and another investor in sustainable infrastructure",
     "pages": [
      "https://www.goodfinch.com/"
     ],
@@ -530,7 +526,7 @@
     "publisher": "GoodFinch",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v1",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -750,7 +746,7 @@
     }
    },
    "owner": {
-    "value": "ARC Energy Fund 9 and ARC Energy Fund 10, of the Canadian private equity manager ARC, with their co-investors, hold the majority; the founder, Silfab S.r.l., holds a significant minority",
+    "value": "ARC Energy Fund 9 and ARC Energy Fund 10 with their co-investors, and Silfab S.r.l.",
     "pages": [
      "https://cfcanada.fticonsulting.com/SilfabSolar/docs/app%20record.pdf"
     ],
@@ -758,7 +754,7 @@
     "publisher": "Silfab Solar, affidavit in its court filing, on the monitor FTI Consulting's site",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v1",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -815,16 +811,16 @@
     }
    },
    "owner": {
-    "value": "Coatue, Energize Ventures, Fifth Wall, ICONIQ, Lux Capital and Emerson Collective are the backers it names",
+    "value": "Coatue, Energize Ventures, Fifth Wall, ICONIQ, Lux Capital and Emerson Collective",
     "pages": [
      "https://aurorasolar.com/blog/raising-a-series-d-to-gear-up-for-solars-extraordinary-growth/"
     ],
     "said": "This round was co-led by current investors Coatue and Energize Ventures with participation from Fifth Wall, ICONIQ, and new investors, Lux Capital and Emerson Collective.",
     "publisher": "Aurora Solar",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -849,19 +845,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Software with which installers design, price and sell home solar systems and prepare the permits",
+    "value": "Software with which installers price and sell home solar; its 2026 survey put the share of solar projects in 2025 leased or sold by the power at 54 percent in California and 72 percent in New Jersey",
     "pages": [
-     "https://aurorasolar.com/"
+     "https://aurorasolar.com/tpo-solar-financing-trends-2026/"
     ],
-    "said": "Residential solar design and sales solutions that are accurate at every stage, from design to signed permit, with physics-based accuracy. ... Designs, proposals, financing, contracts, drone mapping, home electrification, plan sets... everything you need to close deals and get through permitting faster.",
+    "said": "third-party ownership (TPO) products - leases and PPAs (power-purchase agreements) - came back in a major way. And the data from the 2026 Aurora Solar Snapshot makes the trend impossible to ignore. ... In New Jersey, 72% of solar projects used TPO in 2025. ... In California - still the largest solar market in the country - 54% of projects used TPO ... so reps can present accurate, lender-ready financing options without leaving the proposal",
     "publisher": "Aurora Solar",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21",
-    "part": "Software and marketplaces"
+    "as_of": "2026"
    }
   },
   {
@@ -880,16 +875,16 @@
     }
    },
    "owner": {
-    "value": "Titanium Ventures, Google and 2150 Sustainability Fund are the backers it names",
+    "value": "Titanium Ventures, Google and 2150 Sustainability Fund",
     "pages": [
      "https://tools.prnewswire.com/en-us/live/20823/release/20251002EN89701"
     ],
     "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors",
     "publisher": "OpenSolar",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -945,16 +940,16 @@
     }
    },
    "owner": {
-    "value": "Schneider Electric, which bought a controlling stake in February 2022",
+    "value": "Schneider Electric",
     "pages": [
      "https://www.energysage.com/press/schneider-electric-energysage-acquisition/"
     ],
     "said": "Feb 17, 2022 ... EnergySage announced today that Schneider Electric, the global leader in the digital transformation of energy management and automation, has purchased a controlling stake in EnergySage",
     "publisher": "EnergySage",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1100,13 +1095,13 @@
    "owner": {
     "value": "NextEra Energy, Inc.",
     "pages": [
-     "https://www.nexteraenergy.com/privacy-policy.html"
+     "https://www.kbra.com/publications/QXvjDLCs/kbra-assigns-ratings-to-everbright-solar-trust-2024-a"
     ],
-    "said": "NextEra Energy, Inc. (NextEra Energy) and its family of companies ... Some of our subsidiaries, including Gexa Energy and its NextEra Energy Services affiliates, that provide retail electricity and related products and services outside of Florida, and EverBright, that delivers solar designs and services and provides financing options to homeowners and businesses throughout the United States",
-    "publisher": "NextEra Energy",
+    "said": "EverBright was founded and organized as a limited liability company in Delaware in 2021 and fully launched its receivables origination program in early 2022. The Company is a subsidiary of NextEra Energy, Inc",
+    "publisher": "KBRA, the agency that rates EverBright's notes",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v1",
      "day": "2026-12-22"
     },
     "as": "owner"
@@ -1160,19 +1155,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells and installs solar and battery systems for homes and businesses; since the third quarter of 2025 its primary business has been building large battery storage projects, and it says the older business develops more slowly because California changed its law",
+    "value": "Its main business was solar and batteries for homes and businesses until the third quarter of 2025, and has been building commercial battery projects since; it reports substantial doubt that it can stay in business for another year",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_10q.htm"
     ],
-    "said": "Since the third quarter of 2025, the Company's primary business has been negotiating contracts and performing engineering, procurement and construction (\"EPC\") services for solar-based battery energy storage systems (\"BESS\") commercial systems. ... Prior to the third quarter of 2025, the Company's primary business was the sale and installation of photovoltaic and battery backup systems for residential and commercial customers, sales of LED systems and services to government and commercial users. The Company is continuing to develop this business but, because of changes in California law, this part of the Company's business is developing more slowly.",
+    "said": "Since the third quarter of 2025, the Company's primary business has been negotiating contracts and performing engineering, procurement and construction (\"EPC\") services for solar-based battery energy storage systems (\"BESS\") commercial systems. ... Prior to the third quarter of 2025, the Company's primary business was the sale and installation of photovoltaic and battery backup systems for residential and commercial customers ... there is substantial doubt regarding the Company's ability to continue as a going concern within one year from the date of issuance of these financial statements",
     "publisher": "SolarMax Technology",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v1",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-30",
-    "part": "Installers"
+    "as_of": "2026-11-16"
    }
   },
   {
@@ -1191,16 +1185,16 @@
     }
    },
    "owner": {
-    "value": "B Capital, Prelude Ventures, Activate Capital, DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation and Q Capital Partners are the backers it names",
+    "value": "B Capital, Prelude Ventures, Activate Capital, DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation and Q Capital Partners",
     "pages": [
      "https://www.lunarenergy.com/blog/lunar-energy-raises-232-million-to-scale-home-battery-deployments-and-ai-powered-vpp-software"
     ],
     "said": "MOUNTAIN VIEW, California, February 4, 2026 - Lunar Energy, the leader in integrated home battery systems and Virtual Power Plant software, today announced it raised $102 million in an oversubscribed Series D round led by B Capital and Prelude Ventures. This round follows a previously unannounced Series C financing of $130 million led by Activate Capital. ... The Series C and Series D funding rounds also included participation from DCVC, Piva Capital, Leitmotif, Sunrun, Itochu Corporation, and Q Capital Partners.",
     "publisher": "Lunar Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -1442,16 +1436,16 @@
     }
    },
    "owner": {
-    "value": "Wellington Management, Congruent Ventures, Capricorn Investment Group, Qualcomm Ventures, Fifth Wall, Munich Re Ventures, A/O PropTech and Amazon's Alexa Fund are backers it names",
+    "value": "Wellington Management, Congruent Ventures, Capricorn Investment Group, Qualcomm Ventures, Fifth Wall, Munich Re Ventures, A/O PropTech and Amazon's Alexa Fund",
     "pages": [
      "https://www.span.io/blog/b2-funding"
     ],
     "said": "today announced a Series B2 fundraise of $96 million, bringing the company's total funding to $231 million. The round was led by Wellington Management and included investors such as Congruent Ventures, Capricorn Investment Group, Qualcomm Ventures, Fifth Wall, Munich Re Ventures, A/O PropTech, Amazon's Alexa Fund, among others.",
     "publisher": "SPAN",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -1476,22 +1470,61 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes smart electrical panels for homes, sold with solar and battery firms such as Sunrun",
+    "value": "Makes a smart electrical panel for homes with solar and batteries, and since April 2026 offers XFRA, computing nodes for AI placed in homes",
     "pages": [
-     "https://www.span.io/blog/b2-funding"
+     "https://www.span.io/blog/span-announces-xfra-a-distributed-data-center-solution-to-close-the-speed-to-power-gap-for-ai-compute-demand"
     ],
-    "said": "Smarter electrical panel ... the leading innovator in home electrification technology ... leading solar and storage providers, such as Sunrun",
+    "said": "Adding or existing home battery systems ... Solar Installers ... Today SPAN announced the launch of XFRA ... Comprising a distributed network of compute nodes located in residential and small commercial spaces, XFRA enables both the immediate and future compute needs of hyperscalers, neoscalers and AI cloud providers. ... We have successfully deployed this capability to accelerate home electrification",
     "publisher": "SPAN",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     },
-    "as_of": "2023-04-24",
-    "part": "Panels and inverters"
+    "as_of": "2026-04-13"
+   }
+  },
+  {
+   "name": "Freedom Forever",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/freedom-forever-ranks-no-3669-on-the-2025-inc-5000-list-of-americas-fastest-growing-private-companies-302528050.html"
+    ],
+    "said": "Freedom Forever ranks No. 3669 on the 2025 Inc. 5000, its annual list of the fastest-growing private companies in America",
+    "publisher": "Freedom Forever",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
+    "round: no release, filing or docket entry read here tells of an outside round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "A home solar installer that sold through independent dealers; by August 2025 it had put in over 150,000 systems and worked in 32 states",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/freedom-forever-ranks-no-3669-on-the-2025-inc-5000-list-of-americas-fastest-growing-private-companies-302528050.html"
+    ],
+    "said": "Now operating in 32 states, Freedom Forever has made the list for eight consecutive years ... Since it was founded in 2011, Freedom Forever has completed over 150,000 solar installations. ... Along with a growing network of independent dealers",
+    "publisher": "Freedom Forever",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-08-12"
    }
   }
  ],
  "plants": [],
- "gaps": []
+ "gaps": [
+  "Freedom Forever: owner: neither the court docket nor the company's own releases read here name its owners; the claims agent's site refuses automated reading",
+  "Freedom Forever: round: no release, filing or docket entry read here tells of an outside round"
+ ]
 }

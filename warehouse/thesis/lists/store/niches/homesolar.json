@@ -7,9 +7,15 @@
   "home solar after 25D",
   "residential solar without the 25D credit"
  ],
- "question": "How many US homes add solar in a year, in the country and in its largest states, up to the last year of the homeowner's own credit?",
+ "question": "How much solar do US homes add, by month through the end of the homeowner's own credit, and how many homes add it in a year, in the country and in its largest states?",
  "built": "2026-12-22",
  "own": [
+  {
+   "id": "erw:eia_small_scale_solar_monthly|small_scale_solar:US|residential_capacity_added",
+   "title": "Home solar capacity added in the month in the United States, net (EIA's estimate)",
+   "measure": "home solar capacity added in a month",
+   "what": "Home solar capacity added in the month across the United States, EIA's own estimate for every utility, on net metering or not, net of what was taken off. The credit for homeowners (Section 25D) ended for spending after 31 December 2025, so the months of 2026 are the first after it; those months are preliminary and can still be revised. January is left empty each year, because the estimate's yearly base changes then."
+  },
   {
    "id": "erw:home_solar_net_metering_annual|home_solar:US|systems_added",
    "title": "Homes that added solar in the year, net, United States (EIA, net metering)",

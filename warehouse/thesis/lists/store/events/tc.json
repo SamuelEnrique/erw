@@ -18,7 +18,7 @@
    "date": "2026-12-17",
    "what": "The Public Utility Commission of Texas changed how transmission costs are shared, from four monthly peaks a year to 12, and set a minimum bill for large loads that starts once facilities built for them are energized.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 3,
    "parties": "Public Utility Commission of Texas; ERCOT",
    "sources": [
     {
@@ -29,23 +29,23 @@
       "Filed Date - 2026-12-17 ... Amended §25.192, relating to Transmission Service Rates, replaces the four coincident peak (4CP) methodology with a 12 coincidentpeak (12CP) methodology for assigning transmission costs ... Amended §25.193, relating to Distribution Service Provider Transmission Cost Recovery Factor (TCRF), requires the use of a minimum billing demand for Project No. 58000 Order Page 2 of 207 large load customers; requires a large load customer's billing to commence upon energization of any of the facilities or upgrades necessary to deliver capacity to the large load customer"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "Filed Date - 2026-12-17 ... Amended §25.192, relating to Transmission Service Rates, replaces the four coincident peak (4CP) methodology with a 12 coincidentpeak (12CP) methodology for assigning transmission costs ... Amended §25.193, relating to Distribution Service Provider Transmission Cost Recovery Factor (TCRF), requires the use of a minimum billing demand for Project No. 58000 Order Page 2 of 207 large load customers; requires a large load customer's billing to commence upon energization of any of the facilities or upgrades necessary to deliver capacity to the large load customer",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -56,10 +56,10 @@
     ],
     "said": "adopts amendments to 16 Texas Administrative Code (TAC) §25.192 and §25.193 and adopts new 16 TAC §25.252, relating to Transmission Service Rates, Distribution Service Provider Transmission Cost Recovery Factor (TCRF), and Large Load Customer Tariffs",
     "publisher": "Public Utility Commission of Texas",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_events",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -67,7 +67,7 @@
    "date": "2026-12-10",
    "what": "ERCOT's audit found that 344 large loads, 180,072 MW in all, qualify for its Batch Zero study and disqualified 18 loads, 11,237 MW; of the qualified, 208 loads of 72,776 MW are base loads, which may go on to connect, and 136 loads of 107,296 MW must first be studied. The total includes 110 loads that are already running.",
    "kind": "record or published count",
-   "rank": 1,
+   "rank": 3,
    "parties": "ERCOT; Public Utility Commission of Texas",
    "sources": [
     {
@@ -78,23 +78,23 @@
       "208 136 Large Loads Qualified Large Loads Qualified 72,776 MW Total Requested 107,296 MW Total Requested ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW ... Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec. 10, 2026 ... 110 energized loads needed no verification ... The energization process resumes for Large Loads classified as Base Load, have met the energization conditions"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "208 136 Large Loads Qualified Large Loads Qualified 72,776 MW Total Requested 107,296 MW Total Requested ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW ... Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec. 10, 2026 ... 110 energized loads needed no verification ... The energization process resumes for Large Loads classified as Base Load, have met the energization conditions",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -105,10 +105,10 @@
     ],
     "said": "Apr.-Oct. 2027 ERCOT performs Batch Zero studies ... Oct. 8,2027 Batch Zero study report posted",
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -176,11 +176,11 @@
       "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process ... expanding Federal authority over interstate electricity transmission under the Federal Power Act"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -209,27 +209,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process ... expanding Federal authority over interstate electricity transmission under the Federal Power Act",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-03",
-    "what": "The Federal Energy Regulatory Commission must now act on two duties the Act sets for new plants' connections: within a year, start a rulemaking to have transmission providers use artificial intelligence, machine learning and automation on connection requests; and within 18 months, issue a rule requiring each Transmission Organization to file one consolidated process for interconnection and regional transmission planning.",
+    "what": "The Act leaves two rules for FERC to make on new plants' connections. Within 18 months it must order grid organizations to publish planned connection locations with one fixed fee per megawatt for each, and to study requests with a single decision point, nonrefundable security and withdrawal penalties. Within a year it must start a rule on the use of artificial intelligence and automation in those studies.",
     "pages": [
      "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
     ],
-    "said": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission (referred to in this section as the `Commission') shall issue a rule requiring each Transmission Organization to file a consolidated interconnection and regional transmission planning process ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests",
+    "said": "Not later than 18 months after the date of enactment ... shall issue a rule requiring each Transmission Organization to file a consolidated interconnection and regional transmission planning process ... planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests",
     "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -279,6 +279,55 @@
     "checked": {
      "by": "second reader, tc_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Section 2106 of the Bipartisan American Affordability and Jobs Act of 2026 changes what a developer of a new plant is to face: each grid organization must publish planned connection locations, with one upfront fixed fee per megawatt for each, and run a study process with a single decision point, nonrefundable security, and penalties for withdrawing once the total costs are known that are high enough to deter speculative projects.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "U.S. Congress; Federal Energy Regulatory Commission; Transmission Organizations",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+     "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, as enrolled: section 2106",
+     "page_age": "",
+     "passages": [
+      "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... routinely identifies and publishes-- ... resource and fuel-neutral planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection and any limitations from contingencies are provided to the customer that are sufficient to deter speculative projects"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "SEC. 2106. CONSOLIDATED PLANNING PROCESS. ... routinely identifies and publishes-- ... resource and fuel-neutral planned interconnection locations ... an upfront, fixed, subregional, per-megawatt fee for each planned generation and storage interconnection location ... a single decision point ... meaningful and nonrefundable financial security ... withdrawal penalties after the determination of total costs of interconnection and any limitations from contingencies are provided to the customer that are sufficient to deter speculative projects",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "None of it is in force yet: FERC has 18 months from the signing to issue the rule, and the new processes must be filed within two years of the signing. FERC may also find that a grid organization already meets the aims with its present process.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    ],
+    "said": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission ... shall issue a rule ... filed with the Commission not later than 2 years after the date of enactment ... Nothing in this section prevents the Commission from finding-- ... that the current generator interconnection and regional transmission planning processes are compliant with the rule issued under subsection (a)",
+    "publisher": "U.S. Government Publishing Office (the bill as enrolled)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -432,7 +481,7 @@
    "date": "2026-11-13",
    "what": "ISO New England announced that it, its members and its transmission owners had filed with FERC that week a proposal for a set application and study process for large loads from 1 June 2027.",
    "kind": "market design or grid operator's rule",
-   "rank": 2,
+   "rank": 3,
    "parties": "ISO New England; New England Power Pool; Federal Energy Regulatory Commission",
    "sources": [
     {
@@ -443,23 +492,23 @@
       "November 13, 2026 ISO-NE files proposal with FERC to address ‘large loads’ ... ISO New England, the New England Power Pool, and the Participating Transmission Owners Administrative Committee jointly filed the proposal with the Federal Energy Regulatory Commission (FERC) this week. Under the proposal, the ISO would assess the system impact of proposed large loads through a clearly defined application and study process to be implemented June 1, 2027."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_evmend",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "November 13, 2026 ISO-NE files proposal with FERC to address ‘large loads’ ... ISO New England, the New England Power Pool, and the Participating Transmission Owners Administrative Committee jointly filed the proposal with the Federal Energy Regulatory Commission (FERC) this week. Under the proposal, the ISO would assess the system impact of proposed large loads through a clearly defined application and study process to be implemented June 1, 2027.",
    "checked": {
-    "by": "second reader, tc_evmend",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -470,16 +519,16 @@
     ],
     "said": "jointly filed the proposal with the Federal Energy Regulatory Commission (FERC) this week. ... Stakeholder discussions will continue in 2027 on the \"bring your own new capacity\" requirement.",
     "publisher": "ISO New England",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_evmend",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-11-10",
-   "what": "Tapestry published the final results of the first live use of HyperQ, its artificial intelligence tool, which PJM Interconnection used to review site control papers in the first cycle of its reformed interconnection process.",
+   "what": "Tapestry published the final results of the first live use of HyperQ, its artificial intelligence tool, which PJM Interconnection used to review site control papers in the first cycle of its reformed interconnection process. By its own account the first review of those papers went from two months to less than 24 hours, at a median of 6 minutes and 15 seconds an application; that leaves out the engineering studies.",
    "kind": "construction, first operation or restart step",
    "rank": 2,
    "parties": "Tapestry; PJM Interconnection, L.L.C.",
@@ -489,14 +538,14 @@
      "title": "Field Notes: HyperQ deployment in PJM's Cycle 1",
      "page_age": "",
      "passages": [
-      "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. This series has now wrapped up. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... In its first live deployment"
+      "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... at a median runtime of 6 minutes and 15 seconds per application. ... 2 months -> < 24 hours Faster intake and initial review of site control documentation ... operational performance for initial site control evaluations, not the entirety of downstream technical or engineering study ... In its first live deployment"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_last",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -515,13 +564,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. This series has now wrapped up. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... In its first live deployment",
+   "read": "2026-12-22",
+   "said": "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... at a median runtime of 6 minutes and 15 seconds per application. ... 2 months -> < 24 hours Faster intake and initial review of site control documentation ... operational performance for initial site control evaluations, not the entirety of downstream technical or engineering study ... In its first live deployment",
    "checked": {
-    "by": "second reader, tc_last",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -532,10 +581,10 @@
     ],
     "said": "November 10, 2026 ... Tapestry is now applying this same rigorous, AI-assisted, human-in-control framework to solve the next set of systemic interconnection challenges: Technical data validation: ... Developer prescreening: A pre-submission workflow where developers use AI to find compliance gaps in their applications",
     "publisher": "Tapestry (Google)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_last",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -543,7 +592,7 @@
    "date": "2026-10-28",
    "what": "The California ISO's Board of Governors approved new procedures for connecting large loads, its answer to FERC's show cause order of June 2026: a load that accepts limits set by grid conditions could connect before the grid upgrades it needs are complete, and the grid operator would review the upgrades that large loads call for in a monthly window.",
    "kind": "market design or grid operator's rule",
-   "rank": 1,
+   "rank": 3,
    "parties": "California ISO; Federal Energy Regulatory Commission",
    "sources": [
     {
@@ -554,23 +603,23 @@
       "10/28/2026 ... With the Board's approval Wednesday, the ISO will file its proposal with the Federal Energy Regulatory Commission (FERC) by its November 16 deadline. FERC will then determine if the proposal satisfies its June “Show Cause” order on large loads. ... would enable large loads to interconnect quickly to the transmission system with enforceable flexibility determined by grid conditions and constraints until associated network upgrades are complete. ... the proposal creates a new monthly window for the ISO to review any transmission additions or upgrades associated with large loads"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "10/28/2026 ... With the Board's approval Wednesday, the ISO will file its proposal with the Federal Energy Regulatory Commission (FERC) by its November 16 deadline. FERC will then determine if the proposal satisfies its June “Show Cause” order on large loads. ... would enable large loads to interconnect quickly to the transmission system with enforceable flexibility determined by grid conditions and constraints until associated network upgrades are complete. ... the proposal creates a new monthly window for the ISO to review any transmission additions or upgrades associated with large loads",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -581,67 +630,55 @@
     ],
     "said": "in November of this year, we filed our proposed tariff amendment with the Federal Energy Regulatory Commission as required by its June Show Cause Order to the CAISO and five other regional transmission operators regarding timely and efficient interconnection of large loads.",
     "publisher": "California ISO",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-10-13",
-   "what": "GridUnity, whose software manages requests to connect to the grid, said it is investing a further USD 100 million in its platform, supported by a USD 45 million matching grant from the U.S. Department of Energy.",
-   "kind": "loan, guarantee, award or programme",
-   "rank": 2,
-   "parties": "GridUnity; U.S. Department of Energy",
+   "what": "GridUnity, whose software manages requests to connect to the grid, announced an industry award, and said that most U.S. regional grid operators use its platform and that it is being deployed to more than 70 transmission owners and utilities.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "GridUnity",
    "sources": [
     {
      "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
      "title": "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition",
      "page_age": "",
      "passages": [
-      "October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
+      "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+   "read": "2026-12-22",
+   "said": "GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-10-13",
-    "what": "The software is still being deployed to more than 70 transmission owners and utilities.",
-    "pages": [
-     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
-    ],
-    "said": "October 13, 2026 ... is being deployed to more than 70 transmission owners and utilities including PG&E, Southern California Edison, Hawaiian Electric, Southern Company, Xcel Energy, PPL, and Entergy.",
-    "publisher": "GridUnity",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   },
   {
    "date": "2026-10",
    "what": "FERC accepted PJM's definition of a large load and a registry of such loads, but rejected the rest of its interim plan, including curtailment and a duty to bring new capacity.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 3,
    "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
    "sources": [
     {
@@ -652,23 +689,23 @@
       "In October 2026, the FERC accepted PJM's definition of Large Load and its Large Load Registry, effective October 12, 2026 ... the FERC rejected the remainder of the IRAS filing, including the proposed curtailment framework, Bring Your Own New Capacity requirements and related capacity-market provisions."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "In October 2026, the FERC accepted PJM's definition of Large Load and its Large Load Registry, effective October 12, 2026 ... the FERC rejected the remainder of the IRAS filing, including the proposed curtailment framework, Bring Your Own New Capacity requirements and related capacity-market provisions.",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -679,10 +716,10 @@
     ],
     "said": "December 1, 2026 ... PJM intends to further address these issues through its Interim Resource Adequacy Services (IRAS) refiling, which is expected to be submitted to FERC in early 2027.",
     "publisher": "PJM Interconnection (a letter of its chief executive)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -739,7 +776,7 @@
    "date": "2026-09-18",
    "what": "The Public Utility Commission of Texas adopted its large load interconnection standards: a large load must sign an intermediate agreement, make disclosures and post security of USD 50,000 per MW before ERCOT studies it.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 3,
    "parties": "Public Utility Commission of Texas; ERCOT",
    "sources": [
     {
@@ -750,23 +787,23 @@
       "Filed Date - 2026-09-18 ... adopts new 16 Texas Administrative Code (TAC) §25.194, relating to Large Load Interconnection Standards ... The new rule requires a large load customer, before the large load customer can be included in an ERCOT interconnection study, to execute an intermediate agreement, provide certain disclosures, and post financial security in the amount $50,000 per megawatt (MW)."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "Filed Date - 2026-09-18 ... adopts new 16 Texas Administrative Code (TAC) §25.194, relating to Large Load Interconnection Standards ... The new rule requires a large load customer, before the large load customer can be included in an ERCOT interconnection study, to execute an intermediate agreement, provide certain disclosures, and post financial security in the amount $50,000 per megawatt (MW).",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -777,10 +814,10 @@
     ],
     "said": "adopts new 16 Texas Administrative Code (TAC) §25.194, relating to Large Load Interconnection Standards ... The new rule implements Public Utility Regulatory Act (PURA) §37.0561 as enacted by Senate Bill (SB) 6 during the Texas 89th Regular Legislative Session.",
     "publisher": "Public Utility Commission of Texas",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_events",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -886,7 +923,7 @@
    "date": "2026-08-25",
    "what": "Emerald AI, whose software lets data centers cut their power use when the grid is tight, raised a USD 150 million Series A at a valuation of USD 1.05 billion, co-led by Energize Capital and DCVC, with NVIDIA, GE Vernova, Siemens and RWE among the investors.",
    "kind": "private round or project finance",
-   "rank": 1,
+   "rank": 3,
    "parties": "Emerald AI; Energize Capital; DCVC",
    "sources": [
     {
@@ -897,11 +934,11 @@
       "August 25, 2026 - Emerald AI, the company transforming data centers into flexible assets for the power grid, today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC ... to control a facility's power draw when the grid is stressed ... Several of the world's largest companies and leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -922,13 +959,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "August 25, 2026 - Emerald AI, the company transforming data centers into flexible assets for the power grid, today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC ... to control a facility's power draw when the grid is stressed ... Several of the world's largest companies and leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -939,10 +976,10 @@
     ],
     "said": "Emerald AI Raises $150M Series A at $1.05B Valuation",
     "publisher": "Emerald AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1048,7 +1085,7 @@
    "date": "2026-08-03",
    "what": "Governor Greg Abbott directed the Texas utility commission and ERCOT to audit every data center seeking a grid connection before any more move forward, and ERCOT paused its Batch Zero study of loads of 75 MW or more.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 3,
    "parties": "Governor of Texas; Public Utility Commission of Texas; ERCOT",
    "sources": [
     {
@@ -1059,23 +1096,23 @@
       "On August 3, 2026, Governor Greg Abbott issued a letter directing the Public Utility Commission of Texas (Commission) and Electric Reliability Council of Texas, Inc. (ERCOT) to conduct \"a comprehensive verification and audit of all data centers advancing through ERCOT's interconnection process.\"1 The Governor further directed that this verification and audit be completed before any additional data centers are approved to move forward. In response, ERCOT intends to temporarily pause its transitional Batch Zero interconnection study of loads that are 75 MW or more (Large Loads), including data centers and virtual currency mining facilities, until the verification and audit are complete."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "On August 3, 2026, Governor Greg Abbott issued a letter directing the Public Utility Commission of Texas (Commission) and Electric Reliability Council of Texas, Inc. (ERCOT) to conduct \"a comprehensive verification and audit of all data centers advancing through ERCOT's interconnection process.\"1 The Governor further directed that this verification and audit be completed before any additional data centers are approved to move forward. In response, ERCOT intends to temporarily pause its transitional Batch Zero interconnection study of loads that are 75 MW or more (Large Loads), including data centers and virtual currency mining facilities, until the verification and audit are complete.",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1086,10 +1123,10 @@
     ],
     "said": "Electric Reliability Council of Texas, Inc. (ERCOT) today issued the attached Batch Zero Eligibility Verification and Audit Report. ERCOT prepared this report in response to Governor Abbott's letter on August 3,2026",
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_events",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1157,37 +1194,113 @@
       "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck"
      ],
      "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-10",
+    "what": "Active Impact Investments led the round, with the Cisco Foundation, New Climate Ventures and CLAI Ventures among the other investors.",
+    "pages": [
+     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
+    ],
+    "said": "Aug 10, 2026 ... Today, we are pleased to announce our investment in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
+    "publisher": "CLAI Ventures (an investor in the round)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-08",
+   "what": "AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to new loads, with agreements signed for up to 41 GW by 2030, and says it will also help connect new power plants.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "U.S. Department of Energy; AEP Texas",
+   "sources": [
+    {
+     "url": "https://www.aep.com/news/stories/view/12063/",
+     "title": "AEP Texas Advances Reliability and Growth with Federal Funding",
+     "page_age": "",
+     "passages": [
+      "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) ... to finance a portfolio of nearly 100 projects ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030. ... to strengthen reliability, connect new load and generation resources ... to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    },
+    {
+     "url": "https://www.energy.gov/edf/aep-texas",
+     "title": "Office of Energy Dominance Financing: AEP Texas",
+     "page_age": "",
+     "passages": [
+      "In July 2026, EDF closed a loan of up to $3.26 billion to AEP Texas to help finance projects that will increase power carrying capacity by 100%, decrease disruption, and deliver approximately $685 million in electricity cost savings over 30 years to 1.1 million customers in Texas. ... The loan to AEP will finance a portfolio of approximately 100 projects to increase the power carrying capacity of existing infrastructure by 100% and build critical infrastructure, allowing new sources of baseload power to meet demand"
+     ],
+     "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
       "by": "second reader, tc_events",
       "day": "2026-12-21"
      }
+    },
+    {
+     "url": "https://www.latitudemedia.com/news/doe-3-26-billion-transmission-loan-aep-texas/",
+     "title": "DOE closes $3.26 billion transmission loan to AEP Texas",
+     "page_age": "",
+     "passages": [
+      "July 8, 2026\n\nThe Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like ...",
+      "DOE closes $3.26 billion transmission loan to AEP Texas DOE closes $3.26 billion transmission loan to AEP Texas The Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and building new infra"
+     ],
+     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
+     "retrieved": "2026-12-14",
+     "primary": "trade or business press"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck",
+   "read": "2026-12-22",
+   "said": "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) ... to finance a portfolio of nearly 100 projects ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030. ... to strengthen reliability, connect new load and generation resources ... to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles.",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-07-08",
-    "what": "The round is announced as raised.",
+    "is": "still open",
+    "date": "2026-07-07",
+    "what": "The loan agreement of 7 July 2026 names eight eligible projects. The loan pays for a project only once the Department has approved it as eligible, so the others still need that approval.",
     "pages": [
-     "https://www.piqenergy.com/article"
+     "https://www.sec.gov/Archives/edgar/data/1721781/000172178126000018/exhibit103loanguaranteeagr.htm"
     ],
-    "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck",
-    "publisher": "Piq Energy",
-    "read": "2026-12-21",
+    "said": "the subset of Eligible Projects set forth on Schedule 5.01(a) (the \"Anchor Projects\") ... approval by DOE that the Project is an Eligible Project ... ANCHOR PROJECTS 1.Abilene NW to Mulberry Creek 138 kV Rebuild 2.Falfurrias to King Ranch 138 kV Line Rebuild ... 8.Haskell to Rule 69 kV Line Rehab PRELIMINARY ELIGIBLE PROJECTS 1.None.",
+    "publisher": "AEP Texas (SEC filing, the loan guarantee agreement)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_events",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1236,67 +1349,6 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, tc_v2",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
-   "date": "2026-07",
-   "what": "The U.S. Department of Energy closed a loan of up to USD 3.26 billion to AEP Texas for about 100 projects that raise the power its existing lines can carry and build new infrastructure.",
-   "kind": "loan, guarantee, award or programme",
-   "rank": 2,
-   "parties": "U.S. Department of Energy; AEP Texas",
-   "sources": [
-    {
-     "url": "https://www.energy.gov/edf/aep-texas",
-     "title": "Office of Energy Dominance Financing: AEP Texas",
-     "page_age": "",
-     "passages": [
-      "In July 2026, EDF closed a loan of up to $3.26 billion to AEP Texas to help finance projects that will increase power carrying capacity by 100%, decrease disruption, and deliver approximately $685 million in electricity cost savings over 30 years to 1.1 million customers in Texas. ... The loan to AEP will finance a portfolio of approximately 100 projects to increase the power carrying capacity of existing infrastructure by 100% and build critical infrastructure, allowing new sources of baseload power to meet demand"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
-     }
-    },
-    {
-     "url": "https://www.latitudemedia.com/news/doe-3-26-billion-transmission-loan-aep-texas/",
-     "title": "DOE closes $3.26 billion transmission loan to AEP Texas",
-     "page_age": "",
-     "passages": [
-      "July 8, 2026\n\nThe Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like ...",
-      "DOE closes $3.26 billion transmission loan to AEP Texas DOE closes $3.26 billion transmission loan to AEP Texas The Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and building new infra"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "In July 2026, EDF closed a loan of up to $3.26 billion to AEP Texas to help finance projects that will increase power carrying capacity by 100%, decrease disruption, and deliver approximately $685 million in electricity cost savings over 30 years to 1.1 million customers in Texas. ... The loan to AEP will finance a portfolio of approximately 100 projects to increase the power carrying capacity of existing infrastructure by 100% and build critical infrastructure, allowing new sources of baseload power to meet demand",
-   "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-07",
-    "what": "The loan is closed.",
-    "pages": [
-     "https://www.energy.gov/edf/aep-texas"
-    ],
-    "said": "In July 2026, EDF closed a loan of up to $3.26 billion to AEP Texas to help finance projects that will increase power carrying capacity by 100%, decrease disruption, and deliver approximately $685 million in electricity cost savings over 30 years to 1.1 million customers in Texas.",
-    "publisher": "U.S. Department of Energy",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, tc_events",
      "day": "2026-12-21"
     }
    }
@@ -1354,7 +1406,7 @@
    "date": "2026-06-18",
    "what": "The Public Utility Commission of Texas approved ERCOT Planning Guide Revision Request 145, which sets which large loads may enter Batch Zero, an interconnection study, and how that study is done.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
+   "rank": 3,
    "parties": "Public Utility Commission of Texas; ERCOT",
    "sources": [
     {
@@ -1365,11 +1417,11 @@
       "PGRR 145 was approved by the commission on June 18, 2026; therefore, changes to PGRR 145 are moot. Additionally, PGRR 145 establishes the eligibility criteria for large load customers to be included in the batch zero interconnection study as either base load or studied load and the process for the batch zero interconnection study."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     },
     {
@@ -1388,13 +1440,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "PGRR 145 was approved by the commission on June 18, 2026; therefore, changes to PGRR 145 are moot. Additionally, PGRR 145 establishes the eligibility criteria for large load customers to be included in the batch zero interconnection study as either base load or studied load and the process for the batch zero interconnection study.",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1405,10 +1457,10 @@
     ],
     "said": "The energization process resumes for Large Loads classified as Base Load, have met the energization conditions described in Planning Guide Section 9.6, and have completed the energization checklist. ... Oct. 8,2027 Batch Zero study report posted ... The final transmission plan publishes March 6,2028, ahead of ERCOT Board action at April 10-11, 2028 meeting.",
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1416,7 +1468,7 @@
    "date": "2026-06-18",
    "what": "FERC accepted in part and rejected in part PJM's rules for large loads placed beside power plants, set rates and terms for the new transmission services and ordered a further filing within 60 days.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
+   "rank": 3,
    "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
    "sources": [
     {
@@ -1427,23 +1479,23 @@
       "we accept in part and reject in part PJM's proposed Tariff revisions, and we direct PJM to file, within 60 days of the date of issuance of this order, a further compliance filing. Finally, in response to the record developed in the paper hearing, we establish as just and reasonable certain rates, terms, and conditions for the new transmission services directed in the December Order"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "we accept in part and reject in part PJM's proposed Tariff revisions, and we direct PJM to file, within 60 days of the date of issuance of this order, a further compliance filing. Finally, in response to the record developed in the paper hearing, we establish as just and reasonable certain rates, terms, and conditions for the new transmission services directed in the December Order",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1454,10 +1506,10 @@
     ],
     "said": "on November 16, 2026, in Docket No. ER26-1479-002, PJM filed a motion to withdraw the August 17, 2026 co-located load compliance filing and terminate Docket No. ER26-1479-002 given the filing in Docket No. ER27-531.",
     "publisher": "PJM Interconnection",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1512,9 +1564,9 @@
   },
   {
    "date": "2026-06-18",
-   "what": "FERC issued six show cause orders on how large loads are connected and served, one to each electric market under its jurisdiction; its Chairman said they find that the status quo across much of the country is not good enough. The one to PJM gave it and its transmission owners 60 days to defend their rules or propose changes, and suggested counting a new commercial or industrial customer of 50 MW or more as a large load.",
+   "what": "FERC issued six show cause orders on how large loads are connected and served, one to each electric market under its jurisdiction. The one to PJM gave it and its transmission owners 60 days to defend their rules or propose changes; it notes that PJM studies new power plants' requests and requests for long-term firm transmission service in a single queue.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 2,
    "parties": "Federal Energy Regulatory Commission; California ISO; ISO New England; Midcontinent Independent System Operator; New York ISO; PJM Interconnection; Southwest Power Pool",
    "sources": [
     {
@@ -1522,26 +1574,26 @@
      "title": "FERC order in Docket EL26-67-000, with the Chairman's concurrence",
      "page_age": "",
      "passages": [
-      "(Issued June 18, 2026) ... it appears that it would be reasonable to define a large load as (1) a new commercial or industrial customer, (2) located at a single site behind one or more points of interconnection, (3) that has a peak load of 50 MW or greater ... we direct PJM and the Transmission Owners,13 within 60 days of the date of this order, to either: (1) show cause as to why the Tariff remains just and reasonable and not unduly discriminatory or preferential without provisions addressing: (a) the application process, study procedures, and ongoing operational requirements that apply to Eligible Customers seeking transmission service on behalf of large loads ... Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction find that the status quo across much of the country is not good enough."
+      "(Issued June 18, 2026) ... we direct PJM and the Transmission Owners,13 within 60 days of the date of this order, to either: (1) show cause as to why the Tariff remains just and reasonable ... PJM studies all New Service Requests including generator interconnection requests, merchant transmission interconnection requests, and long-term firm transmission service requests77 in a single queue ... Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction find that the status quo across much of the country is not good enough."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "(Issued June 18, 2026) ... it appears that it would be reasonable to define a large load as (1) a new commercial or industrial customer, (2) located at a single site behind one or more points of interconnection, (3) that has a peak load of 50 MW or greater ... we direct PJM and the Transmission Owners,13 within 60 days of the date of this order, to either: (1) show cause as to why the Tariff remains just and reasonable and not unduly discriminatory or preferential without provisions addressing: (a) the application process, study procedures, and ongoing operational requirements that apply to Eligible Customers seeking transmission service on behalf of large loads ... Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction find that the status quo across much of the country is not good enough.",
+   "read": "2026-12-22",
+   "said": "(Issued June 18, 2026) ... we direct PJM and the Transmission Owners,13 within 60 days of the date of this order, to either: (1) show cause as to why the Tariff remains just and reasonable ... PJM studies all New Service Requests including generator interconnection requests, merchant transmission interconnection requests, and long-term firm transmission service requests77 in a single queue ... Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction find that the status quo across much of the country is not good enough.",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -1552,16 +1604,16 @@
     ],
     "said": "Docket Numbers: ER27-531-000. Applicants: PJM Interconnection, L.L.C. Description: 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027. Filed Date: 11/16/26. Accession Number: 20261116-5340. Comment Date: 5 p.m. ET 1/15/27.",
     "publisher": "Federal Energy Regulatory Commission (Federal Register)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v3",
+     "by": "second reader, tc_v5",
      "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-06-09",
-   "what": "FERC accepted PJM's Expedited Interconnection Track, a separate, faster study route that takes only a few requests a year, from large new or enlarged power plants, and ends at the close of 2027.",
+   "what": "FERC accepted PJM's Expedited Interconnection Track, a separate and faster route for a few large new or enlarged power plants a year. A plant must hold all its land rights, bring a state authority's promise to speed its siting, pay a study deposit it cannot get back once the request is accepted as valid, and be in service within three years of asking; PJM expects an agreement in under a year.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
@@ -1571,26 +1623,26 @@
      "title": "FERC order accepting tariff revisions, Docket ER26-1563-000",
      "page_age": "",
      "passages": [
-      "The proposed EIT is a separate and expedited interconnection process through which PJM would consider up to 10 interconnection requests per calendar year for large new or uprated capacity resources. The EIT process would sunset at the end of 2027. In this order, we accept PJM's proposed Tariff revisions, effective June 10, 2026 and July 31, 2026, as requested."
+      "The proposed EIT is a separate and expedited interconnection process ... for large new or uprated capacity resources. ... In this order, we accept PJM's proposed Tariff revisions ... will be able to execute a Generation Interconnection Agreement (GIA) roughly 10 months after they submit a complete EIT Request. ... requires that an EIT Project application include a Primary Siting Authority's commitment to expedite consideration of an EIT Project's siting. ... must demonstrate 100% Site Control for the Generating Facility, Interconnection Facilities, and Interconnection Switchyard ... Once PJM determines that the EIT Request is complete and valid, no modifications are permitted, the Study Deposit becomes non-refundable ... EIT Projects will be in service within three years of submitting an EIT Request."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "The proposed EIT is a separate and expedited interconnection process through which PJM would consider up to 10 interconnection requests per calendar year for large new or uprated capacity resources. The EIT process would sunset at the end of 2027. In this order, we accept PJM's proposed Tariff revisions, effective June 10, 2026 and July 31, 2026, as requested.",
+   "read": "2026-12-22",
+   "said": "The proposed EIT is a separate and expedited interconnection process ... for large new or uprated capacity resources. ... In this order, we accept PJM's proposed Tariff revisions ... will be able to execute a Generation Interconnection Agreement (GIA) roughly 10 months after they submit a complete EIT Request. ... requires that an EIT Project application include a Primary Siting Authority's commitment to expedite consideration of an EIT Project's siting. ... must demonstrate 100% Site Control for the Generating Facility, Interconnection Facilities, and Interconnection Switchyard ... Once PJM determines that the EIT Request is complete and valid, no modifications are permitted, the Study Deposit becomes non-refundable ... EIT Projects will be in service within three years of submitting an EIT Request.",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -1601,10 +1653,10 @@
     ],
     "said": "PJM's EIT process, which is open until December 31, 2027",
     "publisher": "Federal Energy Regulatory Commission",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1718,8 +1770,302 @@
    }
   },
   {
+   "date": "2026-06",
+   "what": "Projects that signed an interconnection agreement in 2025 had waited a median of 45 months since their request, and projects that began operating in 2025 took a median of 31 months from agreement to operation, against 21 months in 2008, Berkeley Lab found.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... Duration from interconnection request to interconnection agreement sustaining high values over the past several years, with median time of nearly four years (45 months) ... The median was 21 months in 2008 ... The median was 31 months in 2025 ... The full interconnection process timeline (from IR to IA) has also increased to a median of 45 months in 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 2026 ... Duration from interconnection request to interconnection agreement sustaining high values over the past several years, with median time of nearly four years (45 months) ... The median was 21 months in 2008 ... The median was 31 months in 2025 ... The full interconnection process timeline (from IR to IA) has also increased to a median of 45 months in 2025.",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The report says the months after the agreement go largely to things outside the interconnection process: equipment and power sale contracts, permits and the completion of transmission lines. Much of the 2025 sample for the first figure comes from ERCOT, where that step is usually shorter. The two medians are of different projects.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "A large portion of the 2024 and 2025 data sample for this analysis came from ERCOT, which typically has relatively shorter durations ... Long timelines from IA to COD are largely due to factors outside of the interconnection process, such as procurement / offtake, permitting, and transmission completion ... Data were only available for 1,492 projects across 6 ISO/RTOs and two utilities",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "About 600 GW of new requests to connect entered US queues in 2025 and more than 750 GW withdrew, the second year running in which withdrawals were the larger, Berkeley Lab found; the 600 GW includes about 50 GW of storage in hybrid plants that it estimated because some queues do not report it.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... Capacity withdrawn from queues exceeded that added via new requests for the second year running ... Over 750 GW2 of capacity ... withdrew in 2025, while about 600 ... GW submitted new requests ... The 600 GW added in 2025 includes ~50 GW of imputed capacity from hybrid storage that is missing in some queues. ... All values - especially for earlier years - should be considered approximate."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 2026 ... Capacity withdrawn from queues exceeded that added via new requests for the second year running ... Over 750 GW2 of capacity ... withdrew in 2025, while about 600 ... GW submitted new requests ... The 600 GW added in 2025 includes ~50 GW of imputed capacity from hybrid storage that is missing in some queues. ... All values - especially for earlier years - should be considered approximate.",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The capacity still seeking a connection fell 10% in 2025, to 2,061 GW. Of the 2,290 GW that was active a year before, only 53 GW, about 2%, began operating in 2025.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Of the 2,290 GW of active capacity in the 2024 interconnection queue, only 53 GW reached operational status in 2025, yielding an annual throughput rate of just 2%. ... Total (cumulative) active capacity in queues decreased 10% in 2025 to 2,061 GW",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "A signed agreement is no guarantee of a plant: of the capacity that signed interconnection agreements from 2000 to 2022, 41% had withdrawn by the end of 2025, while 43% was operating and 15% was still active, Berkeley Lab found.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... Even after signing an interconnection agreement (IA), many requests withdraw. ... 41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025 ... Status of IAs signed 2000-2022, by capacity (GW) EOY 2025 Operational Active Suspended Withdrawn ... Percentage 43% 15% 1% 41%"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 2026 ... Even after signing an interconnection agreement (IA), many requests withdraw. ... 41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025 ... Status of IAs signed 2000-2022, by capacity (GW) EOY 2025 Operational Active Suspended Withdrawn ... Percentage 43% 15% 1% 41%",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The count covers only the grids that give the date of an agreement, and leans on the Midcontinent and Texas grids, the first above all in the earlier years.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Table and charts only include requests with executed interconnection agreements and for status which the IA date was available. ... Overall this data sample is dominated by requests in MISO ... and ERCOT ... but MISO requests particularly dominate the earlier years.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Gas capacity seeking a connection to the US grid rose 86% in 2025, to 253 GW, while solar fell 19% to 773 GW, storage fell 16% to 749 GW and wind fell 19% to 220 GW, Berkeley Lab found.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... Active gas (253 GW) capacity in queues increased by 86% year-over-year, whereas solar (773 GW, -19%), storage (749 GW, -16%), and wind (220 GW, -19%) all decreased in 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 2026 ... Active gas (253 GW) capacity in queues increased by 86% year-over-year, whereas solar (773 GW, -19%), storage (749 GW, -16%), and wind (220 GW, -19%) all decreased in 2025",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Gas also dominates the new fast tracks of the Midcontinent ISO, the Southwest Power Pool and PJM, which promise as little as three months from request to agreement.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Gas dominates new resource-adequacy focused fast track interconnection processes in MISO, SPP, and PJM ... These processes promise timelines as short as three months from request to IA",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "The median US project that began operating in 2025 had waited 61 months since its request to connect, against 22 months in 2008, Berkeley Lab found; the slight fall from 2024 rests on a changed sample, with no project from the Midcontinent ISO, which had some in 2024, none from the New York ISO in either year, and nearly half from the Southwest Power Pool.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... The median project built in 2025 took 61 ... months from the interconnection request to ... commercial operations ... and 22 months in 2008 ... has trended up, but declined slightly in 2025: 61 mo. for projects completed in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 CAISO 12 8 19 14 12 15 14 ERCOT 21 19 54 44 63 95 74 MISO 29 36 21 26 27 45 0 NYISO 10 1 4 9 5 0 0 PJM 51 78 42 32 64 60 47 SPP 12 55 25 18 44 56 139 Southeast 15 25 23 24 37 55 19 West 5 6 13 13 13 10 3"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 2026 ... The median project built in 2025 took 61 ... months from the interconnection request to ... commercial operations ... and 22 months in 2008 ... has trended up, but declined slightly in 2025: 61 mo. for projects completed in 2025 ... Sample size (# requests) by region and COD year Region 2019 2020 2021 2022 2023 2024 2025 CAISO 12 8 19 14 12 15 14 ERCOT 21 19 54 44 63 95 74 MISO 29 36 21 26 27 45 0 NYISO 10 1 4 9 5 0 0 PJM 51 78 42 32 64 60 47 SPP 12 55 25 18 44 56 139 Southeast 15 25 23 24 37 55 19 West 5 6 13 13 13 10 3",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The report still says that the time from request to operation is increasing. It speaks only for the regions with data, and has a valid operating date for 73% of the projects in operation.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Valid in-service date was only available for 73% of all operational projects. ... The time projects spend in queues before reaching COD is increasing. For the regions with available data",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "Larger plants wait longer: among US projects that began operating since 2010, the median time from request to operation was 20 months for those under 5 MW, 34 months from 5 MW to under 20 MW, 54 months from 100 MW to under 200 MW and 59 months at 200 MW or more, Berkeley Lab found.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Lawrence Berkeley National Laboratory",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, the slides",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... the median project came online less than 2 years (20 months) after the interconnection request ... The median 5 - <20 MW project takes ... nearly 3 years (34 months) from IR to COD ... with the median 100 - <200 MW project taking >4 years (54 months) and the median 200+ MW project taking nearly 5 years (59 months) from IR to COD ... Sample includes 2,864 projects from 6 ISOs and 19 non-ISO BAs that came online since 2010."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 2026 ... the median project came online less than 2 years (20 months) after the interconnection request ... The median 5 - <20 MW project takes ... nearly 3 years (34 months) from IR to COD ... with the median 100 - <200 MW project taking >4 years (54 months) and the median 200+ MW project taking nearly 5 years (59 months) from IR to COD ... Sample includes 2,864 projects from 6 ISOs and 19 non-ISO BAs that came online since 2010.",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Up to the signed agreement alone, projects of 20 MW or more took about 30 months, twice the median of smaller ones, which go through a simpler procedure.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "The median duration for projects 20 MW or ... larger hovers around 30 months across the four larger project groups analyzed ... 20 MW is the threshold between the FERC ... \"large\" and \"small\" generator interconnection procedures ... The median LGIP duration is twice the median SGIP duration for projects in our sample",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-05-19",
-   "what": "The California ISO's Board of Governors approved the 2025-2026 transmission plan, 38 projects at an estimated USD 6.7 billion, more than half of them driven by forecast load growth.",
+   "what": "The California ISO's Board of Governors approved the 2025-2026 transmission plan on 19 May 2026: 38 projects at an estimated USD 6.7 billion, more than half of them driven by forecast load growth and most of the others needed to reach areas where new power plants are to be built or to keep supply reliable.",
    "kind": "market design or grid operator's rule",
    "rank": 2,
    "parties": "California ISO",
@@ -1729,26 +2075,26 @@
      "title": "ISO Board of Governors approves 2025-2026 transmission plan",
      "page_age": "",
      "passages": [
-      "The California Independent System Operator Board of Governors today approved the ISO's 2025-2026 Transmission Plan, recommending 38 infrastructure projects to accommodate rising electricity demand and support the state's energy goals. ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth. Most of the remaining projects are needed to access resource development basins"
+      "05/19/2026 ... The California Independent System Operator Board of Governors today approved the ISO's 2025-2026 Transmission Plan, recommending 38 infrastructure projects to accommodate rising electricity demand and support the state's energy goals. ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth. Most of the remaining projects are needed to access resource development basins identified by the California Public Utilities Commission (CPUC) and to serve load and meet state reliability and greenhouse gas reduction goals."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "The California Independent System Operator Board of Governors today approved the ISO's 2025-2026 Transmission Plan, recommending 38 infrastructure projects to accommodate rising electricity demand and support the state's energy goals. ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth. Most of the remaining projects are needed to access resource development basins",
+   "read": "2026-12-22",
+   "said": "05/19/2026 ... The California Independent System Operator Board of Governors today approved the ISO's 2025-2026 Transmission Plan, recommending 38 infrastructure projects to accommodate rising electricity demand and support the state's energy goals. ... More than half the projects - and more than half the $6.7 billion estimated cost - are driven by forecasted load growth. Most of the remaining projects are needed to access resource development basins identified by the California Public Utilities Commission (CPUC) and to serve load and meet state reliability and greenhouse gas reduction goals.",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -1759,10 +2105,10 @@
     ],
     "said": "The California Independent System Operator Board of Governors today approved the ISO's 2025-2026 Transmission Plan, recommending 38 infrastructure projects to accommodate rising electricity demand and support the state's energy goals.",
     "publisher": "California ISO",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_events",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1914,6 +2260,55 @@
    }
   },
   {
+   "date": "2026-05",
+   "what": "GridCARE, whose software looks for spare capacity in the existing grid so that datacenters can connect sooner, closed a USD 64 million Series A led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures among the investors.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "sources": [
+    {
+     "url": "https://fev.vc/?p=4658",
+     "title": "FEV participates in GridCARE's $64M Series A led by Sutter Hill Ventures and John Doerr",
+     "page_age": "",
+     "passages": [
+      "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures ... to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures ... to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months",
+   "checked": {
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The round is closed.",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-04-29",
    "what": "PJM said that HyperQ, an artificial intelligence tool made by Google's Tapestry, was already helping it review the applications to the first cycle of its reformed interconnection process.",
    "kind": "other",
@@ -2015,7 +2410,7 @@
    "date": "2026-04-16",
    "what": "FERC issued an order on what it intends to do about the Energy Secretary's proposal to standardize how large loads connect to the transmission system, and said that further action is warranted.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
+   "rank": 3,
    "parties": "Federal Energy Regulatory Commission; U.S. Department of Energy",
    "sources": [
     {
@@ -2026,23 +2421,23 @@
       "The ANOPR proposed that, in light of the unprecedented current and expected growth of large loads seeking to interconnect to the transmission system, the Commission should standardize interconnection procedures and agreements for large loads, including those that seek to share a point of interconnection with new or existing generation facilities. ... On April 16, 2026, the Commission issued an order regarding its intent to act with respect to the ANOPR docket. ... the Commission concluded that it was clear that additional \"action is warranted to support further progress where it is needed."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "The ANOPR proposed that, in light of the unprecedented current and expected growth of large loads seeking to interconnect to the transmission system, the Commission should standardize interconnection procedures and agreements for large loads, including those that seek to share a point of interconnection with new or existing generation facilities. ... On April 16, 2026, the Commission issued an order regarding its intent to act with respect to the ANOPR docket. ... the Commission concluded that it was clear that additional \"action is warranted to support further progress where it is needed.",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -2053,10 +2448,10 @@
     ],
     "said": "(Issued June 18, 2026) ... as the Commission explained in the April Order Regarding Intent to Act, we find that the Commission must now take further action to ensure that PJM promptly proposes revisions ... through this suite of six orders, we deliver. Simply put, the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction",
     "publisher": "Federal Energy Regulatory Commission",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_evmend",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2064,7 +2459,7 @@
    "date": "2026-04-13",
    "what": "Critical Loop, which supplies battery systems and on-site generation to industrial sites that are waiting for utility upgrades, announced a USD 26 million Series A led by Conifer Infrastructure Partners and Hanover; with it the company has raised USD 49 million of committed equity and debt.",
    "kind": "private round or project finance",
-   "rank": 2,
+   "rank": 3,
    "parties": "Critical Loop; Conifer Infrastructure Partners; Hanover",
    "sources": [
     {
@@ -2075,23 +2470,23 @@
       "(April 13, 2026) - Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover ... The raise brings total committed equity and debt funding to date for the company to $49 million ... Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand. ... The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "(April 13, 2026) - Critical Loop, an industrial power solutions company, today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover ... The raise brings total committed equity and debt funding to date for the company to $49 million ... Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand. ... The company combines battery storage, generation, and Cygnus, its software-defined power controller, into a single deployable platform.",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -2102,10 +2497,10 @@
     ],
     "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures",
     "publisher": "Critical Loop",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2211,7 +2606,7 @@
    "date": "2026-03",
    "what": "The Public Utility Commission of Texas adopted a rule on deals between new large loads and existing power plants, under which supply that Texans had before 1 September 2025 must stay available.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
+   "rank": 3,
    "parties": "Public Utility Commission of Texas; ERCOT",
    "sources": [
     {
@@ -2222,23 +2617,23 @@
       "In March 2026, the PUCT adopted a new rule, 16 TAC §25.205, governing arrangements between new large loads and existing generation resources. Electric generation that was available to Texans prior to September 1, 2025 must remain available going forward, even when that generation will primarily serve new large loads in the future."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "In March 2026, the PUCT adopted a new rule, 16 TAC §25.205, governing arrangements between new large loads and existing generation resources. Electric generation that was available to Texans prior to September 1, 2025 must remain available going forward, even when that generation will primarily serve new large loads in the future.",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -2249,10 +2644,10 @@
     ],
     "said": "The Public Utility Commission of Texas (commission) adopts new 16 Texas Administrative Code (TAC) §25.205, relating to Net Metering Arrangements Involving a Large Load Customer Co- Located with an Existing Generation Resource ... The rule also sets forth the procedural steps for ERCOT to complete its study of a proposed net metering arrangement within 120 days and the procedural steps for the commission to approve, with or without conditions, or deny a proposed net metering arrangement within 60 days after ERCOT files its study results and recommendations with the commission",
     "publisher": "Public Utility Commission of Texas",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_events",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2710,7 +3105,7 @@
    "date": "2025-12-18",
    "what": "FERC found PJM's tariff unjust and unreasonable because it lacks clear terms for power plants that serve large loads beside them, and ordered new rules and a paper hearing.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
+   "rank": 3,
    "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
    "sources": [
     {
@@ -2721,23 +3116,23 @@
       "ORDER ON SHOW CAUSE PROCEEDING, DIRECTING COMPLIANCE FILINGS, ESTABLISHING PAPER HEARING, AND GRANTING IN PART AND DENYING IN PART COMPLAINT (Issued December 18, 2025) ... PJM's Tariff is unjust and unreasonable because it does not contain provisions addressing with sufficient clarity or consistency the rates, terms, and conditions of service that apply to generators serving Co-Located Load and Eligible Customers taking transmission service on behalf of Co-Located Load"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_events",
-      "day": "2026-12-21"
+      "by": "second reader, tc_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "ORDER ON SHOW CAUSE PROCEEDING, DIRECTING COMPLIANCE FILINGS, ESTABLISHING PAPER HEARING, AND GRANTING IN PART AND DENYING IN PART COMPLAINT (Issued December 18, 2025) ... PJM's Tariff is unjust and unreasonable because it does not contain provisions addressing with sufficient clarity or consistency the rates, terms, and conditions of service that apply to generators serving Co-Located Load and Eligible Customers taking transmission service on behalf of Co-Located Load",
    "checked": {
-    "by": "second reader, tc_events",
-    "day": "2026-12-21"
+    "by": "second reader, tc_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -2748,10 +3143,10 @@
     ],
     "said": "ORDER ON REHEARING, CLARIFICATION, COMPLIANCE FILING, AND PAPER HEARING (Issued June 18, 2026) ... in response to the record developed in the paper hearing, we establish as just and reasonable certain rates, terms, and conditions for the new transmission services directed in the December Order",
     "publisher": "Federal Energy Regulatory Commission",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_events",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     }
    }
   }
@@ -2872,6 +3267,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-10-13 GridUnity, whose software manages requests to connect to the: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

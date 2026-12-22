@@ -1,0 +1,31 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Delfin Midstream Inc.: is Private, today",
+   "url": "https://www.energy.gov/sites/default/files/2024-03/Delfin%20DOE%20Extension%20request%20%28030124%20FINAL%29.pdf",
+   "said": "In July 2018, Delfin filed with DOE/FECM a notice of change in control explaining changes in ownership of the company resulting in it being controlled and largely owned by two funds, Talisman Global Alternative Master, L.P. and Talisman Global Capital Master, L.P."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Glenfarne: is owned by Founded by Brendan Duval, its chief executive; its shareholders are not published",
+   "url": "https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf",
+   "said": "ANCHORAGE, Alaska, September 30, 2026 - Glenfarne Group, LLC (\"Glenfarne\"), the lead developer and majority owner of Alaska LNG ... Brendan Duval, CEO and Founder of Glenfarne"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Kimmeridge: is Private, today",
+   "url": "https://www.prnewswire.com/news-releases/time-for-action-kimmeridge-releases-letter-to-the-future-board-of-devon-energy-302755651.html",
+   "said": "NEW YORK, April 28, 2026 /PRNewswire/ -- Kimmeridge, a private investment firm focused on the energy sector"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Kimmeridge: is owned by Run by a board of managers, each a managing member of the firm: Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills; how its ownership is divided is not published",
+   "url": "https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml",
+   "said": "The Reporting Person is managed by a board of managers, each of whom is a Managing Member of the Reporting Person, consisting of Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills"
+  }
+ ]
+}

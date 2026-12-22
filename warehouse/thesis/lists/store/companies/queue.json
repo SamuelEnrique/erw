@@ -985,8 +985,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: the second reader marked what was found wrong: The page says 'founded by Michael Thomas' and 'a small, bootstrapped team'; it does not say that he owns the company. It supports only: founded by Michael Thomas, bootstrapped, shareholders not published.",
-    "round: not found on a primary page"
+    "owner: its home and about pages name its founder, Michael Thomas, and no owner",
+    "round: its about page calls it bootstrapped, so it tells of no round; the form has no word for a bootstrapped company, so the role says it"
    ],
    "leads": [],
    "role": {
@@ -1078,16 +1078,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Develops, owns and runs power plants and energy storage across the United States. FERC upheld the removal of four of its battery projects and one wind farm from the interconnection process in December 2026.",
+    "value": "Develops, owns and runs power plants and energy storage across the United States. Of its 22 applications to PJM's Cycle 01, 16 were accepted, and in December 2026 FERC upheld the removal of four battery projects and one wind farm.",
     "pages": [
      "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf"
     ],
-    "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE states that it is a limited liability company engaged in developing, owning and operating wholesale electric generation and energy storage facilities throughout the United States ... four battery energy storage system (BESS) projects ... and one wind project, the Livingston Project",
+    "said": "ORDER DENYING COMPLAINT (Issued December 17, 2026) ... RWE states that it is a limited liability company engaged in developing, owning and operating wholesale electric generation and energy storage facilities throughout the United States ... RWE states that it submitted 22 Applications into PJM Cycle 01 ... PJM accepted 16 project Applications ... four battery energy storage system (BESS) projects ... and one wind project, the Livingston Project",
     "publisher": "Federal Energy Regulatory Commission",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v2",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v5",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-17"
    }
@@ -1119,16 +1119,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Develops nuclear power plants. Its project of nuclear, fuel cell and gas generation was removed from the interconnection process, and FERC denied its complaint in September 2026.",
+    "value": "Develops nuclear power plants. Its 750 MW project of nuclear, fuel cell and gas generation was removed from PJM's interconnection process, and FERC denied its complaint in September 2026.",
     "pages": [
      "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260924-el26-101-000.PDF"
     ],
-    "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... 150 MW of advanced nuclear generation ... 300 MW of fuel cell generation, and 300 MW of natural gas generation",
+    "said": "ORDER DENYING COMPLAINT (Issued September 24, 2026) ... Oklo states that it is an advanced nuclear technology company that develops next generation fission powerhouses ... the Project is a multi-fuel type generator comprised of natural gas, fuel cell, and advanced nuclear generation. ... the entire 750 MW Project ... PJM's decision to reject and withdraw the Project from Cycle 01 was consistent with",
     "publisher": "Federal Energy Regulatory Commission",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v2",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v5",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-24"
    }
@@ -1149,7 +1149,7 @@
     }
    },
    "owner": {
-    "value": "Funds managed by CarVal Investors, which took a minority position in June 2022",
+    "value": "funds managed by CarVal Investors (a minority position since June 2022)",
     "pages": [
      "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/"
     ],
@@ -1157,7 +1157,7 @@
     "publisher": "Agilitas Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_s1",
+     "by": "second reader, queue_v5",
      "day": "2026-12-22"
     },
     "as": "investors"
@@ -1368,8 +1368,8 @@
   "GridUnity: round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026",
   "PowerWorld Corporation: status: the second reader marked what was found wrong: The page tells who founded the company in 1996 and who is president; it never says the company is privately held or who owns it, so the status is only inferred.",
   "PowerWorld Corporation: round: powerworld.com (home, history, news, partners) names no round and does not say whether its founders still hold it; no filer of that name at the SEC",
-  "Cleanview: owner: the second reader marked what was found wrong: The page says 'founded by Michael Thomas' and 'a small, bootstrapped team'; it does not say that he owns the company. It supports only: founded by Michael Thomas, bootstrapped, shareholders not published.",
-  "Cleanview: round: not found on a primary page",
+  "Cleanview: owner: its home and about pages name its founder, Michael Thomas, and no owner",
+  "Cleanview: round: its about page calls it bootstrapped, so it tells of no round; the form has no word for a bootstrapped company, so the role says it",
   "GridTracker: status: interconnection.fyi (home, about, terms of January 2026) and its newsletter do not say what kind of company it is or how it is held; gridtracker.com is now another firm's site; no filer of that name at the SEC",
   "GridTracker: round: the same pages name no round",
   "SunEnergy1: status: the second reader marked what was found wrong: The page only names 'SunEnergy1, LLC (SE1)' and what it builds; it says nothing of being privately held, and 'LLC' is no proof.",

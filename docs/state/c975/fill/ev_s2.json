@@ -1,0 +1,35 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "by": "filler s2, the cells the second reader of s1 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Gravity",
+   "not_found": {
+    "status": "gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the same pages give no day or sum; only the press tells of a seed round led by GV in 2023",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Terawatt Infrastructure",
+   "status": {
+    "value": "Private",
+    "url": "https://data.sec.gov/submissions/CIK0001944328.json",
+    "said": "Terawatt Infrastructure, Inc., CIK 1944328; former names: none; tickers: none ... 2022-09-16 | D | ... 2022-08-29 | D |",
+    "publisher": "U.S. Securities and Exchange Commission (its record of the company: no ticker, and only Forms D)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": []
+}

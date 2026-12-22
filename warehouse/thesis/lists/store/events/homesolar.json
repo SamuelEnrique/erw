@@ -13,7 +13,7 @@
    "what": "The panel maker Silfab Solar won protection from its creditors in an Ontario court and filed in Delaware too, to sell the business as a going concern with up to USD 50 million of new loans.",
    "kind": "failure, fire or closure",
    "rank": 1,
-   "parties": "Silfab Solar; FTI Consulting Canada; its term loan lenders",
+   "parties": "Silfab Solar; Breakwall Credit Management",
    "sources": [
     {
      "url": "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/",
@@ -23,37 +23,37 @@
       "December 21, 2026 Expects to conduct court-supervised sale and investment solicitation process, building on positive momentum to identify a buyer for the business as a going concern ... obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... has commenced chapter 15 proceedings in the United States Bankruptcy Court for the District of Delaware ... agreed to provide up to $50 million in debtor-in-possession (\"DIP\") financing."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
-   "law": true,
-   "read": "2026-12-21",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
    "said": "December 21, 2026 Expects to conduct court-supervised sale and investment solicitation process, building on positive momentum to identify a buyer for the business as a going concern ... obtained an order from the Ontario Superior Court of Justice (the \"Canadian Court\") granting Silfab protection from creditors under the Companies' Creditors Arrangement Act (\"CCAA\") in Canada to facilitate a sale of the business that will allow for continued operations. ... has commenced chapter 15 proceedings in the United States Bankruptcy Court for the District of Delaware ... agreed to provide up to $50 million in debtor-in-possession (\"DIP\") financing.",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-21",
-    "what": "The court's stay runs to 31 December 2026, and Silfab goes back to it on 30 December for leave to run the sale.",
+    "what": "The new loans come from lenders led by Breakwall Credit Management, USD 20 million at first; on 30 December 2026 Silfab is to ask the court to raise that to USD 50 million and to lengthen its protection.",
     "pages": [
-     "https://silfabsolar.com/silfab-solar-takes-strategic-action-under-ccaa-to-facilitate-sale-transaction/"
+     "https://cfcanada.fticonsulting.com/SilfabSolar/docs/app%20record.pdf"
     ],
-    "said": "for an initial period up to and including December 31, 2026 ... Silfab will participate in a \"comeback hearing\" before the Canadian Court on December 30, 2026, where the Company will seek, among other things, access to the full amount of its DIP financing, Canadian Court approval of the SISP, and an extension of the stay of proceedings.",
-    "publisher": "Silfab Solar",
-    "read": "2026-12-21",
+    "said": "led by Breakwall Credit Management LLC as agent (in such capacity, the \"DIP Agent\"), under a debtor-in-possession credit facility (the \"DIP Facility\") in the initial maximum principal amount of $20,000,000 ... a comeback hearing to be held on December 30, 2026 (the \"Comeback Hearing\"), providing for, among other things: (a) Extending the Stay; (b) Increasing the maximum borrowing limit under the DIP Facility to $50,000,000 ... The Company has now secured $50 million of DIP Financing",
+    "publisher": "Silfab Solar, its court filing, on the monitor FTI Consulting's site",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -108,10 +108,10 @@
   },
   {
    "date": "2026-12-08",
-   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and the least since the third quarter of 2020.",
+   "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and 14 percent in a quarter, and the least since the third quarter of 2020.",
    "kind": "record or published count",
    "rank": 1,
-   "parties": "Solar Energy Industries Association; Wood Mackenzie",
+   "parties": "SEIA",
    "sources": [
     {
      "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
@@ -121,43 +121,141 @@
       "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit.",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-08",
-    "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and the least since the third quarter of 2020.",
+    "what": "The solar trade group counted 870 MW of home solar installed in the third quarter of 2026, down 24 percent in a year and 14 percent in a quarter, and the least since the third quarter of 2020.",
     "pages": [
      "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
     ],
     "said": "December 8, 2026 ... The residential segment installed 870 MWdc of solar capacity, declining 24% year-over-year and 14% quarter-over-quarter. ... residential solar experienced its lowest quarter since Q3 2020 as the market continues to adjust to the elimination of the 25D tax credit.",
-    "publisher": "Solar Energy Industries Association",
-    "read": "2026-12-21",
+    "publisher": "SEIA, the solar trade group",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "A home solar system cost USD 3.38 per watt in the third quarter of 2026, 0.6 percent more than a year before, by the solar trade group's count.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "SEIA",
+   "sources": [
+    {
+     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+     "title": "Solar Market Insight Report Q4 2026",
+     "page_age": "",
+     "passages": [
+      "December 8, 2026 ... PV system prices rose across all segments in Q3 2026 Residential system pricing rose 0.6% to $3.38/Wdc year-over-year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 8, 2026 ... PV system prices rose across all segments in Q3 2026 Residential system pricing rose 0.6% to $3.38/Wdc year-over-year.",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "A home solar system cost USD 3.38 per watt in the third quarter of 2026, 0.6 percent more than a year before, by the solar trade group's count.",
+    "pages": [
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+    ],
+    "said": "December 8, 2026 ... PV system prices rose across all segments in Q3 2026 Residential system pricing rose 0.6% to $3.38/Wdc year-over-year.",
+    "publisher": "SEIA, the solar trade group",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "what": "In the solar trade group's view, equipment secured in time keeps leased home solar in the federal credit through 2030, while projects that missed the deadline to begin must be in service by the end of 2027.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "SEIA",
+   "sources": [
+    {
+     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
+     "title": "Solar Market Insight Report Q4 2026",
+     "page_age": "",
+     "passages": [
+      "December 8, 2026 ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. ... There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 8, 2026 ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. ... There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030.",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "In the solar trade group's view, equipment secured in time keeps leased home solar in the federal credit through 2030, while projects that missed the deadline to begin must be in service by the end of 2027.",
+    "pages": [
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+    ],
+    "said": "December 8, 2026 ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. ... There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030.",
+    "publisher": "SEIA, the solar trade group",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-12-03",
-   "what": "The Bipartisan American Affordability and Jobs Act became law; it allows up to USD 20 million a year through 2031 to help towns approve home solar and batteries by software.",
+   "what": "The Bipartisan American Affordability and Jobs Act became law; from 18 months on, grid operators must let groups of home batteries sell in their power markets, and up to USD 20 million a year through 2031 helps towns approve home solar by software.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "US Congress; the President; US Department of Energy",
@@ -167,89 +265,138 @@
      "title": "Sunrun Applauds Enactment of the Bipartisan American Affordability and Jobs Act",
      "page_age": "",
      "passages": [
-      "SAN FRANCISCO, Dec. 03, 2026 ... The second provision, based on U.S. Rep. Susie Lee's SHINE Act, directs the Department of Energy to carry out a program supporting state, local, and Tribal governments adopting automated permitting and inspections for home battery and solar systems. The law authorizes up to $20 million annually for fiscal years 2026 through 2031 to help local governments implement these automated processes"
+      "SAN FRANCISCO, Dec. 03, 2026 ... BAAJA requires grid operators to file compliant market rules within 180 days and, beginning 18 months after enactment, to allow qualifying aggregations of home batteries to participate in wholesale energy, capacity, and ancillary services markets. ... The law authorizes up to $20 million annually for fiscal years 2026 through 2031 to help local governments implement these automated processes"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "SAN FRANCISCO, Dec. 03, 2026 ... The second provision, based on U.S. Rep. Susie Lee's SHINE Act, directs the Department of Energy to carry out a program supporting state, local, and Tribal governments adopting automated permitting and inspections for home battery and solar systems. The law authorizes up to $20 million annually for fiscal years 2026 through 2031 to help local governments implement these automated processes",
+   "read": "2026-12-22",
+   "said": "SAN FRANCISCO, Dec. 03, 2026 ... BAAJA requires grid operators to file compliant market rules within 180 days and, beginning 18 months after enactment, to allow qualifying aggregations of home batteries to participate in wholesale energy, capacity, and ancillary services markets. ... The law authorizes up to $20 million annually for fiscal years 2026 through 2031 to help local governments implement these automated processes",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
+    "is": "still open",
     "date": "2026-12-03",
-    "what": "The President signed the act, H.R. 2347, on 3 December 2026.",
+    "what": "Grid operators have 180 days from enactment to file the new market rules with the Federal Energy Regulatory Commission.",
     "pages": [
-     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/"
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
     ],
-    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the \"Bipartisan American Affordability and Jobs Act of 2026",
-    "publisher": "The White House",
-    "read": "2026-12-21",
+    "said": "Not later than 180 days after the date of enactment of this section, each Transmission Organization ... shall file with the Commission proposed rates",
+    "publisher": "Congress, the act as enrolled",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-12-03",
-   "what": "EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, to buy up to 300 MW of leased home solar and batteries over two years.",
+   "what": "EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, with a loan facility arranged by Credit Agricole CIB, to buy up to 300 MW of leased home solar and batteries over two years.",
    "kind": "private round or project finance",
    "rank": 1,
-   "parties": "EnFin; Oaktree Capital Management; Credit Agricole CIB",
+   "parties": "EnFin; Oaktree; Credit Agricole CIB",
    "sources": [
     {
      "url": "https://us.qcells.com/blog/enfin-closes-residential-solar-financing-platform-with-oaktree-and-credit-agricole-cib/",
      "title": "EnFin Closes Residential Solar Financing Platform with Oaktree and Credit Agricole CIB",
      "page_age": "",
      "passages": [
-      "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period."
+      "San Francisco, CA, December 3, 2026 - EnFin by Qcells, a provider of residential solar and storage financing, today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree Capital Management, L.P. (\"Oaktree\") and a senior secured warehouse facility arranged by Crédit Agricole CIB. ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period.",
+   "read": "2026-12-22",
+   "said": "San Francisco, CA, December 3, 2026 - EnFin by Qcells, a provider of residential solar and storage financing, today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree Capital Management, L.P. (\"Oaktree\") and a senior secured warehouse facility arranged by Crédit Agricole CIB. ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period.",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-03",
-    "what": "EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, to buy up to 300 MW of leased home solar and batteries over two years.",
+    "what": "EnFin, the finance arm of Qcells, and funds run by Oaktree closed a joint venture, Meridian Solar Partners, with a loan facility arranged by Credit Agricole CIB, to buy up to 300 MW of leased home solar and batteries over two years.",
     "pages": [
      "https://us.qcells.com/blog/enfin-closes-residential-solar-financing-platform-with-oaktree-and-credit-agricole-cib/"
     ],
-    "said": "San Francisco, CA, December 3, 2026 ... today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period.",
+    "said": "San Francisco, CA, December 3, 2026 - EnFin by Qcells, a provider of residential solar and storage financing, today announced the closing of Meridian Solar Partners, LLC, a new joint venture with funds managed by Oaktree Capital Management, L.P. (\"Oaktree\") and a senior secured warehouse facility arranged by Crédit Agricole CIB. ... Meridian is expected to acquire up to 300MW of residential solar and battery storage systems originated through its nationwide installer network over a two-year period.",
     "publisher": "Qcells",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "what": "The Energy Information Administration estimated that solar on homes made 55,858 thousand MWh from January to September 2026, against 50,175 thousand MWh in the same months of 2025.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_es1b",
+     "title": "Electric Power Monthly, table ES1.B",
+     "page_age": "",
+     "passages": [
+      "Data for September 2026 Release Date: November 24, 2026 ... Total (All Sectors) Electric Power Sector Commercial Industrial Residential ... Net Generation (Thousand Megawatthours) ... Estimated Small Scale Solar Photovoltaic Small Scale Facilities 83,051 74,003 12.2% 0 0 0 0 22,790 19,794 4,403 4,034 55,858 50,175"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Data for September 2026 Release Date: November 24, 2026 ... Total (All Sectors) Electric Power Sector Commercial Industrial Residential ... Net Generation (Thousand Megawatthours) ... Estimated Small Scale Solar Photovoltaic Small Scale Facilities 83,051 74,003 12.2% 0 0 0 0 22,790 19,794 4,403 4,034 55,858 50,175",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-24",
+    "what": "The Energy Information Administration estimated that solar on homes made 55,858 thousand MWh from January to September 2026, against 50,175 thousand MWh in the same months of 2025.",
+    "pages": [
+     "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_es1b"
+    ],
+    "said": "Data for September 2026 Release Date: November 24, 2026 ... Total (All Sectors) Electric Power Sector Commercial Industrial Residential ... Net Generation (Thousand Megawatthours) ... Estimated Small Scale Solar Photovoltaic Small Scale Facilities 83,051 74,003 12.2% 0 0 0 0 22,790 19,794 4,403 4,034 55,858 50,175",
+    "publisher": "Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -303,6 +450,55 @@
    }
   },
   {
+   "date": "2026-11-23",
+   "what": "The installer SUNation Energy reported substantial doubt that it can stay in business; its home contracts in New York brought in USD 4,731,447 in the third quarter of 2026, against USD 9,919,664 a year before.",
+   "kind": "failure, fire or closure",
+   "rank": 2,
+   "parties": "SUNation Energy",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/22701/000002270126000012/sune-20260930x10q.htm",
+     "title": "SUNation Energy quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Three Months Ended September 30 SUNation NY HEC 2026 2025 2026 2025 Residential contracts $ 4,731,447 $ 9,919,664 $ 2,794,270 $ 5,737,702 ... substantial doubt exists around the Company's ability to continue as a going concern for a reasonable period of time"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Three Months Ended September 30 SUNation NY HEC 2026 2025 2026 2025 Residential contracts $ 4,731,447 $ 9,919,664 $ 2,794,270 $ 5,737,702 ... substantial doubt exists around the Company's ability to continue as a going concern for a reasonable period of time",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "The installer SUNation Energy reported substantial doubt that it can stay in business; its home contracts in New York brought in USD 4,731,447 in the third quarter of 2026, against USD 9,919,664 a year before.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/22701/000002270126000012/sune-20260930x10q.htm"
+    ],
+    "said": "Three Months Ended September 30 SUNation NY HEC 2026 2025 2026 2025 Residential contracts $ 4,731,447 $ 9,919,664 $ 2,794,270 $ 5,737,702 ... substantial doubt exists around the Company's ability to continue as a going concern for a reasonable period of time",
+    "publisher": "SUNation Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-20",
    "what": "Enphase Energy said it would cut about 12 percent of its staff, some 320 people.",
    "kind": "failure, fire or closure",
@@ -348,6 +544,104 @@
     "checked": {
      "by": "second reader, homesolar, cells and series",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "what": "SunPower reported third quarter revenue of USD 65.1 million, up USD 10.2 million from the quarter before, on figures it called preliminary and unaudited.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "SunPower",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/ea031290001ex99-1.htm",
+     "title": "SunPower third quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "The preliminary, unaudited Q3'26 quarterly report of key financial parameters is shown below ... Our Q3'26 revenue was $65.1 million, up $10.2 million from $54.9 million in the prior quarter."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The preliminary, unaudited Q3'26 quarterly report of key financial parameters is shown below ... Our Q3'26 revenue was $65.1 million, up $10.2 million from $54.9 million in the prior quarter.",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-27",
+    "what": "SunPower had still to file the quarterly report itself, for which Nasdaq had sent it a notice on 23 November 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm"
+    ],
+    "said": "it received a deficiency notification letter from the Listing Qualifications staff of The Nasdaq Stock Market LLC (\"Nasdaq\") on November 23, 2026 ... because it did not timely file its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026 ... The Company continues to work diligently to complete its Q3 Form 10-Q.",
+    "publisher": "SunPower",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "what": "Sunrun added 22,957 subscribers in the third quarter of 2026, up from 17,665 in the first and 19,793 in the second, yet 24 percent fewer than a year before; its cost of project capital was 8.4 percent, against 7.3 percent.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Sunrun",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm",
+     "title": "Sunrun third quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "San Francisco, November 4, 2026 -- Sunrun ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "San Francisco, November 4, 2026 -- Sunrun ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "Sunrun added 22,957 subscribers in the third quarter of 2026, up from 17,665 in the first and 19,793 in the second, yet 24 percent fewer than a year before; its cost of project capital was 8.4 percent, against 7.3 percent.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070143/exhibit991q326.htm"
+    ],
+    "said": "San Francisco, November 4, 2026 -- Sunrun ... In the third quarter of 2026, Subscriber Additions were 22,957, a 24% decrease compared to the third quarter of 2025. ... Subscriber Value figures for the third quarter of 2026 reflect an 8.4% discount rate based on observed project-level capital costs, compared to 7.3% in the prior year period. ... Subscriber Additions in period 30,104 25,475 17,665 19,793 22,957",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -450,6 +744,104 @@
    }
   },
   {
+   "date": "2026-10-22",
+   "what": "Nasdaq gave the installer Zeo Energy a second 180 days, until 19 April 2027, to bring its share price back to the minimum.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Zeo Energy; Nasdaq",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1865506/000121390026112522/ea0309691-8k_zeo.htm",
+     "title": "Zeo Energy report of 26 October 2026",
+     "page_age": "",
+     "passages": [
+      "On October 22, 2026, Zeo Energy Corp. (the \"Company\") received a letter from the Listing Qualifications Staff of The Nasdaq Stock Market LLC (\"Nasdaq\") granting the Company an additional 180 calendar days, until April 19, 2027, to regain compliance with the minimum bid price requirement"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On October 22, 2026, Zeo Energy Corp. (the \"Company\") received a letter from the Listing Qualifications Staff of The Nasdaq Stock Market LLC (\"Nasdaq\") granting the Company an additional 180 calendar days, until April 19, 2027, to regain compliance with the minimum bid price requirement",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "Zeo Energy has until 19 April 2027 to bring its share price back to the minimum.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1865506/000121390026112522/ea0309691-8k_zeo.htm"
+    ],
+    "said": "granting the Company an additional 180 calendar days, until April 19, 2027, to regain compliance with the minimum bid price requirement",
+    "publisher": "Zeo Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10-06",
+   "what": "Home batteries run by Sunrun and Tesla sent 745 MW to California's grid in one evening, a record, past the 580 MW of 9 September 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Sunrun; Tesla",
+   "sources": [
+    {
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/384/sunrun-leads-record-grid-dispatch-delivering-enough-energy",
+     "title": "Sunrun release of 14 October 2026",
+     "page_age": "",
+     "passages": [
+      "Oct. 6 Dispatch Event The following evening, the companies surpassed their previous record, delivering 745 megawatts of peak power to California's grid. ... surpassing the previous residential distributed power plant record of 580 megawatts, set on September 9, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Oct. 6 Dispatch Event The following evening, the companies surpassed their previous record, delivering 745 megawatts of peak power to California's grid. ... surpassing the previous residential distributed power plant record of 580 megawatts, set on September 9, 2026.",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-06",
+    "what": "Home batteries run by Sunrun and Tesla sent 745 MW to California's grid in one evening, a record, past the 580 MW of 9 September 2026.",
+    "pages": [
+     "https://investors.sunrun.com/news-events/press-releases/detail/384/sunrun-leads-record-grid-dispatch-delivering-enough-energy"
+    ],
+    "said": "Oct. 6 Dispatch Event The following evening, the companies surpassed their previous record, delivering 745 megawatts of peak power to California's grid. ... surpassing the previous residential distributed power plant record of 580 megawatts, set on September 9, 2026.",
+    "publisher": "Sunrun",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-30",
    "what": "California's governor signed SB 868, which frees small plug-in solar panels from the utility connection rules for home systems until January 2030.",
    "kind": "law, tax guidance or tariff",
@@ -500,7 +892,7 @@
   },
   {
    "date": "2026-09-30",
-   "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in the half year after the homeowner's credit ended.",
+   "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in half a year, in part, it said, because the marketplace had only lately begun to offer it.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "EnergySage",
@@ -516,7 +908,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar 3",
+      "by": "second reader, homesolar_v1",
       "day": "2026-12-22"
      }
     }
@@ -528,13 +920,13 @@
    "read": "2026-12-22",
    "said": "Sep 30, 2026 ... Throughout the first six months after the expiration of the 30% federal tax credit for purchased residential solar systems ... More installers are offering third-party ownership (TPO) options to help homeowners get there: the share quoting TPO on EnergySage climbed from about 14% to roughly 41% in just six months, though that growth varies by market and is partly due to TPO's recent availability on the marketplace.",
    "checked": {
-    "by": "second reader, homesolar 3",
+    "by": "second reader, homesolar_v1",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-09-30",
-    "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in the half year after the homeowner's credit ended.",
+    "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in half a year, in part, it said, because the marketplace had only lately begun to offer it.",
     "pages": [
      "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/"
     ],
@@ -542,7 +934,7 @@
     "publisher": "EnergySage",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 3",
+     "by": "second reader, homesolar_v1",
      "day": "2026-12-22"
     }
    }
@@ -954,37 +1346,123 @@
       "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits.",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-07-04",
-    "what": "The last day to begin building solar, leased home systems included, and still have four years to finish it for the Section 48E credit passed; what begins later must be in service by the end of 2027.",
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "The solar trade group said on 8 December 2026 that it expects leased home solar begun in time to earn the credit through 2030; that is its view, not a ruling.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1469367/000162828026070158/run-20260930.htm"
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
     ],
-    "said": "requiring construction to have begun prior to July 4, 2026 to maintain the four-year continuity safe-harbor to place a facility in service. Solar facilities that began construction after July 4, 2026 must be placed in service by the end of 2027 to be eligible for Section 48E tax credits.",
-    "publisher": "Sunrun",
-    "read": "2026-12-21",
+    "said": "December 8, 2026 ... Projects that missed the begin construction deadline now face a December 31, 2027, placed-in-service cliff. ... Continued third-party-ownership (TPO) eligibility for the ITC through 2030 supports the recovery. ... There is also shared confidence among leading financiers that safe-harbor capacity will be able to safely meet demand through 2030.",
+    "publisher": "SEIA, the solar trade group",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-24",
+   "what": "Sunrun, Tesla and Renew Home agreed on a framework to offer datacenters and utilities more than 16 GW of flexible power from home batteries, thermostats and cars, much of it on devices already in homes.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Sunrun; Tesla; Renew Home",
+   "sources": [
+    {
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/372/sunrun-renew-home-and-tesla-team-up-to-deliver-more-than",
+     "title": "Sunrun release of 24 June 2026",
+     "page_age": "",
+     "passages": [
+      "The nation's largest developers and operators of home battery storage, smart thermostats, and vehicle-to-grid systems can orchestrate more than 16 GW of home energy resources to help meet surging electricity demand from data centers and AI growth ... SAN FRANCISCO, June 24, 2026 ... to hyperscalers and utilities. The agreement establishes a framework for three of the largest players in home energy to aggregate millions of existing demand side and energy exporting devices in states across the country"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The nation's largest developers and operators of home battery storage, smart thermostats, and vehicle-to-grid systems can orchestrate more than 16 GW of home energy resources to help meet surging electricity demand from data centers and AI growth ... SAN FRANCISCO, June 24, 2026 ... to hyperscalers and utilities. The agreement establishes a framework for three of the largest players in home energy to aggregate millions of existing demand side and energy exporting devices in states across the country",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
+   "date": "2026-06-22",
+   "what": "Nasdaq told SolarMax Technology that the market value of its shares was below the USD 35.0 million its listing needs.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "SolarMax Technology; Nasdaq",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_10q.htm",
+     "title": "SolarMax Technology quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On June 22, 2026, the Company received a notice from Nasdaq that the Company does not meet the continued listing requirement that the Company maintain a minimum market value of listed securities of $35.0 million."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On June 22, 2026, the Company received a notice from Nasdaq that the Company does not meet the continued listing requirement that the Company maintain a minimum market value of listed securities of $35.0 million.",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "SolarMax had until 21 December 2026 to meet the rule or face delisting.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_10q.htm"
+    ],
+    "said": "The Nasdaq rule provides that the Company has a compliance period of 180 calendar days to regain compliance. This period expires on December 21, 2026. ... In the event the Company does not regain compliance with this rule prior to the expiration of the compliance period, it will receive written notification that its securities are subject to delisting",
+    "publisher": "SolarMax Technology",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1101,38 +1579,26 @@
       "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar, cells and series",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "On June 5, 2026, the Company entered into an Agreement and Plan of Merger (the \"Merger Agreement\") with SUNation Merger Sub, Inc., a Delaware corporation and a wholly-owned subsidiary of the Company (the \"Merger Sub\"), and Suniva, Inc., a Delaware corporation (\"Suniva\")",
    "checked": {
-    "by": "second reader, homesolar, cells and series",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-12-08",
-    "what": "Not closed: stockholders have yet to vote, and closing is expected in the first quarter of 2027.",
-    "pages": [
-     "https://www.sec.gov/Archives/edgar/data/22701/000121390026127734/ea031489501ex99-1.htm"
-    ],
-    "said": "The merger is expected to close in the first quarter of 2027, subject to approval by SUNation's and Suniva's stockholders, Nasdaq and other regulatory approvals and the satisfaction or waiver of other customary closing conditions.",
-    "publisher": "SUNation Energy",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, homesolar, cells and series",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   },
   {
@@ -1376,6 +1842,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, homesolar 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04-15",
+   "what": "The home solar installer Freedom Forever filed for Chapter 11 bankruptcy in Delaware.",
+   "kind": "failure, fire or closure",
+   "rank": 1,
+   "parties": "Freedom Forever",
+   "sources": [
+    {
+     "url": "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1:26-bk-10522/bankruptcy-case-freedom-forever-llc",
+     "title": "Docket of case 26-10522, Delaware Bankruptcy Court",
+     "page_age": "",
+     "passages": [
+      "Case title Freedom Forever LLC Court Delaware (debke) ... Previous chapter 11 Original chapter 11 Voluntary Asset Date filed: 04/15/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Case title Freedom Forever LLC Court Delaware (debke) ... Previous chapter 11 Original chapter 11 Voluntary Asset Date filed: 04/15/2026",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-07",
+    "what": "The court turned the case into a Chapter 7 liquidation on 7 August 2026, with a trustee in charge; a bank's motion is to be heard on 6 January 2027.",
+    "pages": [
+     "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1:26-bk-10522/bankruptcy-case-freedom-forever-llc"
+    ],
+    "said": "Chapter 7 Previous chapter 11 Original chapter 11 Voluntary Asset Date filed: 04/15/2026 Date converted: 08/07/2026 ... Trustee Alfred T. Giuliano ... Motion for Relief from Stay (FEE) to Effectuate a Setoff. ... Hearing scheduled for 1/6/2027",
+    "publisher": "Delaware Bankruptcy Court docket, as copied by Inforuptcy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
      "day": "2026-12-22"
     }
    }
@@ -1640,37 +2155,37 @@
       "2/23/2026 - Renewbrook Energy (\"Renewbrook\"), a US residential solar operator, today announced it has acquired the majority of residential rooftop systems and related contracts from PosiGen Solar (\"PosiGen\"). ... Renewbrook is a portfolio company of Brookfield, which operates one of the world's largest publicly traded platforms for renewable power and sustainable solutions."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, homesolar 2",
-      "day": "2026-12-21"
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "2/23/2026 - Renewbrook Energy (\"Renewbrook\"), a US residential solar operator, today announced it has acquired the majority of residential rooftop systems and related contracts from PosiGen Solar (\"PosiGen\"). ... Renewbrook is a portfolio company of Brookfield, which operates one of the world's largest publicly traded platforms for renewable power and sustainable solutions.",
    "checked": {
-    "by": "second reader, homesolar 2",
-    "day": "2026-12-21"
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-02-23",
-    "what": "The purchase was done, with tens of thousands of customers still to be moved to Renewbrook and Omnidian; no later page read here says the move is over.",
+    "is": "followed",
+    "date": "2026-11-10",
+    "what": "PosiGen, in Chapter 11 since 24 November 2025, was still before the court in Houston, where the administrator of its bankruptcy plan sued on 10 November 2026.",
     "pages": [
-     "https://omnidian.com/insights/renewbrook-energy-residential-solar"
+     "https://www.inforuptcy.com/browse-filings/texas-southern-bankruptcy-court/4:25-bk-90787/bankruptcy-case-posigen-pbc"
     ],
-    "said": "Renewbrook and Omnidian will transition the tens of thousands of customers into their care. Once the transition period is complete, Omnidian will act as the primary point of contact",
-    "publisher": "Omnidian",
-    "read": "2026-12-21",
+    "said": "Southern District of Texas (Houston) Bankruptcy Petition #: 25-90787 Assigned to: Bankruptcy Judge Christopher M. Lopez Chapter 11 Voluntary Asset Date filed: 11/24/2025 ... 11/10/2026 758 Docket Text Adversary case 26-03908. ... Complaint by Ephraim Diamond ... Stipulation By Ephraim Diamond, as the Plan Administrator",
+    "publisher": "Southern Texas Bankruptcy Court docket, as copied by Inforuptcy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1871,6 +2386,55 @@
    }
   },
   {
+   "date": "2026-01-15",
+   "what": "Eaton, the electrical equipment maker, invested USD 75 million in SPAN, the maker of smart panels for homes, for about 7 percent of it.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Eaton; SPAN",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm",
+     "title": "Eaton quarterly report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On January 15, 2026, Eaton invested $75 million in SPAN for a stake of approximately 7 percent. SPAN is a manufacturer of smart panel and power controls technology to further enable affordable home electrification at scale."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, homesolar_v1",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On January 15, 2026, Eaton invested $75 million in SPAN for a stake of approximately 7 percent. SPAN is a manufacturer of smart panel and power controls technology to further enable affordable home electrification at scale.",
+   "checked": {
+    "by": "second reader, homesolar_v1",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-03-09",
+    "what": "Eaton and SPAN announced on 9 March 2026 that they would also develop products together and widen distribution.",
+    "pages": [
+     "https://www.span.io/blog/announcing-our-collaboration-with-eaton"
+    ],
+    "said": "3/9/2026 ... The partnership includes a $75 million investment from Eaton and a plan to increase distribution and to co-develop innovative products.",
+    "publisher": "SPAN",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, homesolar_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-01-06",
    "what": "HASI and Sunrun announced a joint venture in which HASI invests up to USD 500 million over 18 months in more than 40,000 home solar and battery systems.",
    "kind": "private round or project finance",
@@ -2021,5 +2585,8 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-06-24 Sunrun, Tesla and Renew Home agreed on a framework: told once, and no later held line says where it stands",
+  "2026-06-05 The installer SUNation Energy and the solar cell maker: told once, and no later held line says where it stands"
+ ]
 }

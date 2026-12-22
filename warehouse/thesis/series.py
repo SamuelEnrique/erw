@@ -394,6 +394,11 @@ TITLE_WORDS.update({
         "California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):
         "light-duty electric vehicles (EV, not plug-in hybrids) registered in the United States (DOE AFDC)",
+    ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity_added"): "home solar capacity added in the month in the United States, net (EIA's estimate)",
+    ("eia_small_scale_solar_monthly", "small_scale_solar:US", "residential_capacity"): "home solar capacity in place in the United States at the end of the month (EIA's estimate)",
+    ("us_lng_capacity_annual", "lng_capacity:us", "baseload_shipping"): "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year, in normal running (EIA)",
+    ("interconnection_phases_annual", "queue:us:all", "request_to_agreement_median_months"): "median months from interconnection request to signed agreement, US power projects by the year they signed (Berkeley Lab)",
+    ("interconnection_phases_annual", "queue:us:all", "agreement_to_operation_median_months"): "median months from signed interconnection agreement to operation, US power projects by the year they began operating (Berkeley Lab)",
     ("queue_outcomes_annual", "queue:us:all", "cohort_withdrawn_mw_pct"): "share of the MW entering US queues in each year that had withdrawn by the end of 2025 (Berkeley Lab)",
     ("queue_outcomes_annual", "queue:us:all", "cohort_operating_mw_pct"): "share of the MW entering US queues in each year that had reached operation by the end of 2025 (Berkeley Lab)",
     ("eia_wood_pellets_monthly", "eia_wood_pellets:export:US", "export_quantity"): "wood pellets US manufacturers sold for export in the month (EIA)",
@@ -432,6 +437,14 @@ _CRUDE_TO = {"NNL": "the Netherlands", "NKS": "South Korea", "NJA": "Japan", "NI
 TITLE_WORDS[("eia_petroleum_snd_monthly", "eia_petroleum_snd:MCREXUS2", "exports_per_day")] = "US exports of crude oil, monthly (EIA)"
 for _c, _n in _CRUDE_TO.items():
     TITLE_WORDS[("eia_petroleum_exports_by_destination", f"eia_petroleum_exports:NUS-{_c}:EPC0", "exports_per_day")] = f"US crude oil exported to {_n}, monthly (EIA)"
+# chain 975 (session 31014, the wood pellet niche): the customs record of wood pellets leaving the US, in all and to the three
+# buyers named here (the Census Bureau's country codes). It is not EIA's count of what US manufacturers sold for export, and is
+# in tonnes where EIA's is in short tons: the titles say whose each is. A month in which a file lists no record for a country
+# has no value, and is not written as a zero
+_PELLETS_TO = {"4120": "the United Kingdom", "4210": "the Netherlands", "5880": "Japan"}
+TITLE_WORDS[("census_wood_pellet_exports_monthly", "census_wood_pellets:all", "export_quantity")] = "wood pellets exported from the US in the month, customs record (US Census Bureau)"
+for _c, _n in _PELLETS_TO.items():
+    TITLE_WORDS[("census_wood_pellet_exports_monthly", f"census_wood_pellets:{_c}", "export_quantity")] = f"wood pellets exported from the US to {_n} in the month, customs record (US Census Bureau)"
 # chain 825 (both verdicts on nuclear try 2, 6 and 6 of 10: "none of the charts measures the niche ... such as the NRC's
 # approved uprates by year"): series computed from an events table of the warehouse, each from its rows as they stand.
 # The NRC's list of approved power uprates (nrc_license_actions, read 23 October 2026) holds every approval to date; the
@@ -551,6 +564,13 @@ DERIVED_OK = {
     # (docs/methods/queue_outcomes.md); the withdrawals by date are not offered (C32: two thirds of them are dated)
     "queue_outcomes_annual": {"cohort_withdrawn_mw_pct": "share of the MW that entered the queue in the year and has since withdrawn",
                               "cohort_operating_mw_pct": "share of the MW that entered the queue in the year and has since reached operation"},
+    # chain 975 (session 31018): home solar by month, EIA's estimate for every utility (docs/methods/eia_small_scale_solar_monthly.md)
+    "eia_small_scale_solar_monthly": {"residential_capacity_added": "home solar capacity added in the month, net", "residential_capacity": "home solar capacity in place at the end of the month"},
+    # chain 975 (sessions 31016, 31017): what the US LNG plants can make, from EIA's list of trains; the two parts of the wait to
+    # connect, Berkeley Lab's own yearly medians (docs/methods/us_lng_capacity_annual.md, interconnection_phases_annual.md)
+    "us_lng_capacity_annual": {"baseload_shipping": "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year"},
+    "interconnection_phases_annual": {"request_to_agreement_median_months": "median months from interconnection request to signed agreement, by the year of the agreement",
+                                      "agreement_to_operation_median_months": "median months from signed agreement to operation, by the year operation began"},
     # chain 975 (session 31005): homes with solar on net metering, equal to EIA's published total (docs/methods/home_solar_net_metering.md)
     "home_solar_net_metering_annual": {"systems": "homes with solar panels on net metering at the end of the year",
                                        "systems_added": "homes with solar panels on net metering added in the year, net"},
@@ -565,11 +585,14 @@ DERIVED_OK = {
     # (docs/methods/eia_uranium_supply.md). Russia's holds six years (2020 to 2025; SHORT_YEARLY)
     "eia_uranium_supply_annual": {"us_production": "uranium concentrate produced in the United States in the year",
                                   "enrichment_from_russia": "enrichment services from Russia bought by US reactor owners and operators in the year"},
+    # chain 975 (session 31014): the customs record of wood pellets, the tonnage alone, for the places named in ENTITY_ONLY
+    # (docs/methods/census_wood_pellet_exports.md)
+    "census_wood_pellet_exports_monthly": {"export_quantity": "wood pellets exported from the US in the month"},
 }
 # chain 975 (session 31010): a unit's code in a table, and the words a report prints for it (the same figure)
-UNIT_WORDS = {"kbbl": "thousand barrels", "kbbl/d": "thousand barrels a day"}
+UNIT_WORDS = {"kbbl": "thousand barrels", "kbbl/d": "thousand barrels a day", "t": "tonnes"}
 # chain 905: tables whose coverage interval names snapshot rows beside yearly ones; only the yearly rows are offered
-YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary"}
+YEARLY_ROWS_ONLY = {"iso_queue_snapshot_summary", "us_lng_capacity_annual"}
 # Chain 975 (session 31002): a series by the year requests ENTERED a queue is settled only some years later: a request of 2023
 # has had two years to withdraw, one of 2010 fifteen, so the last years always seem to fall. The last entry year drawn is the
 # one the method note calls settled (docs/methods/queue_outcomes.md, "Recent years are not settled"), and such a series is
@@ -583,7 +606,8 @@ LAST_WHOLE = {"lbnl_tracking_the_sun": 2023}
 # chain 905: a derived table offered for some of its entities only
 ENTITY_ONLY = {"ercot_storage_dam_awards_monthly": {"ercot:esr_fleet"},
                "eia_petroleum_snd_monthly": {"eia_petroleum_snd:MCREXUS2"},      # chain 975 (session 31012): crude oil alone
-               "eia_petroleum_exports_by_destination": {f"eia_petroleum_exports:NUS-{c}:EPC0" for c in _CRUDE_TO}}
+               "eia_petroleum_exports_by_destination": {f"eia_petroleum_exports:NUS-{c}:EPC0" for c in _CRUDE_TO},
+               "census_wood_pellet_exports_monthly": {f"census_wood_pellets:{c}" for c in ("all", *_PELLETS_TO)}}
 FULL_YEARS_ONLY.add("iso_queue_snapshot_summary")      # the queues' snapshots of October 2026 hold part of 2026
 # chain 905 (storage try 1, run 402deb: "USD 50 per MW in September 2026, down 90%", a month of which the table held two
 # days): a table whose monthly sums count the days it held is drawn for whole months only, by its own day counts

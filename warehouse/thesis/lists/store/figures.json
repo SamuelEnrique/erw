@@ -117,24 +117,32 @@
  ],
  "tc": [
   {
+   "date": "2026-06",
+   "event": "The median US project that began operating in 2025"
+  },
+  {
+   "date": "2026-06",
+   "event": "Projects that signed an interconnection agreement in 2025"
+  },
+  {
    "date": "2026-05",
-   "event": "Berkeley Lab counted about 8,200 projects waiting to connect to the US"
+   "event": "Berkeley Lab counted about 8,200 projects waiting"
   },
   {
-   "date": "2026-06-01",
-   "event": "ERCOT reported tracking 438 GW of Large Load Interconnection requests"
+   "date": "2026-06",
+   "event": "About 600 GW of new requests to connect"
   },
   {
-   "date": "2026-09-24",
-   "event": "The U.S. Department of Energy announced that it intends to help fund"
+   "date": "2026-06",
+   "event": "Gas capacity seeking a connection to the US"
+  },
+  {
+   "date": "2026-06",
+   "event": "A signed agreement is no guarantee of a plant"
   },
   {
    "date": "2026-05-19",
    "event": "The California ISO's Board of Governors approved the 2025-2026"
-  },
-  {
-   "date": "2026-10-13",
-   "event": "GridUnity, whose software manages requests to connect to the grid,"
   }
  ],
  "ev": [
@@ -169,12 +177,8 @@
    "event": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026,"
   },
   {
-   "date": "2026-10",
-   "event": "CAISO's market monitor reported that prices were below zero in 22"
-  },
-  {
-   "date": "2026-05",
-   "event": "ERCOT's independent market monitor reported that 4.7% of wind"
+   "date": "2026-12",
+   "event": "CAISO's monthly counts of curtailed wind and solar power for January"
   },
   {
    "date": "2026-10-29",
@@ -182,45 +186,41 @@
   },
   {
    "date": "2026-12-21",
-   "event": "Governor Newsom announced that more than 8,000 MW of new utility-scale"
+   "event": "California's battery storage grew from less than 700 MW"
   },
   {
-   "date": "2026-04-02",
-   "event": "Soluna Holdings, which runs data centers on surplus wind power, bought"
+   "date": "2026-05",
+   "event": "ERCOT's independent market monitor reported that 4.7% of wind"
   },
   {
-   "date": "2026-09-08",
-   "event": "Soluna Holdings completed Project Kati 1, an 83 MW Bitcoin data center"
+   "date": "2026-12-10",
+   "event": "ERCOT's audit found that 344 large loads, 180,072 MW in all,"
   }
  ],
  "queue": [
   {
-   "date": "2026-05",
-   "event": "Berkeley Lab published the 2026 edition of Queued Up. Of the capacity"
+   "date": "2026-06",
+   "event": "Over 750 GW of capacity withdrew"
   },
   {
-   "date": "2026-02",
-   "event": "GridTracker, which supplies queue data to Berkeley Lab, reported that"
+   "date": "2026-07-14",
+   "event": "Withdrawals from US interconnection queues slowed"
   },
   {
-   "date": "2026-12-10",
-   "event": "ERCOT reported which large loads qualify for its Batch Zero study. The"
+   "date": "2026-06",
+   "event": "The capacity still active in US"
   },
   {
-   "date": "2026-12-10",
-   "event": "CAISO posted the result of its Cluster 16 auction for the right to go"
-  },
-  {
-   "date": "2026-05",
-   "event": "CAISO held meetings on the results of its Cluster 15 restudy and told"
-  },
-  {
-   "date": "2026-10-08",
-   "event": "Texas's interconnection rule for large loads took effect. A customer"
+   "date": "2026-06",
+   "event": "A signed interconnection agreement does not mean"
   },
   {
    "date": "2026-07-31",
-   "event": "The US Court of Appeals for the District of Columbia Circuit denied"
+   "event": "The US Court of Appeals for the"
+  },
+  {
+   "date": "2026-09",
+   "event": "CAISO's quarterly count shows that developers"
   }
  ],
  "pellets": [
@@ -247,12 +247,24 @@
  ],
  "biodiesel": [
   {
+   "date": "2026-10-22",
+   "event": "Wholesale diesel, on the New York futures market, averaged USD 4.33"
+  },
+  {
    "date": "2026-06-10",
    "event": "The D4 credit, which home-made and imported biomass-based diesel both"
   },
   {
-   "date": "2026-10-22",
-   "event": "Diamond Green Diesel, Valero's renewable diesel venture, returned to"
+   "date": "2026-07-10",
+   "event": "The IRS raised the most a gallon can earn under the 45Z"
+  },
+  {
+   "date": "2026-10-28",
+   "event": "Soybean oil on the Chicago market averaged USD 0.70 a pound"
+  },
+  {
+   "date": "2026-11",
+   "event": "US plants made 2,186 million gallons of renewable diesel in the first"
   },
   {
    "date": "2026-03-27",
@@ -261,22 +273,6 @@
   {
    "date": "2026-11-30",
    "event": "US plants could make 5,033 million gallons a year of renewable diesel"
-  },
-  {
-   "date": "2026-11-23",
-   "event": "US plants made more than 154 million gallons of biodiesel in October"
-  },
-  {
-   "date": "2026-11",
-   "event": "US plants made 2,946 million gallons of renewable diesel in 2025, down"
-  },
-  {
-   "date": "2026-12-07",
-   "event": "AGP said it will spend USD 48 million to add 20 million gallons a year"
-  },
-  {
-   "date": "2026-05-07",
-   "event": "The US exported nearly 50,000 barrels a day of renewable diesel and"
   }
  ],
  "crude": [
@@ -307,6 +303,36 @@
   {
    "date": "2026-12-08",
    "event": "Trafigura said in its annual report"
+  }
+ ],
+ "homesolar": [
+  {
+   "date": "2026-12-08",
+   "event": "The solar trade group counted 870 MW of home solar"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "A home solar system cost USD 3.38 per watt"
+  },
+  {
+   "date": "2026-11-04",
+   "event": "Sunrun added 22,957 subscribers in the third quarter"
+  },
+  {
+   "date": "2026-11-24",
+   "event": "The Energy Information Administration estimated that solar on homes"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "EnergySage reported that the share of installers quoting"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "The last day to begin building solar, leased home"
+  },
+  {
+   "date": "2026-08-06",
+   "event": "The President set minimum import prices on solar materials"
   }
  ]
 }

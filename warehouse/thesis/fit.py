@@ -156,7 +156,11 @@ NICHES = [
      # chain 905 (both readers of time to connect try 1): the nation's series, not one grid's (California's median of 110
      # months stood beside the nation's 61 unnamed); and not Berkeley Lab's withdrawals by withdrawal date, which count
      # only the requests that carry one (429 GW in 2025, where Berkeley Lab's report says more than 750)
+     # chain 975 (all four readers of tries 2 and 3: "the wait is never split into study time and building time, though the cited
+     # report gives both"): Berkeley Lab's own yearly medians of the two parts, after the whole; ERCOT's stays below
      "own": [own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)"),
+             own("interconnection_phases_annual", r"queue:us:all", r"request_to_agreement_median_months", "median months from request to agreement", "median months from interconnection request to signed interconnection agreement, US, by the year of the agreement (Berkeley Lab): the studies' part of the wait"),
+             own("interconnection_phases_annual", r"queue:us:all", r"agreement_to_operation_median_months", "median months from agreement to operation", "median months from signed interconnection agreement to operation, US, by the year operation began (Berkeley Lab): the building part of the wait"),
              own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "MW entering the queue", "MW of requests entering US interconnection queues in the year"),
              # chain 930 (C36, both readers of time to connect try 1 of chain 930: "the wait by region, ERCOT and CAISO at
              # least", "ERCOT and CAISO durations against the national median"): ERCOT's own median, named as ERCOT's, after
@@ -204,6 +208,8 @@ NICHES = [
      "names": ["us lng export terminals", "lng exports", "us lng exports", "lng export terminals"],
      "question": "How much liquefied natural gas do US terminals export, and at what price?",
      "own": [own("eia_gas_trade_monthly", r"eia:N9133US2", r"export_volume", "US LNG exports", "US LNG exports in the month, all terminals (EIA)"),
+             # chain 975 (both readers of LNG try 3: "the report never says how much US capacity runs"): from EIA's own list of trains
+             own("us_lng_capacity_annual", r"lng_capacity:us", r"baseload_shipping", "US LNG capacity", "how much LNG the US plants that have begun shipping could make in normal running, at each year's end (EIA)"),
              # chain 905 (both readers of LNG try 1: two trends on "Cameron, LA", a terminal whose owner the report never
              # named, picked as the catalog's first): the terminal series are Sabine Pass's, the first US export terminal
              # and Cheniere's, a company every LNG report names

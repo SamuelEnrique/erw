@@ -1,0 +1,19 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c2.status",
+   "claim": "GreenFire Energy: is Private, today",
+   "url": "https://data.sec.gov/submissions/CIK0001644211.json",
+   "said": "GreenFire Energy, Inc., CIK 1644211; former names: none; tickers: none ... 2015-06-10 | D |"
+  },
+  {
+   "id": "c3.round",
+   "claim": "Critical Energy: its latest funding round is venture investment, USD 22 million, 2026-06-18, from MaC Venture Capital",
+   "url": "https://criticalenergy.com/",
+   "said": "06.18.26 TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants Link 06.18.26 MaC Venture Capital is excited to announce investment into Critical"
+  }
+ ]
+}

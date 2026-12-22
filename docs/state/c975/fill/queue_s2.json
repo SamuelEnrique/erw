@@ -1,0 +1,80 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "filler s2, the cells the second reader of s1 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "GridUnity",
+   "not_found": {
+    "status": "gridunity.com (about, privacy policy, terms, all 39 items of its resources page to October 2026), its releases on prnewswire.com and the Department of Energy's OSTI records do not say how it is held; no filer named GridUnity or Qado at the SEC",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the same pages tell of no equity round, only of a matching federal grant",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "PowerWorld Corporation",
+   "not_found": {
+    "status": "powerworld.com (company, history, news, partners, contact), the University of Illinois's Research Park and engineering pages and Professor Overbye's page at Texas A&M name its founders and do not say how it is held; no filer of that name at the SEC",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the same pages name no round",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Cleanview",
+   "owner": {
+    "value": "Founded by Michael Thomas; it calls itself a small, bootstrapped team",
+    "url": "https://www.cleanview.co/about",
+    "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado.",
+    "publisher": "Cleanview",
+    "as": "owner"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "round": "cleanview.co calls the team bootstrapped and names no round"
+   }
+  },
+  {
+   "name": "SunEnergy1",
+   "owner": {
+    "value": "Founded in 2009 by Kenny Habul; its shareholders are not published",
+    "url": "https://www.sunenergy1.com/about/history/",
+    "said": "2009 Founded by CEO Kenny Habul",
+    "publisher": "SunEnergy1",
+    "as": "owner"
+   },
+   "not_found": {
+    "status": "sunenergy1.com (home, history, team, careers, its releases to 10 September 2026) and FERC's order of 16 April 2026 do not say how it is held; no filer of that name at the SEC",
+    "round": "sunenergy1.com tells only of project sales to Brookfield and names no round",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Advantage Capital Renewables",
+   "status": {
+    "value": "Private",
+    "url": "https://www.advantagecap.com/news/advantage-capital-names-steven-lichtin-as-ceo-of-advantage-renewables/",
+    "said": "Advantage Capital, a leading impact investment firm, today announced it has named energy executive Steven Lichtin as Managing Director and Chief Executive Officer of Advantage Renewables. In this capacity, Lichtin will lead and oversee the firm's growing renewable energy development platform. ... Advantage Renewables is a solar and energy storage development company sponsored by leading impact investment firm, Advantage Capital",
+    "publisher": "Advantage Capital (its release of 21 May 2024)"
+   },
+   "owner": {
+    "value": "Advantage Capital and Perennial Power Holdings (set up by Sumitomo Corporation), the second through Perennial Renewables, its joint venture with Advantage Capital",
+    "url": "https://advantagerenew.com/our-partners/",
+    "said": "Advantage Renewables partners with premiere and longstanding financial institutions to power our growth and build our projects. ... Perennial Power Holdings is unique in the independent power production (IPP) industry. Perennial Power was established in 2002 by Sumitomo Corporation ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital.",
+    "publisher": "Advantage Renewables",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "advantagerenew.com and advantagecap.com give no day or sum for either partner's investment",
+    "role": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": []
+}

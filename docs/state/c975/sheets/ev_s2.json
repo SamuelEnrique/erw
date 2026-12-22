@@ -1,0 +1,13 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c2.status",
+   "claim": "Terawatt Infrastructure: is Private, today",
+   "url": "https://data.sec.gov/submissions/CIK0001944328.json",
+   "said": "Terawatt Infrastructure, Inc., CIK 1944328; former names: none; tickers: none ... 2022-09-16 | D | ... 2022-08-29 | D |"
+  }
+ ]
+}

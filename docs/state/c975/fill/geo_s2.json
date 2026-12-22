@@ -1,0 +1,61 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "filler s2, the cells the second reader of s1 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "AlterG Resources",
+   "not_found": {
+    "status": "altergresources.com, its only site, names its board and managers and does not say how it is held; no filer of that name at the SEC",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "altergresources.com names no financing",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "GreenFire Energy",
+   "status": {
+    "value": "Private",
+    "url": "https://data.sec.gov/submissions/CIK0001644211.json",
+    "said": "GreenFire Energy, Inc., CIK 1644211; former names: none; tickers: none ... 2015-06-10 | D |",
+    "publisher": "U.S. Securities and Exchange Commission (its record of the company: no ticker, and one filing, a Form D)"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "Critical Energy",
+   "round": {
+    "date": "2026-06-18",
+    "kind": "venture investment",
+    "amount": "USD 22 million",
+    "investors": "MaC Venture Capital",
+    "url": "https://criticalenergy.com/",
+    "said": "06.18.26 TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants Link 06.18.26 MaC Venture Capital is excited to announce investment into Critical",
+    "publisher": "Critical Energy"
+   },
+   "not_found": {
+    "role": "the store holds this cell; not one to mend",
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.greenfireenergy.com/",
+   "why": "its robots file answers HTTP 403"
+  },
+  {
+   "url": "https://techcrunch.com/2026/06/17/spacex-alum-nabs-22m-to-turn-rocket-engines-into-geothermal-power-plants/",
+   "why": "its robots file shuts ClaudeBot out by name (the press; Critical Energy's own page carries its headline)"
+  }
+ ]
+}

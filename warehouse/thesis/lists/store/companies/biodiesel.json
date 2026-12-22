@@ -301,16 +301,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Refiner that makes renewable diesel at two sites in Wyoming and one in New Mexico. Its Renewables segment sold 63 million gallons in the third quarter of 2026 and earned USD 123 million before interest and tax, after a loss of USD 55 million a year before.",
+    "value": "Refiner that makes renewable diesel at two sites in Wyoming and one in New Mexico. Its Renewables segment sold 63 million gallons in the third quarter of 2026 and earned USD 123 million before interest and tax, after a loss of USD 55 million a year before; USD 30 million of that came from a higher value put on its stocks.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
     ],
-    "said": "Renewables segment income before interest and income taxes was $123 million for the third quarter of 2026 compared to a loss of $55 million for the third quarter of 2025. ... Total sales volumes were 63 million gallons for the third quarter of 2026 compared to 57 million gallons for the third quarter of 2025. ... HF Sinclair produces renewable diesel at two of its facilities in Wyoming and also at its facility in New Mexico.",
+    "said": "Renewables segment income before interest and income taxes was $123 million for the third quarter of 2026 compared to a loss of $55 million for the third quarter of 2025. Excluding the Lower of cost or market inventory valuation adjustment benefit of $30 million, the segment reported Adjusted EBITDA of $109 million in the third quarter of 2026 ... Total sales volumes were 63 million gallons for the third quarter of 2026 ... HF Sinclair produces renewable diesel at two of its facilities in Wyoming and also at its facility in New Mexico.",
     "publisher": "HF Sinclair",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-30"
    }
@@ -472,16 +472,16 @@
     }
    },
    "owner": {
-    "value": "PBF Energy and Enilive US, a subsidiary of Eni, half each",
+    "value": "PBF Energy and Enilive US, a subsidiary of Eni (half each)",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000041/pbf-20260930.htm"
     ],
     "said": "our 50-50 equity method investment, St. Bernard Renewables LLC (“SBR”), which owns the biorefinery co-located with our Chalmette refinery in Louisiana (the “Renewable Diesel Facility”), together with our partner, Enilive US Inc., a subsidiary of Eni SpA",
     "publisher": "PBF Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -565,16 +565,16 @@
     }
    },
    "owner": {
-    "value": "Par Pacific 63.5 percent, and Alohi Renewable Energy, owned by Mitsubishi and ENEOS, 36.5 percent",
+    "value": "Par Pacific (63.5 percent), and Mitsubishi and ENEOS through Alohi Renewable Energy (36.5 percent)",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
     ],
     "said": "Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation ... we held a 63.5% ownership interest in Hawaii Renewables, and Alohi held the remaining 36.5% ownership interest",
     "publisher": "Par Pacific",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -741,16 +741,16 @@
     }
    },
    "owner": {
-    "value": "Its former term loan lenders, who took all the common units, and CTCI Americas, which took 55.6 percent of the preferred units",
+    "value": "Its former term loan lenders and CTCI",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/748790/000121390025074670/ea0251950-8k_global.htm"
     ],
     "said": "(a) 4/9ths (44.4%) to Holders of Allowed Term Loan Claims; and (b) 5/9ths (55.6%) to CTCI; and (ii) 100% of common units (the “New Common Equity,” and together with the New Preferred Equity, the “New Equity”) to Holders of Allowed Term Loan Claims",
     "publisher": "Global Clean Energy Holdings",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -803,16 +803,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant stood idle in the third quarter of 2025 and has restarted: it sold 12.5 million gallons in the third quarter of 2026 against 1.2 million a year before.",
+    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas. The plant, idle a year before, sold 12.5 million gallons in the third quarter of 2026, and still lost money on them: the biofuel segment's gross loss was USD 9,829 thousand, against USD 2,419 thousand. Across the company, derivatives cost a net USD 8,695 thousand in the quarter.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm"
     ],
-    "said": "FutureFuel’s biofuel segment primarily manufactures and markets biodiesel. ... at the Batesville plant ... During the third quarter of 2025, the facility was idled due to an absence of regulatory clarity regarding the CFPC, limiting prior-period commercial activity to 1.2 million gallons sold out of existing finished goods inventory. Following the resumption of operations, sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026.",
+    "said": "Total gains and losses on derivative instruments ... amounted to a net loss of $8,695 (including loss settlements of $8,253) ... Biofuel Segment ... (in thousands, except percentages) Three Months Ended September 30, ... Gross loss $ (9,829 ) $ (2,419 ) ... During the third quarter of 2025, the facility was idled ... sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026",
     "publisher": "FutureFuel",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-30"
    }
@@ -935,16 +935,16 @@
     }
    },
    "owner": {
-    "value": "Its unit holders. Units change hands through a matching service, and the board must approve each transfer.",
+    "value": "Its unit holders",
     "pages": [
      "https://www.wdbiodiesel.net/investor-materials/"
     ],
     "said": "Since the nature of the material is confidential to Western Dubuque Biodiesel LLC., and its Unit Holders, the quarterly letters and financials will not be posted for public view. ... has implemented a Qualified Matching Service or trading platform to assist investors in buying or selling WDB Units ... The Board of Directors will need to approve the transfer consistent with the operating agreement before any transfer is allowed.",
     "publisher": "Western Dubuque Biodiesel",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -985,16 +985,16 @@
     }
    },
    "owner": {
-    "value": "The Love's Family of Companies, which took full ownership; Cargill, once its partner, now only supplies the tallow",
+    "value": "The Love's Family of Companies",
     "pages": [
      "https://www.loves.com/heartwell-renewables/heartwell-renewables-news/2025/october/heartwell-renewables-expected-to-open-next-year"
     ],
     "said": "The Love’s Family of Companies has taken full ownership of the Heartwell Renewables project ... Originally part of a joint venture, Cargill remains part of the project as the provider of the primary feedstock, tallow.",
     "publisher": "Love's Travel Stops",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1077,16 +1077,16 @@
     }
    },
    "owner": {
-    "value": "Chevron, with a 50 percent interest, and Bunge",
+    "value": "Chevron (50 percent) and Bunge",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
     ],
     "said": "Chevron holds a 50 percent working interest in Bunge Chevron Ag Renewables LLC, which produces soybean oil from processing facilities in Destrehan, Louisiana, and Cairo, Illinois.",
     "publisher": "Chevron",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1097,19 +1097,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Crushes oilseeds at Destrehan, Louisiana, to supply feedstock for transport fuels",
+    "value": "Makes soybean oil at Destrehan, Louisiana, and Cairo, Illinois, that can be turned into renewable diesel, biodiesel and aviation fuel.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
     ],
-    "said": "Started production at the new Bunge Chevron Ag Renewables LLC oilseed-processing facility in Destrehan, Louisiana, supplying additional feedstocks for transportation fuels.",
+    "said": "Chevron holds a 50 percent working interest in Bunge Chevron Ag Renewables LLC, which produces soybean oil from processing facilities in Destrehan, Louisiana, and Cairo, Illinois. Soybean oil can be used as a renewable feedstock to make renewable diesel, biodiesel and sustainable aviation fuel.",
     "publisher": "Chevron",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-10-30",
-    "part": "feedstock and oilseed crushing"
+    "as_of": "2025-12-31"
    }
   },
   {
@@ -1139,16 +1138,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on biodiesel margins in North America, with timing and mark-to-market gains among them.",
+    "value": "Oilseed crusher that also makes biodiesel. In the third quarter of 2026 its crushing profit rose by USD 298 million on a year before, and profit in refined products rose 82 percent, largely on North American biodiesel margins. ADM credits both to demand from the federal blending rule and to higher global energy prices.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/adm-ex991_20260930xq3.htm"
     ],
-    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter as the business performed well in a constructive North American biofuels margin environment. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins, including mark-to-market and timing impacts, driven by higher domestic demand resulting from the RVO policy finalization",
+    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter ... The constructive margin environment continued to be driven by higher domestic demand resulting from the Renewable Volume Obligation (RVO) policy finalized in March of this year, combined with higher global energy prices. ... Refined Products and Other operating profit was 82% higher compared to the prior year quarter. The year-over-year increase was largely attributable to favorable North American biodiesel margins, including mark-to-market and timing impacts, driven by higher domestic demand resulting from the RVO policy finalization, combined with higher global energy prices.",
     "publisher": "ADM",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as_of": "2026-11-03"
    }
@@ -1169,16 +1168,16 @@
     }
    },
    "owner": {
-    "value": "Topsøe Holding, owned by the Topsøe family, about 68 percent, and Dahlia Investment about 29 percent",
+    "value": "Topsøe Holding of the Topsøe family (about 68 percent), Dahlia Investment (about 29 percent) and employees (about 2 percent)",
     "pages": [
      "https://www.topsoe.com/about/corporate-governance"
     ],
     "said": "Topsoe A/S is owned by Topsøe Holding A/S (~68%), Dahlia Investment Pte. Ltd. (~29%), and company employees through the Employee Share Program (~2%). ... Topsøe Holding A/S is wholly owned by the Topsøe family.",
     "publisher": "Topsoe",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 1",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1271,36 +1270,36 @@
     }
    },
    "owner": {
-    "value": "IAG, Shell, Groupe ADP, LanzaTech and Mitsui, all shareholders",
+    "value": "IAG, Shell, Groupe ADP, LanzaTech and Mitsui",
     "pages": [
      "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation"
     ],
     "said": "The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui - all existing shareholders",
     "publisher": "LanzaJet",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
-    "value": "Series A preferred stock, a later closing of the round first closed on 11 February 2026, about USD 1.0 million from LanzaTech; what others paid is not disclosed",
+    "value": "Senior secured notes, first closing, USD 10,000,000 of up to USD 25,000,000",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm"
     ],
-    "said": "including an initial closing that occurred effective February 11, 2026 (the “Initial Closing”). ... On June 23, 2026, the Company purchased 227,761 additional shares of LanzaJet Series A Preferred Stock for aggregate consideration of approximately $1.0 million pursuant to the LanzaJet Series A Stock Purchase Agreement. ... During the second quarter of 2026, LanzaJet completed additional equity transactions ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes",
+    "said": "Future Solution Investments LLC (\"FSI\"), an entity affiliated with a large existing stockholder of the Company, as purchaser and collateral agent, pursuant to which LanzaJet issued $10,000,000 aggregate principal amount of senior secured notes on the Tranche 1 Closing Date and may issue up to $25,000,000 aggregate principal amount of senior secured notes in total",
     "publisher": "LanzaTech",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 2",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
-    "date": "2026-06-23",
-    "kind": "Series A preferred stock, a later closing of the round first closed on 11 February 2026",
-    "amount": "about USD 1.0 million from LanzaTech; what others paid is not disclosed",
-    "investors": "LanzaTech",
-    "class": "investment"
+    "date": "2026-10-14",
+    "kind": "Senior secured notes, first closing",
+    "amount": "USD 10,000,000 of up to USD 25,000,000",
+    "investors": "Future Solution Investments",
+    "class": "debt"
    },
    "gaps": [],
    "leads": [],
@@ -1336,16 +1335,16 @@
     }
    },
    "owner": {
-    "value": "Nomura among its investors",
+    "value": "Nomura",
     "pages": [
      "https://www.terviva.com/news"
     ],
     "said": "8/5/25 Nomura announces investment in Terviva",
     "publisher": "Terviva",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel 3",
-     "day": "2026-12-21"
+     "by": "second reader, biodiesel_v3",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },

@@ -870,8 +870,8 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
-    "round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026"
+    "status: no page of the company says that it is privately held; its privacy policy names only GridUnity, Inc., a New Jersey company, which the second reader of tc_s1 found to be no proof; no exchange, parent or later buyer is named on its pages",
+    "round: its own pages tell of no equity round, only of the federal grant announced on 18 October 2024 (USD 49.5 million, which it now gives as USD 45 million); the search of SEC filings by name is closed to the reader"
    ],
    "leads": [
     {
@@ -901,16 +901,16 @@
     }
    ],
    "role": {
-    "value": "Makes the software in which most U.S. regional grid operators take in and manage requests to connect power plants and loads, from start to finish; it is being deployed to more than 70 transmission owners and utilities, and the company is investing a further USD 100 million in it with the help of a USD 45 million matching federal grant",
+    "value": "Makes the software in which most U.S. regional grid operators take in and manage requests to connect power plants and loads, from start to finish; it is being deployed to more than 70 transmission owners and utilities, and its customers cover more than 60% of U.S. electricity users",
     "pages": [
      "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
     ],
-    "said": "The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "said": "October 13, 2026 ... GridUnity has grown to serve utilities and system operators covering more than 60% of U.S. electricity users. ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities",
     "publisher": "GridUnity",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     },
     "as_of": "2026-10-13"
    }
@@ -1520,16 +1520,16 @@
     }
    },
    "owner": {
-    "value": "Active Impact Investments, among others",
+    "value": "Active Impact Investments, Cisco Foundation, New Climate Ventures and CLAI Ventures, among others",
     "pages": [
-     "https://www.activeimpactinvestments.com/portfolio"
+     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
     ],
-    "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers",
-    "publisher": "Active Impact Investments (its portfolio page)",
-    "read": "2026-12-21",
+    "said": "CLAI Ventures Invests in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
+    "publisher": "CLAI Ventures (an investor in the round)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -1823,13 +1823,63 @@
     },
     "as_of": "2026-08-25"
    }
+  },
+  {
+   "name": "GridCARE",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing, representing a significant step-up in valuation from its previous round less than a year ago.",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Sutter Hill Ventures, John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures, among others",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures; Laurene Powell Jobs' Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures, alongside several prominent individuals and family offices",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 64 million",
+    "pages": [
+     "https://fev.vc/?p=4658"
+    ],
+    "said": "15.05.2026 ... today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures; Laurene Powell Jobs' Emerson Collective; Stanford University",
+    "publisher": "Future Energy Ventures (an investor in the round, carrying the company's release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_v5",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05",
+    "kind": "Series A",
+    "amount": "USD 64 million",
+    "investors": "led by Sutter Hill Ventures, with John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective and Stanford University among others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": []
   }
  ],
  "plants": [],
  "gaps": [
   "Grid United: status: the second reader marked what was found wrong: The page is John Arnold's biography: co-founder and chairman of Grid United, a developer; it does not say the company is privately held.",
   "Grid United: round: gridunited.com, its founders' pages and the SEC's name list give no equity round; only the press tells of its chairman's money",
-  "GridUnity: status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
-  "GridUnity: round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026"
+  "GridUnity: status: no page of the company says that it is privately held; its privacy policy names only GridUnity, Inc., a New Jersey company, which the second reader of tc_s1 found to be no proof; no exchange, parent or later buyer is named on its pages",
+  "GridUnity: round: its own pages tell of no equity round, only of the federal grant announced on 18 October 2024 (USD 49.5 million, which it now gives as USD 45 million); the search of SEC filings by name is closed to the reader"
  ]
 }

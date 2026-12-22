@@ -50,6 +50,34 @@ def find(niche, folder=None):
     return None, None
 
 
+def aside(key, folder=None):
+    """What a niche's report leaves aside of its own store, with the reason (lists/store/aside.json): {"companies": [...],
+    "ranks": [...]}. Chain 975 (both curtailment readers: PG&E Corporation, Vistra, relief at the evening peak; both readers
+    of time to connect: Emerald AI's round led a report whose scope leaves datacenters out)."""
+    path = os.path.join(folder or STORE, "aside.json")
+    if not key or not os.path.exists(path):
+        return {"companies": [], "ranks": []}
+    with open(path, encoding="utf-8") as f:
+        got = json.load(f).get(key) or {}
+    return {"companies": got.get("companies") or [], "ranks": got.get("ranks") or []}
+
+
+def set_aside(lst, ev_store, log, folder=None):
+    """The niche's lists of one run without what is left aside: the companies out, an event's rank as aside.json gives it.
+    In this run's copies only; the store's files are not written."""
+    a = aside(str((lst or {}).get("key") or ""), folder)
+    out = {x["name"] for x in a["companies"]}
+    if lst and out:
+        lst["companies"] = [c for c in lst["companies"] if c["name"] not in out]
+        log(f"  the niche's store: {len(out)} companies left aside, each with its reason in aside.json: {', '.join(sorted(out))}")
+    for x in a["ranks"]:
+        for e in (ev_store or {}).get("events") or []:
+            if e["date"] == x["date"] and e["what"].startswith(x["event"]) and e.get("rank") != x["rank"]:
+                log(f"  the year's events: rank {e.get('rank')} -> {x['rank']}: {e['what'][:70]!r}: {x['why']}")
+                e["rank"] = x["rank"]
+    return lst
+
+
 def checked(cell):
     """A cell of the store with a value read on its page and marked right."""
     return isinstance(cell, dict) and cell.get("applies", True) is not False and bool(cell.get("value") or cell.get("kind")) \
@@ -252,6 +280,9 @@ def _value(row, value):
     if line and not line.endswith((".", "!", "?")):
         line += "."
     own = owner_words(row)
+    if own and line == value and re.match(r"(?:Owned|Backed) by ", own):      # crude try 2: "Owned by more than 1,400 of its employees. Owned by its employees: ..."
+        kept = re.sub(r"(?<=[.!?]) (?:Owned|Backed) by [^.]*\.(?= [A-Z]|$)", "", line).strip()
+        line = kept if len(kept) >= 40 else line
     lead = re.split(r"[,;(]| and ", re.sub(r"^(?:Owned|Backed) by ", "", own))[0].strip().rstrip(".")
     return (line + " " + own).strip() if own and lead.lower() not in line.lower() else line
 
@@ -319,9 +350,9 @@ def capital(rounds, got, corp_keys, since, missing, log):
     out = list(rounds)
     for x in got or []:
         c, day = x.get("cell") or {}, str(x.get("round_date") or "")
-        if not c or len(day) < 7 or day[:7] < since[:7] or x["status"] == "Public" or not c["kind"]:
+        if not c or len(day) < 7 or day < since[:len(day)] or x["status"] == "Public" or not c["kind"]:
             continue
-        m = re.fullmatch(r"((?:up to|more than|over|about|nearly|almost|at least|approximately) )?USD (.+)", c["amount"], re.I)
+        m = re.fullmatch(r"((?:up to|more than|over|about|nearly|almost|at least|approximately) )?USD (.+)", re.sub(r", as (?:announced|reported|told) .*$", "", c["amount"]), re.I)
         amount = f"{m.group(1) or ''}{m.group(2)} USD" if m and not re.search(r"\bUSD\b|[,;] ", m.group(2)) else ""
         keys = corp_keys(x["name"])
         if any(corp_keys(y["company"]) & keys and (str(y["date"])[:7] == day[:7] or (amount and y["amount"] == amount)) for y in out):

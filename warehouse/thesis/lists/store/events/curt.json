@@ -64,6 +64,104 @@
    }
   },
   {
+   "date": "2026-12-21",
+   "what": "California's battery storage grew from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, the Governor announced; most of it is four-hour batteries, which shift stored energy such as solar power from when it is abundant to after sunset.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Governor of California",
+   "sources": [
+    {
+     "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+     "title": "Governor Newsom delivers California's biggest year ever for clean energy",
+     "page_age": "",
+     "passages": [
+      "Dec 21, 2026 ... California has built one of the largest battery storage fleets in the world, growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, an increase of more than 3,100%. ... California's fleet is mostly four-hour batteries, so it can deliver stored energy for about twice as long; the battery fleet dispatches daily to shift stored energy, such as solar power, from when it's abundant and deliver it after sunset"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Dec 21, 2026 ... California has built one of the largest battery storage fleets in the world, growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, an increase of more than 3,100%. ... California's fleet is mostly four-hour batteries, so it can deliver stored energy for about twice as long; the battery fleet dispatches daily to shift stored energy, such as solar power, from when it's abundant and deliver it after sunset",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "On its own grid, which serves about 80% of the state's demand, CAISO counted 18,158 MW of batteries in commercial operation in December 2026.",
+    "pages": [
+     "https://www.caiso.com/documents/key-statistics-nov-2026.pdf"
+    ],
+    "said": "Resource adequacy net qualifying Installed battery capacity4 capacity (NQC) = 55,632 MW 18,158 MW As of 12/17/26. Does not include current outages. As of 12/1/26; subject to change. ... Includes storage resources that have achieved commercial operation date, and does not include pumped storage. ... Serves ~80% of California demand",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "what": "ERCOT resumed approvals to connect large data centers, paused since the Governor's letter of 3 August 2026, for the loads it classed as base load and that passed its audit, with one form for loads standing alone and one for loads sited with a power plant.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+     "title": "Market Notice M-E121826-01, Approval to energize Large Loads",
+     "page_age": "",
+     "passages": [
+      "NOTICE DATE: December 18, 2026 ... ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter. ERCOT will now resume processing requests for approval to energize a Large Load that ... is classified as Base Load not Subject to Additional Study in the Batch Zero Process (Base Load); and has passed the Batch Zero eligibility verification. ... Energization Request for Standalone Large Load ... Energization Request for Co-located Large Load"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "NOTICE DATE: December 18, 2026 ... ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter. ERCOT will now resume processing requests for approval to energize a Large Load that ... is classified as Base Load not Subject to Additional Study in the Batch Zero Process (Base Load); and has passed the Batch Zero eligibility verification. ... Energization Request for Standalone Large Load ... Energization Request for Co-located Large Load",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-18",
+    "what": "For the study of the other loads ERCOT takes withdrawals and reductions until 29 January 2027, and it assumes that the commission settles the complaints over its classes by 31 March 2027.",
+    "pages": [
+     "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01"
+    ],
+    "said": "ERCOT is finalizing the Batch Zero study cases and can accommodate a limited set of adjustments ... ERCOT's Batch Zero schedule assumes the PUCT resolves these complaints by March 31, 2027. ... ERCOT must receive each adjustment ... by 5:00 p.m. Central Prevailing Time (CPT) on January 29, 2027.",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-15",
    "what": "Arevon Energy closed approximately USD 566 million of financing for its 250 MW/1,000 MWh Cormorant battery in Daly City, California, arranged by CIBC, Credit Agricole CIB, Intesa Sanpaolo and National Bank of Canada: a USD 202.5 million construction and term loan, two bridge loans of USD 149.4 million and USD 174.8 million, and a USD 39.5 million letter of credit facility.",
    "kind": "private round or project finance",
@@ -162,6 +260,55 @@
    }
   },
   {
+   "date": "2026-12-10",
+   "what": "ERCOT's audit found that 344 large loads, 180,072 MW in all, qualify for its Batch Zero process, 110 of them already running: 72,776 MW is classed as base load and 107,296 MW is still to be studied. It disqualified 18 loads of 11,237 MW.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+     "title": "Batch Zero Verification Results and Study Schedule, presentation to the Public Utility Commission of Texas",
+     "page_age": "",
+     "passages": [
+      "Large Loads Qualified 72,776 MW Total Requested 107,296 MW Total Requested ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied) Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec. 10, 2026 ... 110 energized loads needed no verification"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Large Loads Qualified 72,776 MW Total Requested 107,296 MW Total Requested ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied) Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec. 10, 2026 ... 110 energized loads needed no verification",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "ERCOT is to run the study from April to October 2027 and to post its report on 8 October 2027.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF"
+    ],
+    "said": "Apr.-Oct. 2027 ERCOT performs Batch Zero studies ... Oct. 8,2027 Batch Zero study report posted",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
    "what": "The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026, which streamlines federal permitting, expands federal authority over interstate transmission and expedites onshore and offshore energy projects.",
    "kind": "law, tax guidance or tariff",
@@ -207,6 +354,55 @@
     "checked": {
      "by": "second reader, curt_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital is to receive USD 10 million and minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Soluna Holdings; Spring Lane Capital",
+   "sources": [
+    {
+     "url": "https://www.solunacomputing.com/news/soluna-unlocks-power-for-ai-in-spring-lane-restructuring/",
+     "title": "Soluna Unlocks Power for AI in Spring Lane Restructuring",
+     "page_age": "",
+     "passages": [
+      "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna's equity partner at both bitcoin sites, will receive $10 million and, once the notice-to-proceed conditions for the applicable project are satisfied, minority stakes in three AI projects: Dorothy 3A, Dorothy 3B and Kati 2. ... in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna's equity partner at both bitcoin sites, will receive $10 million and, once the notice-to-proceed conditions for the applicable project are satisfied, minority stakes in three AI projects: Dorothy 3A, Dorothy 3B and Kati 2. ... in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2.",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "The Dorothy 3 campus signed its first AI tenant, ChronoScale, on 11 December 2026; a request for a further 50 MW there is under study.",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+    ],
+    "said": "ALBANY, NY, December 11, 2026 ... The lease is the first with an AI tenant at Dorothy 3 ... Soluna's request for that additional 50 MW remains under study and advancing.",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -305,6 +501,55 @@
     "checked": {
      "by": "second reader, curt_events",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "CAISO's monthly counts of curtailed wind and solar power for January to November 2026 add up to more than five and a half million MWh, about half as much again as in the same months of 2025; November 2026 alone made up 310,250 MWh in this count, that of its Key Statistics.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+     "title": "Key Statistics, November 2026",
+     "page_age": "",
+     "passages": [
+      "Wind and solar 1,500,000 1,460,0051,448,995 curtailment totals 1,200,000 Learn about curtailment and managing the evolving grid. 774,415 600,081 Nov. 2026 curtailment: 310,250 MWh 242,714 241,073 154,939166,629182,465 26,572 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Wind and solar 1,500,000 1,460,0051,448,995 curtailment totals 1,200,000 Learn about curtailment and managing the evolving grid. 774,415 600,081 Nov. 2026 curtailment: 310,250 MWh 242,714 241,073 154,939166,629182,465 26,572 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12",
+    "what": "By the same count the twelve months of 2025 add up to more than three and three quarter million MWh, 28,933 MWh of it in November and 30,155 MWh in December.",
+    "pages": [
+     "https://www.caiso.com/documents/key-statistics-dec-2025.pdf"
+    ],
+    "said": "Wind and solar 1,000,000 919,020 curtailment totals 800,000 December 2025 738,184 Learn about curtailment and curtailment: managing the evolving grid. 30,155 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 28,933 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -419,8 +664,57 @@
    }
   },
   {
+   "date": "2026-11-04",
+   "what": "Avantus raised its corporate credit facility to USD 1.28 billion from the USD 1.05 billion closed in August 2026; Helaba, MUFG, NordLB, Santander and Standard Chartered joined the lenders, with SMBC as agent. The money backs its plan to own solar and storage plants in California and the Desert Southwest.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Avantus; SMBC; Helaba; MUFG; NordLB; Santander; Standard Chartered",
+   "sources": [
+    {
+     "url": "https://avantus.com/news/avantus-increases-corporate-credit-facility",
+     "title": "Avantus Increases Corporate Credit Facility to $1.28 Billion, Adds Five New Lenders",
+     "page_age": "",
+     "passages": [
+      "November 4, 2026 - Avantus, a leading developer, owner and operator of utility-scale solar and storage projects, today announced it has further upsized its corporate credit facility, increasing total commitments to $1.28 billion. The expanded facility builds on the $1.05 billion facility the company closed in August 2026. The additional capacity adds momentum to Avantus' independent power producer (IPP) strategy across California and the Desert Southwest ... New Lead Arrangers joining the consortium include Helaba, MUFG, NordLB, Santander and Standard Chartered. They join existing lenders SMBC, serving as Administrative Agent"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "November 4, 2026 - Avantus, a leading developer, owner and operator of utility-scale solar and storage projects, today announced it has further upsized its corporate credit facility, increasing total commitments to $1.28 billion. The expanded facility builds on the $1.05 billion facility the company closed in August 2026. The additional capacity adds momentum to Avantus' independent power producer (IPP) strategy across California and the Desert Southwest ... New Lead Arrangers joining the consortium include Helaba, MUFG, NordLB, Santander and Standard Chartered. They join existing lenders SMBC, serving as Administrative Agent",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "The larger facility is in place.",
+    "pages": [
+     "https://avantus.com/news/avantus-increases-corporate-credit-facility"
+    ],
+    "said": "has further upsized its corporate credit facility, increasing total commitments to $1.28 billion",
+    "publisher": "Avantus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11",
-   "what": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of solar and 108,700 MWh of wind, though prices were below zero in fewer than one in a thousand of its five-minute intervals.",
+   "what": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026, about ten times as much as in November 2025: 108,700 MWh of wind, about 24 times as much, and 192,400 MWh of solar, about eight times as much, though prices were below zero in fewer than one in a thousand of its five-minute intervals.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "California ISO",
@@ -433,43 +727,43 @@
       "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 0.09257% Percent of 5-min Intervals with Negative Prices ... 301100MWh Nov Wind and Solar Energy Curtailed"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 0.09257% Percent of 5-min Intervals with Negative Prices ... 301100MWh Nov Wind and Solar Energy Curtailed",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-11",
-    "what": "A year earlier, in November 2025, CAISO curtailed 28,933 MWh of wind and solar power.",
+    "what": "A year earlier, in November 2025, CAISO curtailed 28,933 MWh: 4,527 MWh of wind and 24,406 MWh of solar.",
     "pages": [
      "https://www.caiso.com/documents/monthly-renewables-performance-report-november-2025.html"
     ],
-    "said": "28933MWh Nov Wind and Solar Energy Curtailed",
+    "said": "24406MWh Nov Solar Energy Curtailed ... 4527MWh Nov Wind Energy Curtailed ... 28933MWh Nov Wind and Solar Energy Curtailed",
     "publisher": "California ISO",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
   {
    "date": "2026-10-29",
-   "what": "CAISO reported that sales to its neighbors in the real-time Western market avoided 55,204 MWh of renewable curtailment in its area in July to September 2026, after 197,404 MWh in April to June and 80,832 MWh in January to March.",
+   "what": "CAISO reported that sales to its neighbors in the real-time Western market avoided 80,832, 197,404 and 55,204 MWh of renewable curtailment in its area in the first three quarters of 2026, against 76,015, 112,712 and 33,227 MWh in the same quarters of 2025: about half as much again over the nine months.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "California ISO",
@@ -479,40 +773,40 @@
      "title": "Western Energy Markets Quarterly Benefits Report, Third Quarter 2026",
      "page_age": "",
      "passages": [
-      "Prepared by: Market Performance and Advanced Analytics October 29, 2026 ... If not for energy transfers facilitated by the WEIM, some renewable generation located within the ISO would have been curtailed ... 2026 1 80,832 34,596 2 197,404 84,489 3 55,204 23,627"
+      "Prepared by: Market Performance and Advanced Analytics October 29, 2026 ... If not for energy transfers facilitated by the WEIM, some renewable generation located within the ISO would have been curtailed ... 2025 1 76,015 32,534 2 112,712 48,241 3 33,227 14,221 4 36,261 15,520 2026 1 80,832 34,596 2 197,404 84,489 3 55,204 23,627"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Prepared by: Market Performance and Advanced Analytics October 29, 2026 ... If not for energy transfers facilitated by the WEIM, some renewable generation located within the ISO would have been curtailed ... 2026 1 80,832 34,596 2 197,404 84,489 3 55,204 23,627",
+   "read": "2026-12-22",
+   "said": "Prepared by: Market Performance and Advanced Analytics October 29, 2026 ... If not for energy transfers facilitated by the WEIM, some renewable generation located within the ISO would have been curtailed ... 2025 1 76,015 32,534 2 112,712 48,241 3 33,227 14,221 4 36,261 15,520 2026 1 80,832 34,596 2 197,404 84,489 3 55,204 23,627",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-10-29",
-    "what": "In the same three quarters of 2025 the figures were 76,015, 112,712 and 33,227 MWh, first quarter to third.",
+    "what": "In the last quarter of 2025 such sales avoided 36,261 MWh.",
     "pages": [
      "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf"
     ],
-    "said": "2025 1 76,015 32,534 2 112,712 48,241 3 33,227 14,221",
+    "said": "2025 1 76,015 32,534 2 112,712 48,241 3 33,227 14,221 4 36,261 15,520",
     "publisher": "California ISO",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1167,50 +1461,50 @@
   },
   {
    "date": "2026-08-12",
-   "what": "Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment that includes a convertible note from Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.",
+   "what": "Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment: new money from Baker Hughes, Hatch, Realize Capital Partners and others, and a convertible note committed earlier by Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.",
    "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "Hydrostor; Canada Growth Fund; Goldman Sachs Alternatives; CPP Investments",
+   "rank": 1,
+   "parties": "Hydrostor; Baker Hughes; Hatch; Realize Capital Partners; Canada Growth Fund; Goldman Sachs Alternatives; CPP Investments",
    "sources": [
     {
      "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
      "title": "Hydrostor Secures $230 Million to Progress Advanced Compressed Air Energy Storage Projects",
      "page_age": "",
      "passages": [
-      "AUGUST 12, 2026 - Hydrostor, a global long-duration energy storage (LDES) developer and operator, has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”). ... Hydrostor’s flagship U.S. project, the Willow Rock Energy Storage Center"
+      "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (\"CGF\"), Goldman Sachs Alternatives (\"Goldman Sachs\"), and Canada Pension Plan Investment Board (\"CPP Investments\"). The additional funding comes from a strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners, a Social Finance Fund wholesaler; and others. ... Hydrostor's flagship U.S. project, the Willow Rock Energy Storage Center"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "AUGUST 12, 2026 - Hydrostor, a global long-duration energy storage (LDES) developer and operator, has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”). ... Hydrostor’s flagship U.S. project, the Willow Rock Energy Storage Center",
+   "read": "2026-12-22",
+   "said": "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (\"CGF\"), Goldman Sachs Alternatives (\"Goldman Sachs\"), and Canada Pension Plan Investment Board (\"CPP Investments\"). The additional funding comes from a strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners, a Social Finance Fund wholesaler; and others. ... Hydrostor's flagship U.S. project, the Willow Rock Energy Storage Center",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-08-12",
-    "what": "The money is to carry the 500 MW Willow Rock project to financial close, which Hydrostor planned, with the start of building, before the end of 2026.",
+    "date": "2026-11-12",
+    "what": "Hydrostor said it had started work on the 500 MW Willow Rock project, and put the cost of a plant of its kind at USD 2 billion. It had planned financial close before the end of 2026.",
     "pages": [
-     "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/"
+     "https://hydrostor.ca/from-proven-components-to-bankable-projects/"
     ],
-    "said": "will propel Hydrostor's flagship U.S. project, the Willow Rock Energy Storage Center, to financial close later this year. ... The 500 MW Willow Rock Energy Storage Center, Hydrostor's flagship project in the U.S., has received the necessary permits for development and plans to break ground later this year.",
+    "said": "12 November, 2026 ... An A-CAES facility is a massive $2 billion project ... the Willow Rock Energy Storage Center, our flagship 500 MW A-CAES facility located in Kern County, California, where we've already started work.",
     "publisher": "Hydrostor",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1460,6 +1754,55 @@
    }
   },
   {
+   "date": "2026-08-03",
+   "what": "Governor Greg Abbott directed the Texas utility commission and ERCOT to verify and audit the large loads in ERCOT's connection process, and ERCOT paused its Batch Zero study and the connection of new data centers and crypto-mining sites of 75 MW or more.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Governor of Texas; Public Utility Commission of Texas; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+     "title": "ERCOT Publishes Data Center State and Community Impact Report and Batch Zero Eligibility Verification Report",
+     "page_age": "",
+     "passages": [
+      "Governor Greg Abbott's August 3, 2026 letter directing the Public Utility Commission of Texas (PUCT) and ERCOT to conduct a comprehensive verification and audit of large loads in ERCOT's interconnection process ... In response to Governor Abbott's August 3 directive, ERCOT paused its Batch Zero study and new energizations of data centers and crypto-mining facilities of 75 MW or greater"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Governor Greg Abbott's August 3, 2026 letter directing the Public Utility Commission of Texas (PUCT) and ERCOT to conduct a comprehensive verification and audit of large loads in ERCOT's interconnection process ... In response to Governor Abbott's August 3 directive, ERCOT paused its Batch Zero study and new energizations of data centers and crypto-mining facilities of 75 MW or greater",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "ERCOT ended the pause for loads classed as base load that passed its audit; the other loads still wait for the Batch Zero study.",
+    "pages": [
+     "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01"
+    ],
+    "said": "ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter. ERCOT will now resume processing requests for approval to energize a Large Load that has completed the requirements in Planning Guide Section 9.6, Initial Energization and Continuing Operations for Large Loads; is classified as Base Load not Subject to Additional Study in the Batch Zero Process (Base Load); and has passed the Batch Zero eligibility verification.",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-07-30",
    "what": "CAISO reported that transfers in its real-time Western market avoided 197,404 MWh of renewable curtailment in its area in April to June 2026, against 112,712 MWh a year earlier.",
    "kind": "record or published count",
@@ -1559,7 +1902,7 @@
   },
   {
    "date": "2026-07-24",
-   "what": "The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, on condition that it cut its load when ERCOT orders it to avoid or ease a grid emergency; it had approved a first one there, of 265 MW, in April 2026. Crusoe develops both and Ensign Infrastructure is to run them.",
+   "what": "The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, beside one of 265 MW approved in April 2026: together about twice what the plant can make. Each must cut its load within 30 minutes when ERCOT orders it to avoid or ease a grid emergency. Crusoe develops both and Ensign Infrastructure is to run them.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Public Utility Commission of Texas; Crusoe Energy Systems; Ensign Infrastructure; FGE Goodnight I; ERCOT",
@@ -1569,26 +1912,26 @@
      "title": "Order in Docket No. 59220, Application of Crusoe Energy Systems LLC, FGE Goodnight I, LLC and Ensign Infrastructure LLC for Approval of a Net Metering Arrangement",
      "page_age": "",
      "passages": [
-      "The Commission approves the net metering arrangement, subject to the conditions imposed by this Order. ... a generating facility in Armstrong County with two intermittent, non-dispatchable wind generation resources that provide a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert (EEA) ... These conditions track those adopted in Docket No. 58881."
+      "The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... within 30 minutes of ERCOT's instruction ... that curtailment of the [Crusoe One Load] ... is necessary to avoid or mitigate ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... within 30 minutes of ERCOT's instruction to Goodnight's Qualified Scheduling Entity (QSE) that curtailment of the Crusoe Two Load or availability of GOODNIT1's generation capacity is necessary to avoid or mitigate an actual or anticipated transmission emergency"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "The Commission approves the net metering arrangement, subject to the conditions imposed by this Order. ... a generating facility in Armstrong County with two intermittent, non-dispatchable wind generation resources that provide a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert (EEA) ... These conditions track those adopted in Docket No. 58881.",
+   "read": "2026-12-22",
+   "said": "The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... within 30 minutes of ERCOT's instruction ... that curtailment of the [Crusoe One Load] ... is necessary to avoid or mitigate ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... within 30 minutes of ERCOT's instruction to Goodnight's Qualified Scheduling Entity (QSE) that curtailment of the Crusoe Two Load or availability of GOODNIT1's generation capacity is necessary to avoid or mitigate an actual or anticipated transmission emergency",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -1599,10 +1942,10 @@
     ],
     "said": "Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 in PUC Docket No . 59220 ... IN THE DISTRICT COURT OF ... TRAVIS COUNTY, TEXAS ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal.",
     "publisher": "Public Utility Commission of Texas (a party's filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1763,6 +2106,104 @@
     "checked": {
      "by": "second reader, curt_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-18",
+   "what": "The Public Utility Commission of Texas approved ERCOT's Batch Zero, which studies requests to connect data centers and other loads of 75 MW or more in one group instead of one by one, and opens a path for customers who let ERCOT cut their use when local lines are full.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/news/release/06182026-puct-approves-ercots",
+     "title": "PUCT Approves ERCOT's Batch Zero Process for Connecting Large Electricity Users",
+     "page_age": "",
+     "passages": [
+      "The Public Utility Commission of Texas (PUCT) today approved ERCOT's Batch Zero process for large-user connection requests ... groups qualified large projects that are 75 megawatts (MW) and greater into a single study ... eliminates a previous project-by-project evaluation ... the framework creates a pathway to connect for large customers who agree to let ERCOT curtail their power use in response to local transmission constraints"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Public Utility Commission of Texas (PUCT) today approved ERCOT's Batch Zero process for large-user connection requests ... groups qualified large projects that are 75 megawatts (MW) and greater into a single study ... eliminates a previous project-by-project evaluation ... the framework creates a pathway to connect for large customers who agree to let ERCOT curtail their power use in response to local transmission constraints",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "After a pause that began in August, ERCOT resumed approvals for the loads it classed as base load, and it is finalizing the cases for the study of the rest.",
+    "pages": [
+     "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01"
+    ],
+    "said": "ERCOT will now resume processing requests for approval to energize a Large Load that ... is classified as Base Load ... ERCOT is finalizing the Batch Zero study cases",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-18",
+   "what": "California Community Power, a buyer for nine community power suppliers, announced commercial operation of Tumbleweed in Kern County, California's first eight-hour utility-scale battery, developed by REV Renewables, an LS Power company, to store solar energy made by day for use overnight.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "California Community Power; REV Renewables; LS Power; Ava Community Energy",
+   "sources": [
+    {
+     "url": "https://cacommunitypower.org/california-community-power-declares-commercial-operations-for-the-first-eight-hour-energy-storage-project-in-california/",
+     "title": "California Community Power Declares Commercial Operations for the First Eight-Hour Energy Storage Project in California",
+     "page_age": "",
+     "passages": [
+      "June 18, 2026 - Today, California Community Power (CC Power) marked a major milestone with the recognition of commercial operations for the Tumbleweed Energy Storage facility in Kern County, California. ... formed on behalf of nine (9) Community Choice Aggregators ... The project is the first eight-hour utility-scale battery energy storage system in California ... Developed by REV Renewables (REV), an LS Power company ... bulk-shifting solar energy generated during the day to power homes and businesses overnight"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 18, 2026 - Today, California Community Power (CC Power) marked a major milestone with the recognition of commercial operations for the Tumbleweed Energy Storage facility in Kern County, California. ... formed on behalf of nine (9) Community Choice Aggregators ... The project is the first eight-hour utility-scale battery energy storage system in California ... Developed by REV Renewables (REV), an LS Power company ... bulk-shifting solar energy generated during the day to power homes and businesses overnight",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-22",
+    "what": "REV Renewables says that the battery came online ahead of the date the California Public Utilities Commission had set; Ava Community Energy is a partner in it too.",
+    "pages": [
+     "https://www.revrenewables.com/rev-renewables-and-northern-california-community-choice-aggregators-launch-first-ever-eight-hour-energy-storage-project-in-california/"
+    ],
+    "said": "Developed in partnership with Ava Community Energy and California Community Power (CC Power) ... the project was brought online ahead of California Public Utilities Commission's (CPUC) requirements.",
+    "publisher": "REV Renewables",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2339,6 +2780,104 @@
     "checked": {
      "by": "second reader, curt_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "CAISO curtailed 1,447,540 MWh of wind and solar power in May 2026, more than three times as much as in May 2025: 1,359,900 MWh of solar and 87,640 MWh of wind, with prices below zero in 22.03% of its five-minute intervals.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California ISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-may-2026.html",
+     "title": "Monthly Renewables Performance Report, May 2026",
+     "page_age": "",
+     "passages": [
+      "1359900MWh May Solar Energy Curtailed ... 87640MWh May Wind Energy Curtailed ... 22.03% Percent of 5-min Intervals with Negative Prices ... 1447540MWh May Wind and Solar Energy Curtailed"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "1359900MWh May Solar Energy Curtailed ... 87640MWh May Wind Energy Curtailed ... 22.03% Percent of 5-min Intervals with Negative Prices ... 1447540MWh May Wind and Solar Energy Curtailed",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "A year earlier, in May 2025, CAISO curtailed 451,680 MWh, and prices were below zero in 10.08% of the intervals.",
+    "pages": [
+     "https://www.caiso.com/documents/monthly-renewables-performance-report-may-2025.html"
+    ],
+    "said": "10.08% Percent of 5-min Intervals with Negative Prices ... 451680MWh May Wind and Solar Energy Curtailed",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "ERCOT's independent market monitor reported that batteries in Texas's ERCOT market passed 17 GW by the end of 2025 and that their average duration rose from 1.67 to 1.83 hours in the year, as they turned from grid services to buying power when it is cheap and selling it when it is dear.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Potomac Economics; ERCOT",
+   "sources": [
+    {
+     "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+     "title": "2025 State of the Market Report for the ERCOT Electricity Markets",
+     "page_age": "",
+     "passages": [
+      "Total energy storage capacity exceeded 17 GW, and average duration increased from 1.67 hours to 1.83 hours. The increase in average duration corresponds to ESR market participation shifting from AS to energy arbitrage. ... reaching more than 17,000 MW by the end of 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Total energy storage capacity exceeded 17 GW, and average duration increased from 1.67 hours to 1.83 hours. The increase in average duration corresponds to ESR market participation shifting from AS to energy arbitrage. ... reaching more than 17,000 MW by the end of 2025",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The batteries' yearly revenue per unit of capacity fell by 37% in 2025, as pay for grid services fell.",
+    "pages": [
+     "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    ],
+    "said": "Annual revenue per unit of ESR capacity declined by 37% in 2025 as revenues from providing AS fell by the same amount.",
+    "publisher": "Potomac Economics, independent market monitor for ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3415,6 +3954,55 @@
     "checked": {
      "by": "second reader, curt_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2025-05-28",
+   "what": "The U.S. Energy Information Administration reported that CAISO curtailed 3.4 million MWh of utility-scale wind and solar output in 2024, 29% more than in 2023 and 93% of it solar, and that trading in the real-time Western market avoided more than 274,000 MWh besides, equal to about 8% of what was curtailed.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "U.S. Energy Information Administration; California ISO",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=65364",
+     "title": "Solar and wind power curtailments are increasing in California",
+     "page_age": "",
+     "passages": [
+      "May 28, 2025 Solar and wind power curtailments are increasing in California ... In 2024, CAISO curtailed 3.4 million megawatthours (MWh) of utility-scale wind and solar output, a 29% increase from the amount of electricity curtailed in 2023. Solar accounted for 93% of all the energy curtailed in CAISO in 2024. ... In 2024, more than 274,000 MWh of curtailments were avoided by trading within the WEIM, equivalent to about 8% of the electricity curtailed that year."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "May 28, 2025 Solar and wind power curtailments are increasing in California ... In 2024, CAISO curtailed 3.4 million megawatthours (MWh) of utility-scale wind and solar output, a 29% increase from the amount of electricity curtailed in 2023. Solar accounted for 93% of all the energy curtailed in CAISO in 2024. ... In 2024, more than 274,000 MWh of curtailments were avoided by trading within the WEIM, equivalent to about 8% of the electricity curtailed that year.",
+   "checked": {
+    "by": "second reader, curt_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2025-12",
+    "what": "CAISO's twelve monthly counts for 2025 add up to more than three and three quarter million MWh.",
+    "pages": [
+     "https://www.caiso.com/documents/key-statistics-dec-2025.pdf"
+    ],
+    "said": "Wind and solar 1,000,000 919,020 curtailment totals 800,000 December 2025 738,184 Learn about curtailment and curtailment: managing the evolving grid. 30,155 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 28,933 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     }
    }
   }

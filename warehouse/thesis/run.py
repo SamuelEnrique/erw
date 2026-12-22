@@ -2034,8 +2034,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     store_list, store_events = st_.find(niche)
     if events_from is None and store_events:
         events_from = store_events
+    if store_list:
+        st_.set_aside(store_list, None, log)
     if events_from:
         ev_store = ev.load_store(events_from)
+        if store_list and events_from == store_events:
+            st_.set_aside({"key": store_list.get("key"), "companies": []}, ev_store, lambda *_: None)
         ev.told_by_its_maker(ev_store, ev.sibling_stores(events_from), log)      # in this run's copy only: the store's file is not written
         _STAGE_PAGES.clear()
         _STAGE_PAGES.update(ev.load_pages(events_from))      # chain 875: the pages the stage read, for the days they carry
@@ -2918,7 +2922,7 @@ def only_confirmed(r, t, ids, log, where):
         t = " ".join((lambda s2: s2[:1].upper() + s2[1:])(_TOOL_SPEAK.sub("", s1)) for s1 in sentences(t) if not re.match(r"(?:The|This) series\b", s1))
     if not t or not re.search(r"\d", t):
         return t, 0
-    pool = r.texts_of(ids)
+    pool = [re.sub(r"\b(USD|US\$|EUR|GBP|CAD|AUD)(?=\d)", r"\1 ", t) for t in r.texts_of(ids)]      # chain 975: "USD138 million" on JBIC's page was not read as 138
     kept, cut = [], 0
     # a sentence is read clause by clause (a semicolon ends a clause): a later clause that fails is cut alone; when the
     # first clause fails, the sentence's own statement is gone and the whole sentence is cut
@@ -2988,6 +2992,10 @@ def only_confirmed(r, t, ids, log, where):
             # text); when the missing figures are all short ones, only a single source that holds every one of them and
             # also names two of the clause's own proper nouns.
             strong = [b for b in bad if len(b.replace(",", "").replace(".", "")) >= 3 or "." in b]
+            # chain 975 (crude try 2: "USD 138 million" of a Japanese loan took the weekly exports of 1991, "02/08 138", as its
+            # source): an amount of money is held only by a page that gives it as one
+            money_ = {b: m_.group(1)[0].lower() for b in strong for m_ in [re.search(rf"(?:USD|\$) ?{re.escape(b)} (million|billion)\b", s)] if m_}
+            gives_ = lambda texts: all(b in chat_ask.unverified(q, texts) or any(re.search(rf"(?<![\d.,]){re.escape(b)}0*\s*-?(?:{u}(?:illion|n)?\b)", t, re.I) for t in texts) for b, u in money_.items())      # noqa: E731
             # chain 875 (datacenter try 6: a page on Antin's purchase of NorthC, dated a year before, was added to the
             # rows of Bloom Energy, Giga Energy, VoltaGrid and Emerald AI for figures its sidebar of other headlines
             # held): a source is taken for a long figure only when its own title names one of the clause's own names
@@ -2997,7 +3005,7 @@ def only_confirmed(r, t, ids, log, where):
             more, added = list(pool), []
             if strong:
                 cands = []
-                for sid, texts in [(i, t) for i, t in others if i in titled]:
+                for sid, texts in [(i, t) for i, t in others if i in titled and gives_(t)]:
                     left = check(pool + texts)
                     if any(b not in left for b in strong):
                         cands.append((len(left), sid, texts))
@@ -4459,15 +4467,21 @@ def round_row(name, got, sources):
     Playground Global"): its name, its amount, its month and its lead investors as the round's own words give them.
     None when the words hold no amount in USD or no month."""
     m = re.search(r"\bUSD (\d[\d,.]*) (million|billion)\b", got)
+    # chain 975 (uranium try 4: "more than USD 300 million" stood as "300 million USD", in a row of a month whose announcement
+    # was days before the twelve months begin): the bound stays with the amount, and the day where the words give it
+    bound = re.search(r"\b(up to|more than|over|about|nearly|almost|at least|approximately) USD " + re.escape(m.group(1)), got) if m else None
+    day_ = re.search(r"\b(\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d)\b", got)
     when = re.search(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d\b", got)
     month = iso_of(when.group(0)) if when else ""
+    if day_ and iso_of(day_.group(1))[:7] == month[:7]:
+        month = iso_of(day_.group(1))
     if not m or len(month) < 7:
         return None
     kind = re.split(r",|\s+of USD\b|\s+USD\b", got)[0].strip()
     if not kind or re.search(r"\d", kind):
         kind = "Funding round (its name not stated)"
     lead = re.search(r"\b(?:(?:co-)?led by|from|with investors including) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|[^.;])+)", got)
-    return {"date": month, "company": name, "kind": kind, "amount": f"{m.group(1).rstrip('.,')} {m.group(2)} USD",
+    return {"date": month, "company": name, "kind": kind, "amount": f"{bound.group(1) + ' ' if bound else ''}{m.group(1).rstrip('.,')} {m.group(2)} USD",
             "investors": lead.group(1).strip() if lead else {"missing": "not_disclosed", "note": NOTE["not_disclosed"]}, "sources": list(sources)}
 
 
@@ -5055,6 +5069,13 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             continue
         # the run written from kept research: two rows of one financing stood with "not disclosed" for the amounts the
         # model gave and no passage held; such a row says nothing a reader can use
+        sold_ = re.search(r"\b(\d{1,3}(?:,\d{3})+) shares at (?:USD|\$) ?(\d+(?:\.\d+)?)", str(row["kind"]))
+        if not isinstance(row["amount"], str) and sold_:
+            # chain 975 (uranium try 4: X-energy's public offering, "44,254,659 shares at USD 23 each", left out for its
+            # product, which no page prints): both factors stand in the row's checked words, and the row says it is computed
+            got_ = float(sold_.group(1).replace(",", "")) * float(sold_.group(2)) / 1e6
+            row["amount"] = f"{got_ / 1000:.2f} billion USD (computed)" if got_ >= 1000 else f"{got_:.0f} million USD (computed)"
+            log(f"    capital {x['company']}: its amount is computed from its shares and their price: {row['amount']}")
         if not isinstance(row["amount"], str) and re.search(r"\d", asked_amount):
             log(f"    capital {x['company']} ({x['kind'][:60]}): the amount offered ({asked_amount}) is in no cited passage; the row is left out")
             parts.append((len(rounds), x, ids, asked_amount))
@@ -5373,7 +5394,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if p["status"] == "Public" or not isinstance(got, str) or any(tb.corp_keys(row["company"]) & tb.corp_keys(p["name"]) for row in rounds):
             continue
         row = round_row(p["name"], got, p["sources"])
-        if row and row["date"] >= (dt.date.today() - dt.timedelta(days=365)).isoformat()[:7]:
+        if row and row["date"] >= (dt.date.today() - dt.timedelta(days=365)).isoformat()[:len(row["date"])]:
             rounds.append(row)
             rounds.sort(key=lambda x: x["date"] if isinstance(x["date"], str) else "", reverse=True)
             used.update(row["sources"])

@@ -1,6 +1,7 @@
 """Session 31006: the year's list and the laws of a niche come from its checked store. No model, no network."""
 
 import datetime as dt
+import json
 import os
 import sys
 import unittest
@@ -329,6 +330,60 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
                                 x("Delfin FLNG 1 JVCO LLC", "equity commitments at the final investment decision", "1.41 billion USD", "Global Infrastructure Partners")], lambda *_: None)["text"]
         self.assertIn("The largest private round below is Delfin FLNG 1 JVCO LLC's: equity commitments", text2)
         self.assertIn("Commonwealth LNG's: project financing for construction, USD 9.75 billion", text)
+
+
+class WhatTheWritersOfTryFourListed(unittest.TestCase):
+    """Chain 975: the faults the writers of uranium 4, EV 4, RNG 3 and crude 2 found in the tool, each with its report."""
+
+    def test_a_company_left_aside_is_out_and_an_event_takes_its_rank(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "aside.json"), "w", encoding="utf-8") as f:
+                json.dump({"k": {"companies": [{"name": "A", "why": "w"}], "ranks": [{"date": "2026-04", "event": "CAISO", "rank": 2, "why": "w"}]}}, f)
+            lst = {"key": "k", "companies": [{"name": "A"}, {"name": "B"}]}
+            ev = {"events": [{"date": "2026-04", "what": "CAISO curtailed", "rank": 1}, {"date": "2026-05", "what": "CAISO curtailed", "rank": 1}]}
+            SR.set_aside(lst, ev, lambda *_: None, d)
+            self.assertEqual([c["name"] for c in lst["companies"]], ["B"])
+            self.assertEqual([e["rank"] for e in ev["events"]], [2, 1])
+            self.assertEqual(SR.aside("other", d), {"companies": [], "ranks": []})
+
+    def test_every_entry_left_aside_names_a_company_or_an_event_of_the_store_and_says_why(self):
+        base = SR.STORE
+        with open(os.path.join(base, "aside.json"), encoding="utf-8") as f:
+            got = json.load(f)
+        for key, x in got.items():
+            if key == "note":
+                continue
+            with open(os.path.join(base, "companies", key + ".json"), encoding="utf-8") as f:
+                names = {c["name"] for c in json.load(f)["companies"]}
+            with open(os.path.join(base, "events", key + ".json"), encoding="utf-8") as f:
+                events = json.load(f)["events"]
+            for c in x["companies"]:
+                self.assertIn(c["name"], names)
+                self.assertTrue(c["why"])
+            for r in x["ranks"]:
+                self.assertEqual(sum(e["date"] == r["date"] and e["what"].startswith(r["event"]) for e in events), 1, r)
+                self.assertTrue(r["why"])
+
+    def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
+        import run as R
+        row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])
+        self.assertEqual((row["amount"], row["date"]), ("more than 300 million USD", "2025-12-17"))
+        row = R.round_row("X", "Series A, USD 33 million, February 2026, led by Playground Global", ["S1"])
+        self.assertEqual((row["amount"], row["date"]), ("33 million USD", "2026-02"))
+
+    def test_a_round_before_the_twelve_months_begin_writes_no_row(self):
+        x = {"name": "Radiant", "status": "Private", "round_date": "2025-12-17", "ids": {"round": ["S1"]},
+             "cell": {"kind": "Series D", "amount": "more than USD 300 million, as announced on 17 December 2025", "investors": "Draper Associates"}}
+        keys = lambda n: {n.lower()}      # noqa: E731
+        self.assertEqual(SR.capital([], [x], keys, "2025-12-21", {}, lambda *_: None), [])
+        got = SR.capital([], [x], keys, "2025-12-10", {}, lambda *_: None)
+        self.assertEqual(got[0]["amount"], "more than 300 million USD")
+
+    def test_an_owner_is_told_once(self):
+        row = {"role": "", "owner": "Its employees: more than 1,400 are shareholders", "owner_as": "owner", "newer": True}
+        said = SR._value(row, "Ships US crude to Europe and Asia, and was awarded barrels of the reserve. Owned by more than 1,400 of its employees.")
+        self.assertEqual(said.count("Owned by"), 1)
 
 
 if __name__ == "__main__":

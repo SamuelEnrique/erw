@@ -1,0 +1,35 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "by": "filler s2, the cells the second reader of s1 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Grid United",
+   "not_found": {
+    "status": "gridunited.com (about, releases, terms, careers) and its project sites, its CEO's testimony of 2022 to the Public Utility Commission of Texas (only 'Texas-based financial backing'), its comments to FERC, the releases of its partners Portland General Electric and Hitachi Energy, and ALLETE's annual report for 2024 call it an independent transmission company and do not say how it is held; no filer of that name at the SEC",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the same pages give no equity round",
+    "role": "the store holds this cell; not one to mend"
+   }
+  },
+  {
+   "name": "GridUnity",
+   "not_found": {
+    "status": "gridunity.com (about, privacy policy, terms, all 39 items of its resources page to October 2026), its releases on prnewswire.com and the Department of Energy's OSTI records do not say how it is held; no filer named GridUnity or Qado at the SEC",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the same pages tell of no equity round, only of a matching federal grant",
+    "role": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [],
+ "permission": [
+  {
+   "url": "https://www.businesswire.com/news/home/20240626521593/en/",
+   "why": "its robots file cannot be read (no answer in time)"
+  }
+ ]
+}

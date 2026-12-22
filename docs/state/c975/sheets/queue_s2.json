@@ -1,0 +1,31 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c3.owner",
+   "claim": "Cleanview: is owned by Founded by Michael Thomas; it calls itself a small, bootstrapped team",
+   "url": "https://www.cleanview.co/about",
+   "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "SunEnergy1: is owned by Founded in 2009 by Kenny Habul; its shareholders are not published",
+   "url": "https://www.sunenergy1.com/about/history/",
+   "said": "2009 Founded by CEO Kenny Habul"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Advantage Capital Renewables: is Private, today",
+   "url": "https://www.advantagecap.com/news/advantage-capital-names-steven-lichtin-as-ceo-of-advantage-renewables/",
+   "said": "Advantage Capital, a leading impact investment firm, today announced it has named energy executive Steven Lichtin as Managing Director and Chief Executive Officer of Advantage Renewables. In this capacity, Lichtin will lead and oversee the firm's growing renewable energy development platform. ... Advantage Renewables is a solar and energy storage development company sponsored by leading impact investment firm, Advantage Capital"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Advantage Capital Renewables: its named investors include Advantage Capital and Perennial Power Holdings (set up by Sumitomo Corporation), the second through Perennial Renewables, its joint venture with Advantage Capital",
+   "url": "https://advantagerenew.com/our-partners/",
+   "said": "Advantage Renewables partners with premiere and longstanding financial institutions to power our growth and build our projects. ... Perennial Power Holdings is unique in the independent power production (IPP) industry. Perennial Power was established in 2002 by Sumitomo Corporation ... Perennial Power invests in Advantage Renewables via Perennial Renewables, a joint venture with Advantage Capital."
+  }
+ ]
+}

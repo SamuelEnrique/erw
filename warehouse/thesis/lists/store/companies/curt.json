@@ -1465,35 +1465,35 @@
     }
    },
    "owner": {
-    "value": "Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and others",
+    "value": "Energize Capital, DCVC, NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures, among others",
     "pages": [
-     "https://www.emeraldai.co/news"
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
     ],
-    "said": "Investors from Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and more on Emerald AI's $150 million Series A",
+    "said": "The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
     "publisher": "Emerald AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
    "round": {
     "value": "Series A, USD 150 million, at a valuation of USD 1.05 billion",
     "pages": [
-     "https://www.emeraldai.co/news"
+     "https://www.emeraldai.co/blog/emerald-ai-raises-150-million-series-a"
     ],
-    "said": "Emerald AI Raises $150M Series A at $1.05B Valuation ... Investors from Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures, Siemens and more on Emerald AI's $150 million Series A and the AI energy bottleneck. August 25, 2026",
+    "said": "August 25, 2026 - Emerald AI, the company transforming data centers into flexible assets for the power grid, today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. ... The Series A round was co-led by Energize Capital and DCVC. ... participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
     "publisher": "Emerald AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
     },
     "date": "2026-08-25",
     "kind": "Series A",
     "amount": "USD 150 million, at a valuation of USD 1.05 billion",
-    "investors": "Energize Capital, DCVC, Aramco Ventures, RWE, Salesforce Ventures and Siemens among them",
+    "investors": "Energize Capital and DCVC (co-leads), with NVIDIA, Siemens, GE Vernova, RWE, Aramco Ventures and Salesforce Ventures among others",
     "class": "equity round"
    },
    "gaps": [],
@@ -1872,6 +1872,111 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-11-25"
+   }
+  },
+  {
+   "name": "Crusoe",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+    ],
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation",
+    "publisher": "Crusoe",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Atreides Management, Mubadala Capital, Valor Equity Partners, Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG, among others",
+    "pages": [
+     "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+    ],
+    "said": "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series F, USD 3.9 billion, at a valuation of USD 30.9 billion after the money",
+    "pages": [
+     "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+    ],
+    "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    },
+    "date": "2026-09-17",
+    "kind": "Series F",
+    "amount": "USD 3.9 billion, at a valuation of USD 30.9 billion after the money",
+    "investors": "Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads), with Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG among others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops the two AI data centers, of 265 MW and 260 MW, that Texas approved behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County; Ensign Infrastructure is to run them",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF"
+    ],
+    "said": "a generating facility in Armstrong County with two intermittent, non-dispatchable wind generation resources that provide a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe is the current owner and developer of two AI data-center complexes located in Armstrong County: a 265-MW data center complex referred to as \"the Crusoe One Load\" and a 260-MW AI data-center complex referred to as \"the Crusoe Two Load.\" Both the Crusoe One and Crusoe Two loads are co-located with GOODNIT1. ... Ensign is the intended large load customer",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-07-24"
+   }
+  },
+  {
+   "name": "Applied Digital",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm"
+    ],
+    "said": "Common Stock APLD Nasdaq Global Select Market",
+    "publisher": "Applied Digital, Form 8-K of 14 December 2026",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: APLD"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns 51% of the joint venture with Soluna for a data center near Silverton, Texas, that is to draw power from the 150 MW Briscoe Wind Farm and the grid; ChronoScale, which it majority-owns, has leased the center for 10 years",
+    "pages": [
+     "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
+    ],
+    "said": "for the venture's planned 52+ MW critical IT data center near Silverton, Texas. ... ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... buying the 150 MW Briscoe Wind Farm in April ... Ownership: Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease ... Power: The facility is expected to draw power from Briscoe Wind and the grid.",
+    "publisher": "Soluna Holdings, its partner in the venture",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_v5",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-11"
    }
   }
  ],
