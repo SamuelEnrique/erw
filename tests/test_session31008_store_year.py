@@ -843,6 +843,10 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         got, n = go(words="Six more are being built", replacement="Six more US plants are being built.")
         self.assertEqual(got["timing"]["text"]["text"], "Eleven US terminals were exporting. Six more US plants are being built.")
         self.assertEqual(go(other="ten are US plants")[1], 0)                      # a proof that stands nowhere
+        # one sentence of a risk mended, the other stays (geothermal try 4: a risk lost the two sentences that held its figures)
+        risk = dict(rep(), risks=[{"risk": "Eleven US terminals compete. Six more are being built.", "how": "Prices fall.", "not_known": "When.", "sources": ["S1"]}])
+        got, n = lr.mend(risk, {"faults": [dict(f, words="Eleven US terminals compete.", replacement="Nine US terminals compete.")]}, Run(), R.only_confirmed, R.sentences, lambda *_: None)
+        self.assertEqual((got["risks"][0]["risk"], n), ("Nine US terminals compete. Six more are being built.", 1))
         self.assertEqual(go(words="Twelve terminals")[1], 0)                       # words the report does not hold
         self.assertEqual(go(words="The largest is X.")[1], 0)                      # a line the store and the table own
         got, n = go(replacement="About 77 US terminals were exporting.")           # a number no page holds: the sentence goes, not the number stands
