@@ -3755,6 +3755,21 @@ def says_open(text, s, log, where):
     return text.rstrip() + " " + add
 
 
+def title_says_open(title, fact, told_before, log, where):
+    """Chain 975 (reader b of queue try 5: "less than a decade earlier" at the head of a trend whose last year is 21.8% undecided:
+    "A partner who reads only titles takes away the wrong conclusion"): a title on such a share says how much is still open. The Fact's
+    own sentence on it, word for word the one an earlier trend gave, is not told twice. Returns (title, fact)."""
+    m = re.search(r" ?Another (\d+(?:\.\d+)?)% of the (\d{4}) MW had neither withdrawn nor begun operating by then, so the share can still rise\.", fact or "")
+    if not m:
+        return title, fact
+    if float(m.group(1)) >= 10 and not re.search(r"\b(?:undecided|unresolved|still open)\b", title):
+        log(f"    {where}: {m.group(1)}% of its last year is undecided; the title says so")
+        title = f"{title.rstrip('.')}, with {float(m.group(1)):.0f}% of the {m.group(2)} requests still undecided"
+    if any(m.group(0).strip() in t for t in told_before):
+        fact = (fact[:m.start()] + fact[m.end():]).strip()
+    return title, fact
+
+
 _SPAN = r"from (?:[A-Z][a-z]+ )?\d{4} to (?:[A-Z][a-z]+ )?\d{4}"
 
 
@@ -3852,6 +3867,8 @@ def says_high(text, s, log, where):
         return text
     y, top = max(pts, key=lambda p: p[1])
     if y == pts[-1][0] or not pts[-1][1] or pts[-1][1] > 0.85 * top or pts[-1][1] <= 0:
+        return text
+    if re.search(rf"(?<![\d.,]){re.escape(f'{top:,.1f}')}\d*%?", text) and re.search(rf"\b{y}\b", text):      # queue try 5: 92.2% for 2008, given three sentences before
         return text
     pct = clean(s["unit"]).lower() in ("pct", "percent", "%")
     num = f"{top:,.1f}%" if pct else f"{top:,.0f}" if top >= 100 else f"{top:,.2f}"
@@ -5157,6 +5174,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             item["title"], told_ = year_so_far(item["title"], item["fact"]["text"], s, log, f"trend {n} title")
             # "1.9 months shorter than in 2024, the highest of any year from 2004 to 2025" reads as if the later year were the highest
             told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?\d{4}), the (highest|lowest|longest|shortest|most|least)\b", r"\1, which was the \2", told_)
+            item["title"], told_ = title_says_open(item["title"], told_, [x["fact"]["text"] for x in trends], log, f"trend {n} title")
             item["fact"] = dict(item["fact"], text=told_)
         trends.append(item)
     # the verdict on the final round of 6 December: one trend's series said 95 operating reactors and the next trend's

@@ -621,6 +621,17 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertIn("July 2026", ps[0]["round"])
         self.assertIn("Active Impact Investments (lead)", ps[0]["round"])
 
+    def test_a_title_says_what_is_undecided(self):
+        import run as R
+        say = lambda *_: None      # noqa: E731
+        open_ = "Another 21.8% of the 2018 MW had neither withdrawn nor begun operating by then, so the share can still rise."
+        title, fact = R.title_says_open("Most requested capacity still withdraws", f"69.9% withdrew. {open_}", [], say, "t")
+        self.assertEqual((title, fact), ("Most requested capacity still withdraws, with 22% of the 2018 requests still undecided", f"69.9% withdrew. {open_}"))
+        self.assertEqual(R.title_says_open("Less operates", f"8.3% operated. {open_}", [fact], say, "t")[1], "8.3% operated.")
+        s = {"unit": "percent", "freq": "annual", "points": [(str(y), v) for y, v in zip(range(2008, 2019), (92.227, 83, 84, 85, 78, 66, 70, 64, 70, 65, 69.9))]}
+        self.assertEqual(R.says_high("In 2018 it was 69.9%, against 92.2% in 2008.", s, say, "t"), "In 2018 it was 69.9%, against 92.2% in 2008.")
+        self.assertIn("The highest value from 2008 on was 92.2%, for 2008.", R.says_high("In 2018 it was 69.9%.", s, say, "t"))
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])
