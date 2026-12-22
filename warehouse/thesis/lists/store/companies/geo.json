@@ -1083,15 +1083,15 @@
     }
    ],
    "role": {
-    "value": "Nevada utility that buys geothermal power. It has contracts for 215.0 MW whose deliveries have not begun, 115.0 MW of it from Corsac Generating Station 2, estimated for February 2030. In its resource plan of May 2026 it put forward two more: a minimum of 50 MW and up to 150 MW from Ormat, and about 100 MW from Zanskar.",
+    "value": "Nevada utility that buys geothermal power. It has contracts for 215.0 MW whose deliveries have not begun, 115.0 MW of it from Corsac Generating Station 2, a new plant estimated for February 2030; part of the rest renews contracts with plants that already run. In its resource plan of May 2026 it put forward two more portfolios of new plants: a minimum of 50 MW and up to 150 MW from Ormat, and about 100 MW from Zanskar.",
     "pages": [
      "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
     ],
-    "said": "PPAs (Pre-Commercial)3 Estimated COD Termination Date ... Corsac Generating Station 2 LLC 24-05041 Geothermal 115.0 2/1/2030 12/31/2045 Total 215.0 ... The portfolio will allow for a minimum of 50 MW and up to 150 MW of geothermal resources, with an expected COD of December 31, 2030. ... The portfolio is being developed by OKGP, LLC, an affiliate of Ormat Technologies ... The portfolio will allow for an expected 100 MW of geothermal resources ... The facilities are being developed by Overcall Energy LLC, a wholly owned affiliate of Zanskar Geothermal & Minerals, Inc",
+    "said": "PPAs (Pre-Commercial)3 Estimated COD Termination Date ... Corsac Generating Station 2 LLC 24-05041 Geothermal 115.0 2/1/2030 12/31/2045 Total 215.0 ... The portfolio will allow for a minimum of 50 MW and up to 150 MW of geothermal resources, with an expected COD of December 31, 2030. ... The portfolio is being developed by OKGP, LLC, an affiliate of Ormat Technologies ... The portfolio will allow for an expected 100 MW of geothermal resources ... The facilities are being developed by Overcall Energy LLC, a wholly owned affiliate of Zanskar Geothermal & Minerals, Inc ... the Beowawe, Burdett, Desert Peak 2, and Galena 3 contracts have been renegotiated in the Ormat Geothermal Portfolio, Docket No. 22- 11032.",
     "publisher": "NV Energy (its 2026 resource plan, volume 8)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v9",
+     "by": "second reader, geo_v12",
      "day": "2026-12-22"
     },
     "as_of": "2026-05"
