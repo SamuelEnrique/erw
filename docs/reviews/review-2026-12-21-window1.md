@@ -33,6 +33,8 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
   pages have been open since 30 November.
 - They would name the open pages only, read from the one list (`site/lib/release.ts`), so opening a tool adds it by itself.
   Search engines find a new site faster with them; without them nothing breaks.
+- The launch audit found the other half (row C990-4): 38 pages, the four open demos among them, carry a tag that tells search engines
+  to stay away, and opening a page does not take it off. The same landing would tie the tag to the one list.
 - **My default: yes, built and gated before 4 January, after your word.** It is one landing.
 
 ## Part A: the two branches, and what the other two hold
@@ -108,3 +110,16 @@ Each can be undone with one commit, or as said.
     lost. `git sparse-checkout disable` in a folder brings its files back.
 24. **Three pages no longer say we lack what we hold:** prices of three grids and two policy tables now read "license needed" (MISO: "paused
     while terms are reviewed"). Undo: revert session 30027.
+25. **The launch audit's rows are landed by page or by kind of fault, not one row a landing.** Fifty rows at 70 minutes each would not end
+    by 4 January. Each landing keeps its own gate and its own revert.
+26. **Event pages leave out 47 region hours EIA published that cannot be true** (listed in `docs/methods/impossible_hours.md`), and the
+    hubs of grids we may not show. EIA's own figures of those grids are shown, as you answered on 30 November. Undo: revert session 30030.
+27. **`/supply` and the list of data faults are now rebuilt by the nightly run**: the first every week, the second when it changes. Undo:
+    revert session 30034.
+28. **The Flex Alert page now opens by saying it cannot tell whether the alerts lowered demand**, from its own five models. The sentence
+    is drawn only while the table bears it out. Undo: revert session 30035.
+29. **`/policy` opens on the monitor while the list of scored actions is held for a license.** The list keeps an address, `?view=all`. Undo: revert
+    session 30038.
+30. **`/states` says "a law is not ruled out" where a search found none.** The full search log stays in the file. Undo: revert session 30038.
+31. **The tag that keeps pages out of search engines is left on every page** (audit row C990-4), the four open demos included. Once a search
+    engine has listed a page no commit takes it back, so it goes with question 4.
