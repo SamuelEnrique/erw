@@ -201,6 +201,10 @@ def one_act(action, event, url_of):
     if (action.get("date") or "")[:7] != (event.get("date") or "")[:7]:
         return False
     text = (event.get("text") or {}).get("text", "")
+    # chain 975 (time to connect try 5: Section 2102 taken out for a line on Section 2106 of the same bill, on the same page)
+    own_, its_ = (set(re.findall(r"\bSections? (\d+[A-Za-z]?)", t_)) for t_ in (action.get("title", ""), text))
+    if own_ and its_ and not own_ & its_:
+        return False
     if action.get("url") and any(url_of.get(i) == action["url"] for i in (event.get("text") or {}).get("sources") or []):
         return True
     if designators(action.get("title", "")) & designators(text):

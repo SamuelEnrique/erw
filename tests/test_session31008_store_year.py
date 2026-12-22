@@ -162,8 +162,8 @@ class AfterTheReaders(unittest.TestCase):
         no = lambda *_: None      # noqa: E731
         pts = [[f"2025-{m:02d}-01", 4.0] for m in range(1, 11)] + [[f"2026-{m:02d}-01", 9.0] for m in range(1, 10)] + [["2026-10-01", 2.7]]
         title, fact = R.year_so_far("Share curtailed fell from a year before", "It was 2.7% in October 2026.", {"points": pts, "freq": "P1M", "unit": "percent"}, no, "t")
-        self.assertEqual(title, "Share curtailed fell from a year before, though higher over January to October")
-        self.assertTrue(fact.endswith("The average of the months from January to October 2026 was 8.4%, against 4.0% in the same months of 2025."))
+        self.assertEqual(title, "Share curtailed fell from a year before, though higher in 9 of the year's 10 months")
+        self.assertTrue(fact.endswith("In 9 of the 10 months from January to October 2026 it stood higher than in the same month of 2025."))
         self.assertEqual(R.year_so_far("Exports fell", "x", {"points": pts[:10], "freq": "P1M", "unit": "x"}, no, "t")[0], "Exports fell")
 
     def test_a_title_that_says_what_came_after_a_month(self):
@@ -582,6 +582,44 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         rows = [{"date": "2026-01-06", "company": "Joint venture of Sunrun and HASI", "kind": "structured equity investment", "amount": "up to 500 million USD", "investors": "HASI", "sources": ["S2"]},
                 {"date": "2026-02-04", "company": "Lunar Energy", "kind": "Series D", "amount": "102 million USD", "investors": "B Capital", "sources": ["S60"]}]
         self.assertRegex(R.lead_of_rows(rows, say)["text"], r"^The largest equity round below is Lunar Energy's: Series D")
+
+    def test_what_the_six_writers_of_try_five_listed(self):
+        import run as R
+        import empty_lines as EL
+        say = lambda *_: None      # noqa: E731
+        row = lambda c, k, a, w="not disclosed", d="2026-07-01": {"date": d, "company": c, "kind": k, "amount": a, "investors": w, "sources": ["S1"]}      # noqa: E731
+        lead = lambda *rows: R.lead_of_rows(list(rows), say)["text"]      # noqa: E731
+        # LNG: a private raise is no public award, and the largest deal leads whatever its price includes
+        got = lead(row("MidOcean Energy", "equity raise of 2026", "more than 4 billion USD", "The Government fund of X, Idemitsu"), row("Chart Industries", "acquisition of the whole company, debt repayment included", "14.8 billion USD", "Baker Hughes Company"),
+                   row("Sempra", "sale of a 45% stake", "about 9.99 billion USD", "KKR"))
+        self.assertIn("The largest equity round below is MidOcean Energy's", got)
+        self.assertNotIn("public", got)
+        self.assertIn("acquisition of Chart Industries by Baker Hughes Company, USD 14.8 billion", got)
+        # renewable diesel: the second part of a loan is not the size of the commitment
+        self.assertNotIn("34.0", lead(row("Montana Renewables", "loan, second part, cut from USD 658.0 million and paid out", "34.0 million USD", "U.S. Department of Energy"), row("LanzaJet", "senior secured notes", "10.0 million USD", "FSI")))
+        # the leads as leads, an arranger as one, a minimum as one, a whole not yet closed as one
+        self.assertIn("in July 2026, led by Centaurus Capital and New System Ventures.", lead(row("LineVision", "Series D", "up to 37.5 million USD", "Centaurus Capital (lead); New System Ventures (lead); National Grid Partners")))
+        self.assertIn("at least USD 130 million in July 2026, arranged by Founders First Advisory.", lead(row("WattUp USA", "structured capital facility, a minimum, for fast chargers", "130 million USD", "arranged by Founders First Advisory")))
+        self.assertIn("the whole it anticipates and not the part closed", lead(row("Crusoe", "Series F, first closing (the total is anticipated; the part closed is not stated)", "3.9 billion USD", "Atreides Management (lead)")))
+        self.assertIn("from the U.S. Department of Energy", lead(row("AEP Texas", "federal loan", "up to 3.26 billion USD", "U.S. Department of Energy")))
+        self.assertEqual(R._REMARK.sub("", "Series F (the total is anticipated; the part closed is not stated)"), "Series F (the total is anticipated; the part closed is not stated)")
+        # a share is counted by months, never averaged
+        s = {"id": "x", "freq": "monthly", "unit": "percent", "points": [(f"{y}-{m:02d}-01", v) for y, vs in ((2025, (90, 91, 92, 40)), (2026, (80, 81, 82, 60))) for m, v in enumerate(vs, 1)]}
+        title, fact = R.year_so_far("The local share rose", "It was 60%.", s, say, "t")
+        self.assertEqual((title, fact), ("The local share rose, though lower in 3 of the year's 4 months", "It was 60%. In 3 of the 4 months from January to April 2026 it stood lower than in the same month of 2025."))
+        # what withdrew is not what entered
+        q = {"id": "q", "unit": "MW", "title": "New capacity requested in interconnection queues", "points": [("2024", 700000), ("2025", 549988)]}
+        two = "In 2025, 549,988 MW was requested. Over 750 GW of requested capacity withdrew from the queues in 2025."
+        self.assertEqual(R.unit_figure_off_series(two, q, say, "t"), two)
+        # a dispute whose size its own words give
+        self.assertFalse(R.unsized_dispute({"risk": "Customers claim damages in arbitration. BP seeks USD 3.7 billion.", "how": "A loss would drain cash.", "not_known": "The size of the damages."}))
+        # two sections of one bill on one page; the eight carmakers once
+        self.assertFalse(EL.one_act({"date": "2026-12-03", "title": "Section 2102 frees work in corridors", "url": "u"}, {"date": "2026-12-03", "text": {"text": "Section 2106 lets FERC site lines.", "sources": ["S4"]}}, {"S4": "u"}))
+        self.assertTrue(EL.one_act({"date": "2026-12-03", "title": "Section 2106 lets FERC site", "url": "u"}, {"date": "2026-12-03", "text": {"text": "Section 2106 lets FERC site lines.", "sources": ["S4"]}}, {"S4": "u"}))
+        ps = [{"name": "Piq", "round": "Seed, USD 5 million, 2026", "sources": ["S1"]}]
+        SR.rounds_of_table(ps, [row("Piq", "seed", "5 million USD", "Active Impact Investments (lead); CLAI Ventures", "2026-07-08")], R.tb.corp_keys, say)
+        self.assertIn("July 2026", ps[0]["round"])
+        self.assertIn("Active Impact Investments (lead)", ps[0]["round"])
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

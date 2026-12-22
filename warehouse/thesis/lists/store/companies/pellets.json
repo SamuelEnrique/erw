@@ -112,16 +112,16 @@
     }
    ],
    "role": {
-    "value": "Makes industrial wood pellets at 10 mills across the US South, Epes in Alabama among them, with a capacity of up to 5,500,000 tonnes a year, and ships them from 6 ports",
+    "value": "Makes wood pellets at ten mills across the US South: Ahoskie, Cottondale, Epes, Greenwood, Hamlet, Lucedale, Northampton, Sampson, Southampton and Waycross. They can make up to 5,500,000 tonnes a year, shipped from six ports.",
     "pages": [
      "https://www.envivabiomass.com/wp-content/uploads/Enviva-LLC_Supply-Base-Report_2026.pdf"
     ],
-    "said": "Enviva Epes SBP-12-17 ... Date report finalised: 24 Apr 2026 ... Enviva operates 10 pellet producing mills across the south. Enviva ships pellets from 6 port locations across the south. ... Annual maximum production capacity (metric tonnes): 5500000",
-    "publisher": "Enviva, LLC",
+    "said": "Enviva Ahoskie ... Enviva Cottondale ... Enviva Epes ... Enviva Greenwood ... Enviva Hamlet ... Enviva Lucedale ... Enviva Northampton ... Enviva Sampson ... Enviva Southampton ... Enviva Pellets Waycross ... Enviva operates 10 pellet producing mills across the south. Enviva ships pellets from 6 port locations across the south. ... Annual maximum production capacity (metric tonnes): 5500000",
+    "publisher": "Enviva",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v4",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v12",
+     "day": "2026-12-22"
     },
     "as_of": "2026-04-24"
    }
@@ -132,7 +132,7 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: every page of framfuels.com that opens (about, history, mills, sustainability, address), Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
+    "status: every page of framfuels.com that opens, Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
     "owner: the same pages name no owner",
     "round: the same pages give no round"
    ],
@@ -149,18 +149,18 @@
     }
    ],
    "role": {
-    "value": "Georgia pellet maker; its wholly owned Appling County and Hazlehurst mills are given as 200,000 and up to 500,000 tonnes a year on its site, whose figures are of about 2020",
+    "value": "Operates wood pellet mills in southeast Georgia: Appling County Pellets at Baxley, Hazlehurst Wood Pellets, Telfair Forest Products at Lumber City and Ideal Pellets at Oglethorpe, with Archer Forest Products at Nahunta the fifth.",
     "pages": [
-     "https://framfuels.com/mills"
+     "https://portal.sbp-cert.org/FileHandler.ashx?id=47016A31-A6C6-422B-9549-51C8E5C95B24"
     ],
-    "said": "Appling County Pellets, LLC (ACP) is the wholly owned subsidiary of Fram Renewable Fuels L.L.C. ... 200,000 MT annually starting in 2012 ... Hazlehurst Wood Pellets, LLC (HWP) is the wholly own subsidiary of Fram Renewable Fuels L.L.C. ... full capacity in 2020 producing up to 500,000 MT per year",
-    "publisher": "Fram Renewable Fuels, LLC",
-    "read": "2026-12-21",
+    "said": "FramRenewableFuels,LLCoperatesfivewoodpelletmillsinSoutheastGeorgia,USA,eachwiththeirownSBPcertificate: ApplingCountyPellets,LLC(BaxleyGA),HazlehurstWoodPellets,LLC(Hazlehurst,GA),TelfairForestProducts,LLC(Lumber City,GA),IdealPellets,LLC(Oglethorpe,GA),andArcherForestProducts,LLC(Nahunta,GA).",
+    "publisher": "SCS Global Services, for the Sustainable Biomass Program",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_all",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v12",
+     "day": "2026-12-22"
     },
-    "as_of": ""
+    "as_of": "2026-09-29"
    }
   },
   {
@@ -199,7 +199,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: the store holds this cell; not one to mend"
+    "status: the second reader marked what was found wrong: the page only says OIC has funded Highland Pellets and that the investment is current; it never says private or names an owner, and the release it links to describes Orion's capital as non-control, senior secured loans, so it does not show the ownership either"
    ],
    "leads": [],
    "role": {
@@ -303,18 +303,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Trades more than 3.1 million tonnes of pellets a year and calls itself the largest independent pellet trader in the world and one of the five largest producers; it was named CM Biomass until September 2026",
+    "value": "Makes wood pellets at its own plants, some of them in the United States, with close to one million tonnes of installed capacity, and trades biomass, delivering more than 3 million tonnes a year. It was CM Biomass until 2026.",
     "pages": [
-     "https://ustc.dk/news/cm-biomass-becomes-northflare-energy/"
+     "https://northflare-energy.com/about-us/"
     ],
-    "said": "The new name and visual identity reflect the company we have become ... Northflare Energy is the world's largest independent wood pellet trader and one of the world's five largest producers. The company employs more than 200 dedicated employees across 13 countries, works with a broad range of customers across multiple sectors, trades more than 3.1 million tonnes annually",
-    "publisher": "USTC",
-    "read": "2026-12-21",
+    "said": "take a major step into wood pellet production at our own plants ... We add production capacity in the US ... we combine international trading with close to one million tonnes of installed production capacity ... CM Biomass becomes Northflare Energy ... 3 .1M tonnes of biomass delivered annually",
+    "publisher": "Northflare Energy",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_v2",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v12",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-09-29"
+    "as_of": "2026-12-21"
    }
   },
   {
@@ -1055,9 +1055,9 @@
   }
  ],
  "gaps": [
-  "Fram Renewable Fuels, LLC: status: every page of framfuels.com that opens (about, history, mills, sustainability, address), Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
+  "Fram Renewable Fuels, LLC: status: every page of framfuels.com that opens, Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
   "Fram Renewable Fuels, LLC: owner: the same pages name no owner",
   "Fram Renewable Fuels, LLC: round: the same pages give no round",
-  "Highland Pellets, LLC: status: the store holds this cell; not one to mend"
+  "Highland Pellets, LLC: status: the second reader marked what was found wrong: the page only says OIC has funded Highland Pellets and that the investment is current; it never says private or names an owner, and the release it links to describes Orion's capital as non-control, senior secured loans, so it does not show the ownership either"
  ]
 }

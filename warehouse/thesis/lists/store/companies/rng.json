@@ -988,8 +988,22 @@
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "owned by funds"
+    "value": "Revenue bonds issued by the Michigan Strategic Fund to build four dairy manure RNG plants in Michigan (a later loan, of July 2025, went to a landfill project in Kentucky that it has since sold), USD 110 million",
+    "pages": [
+     "https://www.berqrng.com/news"
+    ],
+    "said": "it has completed the sale of two landfill-gas-to-RNG projects. ... The first project located at the West Daviess County Landfill in Owensboro, Kentucky ... July 14, 2025 BerQ RNG is proud to announce that its subsidiary, Owensboro RNG, LLC, has closed a $36 million credit facility with Comerica Bank ... January 27, 2025 BerQ RNG, a leading developer of renewable natural gas (RNG) projects, today announced the successful closing of $110 million in Solid Waste Facilities Limited Obligation Revenue Bonds issued by the Michigan Strategic Fund. The proceeds will be used to fund the construction of four dairy manure-to-RNG projects across Michigan. ... The bonds were underwritten by Barclays Capital, Inc.",
+    "publisher": "BerQ RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "date": "2025-01-27",
+    "kind": "Revenue bonds issued by the Michigan Strategic Fund to build four dairy manure RNG plants in Michigan (a later loan, of July 2025, went to a landfill project in Kentucky that it has since sold)",
+    "amount": "USD 110 million",
+    "investors": "bond buyers not named; Barclays Capital underwrote the bonds",
+    "class": "debt"
    },
    "gaps": [],
    "leads": [
@@ -1015,15 +1029,15 @@
     }
    ],
    "role": {
-    "value": "Develops, owns and runs RNG plants; on 6 October 2026 it completed the purchase of the Rialto food waste plant in California, which can produce up to 1 million MMBtu (million British thermal units) a year.",
+    "value": "Develops, owns and runs RNG plants. On 6 October 2026 it completed the purchase of a portfolio from Sevana Bioenergy: the Rialto food waste plant in California, which can produce up to 1 million MMBtu (million British thermal units) of RNG a year, and dairy and swine manure projects in development in Idaho, California and Kansas.",
     "pages": [
      "https://www.berqrng.com/news"
     ],
-    "said": "October 6, 2026 ... BerQ RNG, an innovative developer, owner and operator of renewable natural gas (“RNG”) facilities headquartered in Burlington, Ontario, announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California ... has the capacity to produce up to 1 million MMBtu of RNG annually",
+    "said": "(October 6, 2026) ... BerQ RNG, an innovative developer, owner and operator of renewable natural gas (\"RNG\") facilities headquartered in Burlington, Ontario, announced today that it has completed the acquisition of a portfolio of assets from Sevana Bioenergy. The transaction includes the Rialto Bioenergy Facility, an organic waste anaerobic digestion to RNG facility located in Rialto, California, together with a pipeline of dairy and swine manure RNG development projects in Idaho, California and Kansas. ... designed to process up to 1,000 tons per day of food waste ... has the capacity to produce up to 1 million MMBtu of RNG annually",
     "publisher": "BerQ RNG",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v9",
+     "by": "second reader, rng_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-10-06"
@@ -1187,16 +1201,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes natural gas engines for heavy-duty trucks, medium-duty trucks and buses, and sells on-site power systems that can use RNG.",
+    "value": "Makes the X15N, a natural gas engine for heavy-duty trucks introduced in 2024 and the first of 15 liters sold in the United States and Canada. It gives up to 500 horsepower and is designed for long hauls, where trucks can run on RNG.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm"
     ],
-    "said": "Heavy-duty truck - We manufacture diesel and natural gas engines that range from 310 to 615 horsepower ... Medium-duty truck and bus - We manufacture diesel, natural gas and gasoline engines ... We also provide turnkey solutions for distributed generation and energy management applications using diesel, natural gas, battery energy storage systems and newer alternative sustainable fuels such as hydrotreated vegetable oil and renewable natural gas.",
-    "publisher": "Cummins",
-    "read": "2026-12-21",
+    "said": "In 2024, Cummins Inc., a global engine manufacturer, introduced the X15N, a 15-liter natural gas engine designed for the heavy-duty truck market. ... The X15N engine is the first 15-liter natural gas engine to come to market, in the United States and Canada ... The X15N engine has power ratings up to 500hp, torque up to 1850 lb-ft, and a 700+ mile range and is designed to suit the needs of long-haul applications. ... increase the take-up of RNG as a fueling solution in the long-haul transportation space.",
+    "publisher": "Clean Energy Fuels",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v12",
+     "day": "2026-12-22"
     },
     "as_of": "2025-12-31"
    }
@@ -2191,21 +2205,150 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: visionrng.com/news carries the headline that HASI is to finance two of its Ohio projects with USD 207 million, without a date; the release itself is on businesswire.com, whose robots file could not be read"
-   ],
+   "round": {
+    "value": "Project financing for two landfill RNG plants in Ohio: a USD 130 million construction facility and a USD 77 million tax credit bridge loan, USD 207 million",
+    "pages": [
+     "https://investors.hasi.com/news/press-releases/detail/294/"
+    ],
+    "said": "October 16, 2024 ... Vision RNG (VRNG), a leader in renewable natural gas (RNG) production, has closed on an aggregate $207 million in project financing with HASI ... The financing package includes both a $130 million construction facility and a $77 million investment tax credit (ITC) bridge loan ... at the Ohio landfills of sustainable waste and recycling service provider WIN Waste Innovations.",
+    "publisher": "HASI",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "date": "2024-10-16",
+    "kind": "Project financing for two landfill RNG plants in Ohio: a USD 130 million construction facility and a USD 77 million tax credit bridge loan",
+    "amount": "USD 207 million",
+    "investors": "HASI (HA Sustainable Infrastructure Capital)",
+    "class": "debt"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
-    "value": "Develops, builds, owns and runs plants that turn landfill gas into RNG, and others that burn landfill gas for power.",
+    "value": "Builds, owns and runs plants that turn landfill gas into pipeline-grade RNG. It opened one at the Eagle Ridge landfill in Missouri, took USD 207 million in financing from HASI to build two in Ohio, and has agreed projects at landfills in Nebraska, Oklahoma and South Carolina.",
     "pages": [
-     "https://visionrng.com/"
+     "https://visionrng.com/news/"
     ],
-    "said": "Vision RNG develops, builds, owns, and operates LFG to Renewable Natural Gas (“RNG”) facilities, Landfill Gas to Energy (“LFGTE”) power production facilities",
+    "said": "Vision RNG develops, designs, builds, owns and operates Landfill Gas (LFG) infrastructure to capture and process LFG into pipeline-grade RNG. ... Vision RNG Announces 25 Year Gas Agreement with Greenwood County South Carolina Landfill ... Vision RNG Announces Renewable Natural Gas Agreement at Waste Connections Landfill in Nebraska ... Vision RNG secures $207 million in financing from HASI to construct two LFG-to-RNG projects in Ohio ... Vision RNG to Convert Landfill Gas to Renewable Natural Gas at Waste Connections’ Southern Plains Landfill in Oklahoma with Options on Two Additional Landfills ... Vision RNG Celebrates Grand Opening and Ribbon Cutting of Landfill Gas to Renewable Natural Gas Plant at the Meridian Waste Eagle Ridge Landfill in Bowling Green, Missouri",
     "publisher": "Vision RNG",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v11",
+     "by": "second reader, rng_v12",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "LoCI Controls, Inc.",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round"
+    ],
+    "said": "announced today the completion of its Series C funding round. ... The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners.",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Turnbridge Capital Partners, an investor since 2017, and the strategic investor, not named, that led its Series C round",
+    "pages": [
+     "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round"
+    ],
+    "said": "The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners. ... Turnbridge has been invested in LoCI since 2017",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series C, not disclosed",
+    "pages": [
+     "https://locicontrols.com/loci-news/loci-controls-inc.-completes-series-c-funding-round"
+    ],
+    "said": "November 18, 2022 - LoCI Controls, Inc., the leader in real-time data and control technology used to increase methane capture and reduce emissions at landfills, announced today the completion of its Series C funding round. ... The funding round was led by a strategic investor with participation from existing investors, including Turnbridge Capital Partners.",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "date": "2022-11-18",
+    "kind": "Series C",
+    "amount": "not disclosed",
+    "investors": "a strategic investor, not named, as lead; Turnbridge Capital Partners",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells measuring devices and software that watch and tune the gas wells of landfills, so that RNG plants and landfill operators collect more methane: more than 6,000 devices in place, across more than 35 states. RNG producers are among its customers: its review of 2026 covered 19 of their projects.",
+    "pages": [
+     "https://locicontrols.com/loci-news/renewable-natural-gas-producers-see-24-million-in-annualized-earning-gains-with-loci-controls"
+    ],
+    "said": "Dec. 10, 2026 ... across 19 qualifying RNG customer projects ... With more than 6,000 measurement devices deployed and its recent expansion into Canada, LoCI is bringing advanced wellfield automation to a growing number of landfill projects across North America. ... LoCI combines on-site measurement hardware with cloud-based analytics through its WellWatcher® platform to continuously optimize landfill gas collection. With deployments across 35+ U.S. States",
+    "publisher": "LoCI Controls",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-10"
+   }
+  },
+  {
+   "name": "Align RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://alignrng.com/about-us.aspx"
+    ],
+    "said": "Align RNG is an industry-leading, $500 million joint venture between Dominion Energy and Smithfield Foods",
+    "publisher": "Align RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Dominion Energy and Smithfield Foods, as partners in a joint venture (shares not given)",
+    "pages": [
+     "https://alignrng.com/about-us.aspx"
+    ],
+    "said": "Align RNG is an industry-leading, $500 million joint venture between Dominion Energy and Smithfield Foods that is turning methane from our nation's hog farms into clean energy for U.S. consumers.",
+    "publisher": "Align RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes RNG from hog manure. Its first project was completed in Utah in 2020, and it lists four more, in North Carolina, Virginia and Arizona; the largest, in Sampson and Duplin counties, North Carolina, is to take gas from 19 farms and make 321,456 dekatherms of RNG a year.",
+    "pages": [
+     "https://alignrng.com/projects.aspx"
+    ],
+    "said": "Align RNG is actively developing projects across the country, with the first completed in Utah in 2020. Additional projects are under development in North Carolina, Virginia, and Arizona. ... Sampson and Duplin Counties, North Carolina ... Farms: 19 Annual RNG Production: 321,456 Dth ... Waverly, Virginia ... Snowflake, Arizona ... Duplin County, North Carolina",
+    "publisher": "Align RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
@@ -2325,7 +2468,6 @@
  "gaps": [
   "PSI Fuels: status: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
   "PSI Fuels: owner: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
-  "PSI Fuels: round: no round on that release",
-  "Vision RNG: round: visionrng.com/news carries the headline that HASI is to finance two of its Ohio projects with USD 207 million, without a date; the release itself is on businesswire.com, whose robots file could not be read"
+  "PSI Fuels: round: no round on that release"
  ]
 }

@@ -1,0 +1,186 @@
+{
+ "by": "second reader, rng v13",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": "Right as worded, since the cell itself names the later loan (USD 36 million, 14 July 2025, Comerica Bank) and the page bears out that its project was sold; by date alone the bonds are not the last financing."
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "It is not the latest: the same lender's page of 5 August 2026 says it closed a further senior secured financing, of no stated amount, for Sagepoint Logistics, the trucking business of Sagepoint Energy (https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-financing-for-sagepoints-rng-fueled-logistics-platform/)."
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "wrong",
+   "why": "The whole USD 400 million is given as Neogenyx's own round, but the page says USD 100 million of it is direct compensation to Ameresco and USD 300 million goes into Neogenyx; Ameresco's 10-Q for September 2026 says that at the closing on 12 May 2026 USD 233.8 million was paid to Ameresco and only USD 166.2 million is to go into the joint venture."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "Right by the report's discussion of results, which gives USD 7.9 million net of RECs and transaction costs; Note 1 of the same report gives USD 7.3 million as the credit's effect on the quarter's cost of sales."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "wrong",
+   "why": "The extra methane credits do not end on 31 December 2040 for all projects that break ground after 2029: the page sets that day only for gas used in compressed gas vehicles, and gives 31 December 2045 where the biomethane makes hydrogen or electricity."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

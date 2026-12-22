@@ -376,18 +376,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells uranium conversion services, the step that turns uranium concentrate into the gas that enrichment plants take in. Orders of its nuclear business stood at USD 2.6 billion when it reported on 4 November 2026; nuclear sales were USD 66 million in the third quarter of 2026, up 4% on a year before.",
+    "value": "Runs the uranium conversion plant at Metropolis, Illinois, and owns half of ConverDyn, which sells conversion into uranium hexafluoride to nuclear utilities. The Department of Energy has agreed to share certain costs of expanding the plant.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000098/exhibit991-earningsrelease.htm"
+     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000100/sols-20260930.htm"
     ],
-    "said": "MORRIS PLAINS, N.J., November 4, 2026 ... Nuclear 66 63 4% ... Nuclear revenues increased 4% in the third quarter of 2026 compared to the third quarter of 2025. ... Demand for the Company’s conversion services continues to be robust, with the backlog for Nuclear now at $2.6 billion.",
-    "publisher": "Solstice Advanced Materials (SEC filing)",
+    "said": "the costs of operating its uranium conversion facility in Metropolis (the “Nuclear Facility”) ... The Company owns a 50% interest in ConverDyn, which provides uranium hexafluoride conversion and related services to utilities operating nuclear power plants. ... contamination of properties around the plant by the city of Metropolis, Illinois ... Under the Company’s agreement with the DoE, the DoE has also agreed to share in certain costs in connection with the expansion of our Nuclear Facility.",
+    "publisher": "Solstice Advanced Materials",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v5",
+     "by": "second reader, uranium_v12",
      "day": "2026-12-22"
     },
-    "as_of": "2026-11-04"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -423,18 +423,18 @@
     }
    ],
    "role": {
-    "value": "Supplies mined uranium (its operations are licensed for more than 53 million pounds a year), refining and conversion, and owns 49% of Global Laser Enrichment.",
+    "value": "Owns 49% of Westinghouse, and 49% of the laser enrichment company GLE with an option to reach 75%. Its two US uranium operations, Crow Butte and Smith Ranch-Highland, are not producing, since a 2016 decision to curtail them.",
     "pages": [
-     "https://www.gle-us.com/about-us/"
+     "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex993.htm"
     ],
-    "said": "GLE is owned jointly by Silex Systems Limited (51%) and Cameco Corporation (49%) ... Cameco's tier-one operations have the licensed capacity to produce more than 53 million pounds (100% basis) of uranium concentrates annually ... They are also a leading supplier of uranium refining, conversion and fuel manufacturing services.",
-    "publisher": "Global Laser Enrichment (part-owned by Cameco)",
-    "read": "2026-12-21",
+    "said": "Cameco also has a 49% interest in Westinghouse Electric Company (Westinghouse) ... Cameco’s operations in the United States, Crow Butte and Smith Ranch-Highland, are not currently producing as the decision was made in 2016 to curtail production and defer all wellfield development. ... GLE is the exclusive licensee of the proprietary Separation of Isotopes by Laser Excitation (SILEX) laser enrichment technology ... Cameco owns a 49% interest in GLE with an option to attain a majority interest of up to 75% ownership.",
+    "publisher": "Cameco",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v12",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -505,18 +505,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Produces uranium by in situ recovery. In the quarter to 31 October 2026 it made 47,964 pounds at Christensen Ranch, Wyoming, at a total cost of USD 42.31 a pound, and 32,435 pounds at Burke Hollow, Texas, at USD 30.28 a pound. It also plans a US conversion plant, and is working with Fluor toward a Class 4 cost estimate for it.",
+    "value": "Mines uranium in Wyoming at Christensen Ranch (47,964 pounds in the quarter to October 2026, through its Irigaray plant) and in Texas at Burke Hollow (32,435 pounds, through its Hobson plant). It is building a third mine, Ludeman, and preparing a fourth, Sweetwater.",
     "pages": [
      "https://www.uraniumenergy.com/news/releases/index.php?content_id=1147"
     ],
-    "said": "UR&C and Fluor Enterprises, Inc. (“Fluor”) advanced technology development, defined U.S. Nuclear Regulatory Commission (“NRC”) safety analysis requirements and awarded key subcontracts toward a Class 4 cost estimate. ... first fiscal quarter ended October 31, 2026 ... Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8, at a Total Cash Cost per Pound of $32.80 and a Total Cost per Pound of $42.31 ... Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8 ... Total Cash Cost per Pound was $28.12 and Total Cost per Pound was $30.28.",
+    "said": "its first fiscal quarter ended October 31, 2026 ... Ludeman, our third ISR mine, is under construction, and Sweetwater, our fourth ISR mine and next production platform, is being readied for construction. ... Powder River Basin, Wyoming, Hub-and-Spoke ISR Operations Hub: Irigaray Central Processing Plant (“CPP”); Spokes: Christensen Ranch and Ludeman Christensen Ranch produced 47,964 pounds of precipitated uranium and dried and drummed U3O8 ... South Texas Hub-and-Spoke ISR Operations Hub: Hobson CPP; Spoke: Burke Hollow Burke Hollow produced 32,435 pounds of precipitated uranium and dried and drummed U3O8",
     "publisher": "Uranium Energy Corp",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v11",
+     "by": "second reader, uranium_v12",
      "day": "2026-12-22"
     },
-    "as_of": "2026-12-10"
+    "as_of": "2026-10-31"
    }
   },
   {
@@ -546,18 +546,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs two in situ uranium processing plants in South Texas: Rosita (800,000 pounds a year) and Alta Mesa (1.5 million pounds a year), the second in a 70/30 venture with Boss Energy.",
+    "value": "Owns the Rosita uranium plant in South Texas, with a new satellite at Upper Spring Creek built to feed it, and 70% of the Alta Mesa plant. Alta Mesa's PAA-7 wellfield was finished and shut in August 2026, and another is being built.",
     "pages": [
-     "https://encoreuranium.com/projects/south-texas-operations/"
+     "https://www.sec.gov/Archives/edgar/data/1500881/000162828026073447/encr-20260930.htm"
     ],
-    "said": "Rosita and Alta Mesa Central Processing Plants are currently operating. ... A fully licensed CPP with an operational capacity of 800,000 pounds of U3O8 per year ... Total operating capacity is 1.5 million lbs. per year ... The Alta Mesa ISR Uranium Project operates under a 70/30 joint venture between enCore and Boss Energy Ltd. that is managed by the Company.",
+    "said": "The Company has a 70% interest in the Alta Mesa Central Processing Plant (“CPP”) and Wellfield project ... The Company owns a 100% interest in the South Texas Integrated Projects (Rosita CPP) ... the first phase of construction on the USC - Brown satellite facility was completed. ... the new plant will produce uranium from the first wellfield at the Upper Spring Creek project area. ... Uranium extraction operations have been completed in Wellfield PAA-7. This PAA-7 production area was shut down in August of 2026. ... Wellfield development operations at Alta Mesa PAA-8 are ongoing.",
     "publisher": "enCore Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_companies",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v12",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -587,18 +587,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Mines uranium by in situ recovery in Wyoming at Lost Creek, which it calls the largest such mine at work in the United States (more than 3.5 million pounds made so far), and at Shirley Basin; the two are licensed to produce and process 4.2 million pounds a year together.",
+    "value": "Mines uranium in Wyoming at Lost Creek, where it is also processed, and at Shirley Basin, which began in April 2026 and sends its uranium to Lost Creek. The two are licensed for 4.2 million pounds a year; contracts from 2026 through 2033 cover 6.4 million pounds.",
     "pages": [
-     "https://www.ur-energy.com/news-media/press-releases/detail/410/ur-energy-announces-first-shipment-of-uranium-from-shirley"
+     "https://www.sec.gov/Archives/edgar/data/1375205/000110465926124585/urg-20260930x10q.htm"
     ],
-    "said": "Lost Creek, which is home to the largest operating ISR mine in the U.S., ... It owns and operates the Lost Creek ISR uranium facility in south-central Wyoming, which has produced more than 3.5 million pounds ... Lost Creek and Shirley Basin have combined annual licensed production and toll-processing capacity of 4.2 million pounds",
+    "said": "At Lost Creek, we extract and process uranium oxide (“U3O8”) at the Lost Creek processing plant ... Our second ISR operation in Wyoming, Shirley Basin is a satellite mine and facility ... We commenced initial operations to extract and capture U3O8 at Shirley Basin in April 2026 and commenced transporting U3O8 from Shirley Basin to Lost Creek for processing in August 2026. ... Our combined licensed capacity at Lost Creek and Shirley Basin totals 4.2 million pounds of U3O8 per year. We currently have multi-year sales agreements with 12 global nuclear energy and trading companies with base delivery commitments of 6.4 million pounds of U3O8 from 2026 through 2033",
     "publisher": "Ur-Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v12",
      "day": "2026-12-22"
     },
-    "as_of": "2026-08-20"
+    "as_of": "2026-09-30"
    }
   },
   {

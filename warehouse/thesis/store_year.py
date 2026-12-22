@@ -211,10 +211,15 @@ def policy(changed, actions, fact, by_src, log, most=14):
     # one act on two days (a plan published and approved within weeks, a rule proposed and adopted): the later stands
     out = []
     for x, a in sorted(told_, key=lambda t: t[1]["date"], reverse=True):
-        twin = next((b for b in out if abs((_day(a["date"]) - _day(b["date"])).days) <= 60 and max(share(a["title"], b["title"]), share(b["title"], a["title"])) >= 0.6), None)
+        # (two events of one day are two acts: FERC's two rehearing orders of 22 January 2026, for two operators; time to connect try 5)
+        twin = next((b for b in out if a["date"] != b["date"] and abs((_day(a["date"]) - _day(b["date"])).days) <= 60 and max(share(a["title"], b["title"]), share(b["title"], a["title"])) >= 0.6), None)
         # (a draft whose present state is the approval listed a week later: time to connect, the 2025-2026 plan)
         s = x["ev"].get("state") or {}
         twin = twin or next((b for b in out if s.get("date") and s["date"] == b["date"] and share(b["title"], s.get("what")) >= 0.5), None)
+        # renewable diesel try 5: EPA's 29 exemptions from 1.76 billion credits, lost to a later line that gives neither
+        told_fig = lambda t: set(re.findall(r"\d[\d,.]*\d|\d", str(t))) - {str(y_) for y_ in range(1990, 2100)}      # noqa: E731
+        if twin is not None and len(told_fig(a["title"]) - told_fig(twin["event"]) - set(a["date"].split("-"))) >= 2:
+            twin = None
         if twin is not None:
             log(f"    policy: the act of {a['date']} is told by the line of {twin['date']}: {a['title'][:90]!r}")
             twin["sources"] = list(dict.fromkeys(twin["sources"] + a["sources"]))

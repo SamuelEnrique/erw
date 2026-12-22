@@ -116,6 +116,17 @@ def rounds_of_table(players, rounds, corp_keys, log, texts_of=None):
     row as its latest round."""
     equity = re.compile(r"\bseries [a-h]\b|\bseed\b|\bventure\b|\bequity (?:round|investment|financing)\b|\bgrowth (?:round|investment)\b", re.I)
     for p in players:
+        # queue and time to connect try 5: "Series A, USD 28 million, 2026" beside a Capital row of March 2026 with its lead
+        name_ = re.match(r"(Series [A-H]|[Ss]eed)\b", str(p.get("round") or ""))
+        same = [x for x in rounds if name_ and isinstance(x.get("date"), str) and re.match(name_.group(1) + r"\b", str(x.get("kind")), re.I) and corp_keys(str(x.get("company"))) & corp_keys(p["name"])
+                and isinstance(x.get("investors"), str) and re.search(r"\(leads?\b", x["investors"]) and not re.search(r"\b(?:co-)?led by\b|\(leads?\b", p["round"])]
+        if len(same) == 1 and isinstance(same[0].get("amount"), str):
+            x = same[0]
+            amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?([\d.,]+(?: [mb]illion)?) USD$", r"\1USD \2", x["amount"])
+            if re.sub(r"[^\d.]", "", amount) and re.sub(r"[^\d.]", "", amount) in p["round"]:
+                p["round"] = round_words({"kind": x["kind"], "amount": amount, "date": x["date"], "investors": x["investors"]})
+                p["sources"] = list(dict.fromkeys([*(p.get("sources") or []), *(x.get("sources") or [])]))
+                log(f"    store: {p['name']}: its latest round takes the day and the lead of its Capital row: {p['round'][:100]!r}")
         if p.get("round") != NO_ROUND_FOUND:
             continue
         mine = [x for x in rounds if isinstance(x.get("date"), str) and equity.search(str(x.get("kind"))) and corp_keys(str(x.get("company"))) & corp_keys(p["name"])]
@@ -276,7 +287,7 @@ def notes(r, lst):
     for p in lst.get("plants") or []:
         cell = p.get("owner")
         if checked(cell):
-            ids = _register(r, cell, f"{cell.get('publisher') or p['plant']}: {p['plant']}", f"{p['plant']} is owned by {cell['value']}")
+            ids = _register(r, cell, f"{cell.get('publisher') or p['plant']}: {p['plant']}", f"{p['plant']} " + (cell['value'][:1].lower() + cell['value'][1:] if re.match(r"(?:Founded|Owned|Backed|Held) ", cell['value']) else f"is owned by {cell['value']}"))
             if ids:
                 lines.append(f"- plant: {p['plant']} | {cell.get('role', 'owner')}: {cell['value']} [{', '.join(ids)}]")
     if not lines:
@@ -315,6 +326,10 @@ def _value(row, value):
         kept = re.sub(r"(?<=[.!?]) (?:Owned|Backed) by [^.]*\.(?= [A-Z]|$)", "", line).strip()
         line = kept if len(kept) >= 40 else line
     lead = re.split(r"[,;(]| and ", re.sub(r"^(?:Owned|Backed) by ", "", own))[0].strip().rstrip(".")
+    # EV try 5: IONNA's eight carmakers in its role, and again as "A joint venture of eight automakers: BMW, ..."
+    names_ = [n.strip(" .") for n in re.split(r",| and ", own.split(":", 1)[1])] if ":" in own else []
+    if len([n for n in names_ if n]) >= 3 and all(n in line for n in names_ if n):
+        return line
     return (line + " " + own).strip() if own and lead.lower() not in line.lower() else line
 
 

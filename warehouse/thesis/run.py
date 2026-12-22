@@ -1817,10 +1817,24 @@ def lead_of_rows(rounds, log, neighbors=None):
         when = iso_in_words(str(x["date"]))
         when = when.split(" ", 1)[1] if re.match(r"\d{1,2} [A-Z]", when) else when
         who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named", x["investors"]) else ""
-        who = f", from {who}" if who and len(who) <= 90 else ""
+        # chain 975 (five writers of try 5: "from arranged by Founders First Advisory", "from Centaurus Capital (lead); New System
+        # Ventures (lead)", "from U.S. Department of Energy"): the leads are named as leads, an arranger as one
+        leads_ = [m_.group(1).strip() for m_ in (re.match(r"(.*?)\s*\((?:co-)?leads?\b[^)]*\)", p_.strip()) for p_ in who.split(";")) if m_]
+        who = re.sub(r"\s*\(buyer\)", "", who)
+        if leads_:
+            who = ", led by " + (" and ".join([", ".join(leads_[:-1]), leads_[-1]]) if len(leads_) > 1 else leads_[0])
+        elif re.match(r"arranged by\b", who):
+            who = ", " + who
+        else:
+            who = f", from {'the ' if re.match(r'U\.?S\.? (?:Department|Government)', who) else ''}{who}" if who and len(who) <= 90 else ""
         now_ = re.search(r"\b(?:raised|enlarged|increased) to ((?:about |up to |more than )?USD [\d.,]+ (?:million|billion))(?: on (\d{1,2} [A-Z][a-z]+ \d{4}))?", str(x["kind"]))
         if now_:      # both crude readers: Japan's loan led at its first USD 104 million, "raised to about USD 283 million" in its own row
             when += f", since raised to {now_.group(1)}"
+        # (curtailment try 5: the whole Crusoe expects of its Series F, told as money raised; EV: a facility of "a minimum" of 130 million)
+        if re.search(r"\banticipated\b|\bexpected total\b|\btotal (?:is )?expected\b", str(x["kind"])):
+            when += ", the whole it anticipates and not the part closed"
+        if re.search(r"\ba minimum\b", str(x["kind"])) and re.match(r"USD", amount):
+            amount = "at least " + amount
         kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0]
         kind = re.split(r",(?!\d{3})", kind)[0].strip()      # home solar try 3: "agreements of 38," for 38,706
         with_ = re.search(r"\b(?:counted )?together with (an? [^,;()]*\bgrants?\b)", str(x["kind"]), re.I)      # both renewable diesel readers of try 4: USD 47 million of a round and a UK grant, told as the round's
@@ -1834,7 +1848,7 @@ def lead_of_rows(rounds, log, neighbors=None):
         return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {'that of the j' + x['company'][1:] if x['company'].startswith('Joint venture') else x['company'] + ("'" if x['company'].endswith('s') else "'s")}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
-    not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to|terms not settled|not settled|waiting on|announced national|possible|no firm offer|in (?:advanced )?talks)\b", re.I)
+    not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to|terms not settled|not settled|not (?:yet )?final|waiting on|announced national|possible|no firm offer|in (?:advanced )?talks)\b", re.I)
     waits = [x for x in dated if not_yet.search(str(x["kind"]))]
     dated = [x for x in dated if x not in waits]
     private_payer = re.compile(r"\b(?:CAISO|ERCOT|Independent System Operator)\b")      # curtailment try 4: a grid operator's guarantee is no public money
@@ -1842,7 +1856,7 @@ def lead_of_rows(rounds, log, neighbors=None):
     # chain 975 (biodiesel try 2: an equity round led as the largest public award, for a ministry among its seven investors; LNG
     # try 3: notes sold by private placement led as the largest private round): shares are private money, paper is not a round
     paper = re.compile(r"\b(?:notes?|bonds?|loans?|facility|debt)\b", re.I)
-    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
+    shares_ = lambda x: re.search(r"\bseries [a-h]\b|\bseed\b|\bequity (?:round|raise|investment|financing|commitments?|and (?:a )?(?:credit|loan|debt))|\bgrowth investment\b|^investment\b", str(x["kind"]), re.I) is not None      # noqa: E731
     public = [x for x in dated if not re.search(r"\b(?:amended|reduced|cut)\b", str(x["kind"]), re.I) and not shares_(x) and not private_payer.search(str(x["investors"])) and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")]
     replaced = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*)\b", re.I)
     # (nor is a joint venture of two listed companies a round: reader b of home solar try 3, Sunrun and HASI)
@@ -1851,8 +1865,8 @@ def lead_of_rows(rounds, log, neighbors=None):
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
     cut_rows = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and (re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I))]
     # chain 975 (renewable diesel try 3: Montana Renewables' reduced loan led twice, as the largest public commitment and as the largest other deal)
-    other = [x for x in dated if x not in public and x not in private and x not in cut_rows and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]
-    reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I)]
+    other = [x for x in dated if x not in public and x not in private and x not in cut_rows and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b|^(?:acquisition|purchase|merger|sale)\b", str(x["kind"]), re.I))]      # LNG try 5: Chart, bought for USD 14.8 billion "debt repayment included"
+    reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I) and not re.search(r"\b(?:first|second|third|last) part\b", str(x["kind"]), re.I)]      # renewable diesel try 5: the second part of a loan, USD 34 million of 815.8, as the largest commitment
     most_ = lambda rows: max((max(usd_amounts(x["amount"]) or [0]) for x in rows), default=0)      # noqa: E731
     cut_ = of(reduced, "public commitment, which was cut in the year,") if reduced and most_(reduced) > 2 * most_(public) else None      # both EV readers: a guarantee of USD 750 million under a lead of USD 150 million
     said = [y for y in (of(private, "equity round" if private and all(shares_(x) for x in private) else "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, ("other closed deal" if private or public else "closed deal") if most_(waits) > most_(other) else "other deal" if private or public else "deal")) if y]
@@ -2836,7 +2850,7 @@ NOT_A_RECIPIENT = re.compile(r"^(?:Applicants?|Recipients?|Awardees|Selectees|Mu
                              r"|^[^|]*\b(?:Program|Programme|Initiative|recipients|applicants|projects|consortia)\b[^|(]*(?:\([^|]*\))?\s*\|"
                              r"|\b(?:funding|grant) opportunit|\bappropriation\b", re.I)
 # a bracketed remark of the writer's about its own notes ("(not named in the notes)", "(stage not independently confirmed)")
-_REMARK = re.compile(r"\s*\([^)]*\b(?:the notes|not (?:independently )?confirmed|not named|not stated|unconfirmed)\b[^)]*\)", re.I)
+_REMARK = re.compile(r"\s*\((?![^)]*\b(?:anticipated|expected|planned)\b)[^)]*\b(?:the notes|not (?:independently )?confirmed|not named|not stated|unconfirmed)\b[^)]*\)", re.I)
 # the writer's own machinery, never a reader's words: "The passages report that ..." is written as what they report
 _TOOL_SPEAK = re.compile(r"^(?:The|These) (?:cited )?(?:passages?|sources?|notes) (?:also )?(?:reports?|states?|says?|notes?|shows?|adds?|indicates?) (?:that )?", re.I)
 _NOT_A_NAME = {"The", "And", "For", "From", "Since", "Until", "Over", "Under", "About", "Around", "Nearly", "Almost", "Some", "With", "After",
@@ -3179,7 +3193,7 @@ _DISPUTE = re.compile(r"\b(?:arbitrat\w*|damages|lawsuits?|litigation|suits? (?:
 def unsized_dispute(risk):
     """Chain 930: True for a risk row about one dispute with no amount in its How and a Not known that asks its size."""
     text = f"{risk.get('risk', '')} {risk.get('how', '')}"
-    if not _DISPUTE.search(text) or re.search(r"(?:USD|US\$|\$|EUR|GBP)\s?\d", risk.get("how") or ""):
+    if not _DISPUTE.search(text) or re.search(r"(?:USD|US\$|\$|EUR|GBP)\s?\d", text):      # chain 975 (LNG try 5: BP's USD 3.7 to 6.0 billion stood in the risk's own words)
         return False
     return bool(re.search(r"\b(?:size|amount|how much|scale|value) of\b|\bhow (?:much|large)\b|\bdamages\b", risk.get("not_known") or "", re.I))
 
@@ -3417,6 +3431,10 @@ def unit_figure_off_series(text, s, log, where):
             if unit == "MW":      # storage try 2: "48 GW of operating battery storage as of April 2026" beside 49,100 MW drawn
                 off += [f"{g} GW (in MW)" for g in (m.group(1) for m in re.finditer(r"(?<![\w.,-])(\d[\d,]*(?:\.\d+)?)\s*GW\b", sent))
                         if not any(abs(float(g.replace(",", "")) * 1000 - float(v)) <= 500 for v in pts)]
+            # chain 975 (queue and time to connect try 5: "over 750 GW withdrew in 2025", cut under a chart of new requests)
+            leaves = re.compile(r"\bwithdr[ae]w\w*|\bleft the queues?\b|\bretir\w+|\bcancel\w+", re.I)
+            if off and leaves.search(sent) and not leaves.search(clean(s.get("title", ""))):
+                off = []
             if off and len(named) >= 2:
                 log(f"    {where}: a sentence writes {', '.join(off)} {unit} for the series' measure, no value of its series; not written: {sent[:140]!r}")
                 continue
@@ -3459,6 +3477,9 @@ def pages_of_the_fact(trends, series_ids, r, log):
         held = figures(erw[own]["result"])
         whole = {str(round(float(h))) for h in held if re.fullmatch(r"\d+(?:\.\d+)?", h)} | {f"{float(h):.{p}f}" for h in held if re.fullmatch(r"\d+(?:\.\d+)?", h) for p in (1, 2, 3)}
         others = [{f for f in figures(sent) if len(f) >= 3 and f not in held and f not in whole} for sent in sentences(text)]
+        # a figure in words ("a gain of nearly sixteen thousand", EV try 5) is held by no series as text: its page stays
+        if re.search(r"\b(?:one|two|three|four|five|six|seven|eight|nine|ten|\w+teen|\w+ty|hundred)[ -](?:thousand|million|billion)\b", text, re.I):
+            continue
         # a sentence with no figure of the series is told from a page (home solar: the credit that ended on 31 December 2025)
         if any(not o and not any(f in held or f in whole for f in figures(sent) if len(f) >= 3) for o, sent in zip(others, sentences(text))):
             continue
@@ -4008,11 +4029,18 @@ def year_so_far(title, fact, s, log, where):
         return title, fact
     way = "higher" if year > 0 else "lower"
     span = f"January to {MONTHS[m - 1]}"
-    pct = clean(s["unit"]).lower() in ("pct", "percent", "%")
+    pct = clean(s["unit"]).lower() in ("pct", "percent", "%", "ratio")
+    if pct:
+        # chain 975 (the writer of curtailment try 5: "84.3%, against 90.3%", the months' shares averaged as if a month of 21,446 MWh
+        # weighed as much as one of 1,361,346; the year's own share fell from 83.8 to 82.7): shares are counted, never averaged
+        n_ = sum((a - b) * year > 0 for a, b in zip(this, then))
+        if n_ <= m / 2 or re.search(r"\bof the (?:\w+ )?months\b", fact):
+            return title, fact
+        fact = f"{fact.rstrip()} In {n_} of the {m} months from {span} {y} it stood {way} than in the same month of {y - 1}."
+        log(f"    {where}: the latest month and most of the year so far run opposite ways; the months are counted, their shares not averaged")
+        return f"{title.rstrip('.')}, though {way} in {n_} of the year's {m} months", fact
     if not re.search(r"\bJanuary to\b", fact):
-        a, b = sum(this) / m, sum(then) / m
-        fact = fact.rstrip() + (f" The average of the months from {span} {y} was {a:,.1f}%, against {b:,.1f}% in the same months of {y - 1}." if pct
-                                else f" Over {span} {y} it was {abs(year) * 100:,.0f}% {way} than in the same months of {y - 1}.")
+        fact = fact.rstrip() + f" Over {span} {y} it was {abs(year) * 100:,.0f}% {way} than in the same months of {y - 1}."
     log(f"    {where}: {MONTHS[m - 1]} and the year so far run opposite ways ({month:+.0%}, {year:+.0%}); both are told")
     return f"{title.rstrip('.')}, though {way} over {span}", fact
 
@@ -5476,7 +5504,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             log(f"    company {name}: nothing of its line is in a cited passage; the row is left out")
             continue
         if re.match(r"(?:Its|Their) ", row["value"]):      # chain 825: a line read alone names whose it is
-            row["value"] = f"{name}'s " + row["value"].split(" ", 1)[1]
+            row["value"] = re.sub(r"\s*\([^)]*\)$", "", name) + "'s " + row["value"].split(" ", 1)[1]
         asked = clean(p.get("latest_round", ""))
         if status != "Public":
             rids = keep(p.get("latest_round_sources"))
