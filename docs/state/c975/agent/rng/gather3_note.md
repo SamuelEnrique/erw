@@ -1,6 +1,6 @@
 # rng, first half for version 3: note (editor, rng 3, 22 December 2026)
 
-Fill: `gather3.json`, 26 events (24 new, 2 rewritten: the Transport Project's count, OPAL's bank loan). `fill.py check` clean, exit 0. Web searches spent: 1 answered, 2 refused (allowance used up); all else read directly.
+Fill: `gather3.json`, 27 events (25 new, 2 rewritten: the Transport Project's count, OPAL's bank loan). `fill.py check` clean, exit 0. Web searches spent: 1 answered, 2 refused (allowance used up); all else read directly.
 
 ## The deciding number, and what it says beyond what a reader said
 - D3 RINs separated as used in transport, year to date: 922.0 million (2026) against 807.4 (2025), up 14.2%. All reasons: 1,000.8 against 876.6, up 14.2%. Made by the same two files: 1,290.8 against 1,068.5, up 20.8%. So 77.5% of what was made had been separated, against 82.0% a year before. (Reader b's 79% and 82% set November's separations beside RINs made to October; these are file against file.)
@@ -16,9 +16,11 @@ Store's (a cell now mends it):
 4. Nasdaq (a5, b8): events 16, 17, 20. Montauk's report states the USD 1.00 rule; both trade there.
 5. Waga's Cape May (b4): event 18. Its project list, read whole: 15 US plants under construction, 8 running (my count); the seven US landfills of 2026 are now all in the store.
 6. EIA's 53.1 (a1): the coordinator's table, mended; 2025 is 64,806 million cubic feet.
+- Enbridge's 10% of Divert (a10) was missing: event 27, Enbridge's annual report.
+
 Writing's (the store already has it; I do it in the second half):
 7. Page one and the title set all plants against vehicles (a7, b3); 96% without 80% (b6); section 7 repeats item 6 (a9); density (a9, b9): lighter page one, the separation count in finding 1.
-8. Montauk's finance chief: two events stand in the store. OPAL and Waste Pro, BerQ and PSI Fuels, OPAL's co-chief, Clean Energy's finance chief, Viridi's credits, Enbridge's 10% of Divert, Archaea's 18 million as added capacity: in the store, told badly or not at all.
+8. Montauk's finance chief: two events stand in the store. OPAL and Waste Pro, BerQ and PSI Fuels, OPAL's co-chief, Clean Energy's finance chief, Viridi's credits and Archaea's 18 million as added capacity: in the store, told badly or not at all.
 9. "The company as a whole did not": wrong as a heading. It had an operating loss and a net profit, the profit owed to GreenWave and tax.
 10. OPAL's 45Z agreement of April 2026: the store's event is right as it stands. It is a framework of USD 100 million, not a sale, and names no buyer; the cost of money goes in one place (10.25%, 12%, 9.1%).
 11. Republic's partner: it is in the store by Archaea's own report of 2022 (Lightning Renewables, 60% and 40%).

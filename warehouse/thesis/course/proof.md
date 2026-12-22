@@ -6,7 +6,8 @@ readings hardly a figure was wrong, and the points went on conclusions: "most of
 left out of the total; "high water does not explain the rise" from a page that says in its next lines that imports of water power rose; awards due over
 ten years told as money "paid"; a first-page date that a section below doubts.
 
-You have the report, its figures file and the store, which holds the passages. No web search, and open no page. About 20 minutes.
+You have the report, its figures file and the store, which holds the passages. No web search. You open a page for one
+thing only, step 4's sentences. About 25 minutes.
 
 ## What to do
 
@@ -23,7 +24,13 @@ You have the report, its figures file and the store, which holds the passages. N
 2. Then the same for the bold claims of the other sections, the words around each table, and the last section's questions: is one of them answered in the store?
 3. Every company in a total or a list: does the report say what it does? Every plant: its buyer, when the store gives one? Every round: its sum, when the
    store gives one?
-4. Any sentence that a stranger must read twice, and any name or term used before it is explained: quote it.
+4. Every sentence that says a thing is not given, not known, undated, without a cause, or "the only one": the store holds passages, not whole pages, so the page
+   itself may say it. Open each page the sentence cites (`python warehouse/thesis/read_page.py ADDRESS --find "word|word"`, the address from the sources file; most
+   are read from the copy kept) and look. Diesel's first report said a pipeline had "no date given" and that "the pages cited give no cause" for a fall: the cited
+   release gave 2029, and the cited forecast gave two causes. Its first reader stopped at both. Look also at the title of each page a first-page finding rests on:
+   a report that leaves out its main source's headline fails too. What the page says and the store does not: quote it with its address, for the next gathering;
+   the smallest true rewording now is to take the "not given" out.
+5. Any sentence that a stranger must read twice, and any name or term used before it is explained: quote it.
 
 ## What to write
 

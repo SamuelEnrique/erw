@@ -3999,22 +3999,6 @@
    }
   },
   {
-   "name": "wdr",
-   "figure": "3.5",
-   "what": "Average connection cost of withdrawn projects as a multiple of completed ones",
-   "how": "a/b",
-   "in": {
-    "a": [
-     671,
-     "S89"
-    ],
-    "b": [
-     194,
-     "S89"
-    ]
-   }
-  },
-  {
    "name": "mwh",
    "figure": "201,480",
    "what": "MWh a year of a 100 MW solar plant",
@@ -4292,22 +4276,6 @@
    "in": {
     "a": [
      "tsall",
-     "all"
-    ],
-    "b": [
-     "add_tx",
-     "2025"
-    ]
-   }
-  },
-  {
-   "name": "t27",
-   "figure": "1.9",
-   "what": "Signed capacity due in 2027 as a multiple of what Texas started in 2025",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "ts27",
      "all"
     ],
     "b": [
@@ -4772,6 +4740,80 @@
      "the MW of the example plant"
     ]
    }
+  },
+  {
+   "name": "stall",
+   "figure": "29,900",
+   "what": "USD a request: Bonneville's first group study at its own estimate for the whole",
+   "how": "a*10**6/b",
+   "in": {
+    "a": [
+     5,
+     "S87"
+    ],
+    "b": [
+     167,
+     "S87"
+    ]
+   }
+  },
+  {
+   "name": "p3",
+   "figure": "9.1",
+   "what": "USD million: a year's output at a contract price of USD 45 per MWh",
+   "how": "a*b/10**6",
+   "in": {
+    "a": [
+     "mwh"
+    ],
+    "b": [
+     45,
+     "S28"
+    ]
+   }
+  },
+  {
+   "name": "p4",
+   "figure": "16.1",
+   "what": "USD million: a year's output at a contract price of USD 80 per MWh",
+   "how": "a*b/10**6",
+   "in": {
+    "a": [
+     "mwh"
+    ],
+    "b": [
+     80,
+     "S28"
+    ]
+   }
+  },
+  {
+   "name": "cye1",
+   "figure": "1.3",
+   "what": "Years of sales in the lower connection bill at the upper contract price elsewhere",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "con1"
+    ],
+    "b": [
+     "p4"
+    ]
+   }
+  },
+  {
+   "name": "cye2",
+   "figure": "2.4",
+   "what": "The same at the lower contract price elsewhere",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "con1"
+    ],
+    "b": [
+     "p3"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -4795,6 +4837,10 @@
   {
    "said": "The figures of what only the press or a data vendor tells",
    "why": "A sentence on method: the notes of the three searches name each press report and why its own page gave nothing."
+  },
+  {
+   "said": "How much of the second had begun in the tax sense is not known",
+   "why": "T5 gives EIA's stage of building and no tax date; S146 and S159 give estimates for wind and solar as a whole, made on other bases and not for the list. No passage of the store splits the list's 57.6 GW by the day building began for tax."
   }
  ]
 }

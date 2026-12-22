@@ -10,7 +10,7 @@ Geography United States | written 22 December 2026 | 138 sources cited | every f
 4. **In spring 2026 most of California's cut sat behind full lines, as filed.** CAISO filed 85 percent [a] of the April and May cut as local, a label that can also hide oversupply. The rest, about 7,257 MWh [a] a day, could have been taken by a store anywhere in the area; the batteries on the federal list of planned plants would hold over five times [a] that. On the average May day those already running took in 83 to 96 percent [a] of their rated energy, depending on whether the rating counts energy taken in or given back. The approved upgrade of the main north-south path is due in 2035. (Sections 4.2 to 5) [T1] [T2] [T3] [T4] [S110] [S99]
 5. **The one contract price found for surplus power is now paid inside one company.** Soluna's Dorothy data centers in Texas pay USD 20.70 per MWh when the wind farm beside them cannot export or its price is zero or below. Soluna bought that farm in April 2026, so what a stranger would pay is not shown. Its own Bitcoin mining, a use that can be cut back on request, lost USD 2.0 million in January to September 2026, and hosting other miners left USD 2.4 million [a], both before head-office costs; a Kentucky site on grid power is in both, and about USD 870 thousand of the hosting revenue came once. (Section 3.2) [S23]
 6. **Texas approved three data centers behind the meters of wind and solar plants in 2026.** They come to 705 MW [a]: two at the 265.5 MW Goodnight wind farm, where 260 MW more wind is planned, and one at a 204 MW solar plant. Power can be a small line for an AI tenant: at the Soluna site, where one company controls landlord and tenant, a year of it at the curtailed price would be about 10 percent [a] of the rent; the real bill will differ, since that price holds only in curtailed hours. (Sections 3.2 and 6.3) [S74] [S196] [S5]
-7. **The largest round with a published sum went to a builder of AI data centers, not to a company that stores or moves power.** Crusoe, whose data centers are to stand behind the Goodnight wind farm's meter, raised USD 3.9 billion for its whole business. Eight others with firm dollar sums raised USD 3,096 million [a] together, part of it an earlier convertible note; five that make or own stores of power took USD 2,632 million [a] of that. Rune, which says it puts computers at solar plants, gives no sum on its own pages; SiliconANGLE reported a round in September 2026. (Sections 6.3 and 7) [S47] [S206] [S207]
+7. **The largest round with a published sum went to a builder of AI data centers.** Crusoe, whose data centers are to stand behind the Goodnight wind farm's meter, raised USD 3.9 billion for its whole business. Eight others with firm dollar sums raised USD 3,096 million [a] together, part of it an earlier convertible note; five that make or own stores of power took USD 2,632 million [a] of that. Rune, which says it puts computers at solar plants, gives no sum on its own pages; SiliconANGLE reported a round in September 2026. (Sections 6.3 and 7) [S47] [S206] [S207]
 
 ## 2. What this report covers
 
@@ -161,7 +161,7 @@ For January to November 2026 as a whole the local share was 83 percent; in 2024 
 | Of the whole, filed as local | 1,478 | 79 |
 | Of the whole, filed as a surplus of the whole area | 385 | 21 |
 
-Source: [T1]. The groups of months add up to the whole; the last three rows overlap with them. After May nearly all of the rise fell in June, 344 thousand MWh [a], and November, 274 thousand [a].
+Source: [T1]. The groups of months add up to the whole; the last three rows overlap with them. After May nearly all of the rise fell in June and November.
 
 No cited page divides the rise among its causes. On record:
 
@@ -172,7 +172,7 @@ No cited page divides the rise among its causes. On record:
 
 That wind and water from outside took room from California's solar power is this report's inference. The monitor gives those flows as averages over all hours and does not tie them to the cuts, and CAISO's own area still sent out more than 2,300 MW on net at midday in May and June through the real-time Western market alone [S21].
 
-SunZia is about 3,650 MW as a whole [S191]; the monitor counted 3,500 MW in spring [S21]. CAISO put its own part at 2,100 MW in July [S92] and 3,167 MW in December [S31].
+SunZia is about 3,650 MW as a whole [S191]; CAISO put its own part at 2,100 MW in July [S92] and 3,167 MW in December [S31].
 
 November stands apart. The cut was 301 thousand MWh against 27 thousand a year before; 109 thousand of the 301 was wind [T1]. Nearly all of the solar part was filed as local, and prices were almost never below zero [S27]. No cited page says why.
 
@@ -200,7 +200,7 @@ Neighbors take a smaller part. Trade in the real-time Western market avoided 333
 
 Source: [T3], Pacific time, averages over the days of the month.
 
-In May charging peaked in the hour from noon, at 45 percent [a] of the fleet's power rating, and then fell, while the cut held at about 4,700 to 5,100 MW until 5 p.m. The fleet was rated at 16,087 MW and 55,016 MWh that month [T4], and it took in 52,864 MWh [a] on the average day. That is 96 percent [a] of the rating if it counts energy taken in, and 83 percent [a] if it counts energy given back. The two counts, one federal and one CAISO's, may not hold the same batteries.
+In May charging peaked in the hour from noon, at 45 percent [a] of the fleet's power rating, and then fell, while the cut held at about 4,700 to 5,100 MW until 5 p.m. The fleet was rated at 16,087 MW and 55,016 MWh that month [T4], and it took in 52,864 MWh [a] on the average day. That is 96 percent [a] of the rating if it counts energy taken in, and 83 percent [a] if it counts energy given back. The two counts may not hold the same batteries.
 
 Of the 2,908,983 MWh [a] cut in April and May, CAISO files 442,669 MWh [a], or 15 percent [a], as a surplus of the whole area. The rest, 85 percent [a] as filed, could have been taken only by a store on the plant's side of the full line.
 
@@ -213,7 +213,7 @@ Of the 2,908,983 MWh [a] cut in April and May, CAISO files 442,669 MWh [a], or 1
 | 2025 | 14.28 | 24.47 |
 | 2026 | 14.18 | 23.11 |
 
-Source: [T6]; real-time prices weighted by the hours in which the solar fleet of each grid produced [a]. California's 2023 is July to December; 2026 is January to November. The power that was cut is not in it, and neither are contracts, capacity or tax credits.
+Source: [T6]; real-time prices weighted by the hours in which the solar fleet of each grid produced [a]. California's 2023 is July to December; 2026 is January to November. Cut power, contracts, capacity and tax credits are not in it.
 
 A plant behind a full line sells below the hub: ERCOT's market monitor puts what solar plants were paid in 2025 at USD 21 [S105], against USD 24.47 [a] here. In the twelve months to October 2026 real-time prices were below zero in 12.04 percent of hours at ERCOT's West hub and 1.54 percent at Houston, and in 12.76 percent at the Southern California hub and 6.24 percent at the Northern one [T8].
 
@@ -243,20 +243,20 @@ For 2026 there is one glimpse. On 18 March, at 10:33, renewable plants reached a
 | 2027 | EDAM: four more members join | 4,536 MW planned, about 15,707 MWh [a]; Cormorant, 1,000 MWh, among the named projects | Arevon and others [T4] [S120] [S46] |
 | 2028 | EDAM: three more members; new governance of the Western markets | 3,448 MW planned, about 11,941 MWh [a]; Denali, 400 MWh; Manning, a substation LS Power is building in Fresno County, June; SWIP-North, a line from Idaho to Nevada that links to CAISO's grid | Ormat, LS Power and others [T4] [S162] [S133] [S134] [S56] [S31] [S35] [S11] |
 | 2029 | Buttonbush, 3,200 MWh, sold to Pacific Gas and Electric if approved; Rexford 2, 800 MWh, sold to Clean Power Alliance, by 1 May | 725 MW planned, about 2,511 MWh [a] | Avantus [T4] [S18] [S77] |
-| 2030 to 2032 | California suppliers must add 2,000 MW of capacity a year; in all, 1,500 MW must be eight-hour storage or clean plants able to run 80 percent of the time | 550 MW and 214 MW planned for 2030 and 2031, about 1,905 MWh [a] and 740 MWh [a] | [S126] [T4] |
+| 2030 to 2032 | California suppliers must add 2,000 MW of capacity by 2030 and as much again by 2031 and by 2032; 1,500 MW must be eight-hour storage or clean plants able to run 80 percent of the time | 550 MW and 214 MW planned for 2030 and 2031, about 1,905 MWh [a] and 740 MWh [a] | [S126] [T4] |
 | 2035 | The plan models 4,634 GWh cut in the year, 2.10 percent of what the plants could make, 1,315 GWh of it offshore wind; for 2040, 18,177 GWh, 6.15 percent, of it 6,658 GWh around Fresno | Gates-Los Banos upgrade, USD 150 million; a new 500 kV line, Windhub to Tesla, is still to be studied | CAISO [S59] [S99] |
 
 Source for the planned MW: the federal inventory of October 2026 [T4]. It gives no MWh for planned plants; those here use the present fleet's 3.46 hours. The named projects may be on the same list, though not all are: those due in 2029, 4,000 MWh [a], come to more than its figure for that year.
 
 - **By CAISO's label the spring cut splits in two.** Of the 47,688 MWh [a] cut on the average April and May day, 7,257 MWh [a] was filed as a surplus of the whole area, which a store anywhere in it could have taken. For the other 40,431 MWh [a], as filed, a new store helps only behind the full line. The batteries on the federal list come to 11,378 MW, about 39,401 MWh [a], of which 18,904 MWh [a] is under construction: over five times [a] the first part, less than the whole.
 - **In 2026 April and May stood far above the other months.** March lost 24,981 MWh [a] a day, June 20,003 [a], July to October 6,058 [a] and November 10,042 [a]. In 2025 March was the highest month.
-- **The lines come later.** The Manning substation and the SWIP-North line are due in 2028; the approved upgrade for Path 15, the main north-south path, is nine years off [S134] [S31] [S99].
+- **The named lines are due from 2028 on.** The Manning substation and the SWIP-North line are due in 2028; the approved upgrade for Path 15, the main north-south path, is nine years off [S134] [S31] [S99].
 
 **2026 against the plan for 2035.** January to November 2026 stands 21 percent [a] above the plan's 4,634 GWh, or 4.6 million MWh. Without the 1,315 GWh from an offshore wind zone, Diablo Canyon, that is not built, the plan has 3,319 GWh [a], and 2026 stands 69 percent [a] above. The plan's plants could make far more power, 220,862 GWh a year [S59], so the rates differ more: 2.10 percent there, 6.5 percent [a] in January to October 2026. It models a later grid with other lines, so none of this proves it wrong. In April 2026 one offshore wind developer agreed to give up its lease in the Morro Bay area; California has asked a court to strike that deal down [S107] [S109].
 
 ## 6. Who is where
 
-Status, owner and money are as the companies, their investors or their advisers give them. CAISO, a nonprofit, runs California's grid and the Western markets [S103].
+Status, owner and money are as the companies, their investors or their advisers give them.
 
 ### 6.1 Owners of wind and solar plants
 
@@ -346,8 +346,8 @@ The two Goodnight loads, 525 MW [a], would about match the wind's rating once th
 
 What it shows:
 
-- **Crusoe's one round is larger than eight others together.** The eight, from Base Power to GridCARE in the table, raised USD 3,096 million [a], against its USD 3.9 billion. The total counts only rounds whose sum a page of the company, its investor or its adviser gives: LineVision's ceiling, Heimdall Power's kroner, Rune and Lancium are out. Hydrostor's 230 million is in whole, though part of it is an earlier convertible note.
-- **Five of the eight, which make or own stores of power, took USD 2,632 million [a].** They are Base Power, Form Energy, Antora, Hydrostor and Lunar Energy. Antora and Hydrostor describe surplus or excess power as what they store.
+- **Crusoe's one round is larger than eight others together.** The eight, from Base Power to GridCARE in the table, raised USD 3,096 million [a]. The total counts only rounds whose sum a page of the company, its investor or its adviser gives: LineVision's ceiling, Heimdall Power's kroner, Rune and Lancium are out. Hydrostor's 230 million is in whole, though part of it is an earlier convertible note.
+- **Five of the eight took USD 2,632 million [a].** They make or own stores of power: Base Power, Form Energy, Antora, Hydrostor and Lunar Energy. Antora and Hydrostor describe surplus or excess power as what they store.
 - **Two owners, Arevon and Jupiter, closed USD 2,886 million [a] of financing for projects.** It is not all loans, nor all money paid out, nor all in the two grids of this report: of Jupiter's 1.4 billion, USD 794 million [a] is for Texas alone, 294 million for Michigan alone and 281 million for both [S50]. Company credit of USD 2,005 million [a] is a separate thing, and most of it is a limit, not money drawn; Crusoe's facility with Neuberger [S48] is not in it.
 - **Soluna is paying to move power from Bitcoin to AI.** Its partner at Dorothy 2 and Kati 1, 131 MW [a] together, gives up its stakes there for USD 10 million, 4.0 million of it at closing, and minority stakes in three AI projects, due only when each is cleared to be built [S9] [S182]. That gives no price per MW.
 
@@ -356,10 +356,10 @@ What it shows:
 | Date | Measure | What it does to the surplus | Where it stands |
 |---|---|---|---|
 | 20 June 2025 | Texas Senate Bill 6 | A new load of 75 MW or more behind an existing plant's meter needs the state commission's approval [S148] [S205] | Law. Rule 25.205 of 26 March 2026 gives ERCOT 120 days to study a plan and the commission 60 more to decide [S202] [S203]; its reach is before a court [S75] |
-| 4 July 2025 | Public Law 119-21 | Wind and solar begun after 4 July 2026 lose the clean electricity credits if placed in service after 2027; storage does not [S80] | The date has passed. |
+| 4 July 2025 | Public Law 119-21 | Wind and solar begun after 4 July 2026 lose the clean electricity credits if placed in service after 2027; storage does not [S80] | The date has passed |
 | 1 May 2026 | EDAM | Plans flows between areas a day ahead [S103]; PacifiCorp's western area took about 300 MW from CAISO's in the sunny hours of May and June [S21] | Saved its members more than USD 32.7 million in five months [S31] |
 | 19 May 2026 | CAISO 2025-2026 Transmission Plan | Recommends 38 projects at USD 6.7 billion, among them more room on the full north-south path [S96] [S99] | Approved [S59] |
-| 18 June 2026 | ERCOT's Batch Zero | Studies requests of 75 MW or more as one group, with a path for users who accept cuts when local lines are full [S82] | Report due 8 October 2027 [S6]. |
+| 18 June 2026 | ERCOT's Batch Zero | Studies requests of 75 MW or more as one group, with a path for users who accept cuts when local lines are full [S82] | Report due 8 October 2027 [S6] |
 | 3 August 2026 | Governor Abbott's letter | Held up new large data centers, those beside wind and solar plants included, while they were audited [S67] | ERCOT ended its pause on 18 December 2026 for the loads that passed and whose place on the grid was kept from earlier studies [S3] [S208] |
 
 ## 9. The last twelve months, in order of weight
@@ -368,7 +368,7 @@ What it shows:
 2. **May 2026:** 1,449 thousand MWh [a] cut in one month, with prices below zero in 22.03 percent of five-minute intervals, against 452 thousand [a] and 10.08 percent in May 2025 [T1] [S28] [S106].
 3. **April to June 2026:** power from SunZia began to reach CAISO in April [S89], and its 550-mile line was energized in June [S31].
 4. **November 2026:** 301 thousand MWh [a] cut, against 27 thousand [a] a year before [T1].
-5. **1 May 2026:** EDAM opened with PacifiCorp; Portland General Electric followed on 1 October [S103] [S35].
+5. **1 May 2026:** EDAM opened with PacifiCorp [S103].
 6. **24 July and 15 October 2026:** Texas approved a second data center behind the Goodnight wind farm's meter, and a first one behind a solar plant's [S74] [S196].
 7. **27 August 2026:** CAISO's updated plan put the 2035 cut at 4,634 GWh and said Path 15 needs a further line [S59].
 8. **3 August to 18 December 2026:** Texas paused new large data centers, audited them and let part of them go on [S67] [S3].
