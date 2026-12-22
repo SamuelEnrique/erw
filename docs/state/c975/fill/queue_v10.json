@@ -140,48 +140,6 @@
    }
   },
   {
-   "gap": "",
-   "date": "2026-06-09",
-   "what": "The cost of grid upgrades separated the projects that left the queues in 2026 from those that stayed, GridTracker found. In one region, after the first study results, the projects that left faced a median of USD 655 per kW, against USD 244 for those that stayed. They had been charged about two-thirds of the upgrade costs of their study group.",
-   "kind": "record or published count",
-   "parties": "GridTracker",
-   "law": false,
-   "rank": 1,
-   "url": "https://newsletter.interconnection.fyi/p/gridtracker-update-massive-spp-withdrawals",
-   "title": "GridTracker Update: Massive SPP Withdrawals, 5% Safe Harbor is Back (Maybe?), and More",
-   "said": "Jun 09, 2026 ... After Phase 1 results were posted, they had 15 business days to advance into the next study phase or withdraw. ... Nearly half the cluster's projects ... withdrew. As we predicted in our March report, the withdrawn projects were largely those which faced the highest upgrade costs. Withdrawn projects had a median allocated cost of $655/kW versus $244/kW for those that stayed. ... Of the cluster's $30.2 billion in allocated costs, roughly $19.3 billion, about two-thirds, was allocated to projects that have now exited.",
-   "publisher": "GridTracker (Interconnection.fyi)",
-   "state": {
-    "is": "followed",
-    "date": "2026-11-05",
-    "what": "The gap was wider in another region in October 2026: a median of about USD 530 per kW for the projects that left, against about USD 90 for those that stayed. Cost was not the only cause: about a fifth of the capacity that faced less than USD 150 per kW left as well.",
-    "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
-    "said": "Nov 05, 2026 ... MISO's October 28 data update showed 166 DPP-2022 requests (31 GW) as withdrawn. ... with about $27 billion in allocated network upgrade costs. The 166 projects that withdrew account for about 43% of that capacity but nearly 80% of the costs ($20.8 billion). ... On a per-kW basis, the median withdrawn project faced about $530/kW in upgrade costs, compared with about $90/kW for projects that remained in the queue. ... cost was not the only factor that contributed to developer withdrawal decisions. Even among projects with allocations under $150/kW, about a fifth of capacity withdrew",
-    "publisher": "GridTracker (Interconnection.fyi)"
-   }
-  },
-  {
-   "gap": "",
-   "date": "2026-09-30",
-   "what": "In a third region too the projects that left had the higher grid upgrade costs, GridTracker reported: a median of about USD 356 per kW, against about USD 102 for those still in study. They withdrew by 30 September 2026, about three months after their study results were posted and a deposit tied to each project's share of the costs was asked for.",
-   "kind": "record or published count",
-   "parties": "GridTracker",
-   "law": false,
-   "rank": 2,
-   "url": "https://newsletter.interconnection.fyi/p/queue-update",
-   "title": "Queue Update: Big Withdrawals in PJM, Air Permits Paused in Texas, and More",
-   "said": "TC2, the last of the transitional cycles PJM created to clear its legacy queue backlog. ... mostly projects that originally entered the queue in 2020 and 2021. Seventy-five TC2 projects totaling about 6 GW withdrew by September 30, about three months after PJM posted their Phase II study results and asked developers to post a readiness deposit tied to their share of network upgrade costs. ... Their median allocation was about $356/kW, compared with about $102/kW for projects still in study ... TC2 has now lost about two-thirds of its capacity across three waves of withdrawals",
-   "publisher": "GridTracker (Interconnection.fyi)",
-   "state": {
-    "is": "still open",
-    "date": "2026-10-07",
-    "what": "The costs of the projects that remain may change, because the group is to be studied again without those that left.",
-    "url": "https://newsletter.interconnection.fyi/p/queue-update",
-    "said": "Oct 07, 2026 ... The projects that remain may see their allocations change in Phase III, as PJM restudies the cluster without the recently withdrawn projects.",
-    "publisher": "GridTracker (Interconnection.fyi)"
-   }
-  },
-  {
    "gap": "The large load that ERCOT must still study in Batch Zero fel",
    "date": "2026-12-10",
    "what": "The large load in ERCOT's Batch Zero fell about 7% in three months, from 194.3 gigawatts (GW, a thousand megawatts each) in 362 projects on 3 September 2026 to 180,072 megawatts (MW) in 344 on 10 December. The part that must still be studied fell from 127.9 GW in 158 projects to 107,296 MW in 136. ERCOT is the Electric Reliability Council of Texas, the grid operator, and Batch Zero is its one-time study of projects of 75 MW or more that seek to connect. An audit that the governor of Texas had asked for disqualified 18 of the loads, for 11,237 MW.",
