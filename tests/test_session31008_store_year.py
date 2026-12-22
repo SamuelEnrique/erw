@@ -416,6 +416,27 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         s = {"freq": "P1M", "unit": "MWh", "points": [("2024-11-01", 142.0), ("2025-11-01", 22.7), ("2026-11-01", 192.6)]}
         self.assertEqual(R.low_base("747% more.", s, lambda *_: None, "t"), "747% more. November 2025 was itself a low month: against November 2024, November 2026 was 36% higher.")
 
+    def test_what_the_writers_of_diesel_and_lng_listed(self):
+        import run as R
+        import money as MN
+        s = {"freq": "P1M", "unit": "count", "points": [(f"{y}-{k:02d}-01", 100e6 + y * 1000 + k) for y in (2025, 2026) for k in range(1, 12)]}
+        self.assertTrue(R.states_latest("725 million credits", {"points": [("2026-11-01", 724773492.0)]}))
+        self.assertFalse(R.states_latest("913 million credits", {"points": [("2026-11-01", 724773492.0)]}))
+        self.assertIn("2026-11: 102 million", R.in_millions(s))
+        self.assertIn("January to November 2026: 1,122 million", R.in_millions(s))
+        self.assertEqual(R.in_millions({"unit": "MW", "points": [("2026-01-01", 5e8)]}), "")
+        line = [{"date": "2026-02-19", "text": {"text": "LanzaJet raised USD 47 million. The round values it at USD 650 million.", "sources": ["S1"]}}]
+        rows = [{"date": "2026-02-19", "company": "LanzaJet", "amount": "47 million USD", "investors": "Shell", "sources": ["S1"]}]
+        self.assertEqual(R.told_in_capital(line, rows, lambda *_: None), line)
+        text = ["It issued USD 2.25 billion of notes to redeem its 8.125% notes due 2028; its shipping subsidiary took a USD 1.5 billion term loan."]
+        self.assertEqual(MN.class_of({"kind": "term loan due 2032", "amount": "1.5 billion USD"}, text), "debt")
+        self.assertEqual(MN.class_of({"kind": "senior notes", "amount": "2.25 billion USD"}, text), "refinancing")
+
+    def test_an_owner_cell_that_opens_with_its_own_verb_stands_alone(self):
+        import store_run as ST
+        for own in ("Controlled by Michael Dorrell, its co-founder", "Run by a board of managers", "Majority-owned by Shell"):
+            self.assertEqual(ST.owner_words({"owner": own, "owner_as": "owner"}), own + ".")
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

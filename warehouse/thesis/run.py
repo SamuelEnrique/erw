@@ -1834,13 +1834,13 @@ def lead_of_rows(rounds, log):
     private = [x for x in dated if x not in public and not replaced.search(str(x["kind"])) and (shares_(x) or not paper.search(str(x["kind"])) and (tb.VENTURE.search(str(x["kind"])) or re.search(r"\b(?:private placement|equity (?:round|investment|and (?:a )?(?:credit|loan|debt))|growth investment)\b", str(x["kind"]), re.I)))]
     # money that replaces money, or a price paid later, leads nothing (RNG rehearsal: Aemetis Biogas' amended units)
     old_ = re.compile(r"\b(?:refinanc\w*|amend\w*|redemption|redeem\w*|repurchase|repay\w*|extension|extended)\b", re.I)
-    cut_rows = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and (re.search(r"\b(?:reduced|cut)\b", str(x["kind"]), re.I))]
+    cut_rows = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and (re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I))]
     # chain 975 (renewable diesel try 3: Montana Renewables' reduced loan led twice, as the largest public commitment and as the largest other deal)
     other = [x for x in dated if x not in public and x not in private and x not in cut_rows and (not old_.search(str(x["kind"])) or re.search(r"\bpart(?:ly)?\b", str(x["kind"]), re.I))]
-    reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut)\b", str(x["kind"]), re.I)]
+    reduced = [x for x in dated if x not in public and payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}") and re.search(r"\b(?:reduced|cut|lowered|to a lower)\b", str(x["kind"]), re.I)]
     most_ = lambda rows: max((max(usd_amounts(x["amount"]) or [0]) for x in rows), default=0)      # noqa: E731
     cut_ = of(reduced, "public commitment, which was cut in the year,") if reduced and most_(reduced) > 2 * most_(public) else None      # both EV readers: a guarantee of USD 750 million under a lead of USD 150 million
-    said = [y for y in (of(private, "equity round" if private and all(shares_(x) for x in private) else "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, "other deal" if private or public else "deal")) if y]
+    said = [y for y in (of(private, "equity round" if private and all(shares_(x) for x in private) else "private round"), cut_ or of(public, "public award or loan") or of([x for x in waits if payer.search(f"{x['kind']} {x['investors'] if isinstance(x['investors'], str) else ''}")], "public commitment, with no money received yet,"), of(other, ("other closed deal" if private or public else "closed deal") if most_(waits) > most_(other) else "other deal" if private or public else "deal")) if y]
     if not said:
         return None
     ids = list(dict.fromkeys(i for _, x in said for i in x["sources"][:2]))
@@ -2478,7 +2478,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     for n, s in series.items():
         if s["source"] == "ERW":
             eid = f"E{len(r.erw) + 1}"
-            r.erw.append({"id": eid, "tool": "series", "args": {"table": s["url"][4:]}, "result": sr.describe(s), "error": False})
+            r.erw.append({"id": eid, "tool": "series", "args": {"table": s["url"][4:]}, "result": sr.describe(s) + in_millions(s), "error": False})
             series_ids[n] = eid
         else:
             series_ids[n] = r.source(browse_url(s), f"{s['note']}: {s['title']}", cited=sr.describe(s))
@@ -3057,7 +3057,7 @@ def only_confirmed(r, t, ids, log, where):
             log(f"    {where}: a {'sentence' if lost else 'clause'} holds numbers no cited source holds {bad[:6]}; cut: {s[:140]!r}")
         else:
             kept.append(s)
-    out = " ".join(kept).strip()
+    out = re.sub(r";(?= [A-Z][a-z]* )(?! [A-Z][a-z]+ [A-Z])", ".", " ".join(kept).strip()) if cut else " ".join(kept).strip()      # the clause after the semicolon was cut
     out = out[:1].upper() + out[1:]
     return iso_in_words(out[:-1] + "." if out.endswith(";") else out), cut
 
@@ -3743,6 +3743,26 @@ def same_months(text, s, log, where):
     return text.rstrip() + " " + add
 
 
+def in_millions(s):
+    """Chain 975 (renewable diesel try 4: "725 million D4 credits in November 2026", rounded as the rules allow, cut as a number no
+    source holds): a series of counts in the millions is also held in its rounded forms, value by value, and in sums of a year."""
+    vals = [float(p[1]) for p in s.get("points") or [] if p[1] is not None]
+    if str(s.get("unit", "")).lower() not in ("count", "number") or not vals or max(vals) < 1e7:
+        return ""
+    forms = []
+    for p in s["points"]:
+        if p[1] is not None and float(p[1]) >= 1e6:
+            v = float(p[1]) / 1e6
+            forms.append(f"{str(p[0])[:7]}: {v:,.0f} million, {v:,.1f} million")
+    pts = {str(p[0])[:7]: float(p[1]) for p in s["points"] if p[1] is not None}
+    if str(s.get("freq", "")).lower() in ("p1m", "monthly", "m"):      # the months of a year so far, summed, for each year that holds them all
+        m = int(max(pts)[5:7])
+        for y in sorted({k[:4] for k in pts}):
+            if all(f"{y}-{k:02d}" in pts for k in range(1, m + 1)):
+                forms.append(f"January to {MONTHS[m - 1]} {y}: {sum(pts[f'{y}-{k:02d}'] for k in range(1, m + 1)) / 1e6:,.0f} million")
+    return "\nRounded: " + "; ".join(forms)
+
+
 def says_high(text, s, log, where):
     """Chain 975 (both queue readers: a share that "rose" on two of its lowest years, under a chart that falls from 92% to 70%):
     a yearly series far from its highest value, whose Fact names no high, says it."""
@@ -4081,10 +4101,13 @@ def states_latest(text, s):
     if not pts:
         return True
     v = float(pts[-1][1])
-    for m in re.findall(r"(?<![\w.])\d[\d,]*(?:\.\d+)?", text or ""):
+    for m, scale in re.findall(r"(?<![\w.])(\d[\d,]*(?:\.\d+)?)( million| billion)?", text or ""):
         d = len(m.split(".")[1]) if "." in m else 0
         try:
             if abs(float(m.replace(",", "")) - v) <= 0.5 * 10 ** (-d) + 1e-9:
+                return True
+            # chain 975 (renewable diesel try 4): "725 million" of a series that counts credits one by one
+            if scale and v >= 1e6 and abs(float(m.replace(",", "")) - v / (1e6 if "m" in scale[:2] else 1e9)) <= 0.5 * 10 ** (-d) + 1e-9:
                 return True
         except ValueError:
             continue
@@ -5375,7 +5398,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             # chain 825 (storage try 1: "T. Rowe Price" written "T"): an initial's or a company suffix's full stop is not a sentence's end
             # chain 905 (both readers of storage try 2: "Expanded debt facility, USD 325 million, June 2026, with Nuveen Energy
             # Infrastructure Credit, ..." in the Companies row, "not disclosed" in its Capital row): ", with" and a name is a lead too
-            lead = re.search(r"(?:\b(?:(?:co-)?led by|from|with investors including)|,\s+with(?= [A-Z])) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|[^.;])+)", got)
+            lead = re.search(r"(?:\b(?:(?:co-)?led by|from|with investors including)|,\s+with(?= [A-Z])) ((?:\b[A-Z]\.|\b(?:Inc|Co|Corp|Ltd|Jr|St)\.|\.(?=\d)|[^.;])+)", got)
+            if lead and re.match(r"lenders\b[^,;]*\bnot name\b", lead.group(1)):      # chain 975 (LNG: "lenders the filing does not name, about USD 1")
+                lead = None
             by_ = re.search(r", (arranged by [^.;]+)$", got)      # chain 975 (EV: WattUp's facility, "arranged by Founders First Advisory", once "from arranged by")
             if not lead and by_ and not isinstance(row["investors"], str):
                 row["investors"] = by_.group(1).strip()
@@ -6408,7 +6433,8 @@ def told_in_capital(changed, rounds, log):
         row = next((y for y in rounds if isinstance(y.get("date"), str) and isinstance(y.get("amount"), str) and y["date"][:7] == x["date"][:7]
                     and any(opens_with_company(text, n_) for n_ in [str(y["company"])] + ([y["investors"]] if isinstance(y.get("investors"), str) else []))
                     and set(usd_amounts(y["amount"])) & set(usd_amounts(text))), None)
-        if row is None:
+        # a line that says more than the row can (LanzaJet's value before the money, the new holder of a stake) stays
+        if row is None or len(sentences(text)) > 2 or re.search(r"\bvalu(?:es?|ed|ing|ation)\b", text):
             kept.append(x)
         else:
             log(f"    last twelve months: told by the Capital row of {row['company']}, {row['date']}; not told twice: {text[:90]!r}")

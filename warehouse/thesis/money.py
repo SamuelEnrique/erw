@@ -116,7 +116,7 @@ def refinancing_in(texts, row):
     if not fig:
         return ""
     for t in texts or ():
-        for s in re.split(r"(?<=[.!?])\s+", t or ""):
+        for s in re.split(r"(?<=[.!?;])\s+", t or ""):      # chain 975: one clause, one financing (LNG: a shipping loan read as the redemption told before its semicolon)
             if re.search(fig, s, re.I) and _REFI.search(s) and not _MAY.search(s):
                 return "part refinancing" if _PART.search(s) else "refinancing"
     return ""
