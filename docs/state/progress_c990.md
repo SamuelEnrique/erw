@@ -59,6 +59,7 @@ Do not edit the audit itself. Push with `bash docs/state/c990/tools/push.sh`, wh
   phone picture is blank in a whole-page capture only (`tools/net_scroll.mjs` scrolls to it: drawn within a second). Server off.
 - 18:35 the daily run's commit a624b18baa is on main (site data only, no landing). Its `board.json` still has the 25 dated Texas rows at 27 to
   29 November, as before: row C990-7 is not mended until landing 40 is on main and a night has run. Window 1 has merged main into landing 18.
+- 19:47 landing 18 on main (4d1649b8ba, merged 19:45): none of this audit's rows. 19 and 20 are older rows too; the audit's begin at 21.
 
 ## Settled, so that nobody looks again
 
