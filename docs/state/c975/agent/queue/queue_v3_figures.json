@@ -957,22 +957,6 @@
    }
   },
   {
-   "name": "h1net",
-   "figure": "21",
-   "what": "GW by which withdrawals exceeded new requests in the first half of 2026, GridTracker's count",
-   "how": "a-b",
-   "in": {
-    "a": [
-     245,
-     "S34"
-    ],
-    "b": [
-     224,
-     "S34"
-    ]
-   }
-  },
-  {
    "name": "h1down",
    "figure": "13",
    "what": "percent fall of first-half withdrawals from 2025 to 2026",
@@ -2048,7 +2032,7 @@
   {
    "name": "iashw",
    "figure": "25",
-   "what": "percent of the active capacity in the lab's project file that had a signed agreement at the end of 2025",
+   "what": "percent of the capacity still in the queue, active or suspended, in the lab's project file that had a signed agreement at the end of 2025",
    "how": "100*a/b",
    "in": {
     "a": [
@@ -2380,6 +2364,72 @@
      "S8"
     ]
    }
+  },
+  {
+   "name": "bzfree",
+   "figure": "58",
+   "what": "base loads of the two classes that get all their security back, less what they owe",
+   "how": "a+b",
+   "in": {
+    "a": [
+     57,
+     "S8"
+    ],
+    "b": [
+     1,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "bzfreegw",
+   "figure": "32.4",
+   "what": "GW of those two classes",
+   "how": "(a+b)/1000",
+   "in": {
+    "a": [
+     31215,
+     "S8"
+    ],
+    "b": [
+     1200,
+     "S8"
+    ]
+   }
+  },
+  {
+   "name": "vcall",
+   "figure": "144",
+   "what": "USD million in the three rounds and those of the two neighbors",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "vc"
+    ],
+    "b": [
+     26,
+     "S115"
+    ],
+    "c": [
+     21,
+     "S116"
+    ]
+   }
+  },
+  {
+   "name": "gcall",
+   "figure": "44",
+   "what": "percent of that total that went to GridCARE",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     64,
+     "S52"
+    ],
+    "b": [
+     "vcall"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -2441,16 +2491,28 @@
    "why": "searched S27, S43, S68, S119 and T1's description for both counts: none names the other or explains the gap"
   },
   {
-   "said": "Lanyard Power and Current Hydro, both in the table of cases in section 3, have no row",
-   "why": "opened the FERC order of S4 and searched it for subsidiary, owned by, owns, affiliate and parent: no hit; S26 names Current Hydro LLC and no owner"
-  },
-  {
    "said": "| 6 June 2026 | Federal court on IRS Notice 2025-42",
    "why": "searched every source for guidance, notice and beginning of construction after 6 June 2026: S114 alone, which says that the agency may adopt new guidance; an earlier look found no later notice"
   },
   {
    "said": "GridTracker splits part of April and May 2026 by cause; no split",
    "why": "S34 gives causes for April and May; S43 names likely reasons without a count; no other source splits a half year or a year"
+  },
+  {
+   "said": "The 224 GW does not yet hold PJM's first cycle",
+   "why": "224 GW is the national count of S34; the operator is named in words, with no figure of it (S113 tells when its requests entered the data)"
+  },
+  {
+   "said": "Cleanview lists its data on grid projects at USD 9,000 a year",
+   "why": "searched all sources for price, pricing, license, subscription and a year: S132 alone gives a price, for data and not for study software"
+  },
+  {
+   "said": "It expected to post the first charge by the end of 2026",
+   "why": "S134 lists a file by name; the charge and its day are not on the page as read on 22 December 2026"
+  },
+  {
+   "said": "The suits read do not ask to undo it",
+   "why": "read the prayers of S127 and S129 as the store holds them: three Invenergy leases and the Bluepoint Wind lease; S123 is on one RWE lease"
   }
  ]
 }

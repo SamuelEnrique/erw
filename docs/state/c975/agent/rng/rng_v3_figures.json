@@ -1371,22 +1371,6 @@
    }
   },
   {
-   "name": "ocred",
-   "figure": "6.08",
-   "what": "OPAL, tax credit for each MMBtu made, third quarter of 2026, USD",
-   "how": "a/b",
-   "in": {
-    "a": [
-     7.9,
-     "S33"
-    ],
-    "b": [
-     1.3,
-     "S33"
-    ]
-   }
-  },
-  {
    "name": "lcper",
    "figure": "0.176",
    "what": "Aemetis dairy, California credits for each MMBtu sold",
@@ -2520,20 +2504,6 @@
    }
   },
   {
-   "name": "waitx",
-   "figure": "1.8",
-   "what": "the waiting stock over that of a year before, times",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "wait26"
-    ],
-    "b": [
-     "wait25o"
-    ]
-   }
-  },
-  {
    "name": "rest25",
    "figure": "328.6",
    "what": "D3 RINs of 2025 separated after the file of November 2025, million",
@@ -3305,6 +3275,249 @@
      "S33"
     ]
    }
+  },
+  {
+   "name": "d3free",
+   "figure": "95",
+   "what": "D3 RINs of 2025 that exempted small refineries need not retire, million: the exempt fuel times the D3 standard",
+   "how": "1000*g*s/100",
+   "in": {
+    "g": [
+     13.38,
+     "S47"
+    ],
+    "s": [
+     0.71,
+     "S93"
+    ]
+   }
+  },
+  {
+   "name": "d3left",
+   "figure": "90",
+   "what": "that less what 2025 fell short of its requirement, million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3free"
+    ],
+    "b": [
+     "short25"
+    ]
+   }
+  },
+  {
+   "name": "propleft",
+   "figure": "106",
+   "what": "2026 against its requirement, the same proportion, with what is left of 2025, million",
+   "how": "p-1000*r+l",
+   "in": {
+    "p": [
+     "prop"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "l": [
+     "d3left"
+    ]
+   }
+  },
+  {
+   "name": "sameleft",
+   "figure": "60",
+   "what": "the same, by the same number of RINs, million",
+   "how": "p-1000*r+l",
+   "in": {
+    "p": [
+     "same"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "l": [
+     "d3left"
+    ]
+   }
+  },
+  {
+   "name": "ex26proj",
+   "figure": "7.55",
+   "what": "fuel EPA assumes exempt in each of 2026 and 2027, billion gallons",
+   "how": "a+b",
+   "in": {
+    "a": [
+     4.35,
+     "S93"
+    ],
+    "b": [
+     3.2,
+     "S93"
+    ]
+   }
+  },
+  {
+   "name": "ex26",
+   "figure": "46",
+   "what": "D3 RINs the need of 2026 would fall by if as much fuel were exempt as in 2025, million",
+   "how": "1000*(g-p)*s/100",
+   "in": {
+    "g": [
+     13.38,
+     "S47"
+    ],
+    "p": [
+     "ex26proj"
+    ],
+    "s": [
+     0.79,
+     "S47"
+    ]
+   }
+  },
+  {
+   "name": "bevenp",
+   "figure": "27",
+   "what": "the fall that takes the whole operating income of the RNG plants, percent of Montauk's price",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "beven2"
+    ],
+    "b": [
+     2.58,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "epadropp",
+   "figure": "8",
+   "what": "the fall since the third quarter by EPA's averages, percent",
+   "how": "100*d/q",
+   "in": {
+    "d": [
+     "epadrop"
+    ],
+    "q": [
+     "d3q",
+     "2026-Q3"
+    ]
+   }
+  },
+  {
+   "name": "epahitp",
+   "figure": "28",
+   "what": "what that takes of the operating income of Montauk's RNG plants, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "epahit"
+    ],
+    "b": [
+     "mop"
+    ]
+   }
+  },
+  {
+   "name": "ocred9",
+   "figure": "4.7",
+   "what": "OPAL, tax credit for each MMBtu made, nine months of 2026, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     18,
+     "S33"
+    ],
+    "b": [
+     3.8,
+     "S33"
+    ]
+   }
+  },
+  {
+   "name": "sfm_lo",
+   "figure": "4",
+   "what": "South Fork's cost for each MMBtu a year over the dearest of Montauk's, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sfork"
+    ],
+    "b": [
+     "bowhi"
+    ]
+   }
+  },
+  {
+   "name": "sfm_hi",
+   "figure": "10",
+   "what": "the same over the cheapest of Montauk's, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sfork"
+    ],
+    "b": [
+     "rumlo"
+    ]
+   }
+  },
+  {
+   "name": "oldonly",
+   "figure": "313",
+   "what": "paid at closing to lenders and an earlier investor alone, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     155.0,
+     "S99"
+    ],
+    "b": [
+     100,
+     "S100"
+    ],
+    "c": [
+     57.9,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "oldonlyp",
+   "figure": "61",
+   "what": "the same, percent of what was paid at closing",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "oldonly"
+    ],
+    "b": [
+     "close"
+    ]
+   }
+  },
+  {
+   "name": "restsep",
+   "figure": "69",
+   "what": "D3 RINs of 2026 separated on receipt by a refiner, on blending or by designation, million",
+   "how": "(a+b+c)/1000000",
+   "in": {
+    "a": [
+     62300891,
+     "S200"
+    ],
+    "b": [
+     5968091,
+     "S200"
+    ],
+    "c": [
+     857428,
+     "S200"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -3344,6 +3557,14 @@
   {
    "said": "Its report does not say what burns the gas",
    "why": "Montauk's quarterly report (S25) was searched for every mention of GreenWave: it names expanded transportation fuel uses and exclusive pathways, and no vehicle, ship or engine."
+  },
+  {
+   "said": "How many D3 RINs of 2025 are really left",
+   "why": "The proposal of 16 October 2026 (S47) was searched whole for 'cellulosic' and 'carryover': it says no volume is set for cellulosic biofuel and gives the 1.76 billion and the 770 million for all kinds together, never by kind. The rule of April (S93) has 140 million for 2023 to 2025, before these decisions."
+  },
+  {
+   "said": "The largest commitment cited is UPS s",
+   "why": "The passages of S40, S8, S23, S68, S69 and S108 were searched for sums of GGE: UPS's 199 million is the largest; none says how much of it replaces other fuel."
   }
  ]
 }
