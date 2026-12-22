@@ -138,7 +138,7 @@ class Course:
         try:
             comp, year, entry, missing, dropped = nn.build(x, cat, rn.sr, rn.ft, self.today, log=self.log, about=lambda t: rn.table_about(t, full=True))
         except nn.si.Waiting as exc:
-            raise Waiting([("", "", str(exc))]) from exc
+            raise Waiting([("", "", str(exc).replace(chr(92), "/").replace(ROOT.replace(chr(92), "/") + "/", ""))]) from exc
         nn.keep(comp, year, entry, self.folder)
         put(self.w("lists/lacking.txt"), "\n".join(missing + [f"not kept: {d['claim'][:160]} ({d['mark']}: {d['why'][:160]})" for d in dropped]) + "\n")
         self.log(f"lists: {len(comp['companies'])} companies, {len(year['events'])} events, {len(entry['own'])} series; {len(missing)} things lacking")

@@ -5,12 +5,12 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (13:23, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
-fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
-`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Nothing is out. Part B: done. Part C: done, every niche
-has had its five tries; none reached 8 and 8. Before any paid run: `fill.py again KEY` for its niche. 
-For a further try: mend what they name, `freeze.sh`, a writer (`writer.md`),
-`last.sh geo N` twice with a fresh agent between (`last_reader.md`), then two fresh readers (`reader_brief.md`) on `geo_tNb.md`.
+**If this window stops here:** (21:35, 22 December, Samuel's word to go on: parts D, E and F) Reports now go by chain 995's course, as one command:
+`bash docs/state/c975/course.sh KEY [KEY ...]` takes what is answered and names the tasks that wait, one line each (`TASK file -> answer`): hand each task
+file to an agent ("Your task is the file ..."), a `MEND` line back to the agent that wrote the file, and run it again. A second reader and a cold reader are
+always fresh agents. Everything of a niche is in `docs/state/c975/agent/KEY/`: `gatherN` (the store brought to today), `KEY_vN.md` (a version), `KEY_vN_full.md`
+(with its sums), `KEY_vN_a.md` and `_b.md` (verdicts), `summary.md`. Part D's six: uranium, rng, tc, curt, queue, crude, to 8 and 8 or four versions. Part E's
+two new niches: diesel, coal. Part F: the review page. Parts A to C are done (120 readings, no niche at 8 and 8); before any paid run: `fill.py again KEY`.
 
 **Tries and scores** (readers a and b, of 10)
 
@@ -72,3 +72,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 12:46 | 31008 | 14 cells for geothermal merged (geo_v22, geo_v23): XGS's Series B, the two parts of the federal loan, Fervo's 36 MW by plant, Sage's facility. Left out, since only copies of the release can be read: Fervo's 105 MW of transmission of 18 November; the older 300 MW line it overtakes is no longer offered. Frozen copy r30; the writer of geothermal 6, the last try, is out |
 | 13:13 | 31008 | Geothermal 6, its last try: 7 (SHOW) and 6. All twelve niches have used their five tries. The look-again pass over all twelve: ten events rewritten and six added, one round changed (Heimdall Power), each checked by a second reader; four cells marked wrong were reworded until marked right, one was left out. In code, with tests: a decimal comma, an officer's sale told with its trading plan, a title that says "still below", a policy reason that repeats its title. Landing row C975-13 |
 | 13:23 | 31008 | Geothermal: 20 cells kept (geo_v24, geo_v25): Endurance Energy, the cut of the Controlled Thermal merger's value, the court's ruling on Hell's Kitchen, Google's framework as non-binding, who pays for the Nevada contracts. A bug found: a rewritten event was added beside the old one when its pointer carried the date and its first words had changed; one event stood twice (Sage), now set aside; mended with a test, and `fill.py check` names an event told twice |
+| 21:35 | 31025 | Parts D, E and F begun. Chain 995's page and account read. `course.py`: from a niche's name to a report two cold readers have read, each stage a task file (briefs in `warehouse/thesis/course/`, chain 995's, with Samuel's rule that every figure is from the store or a table: a page found later enters through the store's own second reader). `course_store.py` (the store as text, source numbers that stay), `course_check.py` (every figure traced, every sum done again and printed), `course_meter.py` (tokens and hours from the agents' own transcripts), `tab.py`. 16 tests. Six gatherers out for part D; the frames of two new niches out: US diesel exports, US coal plants kept open |
