@@ -1,5 +1,5 @@
 # US LNG export terminals
-Geography United States | written 22 December 2026 | NN sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
+Geography United States | written 22 December 2026 | 152 sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
 
 ## 1. The market on one page
 
@@ -7,7 +7,7 @@ Geography United States | written 22 December 2026 | NN sources cited | every fi
 
 2. **The price abroad more than doubled. The price at the US dock did not.** European gas futures rose from USD 11.27 per MMBtu in February 2026 to USD 28.51 in October, while Henry Hub fell from USD 3.62 to USD 2.99 [S35, S36]. LNG left Sabine Pass at a declared USD 7.49 per Mcf on average in January to September 2026 [T4]. US contracts price the cargo on Henry Hub plus a fee, which Cheniere puts at USD 2.50 to 3.00 per MMBtu for new long-term sales [S89, S13], and Cheniere has sold about 95% of its output through the mid-2030s [S41]. The buyer takes the cargo at the dock, so the gap, less shipping, is the buyer's. (Sections 3 and 4.)
 
-3. **Venture Global is the exception, and its bill is not yet set.** It sold 99% of its 2026 cargoes at an average liquefaction fee of USD 6.46 per MMBtu, 2.2 to 2.6 times that long-term level (arithmetic), and raised its 2026 adjusted EBITDA guidance to USD 10.0 to 10.3 billion [S19, S13]. Plaquemines exported from December 2024 and began sales to its long-term customers only on 31 October 2026; its declared export price averaged USD 11.17 per Mcf in January to September 2026 [T4, S23]. At Calcasieu Pass, where a tribunal found the start of commercial operation was declared late, BP seeks USD 3.7 billion to more than USD 6.0 billion, to be heard in May 2027 [S20]. (Sections 3, 4 and 10.)
+3. **Venture Global is the exception, and its bill is not yet set.** It sold 99% of its 2026 cargoes at an average liquefaction fee of USD 6.46 per MMBtu, 2.2 to 2.6 times that long-term level (arithmetic), and raised its 2026 adjusted EBITDA guidance to USD 10.0 to 10.3 billion [S19, S13]. Plaquemines exported from December 2024 and began sales to its long-term customers only on 31 October 2026; its declared export price averaged USD 11.17 per Mcf in January to September 2026 [T4, S23]. At Calcasieu Pass, where tribunals found that it broke its duties to BP and to Galp over the start of commercial operation, BP seeks USD 3.7 billion to more than USD 6.0 billion, to be heard in May 2027 [S20, S30]. (Sections 3, 4 and 10.)
 
 4. **What is being built would add 86% to the permitted fleet, on a calendar that runs to 2031.** On 30 September 2026 plants under construction after a final investment decision held export permits for 17.71 Bcf/d, against 20.71 Bcf/d at plants in operation (86%, arithmetic) [S40]. EIA forecasts exports of 19.2 Bcf/d in 2027, 1.5 Bcf/d above 2026 (arithmetic) [S6]. The EU's ban on all Russian LNG begins on 1 January 2027, and the EU still imported 2.02 Bcf/d of it in November 2026 [S95, S48]. QatarEnergy puts the repair of its damaged trains at up to five years [S79]. (Section 5.)
 
@@ -31,7 +31,7 @@ The plants on US soil and in US waters that turn pipeline gas into LNG and load 
 | Ownership and finance | Stakes in single trains and plants; project loans and bonds | Global Infrastructure Partners, KKR, Stonepeak, Blackstone, Brookfield, CPP Investments, XRG, banks (sections 6 and 7) |
 | Measurement and price data | Methane surveys, freight prices | Bridger Photonics, GHGSat, Spark Commodities |
 
-Terms. A **train** is one liquefaction unit. A **final investment decision** commits the owners to build. A sale and purchase agreement is usually **free on board**: the buyer pays a liquefaction fee that rises with inflation plus the gas, commonly put at 115% of the Henry Hub futures price, takes the cargo at the dock and may send it anywhere [S89]. The **liquefaction fee** is the part of the LNG price left once the gas is taken out; it can be fixed or tied to gas prices abroad [S20]. **Henry Hub** is the US gas price, TTF the European, JKM the East Asian [S35]. **Commercial operation** is the date from which a plant serves its long-term customers [S23]. The Department of Energy (DOE) authorizes export volumes, separately for nations with and without a free trade agreement (FTA and non-FTA); the Federal Energy Regulatory Commission (FERC) authorizes siting, construction and operation [S72]. **Baseload** capacity is what a train makes in normal running, **peak** its most; the volume DOE authorizes is larger than baseload [T2, S40].
+Terms. A **train** is one liquefaction unit. A **final investment decision** commits the owners to build. A sale and purchase agreement is usually **free on board**: the buyer pays a liquefaction fee that rises with inflation plus the gas, commonly put at 115% of the Henry Hub futures price, takes the cargo at the dock and may send it anywhere [S89]. The **liquefaction fee** is the part of the LNG price left once the gas is taken out; it can be fixed or tied to gas prices abroad [S20]. **Henry Hub** is the US gas price, TTF the European, JKM the East Asian [S35]. **Commercial operation** is the date from which a plant serves its long-term customers [S23]. The Department of Energy (DOE) authorizes export volumes, separately for nations with and without a free trade agreement (FTA and non-FTA); the Federal Energy Regulatory Commission (FERC) authorizes siting, construction and operation [S8, S72]. EIA gives each train a **baseload** and a **peak** capacity [T3]; the volume DOE authorizes is neither, and is not what a plant makes in normal running [T2, S40].
 
 Units. Gas flows are in billion cubic feet a day (Bcf/d), plant sizes and contracts in million tonnes of LNG a year (Mt/y): 40 Mt/y equals 5.2 Bcf/d [S84]. Gas prices are in USD per million British thermal units (MMBtu). EIA's declared export prices are in USD per thousand cubic feet (Mcf); 1 Mcf holds about 1.036 MMBtu, the 2025 average for gas delivered to US consumers, used here as an approximation for export gas [T8].
 
@@ -94,7 +94,7 @@ They come to 15.6 Mt/y at most (arithmetic). This is a list of the agreements in
 | 2025 | 5,509.0 | 15.09 | 11.42 | 15.38 |
 | 2026, January to September | 4,733.5 | 17.34 | 11.42 on 1 October | 16.06 on 1 October (arithmetic) |
 
-Exports stood still at 11.90 and 11.93 Bcf/d in 2023 and 2024, when no train was added, and rose to 15.09 in 2025 and 17.34 in the first nine months of 2026 as trains still being commissioned began to ship. The series follows capacity, not the price abroad. It does not show a ceiling: exports run above baseload, and the peak capacity of the trains shipping on 1 October 2026 was 21.06 Bcf/d (arithmetic) [T3]. The 2026 row is nine months, and EIA counts a group of trains whole from its first cargo.
+Exports stood still at 11.90 and 11.93 Bcf/d in 2023 and 2024, when no train was added, and rose to 15.09 in 2025 and 17.34 in the first nine months of 2026 as trains still being commissioned began to ship. The series follows capacity, not the price abroad. It does not show a ceiling: exports ran above the baseload in commercial operation in 2023 and after, and section 5 gives the peak capacity. The 2026 row is nine months, and a group of trains counts whole from its first cargo.
 
 **Series 2. The price at the dock against the price at home and abroad, by year.** Sources: [T4] declared export price, mean of the months; [T5] Henry Hub spot, mean of the days; [T6] IMF monthly averages, "Natural gas, EU" and "LNG, Asia". The last four columns are arithmetic means of the tables' values.
 
@@ -112,7 +112,7 @@ Exports stood still at 11.90 and 11.93 Bcf/d in 2023 and 2024, when no train was
 | 2025 | 7.00 | 8.04 | 11.17 | 3.52 | 11.91 | 12.09 |
 | 2026 | 7.49 | 6.30 | 11.17 | 3.38 | 18.99 | 20.02 |
 
-Sabine Pass, sold under long-term contracts, moves with Henry Hub: 5.63 with Henry Hub at 2.19 in 2024, 7.49 with 3.38 in 2026, while Europe went from 10.89 to 18.99. Calcasieu Pass, which shipped for three years before its long-term contracts began, shows the other business: 25.27 in 2022, when Europe averaged 37.52 and Sabine Pass 10.93. The table has no Sabine Pass price for 2019 to 2021 and none abroad before 2019. The 2016 Sabine Pass figure covers 11 months, the 2022 Calcasieu Pass figure 10, the 2024 Plaquemines figure December alone; the 2026 terminal figures run to September, Henry Hub to 15 December, the prices abroad to November. The means are not weighted by volume.
+Sabine Pass, sold under long-term contracts, moves with Henry Hub: 5.63 with Henry Hub at 2.19 in 2024, 7.49 with 3.38 in 2026, while Europe went from 10.89 to 18.99. Calcasieu Pass, which shipped from March 2022 and declared commercial operation on 15 April 2025 [S96], shows the other business: 25.27 in 2022, when Europe averaged 37.52 and Sabine Pass 10.93. The table has no Sabine Pass price for 2019 to 2021 and none abroad before 2019. The 2016 Sabine Pass figure covers 11 months, the 2022 Calcasieu Pass figure 10, the 2024 Plaquemines figure December alone; the 2026 terminal figures run to September, Henry Hub to 15 December, the prices abroad to November. The means are not weighted by volume.
 
 **Series 3. The same prices by month, January 2025 on.** Sources: [T4], [T5] (mean of the days, arithmetic), [T6].
 
@@ -161,27 +161,28 @@ Calcasieu Pass's price fell from 13.80 in March 2025 to 5.57 in May: commercial 
 | 2025 | 39,287.6 | 5,509.0 | 14.0 | 107.6 | 15.1 |
 | 2026, January to July | 23,552.7 | 3,686.5 | 15.7 | 111.1 | 17.4 |
 
-LNG took 0.1% of US dry gas in 2015, 14.0% in 2025 and 15.7% in the first seven months of 2026. From 2024 to 2025 production rose from 103.1 to 107.6 Bcf/d and LNG exports from 11.9 to 15.1: the terminals took about 70% of the new gas (arithmetic). The peak capacity under construction, 17.65 Bcf/d [T3], equals 15.9% of the 111.1 Bcf/d produced in January to July 2026 (arithmetic). The series does not count the gas a plant burns to make LNG, and it stops in July 2026. EIA forecasts Henry Hub at USD 2.91 in 2027 against USD 3.42 in 2026 [S6].
+LNG took 0.1% of US dry gas in 2015, 14.0% in 2025 and 15.7% in the first seven months of 2026. From 2024 to 2025 production rose from 103.1 to 107.6 Bcf/d and LNG exports from 11.9 to 15.1: most of the new gas went to the terminals. The series does not count the gas a plant burns to make LNG, it does not show whether production can keep pace with what is being built (section 10), and it stops in July 2026.
 
-**Series 5. Who ships.** Source: [T4] monthly exports by terminal, summed by year, in Bcf; the share row is arithmetic on the US total of 4,733.5 Bcf [T1].
+**Series 5. Who ships.** Source: [T4] monthly exports by terminal, summed by year, in Bcf; the last column is the national total of [T1]. The rise and share rows are arithmetic.
 
-| Year | Sabine Pass | Corpus Christi | Plaquemines | Calcasieu Pass | Freeport | Cameron | Cove Point | Elba Island | Golden Pass | Nine terminals |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 2016 | 189.0 | | | | | | | | | 189.0 |
-| 2017 | 707.1 | | | | | | | | | 707.1 |
-| 2018 | 932.2 | 6.9 | | | | | 143.1 | | | 1,082.2 |
-| 2019 | 1,142.7 | 312.5 | | | 49.0 | 82.9 | 227.6 | 3.3 | | 1,817.9 |
-| 2020 | 926.9 | 395.8 | | | 414.0 | 383.3 | 230.9 | 36.3 | | 2,387.2 |
-| 2021 | 1,240.7 | 712.2 | | | 683.9 | 602.8 | 234.2 | 84.4 | | 3,558.3 |
-| 2022 | 1,475.0 | 753.3 | | 317.8 | 301.0 | 660.4 | 245.9 | 108.4 | | 3,861.9 |
-| 2023 | 1,488.1 | 742.0 | | 490.1 | 605.0 | 656.5 | 250.7 | 108.7 | | 4,341.2 |
-| 2024 | 1,512.2 | 739.4 | 3.6 | 490.6 | 594.8 | 662.5 | 255.2 | 101.4 | | 4,359.8 |
-| 2025 | 1,476.5 | 840.0 | 833.0 | 523.9 | 767.3 | 680.6 | 268.5 | 91.0 | | 5,480.9 |
-| January to September 2025 | 1,078.8 | 587.8 | 510.4 | 387.3 | 564.1 | 494.8 | 204.4 | 65.2 | | 3,893.0 |
-| January to September 2026 | 1,132.1 | 820.0 | 970.8 | 406.9 | 548.6 | 526.0 | 199.6 | 67.4 | 30.9 | 4,702.3 |
-| Share of US exports, January to September 2026, % | 23.9 | 17.3 | 20.5 | 8.6 | 11.6 | 11.1 | 4.2 | 1.4 | 0.7 | 99.3 |
+| Year | Sabine Pass | Corpus Christi | Plaquemines | Calcasieu Pass | Freeport | Cameron | Cove Point | Elba Island | Golden Pass | Nine terminals | United States |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2016 | 189.0 | | | | | | | | | 189.0 | 186.8 |
+| 2017 | 707.1 | | | | | | | | | 707.1 | 707.5 |
+| 2018 | 932.2 | 6.9 | | | | | 143.1 | | | 1,082.2 | 1,083.1 |
+| 2019 | 1,142.7 | 312.5 | | | 49.0 | 82.9 | 227.6 | 3.3 | | 1,817.9 | 1,819.5 |
+| 2020 | 926.9 | 395.8 | | | 414.0 | 383.3 | 230.9 | 36.3 | | 2,387.2 | 2,390.0 |
+| 2021 | 1,240.7 | 712.2 | | | 683.9 | 602.8 | 234.2 | 84.4 | | 3,558.3 | 3,560.8 |
+| 2022 | 1,475.0 | 753.3 | | 317.8 | 301.0 | 660.4 | 245.9 | 108.4 | | 3,861.9 | 3,865.6 |
+| 2023 | 1,488.1 | 742.0 | | 490.1 | 605.0 | 656.5 | 250.7 | 108.7 | | 4,341.2 | 4,343.0 |
+| 2024 | 1,512.2 | 739.4 | 3.6 | 490.6 | 594.8 | 662.5 | 255.2 | 101.4 | | 4,359.8 | 4,367.2 |
+| 2025 | 1,476.5 | 840.0 | 833.0 | 523.9 | 767.3 | 680.6 | 268.5 | 91.0 | | 5,480.9 | 5,509.0 |
+| January to September 2025 | 1,078.8 | 587.8 | 510.4 | 387.3 | 564.1 | 494.8 | 204.4 | 65.2 | | 3,893.0 | 3,911.2 |
+| January to September 2026 | 1,132.1 | 820.0 | 970.8 | 406.9 | 548.6 | 526.0 | 199.6 | 67.4 | 30.9 | 4,702.3 | 4,733.5 |
+| Rise between those two rows | 53.3 | 232.2 | 460.4 | 19.5 | -15.4 | 31.2 | -4.8 | 2.1 | 30.9 | 809.4 | 822.3 |
+| Share of the national total, January to September 2026, % | 23.9 | 17.3 | 20.5 | 8.6 | 11.6 | 11.1 | 4.2 | 1.4 | 0.7 | 99.3 | 100.0 |
 
-Cheniere's Sabine Pass and Corpus Christi shipped 41.2% of US LNG in January to September 2026 and Venture Global's Plaquemines and Calcasieu Pass 29.1%, 70.3% together (arithmetic). Plaquemines shipped 460.4 Bcf more than in the same months of 2025 and Corpus Christi 232.2 Bcf more, 84% of the national rise of 822.3 Bcf (arithmetic) [T1]. Cheniere completed Corpus Christi Stage 3 on 28 August 2026 [S50]. Golden Pass shipped 30.9 Bcf from April to September, 0.17 Bcf/d (arithmetic) against a baseload of 0.68 for its first train [T3]; EIA wrote of months of slower-than-expected exports [S35]. The table does not show who owns the cargoes. It and series 1 come from different EIA series retrieved on different days: for 2016 this one gives 189.0 Bcf and series 1 gives 186.8.
+Cheniere's Sabine Pass and Corpus Christi shipped 23.9% and 17.3% of US LNG in January to September 2026, 41.2% together; Venture Global's Plaquemines and Calcasieu Pass 20.5% and 8.6%, 29.1% together; the four terminals 70.3% (arithmetic). Plaquemines shipped 460.4 Bcf more than in the same months of 2025 and Corpus Christi 232.2 Bcf more, 84% of the national rise of 822.3 Bcf (arithmetic). Cheniere completed Corpus Christi Stage 3 on 28 August 2026 [S50]. Golden Pass shipped 30.9 Bcf in its first six months; EIA wrote of months of slower-than-expected exports from its first train [S35]. The table does not show who owns the cargoes. The two EIA series behind it differ a little: for 2016 the terminals give 189.0 Bcf and the national series 186.8.
 
 ## 5. The sum that decides the market
 
@@ -192,23 +193,23 @@ What exists and is being built, by EIA's planned year of service in its file of 
 | In commercial operation | 20 trains and groups of trains | | 11.42 | 14.27 | 106.85 |
 | Commissioning, shipping | Corpus Christi Stage 3, Plaquemines Phases 1 and 2, Golden Pass Train 1 | Cheniere; Venture Global; QatarEnergy and ExxonMobil | 4.64 | 6.79 | 49.40 |
 | 2026, second half | Golden Pass Train 2 | QatarEnergy 70%, ExxonMobil 30% | 0.68 | 0.80 | 6.03 |
-| 2027 | Golden Pass Train 3 | as above | 0.68 | 0.80 | 6.03 |
-| 2027 | Port Arthur Phase 1 | KKR vehicles and Sempra Infrastructure Partners 70%, ConocoPhillips 30% | 1.58 | 1.78 | 13.50 |
-| 2027 | Rio Grande Trains 1 and 2 | NextDecade with vehicles of Global Infrastructure Partners | 1.44 | 1.58 | 12.06 |
+| 2027, first half | Golden Pass Train 3 | as above | 0.68 | 0.80 | 6.03 |
+| 2027 | Port Arthur Phase 1 | KKR-managed vehicles and Sempra Infrastructure Partners 70%, ConocoPhillips 30% | 1.58 | 1.78 | 13.50 |
+| 2027 | Rio Grande Trains 1 and 2 | NextDecade's Rio Grande LNG, LLC; a Global Infrastructure Partners vehicle has at least 46.12% of the economic interest, XRG an indirect 11.7% | 1.44 | 1.58 | 12.06 |
 | 2027, second half | CP2 Phase 1 | Venture Global | 2.04 | 2.86 | 20.22 |
 | 2028 | Rio Grande Train 3 | as Trains 1 and 2 | 0.72 | 0.79 | 6.03 |
 | 2028 | Corpus Christi Midscale Trains 8 and 9 | Cheniere | 0.39 | 0.61 | 4.63 |
 | 2029, first half | CP2 Phase 2 | Venture Global | 0.61 | 1.10 | 7.78 |
 | 2029 | Louisiana LNG Phase 1 | Woodside 60%, Stonepeak 40% | 2.18 | 2.18 | 16.56 |
 | 2030 | Commonwealth | Caturus | 1.09 | 1.21 | 9.50 |
-| 2030 | Delfin FLNG 1 | Joint venture led by Global Infrastructure Partners | 0.53 | 0.58 | 4.40 |
+| 2030 | Delfin FLNG 1 | Delfin FLNG 1 JVCO; largest holder Global Infrastructure Partners | 0.53 | 0.58 | 4.40 |
 | 2030 | Rio Grande Train 4 | Global Infrastructure Partners vehicle 50%, NextDecade 40%, TotalEnergies 10% | 0.72 | 0.79 | 6.03 |
 | 2031 | Port Arthur Phase 2 | Sempra Infrastructure Partners 50.1% and partners | 1.58 | 1.78 | 13.50 |
 | 2031 | Rio Grande Train 5 | Global Infrastructure Partners vehicle 50%, NextDecade 50% | 0.72 | 0.79 | 6.03 |
 | Under construction, total | 15 trains and groups of trains | | 14.96 | 17.65 | 132.30 |
 | Decided after the file | Sabine Pass Train 7, 30 November 2026 [S10] | Cheniere Energy Partners | | | 6.5 to 7.0 |
 
-By year, the peak capacity due is 0.80 Bcf/d in 2026, 7.02 in 2027, 1.40 in 2028, 3.28 in 2029, 2.58 in 2030 and 2.57 in 2031 (arithmetic). DOE's count of the same eight projects by the volume it authorizes is 17.71 Bcf/d: CP2 3.96, Port Arthur 3.82, Rio Grande 3.61, Louisiana LNG 2.33, Golden Pass 1.71, Commonwealth 1.21, Delfin 0.60, Corpus Christi 0.47 [S40].
+The trains in operation and commissioning had 21.06 Bcf/d of peak capacity together (arithmetic). By year, the peak capacity due is 0.80 Bcf/d in 2026, 7.02 in 2027, 1.40 in 2028, 3.28 in 2029, 2.58 in 2030 and 2.57 in 2031 (arithmetic). DOE's count of the same eight projects by the volume it authorizes is 17.71 Bcf/d: CP2 3.96, Port Arthur 3.82, Rio Grande 3.61, Louisiana LNG 2.33, Golden Pass 1.71, Commonwealth 1.21, Delfin 0.60, Corpus Christi 0.47 [S40].
 
 What is needed or due:
 
@@ -222,7 +223,7 @@ What is needed or due:
 
 Three readings.
 
-First, 2027 does not close the gap on these figures. EIA dates 7.02 Bcf/d of peak capacity to 2027, but first LNG is expected at Rio Grande in the second quarter, at CP2 around July and at Port Arthur near the end of the year [S6], and its forecast for the year's exports is 1.5 Bcf/d above 2026 (arithmetic). That is 12% of the over 10 Bcf/d disrupted and the 2.02 Bcf/d to be banned, taken together (arithmetic).
+First, 2027 does not close the gap on these figures. EIA dates 7.02 Bcf/d of peak capacity to 2027, but first LNG is expected at Rio Grande in the second quarter, at CP2 around July and at Port Arthur near the end of the year [S6], and its forecast for the year's exports is 1.5 Bcf/d above 2026 (arithmetic). That is about 12% of the two volumes in the table above taken together, the disruption counted at 10 Bcf/d and the Russian LNG at 2.02 (arithmetic).
 
 Second, the whole build is larger than what was lost, and the two calendars end together. The 17.65 Bcf/d of peak capacity arrives by 2031; five years from the attack of 18 March 2026 is March 2031 (arithmetic) [S79]. No page read says what the price abroad is when both are in the market.
 
@@ -263,13 +264,13 @@ Status is as each company's own filing or page gives it. "No round" stands for "
 | Company | Status | What it has | Latest money |
 |---|---|---|---|
 | Texas LNG Brownsville LLC | Subsidiary | Plans 4 Mt/y at the Port of Brownsville, to supply from around 2030. Owned by Glenfarne Energy Transition [S3, S135] | USD 500 million for development and early construction, July 2026, HPS-managed funds leading; announced subject to closing conditions; equity or debt is not said [S3] |
-| Glenfarne | Private | Develops projects in Alaska, Louisiana and Texas, 34 Mt/y in all; owns 75% of Alaska LNG. Its shareholders are not published [S38, S98] | None given |
+| Glenfarne | Private | Develops projects in Alaska, Louisiana and Texas, 34 Mt/y in all; owns 75% of Alaska LNG. Founded by Brendan Duval, its chief executive; its shareholders are not published [S38, S98] | Not given in the pages read |
 | Glenfarne Alaska LNG, LLC | Subsidiary | Developer of Alaska LNG: a pipeline from the North Slope and a 20 Mt/y terminal at Nikiski. Agreements covered 13 of the 16 Mt/y sought first [S38, S136] | No round (a subsidiary) |
 | Argent LNG, LLC | Private | Plans about 25 Mt/y at Port Fourchon, Louisiana; DOE permit for FTA nations since 23 July 2026. Controlled by Jonathan Bass; Baker Hughes Energy Services 5% [S56] | No round (closely held) |
 | Plaquemines Expansion | Subsidiary | Venture Global's planned terminal beside Plaquemines, to start as early as 2029; FTA permit since 6 May 2026; no long-term contract by 1 October 2026 [S72, S71] | No round (a subsidiary) |
 | Energy Transfer LP | Public (NYSE: ET) | Suspended its Lake Charles export project in December 2025; still owns the import terminal there [S121, S105] | No round (listed) |
 
-**Holders of stakes and investors (20).** No round applies to any of them but the last: each is listed, a subsidiary, state-owned or closely held.
+**Holders of stakes and investors (20).** The pages read give a round for none of them but the last, MidOcean Energy.
 
 | Company | Status | What it has |
 |---|---|---|
@@ -325,7 +326,7 @@ Two more sit under privately held Glenfarne: the USD 500 million announced for i
 | Kind | Who | Amount | Date | Source |
 |---|---|---|---|---|
 | Project financing | Venture Global, CP2 Phase 2 | USD 8.6 billion | 13 March 2026 | [S80, S81] |
-| Project financing | Caturus, Commonwealth LNG | USD 9.75 billion | 15 May 2026 | [S69, S70] |
+| Project financing | Caturus, Commonwealth LNG | USD 9.75 billion | announced 15 May 2026 | [S69, S70] |
 | Project debt, lenders not named | Delfin FLNG 1 | about USD 3.55 billion | 3 June 2026 | [S64] |
 | Senior secured term loan | Sabine Pass Liquefaction, Train 7 | USD 3.25 billion | 24 November 2026 | [S14] |
 | Senior facility, arranged, waits on the decision | Texas LNG | USD 5.7 billion | 4 February 2026 | [S3] |
@@ -352,7 +353,7 @@ Two more sit under privately held Glenfarne: the USD 500 million announced for i
 | Purchase of an equipment maker | Baker Hughes, of Chart Industries | USD 14.8 billion | 16 July 2026 | [S57] |
 | Convertible notes | GHGSat | not published | October 2026 | [S37] |
 
-**Who provided the money.** Commercial banks lent the USD 25.15 billion that closed for the four decisions (rows 1 to 4, arithmetic). CP2's second phase drew over USD 19 billion of commitments for a loan of USD 8.6 billion, with BBVA and MUFG as lead arrangers [S80]. The bond market and term lenders took USD 16.275 billion (rows 6 to 15, arithmetic), most of it to repay construction loans, bank borrowing or older notes; the two revolving lines add USD 4.25 billion (arithmetic). Equity came from pension, state and infrastructure investors: CPP Investments, Mubadala Energy and Kimmeridge at Caturus [S69]; Global Infrastructure Partners, Mitsui O.S.K. Lines, Vitol, Hanwha funds and Korea's National Pension Service at Delfin [S64]; KKR and CPP Investments at Sempra Infrastructure Partners [S17]. The sums above leave out the Texas LNG facility, which is not closed, and the last five rows, which are sales of existing stakes or companies wider than US terminals.
+**Who provided the money.** Lenders, banks wherever they are named, provided the USD 25.15 billion that closed for the four decisions (rows 1 to 4, arithmetic). CP2's second phase drew over USD 19 billion of commitments for a loan of USD 8.6 billion, with BBVA and MUFG as lead arrangers [S80]. The bond market and term lenders took USD 16.275 billion (rows 6 to 15, arithmetic). Eight of those ten borrowings went, in whole or in part, to repay construction loans, bank borrowing or older notes or to redeem preferred units; the other two are the shipping loan and Cheniere's notes [S18, S20, S25, S61, S63, S21]. The two revolving lines add USD 4.25 billion (arithmetic). Equity came from pension, state and infrastructure investors: CPP Investments, Mubadala Energy and Kimmeridge at Caturus [S69]; Global Infrastructure Partners, Mitsui O.S.K. Lines, Vitol, Hanwha funds and Korea's National Pension Service at Delfin [S64]; KKR and CPP Investments at Sempra Infrastructure Partners [S17]. The sums above leave out the Texas LNG facility, which is not closed, and the last five rows, which are sales of existing stakes or companies wider than US terminals.
 
 **At what prices.** Project and holding-company debt cost 5.25% to 7.05%: Rio Grande's notes 5.25% to 6.15% for 2031 to 2041 and 6.72% for 2047, Port Arthur's 6.43% for 2048, the Rio Grande holding company's loan 7.05% [S25, S18, S61]. Cheniere borrowed at 5.350% for ten years and 6.050% for thirty at the partnership, and at 5.800% for 2037 at the parent [S62, S21]. Venture Global replaced 8.125% notes due 2028 with 6.375% and 6.625% notes [S20]. Two equity prices exist: USD 5.70 a NextDecade share [S2], and a base price of about USD 9.99 billion for 45% of Sempra Infrastructure Partners, agreed in September 2025 [S18].
 
@@ -392,7 +393,7 @@ On 30 September 2026 DOE had 12 non-FTA requests from the lower 48 states under 
 5. 30 November 2026: Cheniere decided Sabine Pass Train 7 and gave Bechtel full notice to proceed [S10, S11].
 6. 13 March 2026: Venture Global decided CP2 Phase 2; CP2 is to reach a peak of 29 Mt/y [S80].
 7. 15 May 2026: Caturus decided Commonwealth LNG, a USD 13 billion plant [S69]; on 15 September it announced a 7.75 Mt/y expansion, a plan for the early 2030s [S45].
-8. 3 June 2026: Delfin decided the first US floating LNG vessel, to make LNG from 2030 [S64, S66].
+8. 3 June 2026: Delfin decided its first floating LNG vessel, the first US floating LNG export project, to make LNG from 2030 [S64, S65, S66].
 9. 31 October 2026: Plaquemines Phase 1 began commercial operation, just over 53 months after its decision [S23].
 10. 10 November 2026: Venture Global reported 99% of 2026 cargoes sold at USD 6.46 and raised guidance from USD 8.7 to 9.1 billion [S19].
 11. 7 October 2026: a tribunal found for Galp against Venture Global Calcasieu Pass, with an award the company says is capped at USD 170 million. Three arbitrations are open and four are over: Repsol's claims were denied on 21 January 2026, Edison settled on 26 March 2026, and a tribunal had decided for Venture Global against Shell in August 2025 [S30, S20, S96, S78, S97].
@@ -411,10 +412,10 @@ On 30 September 2026 DOE had 12 non-FTA requests from the lower 48 states under 
 1. **What Calcasieu Pass's early sales cost in the end.** BP's damages are heard in May 2027, with no cap expected; Galp's hearing is not scheduled; a third customer seeks more than USD 2.0 billion against a cap of USD 255 million that it disputes [S20]. Set against 2026 guidance of USD 10.0 to 10.3 billion [S19].
 2. **Whether Plaquemines's price follows Calcasieu Pass's.** Phase 1 reached commercial operation on 31 October 2026 and Phase 2 is due in mid-2027 [S19]; the export record ends in September 2026 [T4], and Venture Global's guidance covers 2026 only [S20].
 3. **When Qatar's volumes return.** No end date is given for the force majeure [S5]. The contracts signed in 2026 start in 2030 or later (section 3), near the end of the five-year repair.
-4. **Whether the 2027 starts hold.** Rio Grande's Trains 1 and 2 were 79.7% complete in September 2026 for first LNG in the second quarter of 2027 [S25, S6]; Golden Pass's first train shipped a quarter of its baseload in its first six months (section 4).
+4. **Whether the 2027 starts hold.** Rio Grande's Trains 1 and 2 were 79.7% complete in September 2026 for first LNG in the second quarter of 2027 [S25, S6]. Golden Pass's first train shipped 0.17 Bcf/d from April to September 2026, a quarter of its baseload of 0.68 (arithmetic) [T4, T3].
 5. **Whether the EU's ban bites on 1 January 2027.** Russian LNG imports were 6% higher in November 2026 than a year before, and the Commission may suspend the ban for 4 weeks at a time [S48, S95].
 6. **Which undecided projects go ahead.** Texas LNG in the first quarter of 2027 [S3]; the Plaquemines expansion in mid-2027 [S19]; Rio Grande Train 6 after a final environmental statement in June 2027 [S25]; Delfin's second vessel, with MidOcean [S34]; Alaska LNG, with no settled terms [S39].
-7. **Whether US gas keeps pace.** LNG took 15.7% of dry gas production in January to July 2026, and the capacity under construction equals 15.9% more (section 4), while EIA forecasts a lower Henry Hub in 2027 [S6].
+7. **Whether US gas keeps pace.** LNG took 15.7% of dry gas production in January to July 2026 [T7]. The 17.65 Bcf/d of peak capacity under construction equals a further 15.9% of the 111.1 Bcf/d produced in those months (arithmetic) [T3, T7]. LNG exports took about 70% of the rise in production from 2024 to 2025 (arithmetic) [T7]. EIA still forecasts Henry Hub at USD 2.91 in 2027, against USD 3.42 in 2026 [S6].
 8. **What the courts and regulators leave standing.** DOE's CP2 order and its environmental rule, and FERC's Rio Grande authorization, are under appeal; FERC's blanket rule is not final (section 8).
 
 ## 11. What this report leaves out
@@ -431,3 +432,161 @@ On 30 September 2026 DOE had 12 non-FTA requests from the lower 48 states under 
 - Plants in Canada and Mexico that export US gas, import terminals, and small-scale LNG.
 
 ## 12. References
+
+ERW tables
+
+- T1. `eia_gas_trade_monthly`: EIA, monthly natural gas trade; used for US LNG exports in all, by month from January 2015 to September 2026. Retrieved 5 December 2026, 15:28 UTC. EIA, U.S. Natural Gas Exports and Re-Exports by Point of Exit, https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENP_Mmcf_m.htm (read through https://api.eia.gov/v2/natural-gas/move/poe2/data/)
+- T2. `us_lng_capacity_annual`: ERW derived table, US LNG export baseload capacity at each year's end, from EIA's capacity file of 1 October 2026. Retrieved 23 October 2026, 18:59 UTC. https://www.eia.gov/naturalgas/importsexports/liquefactioncapacity/U.S.liquefactioncapacity_2026_Q3.xlsx; method at https://github.com/SamuelEnrique/erw/blob/main/docs/methods/us_lng_capacity_annual.md
+- T3. `eia_lng_liquefaction_projects`: EIA, U.S. Liquefaction Capacity, third quarter of 2026: 48 trains and groups of trains in operation, commissioning, under construction and approved, with baseload and peak capacity and planned year of service. Retrieved 23 October 2026, 19:02 UTC. https://www.eia.gov/naturalgas/importsexports/liquefactioncapacity/U.S.liquefactioncapacity_2026_Q3.xlsx
+- T4. `eia_lng_exports_monthly`: EIA, US LNG exports by terminal, volume and declared price, monthly to September 2026. Retrieved 10 December 2026, 05:43 UTC. EIA, U.S. Natural Gas Exports and Re-Exports by Point of Exit (LNG), https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENG_Mmcf_m.htm (read through https://api.eia.gov/v2/natural-gas/move/poe2/data/)
+- T5. `eia_fuel_spot_prices`: EIA, daily fuel spot prices; used for the Henry Hub natural gas spot price to 15 December 2026. Retrieved 18 December 2026, 15:25 UTC. EIA, Natural Gas Spot and Futures Prices (NYMEX), https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm (read through https://api.eia.gov/v2/natural-gas/pri/fut/data/)
+- T6. `imf_commodity_prices`: International Monetary Fund, Primary Commodity Price System, monthly averages from January 2019; used for "Natural gas, EU" and "LNG, Asia" to November 2026. Retrieved 14 December 2026, 16:11 UTC. https://www.imf.org/en/Research/commodity-prices (read through https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/PCPS/)
+- T7. `gas_balance_weekly`: ERW derived table; used for the monthly US gas balance, dry gas production and LNG exports, to July 2026, from EIA's Natural Gas Monthly. Computed 6 November 2026, 08:28 UTC, from the tables held. Method at https://github.com/SamuelEnrique/erw/blob/main/docs/methods/gas_balance_weekly.md
+- T8. `eia_gas_heat_content_monthly`: EIA, Natural Gas Monthly, heat content of natural gas delivered to consumers; used for the US average of 2025. Retrieved 24 October 2026, 04:10 UTC. https://api.eia.gov/v2/natural-gas/cons/heat/
+- T9. `doe_lng_export_applications`: US Department of Energy, Summary of LNG Export Applications of the Lower 48 States, as of 30 September 2026. Retrieved 23 October 2026, 18:46 UTC. https://www.energy.gov/sites/default/files/2026-09/Summary%20of%20LNG%20Export%20Applications_9.30.26_1.pdf
+
+Pages
+
+- S1. NextDecade release on its agreements with TotalEnergies, 17 December 2026. https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm
+- S2. TotalEnergies SE (Schedule 13D filed with the SEC). https://www.sec.gov/Archives/edgar/data/1612720/000110465926139104/xslSCHEDULE_13D_X02/primary_doc.xml
+- S3. Texas LNG news and announcements. https://www.texaslng.com/companynews/news-and-announcements.html
+- S4. Venture Global and PetroChina Announce 20-Year LNG Sales and Purchase Agreement. https://ventureglobal.com/2026/12/15/venture-global-and-petrochina-announce-20-year-lng-sales-and-purchase-agreement/
+- S5. Petronet LNG, update on force majeure, 14 December 2026. https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi
+- S6. Short-Term Energy Outlook, December 2026. https://www.eia.gov/outlooks/steo/archives/dec26.pdf
+- S7. US Energy Information Administration. https://www.eia.gov/dnav/ng/hist/n9133us2m.htm
+- S8. DOE/HGEO Order No. 5527. https://www.energy.gov/sites/default/files/2026-12/ord5527.pdf
+- S9. US Department of Energy. https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng
+- S10. Cheniere announces positive final investment decision on the SPL Expansion Project. https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on
+- S11. Cheniere Announces Positive Final Investment Decision on the First Phase of the SPL Expansion Project and Provides . https://finance.yahoo.com/energy/articles/cheniere-announces-positive-final-investment-133000823.html?.tsrc=rss
+- S12. Cheniere and the Enel Group Extend Term and Increase Volumes Under Long-Term Sale and Purchase Agreements. https://lngir.cheniere.com/news-events/press-releases/detail/353/
+- S13. Cheniere presentation on the Sabine Pass expansion, 30 November 2026. https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm
+- S14. Cheniere Energy Partners Form 8-K, 24 November 2026. https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm
+- S15. Methane emissions, European Commission. https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en
+- S16. Venture Global and China Gas Announce Increased Long-Term LNG Agreement. https://ventureglobal.com/2026/11/18/venture-global-and-china-gas-announce-increased-long-term-lng-agreement/
+- S17. Sempra Form 8-K, 12 November 2026. https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm
+- S18. Sempra (Form 10-Q). https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm
+- S19. Venture Global reports third quarter 2026 results. https://www.sec.gov/Archives/edgar/data/2007855/000200785526000091/vgincq32026earningsrelease.htm
+- S20. Venture Global, Inc. (Form 10-Q). https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm
+- S21. Cheniere announces pricing of $1.2 billion of senior notes due 2037. https://lngir.cheniere.com/news-events/press-releases/detail/351/cheniere-announces-pricing-of-1-2-billion-of-senior-notes
+- S22. Cheniere Energy, Inc. (Form 8-K). https://www.sec.gov/Archives/edgar/data/3570/000119312526465510/d169303d8k.htm
+- S23. Venture Global Commences Commercial Operations of Phase One of Plaquemines LNG. https://ventureglobal.com/2026/11/01/venture-global-commences-commercial-operations-of-phase-one-of-plaquemines-lng/
+- S24. Woodside signs 20-year LNG supply agreement with QatarEnergy. https://www.sec.gov/Archives/edgar/data/844551/000119312526436871/d183023dex991.htm
+- S25. NextDecade's report for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm
+- S26. Cheniere Signs Long-Term Sale and Purchase Agreements to Supply QatarEnergy with LNG through 2054. https://lngir.cheniere.com/news-events/press-releases/detail/348/
+- S27. Authorizations for Certain Activities at Liquefied Natural Gas Plants (proposed rule, Docket No. RM26-2-001). https://www.govinfo.gov/content/pkg/FR-2026-10-20/html/2026-21443.htm
+- S28. FERC Takes Historic Action Launching First LNG Authorization Program. https://www.ferc.gov/news-events/news/ferc-takes-historic-action-launching-first-lng-authorization-program
+- S29. Venture Global press releases, October 2026. https://ventureglobal.com/2026/10/
+- S30. Form 8-K, Item 7.01, 7 October 2026. https://www.sec.gov/Archives/edgar/data/2007855/000200785526000072/vg-20261007.htm
+- S31. Venture Global and ConocoPhillips Announce 20-Year LNG Sales and Purchase Agreement. https://ventureglobal.com/2026/10/01/venture-global-and-conocophillips-announce-20-year-lng-sales-and-purchase-agreement/
+- S33. MidOcean Energy's release on its 2026 equity raise, carried by Business Wire India. https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542
+- S34. Delfin LNG LLC (report to the US Department of Energy). https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf
+- S35. Short-Term Energy Outlook, November 2026. https://www.eia.gov/outlooks/steo/archives/nov26.pdf
+- S36. US Energy Information Administration. https://www.eia.gov/dnav/ng/hist/rngwhhdm.htm
+- S37. New Investment in GHGSat's Satellite-Based Monitoring, 5 November 2026. https://www.ghgsat.com/resources/new-investment-in-ghgsats-satellite-based-monitoring/
+- S38. Glenfarne statement on the South Korean investment in Alaska LNG. https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf
+- S39. Alaska Gasline Development Corporation. https://agdc.us/wp-content/uploads/2026/10/AGDC-Press-Release_AGDC-Applauds-Federal-Support_10132026.pdf
+- S40. LNG Snapshot, 30 September 2026. https://www.energy.gov/sites/default/files/2026-09/LNG%20Snapshot%20September%2030%202026.pdf
+- S41. Cheniere Energy report for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm
+- S42. Cheniere and Petrobras Sign Long-Term LNG Sale and Purchase Agreement. https://lngir.cheniere.com/news-events/press-releases/detail/346/
+- S44. Cheniere Energy, Inc. https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/cei20263rdqtrerex991.htm
+- S45. Caturus to Nearly Double Planned Commonwealth LNG Capacity to 17.25 Mtpa with 7.75 Mtpa Expansion Project. https://caturus.com/caturus-to-nearly-double-planned-commonwealth-lng-capacity-to-17-25-mtpa-with-7-75-mtpa-expansion-project/
+- S46. Venture Global announces closing of $3,000,000,000 364-day senior secured revolving credit facility. https://ventureglobal.com/2026/09/03/venture-global-announces-closing-of-3000000000-364-day-senior-secured-revolving-credit-facility/
+- S47. U.S. LNG exports rose 23% in the first half of 2026 because of higher capacity. https://www.eia.gov/todayinenergy/detail.php?id=68064
+- S48. US Energy Information Administration. https://www.eia.gov/todayinenergy/detail.php?id=68645
+- S50. Corpus Christi LNG expansion makes facility the second-largest in the United States. https://www.eia.gov/todayinenergy/detail.php?id=68144
+- S51. Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed CP2 LNG Expansion Project. https://www.govinfo.gov/content/pkg/FR-2026-08-17/html/2026-16739.htm
+- S52. Venture Global CP2 LNG, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade . https://www.govinfo.gov/content/pkg/FR-2026-08-03/html/2026-15642.htm
+- S53. DC Circuit upholds FERC approval of Louisiana LNG terminal - E&E News by POLITICO. https://www.eenews.net/articles/dc-circuit-upholds-ferc-approval-of-louisiana-lng-terminal/
+- S54. Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project. https://www.govinfo.gov/content/pkg/FR-2026-08-03/html/2026-15695.htm
+- S55. DOE/HGEO Order No. 4410-B. https://www.energy.gov/sites/default/files/2026-07/ord4410-B.pdf
+- S56. DOE/HGEO Order No. 5447. https://www.energy.gov/sites/default/files/2026-07/ord5447.pdf
+- S57. Baker Hughes's report for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm
+- S58. European Commission release IP/26/1573, 10 July 2026. https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1573&language=en
+- S59. NextDecade Corporation (Form 8-K). https://www.sec.gov/Archives/edgar/data/1612720/000161272026000043/next-20260702.htm
+- S60. Rio Grande LNG Train 6, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade . https://www.govinfo.gov/content/pkg/FR-2026-06-26/html/2026-12908.htm
+- S61. NextDecade Form 8-K, 17 June 2026. https://www.sec.gov/Archives/edgar/data/1612720/000161272026000039/next-20260617.htm
+- S62. Cheniere Energy Partners, Form 8-K, 9 June 2026. https://www.sec.gov/Archives/edgar/data/1383650/000119312526263864/d76657d8k.htm
+- S63. Cheniere Partners Reports Second Quarter 2026 Results. https://www.sec.gov/Archives/edgar/data/1383650/000138365026000031/cqp20262ndqtrerex991.htm
+- S64. Delfin LNG's filing on the ownership of FLNG 1, 1 July 2026. https://www.energy.gov/sites/default/files/2026-07/Delfin%20DOE%20filing%20re.%20FLNG%201%20JV%20ownership%20%28070126%20Final%29_Structure%20Chart.pdf
+- S65. Delfin reaches final investment decision on US' first floating LNG export project. https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/060326-delfin-reaches-final-investment-decision-on-us-first-floating-lng-export-project
+- S66. Delfin Midstream Inc. https://delfinmidstream.com/wp-content/uploads/2026/06/Delfin_FID-Press-Release.pdf
+- S67. SHI Emerges as a Key Partner in U.S. LNG Exports. https://samsungshi.com/En/Notice_news_view.aspx?no=149
+- S68. DOE/HGEO Order No. 4374-B. https://www.energy.gov/sites/default/files/2026-05/ord4374-B.pdf
+- S69. Caturus announces final investment decision for 9.5 Mtpa Commonwealth LNG export facility. https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html
+- S70. Commonwealth LNG Final Investment Decision Attracts Global Syndicate of Leading Banks. https://www.prnewswire.com/news-releases/commonwealth-lng-final-investment-decision-attracts-global-syndicate-of-leading-banks-302795906.html
+- S71. DOE/HGEO Order No. 5418. https://www.energy.gov/sites/default/files/2026-05/ord5418.pdf
+- S72. Plaquemines Expansion October 2026 DOE Progress . https://www.energy.gov/sites/default/files/2026-10/Plaquemines%20Expansion%20October%202026%20DOE%20Progress%20Report.pdf
+- S73. DOE/HGEO Order No. 3846-C. https://www.energy.gov/sites/default/files/2026-04/ord3846-C.pdf
+- S74. Department of Energy, Order No. 3846-C. https://www.energy.gov/documents/ord3846-cpdf
+- S75. The 9th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo. https://www.eia.gov/todayinenergy/detail.php?id=67564
+- S76. DOE/HGEO Order No. 5404. https://www.energy.gov/sites/default/files/2026-04/ord5404.pdf
+- S77. Golden Pass LNG Export Project Semi-Annual Report, April 1, 2026. https://www.energy.gov/documents/20260401-doegp-semi-annual-reportpdf
+- S78. Venture Global and Edison announce Calcasieu Pass arbitration settlement. https://ventureglobal.com/2026/03/27/venture-global-and-edison-announce-calcasieu-pass-arbitration-settlement/
+- S79. Short-Term Energy Outlook, April 2026. https://www.eia.gov/outlooks/steo/archives/apr26.pdf
+- S80. Venture Global release on CP2 Phase 2. https://www.sec.gov/Archives/edgar/data/2007855/000200785526000018/cp2phase2fidpressrelease.htm
+- S81. Venture Global Greenlights $8.6 Billion US LNG Export Expansion - Bloomberg. https://www.bloomberg.com/news/articles/2026-03-13/venture-global-greenlights-8-6-billion-us-lng-export-expansion
+- S82. DOE/HGEO Order No. 4446-B. https://www.energy.gov/sites/default/files/2026-03/ord4446-B.pdf
+- S83. International LNG prices rise amid Strait of Hormuz closure. https://www.eia.gov/todayinenergy/detail.php?id=67604
+- S84. U.S. LNG developers sign highest volume of sale and purchase contracts since 2022. https://www.eia.gov/todayinenergy/detail.php?id=67264
+- S85. US Department of Energy (Order 5391). https://www.energy.gov/sites/default/files/2026-02/ord5391.pdf
+- S86. Venture Global Announces New Long-Term LNG Partnership with Hanwha of Korea. https://ventureglobal.com/2026/02/27/venture-global-announces-new-long-term-lng-partnership-with-hanwha-of-korea/
+- S88. Woodside Energy annual report 2025. https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/exhibit152-2025annualrep.htm
+- S89. Ten years after first Sabine Pass cargo, U.S. LNG exports are still on the rise. https://www.eia.gov/todayinenergy/detail.php?id=67224
+- S90. Order in Docket No. 26-4-LNG. https://www.energy.gov/sites/default/files/2026-02/26-4-LNG.pdf
+- S91. Delfin LNG semi-annual report to the Department of Energy, April 2026. https://www.energy.gov/documents/delfin-april-2026-doe-progress-report-040126pdf
+- S92. XRG to Increase Stake in Rio Grande LNG. https://xrg.com/en/news/XRG-to-Increase-Stake-in-Rio-Grande-LNG
+- S94. XRG. https://www.xrg.com/en/news/XRG-Strengthens-US-LNG-Position-with-Second-Rio-Grande-LNG-Transaction-Completion
+- S95. Regulation (EU) 2026/261 on phasing out Russian natural gas imports. https://eur-lex.europa.eu/eli/reg/2026/261/oj/eng/pdf
+- S96. Venture Global Form 8-K, 21 January 2026. https://www.sec.gov/Archives/edgar/data/2007855/000200785526000004/vg-20260121.htm
+- S97. Venture Global, Inc. https://ventureglobal.com/2025/08/13/venture-global-statement-on-shell-arbitration-decision/
+- S98. Danaos Corporation announces strategic partnership with Glenfarne Group to advance the Alaska LNG project. https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html
+- S100. Venture Global report for 2025. https://www.sec.gov/Archives/edgar/data/2007855/000200785526000013/vg-20251231.htm
+- S101. ST LNG, LLC; Application for Long-Term Authorization To Export Liquefied Natural Gas to Non-Free Trade Agreement Nations. https://www.govinfo.gov/content/pkg/FR-2025-12-23/html/2025-23763.htm
+- S102. US Department of Energy. https://www.energy.gov/sites/default/files/2026-09/Summary%20of%20LNG%20Export%20Applications_9.30.26_1.pdf
+- S103. DOE/FECM Order No. 4373-C. https://www.energy.gov/sites/default/files/2025-12/ord4373-C.pdf
+- S104. Woodside Energy Group Ltd (third-quarter report, Form 6-K). https://www.sec.gov/Archives/edgar/data/844551/000119312526427148/d166690dex991.htm
+- S105. Energy Transfer Reports Fourth Quarter 2025 Results. https://www.sec.gov/Archives/edgar/data/1276187/000127618726000004/et12312025ex991er.htm
+- S106. Commonwealth LNG, LLC (answers to the US Department of Energy): Caturus LLC. https://www.energy.gov/documents/commonwealth-follow-questions
+- S107. Golden Pass LNG Terminal LLC (report to the US Department of Energy): Golden Pass LNG. https://www.energy.gov/sites/default/files/2026-10/DOE%20Semi-Annual%20Report%201012026_Final_Golden%20Pass%20LNG.pdf
+- S108. Kinder Morgan, Inc.: Southern LNG Company, L.L.C. https://www.kindermorgan.com/Operations/Natural-Gas/Index
+- S109. Sempra (Form 10-K): Cameron LNG, LLC. https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm
+- S110. Sempra Infrastructure (filing with the US Department of Energy): Cameron LNG, LLC. https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf
+- S111. Cheniere Energy Partners, L.P. (SEC filing: its construction contract with Bechtel Energy Inc.): Bechtel Energy Inc. https://www.sec.gov/Archives/edgar/data/1383650/000138365026000028/exhibit104cqpq22026form10q.htm
+- S112. US Department of Energy: Global Infrastructure Partners. https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf
+- S113. Global Infrastructure Partners: Global Infrastructure Partners. https://www.global-infra.com/about/
+- S114. XRG: XRG. https://www.xrg.com/
+- S115. Cheniere Energy Partners, L.P. (SEC filing): Cheniere Energy Partners, L.P. https://www.sec.gov/Archives/edgar/data/1383650/000138365026000038/cqp-20260930.htm
+- S116. Kinder Morgan, Inc.: Kinder Morgan, Inc. https://www.kindermorgan.com/
+- S117. Sempra (SEC filing): Sempra. https://www.sec.gov/Archives/edgar/data/1032208/000103220826000051/ex99_1x20260930xearningsta.htm
+- S118. BHE GT&S: Cove Point LNG, LP. https://www.bhegts.com/
+- S119. US Department of Energy: Cove Point LNG, LP. https://www.energy.gov/documents/order-5436
+- S120. JERA: Freeport LNG Development, L.P. https://www.jera.co.jp/en/corporate/business/projects/freeport
+- S121. Energy Transfer LP (SEC filing): Energy Transfer LP. https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm
+- S122. Industries Qatar Q.P.S.C.: QatarEnergy. https://iq.com.qa/media/nqcayijj/2025-iq-governance-report_english.pdf
+- S123. ExxonMobil Holdings Corporation: ExxonMobil Holdings Corporation. https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results
+- S124. Stonepeak (its filing of 17 October 2024 to the SEC): Stonepeak. https://www.sec.gov/Archives/edgar/data/1984149/000110465924109644/tm2426418d1_sc13da.htm
+- S125. Stonepeak (its filing of July 2023 to the SEC): Stonepeak. https://www.sec.gov/Archives/edgar/data/1984146/000114036123033518/brhc20055610_sc13d.htm
+- S126. The Williams Companies, Inc. (SEC filing): The Williams Companies, Inc. https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
+- S127. ConocoPhillips (SEC filing): ConocoPhillips. https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm
+- S128. KKR & Co. Inc. (SEC filing): KKR & Co. Inc. https://www.sec.gov/Archives/edgar/data/1404912/000140491226000034/R1.htm
+- S129. Blackstone Inc. (SEC filing): Blackstone Inc. https://www.sec.gov/Archives/edgar/data/1393818/000119312526340208/R1.htm
+- S130. Kimmeridge (its release of 28 April 2026): Kimmeridge. https://www.prnewswire.com/news-releases/time-for-action-kimmeridge-releases-letter-to-the-future-board-of-devon-energy-302755651.html
+- S131. Kimmeridge Energy Management Company, LLC (its filing of 10 November 2025 to the SEC): Kimmeridge. https://www.sec.gov/Archives/edgar/data/1706220/000090266425004824/xslSCHEDULE_13D_X01/primary_doc.xml
+- S132. Mubadala Energy: Mubadala Energy. https://mubadalaenergy.com/who-we-are/
+- S133. Commonwealth LNG, LLC (filing with the US Department of Energy): CPP Investments. https://www.energy.gov/sites/default/files/2026-06/Commonwealth%20LNG%20DOE%20Notice%20of%20Change%20in%20Control%20%28CPP%29.pdf
+- S134. Brookfield Asset Management: Brookfield Asset Management. https://bam.brookfield.com/
+- S135. Texas LNG Brownsville LLC: Texas LNG Brownsville LLC. https://www.texaslng.com/
+- S136. Glenfarne Alaska LNG, LLC: Glenfarne Alaska LNG, LLC. https://alaska-lng.com/
+- S137. Alaska Gasline Development Corporation: Alaska Gasline Development Corporation. https://agdc.us/
+- S138. Aramco: MidOcean Energy. https://www.aramco.com/en/news-media/news/2023/aramco-to-enter-global-lng-business-by-acquiring-stake-in-midocean-energy
+- S139. Baker Hughes Company: Baker Hughes Company. https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio
+- S140. Caturus: Technip Energies N.V. https://caturus.com/caturus-and-aramco-trading-americas-llc-sign-20-year-lng-offtake-agreement/
+- S141. Technip Energies: Technip Energies N.V. https://www.ten.com/en/media/press-releases/technip-energies-launches-snaplng-15-honeywell-technologies-and-siemens-energy
+- S142. Kiewit: Kiewit. https://www.kiewit.com/about-us/
+- S143. Bridger Photonics: Bridger Photonics, Inc. https://www.bridgerphotonics.com/solutions/gml-for-lng
+- S144. Bridger Photonics (via PR Newswire): Bridger Photonics, Inc. https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html
+- S145. GHGSat: GHGSat Inc. https://www.ghgsat.com/resources/sp-globals-latest-us-lng-impact-study-leverages-ghgsat-data-for-international-oil-gas-benchmarking/
+- S146. GHGSat: GHGSat Inc. https://www.ghgsat.com/resources/ghgsat-secures-47m-in-new-funding-to-accelerate-global-expansion/
+- S147. Spark Commodities: Spark Commodities. https://www.sparkcommodities.com/lng-freight/
+- S148. Spark Commodities: Spark Commodities. https://www.sparkcommodities.com/company/
+- S151. Cheniere Energy, Inc. (SEC filing): Corpus Christi terminal. https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm
