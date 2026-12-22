@@ -1,0 +1,158 @@
+{
+ "by": "second reader, rng v18",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "wrong",
+   "why": "The page is the release of 17 October 2022: it holds the agreement, the USD 4.1 billion and the USD 800 million of net debt, but nothing on a sale by bp or on Archaea being bp's US biogas business today, and the cell is dated 2022-10-17. Right words: keep the sentence, date it 2026-08-04 and cite bp's 6-K of 4 August 2026 for the sale (https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm, 'Today, we announced our intention to sell Archaea, our biogas business in the US'), with the 2022 release for the price only."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "wrong",
+   "why": "The month is wrong: the release of 1 October 2026 announces a sale already made ('the buyer has acquired'), and Anaergia's third-quarter release of 11 November 2026 puts the divestiture 'at the end of Q3 2026' with its gain in that quarter, so by 30 September. Right words: 'At the end of September 2026 (announced on 1 October) it gave up Charlotte Bioenergy in North Carolina and its interest in Rhode Island Bioenergy in Johnston, for shares in the buyer.'"
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "wrong",
+   "why": "The page does not say 2 businesses: the USD 3,537 million relates to 'the transition businesses, principally Archaea Energy and Lightsource bp', a group of which these two are the main part. Right words: 'In its annual report bp wrote down USD 3,537 million for 2025 on its transition businesses, principally Archaea Energy and the solar developer Lightsource bp.'"
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "Not all 33 made power: Note 1 of the same report says '33 LFG to renewable electricity production facilities, including one non-operated facility and one facility that is not operational'. Right words: '13 that it ran made pipeline-quality RNG and 33 were power plants, one of them not working.'"
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The company's later release (11 November 2026, the page of e11.state) gives the debt as US$20 million, three times, in a text that is otherwise in Canadian dollars, and puts the divestiture at the end of Q3 2026, not on 1 October. The release of 1 October does say about C$20 million, but it is the older figure. Right words: 'announced on 1 October 2026 that it had sold ...; about USD 20 million of the plants' debt left its books (its third-quarter report; the first release said CAD 20 million)', with the sale dated to the end of September 2026."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

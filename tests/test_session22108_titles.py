@@ -100,7 +100,8 @@ class WrittenTitles(unittest.TestCase):
         # and what the US makes and Russia sells it, for uranium (session 31013): 2
         # and the weekly price of the D3 credit (session 31019): 1
         # and the customs record of the pellets sent to the United Kingdom, beside the whole (session 31014): 1
-        self.assertEqual(seen, 18)      # the twelve above, the two EV charging series titled before (chain 905), and
+        # and the geothermal units started in each year (session 31022): 1
+        self.assertEqual(seen, 19)      # the twelve above, the two EV charging series titled before (chain 905), and
         #                                 geothermal's yearly capacity, drawn when the monthly one stands level (chain 930, C12);
         #                                 less the count of all charging locations, now near, not drawn (chain 930, C13), and
         #                                 less the pellet plants and the price at home, now near (chain 930, C38)

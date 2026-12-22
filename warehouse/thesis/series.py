@@ -402,6 +402,7 @@ TITLE_WORDS.update({
     ("caiso_curtailment_causes_monthly", "caiso:ISO", "solar_local_share_pct"): "share of CAISO's curtailed solar output put down to local congestion, by month",
     ("epa_rin_prices_weekly", "epa_rin:d3", "price_weekly_avg"): "average price of a cellulosic (D3) fuel credit, by week (EPA)",
     ("epa_rin_prices_weekly", "epa_rin:d4", "price_weekly_avg"): "average price of a biomass-based diesel (D4) fuel credit, by week (EPA)",
+    ("geothermal_additions_annual", "geothermal_additions:US", "added_mw"): "nameplate capacity of the US geothermal generating units that started in the year (EIA)",
     ("crude_price_gap_monthly", "crude_price_gap:brent_wti", "brent_over_wti"): "what a barrel of Brent crude cost above US crude (WTI at Cushing), averaged over the days of the month that have both prices (EIA)",
     ("us_lng_capacity_annual", "lng_capacity:us", "baseload_shipping"): "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year, in normal running (EIA)",
     ("interconnection_phases_annual", "queue:us:all", "request_to_agreement_median_months"): "median months from interconnection request to signed agreement, US power projects by the year they signed (Berkeley Lab)",
@@ -576,6 +577,8 @@ DERIVED_OK = {
     "caiso_curtailment_causes_monthly": {"solar_local_share_pct": "local congestion's share of CAISO's curtailed solar output in the month"},
     # chain 975 (session 31019): EPA's own weekly average of the prices of fuel credits (docs/methods/epa_rin_prices_weekly.md)
     "epa_rin_prices_weekly": {"price_weekly_avg": "the average price of the credit in the week"},
+    # chain 975 (session 31022): new geothermal units by the year they started (docs/methods/geothermal_additions_annual.md)
+    "geothermal_additions_annual": {"added_mw": "capacity of the geothermal units that started in the year"},
     # chain 975 (session 31020): what Brent costs above US crude (docs/methods/crude_price_gap_monthly.md)
     "crude_price_gap_monthly": {"brent_over_wti": "what Brent crude cost above US crude (WTI) in the month"},
     # chain 975 (session 31018): home solar by month, EIA's estimate for every utility (docs/methods/eia_small_scale_solar_monthly.md)

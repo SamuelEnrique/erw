@@ -272,7 +272,9 @@ NICHES = [
     {"key": "geothermal_power", "name": "Geothermal power in the US",
      "names": ["geothermal power in the us", "geothermal power", "geothermal", "next-generation geothermal", "enhanced geothermal"],
      "question": "How much geothermal power does the US generate and have in operation, and is it growing?",
-     "own": [outside("eia:generation:GEO", "US geothermal generation", "US net generation from geothermal, all sectors (EIA)"),
+     # chain 975 (session 31022, both readers of geothermal try 2: "all three trends describe the old conventional fleet"): what is newly built
+     "own": [own("geothermal_additions_annual", r"geothermal_additions:US", r"added_mw", "new geothermal capacity", "capacity of the geothermal units that started in each year (EIA)"),
+             outside("eia:generation:GEO", "US geothermal generation", "US net generation from geothermal, all sectors (EIA)"),
              own("eia_capacity_factors_monthly", r"eia_epa_cf:geothermal:all", r"time_adjusted_capacity", "US geothermal capacity", "US geothermal capacity in operation, monthly (EIA)"),
              # chain 930 (geothermal try 1 of chain 930, the agent writer: "call A asks for three trends where the list allows;
              # the list holds the capacity in operation, but the packet gives no values for it"): the monthly capacity stands
