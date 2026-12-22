@@ -3,7 +3,7 @@
  "key": "uranium",
  "niche": "Uranium and enrichment for US reactors",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/uranium_try1.md",
   "docs/state/c930/reports/uranium_try2.md",
@@ -1530,7 +1530,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-09-10",
+    "what": "The rule is a proposal, with comments due by 13 October 2026. Its groundwater monitoring part would apply to new in situ facilities, and to new wellfields and production units of licensed ones, whose applications come after the rule takes effect; its part on delaying decommissioning would apply to all licensees.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-09-10/html/2026-18504.htm"
+    ],
+    "said": "NRC proposes to amend its regulations that govern decommissioning timeliness for all licensees to provide additional flexibility for licensees to delay the initiation of decommissioning activities ... no later than 11:59 p.m. eastern time on October 13, 2026. ... In Situ Recovery Monitoring The class of licensees subject to this rulemaking are applicants for a new ISR facility license or current ISR facility licensees that submit an application for a license amendment for a new wellfield within a licensed ISR facility or a new production unit within an operating wellfield of a licensed ISR facility, the application for which is submitted after the effective date of this rule.",
+    "publisher": "US Nuclear Regulatory Commission (Federal Register)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, uranium_v3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -3229,7 +3241,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-09-10 The NRC proposed a rule that would set groundwater: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): January 2026 spot price peak missing from the timeline (uranium_try3 a)",

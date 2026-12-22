@@ -1,0 +1,22 @@
+{
+ "by": "second reader, rng v3",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "wrong",
+   "why": "The cited Federal Register page never gives 13 October 2026: it was published on 16 October 2026 and filed on 15 October; the rest of the cell (770 million RINs, the two options, 990 million, no cellulosic volume, 0.79% and 0.84%) is on the page, and the Renewable Fuels Association's release of 13 October 2026 (ethanolrfa.org, 'RFA Thanks EPA for Proposing Full SRE Volume Reallocation') does place EPA's announcement on that day, so citing it for the date would mend the cell."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The cited page says nothing of cellulosic biofuel or of the RINs being counted over all renewable fuel; it says only that RFA asked EPA on 4 December 2026 to finalize all 770 million RINs and to put them all on 2027, so that last clause belongs to the Federal Register page and not to this one."
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "The cited Federal Register page never gives 13 October 2026: it was published on 16 October 2026 and filed on 15 October; the rest of the cell is on the page, and RFA's release of 13 October 2026 does place EPA's announcement on that day."
+  }
+ }
+}

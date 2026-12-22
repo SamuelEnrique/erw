@@ -3,7 +3,7 @@
  "key": "queue",
  "niche": "Projects that leave the interconnection queue",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/queue_try1.md",
   "docs/state/c930/reports/queue_try2.md",
@@ -877,8 +877,8 @@
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v2",
-      "day": "2026-12-21"
+      "by": "second reader, queue_v3",
+      "day": "2026-12-22"
      }
     }
    ],
@@ -889,11 +889,23 @@
    "read": "2026-12-21",
    "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable and not unduly discriminatory or preferential without provisions addressing: (a) the application process, study procedures, and ongoing operational requirements that apply to Eligible Customers seeking transmission service on behalf of large loads",
    "checked": {
-    "by": "second reader, queue_v2",
-    "day": "2026-12-21"
+    "by": "second reader, queue_v3",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "CAISO answered with a tariff amendment for large loads and asked for it to take effect on 16 February 2027, except for two sections that would start later. California's transmission owners are to set the deposits and security in their own tariffs, and CAISO expects them to deal with study procedures and speculative requests in filings of their own.",
+    "pages": [
+     "https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf"
+    ],
+    "said": "November 16, 2026 ... the PTOs will implement just and reasonable deposit, security, reimbursement, and cost-recovery provisions in their own tariffs. ... The PTOs will therefore respond to the Order's findings in their PTO filings. The CAISO expects the PTOs to develop consistent study procedures to be completed within 60 to 90 days, as required by the Commission. The CAISO also expects the PTOs to address network upgrade considerations and deterring speculative requests. ... With the exception of the two sections described below, the CAISO requests that the Commission accept the tariff revisions contained in this filing effective February 16, 2027",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1094,9 +1106,9 @@
   },
   {
    "date": "2026-05",
-   "what": "CAISO held meetings on the results of its Cluster 15 restudy and told developers what leaving before the next study, expected to begin on 3 July 2026, would cost: the greater of the study deposit or 5% of their estimated network upgrades.",
+   "what": "CAISO held meetings on the results of its Cluster 15 restudy and told developers what leaving before the next study, expected to begin on 3 July 2026, would cost: the greater of the study deposit or 5% of their estimated network upgrades and, for a project in a merchant zone, 50% of its Merchant Option Deposit as well. A project leaves without penalty if its assigned upgrade costs rose by more than 25% or if its exit does not materially affect the cost or timing of others in the cluster.",
    "kind": "market design or grid operator's rule",
-   "rank": 2,
+   "rank": 1,
    "parties": "CAISO",
    "sources": [
     {
@@ -1104,14 +1116,14 @@
      "title": "2025 Reassessment, Cluster 15 Restudy, Report Meetings by Study Area, May 2026",
      "page_age": "",
      "passages": [
-      "2025 Reassessment Cluster 15 Restudy Report Meetings by Study Area May 2026 ... Withdrawal Penalty Information - After Restudy and Prior to Facilities Study Prior to Interconnection Facilities Study commencement (anticipated date 7/3/26) • Greater of: Study Deposit or 5% of estimated NU"
+      "Cluster 15 Restudy ... Prior to Interconnection Facilities Study commencement (anticipated date 7/3/26) • Greater of: Study Deposit or 5% of estimated NU, and • 50% of Merchant Option Deposit (for projects in a Merchant Zone) Withdrawals exempt from penalties per Appendix KK Section 3.8.1 • Assigned Network Upgrade costs increased by more than 25% compared to costs identified in the Cluster Study Report, or • Withdrawal does not have a material impact on the cost or timing of any Interconnection Request in the same Cluster"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_all",
-      "day": "2026-12-21"
+      "by": "second reader, queue_v3",
+      "day": "2026-12-22"
      }
     }
    ],
@@ -1120,10 +1132,10 @@
    "day": "2026-12-21",
    "law": false,
    "read": "2026-12-21",
-   "said": "2025 Reassessment Cluster 15 Restudy Report Meetings by Study Area May 2026 ... Withdrawal Penalty Information - After Restudy and Prior to Facilities Study Prior to Interconnection Facilities Study commencement (anticipated date 7/3/26) • Greater of: Study Deposit or 5% of estimated NU",
+   "said": "Cluster 15 Restudy ... Prior to Interconnection Facilities Study commencement (anticipated date 7/3/26) • Greater of: Study Deposit or 5% of estimated NU, and • 50% of Merchant Option Deposit (for projects in a Merchant Zone) Withdrawals exempt from penalties per Appendix KK Section 3.8.1 • Assigned Network Upgrade costs increased by more than 25% compared to costs identified in the Cluster Study Report, or • Withdrawal does not have a material impact on the cost or timing of any Interconnection Request in the same Cluster",
    "checked": {
-    "by": "second reader, queue_all",
-    "day": "2026-12-21"
+    "by": "second reader, queue_v3",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1136,8 +1148,57 @@
     "publisher": "California ISO",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, queue_v2",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "GridCARE, whose software looks for spare capacity in the grid so that data centers can connect sooner, closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr. National Grid Partners and Future Energy Ventures also took part.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners; Future Energy Ventures",
+   "sources": [
+    {
+     "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+     "title": "FEV participates in GridCARE's $64M Series A led by Sutter Hill Ventures and John Doerr",
+     "page_age": "",
+     "passages": [
+      "15.05.2026 ... The oversubscribed round led by Sutter Hill Ventures and John Doerr ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... GridCARE delivers affordable, sustainable energy by unlocking capacity in the grid we've already built. ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue_v3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "15.05.2026 ... The oversubscribed round led by Sutter Hill Ventures and John Doerr ... GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... GridCARE delivers affordable, sustainable energy by unlocking capacity in the grid we've already built. ... Additional participants include utility strategics National Grid Partners and Future Energy Ventures",
+   "checked": {
+    "by": "second reader, queue_v3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "The round is closed.",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures (an investor in GridCARE)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1575,7 +1636,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-06-18 FERC ordered CAISO to show why its tariff is: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

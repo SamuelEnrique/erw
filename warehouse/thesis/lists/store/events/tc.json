@@ -3,7 +3,7 @@
  "key": "tc",
  "niche": "Time to connect new power plants to the grid",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/packets/final/tc.md",
   "docs/state/c930/reports/tc_try1.md",
@@ -721,17 +721,17 @@
    },
    "state": {
     "is": "still open",
-    "date": "2026-09-24",
-    "what": "The Department announced an intention to fund the projects; no later page on signed awards was found.",
+    "date": "2026-10-08",
+    "what": "The Department announced its selections in September 2026 and expects to make the awards between October 2026 and January 2027.",
     "pages": [
-     "https://www.energy.gov/articles/energy-department-announces-speed-power-investments-across-26-states-lower-electricity"
+     "https://www.energy.gov/oe/speed-power-through-accelerated-reconductoring-and-other-key-advanced-transmission-technology"
     ],
-    "said": "today announced its intention to help fund 31 grid-improvement projects across 26 states as part of the Department's Speed to Power through Accelerated Reconductoring and other Key Advanced Transmission Technology Upgrades (SPARK) initiative.",
+    "said": "announced its intention to help fund 31 grid-improvement projects across 26 states as part of the Department's SPARK initiative and Speed to Power program. ... DOE Notification Selections September 2026 Expected Award Date October 2026 - January 2027 ... This was last updated October 8, 2026.",
     "publisher": "U.S. Department of Energy",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc_v3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -867,7 +867,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "PJM filed revised rules on 9 November 2026, the same in substance as its filing of 29 October 2026, which it said it would withdraw. It asked FERC to rule by 29 January 2027 and expects the procurement to begin on 1 March 2027 if FERC accepts the rules.",
+    "pages": [
+     "https://www.pjm.com/pjmfiles/directory/etariff/FercDockets/9977/20261109%20er27-454-000.pdf"
+    ],
+    "said": "substantively identical to the October 29, 2026 filing submitted in Docket No. ER27-330- 000 ... PJM is also requesting that the Commission issue an order on all aspects of this filing no later than January 29, 2027 ... PJM will withdraw the filing in Docket No. ... PJM now anticipates commencing the RBP on March 1, 2027, provided the Commission accepts the Tariff revisions proposed herein.",
+    "publisher": "PJM Interconnection (filing with FERC)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1532,7 +1544,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-11-23",
+    "what": "PJM's answer is before FERC: its proposed rules for large loads, filed on 16 November 2026, are open for comment until 15 January 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-11-23/html/2026-23765.htm"
+    ],
+    "said": "Docket Numbers: ER27-531-000. Applicants: PJM Interconnection, L.L.C. Description: 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027. Filed Date: 11/16/26. Accession Number: 20261116-5340. Comment Date: 5 p.m. ET 1/15/27.",
+    "publisher": "Federal Energy Regulatory Commission (Federal Register)",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, tc_v3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2848,8 +2872,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-09 FERC accepted PJM's plan for a one-time reliability backstop: told once, and no later held line says where it stands",
-  "2026-06-18 FERC issued six show cause orders on how large: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

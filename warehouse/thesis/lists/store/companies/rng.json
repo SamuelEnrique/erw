@@ -3,7 +3,7 @@
  "key": "rng",
  "niche": "Renewable natural gas for transport (D3 RINs)",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/rng_try1.md",
   "docs/state/c930/reports/rng_try2.md",
@@ -1750,10 +1750,25 @@
     },
     "as": "owner"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: The page announces an agreement that includes Constellation's purchase of the stake, not a sale made on 14 May 2026: its title is an equity purchase agreement, and neither it nor any later page read (Pine Creek's press list, Constellation's 10-Qs of August and November 2026) says the purchase closed; the cell should say agreed, not closed."
-   ],
+   "round": {
+    "value": "Agreement, announced on 14 May 2026, to sell a minority equity interest in five of its operating plants, not in the company itself, not disclosed",
+    "pages": [
+     "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
+    ],
+    "said": "May 14, 2026 ... today announced a long-term agreement that includes Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities.",
+    "publisher": "Constellation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, rng_v3",
+     "day": "2026-12-22"
+    },
+    "date": "2026-05-14",
+    "kind": "Agreement, announced on 14 May 2026, to sell a minority equity interest in five of its operating plants, not in the company itself",
+    "amount": "not disclosed",
+    "investors": "Constellation",
+    "class": "investment"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Develops, owns and operates RNG plants: five operating in Washington, Utah, Iowa and Illinois, producing about 1.5 million MMBtu a year.",
@@ -2077,7 +2092,5 @@
    }
   }
  ],
- "gaps": [
-  "Pine Creek RNG: round: the second reader marked what was found wrong: The page announces an agreement that includes Constellation's purchase of the stake, not a sale made on 14 May 2026: its title is an equity purchase agreement, and neither it nor any later page read (Pine Creek's press list, Constellation's 10-Qs of August and November 2026) says the purchase closed; the cell should say agreed, not closed."
- ]
+ "gaps": []
 }

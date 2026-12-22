@@ -3,7 +3,7 @@
  "key": "curt",
  "niche": "Curtailed wind and solar power and where the surplus goes",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/packets/final/curt.md",
   "docs/state/c930/reports/curt_try1.md",
@@ -824,9 +824,9 @@
   },
   {
    "date": "2026-09-30",
-   "what": "CAISO and Southwest Power Pool submitted a joint report to the Federal Energy Regulatory Commission on the seams between their Western markets, with near-term objectives that include education and training, data sharing, model alignment, and transmission constraints that both markets affect.",
+   "what": "CAISO and Southwest Power Pool gave the Federal Energy Regulatory Commission a joint report on how they will coordinate where three markets in the West meet: CAISO's Extended Day-Ahead Market, and Southwest Power Pool's Markets+ and expanded regional transmission organization.",
    "kind": "market design or grid operator's rule",
-   "rank": 2,
+   "rank": 3,
    "parties": "California ISO; Southwest Power Pool; Federal Energy Regulatory Commission",
    "sources": [
     {
@@ -834,14 +834,14 @@
      "title": "Joint Report of California Independent System Operator Corporation and Southwest Power Pool, Inc., Docket No. AD26-10-000",
      "page_age": "",
      "passages": [
-      "The California Independent System Operator Corporation (CAISO) and Southwest Power Pool, Inc. (SPP) submit this joint report ... The parties have identified six near-term objectives ... Enhancing education and training on market protocols ... Enhancing data sharing ... Maintaining enhanced full network model alignment ... Developing a framework for jointly impacted constraint management ... Dated: September 30, 2026"
+      "The California Independent System Operator Corporation (CAISO) and Southwest Power Pool, Inc. (SPP) submit this joint report ... The objectives identified in this report support coordinated operations between and among CAISO, SPP, and affected entities in the West. ... Markets+, the Extended Day-Ahead Market (EDAM) and SPP's expanded Regional Transmission Organization (RTO) footprint. ... This report applies to all three markets ... Dated: September 30, 2026"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_evmend",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v3",
+      "day": "2026-12-22"
      }
     }
    ],
@@ -850,10 +850,10 @@
    "day": "2026-12-21",
    "law": false,
    "read": "2026-12-21",
-   "said": "The California Independent System Operator Corporation (CAISO) and Southwest Power Pool, Inc. (SPP) submit this joint report ... The parties have identified six near-term objectives ... Enhancing education and training on market protocols ... Enhancing data sharing ... Maintaining enhanced full network model alignment ... Developing a framework for jointly impacted constraint management ... Dated: September 30, 2026",
+   "said": "The California Independent System Operator Corporation (CAISO) and Southwest Power Pool, Inc. (SPP) submit this joint report ... The objectives identified in this report support coordinated operations between and among CAISO, SPP, and affected entities in the West. ... Markets+, the Extended Day-Ahead Market (EDAM) and SPP's expanded Regional Transmission Organization (RTO) footprint. ... This report applies to all three markets ... Dated: September 30, 2026",
    "checked": {
-    "by": "second reader, curt_evmend",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v3",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -866,8 +866,8 @@
     "publisher": "California ISO and Southwest Power Pool",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2278,7 +2278,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-10-01",
+    "what": "Portland General Electric joined on 1 October 2026. The Los Angeles Department of Water and Power, the Balancing Authority of Northern California, Public Service Company of New Mexico and Turlock Irrigation District are due from 2027; the Imperial Irrigation District, BHE Montana and NV Energy have committed to 2028.",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric"
+    ],
+    "said": "10/01/2026 ... Portland General Electric (PGE), Oregon's largest electric utility serving nearly one million customers, has officially begun participation in the California Independent System Operator's (ISO) Extended Day-Ahead Market (EDAM) ... Additional utilities are scheduled to join beginning in 2027, including the Los Angeles Department of Water and Power, the Balancing Authority of Northern California, the Public Service Company of New Mexico and Turlock Irrigation District. The Imperial Irrigation District, BHE Montana and NV Energy have committed to join in 2028.",
+    "publisher": "California ISO",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_v3",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2833,7 +2845,7 @@
   },
   {
    "date": "2026-03-05",
-   "what": "The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, which requires that at least one-quarter of each load-serving entity's procurement under it come from long-duration storage or clean firm resources.",
+   "what": "The California Public Utilities Commission issued Decision 26-02-057, adopted on 26 February 2026, under which 1,500 MW of the 6,000 MW that electricity providers must buy has to come from storage that lasts eight hours or more or from clean firm resources, those with a capacity factor of at least 80 percent and no limit on their use.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "California Public Utilities Commission",
@@ -2843,14 +2855,14 @@
      "title": "Decision 26-02-057, Decision Requiring 2029-2032 Electric Resource Procurement and Transmitting Portfolios for 2026-2027 Transmission Planning Process",
      "page_age": "",
      "passages": [
-      "Date of Issuance 3/5/2026 Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE’s procurement used to satisfy the requirements of this decision come from either long-duration storage"
+      "Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE's procurement used to satisfy the requirements of this decision come from either long-duration storage ... resources (eight hours or more in curation) or clean firm resources (with a capacity factor of at least 80 percent and not use-limited) ... This means that collectively a total of 1,500 MW NQC of the 6,000 MW NQC required to be procured by this decision must come from either LDES or clean firm resources"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-21",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_events",
-      "day": "2026-12-21"
+      "by": "second reader, curt_v3",
+      "day": "2026-12-22"
      }
     }
    ],
@@ -2859,10 +2871,10 @@
    "day": "2026-12-21",
    "law": false,
    "read": "2026-12-21",
-   "said": "Date of Issuance 3/5/2026 Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE’s procurement used to satisfy the requirements of this decision come from either long-duration storage",
+   "said": "Decision 26-02-057 February 26, 2026 ... at least one-quarter of each LSE's procurement used to satisfy the requirements of this decision come from either long-duration storage ... resources (eight hours or more in curation) or clean firm resources (with a capacity factor of at least 80 percent and not use-limited) ... This means that collectively a total of 1,500 MW NQC of the 6,000 MW NQC required to be procured by this decision must come from either LDES or clean firm resources",
    "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
+    "by": "second reader, curt_v3",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
@@ -2875,8 +2887,8 @@
     "publisher": "Governor of California",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3455,7 +3467,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-05-01 The California Independent System Operator and PacifiCorp launched the: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",

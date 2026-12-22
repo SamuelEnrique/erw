@@ -3,7 +3,7 @@
  "key": "curt",
  "niche": "Curtailed wind and solar power and where the surplus goes",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/curt_try1.md",
   "docs/state/c930/reports/curt_try2.md",
@@ -524,20 +524,20 @@
     "as": "investors"
    },
    "round": {
-    "value": "Series A Preferred Units, 325,000,000 units (price not given on the page)",
+    "value": "Series A Preferred Units, USD 325,000,000 (325,000,000 units at USD 1 each)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm"
+     "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/exhibit31.htm"
     ],
-    "said": "On March 28, 2024, MN8 Energy issued 325,000,000 Series A Preferred Units to Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP (the “Initial Preferred Unit Holders”).",
-    "publisher": "MN8 Energy Holdings, Form 8-K of 1 December 2026",
+    "said": "\"Mercuria Investor Member\" means Mercuria Clean Energy Investments BV ... \"Prior MN8 Energy LLC Agreement\" means the Fourth Amended and Restated Limited Liability Company Agreement of MN8 Energy, dated as of March 28, 2024 ... \"Ridgewood Investor Member\" means WSI Fund II Holdings, LP ... \"Series A Unit Purchase Price\" means a dollar amount equal to one dollar per Series A Preferred Unit. ... 325,000,000 Series A-1 Preferred Units",
+    "publisher": "MN8 Energy Holdings, Exhibit 3.1 to Form 8-K of 1 December 2026",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v3",
+     "day": "2026-12-22"
     },
     "date": "2024-03-28",
     "kind": "Series A Preferred Units",
-    "amount": "325,000,000 units (price not given on the page)",
+    "amount": "USD 325,000,000 (325,000,000 units at USD 1 each)",
     "investors": "Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP",
     "class": "investment"
    },
@@ -671,18 +671,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds power plants beside large industrial and data center loads; its California assets were left out of the sale to Alphabet and run as an independent company backed by TPG Rise Climate, Climate Adaptive Infrastructure and Greenbelt Capital Partners",
+    "value": "Developer of renewable energy; Alphabet, Google's parent, completed its purchase of the company for USD 5.9 billion on 10 March 2026 and says it speeds up data center capacity and energy development",
     "pages": [
-     "https://abc.xyz/investor/news/news-details/2025/Alphabet-Announces-Agreement-to-Acquire-Intersect-to-Advance-U-S--Energy-Innovation-2025-DVIuVDM9wW/default.aspx"
+     "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
     ],
-    "said": "Intersect’s existing operating assets in Texas, and its operating and in-development assets in California, will not be part of the acquisition. Those assets continue to operate as an independent company, supported by existing investors TPG Rise Climate, Climate Adaptive Infrastructure, and Greenbelt Capital Partners. ... co-locating industrial demand with dedicated gas and renewable power generation",
-    "publisher": "Alphabet Inc.",
+    "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments. This acquisition enables acceleration of data center capacity and energy development.",
+    "publisher": "Alphabet (SEC filing)",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v3",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-22"
+    "as_of": "2026-03-10"
    }
   },
   {
@@ -1278,18 +1278,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "San Jose maker of thermal batteries that charge when electricity is cheapest and most abundant and give industry steady heat and power",
+    "value": "Maker of thermal batteries that turn low-cost electricity into always-on heat and power for industry; its 5 GWh system in Big Stone City, South Dakota, commissioned in 2026, delivers steam around the clock to the neighboring POET ethanol plant",
     "pages": [
-     "https://www.antora.com/"
+     "https://www.antora.com/insights/bsesp-first-grant"
     ],
-    "said": "Antora’s thermal batteries store low-cost electricity as heat in solid carbon blocks and deliver it around the clock as firm power or heat ... Antora's batteries charge when electricity is cheapest and most abundant ... Inside Our San Jose, California Factory",
+    "said": "BIG STONE CITY, SD - November 17, 2026 ... Earlier this year, Antora Energy announced the commissioning of Project Big Stone, a 5 gigawatt-hour thermal energy storage system that delivers steam around the clock to the neighboring POET Bioprocessing-Big Stone ethanol plant. ... Antora's thermal batteries turn low-cost electricity into always-on heat and power",
     "publisher": "Antora Energy",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt_v3",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-11-17"
    }
   },
   {
@@ -1829,7 +1829,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Builds data centers that buy and use excess renewable energy; of its 206 MW in operation, three sites in Texas run on wind power (50, 48 and 83 MW) and one in Kentucky, 25 MW, runs on grid power",
+    "pages": [
+     "https://www.solunacomputing.com/data-centers/"
+    ],
+    "said": "We build small-footprint data centers to buy & use all your excess energy. ... clean renewable behind-the-meter computing infrastructure ... 206MW Operating ... Project Dorothy 1A+1B ... 50MW MW Energized North TX Cluster Wind Powered By Operating ... Project Dorothy 2 ... 48MW Total Capacity TX Location Wind Powered By ... Project Sophie ... 25MW MW Energized KY Location ... Grid Powered By Operating ... Project Kati 1 ... 83MW Total Capacity TX Location Wind Powered By",
+    "publisher": "Soluna Holdings",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, curt_v3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-25"
+   }
   }
  ],
  "plants": [

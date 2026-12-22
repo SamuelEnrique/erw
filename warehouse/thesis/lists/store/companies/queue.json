@@ -3,7 +3,7 @@
  "key": "queue",
  "niche": "Projects that leave the interconnection queue",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/queue_try1.md",
   "docs/state/c930/reports/queue_try2.md",
@@ -298,16 +298,16 @@
     }
    ],
    "role": {
-    "value": "Develops, owns and operates clean power projects that must pass through interconnection queues; it reports 14 GW of gross operating capacity, of which it owns 11 GW, and projects developed or operated in 35 states.",
+    "value": "Develops, owns and operates clean power projects, and handles their permitting and interconnection as part of its own development work. It reports 14 GW of gross operating capacity, of which it owns 11 GW, and develops or operates projects in 35 states.",
     "pages": [
      "https://www.clearwayenergygroup.com/"
     ],
-    "said": "35 States where we develop or operate projects Impact 14 GW Gross operating capacity (we own 11 GW)",
+    "said": "We develop, own, and operate a growing fleet of clean energy projects across the country. ... 35 States where we develop or operate projects Impact 14 GW Gross operating capacity (we own 11 GW) ... we control all stages of the value chain, from greenfield development to decades of project operations. ... Project development Site diligence, project management, permitting and interconnection",
     "publisher": "Clearway Energy Group",
     "read": "2026-12-21",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue_v3",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
    }
@@ -949,8 +949,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: the second reader marked what was found wrong: The page says only that Cleanview was founded by Michael Thomas and is a small, bootstrapped team; it names no owner and does not say that the team holds shares.",
-    "round: not found on a primary page"
+    "owner: its home and about pages name its founder, Michael Thomas, and call it a small, bootstrapped team; neither names an owner",
+    "round: its home and about pages name no financing"
    ],
    "leads": [],
    "role": {
@@ -1200,6 +1200,32 @@
     },
     "as_of": "2026-10-01"
    }
+  },
+  {
+   "name": "Current Hydro",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its home, about and news pages do not say",
+    "owner: the same pages name its managers and no owner",
+    "round: its news page to 20 November 2026 names no financing"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Develops run-of-river hydropower projects at existing dams that make no power today. Its program is to add about 500 MW at dams of the US Army Corps of Engineers.",
+    "pages": [
+     "https://www.currenthydro.com/"
+    ],
+    "said": "Current Hydro develops run-of-river hydropower projects at existing non-powered dams ... Current Hydro is advancing a multi-year development program to add approximately 500 MW of new hydropower capacity at existing U.S. Army Corps of Engineers non-powered dams.",
+    "publisher": "Current Hydro",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, queue_v3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-21"
+   }
   }
  ],
  "plants": [],
@@ -1212,8 +1238,8 @@
   "PowerWorld Corporation: status: powerworld.com does not say how it is held; no filer of that name at the SEC",
   "PowerWorld Corporation: owner: powerworld.com names the founders of 1996, not today's owners",
   "PowerWorld Corporation: round: no primary page and no Form D",
-  "Cleanview: owner: the second reader marked what was found wrong: The page says only that Cleanview was founded by Michael Thomas and is a small, bootstrapped team; it names no owner and does not say that the team holds shares.",
-  "Cleanview: round: not found on a primary page",
+  "Cleanview: owner: its home and about pages name its founder, Michael Thomas, and call it a small, bootstrapped team; neither names an owner",
+  "Cleanview: round: its home and about pages name no financing",
   "GridTracker: status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com does not answer",
   "GridTracker: owner: the same pages name no owner",
   "GridTracker: round: no primary page and no Form D",
@@ -1227,6 +1253,9 @@
   "SunEnergy1: owner: the same pages name its founder, Kenny Habul, but no owner",
   "SunEnergy1: round: its news page to 10 September 2026 names project sales to Brookfield and no round",
   "Advantage Capital Renewables: status: Advantage Capital's page calls itself the company's sponsor and does not say whether it is a subsidiary",
-  "Advantage Capital Renewables: round: Advantage Capital's page and FERC's order name no round"
+  "Advantage Capital Renewables: round: Advantage Capital's page and FERC's order name no round",
+  "Current Hydro: status: its home, about and news pages do not say",
+  "Current Hydro: owner: the same pages name its managers and no owner",
+  "Current Hydro: round: its news page to 20 November 2026 names no financing"
  ]
 }
