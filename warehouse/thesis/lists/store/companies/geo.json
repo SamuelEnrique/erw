@@ -468,18 +468,18 @@
     }
    ],
    "role": {
-    "value": "Develops geothermal power and energy storage, and plans to pilot its pressure geothermal technology at an existing Ormat power plant.",
+    "value": "Develops geothermal power and energy storage. Its first power plant, with Ormat in Nevada, is due to be completed in 2027, and it estimates 2030 for a project of 150 MW east of the Rockies, meant to support data centers.",
     "pages": [
-     "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx"
+     "https://www.sagegeosystems.com/projects"
     ],
-    "said": "a pioneer in next-generation geothermal and energy storage technology. ... Sage plans to pilot its proprietary Pressure Geothermal technology at an existing Ormat power plant",
-    "publisher": "Ormat Technologies",
-    "read": "2026-12-21",
+    "said": "2027 Sage's first commercial power generation facility ... East of the Rockies Est. Completion: Completed: 2030 Delivering 150MW of geothermal power generation ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada, which will be completed in 2027. First 150MW+ Power Generation Project Deploying geothermal power by partnering with Ormat to support data center operations",
+    "publisher": "Sage Geosystems",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-01-21"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -723,18 +723,18 @@
     }
    ],
    "role": {
-    "value": "Runs a closed-loop geothermal pilot near Milford, Utah, that circulates a refrigerant in place of water.",
+    "value": "Is building a closed-loop geothermal pilot near Milford, Utah, that circulates a refrigerant in place of water. The underground loop runs, but the pilot makes no electricity yet: its first is targeted for the first quarter of 2027.",
     "pages": [
-     "https://www.rodatherm.com/news"
+     "https://rodatherm.com/rodatherm-achieves-major-geothermal-breakthrough-with-fully-operational-underground-waterless-geothermal-system/"
     ],
-    "said": "Rodatherm Energy Corporation has reached a major milestone at its geothermal pilot project near Milford, Utah, successfully establishing the continuous cycling of an organic refrigerant through its innovative underground energy system.",
+    "said": "successfully establishing the continuous cycling of an organic refrigerant through its innovative underground energy system. The underground geothermal loop is now fully operational ... with electrical power generation slated for Q1, 2027. ... Rodatherm is advancing toward its final pilot project milestone: generating electricity in Q1 2027 following the installation of a skid-mounted turboexpander.",
     "publisher": "Rodatherm Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-18"
    }
   },
   {
@@ -981,16 +981,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Buys geothermal power for its data centers: it signed for 396 MW from Fervo's Cape Station in Utah, expected online in 2028, with an option on about 600 MW more.",
+    "value": "Has contracts for geothermal power for its data centers: 396 MW from Fervo's Cape Station in Utah, expected to come online in 2028, with an option on about 600 MW more, and 115 MW in Nevada through NV Energy, signed in June 2024. Fervo's pilot in Nevada has delivered power to the local grid, Google's data centers included, since 2023.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1853868/000162828026059707/exhibit991pressrelease9126.htm"
     ],
-    "said": "today announced a 396-megawatt (MW) power purchase agreement (PPA) with Google to enable the continued development of the Cape Station enhanced geothermal systems (EGS) GeoCluster, expected to come online in 2028. ... Fervo will offer Google an option to expand its offtake by approximately 600 MW",
+    "said": "today announced a 396-megawatt (MW) power purchase agreement (PPA) with Google ... expected to come online in 2028. ... Fervo will offer Google an option to expand its offtake by approximately 600 MW ... Project Red, Fervo’s commercial pilot project in Nevada that came online in 2023. That pilot delivers power to the local grid, including Google's data centers in the state. ... Fervo signed a 115 MW PPA with Google and NV Energy in June 2024",
     "publisher": "Fervo Energy (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-01"
    }
@@ -1022,18 +1022,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Buyer: its data centers in New Mexico are to be supported by XGS Energy's planned 150 MW geothermal project there, through the grid of the utility PNM.",
+    "value": "Buyer: it has partnerships with Sage Geosystems and XGS Energy to develop next-generation geothermal power.",
     "pages": [
-     "https://www.xgsenergy.com/xgs-energy-and-baker-hughes-announce-strategic-collaboration-to-advance-geothermal-development-in-new-mexico/"
+     "https://about.fb.com/news/2026/04/powering-ai-strengthening-the-grid-space-solar-energy-and-long-duration-storage/"
     ],
-    "said": "XGS's planned 150-megawatt geothermal project in New Mexico. The project, once developed, will support the delivery of clean, round-the-clock power to the Public Service Company of New Mexico's (PNM) grid in support of Meta's data center operations in the state.",
-    "publisher": "XGS Energy",
-    "read": "2026-12-21",
+    "said": "This includes partnerships with Sage Geosystems and XGS Energy to develop next-generation geothermal energy.",
+    "publisher": "Meta",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-03-25"
+    "as_of": "2026-04"
    }
   },
   {
@@ -1083,18 +1083,18 @@
     }
    ],
    "role": {
-    "value": "Nevada utility that buys geothermal power: one contract with Ormat covers up to 150 MW of new capacity for Google's operations in Nevada, subject to the state regulator when signed.",
+    "value": "Nevada utility that buys geothermal power. It has contracts for 215.0 MW whose deliveries have not begun, 115.0 MW of it from Corsac Generating Station 2, estimated for February 2030. In its resource plan of May 2026 it put forward two more: a minimum of 50 MW and up to 150 MW from Ormat, and about 100 MW from Zanskar.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1296445/000143774926004369/ex_921781.htm"
+     "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf"
     ],
-    "said": "it has entered into a long-term geothermal Power Purchase Agreement (PPA) with NV Energy to support Google's operations in Nevada with up to 150MW of new geothermal capacity. The PPA, which will cover a multi-project portfolio, is enabled through NV Energy's Clean Transition Tariff (CTT) and is subject to approval by the Public Utilities Commission of Nevada (PUCN)",
-    "publisher": "Ormat Technologies (SEC filing)",
-    "read": "2026-12-21",
+    "said": "PPAs (Pre-Commercial)3 Estimated COD Termination Date ... Corsac Generating Station 2 LLC 24-05041 Geothermal 115.0 2/1/2030 12/31/2045 Total 215.0 ... The portfolio will allow for a minimum of 50 MW and up to 150 MW of geothermal resources, with an expected COD of December 31, 2030. ... The portfolio is being developed by OKGP, LLC, an affiliate of Ormat Technologies ... The portfolio will allow for an expected 100 MW of geothermal resources ... The facilities are being developed by Overcall Energy LLC, a wholly owned affiliate of Zanskar Geothermal & Minerals, Inc",
+    "publisher": "NV Energy (its 2026 resource plan, volume 8)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-02-17"
+    "as_of": "2026-05"
    }
   },
   {
@@ -1938,6 +1938,161 @@
      "day": "2026-12-21"
     },
     "as_of": "2026-09-21"
+   }
+  },
+  {
+   "name": "Power Planet",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/"
+    ],
+    "said": "Power Planet today announced that EIG Geothermal Catalyst Partners, L.P. (“GCP” or the “Fund”) has completed its inaugural investment in the company, providing development capital to advance Power Planet’s Star Peak EGS Project and its broader portfolio.",
+    "publisher": "Power Planet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Backed by EIG Geothermal Catalyst Partners, the only backer named on the page",
+    "pages": [
+     "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/"
+    ],
+    "said": "Power Planet today announced that EIG Geothermal Catalyst Partners, L.P. (“GCP” or the “Fund”) has completed its inaugural investment in the company, providing development capital to advance Power Planet’s Star Peak EGS Project and its broader portfolio.",
+    "publisher": "Power Planet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "development capital, the first investment of EIG's geothermal fund, not disclosed",
+    "pages": [
+     "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/"
+    ],
+    "said": "Power Planet today announced that EIG Geothermal Catalyst Partners, L.P. (“GCP” or the “Fund”) has completed its inaugural investment in the company, providing development capital to advance Power Planet’s Star Peak EGS Project and its broader portfolio.",
+    "publisher": "Power Planet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    },
+    "date": "2026-08-20",
+    "kind": "development capital, the first investment of EIG's geothermal fund",
+    "amount": "not disclosed",
+    "investors": "EIG Geothermal Catalyst Partners",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops enhanced geothermal systems. Its projects include Star Peak, with first power targeted for the fourth quarter of 2027.",
+    "pages": [
+     "https://power-planet.com/power-planet-selected-for-eig-geothermal-catalyst-partners-inaugural-investment/"
+    ],
+    "said": "with first power targeted for Q4 2027. ... Power Planet is a geothermal development company advancing enhanced geothermal system projects, including the Star Peak EGS Project.",
+    "publisher": "Power Planet",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-20"
+   }
+  },
+  {
+   "name": "Baker Hughes",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-selected-fervo-energy-deliver-geothermal-power"
+    ],
+    "said": "Baker Hughes (NASDAQ: BKR), an energy technology company",
+    "publisher": "Baker Hughes",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: BKR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Supplies the turboexpanders and generators for five 60 MW plants, approximately 300 MW, of Phase II of Fervo's Cape Station in Utah, after earlier awards from Fervo for drilling and production technology.",
+    "pages": [
+     "https://investors.bakerhughes.com/news-releases/news-release-details/baker-hughes-selected-fervo-energy-deliver-geothermal-power"
+    ],
+    "said": "Once operational, the five Cape Phase II ORC plants will generate approximately 300 megawatts ... design and delivery of equipment for five 60-MWe ORC units, including the engineering, manufacturing, and supply of turboexpanders and the BRUSH™ Power Generation generator. ... follows previous awards from Fervo Energy for subsurface drilling and production technologies",
+    "publisher": "Baker Hughes",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-09-02"
+   }
+  },
+  {
+   "name": "Turboden",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm"
+    ],
+    "said": "Turboden (a wholly-owned subsidiary of Mitsubishi)",
+    "publisher": "Fervo Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Mitsubishi Heavy Industries",
+    "pages": [
+     "https://www.turboden.com/company/media/press/press-releases/5004/fervo-energy-and-turboden-announce-new-17-gw-turbine-supply-framework-agreement"
+    ],
+    "said": "Turboden S.p.A. (a Mitsubishi Heavy Industries Group company)",
+    "publisher": "Turboden",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Supplies the turbines that turn geothermal heat into power for Fervo: units for three 50 MW blocks at Cape Station in Utah, and a three-year framework agreement of April 2026 for up to 35 blocks, 1,750 MW.",
+    "pages": [
+     "https://www.turboden.com/company/media/press/press-releases/5004/fervo-energy-and-turboden-announce-new-17-gw-turbine-supply-framework-agreement"
+    ],
+    "said": "today announced a three‑year framework agreement with Fervo Energy, a leader in next-generation geothermal development, to supply Organic Rankine cycle (ORC) units for up to 35 GeoBlocks totaling 1,750 MW ... This commitment builds on Turboden’s prior agreement with Fervo to supply ORC units for three 50 MW GeoBlocks at Fervo’s enhanced geothermal development in Utah, Cape Station.",
+    "publisher": "Turboden",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v9",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-04-07"
    }
   }
  ],

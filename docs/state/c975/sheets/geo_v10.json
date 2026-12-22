@@ -1,0 +1,175 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Eavor: what it does in the niche: Develops closed-loop geothermal and is moving to licensing it. The first loop of its first commercial plant, at Geretsried in Germany, makes about 8.5 MW of heat; the plant was designed for four loops, 64 MW of heat and 8.2 MW of electricity. (as of 2026-05-21)",
+   "url": "https://eavor.com/blog/technical-update-from-geretsried-what-we-built-what-we-learned-and-what-comes-next/",
+   "said": "As Eavor moves from technology development into large-scale commercialization as a technology licensor ... Geretsried is our first commercial-scale ... Geretsried was originally designed for four Eavor-Loops ... the project was designed for nameplate capacities of 8.2 MW electricity (64 MW thermal) ... The production from Loop #1 is currently around 8.5 MWth which is exactly as expected."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Zanskar: its latest funding round is Series C, expanded after its first announcement, USD 115 million in January 2026, before a further investment whose sum is not disclosed, 2026-04-16, from Spring Lane Capital, Just Climate (the expansion)",
+   "url": "https://justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+   "said": "16 April, 2026 ... \"Spring Lane is excited to follow on our Series C investment in Zanskar ... This announcement follows Zanskar's recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate."
+  },
+  {
+   "id": "c3.round",
+   "claim": "GreenFire Energy: its latest funding round is Series A, not disclosed, 2022-03-01, from Baker Hughes (led)",
+   "url": "https://www.bakerhughes.com/company/news/baker-hughes-announces-investment-geothermal-technology-company-greenfire-energy",
+   "said": "March 1, 2022 - Baker Hughes, an energy technology company, has announced an investment in San Francisco-based GreenFire Energy Inc. ... \"We are honored that Baker Hughes has led our Series A financing and that Ajit Menon is joining our Board,\" said Joseph Scherer, president and CEO at GreenFire Energy."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10-21: The Southern California Public Power Authority (SCPPA) reported what nine geothermal projects cost its members, public utilities, in the budget year to June 2026: from USD 60.56 per MWh at Whitegrass to USD 90.16 at Don A. Campbell I. Heber I cost USD 89.07, the Northern Nevada portfolio USD 71.03, and its share of Casa Diablo IV USD 69.94. These are payments under the power contracts with small administrative costs added.",
+   "url": "https://scppa.org/wp-content/uploads/2026/10/Board-of-Directors-Special-Meeting-Agenda-10-21-26-1.pdf",
+   "said": "Quarter Ending June 30, 2026 Geothermal Projects ... Diablo IV YTD Actual $ 25 $ 1 31 $ - $ - $ 8,431 $ ( 11) $ 8 ,576 1 22,623 $ 69.94 ... DAC I YTD Budget ... 1 06,708 $ 90.16 ... Heber I YTD Budget $ 48 $ 3 00 $ 48 $ - $ 37,936 $ - $ 38,332 $ 379,959 $ 100.88 YTD Actual $ 44 $ 2 99 $ 12 $ - $ 31,559 $ (314) $ 31,600 3 54,788 $ 89.07 ... NNGP ... 1,305,746 $ 71.03 ... WhiteGrass ... 21,922 $ 60.56"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Southern California Public Power Authority (SCPPA) reported what nine geothermal projects cost its members, public utilities, in the budget year to June 2026: from USD 60.56 per MWh at Whitegrass to USD 90.16 at Don A. Campbell I. Heber I cost USD 89.07, the Northern Nevada portfolio USD 71.03, and its share of Casa Diablo IV USD 69.94. These are payments under the power contracts with small administrative costs added.\" is done, and nothing later changed it: The figures are the actual costs of the budget year that ended in June 2026.",
+   "url": "https://scppa.org/wp-content/uploads/2026/10/Board-of-Directors-Special-Meeting-Agenda-10-21-26-1.pdf",
+   "said": "Wednesday, October 21, 2026 ... SCPPA Quarterly Budget Comparisons Quarter Ending June 30, 2026"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06: California's utilities commission reported that community choice aggregators paid an average of USD 65 per MWh (computed) for geothermal power in 2025, and the large investor-owned utilities USD 82 (computed). The averages are for all geothermal contracts then delivering, old and new, in 2025 dollars. Solar cost the aggregators USD 33 (computed).",
+   "url": "https://webproda.cpuc.ca.gov/-/media/cpuc-website/industries-and-topics/documents/energy/rps/2026/2026-padilla-report.pdf",
+   "said": "All figures are in 2025 dollars. ... Weighted Average RPS Procurement Expenditures for IOUs in 2025 (¢/kWh) ... Geothermal Total Only 2 Contracts 6.9 - 8.2 ... Weighted Average RPS Procurement Expenditures for CCAs (Bundled Energy, Index + REC, and REC-Only Transactions) for 2025 (¢/kWh) ... Geothermal Total 6.5 - ... Solar Photovoltaic Total 3.3 2.9",
+   "computed": [
+    {
+     "figure": "65",
+     "how": "6.5 * 10"
+    },
+    {
+     "figure": "82",
+     "how": "8.2 * 10"
+    },
+    {
+     "figure": "33",
+     "how": "3.3 * 10"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"California's utilities commission reported that community choice aggregators paid an average of USD 65 per MWh (computed) for geothermal power in 2025, and the large investor-owned utilities USD 82 (computed). The averages are for all geothermal contracts then delivering, old and new, in 2025 dollars. Solar cost the aggregators USD 33 (computed).\" is done, and nothing later changed it: The commission lists the report among those it sent to the legislature in June 2026.",
+   "url": "https://webproda.cpuc.ca.gov/about-cpuc/divisions/office-of-governmental-affairs/2026-reports-to-the-legislature",
+   "said": "June 2026: 2026 Padilla Report"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-05: Ormat Technologies' power plants earned an average of about USD 94 per MWh (computed) in the first nine months of 2026, against about USD 95 (computed) a year earlier. The average is its Electricity segment's revenue over its generation, and counts all its power plants, in the United States and abroad.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000017/ora-20260930.htm",
+   "said": "Revenues attributable to our Electricity segment for the nine months ended September 30, 2026, were $514.5 million, compared to $507.3 million for the nine months ended September 30, 2025. ... Power generation in our power plants increased by 2.6% from 5,338,053 MWh in the nine months ended September 30, 2025 to 5,476,168 MWh in the nine months ended September 30, 2026.",
+   "computed": [
+    {
+     "figure": "94",
+     "how": "514.5 * 1000000 / 5476168"
+    },
+    {
+     "figure": "95",
+     "how": "507.3 * 1000000 / 5338053"
+    }
+   ]
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Ormat Technologies' power plants earned an average of about USD 94 per MWh (computed) in the first nine months of 2026, against about USD 95 (computed) a year earlier. The average is its Electricity segment's revenue over its generation, and counts all its power plants, in the United States and abroad.\" is done, and nothing later changed it: The figures are for the nine months to 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000017/ora-20260930.htm",
+   "said": "Revenues attributable to our Electricity segment for the nine months ended September 30, 2026, were $514.5 million, compared to $507.3 million for the nine months ended September 30, 2025. ... Power generation in our power plants increased by 2.6% from 5,338,053 MWh in the nine months ended September 30, 2025 to 5,476,168 MWh in the nine months ended September 30, 2026."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-03-10: Ormat Technologies raised the price of two geothermal contracts by approximately 27% from 1 October 2026. Central Coast Community Energy and Silicon Valley Clean Energy each take 7.5 MW, up from 7 MW, from the 35 MW Casa Diablo IV plant at Mammoth, California, and the contracts now run to 2037 instead of 2032. The price itself is not disclosed.",
+   "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Signing-of-Blend-and-Extend-Amendment-for-CD4-Geothermal-Power-Plant/default.aspx",
+   "said": "35MW Casa Diablo-IV (CD4) geothermal power plant, part of the Company's Mammoth geothermal complex in California. ... scheduled to expire in 2032, by five additional years through 2037. ... the contracted capacity under each agreement will increase from 7MW to 7.5MW, bringing the total contracted capacity with 3CE and SVCE to 15MW. The increased capacity and improved pricing will become effective on October 1, 2026. Pricing under the amended agreements is approximately 27% higher than under the original contracts."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Ormat Technologies raised the price of two geothermal contracts by approximately 27% from 1 October 2026. Central Coast Community Energy and Silicon Valley Clean Energy each take 7.5 MW, up from 7 MW, from the 35 MW Casa Diablo IV plant at Mammoth, California, and the contracts now run to 2037 instead of 2032. The price itself is not disclosed.\" is done, and nothing later changed it: Silicon Valley Clean Energy's list of contracts in delivery carries Casa Diablo at the new 7.5 MW and 15 years.",
+   "url": "https://svcleanenergy.org/wp-content/uploads/2026-1113-SVCE-November-BOD-Agenda-Packet-F-scrubbed-compressed.pdf",
+   "said": "Friday, November 13, 2026 ... Long-Term Contracts: Online Generation Term SVCE Board Seller Project Name Technology MW Storage MW Storage MWh (years) Approval Online Date ... 2 Ormat Casa Diablo Geothermal 7.5 15 Feb-20 Jul-22"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-10-26: The municipal heat company of Geretsried, Germany, Isar Loisach Naturwärme, said it will withdraw from its contract to buy heat from Eavor's first commercial closed-loop plant, after Eavor announced that it was taking both drilling rigs off the site. It said it could not tell whether or when the heat would come, and that it stays open to a new agreement.",
+   "url": "https://www.iln-naturwaerme.de/geothermie-geretsried-iln-waermeliefervertrag/",
+   "said": "Geretsried, 26. Oktober 2026. ... Ankündigung von Eavor, nun beide Bohranlagen vom Standort in Geretsried abzuziehen. ... Aus heutiger Sicht lässt sich nicht belastbar einschätzen, ob und wann die für die geplante Fernwärmeversorgung erforderliche geothermische Wärme zur Verfügung stehen kann. ... Die ILN wird vom bestehenden Wärmeliefervertrag zurücktreten. ... Die Tür für Eavor bleibt aber offen."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The municipal heat company of Geretsried, Germany, Isar Loisach Naturwärme, said it will withdraw from its contract to buy heat from Eavor's first commercial closed-loop plant, after Eavor announced that it was taking both drilling rigs off the site. It said it could not tell whether or when the heat would come, and that it stays open to a new agreement.\" is still open as of 2026-11: Eavor says the project needs to be commercially restructured, with a new heat contract to be negotiated, and that both rigs leave the site meanwhile.",
+   "url": "https://eavor.de/en/project-news/",
+   "said": "November 2026 ... As a result, the project needs to be commercially restructured. This includes negotiating a new heat offtake agreement that reflects the changed circumstances. While the commercial restructuring is underway, both drilling rigs will be removed from the site"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-05-21: Eavor said the first loop of its closed-loop plant at Geretsried, Germany, makes about 8.5 MW of heat with four working pairs of horizontal wells, where 12 were designed. Since start-up it averaged 11.8 MW of heat, turned into electricity at roughly 4.3%, or about 0.5 MW (computed); the plant was designed for 8.2 MW of electricity from four loops.",
+   "url": "https://eavor.com/blog/technical-update-from-geretsried-what-we-built-what-we-learned-and-what-comes-next/",
+   "said": "Geretsried was originally designed for four Eavor-Loops, each with 12 lateral pairs ... the project was designed for nameplate capacities of 8.2 MW electricity (64 MW thermal) ... So four lateral pairs are operating as expected today. ... The production from Loop #1 is currently around 8.5 MWth which is exactly as expected. ... Over the average thermal duty since startup - 11.8 MWth - the conversion efficiency is roughly 4.3%.",
+   "computed": [
+    {
+     "figure": "0.5",
+     "how": "11.8 * 4.3 / 100"
+    }
+   ]
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Eavor said the first loop of its closed-loop plant at Geretsried, Germany, makes about 8.5 MW of heat with four working pairs of horizontal wells, where 12 were designed. Since start-up it averaged 11.8 MW of heat, turned into electricity at roughly 4.3%, or about 0.5 MW (computed); the plant was designed for 8.2 MW of electricity from four loops.\" was followed on 2026-11: Eavor said both drilling rigs will leave the site while the project is commercially restructured.",
+   "url": "https://eavor.de/en/project-news/",
+   "said": "November 2026 The drilling challenges encountered during the Loop 1 drilling campaign affected the overall project schedule and costs. As a result, the project needs to be commercially restructured. ... both drilling rigs will be removed from the site"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-05-12: Fervo Energy told investors in the prospectus of its public offering that its Nevada pilot, Project Red, on line since 2023 with 3 MW of gross output, had given a consistent, stable temperature in line with its models, and had not had premature thermal decline. It gave no measured rate of decline.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+   "said": "Prospectus dated May 12, 2026. ... In 2023, we brought our pilot, Project Red, online. The project quickly demonstrated record 24/7 carbon-free power production, generating three megawatts of gross power production to the Nevada grid ... at our Project Red commercial pilot, we have observed consistent, stable temperature output in line with our modeling and expectations. To date, Project Red has not experienced the kind of premature thermal decline that has long plagued traditional geothermal projects."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Fervo Energy told investors in the prospectus of its public offering that its Nevada pilot, Project Red, on line since 2023 with 3 MW of gross output, had given a consistent, stable temperature in line with its models, and had not had premature thermal decline. It gave no measured rate of decline.\" was followed on 2026-10-06: Morpheus Research, a short seller, disputed it: it said well data from the State of Nevada show the pilot's temperature falling at about 24°F a year, and that experts it asked consider 1°F to 1.25°F a year normal for traditional geothermal.",
+   "url": "https://www.morpheus-research.com/fervo/",
+   "said": "Published on 06 Oct 2026 ... Thermal Decline At Project Red Has Accelerated To ~24°F Per Year, According To Data From The State Of Nevada ... suggested that 1°F to 1.25°F per year in declining production temperatures is considered normal for traditional geothermal."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-12-03: TerraWave Energy raised USD 22 million to drill for deep geothermal energy with lasers.",
+   "url": "https://www.terrawave.energy/newsroom",
+   "said": "Dec 6, 2026 TerraWave Raises $22 Million to Drill for Deep Geothermal Energy with Lasers ... Dec 3, 2026 By: Sophie Shulman Drilling with a laser to generate electricity for AI: The Israeli startup that raised $22 million (in Hebrew)"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"TerraWave Energy raised USD 22 million to drill for deep geothermal energy with lasers.\" is done, and nothing later changed it: The company's own news page lists the raise.",
+   "url": "https://www.terrawave.energy/newsroom",
+   "said": "Dec 7, 2026 By: Carlo Cariaga TerraWave raises $22M to fund laser drilling technology for geothermal"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-07-07: Quaise Energy raised USD 134 million in the first close of its Series B, led by Prelude Ventures, with JERA, Idemitsu Kosan and nearly all its existing investors, to fund Project Obsidian in Oregon and its millimeter wave drill.",
+   "url": "https://www.quaise.com/news/quaise-energy-raises-134-million-in-first-close-of-series-b-to-build-worlds-first-superhot-geothermal-power-plant",
+   "said": "Prelude Ventures led the round, with participation from JERA Co., Inc., Japan's largest power generation company, and Idemitsu Kosan ... Jul. 7, 2026 ... today announced the first close of its Series B financing, raising $134 million with additional equity and debt capital expected to close imminently. ... Nearly all existing investors, including Safar Partners, participated in the round. The proceeds from Series B will fund Project Obsidian"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Quaise Energy raised USD 134 million in the first close of its Series B, led by Prelude Ventures, with JERA, Idemitsu Kosan and nearly all its existing investors, to fund Project Obsidian in Oregon and its millimeter wave drill.\" was followed on 2026-08-27: The round closed at USD 180 million, with USD 35 million from Nabors Industries.",
+   "url": "https://www.quaise.com/news/quaise-energy-closes-180-million-series-b-with-35-million-investment-by-nabors-industries",
+   "said": "August 27, 2026 - Quaise Energy ... today announced the final close of its Series B, raising a total of $180 million in equity financing, including a $35 million investment from Nabors Industries"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-09-22: Quaise Energy said the Department of Energy had selected it for up to USD 25 million for Project Obsidian in Oregon, to complete its first three wells, which target more than 25 MW of gross electric capacity. The full sum depends on the award negotiations.",
+   "url": "https://www.quaise.com/news/quaise-energy-selected-for-up-to-25-million-in-u-s-department-of-energy-support-to-advance-worlds-first-commercial-superhot-geothermal-power-plant",
+   "said": "Supports completion of the first well triplet at Project Obsidian ... September 22, 2026 ... selected by the U.S. Department of Energy (DOE) for up to $25 million in funding ... The three-well configuration is targeting average reservoir temperatures of over 300°C and is designed to demonstrate more than 25 megawatts of gross electric power capacity. ... The full value of the proposed DOE funding is subject to completion of award negotiations."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Quaise Energy said the Department of Energy had selected it for up to USD 25 million for Project Obsidian in Oregon, to complete its first three wells, which target more than 25 MW of gross electric capacity. The full sum depends on the award negotiations.\" was followed on 2026-12-17: The company's review of the year says the department awarded it a grant of up to USD 25 million.",
+   "url": "https://www.quaise.com/news/looking-back-on-2026",
+   "said": "our team was awarded a grant of up to $25M by the U.S. Department of Energy to accelerate Project Obsidian"
+  }
+ ]
+}

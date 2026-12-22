@@ -88,6 +88,8 @@ class Lines(unittest.TestCase):
         self.assertEqual(R.buyers_words({"kind": "Senior notes due 2036", "investors": gone})["investors"], "buyers of the notes, none named")
         self.assertEqual(R.buyers_words({"kind": "underwritten public offering of stock", "investors": "not disclosed"})["investors"], "buyers in a public offering")
         self.assertEqual(R.buyers_words({"kind": "Series A", "investors": gone})["investors"], gone)
+        self.assertEqual(R.buyers_words({"kind": "Series A", "investors": gone, "sources": ["S1"]})["investors"], "not named on the page cited")
+        self.assertEqual(R.buyers_words({"kind": "sale of tax credits", "investors": gone, "sources": ["S1"]})["investors"], "buyers of the credits, none named")
         self.assertEqual(R.buyers_words({"kind": "term loan", "investors": "Alpha Bank"})["investors"], "Alpha Bank")
 
     def test_a_generation_series_keeps_its_measure_in_a_title_written_again(self):

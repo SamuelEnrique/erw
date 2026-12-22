@@ -1924,7 +1924,8 @@ def lead_of_rows(rounds, log, neighbors=None):
 def buyers_words(row):
     """Chain 975 (writers and rehearsals of try 0: thirteen Capital rows of LNG and uranium with investors "not disclosed",
     of notes, bank loans and public offerings, which name none by their nature): who took the paper, as far as the kind of
-    financing says it. A private round that names nobody stays "not disclosed"."""
+    financing says it. A round whose cited page names nobody says that, and not "not disclosed": both readers of geothermal try 3
+    found the investors of one in the press."""
     if isinstance(row.get("investors"), str) and row["investors"].strip().lower() not in ("not disclosed", "not stated", "unknown", ""):
         return row
     kind = str(row.get("kind") or "").lower()
@@ -1934,6 +1935,10 @@ def buyers_words(row):
         who = "lenders, none named"
     elif re.search(r"\bpublic (?:share |stock )?offering\b|\b(?:new )?shares sold on the market\b|\bipo\b|\bat.the.market\b|\bregistered direct\b", kind):
         who = "buyers in a public offering"
+    elif re.search(r"\bsales? of tax credits\b", kind):
+        who = "buyers of the credits, none named"
+    elif row.get("sources"):
+        who = "not named on the page cited" if len(row["sources"]) == 1 else "not named on the pages cited"
     else:
         return row
     return dict(row, investors=who)
