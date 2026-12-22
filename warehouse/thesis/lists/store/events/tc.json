@@ -1784,7 +1784,7 @@
   },
   {
    "date": "2026-08-10",
-   "what": "Fermi America signed the first binding lease at Project Matador, its data center campus in Texas: TensorWave, an AI cloud provider, takes 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.",
+   "what": "Fermi America signed the first binding lease at Project Matador, its data center campus in Texas, with TensorWave, an AI cloud provider: 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
    "parties": "Fermi America; TensorWave",
@@ -1800,7 +1800,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 2",
+      "by": "second reader, tc 2b",
       "day": "2026-12-22"
      }
     }
@@ -1812,11 +1812,23 @@
    "read": "2026-12-22",
    "said": "August 10, 2026 ... has executed its first binding customer lease at its Project Matador campus in Carson County, Texas. ... a subsidiary of AI cloud provider TensorWave Inc., covers a facility supported by 222 megawatts (MW) of total facility power ... Term: Initial term of 15 years ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW",
    "checked": {
-    "by": "second reader, tc 2",
+    "by": "second reader, tc 2b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "The lease is over: Fermi said that it and TensorWave had terminated it. No lease was in force; an unnamed large cloud company had signed agreements ahead of one, for a first 600 MW from 2027, with a prepayment of USD 200 million.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm"
+    ],
+    "said": "DALLAS, November 12, 2026 ... puts us in strong position to evolve from pre-revenue, pre-lease to the next phase of growth. ... Fermi has entered into agreements with an undisclosed investment-grade hyperscale customer to advance development of an initial 600 MW of power capacity beginning in 2027 at Project Matador. The customer is making financial and development commitments ahead of finalizing a lease ... $200 million prepayment agreement ... TensorWave Lease Termination. Fermi and TensorWave have terminated the Data Center Lease and Services Agreement signed in August 2026.",
+    "publisher": "Fermi America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4108,6 +4120,55 @@
    }
   },
   {
+   "date": "2026-02-24",
+   "what": "Crux, a finance platform for clean energy, estimated that by mid-2026 about 170 GW of wind and solar would have secured tax credits by an early start of construction, some 70 GW of it under the older credits.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Crux",
+   "sources": [
+    {
+     "url": "https://www.crux.com/blog/the-state-of-clean-energy-finance-in-2025-q-a-with-cruxs-katie-bays",
+     "title": "The state of clean energy finance in 2025: Q&A with Crux's Katie Bays",
+     "page_age": "",
+     "passages": [
+      "Last updated: February 24, 2026 ... Our estimate is that by mid-2026, roughly 170 gigawatts of wind and solar capacity will be safe harbored into either the legacy tax credits or a technology-neutral tax credit. Of that, we estimate about 70 gigawatts are safe harbored into the legacy tax credit rules."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Last updated: February 24, 2026 ... Our estimate is that by mid-2026, roughly 170 gigawatts of wind and solar capacity will be safe harbored into either the legacy tax credits or a technology-neutral tax credit. Of that, we estimate about 70 gigawatts are safe harbored into the legacy tax credit rules.",
+   "checked": {
+    "by": "second reader, tc 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12",
+    "what": "After the deadline of 4 July the solar industry's association put utility-scale solar alone at about 240 GW, counted in direct current.",
+    "pages": [
+     "https://seia.org/research-resources/solar-market-insight-report-q4-2026/"
+    ],
+    "said": "The July 4, 2026, begin-construction deadline has passed, locking in a safe-harbored pipeline of roughly 240 GWdc for utility-scale solar",
+    "publisher": "Solar Energy Industries Association",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-02-20",
    "what": "The U.S. Energy Information Administration said that developers planned to add 86 GW of large power plants to the US grid in 2026, which would be a record, after 53 GW in 2025, the most in a single year since 2002.",
    "kind": "record or published count",
@@ -4999,6 +5060,55 @@
    }
   },
   {
+   "date": "2025-11-18",
+   "what": "Clean Wisconsin, the Natural Resources Defense Council and the Sierra Club asked the U.S. Court of Appeals for the D.C. Circuit to set aside FERC's approval of the Midcontinent ISO's fast study of new power plants, the Expedited Resource Addition Study.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Clean Wisconsin; Natural Resources Defense Council; Sierra Club; Federal Energy Regulatory Commission; Midcontinent ISO",
+   "sources": [
+    {
+     "url": "https://www.cleanwisconsin.org/wp-content/uploads/2025/11/2025.11.18-MISO-ERAS-Petition-For-Review.pdf",
+     "title": "Joint Petition for Review, Clean Wisconsin et al. v. Federal Energy Regulatory Commission",
+     "page_age": "",
+     "passages": [
+      "CLEAN WISCONSIN, NATURAL RESOURCES DEFENSE COUNCIL, and SIERRA CLUB (\"Petitioners\") jointly petition the United States Court of Appeals for the District of Columbia Circuit to review and set aside the following orders of the Federal Energy Regulatory Commission ... MISO's proposed revisions would establish an Expedited Resource Addition Study through which selected resources are interconnected in an expedited process. ... DATED: November 18, 2025"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "CLEAN WISCONSIN, NATURAL RESOURCES DEFENSE COUNCIL, and SIERRA CLUB (\"Petitioners\") jointly petition the United States Court of Appeals for the District of Columbia Circuit to review and set aside the following orders of the Federal Energy Regulatory Commission ... MISO's proposed revisions would establish an Expedited Resource Addition Study through which selected resources are interconnected in an expedited process. ... DATED: November 18, 2025",
+   "checked": {
+    "by": "second reader, tc 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-01-22",
+    "what": "FERC addressed the arguments against its approval on rehearing and kept to the same result.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-01/ER25-2454-002.pdf"
+    ],
+    "said": "ORDER ADDRESSING ARGUMENTS RAISED ON REHEARING (Issued January 22, 2026) ... we are modifying the discussion in the MISO ERAS Order and continue to reach the same result in this proceeding, as discussed below.",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2024-10-18",
    "what": "GridUnity, whose software manages requests to connect to the grid, was selected for USD 49.5 million of federal money from the U.S. Department of Energy for a five-year project to speed up that process. The company is to put in an equal share, which makes USD 99 million in all.",
    "kind": "loan, guarantee, award or programme",
@@ -5277,7 +5387,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-08-10 Fermi America signed the first binding lease at Project: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

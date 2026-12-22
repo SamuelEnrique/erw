@@ -1791,11 +1791,23 @@
      "day": "2026-12-22"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "A joint venture; Plains All American Pipeline holds about 17% of it, and other partners the rest",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "We own an approximate 17% interest in the entity that owns the Wink to Webster Pipeline ... Wink to Webster Pipeline LLC (3) Crude Oil Pipeline 17% ... UJIs that are indirectly owned by us through joint ventures (e.g., Wink to Webster, Saddlehorn and Red River joint ventures)",
+    "publisher": "Plains All American Pipeline (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2b",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "owner: the second reader marked what was found wrong: It names one partner of several, and not the largest it could: the Plains report on this same sheet gives Plains 17% of Wink to Webster Pipeline LLC, and Energy Transfer's report for 2025 gives it 5%; MPLX's page gives only MPLX's own 16% indirect interest, held through its half of W2W Holdings.",
-    "round: not found on a primary page"
+    "round: no round applies, it is a joint venture; the check takes that only with the status cell, which the store holds already"
    ],
    "leads": [],
    "role": {
@@ -2067,7 +2079,6 @@
  "gaps": [
   "STAX Engineering: owner: not looked at again in this fill: the store's cell stands",
   "Japan Invest 2 LLC: status: the bank calls it a US company set up with its equity and does not say who holds the rest",
-  "Wink to Webster Pipeline LLC: owner: the second reader marked what was found wrong: It names one partner of several, and not the largest it could: the Plains report on this same sheet gives Plains 17% of Wink to Webster Pipeline LLC, and Energy Transfer's report for 2025 gives it 5%; MPLX's page gives only MPLX's own 16% indirect interest, held through its half of W2W Holdings.",
-  "Wink to Webster Pipeline LLC: round: not found on a primary page"
+  "Wink to Webster Pipeline LLC: round: no round applies, it is a joint venture; the check takes that only with the status cell, which the store holds already"
  ]
 }

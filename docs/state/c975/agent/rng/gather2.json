@@ -509,6 +509,48 @@
    }
   },
   {
+   "gap": "Fortistar, the controlling owner of OPAL Fuels, bought 28,281 of OPAL's",
+   "date": "2026-12-14",
+   "what": "Fortistar, the controlling owner of OPAL Fuels, bought 28,281 of OPAL's Class A shares in the open market for USD 19,564.21 in all, an average of USD 0.69 each. On 11 December 2026 it had paid USD 22,694.82 for 25,000 shares, an average of USD 0.91. The sums are small and came from its working capital.",
+   "kind": "other",
+   "parties": "Fortistar; OPAL Fuels",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000121390026129834/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "title": "Schedule 13D, amendment of 15 December 2026",
+   "said": "On December 11, 2026, Fortistar LLC acquired an aggregate of 25,000 shares of Class A common stock in open-market transactions for an aggregate purchase price of $22,694.82. On December 14, 2026, Fortistar LLC acquired an aggregate of 28,281 shares of Class A common stock in open-market transactions for an aggregate purchase price of $19,564.21. The funds used to acquire such shares were derived from Fortistar LLC's working capital. ... at a weighted average purchase price of $0.91 per share. ... at a weighted average purchase price of $0.69 per share.",
+   "publisher": "Fortistar (SEC filing)",
+   "state": {
+    "date": "2026-12-14",
+    "what": "Fortistar's own holding of Class A shares stood at 991,806 after the purchase.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026079454/xslF345X06/wk-form4_1797423204.xml",
+    "said": "Class A common stock 12/14/2026 P 28,281 A $0.69(1) 991806 I Through Fortistar LLC",
+    "publisher": "Fortistar (SEC filing)",
+    "is": "final"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Aemetis held USD 3,359 thousand of cash on 30 September 2026, against USD 316,427 thousand of long-term debt that falls due within a year and USD 60,497 thousand of short-term borrowings, for its ethanol, dairy RNG and biodiesel together.",
+   "kind": "record or published count",
+   "parties": "Aemetis",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035092/ex_1037901.htm",
+   "title": "Third quarter 2026 results",
+   "said": "Cash and cash equivalents ... $ 3,359 ... Current portion of long term debt ... 316,427 ... Short term borrowings ... 60,497",
+   "publisher": "Aemetis (SEC filing)",
+   "state": {
+    "date": "2026-11-05",
+    "what": "Its preferred units must be redeemed by 31 December 2026; if they are not, they turn into a loan due on 1 January 2028 at the greater of the prime rate plus 5.0% and 12.0%.",
+    "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+    "said": "if ABGL does not redeem the Series A Preferred Units by the extended redemption date, ABGL will enter into a credit agreement with Protair-X and Third Eye Capital effective as of January 1, 2027, and maturing January 1, 2028 ... Amounts outstanding under the credit agreement would bear an interest rate equal to the greater of (i) prime rate plus 5.0% and (ii) 12.0%.",
+    "publisher": "Aemetis (SEC filing)",
+    "is": "still open"
+   }
+  },
+  {
    "gap": "",
    "date": "2026-11-23",
    "what": "Waga Energy signed an agreement with the owners of the Randolph Farms landfill in Modoc, Indiana, to finance, build and run an RNG plant there for at least 20 years, of up to 407,000 MMBtu (million British thermal units) a year. The two share the revenue.",

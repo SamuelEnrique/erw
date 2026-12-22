@@ -1,0 +1,57 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "question": "How much coal power capacity is still in operation in the US, and how hard is it being run?",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Omnis Pleasants (Pleasants Power Station): what it does in the niche: Company behind the 1,278 MW Pleasants coal plant in West Virginia, which employs nearly 140 people; it filed for Chapter 11 protection in July 2026. (as of 2026-07-27)",
+   "url": "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html",
+   "said": "has filed a voluntary petition for relief under Chapter 11 of the U.S. Bankruptcy Code in the District of Delaware. ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant that provides critical generation capacity to the regional market, supports grid reliability and employs a dedicated workforce of nearly 140 West Virginians."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Omnis Pleasants (Pleasants Power Station): is Subsidiary, today",
+   "url": "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf",
+   "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Omnis Pleasants (Pleasants Power Station): is owned by Quantum Pleasants, LLC",
+   "url": "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf",
+   "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent"
+  },
+  {
+   "id": "c2.role",
+   "claim": "PHNX Materials: what it does in the niche: Start-up that refines landfilled coal ash into cement material and metals; it has a pilot plant in Ohio. (as of 2026-12-22)",
+   "url": "https://www.phnxmaterials.com/",
+   "said": "we transform unusable landfilled coal ash into sustainable products. Join our journey as we leverage cutting-edge chemistry to create a cleaner planet by producing a green SCM, titanium, aluminum and rare-earth elements. ... from our pilot plant in Ohio to our labs in California"
+  },
+  {
+   "id": "c2.status",
+   "claim": "PHNX Materials: is Private, today",
+   "url": "https://www.phnxmaterials.com/",
+   "said": "$15M+ Total Funding Raised"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "PHNX Materials: its named investors include KdT Ventures",
+   "url": "https://www.kdtvc.com/portfolio",
+   "said": "The KdT Ventures portfolio ... PHNX Materials"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-12-23: The Department of Energy ordered Units 17 and 18 of the Schahfer coal plant and Unit 2 of the Culley coal plant, both in Indiana, to stay available to run.",
+   "url": "https://www.energy.gov/ceser/2025-doe-202c-orders",
+   "said": "On December 23, 2025, Department of Energy (DOE) issued emergency DOE Order No. 202-25-13, pursuant to section 202(c) of the Federal Power Act, to CenterPoint Energy and the Midcontinent Independent System Operator, Inc. (MISO). The order directs CenterPoint Energy and MISO to take all measures necessary to ensure that Unit 2 at the F.B. Culley Generating Station in Warrick County, Ind. is available to operate. ... On December 23, 2025, Department of Energy (DOE) issued emergency DOE Order No. 202-25-12, pursuant to section 202(c) of the Federal Power Act, to Northern Indiana Public Service Company (NIPSCO) and the Midcontinent Independent System Operator, Inc. (MISO). The order directs NIPSCO and MISO to take all measures necessary to ensure that Units 17 and 18 at the Schahfer Generating Station in Wheatfield, Ind. are available to operate."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Department of Energy ordered Units 17 and 18 of the Schahfer coal plant and Unit 2 of the Culley coal plant, both in Indiana, to stay available to run.\" was followed on 2026-12-18: On 18 December 2026 the Department of Energy ordered Schahfer Units 17 and 18 and Culley Unit 2 to stay available again, from 19 December 2026 through 18 March 2027.",
+   "url": "https://www.energy.gov/ceser/2026-doe-202c-orders",
+   "said": "On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-57 ... ensure that Unit 2 at the F.B. Culley Generating Station in Warrick County, Indiana is available to operate ... On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-56 ... ensure that Units 17 and 18 at the R.M. Schahfer Generating Station in Wheatfield, Indiana are available to operate ... This order is in effect beginning on December 19, 2026, through March 18, 2027."
+  }
+ ],
+ "series": []
+}

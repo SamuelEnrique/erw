@@ -1,0 +1,69 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "gatherer, curt 2b",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Rune",
+   "status": {
+    "value": "Private",
+    "url": "https://www.rune.energy/careers",
+    "said": "Backed by ... Spark Capital ... Union Square Ventures ... Lowercarbon Capital ... Activate Capital ... Rune ... 480 Ellis St, Mountain View, CA 94043",
+    "publisher": "Rune"
+   },
+   "not_found": {
+    "role": "not looked for again: the store's cell stands",
+    "owner": "not looked for again: the store's cell stands",
+    "round": "the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-03-26",
+   "what": "The Public Utility Commission of Texas adopted rule 25.205, which sets how a plan to put a large user behind the meter of an existing power plant is reviewed under section 39.169 of the state's utilities law.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-F073126-01",
+   "title": "ERCOT market notice M-F073126-01",
+   "said": "On March 26, 2026, the Public Utility Commission of Texas adopted 16 Texas Admin. Code Section 25.205 (Net Metering Rule), which formally establishes the procedure for review of a net metering arrangement under PURA Section 39.169.",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "final",
+    "date": "2026-03-26",
+    "what": "Under the rule ERCOT has 120 days to study a plan, and the commission has 60 days after ERCOT files its results to approve it, set conditions or refuse it.",
+    "url": "https://interchange.puc.texas.gov/Documents/58479_66_1611465.PDF",
+    "said": "adopts new 16 Texas Administrative Code (TAC) §25.205, relating to Net Metering Arrangements Involving a Large Load Customer ... implements Public Utility Regulatory Act (PURA) §39.169, as enacted by Senate Bill (SB) 6 ... to complete its study of a proposed net metering arrangement within 120 days and the procedural steps for the commission to approve, with or without conditions, or deny a proposed net metering arrangement within 60 days after ERCOT files its study results",
+    "publisher": "Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-02",
+   "what": "On buying the Briscoe Wind Farm, Soluna Holdings projected adjusted EBITDA, a measure of earnings, of USD 6 million to USD 11 million from it in the first twelve months. It put the farm's yearly rate of revenue at USD 20.0 million to USD 24.4 million.",
+   "kind": "other",
+   "parties": "Soluna Holdings; Briscoe Wind Farm",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.solunacomputing.com/news/soluna-acquires-briscoe-wind/",
+   "title": "Soluna Closes $53M Briscoe Wind Farm Acquisition; Achieves Vertical Integration",
+   "said": "For the first twelve months of ownership, the wind farm is projected to have an earnings power of between $6 million and $11 million in Adjusted EBITDA, depending on prevailing power market conditions. Annualized revenue contribution is projected at $20.0 million to $24.4 million.",
+   "publisher": "Soluna Holdings",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "In its first six months the farm took in approximately USD 5.2 million, of which USD 4.3 million was power sold to Soluna's own data centers.",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026074138/slnh-20260930.htm",
+    "said": "Briscoe's gross revenue was approximately $2.7 million and $5.2 million for the three and nine months ended September 30, 2026. Of these amounts, approximately $2.1 million and $4.3 million were PPA sales delivered to our Dorothy sites, which are eliminated in consolidation",
+    "publisher": "Soluna Holdings"
+   }
+  }
+ ],
+ "permission": []
+}

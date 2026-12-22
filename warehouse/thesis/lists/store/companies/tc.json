@@ -2122,7 +2122,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Plans about 17 GW of power, a large gas plant included, for a data center campus in Texas, delivered behind the meter on a private grid on the site. It had no lease in force in November 2026: its first, with TensorWave, was terminated, and an unnamed large cloud company had signed agreements ahead of a lease for a first 600 MW",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm"
+    ],
+    "said": "DALLAS, November 12, 2026 ... pre-revenue, pre-lease ... an undisclosed investment-grade hyperscale customer to advance development of an initial 600 MW of power capacity beginning in 2027 at Project Matador. The customer is making financial and development commitments ahead of finalizing a lease ... Fermi and TensorWave have terminated the Data Center Lease and Services Agreement signed in August 2026. ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW ... The behind-the-meter Project Matador campus is expected to integrate the nation's biggest combined-cycle natural gas project",
+    "publisher": "Fermi America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2b",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-12"
+   }
   }
  ],
  "plants": [],

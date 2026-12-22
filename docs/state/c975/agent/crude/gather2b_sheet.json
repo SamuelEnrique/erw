@@ -1,0 +1,43 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Wink to Webster Pipeline LLC: is owned by A joint venture; Plains All American Pipeline holds about 17% of it, and other partners the rest",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "said": "We own an approximate 17% interest in the entity that owns the Wink to Webster Pipeline ... Wink to Webster Pipeline LLC (3) Crude Oil Pipeline 17% ... UJIs that are indirectly owned by us through joint ventures (e.g., Wink to Webster, Saddlehorn and Red River joint ventures)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-09-29: The Energy Department asked for bids to borrow up to 40 million barrels from the Strategic Petroleum Reserve, to be delivered in November and December 2026. Its four earlier exchanges had awarded more than 133 million barrels, to be paid back with 25% more.",
+   "url": "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments",
+   "said": "an exchange of up to 40 million barrels of crude oil from the Strategic Petroleum Reserve (SPR) ... the Department's five previous solicitations that collectively awarded more than 133 million barrels across four completed exchanges. ... achieving a 25 percent premium in returned barrels ... Deliveries under awarded exchanges are scheduled for November and December 2026."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Energy Department asked for bids to borrow up to 40 million barrels from the Strategic Petroleum Reserve, to be delivered in November and December 2026. Its four earlier exchanges had awarded more than 133 million barrels, to be paid back with 25% more.\" was followed on 2026-10-29: The department awarded more than 40 million barrels. With these awards, it said, its commitment to release 172 million barrels is complete.",
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+   "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-08: DHT Holdings, a tanker owner, registered 16,925,281 of its shares so that their holders can sell them. At USD 22.14, the average of the high and low prices of 3 December 2026, they were worth about USD 374.7 million (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001329/ex107.htm",
+   "said": "16,925,281 $ 22.14 $ 374,725,721.34 ... based upon the average of the high and low prices of the registrant's common stock as reported on the New York Stock Exchange on December 3, 2026, which was $22.14. ... offered by the selling stockholders in this prospectus supplement",
+   "computed": [
+    {
+     "figure": "374.7",
+     "how": "374,725,721.34 / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"DHT Holdings, a tanker owner, registered 16,925,281 of its shares so that their holders can sell them. At USD 22.14, the average of the high and low prices of 3 December 2026, they were worth about USD 374.7 million (computed).\" is done, and nothing later changed it: The shares had been issued the same day as the whole price of ten companies, each with a contract for one new very large crude carrier.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001329/form424b7.htm",
+   "said": "On December 8, 2026, the Company completed the acquisition of all of the outstanding shares of ten wholly-owned subsidiaries of TankerInvest, each of which has entered into a newbuild contract for the purchase of a very large crude carrier, in exchange for aggregate consideration consisting of 16,925,281 shares of our common stock that we issued to QCT pursuant to the Share Purchase Agreement."
+  }
+ ]
+}

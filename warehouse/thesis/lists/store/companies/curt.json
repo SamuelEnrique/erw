@@ -2570,7 +2570,19 @@
   },
   {
    "name": "Rune",
-   "status": null,
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.rune.energy/careers"
+    ],
+    "said": "Backed by ... Spark Capital ... Union Square Ventures ... Lowercarbon Capital ... Activate Capital ... Rune ... 480 Ellis St, Mountain View, CA 94043",
+    "publisher": "Rune",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 2b",
+     "day": "2026-12-22"
+    }
+   },
    "owner": {
     "value": "Spark Capital, Union Square Ventures, Lowercarbon Capital, Activate Capital, Timeless Partners, Committed Capital, Logos Fund and Vestas Ventures",
     "pages": [
@@ -2587,7 +2599,6 @@
    },
    "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is a March 2025 Form D of Liitto Technology, Inc.; it never names Rune, is over a year old, and a private placement notice does not say the company is private today (rune.energy/privacy gives 'Liitto Technology, Inc. dba Rune' and SiliconANGLE of 16 September 2026 reports its USD 40 million round led by Spark Capital, a better page for the same claim).",
     "round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
    ],
    "leads": [],
@@ -2723,7 +2734,6 @@
   }
  ],
  "gaps": [
-  "Rune: status: the second reader marked what was found wrong: The page is a March 2025 Form D of Liitto Technology, Inc.; it never names Rune, is over a year old, and a private placement notice does not say the company is private today (rune.energy/privacy gives 'Liitto Technology, Inc. dba Rune' and SiliconANGLE of 16 September 2026 reports its USD 40 million round led by Spark Capital, a better page for the same claim).",
   "Rune: round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
  ]
 }
