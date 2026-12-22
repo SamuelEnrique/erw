@@ -326,3 +326,32 @@ now 20 rows and 25.25 Mt/y). Two fresh readers alone: `lng_solo9.md` (8; 8 searc
 solo readings by version: 7, 8; 7, 7; 8, 8, 8, 8; 8, 8. Twenty-four solo readings of agent-written reports in all:
 thirteen 7s, one 7.5, ten 8s; every one says show.
 
+## 12. An editor's pass on the two reports written under the second brief
+
+Under `docs/state/c995/mend_brief2.md` with each report's two verdicts. `docs/state/c995/agent/homesolar_agent2.md`
+with `homesolar_mend_notes.md` (294,978 tokens, 36 minutes, 6 searches; 32 faults named, 24 mended in full, 6 in
+part, 2 not; 13 facts added; the battery title reworded and a battery sold without solar put outside the niche)
+and `biodiesel_agent2.md` with `biodiesel_mend_notes.md` (140,979 tokens, 42 minutes, 18 searches; 21 named, 19
+mended in full and 2 in part; about 48 facts added). Two new readers of each, alone, all with their searches
+answered:
+
+| Report | Alone before | Alone after | The readers after | Searches |
+|---|---|---|---|---|
+| Home solar | 8, 7 | 7, 7 | `homesolar_solo3.md`, `homesolar_solo4.md` | 30, 39 |
+| Renewable diesel | 8, 7.5 | 8, 7 | `biodiesel_solo4.md`, `biodiesel_solo3.md` | 31, 30 |
+
+- No blocking fault; no company or capital row found wrong in either.
+- Home solar, both readers apart: TIP Solar's note sale of USD 179.7 million is missing, and Tesla has no row. One
+  found two more financings (Terra Energy, SolSource); the other a first-page sentence its own table contradicts
+  for two of five months, and Sunrun's sales of systems to a third party on a cited page.
+- Renewable diesel, both readers apart: NXTClean's distress reported on 8 October 2026. One found a table that
+  counts a plant's rise in one product as new capacity and a derivative loss said to be wholly offset; the other
+  a surplus corrected for 2026 and not for 2025.
+- Twenty-eight solo readings of agent-written reports in all: sixteen 7s, one 7.5, eleven 8s; every one says show.
+  Leaving out the six readings of the LNG report's third and fourth versions: five 8s in twenty-two.
+- Before and after a first editor's pass, four reports: LNG 7, 8 to 7, 7; pellets 8, 7 to 7, 7; home solar 8, 7 to
+  7, 7; renewable diesel 8, 7.5 to 8, 7. Mean 7.6 before and 7.1 after. The eight readers before had 5, 1, 19, 21, 26, 10, 7
+  and 0 searches (11 on average); the eight after had 21, 16, 27, 30, 30, 39, 30 and 31 (28 on average). So the
+  comparison is of a first version before lightly searching readers with a mended one before fully searching
+  readers, and it cannot say that mending does nothing.
+

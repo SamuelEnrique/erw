@@ -5,23 +5,47 @@ Chain 995, 22 December 2026. For Samuel. If you read one part, read the first: i
 
 ## What I would do
 
-**Stop mending the assembly. Keep the store. Let an agent with tools write the report from it, and check what it
-writes.** The store is the asset: readers marked 975 of its rows right and 38 wrong. The assembly is what holds the
-score at 6: it prints true rows in fixed boxes, and its rules forbid the sums that readers call analysis. From the
-same store, four reports written outside the assembly were read blind beside the tool's last try by ten fresh
-readers. All ten forwarded the other report and none the tool's. Then agents wrote four niches under one brief, and
-eight more fresh readers each read one of those reports alone, as your bar asks: 7, 7, 7, 8, 8, 7, 7, 7. The tool's
-own reports of the same four niches, read alone, had 6, 6, 6.5, 6.5, 6, 6, 5, 5. **So the honest size of the gain
-is a point to a point and a half: from 6 to 7, with every reader saying show and none finding a blocking fault.
-One pass alone stays at 7.** The two nearest reports were then mended twice, each time from new readers' lists,
-and read alone by new readers after each pass. After one pass: 7, 7, 7, 7. After a second pass, in which the editor
-first reads as the next reader will: wood pellets 7 and 7, **LNG export terminals 8 and 8. That is the first report
-to meet your bar, two fresh readers at 8 who saw it alone** (`docs/state/c995/agent/lng_agent3.md`); two more
-readers, with fuller web search, then gave it 8 and 8 as well, and so did two readers of a fourth version mended
-from their lists (`lng_agent4.md`, the one to show). That editor's way of reading was then written into
-the writer's brief and tried in one pass on two niches no agent had written: home solar 8 and 7, renewable diesel 8
-and 7.5, where the tool alone had 6 and 6 on each. It took a
-writer, two editors and six readers, about two million tokens, and the same course left pellets at 7.
+**Stop mending the assembly. Keep the store. Let an agent with tools write each report from it, have cold readers
+read it, and sell the reports that pass, beginning with LNG export terminals.**
+
+- **The store is the asset.** Readers marked 975 of its rows right and 38 wrong. The assembly is what holds the
+  score at 6: it prints true rows in fixed boxes, and its rules forbid the sums that readers call analysis.
+- **An agent writing from the same store is read at 7 to 8, where the tool is read at 5 to 6.5.** Six niches of six,
+  each report read alone by fresh readers, as your bar asks. Twenty-eight such readings: every one says show, none
+  finds a blocking fault, sixteen are 7, one is 7.5, eleven are 8. In chain 975's 112 readings of the tool, 7 was
+  the highest score; here it is the lowest.
+- **One report meets your bar, and holds it: LNG export terminals, 8 from six fresh readers of six**, each alone,
+  over its last two versions. The one to read is `docs/state/c995/agent/lng_agent4.md`.
+- **No course tried here reaches 8 and 8 every time.** Mending a report from its readers' lists made it more
+  correct each time and did not move its score, except once.
+
+| Niche | The tool, alone (chain 975) | An agent, one pass, alone | After one editor's pass | After a second |
+|---|---|---|---|---|
+| LNG export terminals | 6.5, 6.5 | 7, 8 | 7, 7 | **8, 8, 8, 8**, and 8, 8 on a fourth version |
+| Wood pellets | 6, 6 | 8, 7 | 7, 7 | 7, 7 |
+| Renewable diesel (second brief) | 6, 6 | 8, 7.5 | 8, 7 | running as this is written |
+| Home solar (second brief) | 6, 6 | 8, 7 | 7, 7 | |
+| EV fast charging | 6, 6 | 7, 7 | | |
+| Geothermal | 5, 5 | 7, 7 | | |
+
+- **How to read the table.** Leave LNG's last two versions aside and a single fresh reader gives an agent-written
+  report an 8 about one time in four (5 of 22), whether it has been mended or not: four reports stood at 7 and 8,
+  8 and 7, 8 and 7, 8 and 7.5 before their first editor's pass and at 7 and 7, 7 and 7, 7 and 7, 8 and 7 after.
+  Each new reader, with thirty searches, finds about five new things, none of them blocking. One thing blurs
+  this: by the chance of this session's search allowance, the readers after a pass had far more searches than
+  the readers before it (28 on average against 11), so a better report met a harder reader. LNG's six of six is
+  not noise: two of those six had 26 and 21 searches.
+- **Why LNG, as far as I can tell (a guess, not a finding):** its facts sit in the filings of listed companies and
+  in agency tables, so an editor who reads as the next reader can find nearly all of them (its second editor added
+  about 40 facts and took the year's agreements from 11 to 18). Wood pellets and home solar are markets of private
+  companies, where a thirtieth search always turns up one more financing.
+- **Cost.** A writer is 160,000 to 350,000 tokens, a cold reader about 200,000, an editor 140,000 to 370,000. The
+  LNG report cost about two million tokens and three hours to its third version, and the same course left pellets
+  at 7. The pipeline's writing calls are far cheaper a run (USD 0.77 on 14 December) and reached 6.3 after six
+  runs a niche with a mend of the code between.
+- **For 4 January:** the LNG report can carry ERW's name. For the other niches the choice is yours and is the first
+  ruling below: sell what every cold reader would show, at 7, or hold each until it has its own 8 and 8, which
+  nothing tried here can promise by a date. I would not promise a button that writes any niche.
 
 ## A. Why it stays at 6
 
@@ -182,7 +206,13 @@ each then read alone by two fresh readers:
   solar's income now runs partly through the battery. Both readers marked one first-page title against the rule
   and neither blocked on it. The editor has been told to reword the title. Whether the rule should bend for this
   niche is yours.
-- An editor's pass on each, then two new readers, is running as this is written; the result is added below.
+- **An editor's pass on each did not bring either to 8 and 8.** Same course as before
+  (`docs/state/c995/mend_brief2.md`, the two verdicts, then two new readers alone, all four with their full
+  searches). Home solar: 32 faults named, 30 mended in full or part, 295,000 tokens; read 7 and 7. Renewable
+  diesel: 21 named, all mended in full or part, about 48 facts added, 141,000 tokens; read 8 and 7. No reader
+  found a blocking fault or a wrong row. Both home solar readers found, apart, the same financing the report lacks;
+  both renewable diesel readers found the same company's distress reported in October. A second editor's pass on
+  renewable diesel is running as this is written.
 
 ## What each costs for one report
 
@@ -201,34 +231,32 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
 
 ## What I would do, in order
 
-1. **Now, at no model spend:** an agent writes each of the twelve niches from its store under one brief
-   (`docs/state/c995/agent_writer_brief.md`), with one hard rule, every figure from the store or a table, sums
-   marked and redone by a script.
+1. **Now, at no model spend:** an agent writes each niche from its store under the second brief
+   (`docs/state/c995/agent_writer_brief2.md`): every figure from the store, a table, or a page the writer opened;
+   sums marked and redone by a script; and before it finishes, the writer reads its own draft as the next reader
+   will.
 2. **A check of the writing, in code, kept from the pipeline:** every figure traced to a passage, a table or a
    recorded sum; page one against the body; a count against its rows; a total against the twelve months; the words
    a report may not use; and every "not given" and "none" against the store's passages. These are the faults the
    hand-written and the agent-written reports had.
-3. **One cold reader with web search before any report is shown.** What it finds missing goes back into the store,
-   not into the prose.
-4. **Spend the mending on the store's search**: latest rounds, the companies a search finds in a minute, deal
-   prices of earlier years. This is what every reader found missing in both reports of a pair.
-5. **On 4 January, sell reports, not a button.** A box that writes any niche in minutes cannot be promised by
-   then: no paid run can be tested before 1 January, and the launch audit already holds the tool back. A report on
-   a niche whose store is built can be: written by an agent, checked, read cold, mended, and dated.
-6. **The bar can be met, at about two million tokens a report and not every time.** One of two reports reached 8
-   and 8 after two passes; the other stayed at a 7 that every reader would show. So keep the bar for what carries
-   ERW's name on the first day, and show the LNG report's fourth version first. For the rest, decide whether "every
-   cold reader shows it, no blocking fault, no fact found wrong" is enough to sell, because that is what an agent
-   writer gives on every niche tried, and the 8 is not promised by any course tested here.
-7. **Use the second brief for every first draft.** Being the next reader first is what moved LNG, and written into
-   the writer's brief it lifted one pass from about 7.25 to about 7.6 at no more tokens. The course I would run for
-   each niche is: writer under the second brief, two cold readers, one editor, two cold readers. About 1.3 million
-   tokens and two hours if the editor's pass is enough; that last step is being tested now.
+3. **Two cold readers with web search before any report is shown**, each alone. One is not enough: a single 8 came
+   and went four times.
+4. **One editor's pass from their lists, then two new readers.** It makes the report more correct, which is worth
+   having whatever the score. Stop there unless the report is one you mean to put first.
+5. **Spend the pipeline's mending on the store's search**, not the assembly: latest rounds, the companies a search
+   finds in a minute, the last ninety days of the main companies. This is what every reader found missing, in the
+   tool's reports and in the agents'.
+6. **On 4 January, sell reports, not a button.** No paid run can be tested before 1 January, and the launch audit
+   already holds the tool back. The LNG report's fourth version is ready to be read by you.
+7. **Rule on the bar** (the first ruling in `docs/state/c995/report.md`): "two fresh readers at 8" is met by one
+   report of six. "Every cold reader shows it, no blocking fault, no fact found wrong" is met by all six. The
+   readers' brief defines 7 ("7 or more means SHOW") and does not say what an 8 is; if the bar stays at 8, it
+   should.
 
-What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of:
-whether pellets is held at 7 by its thin market or by chance; and whether the course works on the eight
-niches not tried. Two reports went through it, and one arrived. And an agent's cost varies more than a pipeline's:
-the four first drafts differ by more than two to one.
+What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of: why
+LNG reached the bar and three others did not (my guess is above, and it is a guess); whether the six niches not
+tried behave like LNG or like pellets; and how a person scores these reports, since every reader here was a model.
+An agent's cost also varies more than a pipeline's: the first drafts differ by more than two to one.
 
 ## B. The investor's five minutes
 
