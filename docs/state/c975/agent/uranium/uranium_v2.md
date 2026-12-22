@@ -10,7 +10,7 @@ Geography United States | written 22 December 2026 | 136 sources cited | every f
 4. **US mining is recovering from almost nothing, and rests on one mill.** The country made 2.1 million pounds of uranium concentrate in 2025 [S70], 4.5% [a] of what reactor owners bought. White Mesa in Utah made 69% [a] of the output of the four quarters to September 2026; when it paused to gather ore, national output fell 78% in one quarter [S23] (section 4).
 5. **Two US miners bought most of the uranium they sold, and lost money on it.** Bought pounds were 69% [a] of what Ur-Energy and enCore delivered in the first nine months of 2026. Ur-Energy lost USD 3.98 on each pound it had bought and made USD 13.95 on each it had mined [S27]. enCore's bought pounds cost it USD 83.01 and its own USD 60.74, against an average price of USD 74.00 for both kinds together [S53] (section 3).
 6. **Between mine and enrichment stands a single US plant.** Metropolis, Illinois, is projected to make over 10 thousand tonnes of uranium hexafluoride in 2026 [S116], about 55% [a] of the uranium US reactor owners sent to be enriched in 2025. Its capacity is largely contracted through 2030 [S91], and the new plants proposed are dated 2030 or later (section 6).
-7. **Federal awards and listed shares have paid more than private rounds, and Centrus's shares have since fallen.** The Department of Energy awarded USD 2.73 billion [a] in one day in January 2026 [S120]. Centrus sold USD 500 million of shares in September, at USD 199.64 for a share with warrants [S67]; the share alone was priced at USD 83.50 on 4 December [S166]. Private rounds of fuel suppliers come to USD 169.2 million [a], counting only those whose sum a primary page gives. Axios reported in March 2026 that General Matter was raising more, and Fortune in November that Uranium Digital had closed a round; no primary page with either sum could be read (section 7).
+7. **Federal awards and listed shares have paid more than private rounds, and Centrus's shares have since fallen.** The Department of Energy awarded USD 2.73 billion [a] on 5 January 2026 [S120]. Centrus sold USD 500 million of shares in September, at USD 199.64 for a share with warrants [S67]; the share alone was priced at USD 83.50 on 4 December [S166]. Private rounds of fuel suppliers come to USD 169.2 million [a], counting only those whose sum a primary page gives. Axios reported in March 2026 that General Matter was raising more, and Fortune in November that Uranium Digital had closed a round; no primary page with either sum could be read (section 7).
 
 ## 2. What the report covers
 
@@ -81,7 +81,7 @@ At USD 180 per SWU, 6 million SWU would sell for USD 1.08 billion [a] a year, 22
 
 Two sellers show parts of their earnings:
 
-- **Centrus** kept USD 72.6 million of gross profit on USD 229.8 million of sales in its enriched uranium business in the first nine months of 2026, a margin of 32% [a]. Over those months enrichment sales fell by USD 32.0 million, with 26% less volume at a 12% higher price, uranium sales rose by USD 40.0 million [a], and the business grew 4%. The third quarter by itself brought a gross loss of USD 6.9 million [S29]. Much of what Centrus sells is made by others: Russia's TENEX supplies well over half of the enriched uranium it expects to deliver through 2027 [S140].
+- **Centrus** kept USD 72.6 million of gross profit on USD 229.8 million of sales in its enriched uranium business in the first nine months of 2026, a margin of 32% [a]. Over those months enrichment sales fell by USD 32.0 million, with 26% less volume at a 12% higher price, uranium sales rose by USD 40.0 million [a], and the business grew 4%. The third quarter brought a gross loss of USD 6.9 million [S29]. Much of what Centrus sells is made by others: Russia's TENEX supplies well over half of the enriched uranium it expects to deliver through 2027 [S140].
 - **Silex**, which owns 51% of Global Laser Enrichment, puts possible yearly sales at Paducah at up to USD 500 million of uranium, USD 110 million of conversion and USD 360 million of enrichment, USD 970 million [a] in all. That estimate rests on 5 million pounds and 2 million SWU a year, not 6 million [S48].
 
 No owner of a planned US plant gives a cost or a price per SWU for its output. Centrus says only that it aims at a build cost per SWU about 35% lower by 2032 [S12].
@@ -236,7 +236,7 @@ The need is about 14.3 million SWU [a] a year, the average bought from 2021 to 2
 | Year | What falls due | Urenco USA | Centrus | Orano | Global Laser Enrichment | General Matter |
 |---|---|---|---|---|---|---|
 | 2026 | Waivers cover deliveries already committed [S29]; from 3 December plants may be built before a licence [S162] | 4.3 million SWU a year; seven of eight added cascades running [S3] | Building began in November [S12] | Draft environmental statement [S19]; NRC review put back [S164] | Licence issued 30 November [S16] | Licence asked for in September [S56] |
-| 2027 | Last year of waivers; Centrus's Piketon lease ends 1 October [S29] | 5.0 million [a] from the spring | | NRC review now to end in June, not April [S164]; building from September [S36] | | Its timetable counts on a licence [S60] |
+| 2027 | Last year of waivers; Centrus's Piketon lease ends 1 October [S29] | 5.0 million [a] from the spring | | NRC review to end in June, not April [S164]; building from September [S36] | | Its timetable counts on a licence [S60] |
 | 2028 | From 1 January no Russian enriched uranium [S121] | | | | | First hall, by its timetable [S60]; the NRC estimates its review ends in April 2028 [S61] |
 | 2029 | | Building of a new plant begins [S3] | First production [S12] | | | Second hall [S60] |
 | 2030 | | | | | Start by 2030 [S51] | Enriching by 2030 [S10] |
@@ -250,7 +250,7 @@ General Matter gives two sets of dates. Its report to the NRC has the halls comm
 
 **First reading: 2028 to about 2031 is the thin part.** If Russian supply ends and nothing else changes, the United States has 5.0 million SWU [a] at Eunice, 35% [a] of the average need. The added cascades, 700,000 SWU a year, replace 21% [a] of what Russia sold in 2025, which leaves 2.6 million SWU [a] a year to be found abroad or drawn from stock. The true addition is smaller, since three of the eight cascades ran before 2026 and may already be in 2025's purchases. Nor is capacity in the country supply to it: reactor owners bought 2.93 million SWU of US origin in 2025 [T1], 68% [a] of what Eunice can make. Abroad, Orano's 2.5 million SWU extension in France starts in 2028 and is complete in 2030 [S122], and Urenco is adding 4.6 million SWU worldwide until 2036, the US additions among it [S75], for other buyers too.
 
-**Second reading: stocks can bridge a gap in total, not for everyone.** The owners' enriched UF6 equals 1.2 years [a] of average loadings. Spread over a part of fuel as large as Russia's, it would last about 4.5 years [a] if it were run down to nothing. No owner would do that, and the stock belongs to many companies, of which EIA shows the sum. Centrus, which sells Russian material and is building a rival to it, tells investors it is not clear that US stocks are enough [S29].
+**Second reading: stocks can bridge a gap in total, not for everyone.** The owners' enriched UF6 equals 1.2 years [a] of average loadings. Spread over a part of fuel as large as Russia's, it would last about 4.5 years [a] if it were run down to nothing. No owner would do that, and the stock belongs to many companies. Centrus, which sells Russian material and is building a rival to it, tells investors it is not clear that US stocks are enough [S29].
 
 **Third reading: by the middle of the 2030s the plans exceed the need.** At the lower figure each owner gives, Urenco, Centrus, Orano and Global Laser Enrichment come to 16.6 million SWU [a] a year, 1.2 times [a] the average bought; at the higher, 22.6 million [a], 1.6 times [a]. The lower total takes Orano's first 4 million and Silex's estimate of 2 million at Paducah; the higher takes 6 million for each. These are plans of unequal weight:
 
@@ -263,7 +263,7 @@ General Matter gives two sets of dates. Its report to the NRC has the halls comm
 
 The Bipartisan American Affordability and Jobs Act [S161] lets the building of an enrichment plant start before the NRC grants its licence, on the terms that hold for other fuel plants [S162]. It matters to the owners that have none: Orano, General Matter and LIS Technologies. Centrus has held one since 2007 [S13].
 
-Orano and General Matter could now build while their reviews run. Neither gains output before 2028 from the law alone: it speaks of building, not of running, and the NRC may still refuse the licence, so an early start is at the owner's risk. The NRC has 180 days, to about the start of June 2027, to write the rules [S162]. Two weeks after the signing Orano still spoke of operations beginning in 2031 [S4].
+Orano and General Matter could now build while their reviews run. Neither gains output before 2028 from the law alone: it speaks of building, not of running, and the NRC may still refuse the licence, so an early start is at the owner's risk. The NRC has 180 days, to about the start of June 2027, to write the rules [S162].
 
 ### The same question for uranium and for HALEU
 
@@ -271,7 +271,7 @@ Orano and General Matter could now build while their reviews run. Neither gains 
 
 Foreign uranium was 93% [a] of deliveries in 2025, led by Canada (32%), Kazakhstan (28%) and Australia (15%) [S83]. A second US buyer may appear: the Department of Energy asked suppliers in September about 4 million pounds a year of US-origin uranium for national security from as early as 2030 [S37]. That is 1.9 times [a] the output of 2025, and a request for information, not an order.
 
-**HALEU.** The Department said in July that no US supplier sells it [S90], and the government has stopped paying for new output at the 16-machine cascade in Piketon [S13] [S96]. Nusano puts possible demand at 50 tonnes by 2035 [S65]. Centrus's new output is due from 2029 [S24]. These five reactor developers have signed for HALEU all the same.
+**HALEU.** The Department said in July that no US supplier sells it [S90], and the government has stopped paying for new output at the 16-machine cascade in Piketon [S13] [S96]. Nusano puts possible demand at 50 tonnes by 2035 [S65]. Centrus's new output is due from 2029 [S24]. These five reactor developers have signed for HALEU.
 
 | Buyer | What it has signed | How far its reactor is |
 |---|---|---|
@@ -310,7 +310,7 @@ World Nuclear News reported in December 2026 that Lance had restarted; no later 
 | Uranium Energy's refining and conversion unit | Subsidiary | NRC docket number; site not chosen [S111] | Its parent's |
 | Nucleon Fuel | Subsidiary of Nucleon Energy | Looking for a site near Gillette, Wyoming [S142] | Its parent's |
 
-Cowboy State Daily reported in November 2026 that Wyoming's governor had put off a grant Nucleon Fuel sought; no primary page on it could be read.
+Cowboy State Daily reported in November 2026 that Wyoming's governor had put off a grant for Nucleon Fuel; no primary page could be read.
 
 US reactor owners sent 32.1 million pounds of uranium to be enriched in 2025, the lowest in the table [T2], or 12.3 thousand tonnes of uranium [a]. Metropolis's 10 thousand tonnes of UF6 hold 6.8 thousand [a], hence the 55% [a] of finding 6. Conversion cost USD 62.00 per kilogram of uranium spot and USD 54.00 long-term on 30 September 2026 [S38].
 
@@ -319,9 +319,9 @@ US reactor owners sent 32.1 million pounds of uranium to be enriched in 2025, th
 | Company | Status and owner | What it has or plans in the United States | Latest money |
 |---|---|---|---|
 | Urenco USA | Subsidiary of Urenco, which the UK and Dutch governments and two German utilities own by thirds [S137] | The one commercial-scale plant; first LEU+ made in November [S33]; 7.1 million SWU [a] by 2036 | Total site investment to pass USD 8 billion, without public funding [S100]; group orders EUR 27.3 billion [S75] |
-| Centrus Energy | Public (NYSE: LEU) | Piketon, Ohio, leased from the government; first production 2029 [S12]. Sells Russian enrichment from TENEX meanwhile [S140] | USD 500 million offering, September [S67]; USD 55.0 million of shares sold on the market [S29]; bought Westerman, a supplier, for about USD 116 million [S46] |
+| Centrus Energy | Public (NYSE: LEU) | Piketon, Ohio, leased from the government; first production 2029 [S12]. Sells Russian enrichment meanwhile [S140] | USD 500 million offering, September [S67]; USD 55.0 million of shares sold on the market [S29]; bought Westerman, a supplier, for about USD 116 million [S46] |
 | Orano | State-owned (France, majority) [S76] | Oak Ridge, Tennessee, USD 5 billion [S35] | USD 900 million federal award [S120] |
-| General Matter | Private; investors named are Founders Fund [S128] and Anti Fund [S127] | Paducah, Kentucky, on leased federal land; over USD 1.7 billion of planned spending, a factory announced on 10 December included [S10] | USD 900 million federal award [S120]; Anti Fund's investment of 2026, no sum on the investor's own page; a sum is reported in the press and is not used here [S127] |
+| General Matter | Private; investors named are Founders Fund [S128] and Anti Fund [S127] | Paducah, Kentucky, on leased federal land; over USD 1.7 billion of planned spending [S10] | USD 900 million federal award [S120]; Anti Fund's investment of 2026, no sum on the investor's own page; a sum is reported in the press and is not used here [S127] |
 | Global Laser Enrichment | Private joint venture: Silex 51%, Cameco 49% with an option on 26% more until April 2028 [S48] | Paducah; licensed; over 200,000 tonnes of federal depleted uranium under contract [S110] | USD 28 million federal award [S120]; up to USD 98.9 million of state and county incentives [S109] |
 | LIS Technologies | Public (NASDAQ: LIS) since 16 December | Laser process at Oak Ridge; no revenue yet [S113] | USD 18.6 million listing [S5], after a Series B and a Series C [S113] |
 | Quantum Leap Energy | Subsidiary of ASP Isotopes, which plans to list it separately [S50] | HALEU plant planned in South Africa [S49]; an outline for Texas [S115] | About USD 80.6 million of notes with outside holders [S50] |
@@ -364,13 +364,13 @@ From 22 December 2025 to 22 December 2026; anything earlier is marked.
 | Fuel buyer, Series D | Radiant | led by Draper Associates and Boost VC [S148]; USD 268.8 million sold of USD 350 million offered, by its filing of 29 December 2025 [S172]; Lockheed Martin's venture arm joined, no sum on Radiant's own page | December 2025, before the period in part, and 17 February 2026 | [S173] |
 | Fuel buyer, listing | X-energy | about USD 1.1 billion after costs, at USD 23.00 | 27 April 2026 | [S80] |
 
-**Beside the table.** The federal awards of 5 January come to USD 2.73 billion [a]. Urenco and Orano, held by states and utilities, spend their own money: more than USD 8 billion in all at Eunice [S100], and USD 5 billion planned at Oak Ridge [S35], beside its federal award.
+**Beside the table.** The federal awards of 5 January come to USD 2.73 billion [a]. Urenco and Orano, held by states and utilities, have larger plans of their own: more than USD 8 billion in all at Eunice [S100] and USD 5 billion at Oak Ridge [S35].
 
 **Private rounds.** Those of fuel suppliers whose sum a primary page gives come to USD 169.2 million [a]: DISA twice, LIS twice and Fluxnium. The count is a floor: FluxPoint, General Matter and Uranium Digital are missing from it, and so are DISA's further commitments of more than USD 45 million, yet to close [S8]. Bloomberg reported in April 2025 that Founders Fund had led a round of General Matter, and Axios in March 2026 that the company was raising more; Fortune reported in November 2026 that Uranium Digital had closed a Series A. No primary page with a sum could be read for any of them. Antares, which buys fuel, took USD 935 million [a], fuel being one use among several.
 
-**Centrus's shares since.** Buyers paid USD 199.64 in September for a share and warrants together [S67]. The share alone sold at USD 103.29 on 30 October [S165], 48% [a] below that; shares its chief executive gave up for tax were priced at USD 83.50 on 4 December [S166], 58% [a] below. Part of the difference is the warrants, which had a value of their own. The Motley Fool reported a further fall in December; no primary page with a later price could be read. The four series of warrants can be used at between USD 226.86 and USD 362.98 a share [S67], so the lowest stands at 2.7 times [a] the price of 4 December.
+**Centrus's shares since.** Buyers paid USD 199.64 in September for a share and warrants together [S67]. The share alone sold at USD 103.29 on 30 October [S165], 48% [a] below that; shares its chief executive gave up for tax were priced at USD 83.50 on 4 December [S166], 58% [a] below. Part of the difference is the warrants, which had a value of their own. The Motley Fool reported a further fall in December; no primary page with a later price could be read. The lowest price at which a warrant can be used, USD 226.86 [S67], is 2.7 times [a] the price of 4 December.
 
-That bears on the plan. Centrus counts USD 3.1 billion as secured, cash and the federal award. Its larger figure of USD 5.1 billion needs the warrants to be used [S12], and at these prices none would be.
+Centrus counts USD 3.1 billion as secured, cash and the federal award. Its larger figure of USD 5.1 billion needs the warrants to be used [S12], and at these prices none would be.
 
 **What the federal money buys.** Centrus's award pays for capacity and one tonne of HALEU by July 2032, about 40% of it due in 2028 and 30% in 2031 [S29]: mostly after Russian supply stops.
 
@@ -401,7 +401,7 @@ The ban has a second lock on the Russian side. A Russian decree, extended throug
 3. **2 June.** Urenco decided on 2.1 million SWU of new capacity at Eunice, first output in 2032 [S99].
 4. **30 November.** The NRC licensed Global Laser Enrichment's Paducah plant, its first new commercial enrichment licence in more than a decade [S16].
 5. **7 December.** Centrus aimed for all 96 cascades by 2033, 13 years ahead of its earlier estimate [S11].
-6. **17 December.** Urenco reported the seventh of eight added cascades running since 15 December; four started in 2026, with 350,000 SWU [S3].
+6. **17 December.** Urenco reported its seventh of eight added cascades running; four started in 2026, with 350,000 SWU [S3].
 7. **27 October and 25 November.** The NRC put back the end of its review of Orano's plant to June 2027 [S164], then issued a draft environmental statement with a preliminary recommendation to license it [S19].
 8. **9 September to 4 December.** Centrus raised about USD 500 million at USD 199.64 for a share with warrants [S67]; the share alone was priced at USD 83.50 twelve weeks later [S166].
 9. **28 September.** General Matter applied for its Paducah licence [S56]; the NRC estimated its review would end in April 2028 [S61].
@@ -422,8 +422,8 @@ The ban has a second lock on the Russian side. A Russian decree, extended throug
 - **Whether the pending waiver is granted.** Centrus asked on 11 December 2024 to import for new US sales in 2026 and 2027 [S29].
 - **Who replaces 2.6 million SWU [a] a year in 2028.** The EIA tables give the uranium owners have still to buy for that year and the uranium they mean to send to enrichers [S169] [S170], not the enrichment they have signed for. Constellation confirms that it buys from Russia, without an amount [S134].
 - **Whether Piketon's lease is extended.** The target is 31 December 2026 [S29]. The plan for 3.5 million SWU stands there.
-- **Whether laser enrichment works at full scale.** Global Laser Enrichment is still working on that demonstration [S125], and the investment decision comes after it.
-- **At what price new plants sell.** The contracts signed in 2026 are the evidence that would settle section 3, and their prices are withheld.
+- **Whether laser enrichment works at full scale.** Global Laser Enrichment is still working on that demonstration [S125].
+- **At what price new plants sell.** The contracts signed in 2026 would settle section 3, and their prices are withheld.
 - **What the Section 232 talks bring.** A tariff or a price floor would touch the 93% [a] of deliveries that come from abroad [S119].
 
 ## 11. What this report leaves out

@@ -3811,38 +3811,6 @@
    }
   },
   {
-   "name": "sh24",
-   "figure": "44",
-   "what": "Texas's part of the 2024 sample, percent",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "ra_ntx",
-     "2024"
-    ],
-    "b": [
-     "ra_n",
-     "2024"
-    ]
-   }
-  },
-  {
-   "name": "sh25",
-   "figure": "43",
-   "what": "Texas's part of the 2025 sample, percent",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "ra_ntx",
-     "2025"
-    ],
-    "b": [
-     "ra_n",
-     "2025"
-    ]
-   }
-  },
-  {
    "name": "txsum",
    "figure": "48.6",
    "what": "Texas: the two medians of 2025 added, months",
@@ -3919,22 +3887,6 @@
     "b": [
      "plall",
      "all"
-    ]
-   }
-  },
-  {
-   "name": "need26",
-   "figure": "39.0",
-   "what": "GW still to start in the last two months of 2026 to reach the 86 GW planned",
-   "how": "a-b",
-   "in": {
-    "a": [
-     86,
-     "S84"
-    ],
-    "b": [
-     "add",
-     "2026"
     ]
    }
   },
@@ -4217,25 +4169,6 @@
    }
   },
   {
-   "name": "cred",
-   "figure": "4.0",
-   "what": "USD million a year: what the tax credits take off the plant's cost",
-   "how": "a*(b-c)/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     61,
-     "S28"
-    ],
-    "c": [
-     41,
-     "S28"
-    ]
-   }
-  },
-  {
    "name": "credper",
    "figure": "20",
    "what": "USD per MWh the tax credits take off",
@@ -4334,67 +4267,6 @@
    }
   },
   {
-   "name": "p3",
-   "figure": "9.1",
-   "what": "USD million: a year's output at a contract price of USD 45 per MWh",
-   "how": "a*b/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     45,
-     "S28"
-    ]
-   }
-  },
-  {
-   "name": "p4",
-   "figure": "16.1",
-   "what": "USD million: a year's output at a contract price of USD 80 per MWh",
-   "how": "a*b/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     80,
-     "S28"
-    ]
-   }
-  },
-  {
-   "name": "g0",
-   "figure": "1,070",
-   "what": "USD per kW: the estimate for one 100 MW project in Washington State",
-   "how": "a*10**6/(b*1000)",
-   "in": {
-    "a": [
-     107,
-     "S101"
-    ],
-    "b": [
-     100,
-     "S101"
-    ]
-   }
-  },
-  {
-   "name": "g1",
-   "figure": "2.1",
-   "what": "That estimate as a multiple of the solar average for all recent requests",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "g0"
-    ],
-    "b": [
-     509,
-     "S89"
-    ]
-   }
-  },
-  {
    "name": "st",
    "figure": "10,180",
    "what": "USD a request: Bonneville's first group study so far",
@@ -4478,22 +4350,6 @@
     "b": [
      23,
      "S29"
-    ]
-   }
-  },
-  {
-   "name": "wy",
-   "figure": "1,556",
-   "what": "USD of federal loan offered per kW of the Wyoming Intertie, at most",
-   "how": "a*10**9/(b*10**6)",
-   "in": {
-    "a": [
-     2.8,
-     "S12"
-    ],
-    "b": [
-     1.8,
-     "S12"
     ]
    }
   },
@@ -4616,38 +4472,6 @@
    }
   },
   {
-   "name": "tg",
-   "figure": "98",
-   "what": "Growth of gas requests in Texas in a year, percent",
-   "how": "100*(a/b-1)",
-   "in": {
-    "a": [
-     95,
-     "S8"
-    ],
-    "b": [
-     48,
-     "S8"
-    ]
-   }
-  },
-  {
-   "name": "other25",
-   "figure": "2.3",
-   "what": "Percent of the capacity active at the end of 2024 that began operating in 2025",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     53,
-     "S67"
-    ],
-    "b": [
-     2290,
-     "S67"
-    ]
-   }
-  },
-  {
    "name": "sz",
    "figure": "33",
    "what": "Months from the start of SunZia's construction (September 2023) to full operation (June 2026)",
@@ -4672,22 +4496,6 @@
    }
   },
   {
-   "name": "study5",
-   "figure": "34",
-   "what": "Percent of Bonneville's estimate spent by February 2026",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     1.7,
-     "S87"
-    ],
-    "b": [
-     5,
-     "S87"
-    ]
-   }
-  },
-  {
    "name": "win54",
    "figure": "54",
    "what": "Months from the deadline of July 2026 to the end of 2030",
@@ -4708,6 +4516,22 @@
     "d": [
      6,
      "the six full months before July"
+    ]
+   }
+  },
+  {
+   "name": "tg",
+   "figure": "46",
+   "what": "Growth of gas requests in Texas, June to December 2026, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     95,
+     "S8"
+    ],
+    "b": [
+     65,
+     "S8"
     ]
    }
   },

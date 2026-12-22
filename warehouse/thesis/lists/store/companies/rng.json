@@ -1665,8 +1665,22 @@
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "closely held"
+    "value": "Joint development agreement: equity for dairy RNG projects that Maas builds and manages, not a stake in the company, up to USD 132.0 million contemplated, of which USD 12.0 million was paid in during 2025 and USD 36.0 million in the first nine months of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm"
+    ],
+    "said": "On May 8, 2024, the Company entered into a joint development agreement (the “Maas JDA”) with Maas Energy Works, LLC (“Maas”) ... Maas will manage and oversee the development, construction, operations and maintenance of such approved projects. ... The Company contemplates investing up to $132.0 million of equity capital in production projects in connection with the Maas JDA. ... In the year ended December 31, 2025, the Project LLC issued capital calls totaling $12.0 million, which have been contributed by the Company. In the nine months ended September 30, 2026, the Company contributed $36.0 million pursuant to capital calls issued by the Project LLC.",
+    "publisher": "Clean Energy Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 2b",
+     "day": "2026-12-22"
+    },
+    "date": "2024-05-08",
+    "kind": "Joint development agreement: equity for dairy RNG projects that Maas builds and manages, not a stake in the company",
+    "amount": "up to USD 132.0 million contemplated, of which USD 12.0 million was paid in during 2025 and USD 36.0 million in the first nine months of 2026",
+    "investors": "Clean Energy Fuels",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],

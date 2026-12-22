@@ -839,7 +839,7 @@
     "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 2",
+     "by": "second reader, queue 2b",
      "day": "2026-12-22"
     }
    }
@@ -1105,6 +1105,55 @@
    }
   },
   {
+   "date": "2026-09-19",
+   "what": "ERCOT's question sheet for one class of base loads in Batch Zero, those of section 9.2.1.1(1)(f) of its Planning Guide, shows no single price per MW for the security they posted. The local transmission company could base the amount on the estimated cost of the upgrades, use USD 50,000 per MW where no cost could be worked out, or ask for nothing where no upgrade was identified. Security is one test among several: the sheet also asks for the approvals of local government.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "ERCOT; Texas transmission companies",
+   "sources": [
+    {
+     "url": "https://www.ercot.com/files/docs/2026/09/18/RFI_Verification_F_Question_Reference_19092026.pdf",
+     "title": "ERCOT Eligibility Verification RFI, Load Type F, Question Reference Guide",
+     "page_age": "",
+     "passages": [
+      "Published 9/19/2026 ... Large Loads conditionally classified as base load under Planning Guide Section 9.2.1.1(1)(f) ... evidencing that it has obtained all discretionary approvals required by the applicable municipality or governmental entity ... (2) Legacy LLIS-based cost estimate: the amount was based on the cost estimate for Transmission Facility improvements identified in the LLIS report that would not be required but for the ILLE's Large Load; or $50,000 per MW peak Demand if those improvements were identified but not costed; or $0 if no such improvements were identified."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Published 9/19/2026 ... Large Loads conditionally classified as base load under Planning Guide Section 9.2.1.1(1)(f) ... evidencing that it has obtained all discretionary approvals required by the applicable municipality or governmental entity ... (2) Legacy LLIS-based cost estimate: the amount was based on the cost estimate for Transmission Facility improvements identified in the LLIS report that would not be required but for the ILLE's Large Load; or $50,000 per MW peak Demand if those improvements were identified but not costed; or $0 if no such improvements were identified.",
+   "checked": {
+    "by": "second reader, queue 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-10",
+    "what": "ERCOT's audit qualified 14 loads of this kind, for 6,183 MW, and disqualified none.",
+    "pages": [
+     "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf"
+    ],
+    "said": "Base load - 9.2.1.1(1)(f) 14 6,183 0 0",
+    "publisher": "ERCOT",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-09-01",
    "what": "Current Hydro complained to FERC of PJM's withdrawal of four of its projects from Cycle 1 of the interconnection study process.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1269,7 +1318,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 2",
+      "by": "second reader, queue 2b",
       "day": "2026-12-22"
      }
     }
@@ -1281,11 +1330,72 @@
    "read": "2026-12-22",
    "said": "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... All 58 withdrawals are recorded as Transition Cluster projects. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update",
    "checked": {
-    "by": "second reader, queue 2",
+    "by": "second reader, queue 2b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-11-18",
+    "what": "GridTracker's issue of 18 November 2026 counts 9 more Bonneville withdrawals, for 3.07 GW, and 32 Bonneville requests that returned to active status in the data. It does not say which requests those are.",
+    "pages": [
+     "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon"
+    ],
+    "said": "Nov 18, 2026 ... BPA 3.07 GW (9) ... The non-CAISO West's active queue grew to about 466 GW (accounts for 32 BPA requests returning to active status in the data)",
+    "publisher": "GridTracker (Interconnection.fyi)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-08-24",
+   "what": "E Source, a portfolio company of Align Capital Partners that focuses on utilities, bought Aneden Consulting, an interconnection and compliance firm founded in 2017. The notice gives no price. It ties the purchase to the growth of the interconnection queues.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "E Source; Aneden Consulting; Align Capital Partners",
+   "sources": [
+    {
+     "url": "https://aligncp.com/news/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities/",
+     "title": "E Source Acquires Aneden Consulting to Deepen Interconnection Engineering Capabilities",
+     "page_age": "",
+     "passages": [
+      "CLEVELAND and DALLAS, August 24, 2026 ... E Source (the \"Company\") has acquired Aneden Consulting, an interconnection and compliance firm ... As interconnection queues continue to grow nationwide amid surging power demand, Aneden Consulting's deep technical expertise has become increasingly valuable to utilities and developers alike. Founded in 2017"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "CLEVELAND and DALLAS, August 24, 2026 ... E Source (the \"Company\") has acquired Aneden Consulting, an interconnection and compliance firm ... As interconnection queues continue to grow nationwide amid surging power demand, Aneden Consulting's deep technical expertise has become increasingly valuable to utilities and developers alike. Founded in 2017",
+   "checked": {
+    "by": "second reader, queue 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-26",
+    "what": "The purchase is done: Aneden's law firm reported on 26 August 2026 that it had acted for it.",
+    "pages": [
+     "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/"
+    ],
+    "said": "08/26/2026 ... Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source",
+    "publisher": "Taft (Aneden's law firm)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1854,6 +1964,55 @@
     "checked": {
      "by": "second reader, queue_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-06",
+   "what": "A federal court struck down IRS Notice 2025-42, which had narrowed what counts as starting construction for the wind and solar tax credits. For all wind projects and most solar ones the notice had removed the Five Percent Safe Harbor, under which a developer could qualify by spending five percent of a project's cost before the deadline; it kept it only for solar projects of up to 1.5 megawatts. The court found the notice arbitrary and capricious, vacated it in full and sent the matter back to the agency.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Oregon Environmental Council; Internal Revenue Service; U.S. District Court for the District of Columbia",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf",
+     "title": "Oregon Environmental Council v. Internal Revenue Service, No. 25-4400, Memorandum Opinion",
+     "page_age": "",
+     "passages": [
+      "Filed 06/06/26 ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration ... \"pay[ing] or incur[ring] . . . five percent or more of the total cost of the facility\" before the statutory deadline. ... for all wind projects and most solar projects, the \"beginning of construction\" for tax credit eligibility under Sections 45Y and 48E will be determined based on the Physical Work Test alone. ... the Five Percent Safe Harbor will remain available only for relatively small solar projects-those with a maximum net output of no more than 1.5 megawatts."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 2b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Filed 06/06/26 ... the Notice is arbitrary and capricious, and that the appropriate remedy is to vacate the Notice in full and remand the matter to the agency for further consideration ... \"pay[ing] or incur[ring] . . . five percent or more of the total cost of the facility\" before the statutory deadline. ... for all wind projects and most solar projects, the \"beginning of construction\" for tax credit eligibility under Sections 45Y and 48E will be determined based on the Physical Work Test alone. ... the Five Percent Safe Harbor will remain available only for relatively small solar projects-those with a maximum net output of no more than 1.5 megawatts.",
+   "checked": {
+    "by": "second reader, queue 2b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-06",
+    "what": "The ruling is made. The IRS must take up the faults the court found, and the court said that it may then adopt new guidance.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_25-cv-04400/pdf/USCOURTS-dcd-1_25-cv-04400-0.pdf"
+    ],
+    "said": "on remand, the Defendants will be required to address the deficiencies the Court has identified. In doing so, they may decide to adopt new substantive guidance on the meaning of \"beginning of construction,\"",
+    "publisher": "U.S. District Court for the District of Columbia",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2b",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2738,7 +2897,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 2",
+      "by": "second reader, queue 2b",
       "day": "2026-12-22"
      }
     }
@@ -2750,7 +2909,7 @@
    "read": "2026-12-22",
    "said": "(Issued March 13, 2026) ... we accept SPP's proposed Tariff revisions, effective March 1, 2026, as requested, subject to condition. ... we find that the higher financial security requirements will reduce speculative interconnection requests ... we find that SPP's proposal to make the GRID FS non-refundable for all interconnection customers after the Decision Point is just and reasonable ... via a one-time, per-MW, upfront entry fee-the \"GRID-C\" charge. ... SPP publishes the GRID-C charge before interconnection requests are submitted annually.",
    "checked": {
-    "by": "second reader, queue 2",
+    "by": "second reader, queue 2b",
     "day": "2026-12-22"
    },
    "state": {
@@ -3167,7 +3326,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 2",
+      "by": "second reader, queue 2b",
       "day": "2026-12-22"
      }
     }
@@ -3179,11 +3338,23 @@
    "read": "2026-12-22",
    "said": "Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80%",
    "checked": {
-    "by": "second reader, queue 2",
+    "by": "second reader, queue 2b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-09",
+    "what": "More requests have left since. By CAISO's count of requests under its present rules, the cluster study was finished for 145 in the fourth quarter of 2025 and a restudy for 102 in the second quarter of 2026. Developers withdrew 37 requests in the fourth quarter of 2025, and 8 and 15 in the second and third quarters of 2026.",
+    "pages": [
+     "https://www.caiso.com/documents/ferc-845-interconnection-study-statistics-ris-kk-3-6-1.pdf"
+    ],
+    "said": "Resource Interconnection Standards Q1 2025 Q2 2025 Q3 2025 Q4 2025 Q1 2026 Q2 2026 Q3 2026 ... (A) IRs that have Completed Cluster Study 0 0 0 145 0 0 0 ... Cluster Restudies completed 0 0 0 0 0 102 0 ... (A) IRs Withdrawn during Quarter 0 25 0 37 0 8 15",
+    "publisher": "California Independent System Operator",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 2b",
+     "day": "2026-12-22"
+    }
    }
   }
  ],
@@ -3260,9 +3431,7 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-08-27 GridTracker counted 55.5 GW of withdrawals in 179 projects: told once, and no later held line says where it stands",
   "2026-03-13 FERC accepted the Southwest Power Pool's Consolidated Planning Process: told once, and no later held line says where it stands",
-  "2025-06-12 CAISO reported how far its new intake rules had: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",
