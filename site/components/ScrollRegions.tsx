@@ -35,6 +35,19 @@ export function regionName(el: HTMLElement): string {
   return el.tagName === "PRE" ? "Code" : "Table";
 }
 
+/** Session 30036 (row C990-3): a chart whose axis is time opens at its right edge, on its newest years, where its frame
+ *  scrolls (a phone). Once a frame: this runs at every change of the page, and a reader who has scrolled is left where
+ *  they are. A frame that does not scroll yet is not marked, so one opened later still gets its turn. */
+export function openAtNewest(root: ParentNode = document) {
+  const frames = [...root.querySelectorAll<SVGSVGElement>("main svg[data-time-axis]")].map((s) => s.closest<HTMLElement>(".overflow-x-auto, figure"))
+    .filter((el): el is HTMLElement => !!el && el.dataset.openedNewest !== "1").map((el) => ({ el, over: el.scrollWidth - el.clientWidth }));
+  frames.forEach(({ el, over }) => {
+    if (over <= 1) return;
+    el.dataset.openedNewest = "1";
+    if (el.scrollLeft === 0) el.scrollLeft = over;
+  });
+}
+
 export function markScrollers(root: ParentNode = document) {
   // session 428: every box's sizes are read first and the attributes written after, so the browser lays the page out
   // once, not once a box (a write between two reads forced a new layout: Lighthouse's forced reflow)
@@ -97,7 +110,7 @@ export function ScrollRegions() {
   const path = usePathname();
   useEffect(() => {
     let t: ReturnType<typeof setTimeout> | undefined;
-    const soon = () => { if (t) clearTimeout(t); t = setTimeout(() => markScrollers(), 150); };
+    const soon = () => { if (t) clearTimeout(t); t = setTimeout(() => { openAtNewest(); markScrollers(); }, 150); };
     // session 428: once the fonts and the charts have settled, not at once: a pass inside this effect read the boxes'
     // sizes while the page was still being laid out after it loaded, and so forced the browser to lay it out early
     soon();

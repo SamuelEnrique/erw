@@ -23,7 +23,7 @@ class TheBarChart(unittest.TestCase):
         s = src("site", "components", "tool", "GroupedBars.tsx")
         self.assertIn('import { BarsHover, type BarCard } from "./BarsHover";', s)
         self.assertIn("<BarsHover id={id} cards={cards} left={L} right={R} width={W}>", s)
-        self.assertIn('<svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label} data-bars={id}>', s)
+        self.assertIn('<svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label} data-bars={id} {...(isTime(', s)
         self.assertIn("{g.title ? <title>{g.title}</title> : null}", s, "the <title> a group stays for a reader with no script")
         # the card's words are written on the server: each group's label, and each series' figure through the chart's own fmt
         self.assertIn('text: g.values[k] === null ? "not held" : `${fmt(g.values[k] as number)} ${unit}`', s)
