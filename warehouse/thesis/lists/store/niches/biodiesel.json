@@ -31,7 +31,7 @@
   },
   {
    "id": "erw:epa_rfs_rins_monthly|epa_rfs:d4|rins_generated",
-   "title": "Biomass-based diesel (D4) credits generated under the Renewable Fuel Standard in the month, United States (EPA)",
+   "title": "Biomass-based diesel (D4) credits generated under the Renewable Fuel Standard in the month, imports included (EPA)",
    "measure": "biomass-based diesel credited under the Renewable Fuel Standard",
    "what": "The D4 credits (RINs) generated in the month for biomass-based diesel, the unit in which EPA sets the biomass-based diesel volume. Nearly all of it is renewable diesel and biodiesel; renewable jet fuel made in the same way is in it too. Fuel made abroad and imported with credits is counted beside fuel made in the United States."
   },

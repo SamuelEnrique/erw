@@ -534,6 +534,17 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(said("Output was 827,128 tons in September 2026, at a cost of USD 555 a ton."), ["S2", "E1"])
         self.assertEqual(said("Output was 827,128 tons in September 2026. New mills opened."), ["S1", "S2", "E1"])
 
+    def test_one_week_against_one_is_told_beside_its_quarter(self):
+        import run as R
+        first = dt.date(2025, 6, 2)
+        pts = [((first + dt.timedelta(days=7 * n)).isoformat(), 2.0 if n < 25 else 2.6 if n < 27 else 2.5) for n in range(78)]
+        s = {"id": "x", "freq": "weekly", "points": pts}
+        title, fact = R.year_so_far("The price is below a year before", "It was 2.5.", s, lambda *_: None, "t")
+        self.assertEqual(title, "The price is below a year before, though higher over the last thirteen weeks")
+        self.assertIn("The average of the thirteen weeks to that one was 2.50, ", fact)
+        self.assertEqual(R.credits_made("The United States generated 5 RINs.", {"id": "erw:epa_rfs_rins_monthly|epa_rfs:d3|rins_generated"}), "Makers and importers generated 5 RINs.")
+        self.assertEqual(R.credits_made("The United States generated 5 MWh.", {"id": "erw:x"}), "The United States generated 5 MWh.")
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

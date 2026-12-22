@@ -733,7 +733,7 @@ class YearToDateOfFlows(unittest.TestCase):
         return [(f"{y}-{m:02d}-01", 10.0 * m + (y - 2024)) for y in (2024, 2025) for m in range(1, 13)] + [(f"2026-{m:02d}-01", 12.0 * m) for m in range(1, 9)]
 
     def test_a_count_generated_in_the_month_is_summed(self):
-        got = R.sr.year_to_date(self.vals(), "count", str, "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)")
+        got = R.sr.year_to_date(self.vals(), "count", str, "cellulosic biofuel (D3) RINs generated in the month, imports included (EPA)")
         self.assertEqual(len(got), 1)
         self.assertIn("sum of January to August 2026: 432.0", got[0])
         self.assertIn("sum of January to August 2025: 368.0", got[0])

@@ -389,7 +389,7 @@ for _c, _n in _LNG_EXIT.items():
 TITLE_WORDS.update({
     ("home_solar_net_metering_annual", "home_solar:US", "systems"): "homes with solar panels on net metering at the end of the year, United States (EIA)",
     ("home_solar_net_metering_annual", "home_solar:US", "systems_added"): "homes with solar panels on net metering added in the year, net, United States (EIA)",
-    ("epa_rfs_rins_monthly", "epa_rfs:d3", "rins_generated"): "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)",
+    ("epa_rfs_rins_monthly", "epa_rfs:d3", "rins_generated"): "cellulosic biofuel (D3) RINs generated in the month, imports included (EPA)",
     ("carb_lcfs_credit_prices", "carb:lcfs_credit", "credit_price_weekly_avg"):
         "California's Low Carbon Fuel Standard credit price, the week's volume-weighted average of credit transfers (CARB)",
     ("afdc_vehicle_registrations_annual", "afdc_reg:US", "registrations_ev"):

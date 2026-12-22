@@ -3941,10 +3941,44 @@ def high_inside_year(text, s, log, where):
     return f"{text} {month}, at {val}{' ' + unit if unit else ''}, was the highest of any month from {first} to {last}.".strip()
 
 
+def quarter_so_far(title, fact, s, log, where):
+    """Chain 975 (both renewable gas readers of try 4: "The D3 credit's price is below its level of a year before", one week of
+    November against one, while the thirteen weeks to it stood 13% above those of the year before): a weekly series whose last
+    thirteen weeks run the other way from its latest week, each against the year before, says both."""
+    pts = [(dt.date.fromisoformat(str(p[0])[:10]), float(p[1])) for p in s.get("points") or [] if p[1] is not None and re.fullmatch(r"\d{4}-\d{2}-\d{2}.*", str(p[0]))]
+    if len(pts) < 66:
+        return title, fact
+    last = pts[-1][0]
+    span = lambda end: [v for d, v in pts if end - dt.timedelta(days=88) <= d <= end + dt.timedelta(days=3)]      # noqa: E731
+    this, then = [v for d, v in pts if last - dt.timedelta(days=88) <= d <= last], span(last - dt.timedelta(days=364))
+    near = [v for d, v in pts if abs((d - (last - dt.timedelta(days=364))).days) <= 3]
+    if len(this) < 11 or len(then) < 11 or not near or min(near[-1], sum(then)) <= 0:
+        return title, fact
+    a, b = sum(this) / len(this), sum(then) / len(then)
+    week, quarter = pts[-1][1] / near[-1] - 1, a / b - 1
+    if week * quarter >= 0 or abs(week) < 0.01 or abs(quarter) < 0.01 or re.search(r"\bthirteen weeks\b", fact):
+        return title, fact
+    way, num = "higher" if quarter > 0 else "lower", lambda v: f"{v:,.0f}" if v >= 100 else f"{v:,.2f}"
+    log(f"    {where}: the latest week and the thirteen weeks to it run opposite ways ({week:+.0%}, {quarter:+.0%}); both are told")
+    return (f"{title.rstrip('.')}, though {way} over the last thirteen weeks",
+            fact.rstrip() + f" The average of the thirteen weeks to that one was {num(a)}, {abs(quarter) * 100:,.0f}% {way} than the {num(b)} of the same weeks a year before.")
+
+
+def credits_made(text, s):
+    """Chain 975 (both renewable gas readers of try 4: "The United States generated 1,268,669,745 RINs", a count that takes in the
+    credits importers and foreign makers generate, above the report's own US-made count)."""
+    if "epa_rfs_rins_monthly" not in str(s.get("id")):
+        return text
+    text = re.sub(r"\b(?:The United States|The US|US (?:producers|makers|plants|companies)|Producers in the United States) (generated|made)\b", r"Makers and importers \1", text or "")
+    return re.sub(r"(?<=[a-z] )(?:the United States|the US|US (?:producers|makers|plants|companies)) (generated|made)\b", r"makers and importers \1", text)
+
+
 def year_so_far(title, fact, s, log, where):
     """Chain 975 (both curtailment readers: "the share curtailed fell from a year before", October alone, above ten months
     that rose): a monthly series whose year so far runs the other way from its latest month says both, in the title and
     the Fact."""
+    if str(s.get("freq", "")).lower() in ("p1w", "weekly", "w", "p7d"):
+        return quarter_so_far(title, fact, s, log, where)
     if str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m"):
         return title, fact
     pts = {str(p[0])[:7]: float(p[1]) for p in s.get("points") or [] if p[1] is not None}
@@ -5072,6 +5106,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             item["no_series"] = ""
         item["title"] = title_past_its_fact(item["title"], item["fact"]["text"], log, f"trend {n} title", s)
         if s and item["fact"]["text"] != "not confirmed":
+            item["fact"] = dict(item["fact"], text=credits_made(item["fact"]["text"], s))
             item["title"], told_ = year_so_far(item["title"], item["fact"]["text"], s, log, f"trend {n} title")
             # "1.9 months shorter than in 2024, the highest of any year from 2004 to 2025" reads as if the later year were the highest
             told_ = re.sub(r"(\bthan (?:in|for) (?:[A-Z][a-z]+ )?\d{4}), the (highest|lowest|longest|shortest|most|least)\b", r"\1, which was the \2", told_)
