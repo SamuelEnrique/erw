@@ -1,0 +1,75 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "gatherer, crude 4b",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "A federal appeals court vacated the decision by which the government had approved",
+   "date": "2026-08-12",
+   "what": "A federal appeals court vacated the decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The law allows only one deepwater port to an application area, and the area, which must take in the port's pipeline, would have crossed the planned pipeline of another port, SPOT. The court said the agency could neither correct nor justify the error on remand.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Court of Appeals for the Fifth Circuit; Maritime Administration; Texas GulfLink; SPOT",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "title": "Citizens for Clean Air and Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+   "said": "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC’s application to construct a deepwater port ... This error was a serious procedural deficiency that the agency could neither correct nor justify on remand. ... The DWPA requires an application area to include a proposed deepwater port’s pipelines. ... Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
+   "publisher": "US Court of Appeals for the Fifth Circuit",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "The Maritime Administration marked out the application area of Texas GulfLink again, now with its offshore pipeline, and called for any rival applications, to be announced to it by 16 February 2027.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)"
+   }
+  },
+  {
+   "gap": "The Maritime Administration approved the application of Texas GulfLink for a deepwater",
+   "date": "2025-02-14",
+   "what": "The Maritime Administration approved the application of Texas GulfLink for a deepwater crude export port off Texas. It is this approval that an appeals court later struck down.",
+   "kind": "licence or permit",
+   "parties": "Maritime Administration; Texas GulfLink",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "title": "Citizens for Clean Air and Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+   "said": "Then, on February 14, 2025, MARAD approved Texas GulfLink’s application.",
+   "publisher": "US Court of Appeals for the Fifth Circuit",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "what": "After the court had struck the approval down, the Maritime Administration took the application up again: it marked out a new area for the port, with its offshore pipeline, and called for rival applications, to be announced by 16 February 2027.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)"
+   }
+  },
+  {
+   "gap": "FTAI Infrastructure's Jefferson unit agreed to buy USD Group's Port Arthur terminal in Texas",
+   "date": "2026-09-28",
+   "what": "FTAI Infrastructure announced on 28 September 2026 that a subsidiary of its Jefferson unit had agreed to buy USD Group's Port Arthur terminal in Texas, with half of a unit in Hardisty, Alberta, for about USD 255 million, the debt it takes over included. The terminal is built to take about 50,000 barrels a day of crude by rail and sends it on to refiners in Beaumont, Lake Charles and other Gulf Coast markets.",
+   "kind": "acquisition or merger",
+   "parties": "FTAI Infrastructure; Jefferson Energy; USD Group",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1899883/000114036126037763/ef20082849_ex99-1.htm",
+   "title": "FTAI Infrastructure release on the purchase of the Port Arthur Terminal",
+   "said": "NEW YORK, September 28, 2026 ... today announced that its subsidiary has entered into a definitive agreement to acquire the Port Arthur Terminal in Port Arthur, Texas, and a 50% interest in the Diluent Recovery Unit (“DRU”) located in Hardisty, Alberta, from a subsidiary of USD Group LLC (“USDG”). The total acquisition consideration is approximately $255 million in cash and will be financed by assuming existing indebtedness of the acquired business and with an acquisition debt facility ... The Port Arthur Terminal is designed to handle approximately 50,000 barrels per day of crude oil arriving by rail ... for distribution to local refiners in Beaumont, Lake Charles and other key Gulf Coast markets",
+   "publisher": "FTAI Infrastructure",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "The purchase closed on 16 November 2026. The cash paid was based on an enterprise value of USD 255 million, less what was owed under a loan that stayed with the business.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1899883/000114036126044328/ef20085704_8k.htm",
+    "said": "On November 16, 2026 (the “Closing Date”) ... The aggregate cash consideration paid by Buyer in exchange for the Interests at the closing was based on an enterprise value of $255 million, subject to certain customary adjustments ... the purchase price was reduced by the outstanding amount owed under the Assumed Credit Agreement as of the closing",
+    "publisher": "FTAI Infrastructure (8-K)"
+   }
+  }
+ ],
+ "permission": []
+}

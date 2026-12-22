@@ -2600,6 +2600,24 @@
    }
   },
   {
+   "name": "mw_ghent2",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "1356",
+     "1356.0"
+    ],
+    "generator_id": [
+     "2"
+    ]
+   }
+  },
+  {
    "name": "mw_duke",
    "t": "T4",
    "table": "eia860m_operating_generators",
@@ -4464,8 +4482,8 @@
   },
   {
    "name": "ghe_kw",
-   "figure": "355",
-   "what": "cost of Ghent Unit 2's pollution control, USD a kW",
+   "figure": "GHE",
+   "what": "cost of Ghent Unit 2's pollution control, USD a kW of summer capacity",
    "how": "a/(b*1000)",
    "in": {
     "a": [
@@ -4473,8 +4491,8 @@
      "S53"
     ],
     "b": [
-     527,
-     "S53"
+     "mw_ghent2",
+     "all"
     ]
    }
   },
@@ -4529,32 +4547,32 @@
   {
    "name": "ala_lo",
    "figure": "6.9",
-   "what": "1,250 MW at EIA's cost with 30 percent captured, USD billion",
-   "how": "a*b/1000000",
+   "what": "1.25 GW at the agency's cost with 30 percent captured, USD billion",
+   "how": "a*b/1000",
    "in": {
     "a": [
      5520,
      "S44"
     ],
     "b": [
-     1250,
-     "S38"
+     1.25,
+     "S98"
     ]
    }
   },
   {
    "name": "ala_hi",
    "figure": "9.7",
-   "what": "1,250 MW at EIA's cost with 95 percent captured, USD billion",
-   "how": "a*b/1000000",
+   "what": "1.25 GW at the agency's cost with 95 percent captured, USD billion",
+   "how": "a*b/1000",
    "in": {
     "a": [
      7770,
      "S44"
     ],
     "b": [
-     1250,
-     "S38"
+     1.25,
+     "S98"
     ]
    }
   },
@@ -5142,7 +5160,7 @@
    }
   },
   {
-   "name": "stock",
+   "name": "shares",
    "figure": "317.6",
    "what": "new shares sold by Hallador and by Babcock & Wilcox in the twelve months, USD million",
    "how": "a+b+c",
