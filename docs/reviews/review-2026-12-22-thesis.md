@@ -2,11 +2,11 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 00:46 UTC, 22 December: not ready.** All twelve niches have been read by two fresh readers each. Seven
-now stand at 6 and 6, against a bar of 8 and 8, and no reader has yet said "I would forward this". This page changes as each part
-finishes.
+**Where it stands at 01:30 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+of them several times. The best now stand at 6.5 and 7, against a bar of 8 and 8, and no reader has yet said "I would forward
+this". This page changes as each part finishes.
 
-**What thirty-eight readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What fifty readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -27,8 +27,15 @@ points, nearly the same in every niche:
 4. **The money section's first sentence was wrong for LNG.** It named a deal of USD 9.75 billion above one of 9.90 billion. That is
    mended in code.
 
-**What had to be mended first:** the tool was dropping its own checked facts. Uranium lost 13 of 28 events of the year
-because a quoted sentence did not repeat the year. That is mended in code, and the reports read so far already have it.
+**The tool was losing its own checked facts, twice.**
+
+- First, uranium lost 13 of 28 events of the year because a quoted sentence did not repeat the year. Mended in code.
+- Then I found the larger fault, at about 00:50. The loader joined checked events that looked alike: 40 of 679 vanished with no
+  notice, and 17 took a page that was not theirs. Berkeley Lab's totals and Cameco's uranium prices were among them, and
+  readers had marked both as missing. Mended, with a test. Reports written before about 00:50 suffer from it.
+
+**A false label of ours, found by an agent that read the source's note.** The tool called DOE's count of fast charging ports "public".
+It counts public and private ones: 68,599, against 66,985 public ones by DOE's own page. The chart now says so.
 
 **The bar you set:** two fresh readers give 8 of 10 on the tool's own material. No empty line. Every company has a status,
 an owner and a latest round from a cited page, or "no round applies". Every chart measures the niche's own question. A
@@ -42,18 +49,18 @@ that no reader saw.
 
 | Niche | Before | Now | Tries | What holds it down |
 |---|---|---|---|---|
-| Uranium and enrichment | 7 and 7 | 6 and 6 | 3 | Fourth report being written, with today's prices and Russia's share |
-| LNG export terminals | 6 and 7 | 6 and 6 | 3 | No table of plant capacity; the largest deal misnamed (mended); Port Arthur's price rise told without its cause |
-| Geothermal | 6 and 6 | 5 and 5 | 2 | Four private rounds incomplete; Fervo's costs and contracts not told |
-| Renewable gas for transport | 6 and 6 | 4 and 5 | 2 | Third report being written, with the price of the fuel credit |
-| Time to connect to the grid | 6 and 6 | 6 and 6 | 3 | A 2024 grant dated October 2026; the wait never split into study time and building time |
-| EV fast charging | 5 and 5 | 6 and 6 | 3 | Fourth report being written, with use and price |
-| Curtailment, California | 5 and 5 | 6 and 6 | 3 | Two charts of one number; the rise of wind curtailment and Texas's stop on large connections missed |
-| Projects that leave the queue | refused | 6 and 6 | 3 | Berkeley Lab's own totals missing; the size of each removal not told |
-| Wood pellets | refused | 5 and 5 | 3 | Page numbers wrong again through my own error, worth about two points to one reader. Also: old facts on Enviva, and no customs data |
-| US crude oil exports (new) | none | 5 and 4 | 1 | Second report being written, with buyers by country |
-| Home solar after the tax credit (new) | none | 5 and 5 | 1 | Charts end with the credit; the bankruptcy of the largest installer missing |
-| Renewable diesel and biodiesel (new) | none | 6 and 6 | 2 | The price of diesel, which made the year's profits, never told; the credit balance misread |
+| Uranium and enrichment | 7 and 7 | 6.5 and 7 | 4 | Today's prices stand far from the 2025 averages they belong beside; too many small events; the money section led by reactor makers |
+| LNG export terminals | 6 and 7 | 6 and 6 | 3 | Fourth report being written, with a chart of what the plants can make |
+| Geothermal | 6 and 6 | 5 and 5 | 2 | Its store is being mended: Fervo's costs and contracts, four private rounds |
+| Renewable gas for transport | 6 and 6 | 6 and 6 | 3 | The price of the fuel credit never drawn; supply never set beside what the law requires. Both now in hand |
+| Time to connect to the grid | 6 and 6 | 6 and 6 | 3 | Fourth report now with its readers |
+| EV fast charging | 5 and 5 | 6.5 and 6 | 4 | No use rate or price for the whole country. Paren's free report has both: see the question below |
+| Curtailment, California | 5 and 5 | 6 and 5.5 | 4 | The first open question was false: it says no cause is known for November's rise, and the cited page gives it (full lines). A chart of the causes is now built |
+| Projects that leave the queue | refused | 6 and 6 | 3 | Fourth report now with its readers |
+| Wood pellets | refused | 5 and 5 | 3 | Customs figures by country now drawn, to October 2026; its store is being mended |
+| US crude oil exports (new) | none | 7 and 6.5 | 2 | Who stands behind the port projects; the gap between Brent and US crude, now a chart |
+| Home solar after the tax credit (new) | none | 5 and 5 | 1 | Second report now with its readers |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 2 | New report being written, with the price of the credit, which nearly doubled in a year |
 
 ## The three new niches, and why
 
@@ -66,17 +73,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (00:45 UTC, 22 December)
+## What the store holds (01:27 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 361, of which 337 have a status, an owner and a round, or "no round applies" | 24 |
+| Companies | 366, of which 341 have a status, an owner and a round, or "no round applies" | 25 |
 | Plants with an owner | 98 of 99 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 615, and all of them say where they stand now | 0 |
+| Events of the year | 678, of which 676 say where they stand now | 2 |
 
-Among the 337, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 341, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.
@@ -102,6 +109,13 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
 - Fifteen paid runs of 14 December cost USD 0.55 to 0.90 each, USD 0.77 on average.
 - The store makes the writer's notes longer, so I plan on USD 1.00 a run, which is also the tool's own hard stop.
 - **First test: one run, at most USD 1.00. All three steps: at most USD 3.00.** Nothing is spent before you say yes.
+
+## Two questions for you
+
+1. **Paren's free quarterly report on EV charging.** It gives the country's use rate and price, which every EV reader asks for. Its terms
+   need permission to reuse the figures. Shall we ask for it? Without it I do not expect EV charging to reach 8.
+2. **Two figures from a federal docket about projects in PJM** (USD 44.1 million and 126 MW, in the queue niche). They are a company's own
+   words to the regulator, not PJM's data. I left them in. If your rule on PJM's figures covers them, say so and they go.
 
 ## Sources that need permission
 

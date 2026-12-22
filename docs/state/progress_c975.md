@@ -5,31 +5,31 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (01:03, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+**If this window stops here:** (01:30, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells, and the key figures go in
 `warehouse/thesis/lists/store/figures.json`; `aside.json` holds what a report leaves aside, with the reason. Out now: second readers of
-tc_v6, queue_v6, biodiesel_v4 and homesolar_v2; menders of lng_v6, geo_v2, and of rng_v9, uranium_v9, crude_v9, ev_v9. Part B: done.
-Part C: with two readers each, `reports/`: ev_t4b, uranium_t4b, rng_t3b, crude_t2b; being written on copy r11: curt try 4. Next, after
-their merges and a new `freeze.sh`: tc, queue and lng try 4, biodiesel and geo try 3, home solar try 2, pellets try 4 (after its customs
-table). Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh` (it refuses while the pellet agent's tracked files are
-uncommitted). A saved try is re-assembled with `docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from.
+uranium_v10, crude_v10, rng_v10 and ev_v10; menders of geo_v2, pellets_v10 and curt_v10. Part B: done. Part C: with two readers each,
+`reports/`: homesolar_t2b, queue_t4b, tc_t4b; being written on copy r15: biodiesel 4 (its try 3 was never read: a new chart moved
+under its text) and LNG 4. Next, after their merges and a new `freeze.sh`: uranium 5, EV 5, RNG 4, crude 3, geo 3, pellets 4, curt 5.
+Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is re-assembled with
+`docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from and says when it did not finish.
 
 **Tries and scores** (readers a and b, of 10)
 
-| Niche | t1 | t2 | t3 |
-|---|---|---|---|
-| uranium | rehearsal | 6, 5 | 6, 6 |
-| lng | rehearsal | 4, 5 | 6, 6 |
-| geo | rehearsal | 5, 5 | |
-| rng | rehearsal | 4, 5 | |
-| tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 |
-| ev | rehearsal | 4, 4 | 6, 6 |
-| curt | rehearsal | 5, 4 (the same) | 6, 6 |
-| queue | rehearsal | 6, 5 | 6, 6 |
-| pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) |
-| biodiesel | 5, 4 | 6, 6 | |
-| crude | 5, 4 | | |
-| homesolar | 5, 5 | | |
+| Niche | t1 | t2 | t3 | t4 |
+|---|---|---|---|---|
+| uranium | rehearsal | 6, 5 | 6, 6 | 6.5, 7 |
+| lng | rehearsal | 4, 5 | 6, 6 | |
+| geo | rehearsal | 5, 5 | | |
+| rng | rehearsal | 4, 5 | 6, 6 | |
+| tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 | |
+| ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 |
+| curt | rehearsal | 5, 4 (the same) | 6, 6 | 6, 5.5 |
+| queue | rehearsal | 6, 5 | 6, 6 | |
+| pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | |
+| biodiesel | 5, 4 | 6, 6 | written, not read | |
+| crude | 5, 4 | 7, 6.5 | | |
+| homesolar | 5, 5 | | | |
 
 | UTC | Session | Step |
 |---|---|---|
@@ -44,3 +44,4 @@ uncommitted). A saved try is re-assembled with `docs/state/c975/replay.sh KEY TR
 | 00:30 | 31008, 31013 | **The same error of mine again:** pellets try 3 went to its readers re-assembled by code that numbered new pages in the middle, so 18 of its page numbers moved (56 stood right in the tool's own assembly). The new pages are now numbered last, and `replay.sh` compares every page number with the try's own and refuses a copy where one moved (`refs_same.py`); all six copies now with readers passed it. Six writers' lists mended at the root with tests: the Capital lead names the right largest round of each kind, a checked page keeps its row's buyer, two measures of one table are two charts, a law's present state is part of its line, key figures carry their day, evidence is not told twice, figures in a present state are news, and the writer is no longer asked to retell a year's list the tool prints. Merged after second readers: crude_v1 72 of 78, ev_v4 41 of 44, uranium_v4 63 of 68. The uranium reader found Executive Order 14436 of 16 October 2026, which bears on Russian uranium: with its filler |
 | 00:46 | 31008 to 31017 | **Twelve verdicts:** LNG, time to connect, queue and curtailment (try 3) and renewable diesel (try 2) 6 and 6 each; home solar (try 1) 5 and 5. Hardly a wrong fact; the points go to charts that miss the question, the publisher's own headline number absent, facts told by half, and LNG's first money sentence. Mended in code with tests: a deal told in parts leads by its whole price, the capital table keeps its dates, a holder's row points to what it owns, broken owner sentences, a ruling that names Order No. 2023 gets its day, wind as curtailment's second chart. Merged after second readers: uranium_v5 15 of 16, ev_v5 5 of 5, crude_v2 5 of 6, rng_v4 7 of 9, pellets_v4 6 of 7, statuses 32 of 51 (19 were "Private" inferred from "Inc." or "LLC": out until a page proves them). Out now: menders of curt, homesolar, biodiesel, lng, tc, queue and geo; proof of 19 statuses; tables of pellet customs, homes with solar by month, LNG capacity and the parts of the wait; writers of uranium 4, ev 4, rng 3, crude 2 on frozen copy r10 |
 | 01:03 | 31014 to 31018 | Six menders' fills checked by fresh second readers: time to connect 65 of 68 right, curtailment 40 of 40, queue 49 of 52, renewable diesel 45 of 53, home solar 59 of 68, LNG 56 of 61, statuses and owners 7 of 12; the wrong ones went back with the page's own words. Four new tables (outside git, `runs/c975/over/`), each with its method note and tests, now drawn: what US LNG plants can make, the two parts of the wait to connect (Berkeley Lab's own medians), home solar added by month through September 2026. Written on r10: uranium and EV try 4, RNG try 3, crude try 2; their writers' lists gave six more faults of assembly, mended with tests: a figure of money took a page of weekly barrels as its source; an offering of shares at a price lost its row; a bound ("more than") and the day of a round were lost; an owner told twice; a rewritten title told only the rise. `aside.json`: companies and events of the store that do not bear on the niche are left out of its report, each with its reason |
+| 01:30 | 31008, 31014, 31019 to 31021 | **The loader dropped checked events:** `events.load_store` joined events that looked alike, 40 of 679 gone and 17 with another's page; a checked event is now never joined. Five tables (outside git), each with a method note and tests: wood pellets by the customs record and by country (January 2023 to October 2026), EIA's pellet report to September 2026, EPA's weekly prices of fuel credits (read as an anonymous visitor from EPA's public dashboard: EPA gives no file), Brent over US crude, and the causes of CAISO's solar curtailment. Verdicts: uranium 4 at 6.5 and 7, EV 4 at 6.5 and 6, RNG 3 at 6 and 6, crude 2 at 7 and 6.5, curtailment 4 at 6 and 5.5. Mended from four writers' lists, with tests or replays: a listed company lost to its namesake's bankruptcy, amounts in whole dollars, one loan named twice as the largest, "D4" and "45Z" read as numbers, a page list shortened too far, a Policy line dropped for a shorter one of the same day, a deadline read as a figure of PJM's, a low month under a large rise. DOE's port count relabelled public and private. **An error of mine:** one commit (7d91ad65c1) went in with a failing test; mended in the next (7e93b06230). `replay.sh` also called an unfinished replay good; it now refuses it |
