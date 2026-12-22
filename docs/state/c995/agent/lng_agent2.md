@@ -1,5 +1,5 @@
 # US LNG export terminals
-Geography United States | written 22 December 2026 | 142 sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
+Geography United States | written 22 December 2026 | 140 sources cited | every figure is from a cited page or an ERW table; a figure marked "arithmetic" is worked out here from cited figures
 
 ## 1. The market on one page
 
@@ -7,13 +7,13 @@ Geography United States | written 22 December 2026 | 142 sources cited | every f
 
 2. **The price abroad more than doubled; the price at Sabine Pass's dock followed Henry Hub.** Europe's gas price rose from USD 11.19 per MMBtu in February 2026 to USD 25.49 in September [T6]. Cargoes left Sabine Pass at a declared USD 6.02 to 6.81 in every month from March to September; its one high month was February, USD 11.12, after Henry Hub averaged USD 7.72 in January (arithmetic) [T4, T5, T8]. US contracts price a cargo on Henry Hub plus a fee [S89]; Cheniere has sold about 95% of its output through the mid-2030s [S41] and assumes a margin of USD 2.50 to 3.00 on what it has not [S13]. (Sections 3 and 4.)
 
-3. **Venture Global is the exception, and its bill is not yet set.** It sold 99% of its 2026 cargoes at an average liquefaction fee of USD 6.46 per MMBtu and raised its 2026 adjusted EBITDA guidance to USD 10.0 to 10.3 billion [S19]. Plaquemines's declared export price averaged USD 10.78 per MMBtu in January to September 2026, against Sabine Pass's 7.23 (arithmetic) [T4, T8]; sales to its long-term customers began on 31 October 2026 [S23]. Tribunals found that Calcasieu Pass broke its duties to BP [S20] and to Galp [S30] over the start of commercial operation; BP seeks USD 3.7 billion to more than USD 6.0 billion, heard in May 2027 [S20]. (Sections 3, 4, 9 and 10.)
+3. **Venture Global is the exception, and its bill is not yet set.** It sold 99% of its 2026 cargoes at an average liquefaction fee of USD 6.46 per MMBtu [S19]. Plaquemines's declared export price averaged USD 10.78 per MMBtu in January to September 2026, against Sabine Pass's 7.23 (arithmetic) [T4, T8]; sales to its long-term customers began on 31 October 2026 [S23]. Tribunals found that Calcasieu Pass broke its duties to BP [S20] and to Galp [S30] over the start of commercial operation; BP seeks USD 3.7 billion to more than USD 6.0 billion, heard in May 2027 [S20]. (Sections 3, 4, 9 and 10.)
 
-4. **What is being built would add 86% to the permitted fleet, on a calendar that runs to 2031.** On 30 September 2026 plants under construction held export permits for 17.71 Bcf/d, against 20.71 Bcf/d at plants in operation (86%, arithmetic) [S40]. EIA forecasts exports of 19.2 Bcf/d in 2027, 1.5 Bcf/d above 2026 [S6]. That is 12% of what the Strait took at its largest and the 2.02 Bcf/d of Russian LNG that the EU bans from 1 January 2027, taken together, and 21% to 28% if half to two-thirds of Qatar's volume is counted as back (arithmetic) [S95, S48]. QatarEnergy puts the repair of its damaged trains at up to five years [S79]. (Section 5.)
+4. **What is being built would add 86% to the permitted fleet, on a calendar that runs to 2031.** On 30 September 2026 plants under construction held export permits for 17.71 Bcf/d, against 20.71 Bcf/d at plants in operation (86%, arithmetic) [S40]. EIA forecasts exports of 19.2 Bcf/d in 2027, 1.5 Bcf/d above 2026 [S6]. That is 12% of what the Strait took at its largest and the 2.02 Bcf/d of Russian LNG that the EU bans from 1 January 2027, taken together, and 21% to 28% if half to two-thirds of the lost volume is counted as back (arithmetic) [S95, S48]. QatarEnergy puts the repair of its damaged trains at up to five years [S79]. (Section 5.)
 
 5. **A new plant costs about USD 1,000 to 1,370 per tonne of yearly capacity; the one contracted fee published is USD 126 per tonne a year.** Six new projects with a published whole cost run from USD 1,000 to USD 1,368 per tonne (arithmetic) [S18, S69]; Cheniere puts its added train at Sabine Pass under USD 1,000 [S13]. Rio Grande's Henry Hub contracts are to bring about USD 3.0 billion a year in fixed fees on 23.75 of its 30 Mt/y, USD 126 per tonne (arithmetic) [S25]. The owner of Sabine Pass kept USD 135 per tonne shipped before depreciation and interest in January to September 2026, after USD 37 of operation and maintenance (arithmetic) [S115, T4]. (Section 3.)
 
-6. **Lenders financed the year's decisions; owners' money with a published sum was small beside them.** Four decisions, about 3.1 Bcf/d of baseload capacity against 7.2 Bcf/d decided in 2025, closed USD 25.15 billion of project loans (arithmetic): CP2 Phase 2, Commonwealth, Delfin's first vessel and Sabine Pass Train 7 [S80, S69, S64, S14, S84]. Nine issues of notes and term loans raised USD 14.775 billion more (arithmetic), at 5.25% to 7.05% where a rate is published [S25, S61]. Owners put in USD 1.2 billion from CPP Investments for 22.8% of Caturus and about USD 1.41 billion of equity commitments for Delfin [S69, S133, S64]; CP2's second phase "required no outside equity investment" [S80]. One bank margin is published: Term SOFR plus 1.375%, later 1.625%, on Sabine Pass's loan [S14]. (Sections 5 and 7.)
+6. **Lenders financed the year's decisions; owners' money with a published sum was small beside them.** Four decisions, about 3.1 Bcf/d of baseload capacity against 7.2 Bcf/d decided in 2025, closed USD 25.15 billion of project loans (arithmetic): CP2 Phase 2, Commonwealth, Delfin's first vessel and Sabine Pass Train 7 [S80, S69, S64, S14, S84]. Nine issues of notes and term loans raised USD 14.775 billion more (arithmetic), at 5.25% to 7.05% where a rate is published [S25, S61]. Owners put in USD 1.2 billion from CPP Investments for 22.8% of Caturus and about USD 1.41 billion of equity commitments for Delfin [S69, S133, S64]. The pages read give a bank margin for one of the four loans, Sabine Pass's: Term SOFR plus 1.375%, later 1.625% [S14]. (Sections 5 and 7.)
 
 7. **Two companies ship 70% of US LNG, and the largest buyer in the year's agreements was QatarEnergy.** Cheniere's two terminals shipped 41% and Venture Global's two 29% of US LNG exports in January to September 2026 (arithmetic) [T1, T4]. QatarEnergy, under force majeure at home, signed in October 2026 to buy 4 Mt/y from Cheniere and up to 3 Mt/y from Woodside: 7 of the 16.6 Mt/y in the eleven agreements with a published volume (arithmetic) [S26, S24, S5]. (Sections 3, 4 and 9.)
 
@@ -27,19 +27,18 @@ The plants on US soil and in US waters that turn pipeline gas into LNG and load 
 | Liquefaction and loading | Trains cool the gas to a liquid and load ships | Cheniere, Venture Global, Cameron LNG, Freeport LNG, Cove Point LNG, Kinder Morgan's Elba Island, Golden Pass |
 | Development and construction | Buyers, permits, money, a builder | NextDecade, Woodside, Caturus, Sempra Infrastructure Partners, Delfin, Glenfarne; builders Bechtel, Technip Energies, Kiewit, Samsung Heavy Industries [S25, S140, S3, S67] |
 | Equipment | Compressor trains, liquefaction processes | Baker Hughes [S57] |
-| Ownership and finance | Stakes in plants and trains; loans and bonds | Funds, oil and gas companies, lenders (sections 6 and 7) |
 
 Terms. A **train** is one liquefaction unit. US LNG is generally sold **free on board**: the buyer pays a liquefaction fee that rises with inflation plus the gas, commonly put at 115% of the Henry Hub futures price, takes the cargo at the dock and may send it anywhere [S89]. The **liquefaction fee** is the LNG price less the gas; it can be fixed or tied to gas prices abroad [S20]. **Henry Hub** is the US gas price, TTF the European, JKM the East Asian [S35]. From **commercial operation**, a term of its contracts, a plant sells to its long-term customers [S23]; EIA's lists of operating and commissioning trains are its own count, a different thing [T3]. The Department of Energy (DOE) authorizes export volumes, separately for nations with and without a free trade agreement (FTA and non-FTA); the Federal Energy Regulatory Commission (FERC) authorizes construction [S8, S72]. EIA gives each train a **baseload** and a **peak** capacity [T3]; DOE's volumes are not what a plant makes in normal running [S40].
 
-Units. Gas flows are in billion cubic feet a day (Bcf/d), plant sizes and contracts in million tonnes of LNG a year (Mt/y), prices in USD per million British thermal units (MMBtu). EIA declares export prices per thousand cubic feet (Mcf); they are divided here by 1.036 MMBtu per Mcf, the 2025 average for gas delivered to US consumers [T8]. Publishers convert tonnes differently: EIA sets 40 Mt/y at 5.2 Bcf/d, 47.45 Mcf a tonne [S84]; FERC sets Sabine Pass's 52.04 Mt/y at 2,611.94 Bcf a year, 50.19 Mcf a tonne [S152]. A tonne is taken here as FERC's, 52.0 MMBtu; EIA's gives 49.2, 5% less (all arithmetic).
+Units. Gas flows are in billion cubic feet a day (Bcf/d), plant sizes and contracts in million tonnes of LNG a year (Mt/y), prices in USD per million British thermal units (MMBtu). EIA declares export prices per thousand cubic feet (Mcf); they are divided here by 1.036 MMBtu per Mcf, the 2025 average for gas delivered to US consumers [T8]. EIA sets 40 Mt/y at 5.2 Bcf/d, 47.45 Mcf a tonne [S84]; FERC sets Sabine Pass's 52.04 Mt/y at 2,611.94 Bcf a year, 50.19 Mcf a tonne [S152]. A tonne is taken here as FERC's, 52.0 MMBtu; EIA's gives 49.2, 5% less (all arithmetic).
 
 Out of scope: import terminals and markets abroad, LNG ships (a loan for ships is listed in section 7, outside its sums), gas production and pipelines except where they own part of a terminal, plants in Canada and Mexico, small-scale LNG.
 
 ## 3. What one unit earns and costs
 
-**One MMBtu at the dock.** With Henry Hub at USD 2.99 in October 2026 [S36], the gas at 115% costs USD 3.44. Add the USD 2.50 to 3.00 that Cheniere assumes as its margin on capacity not yet sold, "indicative of current contracting levels" [S13], and the cargo costs USD 5.94 to 6.44 at the dock. The European futures price that month was USD 28.51 [S35], USD 22.07 to 22.57 more, before shipping and regasification, which the pages read for this report do not price. Sabine Pass declared USD 7.23 on average in January to September 2026; less 115% of the mean of those months' Henry Hub averages, USD 4.07, that leaves USD 3.16 [T4, T5, T8]. These sums are arithmetic, and the last is rough: contracts use futures, not the spot price.
+**One MMBtu at the dock.** With Henry Hub at USD 2.99 in October 2026 [S36], the gas at 115% costs USD 3.44. Add the USD 2.50 to 3.00 that Cheniere assumes as its margin on capacity not yet sold, "indicative of current contracting levels" [S13], and the cargo costs USD 5.94 to 6.44 at the dock. The European futures price that month was USD 28.51 [S35], USD 22.07 to 22.57 more, before shipping and regasification, which the pages read for this report do not price. These sums are arithmetic.
 
-**One tonne of yearly capacity, earned.** NextDecade's USD 3.0 billion a year on 23.75 Mt/y is USD 126 per tonne, about USD 2.43 per MMBtu (arithmetic) [S25]. Cheniere's assumed USD 2.50 to 3.00 per MMBtu is USD 130 to 156 per tonne (arithmetic) [S13]. Venture Global's 2026 average of USD 6.46, USD 336 per tonne (arithmetic), is a different thing: one year's average over fixed fees and fees tied to gas prices abroad, not a fee agreed for 20 years [S19, S20]. For its last unsold cargoes it assumes USD 21.00 to 22.00 per MMBtu, "in line with current forward curves" [S19]. Its two running plants have sold their nameplate output, 10.0 and 20.0 Mt/y (arithmetic); what they make above it goes to its own trading arm [S100].
+**One tonne of yearly capacity, earned.** NextDecade's USD 3.0 billion a year on 23.75 Mt/y is USD 126 per tonne, about USD 2.43 per MMBtu (arithmetic) [S25]. Cheniere's assumed USD 2.50 to 3.00 per MMBtu is USD 130 to 156 per tonne (arithmetic) [S13]. Venture Global's 2026 average of USD 6.46, USD 336 per tonne (arithmetic), is a different thing: one year's average over fixed fees and fees tied to gas prices abroad, not a fee agreed for 20 years [S19, S20]. For its last unsold cargoes of 2026 it assumes USD 21.00 to 22.00 per MMBtu [S19]. Its two running plants' nameplate output, 10.0 and 20.0 Mt/y (arithmetic), is sold; what they make above it goes to its own trading arm [S100].
 
 **What the owner of one terminal kept.** Cheniere Energy Partners owns Sabine Pass, a plant of "over 30 mtpa" [S115]. Its income statement for January to September 2026 is set here over the 1,132.1 Bcf that EIA counts as shipped from the terminal in those months, 22.6 Mt or 1,172.9 million MMBtu [T4]; the two columns on the right are arithmetic.
 
@@ -53,7 +52,7 @@ Out of scope: import terminals and markets abroad, LNG ships (a loan for ships i
 | Interest expense, net | 546 | 0.47 | 24 |
 | Net income | 1,986 | 1.69 | 88 |
 
-Income from operations before depreciation was USD 3,038 million, USD 2.59 per MMBtu and USD 135 per tonne (arithmetic). The division is rough: USD 152 million of the revenues is not LNG, and EIA's count is not the partnership's own sales volume. Company-wide in the same months, operation and maintenance cost Cheniere USD 0.78 per MMBtu (USD 1,598 million on 2,045 million MMBtu loaded) and Venture Global USD 0.63 (USD 908 million on 1,432.6 million exported) (arithmetic) [S44, S19]. The filing does not give the equity put into Sabine Pass, so no return is worked out.
+Income from operations before depreciation was USD 3,038 million, USD 2.59 per MMBtu and USD 135 per tonne (arithmetic). The division is rough: USD 152 million of the revenues is not LNG, and EIA's count is not the partnership's own sales volume. Company-wide in the same months, operation and maintenance cost Cheniere USD 0.78 per MMBtu (USD 1,598 million on 2,045 million MMBtu loaded) and Venture Global USD 0.63 (USD 908 million on 1,432.6 million exported) (arithmetic) [S44, S19]. No figure for the equity put into Sabine Pass was read, so no return is worked out.
 
 **One tonne of yearly capacity, built.**
 
@@ -87,11 +86,11 @@ The builder's contract is the larger part: Bechtel's is about USD 10 billion of 
 | 16 December 2026 | Texas LNG | Centalion | 1.0 more, 1.5 in all | [S3] |
 | 17 December 2026 | NextDecade | TotalEnergies | about 1.5 | [S1] |
 
-They come to 16.6 Mt/y at most (arithmetic), a list and not a count of the market: EIA counted 40 Mt/y signed in all of 2025 [S84]. Two more are agreed and not signed as sales: heads of agreement of 3 July 2026 between Texas LNG and BGN for 1 Mt/y [S3], and 3 Mt/y that TotalEnergies is to buy from RG2 once terms and a joint venture are settled [S1]. Enel also extended two Corpus Christi contracts by 10 years, at about 3.75 Mt/y in place of about 2.25 [S12].
+They come to 16.6 Mt/y at most (arithmetic), a list and not a count of the market: EIA counted 40 Mt/y signed in all of 2025 [S84]. Two more are agreed and not signed as sales: heads of agreement of 3 July 2026 between Texas LNG and BGN for 1 Mt/y [S3], and 3 Mt/y that TotalEnergies is to buy from RG2 once terms and a joint venture are settled [S1].
 
 ## 4. Three series
 
-**Series 1. Exports, the capacity behind them, and their share of US gas.** Sources: [T1] monthly exports, as a daily average by year (arithmetic); [T2] baseload capacity at year end of the trains that EIA's file of 1 October 2026 lists as operating, and of those with the trains it lists as commissioning, each counted from its first cargo; [T7] LNG exports over dry gas production, by year (arithmetic).
+**Series 1. Exports, the capacity behind them, and their share of US gas.** Sources: [T1] monthly exports, as a daily average by year (arithmetic); [T2] year-end baseload capacity of the trains that EIA's file of 1 October 2026 lists as operating, and of those plus the trains it lists as commissioning; [T7] LNG exports over dry gas production, by year (arithmetic).
 
 | Year | Exports, Bcf/d | Baseload of trains EIA lists as operating, Bcf/d | The same with trains EIA lists as commissioning, Bcf/d | Share of US dry gas production, % |
 |---|---|---|---|---|
@@ -108,7 +107,7 @@ They come to 16.6 Mt/y at most (arithmetic), a list and not a count of the marke
 | 2025 | 15.09 | 11.42 | 15.38 | 14.0 |
 | 2026, January to September | 17.34 | 11.42 on 1 October | 16.06 on 1 October (arithmetic) | 15.7, January to July |
 
-Exports stood still at 11.90 and 11.93 Bcf/d in 2023 and 2024, when no train was added, and rose to 15.09 in 2025 and 17.34 in the first nine months of 2026 as trains still being commissioned began to ship. The series follows capacity, not the price abroad. LNG took 0.1% of US dry gas in 2015, 14.0% in 2025 and 15.7% in the first seven months of 2026. The table shows no ceiling: exports run above baseload (section 5 gives peak capacity). The capacity columns carry EIA's status of 1 October 2026 back through every year: a train, or a group whole, counts from its first cargo, not from commercial operation under its contracts.
+Exports stood still at 11.90 and 11.93 Bcf/d in 2023 and 2024, when no train was added, and rose to 15.09 in 2025 and 17.34 in the first nine months of 2026 as trains still being commissioned began to ship. The series follows capacity, not the price abroad. The table shows no ceiling: exports run above baseload (section 5 gives peak capacity). The capacity columns carry EIA's status of 1 October 2026 back through every year, so a plant counts from its first cargo, not from commercial operation under its contracts.
 
 **Series 2. The price at the dock against the price at home and abroad, by year and by month of 2026, USD per MMBtu.** Sources: [T4] declared export price, mean of the months, divided by 1.036 [T8]; [T5] Henry Hub spot, mean of the days; [T6] IMF monthly averages, "Natural gas, EU" and "LNG, Asia". All columns are arithmetic.
 
@@ -137,11 +136,11 @@ Exports stood still at 11.90 and 11.93 Bcf/d in 2023 and 2024, when no train was
 
 By year, Sabine Pass, sold under long-term contracts, moves with Henry Hub: 5.43 with Henry Hub at 2.19 in 2024, 7.23 with 3.38 in 2026, while Europe went from 10.89 to 18.99. Calcasieu Pass, which shipped from March 2022 and declared commercial operation on 15 April 2025 [S96], shows the other business: 24.39 in 2022, when Europe averaged 37.52 and Sabine Pass 10.55, and 6.08 in 2026, below Sabine Pass. Plaquemines, which sold outside its long-term contracts until 31 October 2026 [S23], stayed at 10.78: two equal figures by coincidence, from 12 months of 2025 and 9 of 2026.
 
-By month, Sabine Pass follows Henry Hub a month behind: January's Henry Hub of 7.72, the highest month since September 2022 [T5], shows in February's cargoes at 11.12, and from March to September the terminal declared 6.02 to 6.81 while Europe moved between 15.09 and 25.49. Plaquemines declared more than Sabine Pass in every month and less than Europe's price in every month from March.
+By month, Sabine Pass follows Henry Hub a month behind: January's Henry Hub of 7.72 shows in February's cargoes at 11.12, and from March to September the terminal declared 6.02 to 6.81 while Europe moved between 15.09 and 25.49. Plaquemines declared more than Sabine Pass in every month and less than Europe's price in every month from March.
 
 The table has no Sabine Pass price for 2019 to 2021 and none abroad before 2019; Plaquemines's 2024 is December alone; the 2026 row runs to September at the terminals, to 15 December for Henry Hub and to November abroad. The means are not weighted by volume, and the IMF's averages are not the futures prices of section 3.
 
-**Series 3. Who ships.** Source: [T4] monthly exports by terminal, summed by year, in Bcf; the last column is the national total of [T1]. The rise row is the difference of the two rows above it; the rise and share rows are arithmetic.
+**Series 3. Who ships.** Source: [T4] monthly exports by terminal, summed by year, in Bcf; the last column is the national total of [T1]. The rise and share rows are arithmetic.
 
 | Year | Sabine Pass | Corpus Christi | Plaquemines | Calcasieu Pass | Freeport | Cameron | Cove Point, Elba Island and Golden Pass | United States |
 |---|---|---|---|---|---|---|---|---|
@@ -164,7 +163,7 @@ Cheniere's Sabine Pass and Corpus Christi shipped 23.9% and 17.3% of US LNG in J
 
 ## 5. The sum that decides the market
 
-What exists and is being built, by EIA's status and planned year of service in its file of 1 October 2026 [T3]; owners as in section 6.
+What exists and is being built, by EIA's file of 1 October 2026 [T3]; owners as in section 6.
 
 | Year | Project | Owner | Peak, Bcf/d |
 |---|---|---|---|
@@ -196,19 +195,16 @@ What is needed or due:
 | What | Size | When |
 |---|---|---|
 | LNG supply disrupted by the closing of the Strait of Hormuz, at its largest | over 10 Bcf/d, about 20% of world supply, mostly Qatar's | from 28 February 2026 [S83]; EIA still wrote of over 10 Bcf/d "disrupted" on 21 December [S48] |
-| Qatar's loadings since | 21 cargoes in September, 35 in October, 41 by 27 November; about 3.3 Mt in November against more than 6.5 Mt a month before the conflict | ship-tracking counts reported on 27 November 2026 [S154] |
-| Qatar's loadings in December | two cargoes a day, some 66% of the pre-war rate | reported on 15 December 2026 [S155] |
+| Qatar's loadings since | 21 cargoes in September, 35 in October, 41 by 27 November: about 3.3 Mt in November against more than 6.5 Mt a month before the conflict [S154]; two a day in December, some 66% of the pre-war rate [S155] | ship-tracking counts in press reports of 27 November and 15 December 2026 |
 | Qatar's two damaged trains | 17% of its export capacity | repairs of up to five years from March 2026 [S79] |
 | QatarEnergy's deliveries in 2027 | a third below contract to Petronet LNG of India [S5]; two-thirds of contract possible for Edison of Italy [S155] | force majeure on Edison's contract extended to early May 2027 [S156] |
-| Russian LNG into the EU | 2.02 Bcf/d in November 2026 | banned from 1 January 2027 [S95, S48] |
-
-Three readings.
+| Russian LNG into the EU | 2.02 Bcf/d in November 2026, 6% more than a year before | banned from 1 January 2027; the ban can be suspended (section 8) [S95, S48] |
 
 First, 2027 does not close the gap, however the Qatari loss is counted. EIA dates 7.02 Bcf/d of peak capacity to 2027, but first LNG is expected at Rio Grande in the second quarter, at CP2 around July and at Port Arthur near the end of the year, and EIA's forecast of 19.2 Bcf/d for 2027 is 1.5 Bcf/d above its 17.7 for 2026 [S6]. That is 12% of the disruption at its largest and the Russian LNG together (10 and 2.02 Bcf/d); 21% if half of the 10 is still missing, November's rate; 28% if a third is, December's rate and the 2027 delivery plans (arithmetic). EIA wrote in November that Qatar's exports "remain well below pre-war levels" [S35].
 
 Second, the whole build is larger than what was lost, and the two calendars end together. The 17.65 Bcf/d of peak capacity is due by 2031; five years from the attack of 18 March 2026 is March 2031 (arithmetic) [S79].
 
-Third, most of what runs or is being built is sold, and the buyers are named. Cameron's 13.9 Mt/y is let for 20 years to affiliates of TotalEnergies, Mitsubishi and Mitsui [S109], Elba Island's output to Shell [S108], and about 95% of Cheniere's through the mid-2030s [S41]. Rio Grande has sold 25.3 of 30 Mt/y, to 14 buyers for 19.5 years on average [S25]. Port Arthur Phase 1 has sold about 10.5 of about 13 Mt/y: 5 to ConocoPhillips, 2.25 to RWE, 1.4 to INEOS, 1 to Orlen and 0.875 to ENGIE [S109]. CP2 has 29.0 Mt/y under contract against permits for 28.0 [S20]. Commonwealth names EQT, Glencore, Mercuria, PETRONAS and Aramco Trading [S69]; Delfin names Vitol, Expand Energy, Centrica and Gunvor [S66]; Train 7 rests on more than 6.5 Mt/y of long-term contracts [S13]. Two owners' dates are later than EIA's: Delfin expects commercial operation in the first half of 2031 [S34], and Sempra expects Port Arthur's second train in 2028 [S18].
+Third, most of what runs or is being built is sold, and the buyers are named. Cameron's 13.9 Mt/y is let for 20 years to affiliates of TotalEnergies, Mitsubishi and Mitsui [S109]; Elba Island's output is contracted to Shell [S108]; Cheniere has sold about 95% of its running plants' output through the mid-2030s [S41]. Rio Grande has sold 25.3 of 30 Mt/y, to 14 buyers for 19.5 years on average [S25]. Port Arthur Phase 1 has sold about 10.5 of about 13 Mt/y, to ConocoPhillips, RWE, INEOS, Orlen and ENGIE [S109]. CP2 has 29.0 Mt/y under contract against permits for 28.0 [S20]. Commonwealth names EQT, Glencore, Mercuria, PETRONAS and Aramco Trading [S69]; Delfin names Vitol, Expand Energy, Centrica and Gunvor [S66]; Train 7 rests on more than 6.5 Mt/y of long-term contracts [S13]. Two owners' dates are later than EIA's: Delfin expects commercial operation in the first half of 2031 [S34], and Sempra expects Port Arthur's second train in 2028 [S18].
 
 The sum is one-sided: it counts US plants only, not LNG from other countries or the demand that high prices took away.
 
@@ -223,7 +219,7 @@ The sum is one-sided: it counts US plants only, not LNG from other countries or 
 | Venture Global, Inc. | Public (NYSE: VG) | Runs Calcasieu Pass (about 77% owned) and Plaquemines; builds CP2. Expansions of 31.0 Mt/y at Plaquemines and 11.7 at CP2 await permits [S20] |
 | Cameron LNG, LLC | Private | Three trains, 13.9 Mt/y. Sempra Infrastructure Partners 50.2%; TotalEnergies, Mitsui & Co. and Japan LNG Investment 16.6% each [S109, S110] |
 | Freeport LNG Development, L.P. | Private | Three trains in Texas, about 17 Mt/y together; a fourth planned. Freeport LNG Investments 63.5%, JERA about 21.9%, Osaka Gas 10.8%, JAPEX about 3.8% [S120] |
-| Cove Point LNG, LP | Private | Import, export and liquefaction plant in Maryland. BHE GT&S 75%, a Brookfield affiliate 25% [S118, S119] |
+| Cove Point LNG, LP | Private | Import and export terminal in Maryland. BHE GT&S 75%, a Brookfield affiliate 25% [S118, S119] |
 | Southern LNG Company, L.L.C. | Subsidiary | Owns and operates the Elba Island terminal in Georgia; owned by Kinder Morgan [S108, S76] |
 | Elba Liquefaction Company, L.L.C. | Private | Elba Island's 10 liquefaction units, about 2.5 Mt/y. Blackstone Credit 49%, Kinder Morgan 25.5%, an undisclosed financial buyer 25.5% [S108] |
 | Golden Pass LNG | Private | Starting up in Texas; Trains 2 and 3 are being built. QatarEnergy 70%, ExxonMobil 30% [S107, S75] |
@@ -272,7 +268,7 @@ The sum is one-sided: it counts US plants only, not LNG from other countries or 
 | BHE GT&S | Subsidiary of Berkshire Hathaway Energy | The 75% operating stake in Cove Point [S118] |
 | Kimmeridge | Private | 52.6% of Caturus [S106, S131] |
 | Mubadala Energy | Subsidiary of Mubadala Investment Company | 24.1% of Caturus [S69, S132] |
-| CPP Investments | State-owned | A Crown corporation of Canada, managed at arm's length from its government. 22.8% of Caturus since 14 May 2026; with what it holds through Kimmeridge's funds, 33.1% by the DOE filing and 31% by Caturus's release [S133, S69] |
+| CPP Investments | State-owned | A Crown corporation of Canada, managed at arm's length from its government. 22.8% of Caturus since 14 May 2026; with its holdings through Kimmeridge's funds, 33.1% by the DOE filing, 31% by Caturus's release [S133, S69] |
 | Alaska Gasline Development Corporation | State-owned | The State of Alaska's 25% of Alaska LNG [S136, S137] |
 | MidOcean Energy | Private | Formed and managed by EIG; may take up to 50% of Delfin's second vessel if it is decided. Latest round: equity raise of 2026, more than USD 4 billion of commitments, closed and pending, October 2026 [S34, S33, S138] |
 
@@ -285,17 +281,17 @@ The sum is one-sided: it counts US plants only, not LNG from other countries or 
 | Kiewit | Private, owned by its employees | Fixed-price contract for Texas LNG, under a limited go-ahead since July 2026 [S3, S142] |
 | Baker Hughes Company | Public (NASDAQ: BKR) | Compression and power equipment; owns Chart Industries since 16 July 2026 [S57, S139] |
 
-Samsung Heavy Industries, the South Korean builder of Delfin FLNG 1, has no row: it is listed, with Samsung Electronics holding 15.2%, and was negotiating Delfin's second and third vessels [S149, S150].
+Samsung Heavy Industries, Delfin FLNG 1's builder, has no row: a listed company, 15.2% held by Samsung Electronics [S149, S150].
 
 **Measurement and price data (3)**
 
 | Company | Status | What it has |
 |---|---|---|
-| Bridger Photonics, Inc. | Private | Methane surveys of LNG plants by drone. Latest round: minority share investment, USD 55 million, September 2022 [S143, S144] |
+| Bridger Photonics, Inc. | Private | Methane surveys of LNG plants by drone. Latest round: USD 55 million, September 2022 [S143, S144] |
 | GHGSat Inc. | Private | Methane from satellites. Latest round: convertible notes, amount not disclosed, October 2026 [S145, S146, S37] |
 | Spark Commodities | Private | The daily price of hiring an LNG ship. Latest round: a new shareholder, ICE, November 2021, amount not disclosed [S147, S148] |
 
-**Privately held, and raised from outside investors in the twelve months.** Of the 19 companies marked Private, four did: Caturus, Delfin FLNG 1 JVCO, MidOcean Energy and GHGSat, on the terms above. Two more sit under privately held Glenfarne: the USD 500 million announced for its subsidiary Texas LNG [S3], and USD 50 million of equity that Danaos agreed to put into Glenfarne Alaska Partners [S98].
+**Privately held, and raised from outside investors in the twelve months.** Of the 19 companies marked Private, four did: Caturus, Delfin FLNG 1 JVCO, MidOcean Energy and GHGSat. Two more sit under privately held Glenfarne: the USD 500 million announced for its subsidiary Texas LNG [S3], and USD 50 million of equity that Danaos agreed to put into Glenfarne Alaska Partners [S98].
 
 ## 7. Capital in the twelve months
 
@@ -304,12 +300,12 @@ Samsung Heavy Industries, the South Korean builder of Delfin FLNG 1, has no row:
 | Project financing | Venture Global, CP2 Phase 2 | USD 8.6 billion | 13 March 2026 | [S80, S81] |
 | Project financing | Caturus, Commonwealth LNG | USD 9.75 billion | announced 15 May 2026 | [S69, S70] |
 | Project debt, lenders not named | Delfin FLNG 1 | about USD 3.55 billion | 3 June 2026 | [S64] |
-| Term loan, Term SOFR plus 1.375%, 1.625% after five years | Sabine Pass Liquefaction, Train 7 | USD 3.25 billion | 24 November 2026 | [S14] |
+| Term loan | Sabine Pass Liquefaction, Train 7 | USD 3.25 billion | 24 November 2026 | [S14] |
 | Senior facility, arranged, waits on the decision | Texas LNG | USD 5.7 billion | 4 February 2026 | [S3] |
 | Notes, 6.43%, due 2048 | Port Arthur LNG I | USD 2.0 billion | April 2026 | [S18] |
 | Term loan due 2033; notes, 6.000%, due 2036 | Venture Global's Calcasieu companies | USD 1.75 billion; USD 750 million | April 2026 | [S20] |
 | Notes, 5.350% due 2036 and 6.050% due 2056 | Cheniere Energy Partners | USD 1.75 billion | 9 June 2026 | [S62, S63] |
-| Notes, 6.375% due 2034 and 6.625% due 2036 | Venture Global LNG | USD 2.25 billion | June 2026 | [S20] |
+| Notes, 6.375% due 2034 and 6.625% due 2036, replacing 8.125% notes | Venture Global LNG | USD 2.25 billion | June 2026 | [S20] |
 | Term loan, 7.05%, due 2033 | Holding company over Rio Grande Trains 1 to 3 | USD 1.0 billion | 17 June 2026 | [S61] |
 | Notes, 5.25% to 6.15%, due 2031 to 2041; notes, 6.72%, due 2047 | Rio Grande LNG | USD 3.5 billion; USD 575.0 million | 2 July and September 2026 | [S25, S59] |
 | Notes, 5.800%, due 2037 | Cheniere Energy | USD 1.2 billion | priced 2 November, closed 17 November 2026 | [S21, S22] |
@@ -325,9 +321,9 @@ Samsung Heavy Industries, the South Korean builder of Delfin FLNG 1, has no row:
 | Equity raise, closed and pending | MidOcean Energy | more than USD 4 billion | 1 October 2026 | [S33] |
 | Purchase of Chart Industries at USD 210 a share | Baker Hughes | USD 14.8 billion in all, USD 14.2 billion of it net cash, the settling of Chart's debts included | 16 July 2026 | [S57] |
 
-**Who provided the money.** Lenders, banks wherever they are named, provided the USD 25.15 billion that closed for the four decisions (rows 1 to 4). CP2's second phase drew over USD 19 billion of commitments for a loan of USD 8.6 billion and required no outside equity investment [S80]. Nine issues of notes and term loans raised USD 14.775 billion (rows 6 to 12); eight went, in whole or in part, to repay construction loans, bank borrowing or older notes or to redeem preferred units, the ninth being Cheniere's notes [S18, S20, S25, S61, S63, S21]. The three revolving lines come to USD 5.0 billion. Owners' money with a published sum at a decision came to USD 2.61 billion (rows 17 and 18); section 6 names the holders. These sums are arithmetic. They leave out what is not closed (rows 5, 19 and 20), the loan for ships (row 13) and the last three rows: a sale of an existing stake, and two companies wider than US terminals.
+**Who provided the money.** Lenders, banks wherever they are named, provided the USD 25.15 billion that closed for the four decisions (rows 1 to 4). CP2's second phase drew over USD 19 billion of commitments and required no outside equity investment [S80]. Nine issues of notes and term loans raised USD 14.775 billion (rows 6 to 12); eight went, in whole or in part, to repay older debt or redeem preferred units; the ninth is Cheniere's notes. The three revolving lines come to USD 5.0 billion. Owners' money with a published sum at a decision came to USD 2.61 billion (rows 17 and 18). These sums are arithmetic. They leave out what is not closed (rows 5, 19 and 20), the loan for ships (row 13) and the last three rows: a sale of an existing stake, and two companies wider than US terminals.
 
-**At what prices.** Project and holding-company debt cost 5.25% to 7.05%: Rio Grande's notes 5.25% to 6.72%, Port Arthur's 6.43%, the Rio Grande holding company's loan 7.05% [S25, S18, S61]. Venture Global replaced 8.125% notes due 2028 with 6.375% and 6.625% notes [S20]. One bank loan has a published margin: Sabine Pass's term loan pays Term SOFR plus 1.375% for five years and 1.625% after, and the two Cheniere revolving lines Term SOFR plus 1.000% at today's ratings [S14]; the loan funds about half of Train 7 and cash flows the rest [S10]. Two equity prices exist: USD 5.70 a NextDecade share [S2], and a base price of about USD 9.99 billion for 45% of Sempra Infrastructure Partners, agreed in September 2025 with USD 4.65 billion due at closing [S18]; the three sums reported at closing come to USD 9.90 billion (arithmetic) [S17].
+**At what prices.** Notes and term loans with a published rate cost 5.25% to 7.05% [S25, S61]. The pages read give bank margins for Cheniere's loans alone: Sabine Pass's term loan pays Term SOFR plus 1.375% for five years and 1.625% after, and the two revolving lines Term SOFR plus 1.000% at today's ratings [S14]. Two equity prices exist: USD 5.70 a NextDecade share [S2], and a base price of about USD 9.99 billion for 45% of Sempra Infrastructure Partners, agreed in September 2025 with USD 4.65 billion due at closing [S18]; the three sums reported at closing come to USD 9.90 billion (arithmetic) [S17].
 
 **What has no price.** The margin on the other bank loans: the releases on CP2 Phase 2 and Commonwealth give none [S80, S70]. The sums Kimmeridge and Mubadala Energy put into Caturus; XRG's purchase of 7.6% of Rio Grande Trains 4 and 5, completed on 2 July 2026 [S92, S94]; GHGSat's convertible notes [S37]; the part of the Sempra price that is for the LNG stakes.
 
@@ -345,7 +341,7 @@ Samsung Heavy Industries, the South Korean builder of Delfin FLNG 1, has no row:
 | 17 February 2026 and December 2025 | Petitions to the D.C. Circuit | Against DOE's export order for CP2; against FERC's renewed authorization of Rio Grande's five trains | The first still being fought on 1 December 2026 [S8]; the second undecided [S25] |
 | 10 July 2026 | European Commission, Baker Hughes and Chart | Approval on conditions: sell Chart's IPSMR liquefaction process and small-scale business | The sale is expected in the first quarter of 2027 [S58, S57] |
 
-On 30 September 2026 DOE had 12 non-FTA requests from the lower 48 states under review, for 22.99 Bcf/d (arithmetic) [T9]; Order 5527 has since granted one. These are volumes asked of a regulator, not plans to build.
+On 30 September 2026 DOE had 12 non-FTA requests from the lower 48 states under review, for 22.99 Bcf/d (arithmetic) [T9]: volumes asked of a regulator, not plans to build.
 
 ## 9. The last twelve months, in order of weight
 
@@ -357,37 +353,33 @@ On 30 September 2026 DOE had 12 non-FTA requests from the lower 48 states under 
 6. January 2026: Henry Hub averaged USD 7.72 per MMBtu, its highest month since September 2022 [T5, S36]; gas in storage in the lower 48 states fell by 359 Bcf in the week to 30 January, equal to the largest weekly fall since 2010 [T7].
 7. 30 November 2026: Cheniere took a final investment decision on Sabine Pass Train 7, eleven days after FERC authorized Trains 7 to 9 [S10, S152].
 8. 13 March 2026: Venture Global took a final investment decision on CP2 Phase 2 [S80].
-9. 15 May 2026: Caturus took a final investment decision on Commonwealth LNG [S69]; on 15 September it announced a 7.75 Mt/y expansion for the early 2030s [S45].
+9. 15 May 2026: Caturus took a final investment decision on Commonwealth LNG [S69].
 10. 3 June 2026: Delfin took a final investment decision on its first floating LNG vessel [S64, S66].
-11. 31 October 2026: Plaquemines Phase 1 began commercial operation, just over 53 months after its decision [S23].
-12. 28 August 2026: Cheniere completed Corpus Christi Stage 3, taking over its seventh and last train [S50].
-13. 10 November 2026: Venture Global reported 99% of 2026 cargoes sold and raised its 2026 guidance from USD 8.7 to 9.1 billion to USD 10.0 to 10.3 billion [S19].
+11. 31 October 2026: Plaquemines Phase 1 began commercial operation [S23].
+12. 28 August 2026: Cheniere completed Corpus Christi Stage 3, its seventh and last train [S50].
+13. 10 November 2026: Venture Global reported 99% of 2026 cargoes sold and raised its adjusted EBITDA guidance from USD 8.7 to 9.1 billion to USD 10.0 to 10.3 billion [S19].
 14. 7 October 2026: a tribunal found for Galp against Venture Global Calcasieu Pass; Repsol's claims had been denied on 21 January and Edison settled on 26 March [S30, S96, S78].
 15. 12 November 2026: KKR and CPP Investments completed the purchase of 45% of Sempra Infrastructure Partners, which holds the Cameron and Port Arthur stakes [S17, S110].
 16. 22 April 2026: Golden Pass, the ninth US LNG export terminal, shipped its first cargo [S75, S77].
 17. 17 December 2026: NextDecade and TotalEnergies signed a framework for 18 Mt/y of new capacity at Brownsville [S1, S2].
-18. 30 September 2026: the President announced a South Korean investment of more than USD 50 billion in Alaska LNG; terms were not settled on 13 October [S38, S39].
 
 ## 10. What is not known
 
 1. **What Calcasieu Pass's early sales cost in the end.** A tribunal found for BP on 8 October 2025. BP's claim of USD 3.7 billion to more than USD 6.0 billion is heard in May 2027, with no cap expected; Galp's award is capped at USD 170 million by the company's account; a third customer seeks more than USD 2.0 billion against a cap of USD 255 million that it disputes [S20].
-2. **Whether Plaquemines's price follows Calcasieu Pass's.** Phase 1 reached commercial operation on 31 October 2026 and Phase 2 is due in mid-2027 [S19]; the export record ends in September 2026 [T4], and Venture Global's guidance covers 2026 only [S20].
-3. **When Qatar's volumes return in full.** The force majeure on Edison's contract runs to early May 2027 [S156], and the damaged trains are out for up to five years [S79]. The loadings of section 5 are ship-tracking counts reported by newspapers, not QatarEnergy's own figures.
-4. **Whether the 2027 starts hold.** Rio Grande's Trains 1 and 2 were 79.7% complete in September 2026 for first LNG in the second quarter of 2027 [S25, S6]. Golden Pass's first train shipped 0.17 Bcf/d from April to September 2026, a quarter of its baseload of 0.68 (arithmetic) [T4, T3], slower than expected by EIA's account [S35].
-5. **Whether the EU's ban bites.** Russian LNG imports were 6% higher in November 2026 than a year before [S48], and the ban can be suspended (section 8).
-6. **Which undecided projects go ahead.** Texas LNG, a year later than first expected, in the first quarter of 2027 [S3]; the CP2 expansion in early 2027 and the Plaquemines expansion in mid-2027 [S19]; Rio Grande Train 6 after an environmental statement expected in June 2027 [S25]; Delfin's second vessel, with MidOcean [S34]; Alaska LNG, with no settled terms [S39]; Lake Charles, suspended since December 2025 [S105].
-7. **Whether US gas keeps pace.** The 17.65 Bcf/d of peak capacity under construction equals 15.9% of the 111.1 Bcf/d of dry gas produced in January to July 2026 (arithmetic) [T3, T7], on top of the 15.7% exported then. EIA still forecasts Henry Hub at USD 2.91 in 2027, against USD 3.42 in 2026 [S6].
+2. **When Qatar's volumes return in full.** The force majeure on Edison's contract runs to early May 2027 [S156], and the damaged trains are out for up to five years [S79]. The loadings of section 5 are not QatarEnergy's own figures.
+3. **Whether the 2027 starts hold.** Rio Grande's Trains 1 and 2 were 79.7% complete in September 2026 for first LNG in the second quarter of 2027 [S25, S6]. Golden Pass's first train shipped 0.17 Bcf/d from April to September 2026, a quarter of its baseload of 0.68 (arithmetic) [T4, T3], slower than expected by EIA's account [S35].
+4. **Which undecided projects go ahead.** Texas LNG, a year later than first expected, in the first quarter of 2027 [S3]; the CP2 expansion in early 2027 and the Plaquemines expansion in mid-2027 [S19]; Rio Grande Train 6 after an environmental statement expected in June 2027 [S25]; Delfin's second vessel, with MidOcean [S34]; Alaska LNG, where a South Korean investment of more than USD 50 billion was announced on 30 September 2026 and its terms were not settled on 13 October [S38, S39]; Lake Charles, suspended since December 2025 [S105].
+5. **Whether US gas keeps pace.** The 17.65 Bcf/d of peak capacity under construction equals 15.9% of the 111.1 Bcf/d of dry gas produced in January to July 2026 (arithmetic) [T3, T7], on top of the 15.7% exported then. EIA still forecasts Henry Hub at USD 2.91 in 2027, against USD 3.42 in 2026 [S6].
 
 ## 11. What this report leaves out
 
 - A return on equity for any plant, tax, and the gas a plant uses: section 3 stops at one owner's costs per unit.
-- Shipping and regasification, so what a cargo nets in Europe or Asia.
+- Shipping and regasification, so what a cargo nets abroad.
 - The whole cost of CP2, Golden Pass and Texas LNG; the finances of Freeport LNG, Cameron LNG, Cove Point and Elba Island.
-- Where each terminal's cargoes went. The national split is given only for the first half of 2026: shipments to Asia up 2.3 Bcf/d, or 108%, and to Europe up 0.1 Bcf/d, or 1% [S47].
-- The Strait of Hormuz month by month between March and September 2026; other countries' LNG supply; the demand lost to high prices.
-- The fees in buyers' contracts and whether any changed after February 2026; the licensors of liquefaction processes other than Chart's.
-- A traded price for the LNG part of Sempra Infrastructure Partners or for XRG's stakes; the cause of January's Henry Hub price; TotalEnergies' listings other than New York.
-- Methane readings: the measuring companies are listed, their readings are not.
+- Where each terminal's cargoes went. Nationally, in the first half of 2026, shipments to Asia rose 2.3 Bcf/d, or 108%, and to Europe 0.1 Bcf/d, or 1% [S47].
+- The Strait of Hormuz month by month from March to September 2026; other countries' LNG supply; the demand lost to high prices.
+- The fees in buyers' contracts and whether any changed after February 2026; process licensors other than Chart.
+- The cause of January's Henry Hub price; TotalEnergies' listings other than New York; methane readings.
 
 ## 12. References
 
@@ -415,7 +407,6 @@ Pages
 - S8. DOE/HGEO Order No. 5527. https://www.energy.gov/sites/default/files/2026-12/ord5527.pdf
 - S9. US Department of Energy. https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng
 - S10. Cheniere announces positive final investment decision on the SPL Expansion Project. https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on
-- S12. Cheniere and the Enel Group Extend Term and Increase Volumes Under Long-Term Sale and Purchase Agreements. https://lngir.cheniere.com/news-events/press-releases/detail/353/
 - S13. Cheniere presentation on the Sabine Pass expansion, 30 November 2026. https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm
 - S14. Cheniere Energy Partners Form 8-K, 24 November 2026. https://www.sec.gov/Archives/edgar/data/1383650/000119312526482174/d175087d8k.htm
 - S15. Methane emissions, European Commission. https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en
@@ -445,7 +436,6 @@ Pages
 - S41. Cheniere Energy report for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm
 - S42. Cheniere and Petrobras Sign Long-Term LNG Sale and Purchase Agreement. https://lngir.cheniere.com/news-events/press-releases/detail/346/
 - S44. Cheniere Energy, Inc. https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/cei20263rdqtrerex991.htm
-- S45. Caturus to Nearly Double Planned Commonwealth LNG Capacity to 17.25 Mtpa with 7.75 Mtpa Expansion Project. https://caturus.com/caturus-to-nearly-double-planned-commonwealth-lng-capacity-to-17-25-mtpa-with-7-75-mtpa-expansion-project/
 - S46. Venture Global announces closing of $3,000,000,000 364-day senior secured revolving credit facility. https://ventureglobal.com/2026/09/03/venture-global-announces-closing-of-3000000000-364-day-senior-secured-revolving-credit-facility/
 - S47. U.S. LNG exports rose 23% in the first half of 2026 because of higher capacity. https://www.eia.gov/todayinenergy/detail.php?id=68064
 - S48. US Energy Information Administration: EU natural gas storage levels are the lowest since 2012, 21 December 2026. https://www.eia.gov/todayinenergy/detail.php?id=68645
