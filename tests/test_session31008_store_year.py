@@ -374,6 +374,14 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             for e in held:
                 self.assertEqual(read.get((e["date"], ev.tidy_cut(e["what"]))), [s["url"] for s in e["sources"]], (name, e["date"], e["what"][:80]))
 
+    def test_the_whole_of_a_country_s_pellets_and_of_russia_s_enrichment(self):
+        import run as R
+        base = "erw:census_wood_pellet_exports_monthly|census_wood_pellets:"
+        held = {base + "all|export_quantity": {}, "erw:eia_uranium_supply_annual|eia_uranium_supply:us|enrichment_total": {}}
+        self.assertEqual(R.whole_of(base + "4120|export_quantity", held), base + "all|export_quantity")
+        self.assertIsNone(R.whole_of(base + "all|export_quantity", held))
+        self.assertTrue(R.whole_of("erw:eia_uranium_supply_annual|eia_uranium_supply:us|enrichment_from_russia", held).endswith("enrichment_total"))
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])
