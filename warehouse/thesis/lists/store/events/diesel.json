@@ -59,14 +59,14 @@
   },
   {
    "date": "2026-12-17",
-   "what": "The US Energy Information Administration reported that the United States, the largest seaborne exporter of diesel, shipped 1.4 million barrels a day from March to November 2026, 22% more than in the same months of 2025.",
+   "what": "The US Energy Information Administration reported that the United States, the largest seaborne exporter of diesel, shipped 1.4 million barrels a day from March to November 2026, 22% or 260,000 barrels a day more than in the same months of 2025.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "US Energy Information Administration",
    "sources": [
     {
      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-     "title": "Today in Energy, 17 December 2026",
+     "title": "Global seaborne diesel exports recovered in October",
      "page_age": "",
      "passages": [
       "The United States, the world's largest seaborne exporter of diesel, exported 1.4 million b/d between March and November 2026, 22% (260,000 b/d) more than over the same period in 2025."
@@ -75,7 +75,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
+      "by": "second reader, diesel 2",
       "day": "2026-12-22"
      }
     }
@@ -87,21 +87,21 @@
    "read": "2026-12-22",
    "said": "The United States, the world's largest seaborne exporter of diesel, exported 1.4 million b/d between March and November 2026, 22% (260,000 b/d) more than over the same period in 2025.",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 2",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
+    "is": "still open",
     "date": "2026-12-17",
-    "what": "A published count. The agency expects US net exports of diesel and the refining margin on it to fall in 2027.",
+    "what": "In its outlook the agency expects world supply and demand for diesel to become more balanced, and US net exports of diesel and the refining margin on it to fall in 2027.",
     "pages": [
      "https://www.eia.gov/todayinenergy/detail.php?id=68624"
     ],
-    "said": "we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027",
+    "said": "we expect supply and demand in the global diesel market to become more balanced, and we expect U.S. net exports of diesel and U.S. diesel refining margins to decrease in 2027",
     "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -171,6 +171,55 @@
    }
   },
   {
+   "date": "2026-12-17",
+   "what": "World seaborne exports of diesel rose in October and November 2026, the US Energy Information Administration reported, after running 11% below the year before from March to September. June was the lowest month.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration; Vortexa (the count)",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+     "title": "Global seaborne diesel exports recovered in October",
+     "page_age": "",
+     "passages": [
+      "Global seaborne diesel exports recovered in October ... Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Global seaborne diesel exports recovered in October ... Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "Refineries in the rest of the world shipped more as well in October and November, after the jump in the price of diesel in September and October.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "Diesel exports also increased from refineries in the rest of the world in October and November, following the spike in diesel prices in September and October.",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-16",
    "what": "The United States shipped 1,751 thousand barrels a day of diesel and other distillates abroad in the week ending 11 December 2026, up from 1,299 thousand two weeks before.",
    "kind": "record or published count",
@@ -221,7 +270,7 @@
   },
   {
    "date": "2026-12-15",
-   "what": "CVR Energy bought Marathon Petroleum's refineries at St. Paul Park, Minnesota and Mandan, North Dakota, with their fuel marketing business, for USD 4,844 million. The base price was USD 4,200 million, the rest mostly stocks of oil and fuel.",
+   "what": "CVR Energy bought Marathon Petroleum's refineries at St. Paul Park, Minnesota and Mandan, North Dakota, with their fuel marketing business, for USD 4,844 million, of which USD 4,200 million was the base price. It paid with cash and part of what it raised: USD 1,250 million of new notes, a loan of USD 1,000 million, about USD 550 million drawn on a credit line and USD 1,300 million of new shares (computed), USD 800 million of them sold to Trafigura.",
    "kind": "acquisition or merger",
    "rank": 2,
    "parties": "CVR Energy; Marathon Petroleum; Trafigura",
@@ -231,13 +280,13 @@
      "title": "CVR Energy, 8-K of 15 December 2026",
      "page_age": "",
      "passages": [
-      "The acquisition contemplated by the Purchase Agreement closed on December 15, 2026 ... 100% of the outstanding membership interests of St. Paul Park Refining Co. LLC, which owns the St. Paul Park Refinery ... including the Mandan Refinery, the related marketing business ... The aggregate cash purchase price paid at the Acquisition Closing was approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million plus estimated closing adjustments, including approximately $608 million for the estimated value of hydrocarbon inventory"
+      "including the Mandan Refinery, the related marketing business ... approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million ... a combination of cash on hand and a portion of the net proceeds from each of (i) the Company's offering of $1,250 million aggregate principal amount of New Notes, (ii) borrowings of approximately $1,000 million under the Term Loan Credit Facility, (iii) approximately $550 million of borrowings under the ABL Facility, (iv) the Company's $500 million offering of 10,515,248 shares of Common Stock (as defined below), (v) $800 million from the Commercial Investor Equity Investment (as defined in Item 3.02 below) and (vi) the purchase by an affiliate of Trafigura US Holdings, Inc."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
+      "by": "second reader, diesel 2",
       "day": "2026-12-22"
      }
     }
@@ -247,23 +296,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "The acquisition contemplated by the Purchase Agreement closed on December 15, 2026 ... 100% of the outstanding membership interests of St. Paul Park Refining Co. LLC, which owns the St. Paul Park Refinery ... including the Mandan Refinery, the related marketing business ... The aggregate cash purchase price paid at the Acquisition Closing was approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million plus estimated closing adjustments, including approximately $608 million for the estimated value of hydrocarbon inventory",
+   "said": "including the Mandan Refinery, the related marketing business ... approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million ... a combination of cash on hand and a portion of the net proceeds from each of (i) the Company's offering of $1,250 million aggregate principal amount of New Notes, (ii) borrowings of approximately $1,000 million under the Term Loan Credit Facility, (iii) approximately $550 million of borrowings under the ABL Facility, (iv) the Company's $500 million offering of 10,515,248 shares of Common Stock (as defined below), (v) $800 million from the Commercial Investor Equity Investment (as defined in Item 3.02 below) and (vi) the purchase by an affiliate of Trafigura US Holdings, Inc.",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 2",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-15",
-    "what": "The sale has closed. The trading house Trafigura paid USD 800 million for common and preferred shares of CVR to help to fund it.",
+    "what": "The sale has closed. An affiliate of Trafigura also bought certain stocks held at the plants, and the price is still to be settled for the last adjustments.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm"
     ],
-    "said": "in connection with the closing of the Acquisition, the Company issued and sold (i) 11,656,746 shares of Common Stock and (ii) 3,361,088 shares of its Series A-1 non-voting convertible preferred stock (the \"Series A-1 Preferred Stock\") to Trafigura for aggregate gross proceeds of $800 million",
+    "said": "The acquisition contemplated by the Purchase Agreement closed on December 15, 2026 ... The purchase price remains subject to final post-closing adjustments ... the purchase by an affiliate of Trafigura US Holdings, Inc. (\"Trafigura\") of certain inventory relating to the Acquired Business",
     "publisher": "CVR Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -319,7 +368,7 @@
   },
   {
    "date": "2026-12-11",
-   "what": "Kpler said refiners had reached the limit of how much more diesel they can draw from a barrel of crude oil. The extra price of diesel over gasoline on the US Gulf Coast had roughly halved from November, to about USD 140 a tonne.",
+   "what": "Kpler said refiners had reached the limit of how much more diesel they can draw from a barrel of crude oil. From March to November the share of a barrel that US refiners turned into diesel, jet fuel and the like had risen by about 1.20 percentage points on the year. The extra price of diesel over gasoline on the US Gulf Coast had roughly halved from November, to about USD 140 a tonne.",
    "kind": "record or published count",
    "rank": 2,
    "parties": "Kpler",
@@ -329,13 +378,13 @@
      "title": "The barrel has bent; refiners hit the limits of middle distillate maximisation",
      "page_age": "",
      "passages": [
-      "December 11, 2026 The barrel has bent; refiners hit the limits of middle distillate maximisation ... cracking capacity and product specifications leave little room for further yield gains ... spreads have roughly halved from November averages, to ~$230/t in NWE and ~$140/t on the USGC but remain well above 2025 levels"
+      "refiners hit the limits of middle distillate maximisation ... Between March and November, European and US middle distillate yields increased by ~1.35 and ~1.20 percentage points y/y, respectively ... cracking capacity and product specifications leave little room for further yield gains ... spreads have roughly halved from November averages, to ~$230/t in NWE and ~$140/t on the USGC"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
+      "by": "second reader, diesel 2",
       "day": "2026-12-22"
      }
     }
@@ -345,9 +394,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "December 11, 2026 The barrel has bent; refiners hit the limits of middle distillate maximisation ... cracking capacity and product specifications leave little room for further yield gains ... spreads have roughly halved from November averages, to ~$230/t in NWE and ~$140/t on the USGC but remain well above 2025 levels",
+   "said": "refiners hit the limits of middle distillate maximisation ... Between March and November, European and US middle distillate yields increased by ~1.35 and ~1.20 percentage points y/y, respectively ... cracking capacity and product specifications leave little room for further yield gains ... spreads have roughly halved from November averages, to ~$230/t in NWE and ~$140/t on the USGC",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 2",
     "day": "2026-12-22"
    },
    "state": {
@@ -361,7 +410,7 @@
     "publisher": "Kpler",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -514,6 +563,55 @@
    }
   },
   {
+   "date": "2026-12-08",
+   "what": "The US Energy Information Administration forecast that US use of distillate fuel will rise to 3.97 million barrels a day in 2027, from 3.86 million in 2026, while net exports fall to 1.12 million, from 1.31 million.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf",
+     "title": "Short-Term Energy Outlook, December 2026, Table 4a",
+     "page_age": "",
+     "passages": [
+      "Distillate fuel oil .......................................................................... -0.87 -1.17 -1.17 -1.15 -1.02 -1.42 -1.53 -1.28 -0.92 -1.19 -1.25 -1.12 -1.09 -1.31 -1.12 ... Distillate fuel oil ............................................................................... 3.97 3.88 3.84 3.94 4.04 3.75 3.74 3.92 3.99 3.93 3.94 4.03 3.91 3.86 3.97"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Distillate fuel oil .......................................................................... -0.87 -1.17 -1.17 -1.15 -1.02 -1.42 -1.53 -1.28 -0.92 -1.19 -1.25 -1.12 -1.09 -1.31 -1.12 ... Distillate fuel oil ............................................................................... 3.97 3.88 3.84 3.94 4.04 3.75 3.74 3.92 3.99 3.93 3.94 4.03 3.91 3.86 3.97",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "A forecast. In the same outlook refineries make a little less distillate in 2027: 5.09 million barrels a day, from 5.14 million in 2026.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/tables/pdf/4btab.pdf"
+    ],
+    "said": "Distillate fuel oil ............................................................................. 4.70 4.96 5.19 5.12 4.95 5.07 5.22 5.31 4.88 5.07 5.21 5.20 4.99 5.14 5.09",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "what": "The profit left on a cargo of US Gulf Coast diesel sold into northwest Europe for early January fell to USD 4.75 a tonne, from USD 25.50 a week before, by Kpler's count, as the cost of the ship rose to USD 11.74 a barrel.",
    "kind": "record or published count",
@@ -613,7 +711,7 @@
   },
   {
    "date": "2026-11-30",
-   "what": "Gold Reserve asked a Delaware court to set aside its approval of the sale of Citgo's parent to Elliott and Amber Energy, and bid USD 12.1 billion for it. Elliott's price is USD 5.9 billion, or USD 8 billion with what it would pay holders of a Venezuelan bond.",
+   "what": "Gold Reserve asked a Delaware court to set aside its approval of the sale of Citgo's parent to Elliott and Amber Energy, and bid USD 12.1 billion for it. Elliott's price is USD 5.9 billion, or USD 8 billion with what it would pay holders of a Venezuelan bond. Gold Reserve's bid sets aside USD 3 billion for those holders, if needed, and rests on letters from two financial institutions that are not commitments to lend.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "Gold Reserve; Amber Energy (Elliott); PDV Holding; Citgo Petroleum; US District Court for the District of Delaware",
@@ -623,13 +721,13 @@
      "title": "Gold Reserve files motion to set aside CITGO sale order and submits new $12.1 billion bid",
      "page_age": "",
      "passages": [
-      "November 30, 2026 ... it has filed a motion asking the Delaware Court to set aside its Final Sale Order approving the sale of the PDVH Shares to Elliott/Amber Energy ... a new bid to acquire the PDVH shares for a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included"
+      "a new bid to acquire the PDVH shares for a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included ... the new bid reserves $3 billion to satisfy the 2020 Bondholders, if necessary ... Gold Reserve has obtained highly confident letters from two financial institutions ... highly confident letters are not commitments to provide financing"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
+      "by": "second reader, diesel 2",
       "day": "2026-12-22"
      }
     }
@@ -639,23 +737,121 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "November 30, 2026 ... it has filed a motion asking the Delaware Court to set aside its Final Sale Order approving the sale of the PDVH Shares to Elliott/Amber Energy ... a new bid to acquire the PDVH shares for a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included",
+   "said": "a new bid to acquire the PDVH shares for a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included ... the new bid reserves $3 billion to satisfy the 2020 Bondholders, if necessary ... Gold Reserve has obtained highly confident letters from two financial institutions ... highly confident letters are not commitments to provide financing",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 2",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-21",
-    "what": "Gold Reserve filed its reply to those who oppose the motion, Elliott among them. The court has not ruled.",
+    "what": "Gold Reserve filed its reply. Elliott, the court's Special Master and four creditors, Crystallex among them, oppose the motion; by its own count, those who back it or do not oppose it are 83.5% of the order of payment the court has set. No ruling is reported.",
     "pages": [
      "https://goldreserve.bm/news/gold-reserve-files-reply-in-support-of-rule-60-motion-in-citgo-sale-proceedings"
     ],
-    "said": "December 21, 2026 ... it has filed its reply with the Delaware Court in further support of its November 30, 2026 motion ... addresses the three opposition briefs filed in response to the Rule 60 Motion: by Elliott; Crystallex, OIEG, ACL, and Rusoro; and the Special Master ... looks forward to the Delaware Court's consideration of the issues raised",
+    "said": "addresses the three opposition briefs filed in response to the Rule 60 Motion: by Elliott; Crystallex, OIEG, ACL, and Rusoro; and the Special Master. ... the creditors supporting or not opposing Gold Reserve's Motion constitute a total of 83.5% of the waterfall ... looks forward to the Delaware Court's consideration of the issues raised",
     "publisher": "Gold Reserve",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "what": "US refiners and blenders made 5,527 thousand barrels a day of distillate fuel in the week ending 27 November 2026, the most in any week since the one ending 4 January 2019, when it was 5,563 thousand.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIRPUS2&f=W",
+     "title": "Weekly U.S. Refiner and Blender Net Production of Distillate Fuel Oil",
+     "page_age": "",
+     "passages": [
+      "Weekly U.S. Refiner and Blender Net Production of Distillate Fuel Oil ... 2019-Jan 01/04 5,563 ... 2026-Nov ... 11/27 5,527"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Weekly U.S. Refiner and Blender Net Production of Distillate Fuel Oil ... 2019-Jan 01/04 5,563 ... 2026-Nov ... 11/27 5,527",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "They stayed close to that: 5,468 thousand barrels a day in the week ending 4 December and 5,492 thousand in the one ending 11 December.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIRPUS2&f=W"
+    ],
+    "said": "2026-Dec 12/04 5,468 12/11 5,492",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "what": "Kpler said diesel and similar fuels shipped from east of Suez to the west were back in their normal range in October, for the first time since the war in the Middle East began. US Gulf Coast exports were down by 225 thousand barrels a day so far in November.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/the-relatively-bearish-case-for-diesel",
+     "title": "The (relatively) bearish case for diesel",
+     "page_age": "",
+     "passages": [
+      "Nov 26, 2026 ... US Gulf Coast gasoil exports down 225kbd so far in November. ... exports of distillates from East of Suez to West of Suez returned to a normal historical range in October for the first time since the start of the war in the Middle East, even exceeding year-ago levels."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Nov 26, 2026 ... US Gulf Coast gasoil exports down 225kbd so far in November. ... exports of distillates from East of Suez to West of Suez returned to a normal historical range in October for the first time since the start of the war in the Middle East, even exceeding year-ago levels.",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-11",
+    "what": "By the weekly count of the US Energy Information Administration, US exports were back at 1,751 thousand barrels a day in the week ending 11 December.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W"
+    ],
+    "said": "12/11 1,751",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -710,6 +906,55 @@
    }
   },
   {
+   "date": "2026-11-12",
+   "what": "Citgo reported net income of USD 2.2 billion for the third quarter of 2026. It expected earnings before interest, tax, depreciation and amortization of USD 7.2 to 7.5 billion for the year, and USD 6.7 to 7.0 billion of cash at the end of it.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Citgo Petroleum",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/citgo-reports-record-third-quarter-2026-results-302937367.html",
+     "title": "CITGO Reports Record Third Quarter 2026 Results",
+     "page_age": "",
+     "passages": [
+      "HOUSTON, Nov. 12, 2026 ... led to third quarter net income of $2.2 billion ... CITGO is projecting full-year 2026 EBITDA in the range of $7.2 - $7.5 billion and a year-end cash balance in the range of $6.7 - $7.0 billion, assuming no material changes in working capital."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "HOUSTON, Nov. 12, 2026 ... led to third quarter net income of $2.2 billion ... CITGO is projecting full-year 2026 EBITDA in the range of $7.2 - $7.5 billion and a year-end cash balance in the range of $6.7 - $7.0 billion, assuming no material changes in working capital.",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Gold Reserve, a rival bidder, argues that Elliott's headline price of USD 5.9 billion is less than the cash Citgo expects to hold.",
+    "pages": [
+     "https://goldreserve.bm/news/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-121-billion-bid-to-acquire-citgo"
+    ],
+    "said": "Elliott's headline purchase price is $5.9 billion ... Gold Reserve believes that allowing Elliott to acquire CITGO for a headline purchase price that is less than the cash CITGO expects to hold at year-end, and with more than $5 billion in excess cash, would be inequitable",
+    "publisher": "Gold Reserve",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-09",
    "what": "The US Trade Representative put off for two more months, until 10 January 2027, the fees on ships in its case against China's shipping and shipbuilding. The delay took effect on 9 November 2026.",
    "kind": "law, tax guidance or tariff",
@@ -751,6 +996,55 @@
     ],
     "said": "72608 Federal Register/Vol. 91, No. 216/Tuesday, November 10, 2026 ... taken in this investigation are further ... suspended through 11:59 p.m. Eastern ... Time on January 9, 2027.",
     "publisher": "Office of the US Trade Representative",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "what": "The two refineries CVR Energy was buying from Marathon Petroleum can run 105,000 barrels a day of crude oil at St. Paul Park, Minnesota and 72,000 at Mandan, North Dakota.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "CVR Energy; Marathon Petroleum",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526448369/d162994d424b5.htm",
+     "title": "CVR Energy, prospectus supplement of November 2026",
+     "page_age": "",
+     "passages": [
+      "Paul Park, Minnesota, has crude oil throughput capacity of 105,000 barrels per calendar day (\"bpcd\") ... The Mandan Refinery, located in Mandan, North Dakota, is the only refinery in North Dakota and has crude oil throughput capacity of 72,000 bpcd"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Paul Park, Minnesota, has crude oil throughput capacity of 105,000 barrels per calendar day (\"bpcd\") ... The Mandan Refinery, located in Mandan, North Dakota, is the only refinery in North Dakota and has crude oil throughput capacity of 72,000 bpcd",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "CVR Energy closed the purchase and now owns both plants.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm"
+    ],
+    "said": "The acquisition contemplated by the Purchase Agreement closed on December 15, 2026 ... 100% of the outstanding membership interests of St. Paul Park Refining Co. LLC, which owns the St. Paul Park Refinery ... including the Mandan Refinery",
+    "publisher": "CVR Energy",
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, diesel 2",
@@ -852,6 +1146,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, diesel 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Marathon Petroleum said a hydrotreater of 90 thousand barrels a day at its Galveston Bay refinery, which will add to its supply of ultra-low sulfur diesel for buyers at home and abroad, is due in service at the end of 2027.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Marathon Petroleum",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm",
+     "title": "Marathon Petroleum, earnings release for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Galveston Bay Distillate Hydrotreater 90 thousand bpd (mbpd) hydrotreater, increasing supply of high-value ULSD to domestic and export markets YE27"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Galveston Bay Distillate Hydrotreater 90 thousand bpd (mbpd) hydrotreater, increasing supply of high-value ULSD to domestic and export markets YE27",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "The company still counts it among its projects under way. The page does not say it makes more distillate in all.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm"
+    ],
+    "said": "MPC's outlook includes high-return investments at its Galveston Bay, Robinson, El Paso, and Garyville refineries. ... Galveston Bay Distillate Hydrotreater 90 thousand bpd (mbpd) hydrotreater, increasing supply of high-value ULSD to domestic and export markets YE27",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "what": "CVR Energy agreed that Trafigura will be the exclusive supplier of crude oil to the St. Paul Park and Mandan refineries for ten years, with some exceptions.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "CVR Energy; Trafigura",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526444428/d87305d8k.htm",
+     "title": "CVR Energy, 8-K of 3 November 2026",
+     "page_age": "",
+     "passages": [
+      "a subsidiary of the Company entered into a crude oil supply agreement (the \"Supply Agreement\") with Trafigura Trading LLC ... will expire on the tenth anniversary of that effective date, subject to an extension option ... crude oil and feedstock inventories at the Mandan and St. Paul Park refineries and, under the Supply Agreement, will serve as their exclusive crude oil supply and intermediation counterparty, subject to specified exceptions"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "a subsidiary of the Company entered into a crude oil supply agreement (the \"Supply Agreement\") with Trafigura Trading LLC ... will expire on the tenth anniversary of that effective date, subject to an extension option ... crude oil and feedstock inventories at the Mandan and St. Paul Park refineries and, under the Supply Agreement, will serve as their exclusive crude oil supply and intermediation counterparty, subject to specified exceptions",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "Work under the agreements began when the purchase of the two refineries closed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm"
+    ],
+    "said": "The initial Commercial Agreements (as defined therein) became effective on November 2, 2026. In accordance with their terms, certain obligations thereunder commenced on December 15, 2026, upon the Acquisition Closing",
+    "publisher": "CVR Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -1053,6 +1445,55 @@
    }
   },
   {
+   "date": "2026-10-28",
+   "what": "Phillips 66 reported a realized refining margin of USD 38.00 a barrel for the third quarter of 2026, against USD 12.15 a year before. On the Gulf Coast it was USD 38.83, against USD 8.74.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Phillips 66",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm",
+     "title": "Phillips 66, 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "Phillips 66 ... Three Months Ended September 30 ... Realized Refining Margins** Atlantic Basin/Europe $ 33.34 11.94 21.42 9.24 Gulf Coast 38.83 8.74 24.96 7.61 Central Corridor* 40.70 15.82 25.79 13.35 West Coast 37.30 12.31 27.18 11.17 Worldwide 38.00 12.15 24.44 10.27"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Phillips 66 ... Three Months Ended September 30 ... Realized Refining Margins** Atlantic Basin/Europe $ 33.34 11.94 21.42 9.24 Gulf Coast 38.83 8.74 24.96 7.61 Central Corridor* 40.70 15.82 25.79 13.35 West Coast 37.30 12.31 27.18 11.17 Worldwide 38.00 12.15 24.44 10.27",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "A quarter's result, over all products.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm"
+    ],
+    "said": "Worldwide 38.00 12.15 24.44 10.27",
+    "publisher": "Phillips 66",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-22",
    "what": "Valero reported net income of USD 6.8 billion in the third quarter of 2026. On the US Gulf Coast its market guide for diesel was USD 72.27 a barrel over Brent crude, against USD 21.05 a year before. With Brent at USD 91.61, that puts a barrel of diesel near USD 163.88 (computed), after the cost of renewable fuel credits.",
    "kind": "record or published count",
@@ -1200,6 +1641,43 @@
    }
   },
   {
+   "date": "2026-10-21",
+   "what": "Kpler said the US Gulf Coast had supplied almost half of the diesel that northwest Europe imported over the past twelve months, a much larger share than a year before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Kpler",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/diesel-arbitrage-why-freight-has-shut-the-europe-import-window",
+     "title": "Diesel arbitrage: why freight has shut the Europe import window",
+     "page_age": "",
+     "passages": [
+      "October 21, 2026 ... The US Gulf Coast supplied almost half of North West Europe's diesel imports over the past 12 months, a much larger share than a year earlier."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "October 21, 2026 ... The US Gulf Coast supplied almost half of North West Europe's diesel imports over the past 12 months, a much larger share than a year earlier.",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-10-05",
    "what": "President Trump ordered the Treasury to defer some federal tax on diesel and to waive, until the end of 2026, the penalty for burning dyed diesel on the highway. The order says short world supply had raised prices.",
    "kind": "law, tax guidance or tariff",
@@ -1342,6 +1820,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, diesel 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "China curbed its exports of refined fuels from October 2026 to keep supplies at home. Its seaborne diesel exports, 150,000 barrels a day on average in 2025, had risen to 380,000 in August and 450,000 in September.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Government of China; US Energy Information Administration (the count)",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+     "title": "Global seaborne diesel exports recovered in October",
+     "page_age": "",
+     "passages": [
+      "In 2025, China exported 150,000 b/d on average, and exports this year were generally in line with exports last year until August. China exported 380,000 b/d in August and 450,000 b/d in September. However, China curbed refined product exports beginning in October, preserving domestic supplies"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "In 2025, China exported 150,000 b/d on average, and exports this year were generally in line with exports last year until August. China exported 380,000 b/d in August and 450,000 b/d in September. However, China curbed refined product exports beginning in October, preserving domestic supplies",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "They fell below 300,000 barrels a day in October and November.",
+    "pages": [
+     "https://www.eia.gov/todayinenergy/detail.php?id=68624"
+    ],
+    "said": "In 2025, China exported 150,000 b/d on average ... exports fell below 300,000 b/d in October and November",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -1740,7 +2267,7 @@
   },
   {
    "date": "2026-08-11",
-   "what": "Phillips 66, Kinder Morgan and HF Sinclair decided to build Western Gateway, a 1,300-mile pipeline system for refined fuels that would carry 230,000 barrels a day from the Midwest and the Gulf Coast to Arizona and California. The project is worth about USD 5.0 billion.",
+   "what": "Phillips 66, Kinder Morgan and HF Sinclair decided to build Western Gateway, a 1,300-mile pipeline system for refined fuels that would carry 230,000 barrels a day from the Midwest and the Gulf Coast to Arizona and California. They aim to finish it in 2029. The project is worth about USD 5.0 billion, of which about USD 1.5 billion is pipelines Kinder Morgan already owns.",
    "kind": "construction, first operation or restart step",
    "rank": 1,
    "parties": "Phillips 66 (49.9%), Kinder Morgan (35.1%), HF Sinclair (15%)",
@@ -1750,7 +2277,7 @@
      "title": "Final investment decision for Western Gateway Pipeline",
      "page_age": "",
      "passages": [
-      "Phillips 66 (NYSE: PSX), Kinder Morgan, Inc. (NYSE: KMI) and HF Sinclair Corporation ... finalized a joint venture agreement and made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion."
+      "Phillips 66 ... made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion. ... Kinder Morgan's existing SFPP East Line and West Line assets would be contributed to the joint venture at a value of approximately $1.5 billion. ... The Western Gateway project is targeting completion in 2029, subject to the receipt of all permits and regulatory approvals."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
@@ -1766,7 +2293,7 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Phillips 66 (NYSE: PSX), Kinder Morgan, Inc. (NYSE: KMI) and HF Sinclair Corporation ... finalized a joint venture agreement and made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion.",
+   "said": "Phillips 66 ... made a final investment decision ... Western Gateway is a proposed 1,300-mile refined products pipeline system that would create a new fuel supply path from St. Louis, Missouri, and expanded Gulf Coast origin points to Arizona and California. With a design capacity of 230,000 barrels per day ... The project's enterprise value is approximately $5.0 billion. ... Kinder Morgan's existing SFPP East Line and West Line assets would be contributed to the joint venture at a value of approximately $1.5 billion. ... The Western Gateway project is targeting completion in 2029, subject to the receipt of all permits and regulatory approvals.",
    "checked": {
     "by": "second reader, diesel 2",
     "day": "2026-12-22"
@@ -1887,23 +2414,23 @@
   },
   {
    "date": "2026-07",
-   "what": "Russia began to curb its exports of refined fuels to limit shortages at home. Its seaborne diesel exports, 900,000 barrels a day in 2025, fell below 170,000 in September.",
+   "what": "Russia began to curb its exports of refined fuels to limit shortages at home, with its refineries running low because of drone attacks by Ukraine. Its seaborne diesel exports, 900,000 barrels a day in 2025, averaged 470,000 from March to November 2026 and fell below 170,000 in September.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "Government of Russia; US Energy Information Administration (the count)",
    "sources": [
     {
      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-     "title": "Today in Energy, 17 December 2026",
+     "title": "Global seaborne diesel exports recovered in October",
      "page_age": "",
      "passages": [
-      "Russia was the world's second-largest source of seaborne diesel exports in 2025, averaging 900,000 b/d ... In July 2026, Russia began curbing exports of refined petroleum products to limit domestic shortfalls, and seaborne diesel exports fell below 170,000 b/d in September."
+      "Russia's refineries are operating at low utilization rates because of drone attacks by Ukraine. ... Russia was the world's second-largest source of seaborne diesel exports in 2025, averaging 900,000 b/d ... Between March and November 2026, exports from Russia averaged 470,000 b/d. In July 2026, Russia began curbing exports of refined petroleum products to limit domestic shortfalls, and seaborne diesel exports fell below 170,000 b/d in September."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
+      "by": "second reader, diesel 2",
       "day": "2026-12-22"
      }
     }
@@ -1913,9 +2440,9 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "Russia was the world's second-largest source of seaborne diesel exports in 2025, averaging 900,000 b/d ... In July 2026, Russia began curbing exports of refined petroleum products to limit domestic shortfalls, and seaborne diesel exports fell below 170,000 b/d in September.",
+   "said": "Russia's refineries are operating at low utilization rates because of drone attacks by Ukraine. ... Russia was the world's second-largest source of seaborne diesel exports in 2025, averaging 900,000 b/d ... Between March and November 2026, exports from Russia averaged 470,000 b/d. In July 2026, Russia began curbing exports of refined petroleum products to limit domestic shortfalls, and seaborne diesel exports fell below 170,000 b/d in September.",
    "checked": {
-    "by": "second reader, diesel 1",
+    "by": "second reader, diesel 2",
     "day": "2026-12-22"
    },
    "state": {
@@ -1929,7 +2456,7 @@
     "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -2229,6 +2756,55 @@
    }
   },
   {
+   "date": "2026-03-11",
+   "what": "The 32 member countries of the International Energy Agency agreed to release 400 million barrels of oil and refined products from their reserves. The United States is to give 172 million of them.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "International Energy Agency and its 32 member countries; US Department of Energy",
+   "sources": [
+    {
+     "url": "https://www.energy.gov/articles/united-states-release-172-million-barrels-oil-strategic-petroleum-reserve",
+     "title": "United States to release 172 million barrels of oil from the Strategic Petroleum Reserve",
+     "page_age": "",
+     "passages": [
+      "March 11, 2026 ... Earlier today, 32 member nations of the International Energy Agency unanimously agreed to President Trump's request to lower energy prices with a coordinated release of 400 million barrels of oil and refined products from their respective reserves. \"As part of this effort, President Trump authorized the Department of Energy to release 172 million barrels from the Strategic Petroleum Reserve"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "March 11, 2026 ... Earlier today, 32 member nations of the International Energy Agency unanimously agreed to President Trump's request to lower energy prices with a coordinated release of 400 million barrels of oil and refined products from their respective reserves. \"As part of this effort, President Trump authorized the Department of Energy to release 172 million barrels from the Strategic Petroleum Reserve",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-02",
+    "what": "The G7 agreed to carry out what was left of the commitments of March by releasing 100 million barrels over four months, with a large release of diesel in the first 20 days.",
+    "pages": [
+     "https://www.gov.uk/government/news/g7-leaders-statement-on-global-energy-security-and-market-stability"
+    ],
+    "said": "The G7 requests the IEA to monitor the immediate and full implementation of the March 2026 commitments. In this regard, taking into account commitments that have already been fulfilled, we will implement our commitments with a coordinated release through the IEA of 100 million barrels (MB) to begin immediately over 4 months, including a frontloaded substantial diesel release within the first 20 days",
+    "publisher": "G7 leaders (UK Government)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-02",
    "what": "Iran closed the Strait of Hormuz, and the cost of hiring tankers rose, those that carry refined fuels among them.",
    "kind": "other",
@@ -2264,15 +2840,64 @@
    "state": {
     "is": "still open",
     "date": "2026-12-17",
-    "what": "Diesel passing out through the strait fell to 40,000 barrels a day in March, from an average of 840,000 in 2025, and was back to 450,000 in November. US exports made up part of the loss.",
+    "what": "From March to November 2026 diesel leaving through the strait averaged 220,000 barrels a day, 620,000 less than in the same months of 2025. It fell to 40,000 in March and was back to 450,000 in November; the average for 2025 was 840,000.",
     "pages": [
      "https://www.eia.gov/todayinenergy/detail.php?id=68624"
     ],
-    "said": "Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November. ... Offsetting some of these losses were increased diesel exports from the United States",
+    "said": "Diesel flows through the Strait of Hormuz averaged 840,000 barrels per day (b/d) in 2025 ... From March through November of this year, southbound diesel flows through the Strait averaged 220,000 b/d, 620,000 b/d less than in the same months in 2025. Exports fell to 40,000 b/d in March 2026 and increased to 450,000 b/d in November.",
     "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-11-29",
+   "what": "The federal court in Delaware signed the order that approves the sale of the shares of PDV Holding, the parent of Citgo, to Amber Energy.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "US District Court for the District of Delaware; Amber Energy (Elliott); PDV Holding; Citgo Petroleum",
+   "sources": [
+    {
+     "url": "https://goldreserve.bm/s/2025-11-29-2556-Crystallex-International-Corporation-v-ORDER-I-APPROVING-STOCK-PURCHASE-AGREEMENT-II.pdf",
+     "title": "Order approving stock purchase agreement and authorizing sale of the PDVH shares, 29 November 2025",
+     "page_age": "",
+     "passages": [
+      "ORDER (I) APPROVING STOCK PURCHASE AGREEMENT, (II)AUTHORIZING SALE OF THE PDVH SHARES FREE AND CLEAR OF LIENS ... Amber Energy ... SO ORDERED this 29th day of November, 2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "ORDER (I) APPROVING STOCK PURCHASE AGREEMENT, (II)AUTHORIZING SALE OF THE PDVH SHARES FREE AND CLEAR OF LIENS ... Amber Energy ... SO ORDERED this 29th day of November, 2025.",
+   "checked": {
+    "by": "second reader, diesel 2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The sale is under appeal, and Gold Reserve has asked the Delaware court to set the order aside.",
+    "pages": [
+     "https://goldreserve.bm/news/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-121-billion-bid-to-acquire-citgo"
+    ],
+    "said": "it has filed a motion asking the Delaware Court to set aside its Final Sale Order approving the sale of the PDVH Shares to Elliott/Amber Energy ... Elliott's final August 2025 $8 billion bid, which is currently under appeal",
+    "publisher": "Gold Reserve",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     }
    }
@@ -2281,5 +2906,7 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-10-21 Kpler said the US Gulf Coast had supplied almost: told once, and no later held line says where it stands"
+ ]
 }

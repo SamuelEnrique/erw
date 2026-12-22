@@ -56,9 +56,9 @@ Sources: quarterly reports of Montauk [S25] and Aemetis [S39]. Montauk's costs a
 
 **What the dairy credit does.** Aemetis says the update of the government's emissions model on 8 September 2026 raised the 45Z credit on its dairy gas from about USD 15 to about USD 62 an MMBtu, before the discount and cost of selling it [S38]. The quarter's income from the credit was USD 20.1 million, of which about USD 11.0 million made up for the first half of the year. That leaves USD 9.1 million [a], or the USD 57.21 [a] in the table [S39].
 
-**Landfills get far less.** EPA in March 2026, before that update and for its own analysis alone, put the credit at USD 4.11 a gallon for dairy manure gas and USD 0.47 for landfill gas, or about USD 33 [a] and USD 3.8 [a] an MMBtu [S106]. OPAL, which runs both kinds, booked USD 7.9 million net of costs on 1.3 million MMBtu in the quarter, or USD 6.08 [a], between the two [S33].
+**Landfills get far less.** EPA in March 2026, before that update and for its analysis alone, put the credit at USD 4.11 a gallon for dairy manure gas and USD 0.47 for landfill gas, or about USD 33 [a] and USD 3.8 [a] an MMBtu [S106]. OPAL, which runs both kinds, booked USD 7.9 million net of costs on 1.3 million MMBtu in the quarter, or USD 6.08 [a], between the two [S33].
 
-**A tax credit sold is worth about nine tenths of its face.** Clean Energy took USD 24.3 million for USD 26.8 million [a], or 91% [a], and its joint ventures USD 3.6 million for USD 4.0 million, or 90% [a] [S40].
+**A tax credit sold is worth about nine tenths of its face.** Clean Energy took USD 24.3 million for USD 26.8 million [a], or 91% [a] [S40]; OPAL's half-owned Land2Gas took 94% [a] [S33].
 
 **The RIN price depends on whose sale it is.** For the same quarter:
 
@@ -132,7 +132,7 @@ The plain mean here weighs quiet and busy weeks alike. For 2025 it gives USD 2.5
 | October | 136.8 | 2.36 | 1.93 | 0.43 | 74.2 | 6.25 |
 | November | incomplete | 2.29 | 1.86 | 0.42 | 86.8 | 5.90 |
 
-Sources: T2 for RINs, T1, T4 and T8 for prices (means of weekly averages). EPA's file so far holds 22.1 million RINs for November, a part count, left out; it says its figures may change as reports are corrected.
+Sources: T2 for RINs, T1, T4 and T8 for prices (means of weekly averages). EPA's file so far holds 22.1 million RINs for November, a part count, left out.
 
 RIN output has levelled off since August at about 136 to 137 million a month.
 
@@ -260,7 +260,7 @@ At October's rate 2026 would end with 1,542.2 million [a] RINs made, well over w
 
 **What the price says.** Compressed gas of all kinds was USD 1.36 cheaper than diesel at the pump in July 2026, before September's record, for the energy of a gallon of diesel [S190]. Against that stands a gas truck's higher price [S108].
 
-**What the suppliers say.** Clean Energy sold 14.6% [a] more fuel in nine months of 2026, 251.6 million GGE, though its growth slowed to 11.1% [a] in the quarter of the diesel record [S37]. It calls adoption slower than it anticipated [S40]. Hexagon, whose unit makes the fuel systems, expects truck volumes to improve into 2027 but stay moderate, as buyers take diesel trucks ahead of EPA's 2027 rules [S35].
+**What the suppliers say.** Clean Energy sold 14.6% [a] more fuel in nine months of 2026, 251.6 million GGE, though its growth slowed to 11.1% [a] in the quarter of the diesel record [S37]. It calls adoption slower than it anticipated [S40]. Hexagon, a maker of fuel systems, expects truck volumes to improve into 2027 but stay moderate, as buyers take diesel trucks ahead of EPA's 2027 rules [S35].
 
 ## 6. Who is where
 
@@ -403,9 +403,9 @@ EPA wrote that the exemptions could lower RIN prices and demand [S47]. The truck
 9. **EPA exempted small refineries beyond what it had projected** (31 August).
 10. **DTE agreed to sell DTE Vantage** (1 November).
 11. **Ameresco and HASI formed Neogenyx** (12 May), with HASI paying for 30%.
-12. **EPA softened the 2027 truck engine rules** (18 December), which Hexagon had tied to early buying of diesel trucks.
+12. **EPA softened the 2027 truck engine rules** (18 December) (section 8).
 13. **The House rejected H.R. 11115** (16 December); two days later the Senate passed the farm bill.
-14. **Clean Energy sold more and changed its leaders.** RNG volume rose 14.0% [a] in nine months, and JJ Armstrong became finance chief [S37]; Clay Corbus took over as chief executive in April [S88]. On 16 December it let Amazon's warrant on 58,767,714 shares vest in full [S1].
+14. **Clean Energy sold more and changed its leaders.** RNG volume rose 14.0% [a] in nine months, and JJ Armstrong became finance chief [S37]; Clay Corbus took over as chief executive in April [S88]. Amazon's warrant on 58,767,714 of its shares vested in full on 16 December [S1].
 15. **New outlets were announced:** Penske and the 15-liter engine (7 December) [S14], OPAL with Waste Pro (10 December) [S8], BerQ with PSI Fuels (19 November) [S23].
 16. **A record 130 plants began operating in North America in 2025**, after 114 in 2024 [S97].
 17. **Waga Energy signed or won seven more US landfills,** for up to about 3.1 million MMBtu [a] a year in all [S195, S194, S207, S192, S187, S184, S15].
@@ -416,7 +416,7 @@ EPA wrote that the exemptions could lower RIN prices and demand [S47]. The truck
 - **Whether the pause of October and November is reporting or a ceiling.**
 - **How much gas vehicles really burn.** EIA's figure and EPA's cannot both be full (section 4.4).
 - **Where the plants' other capacity goes:** idle, or sold outside transport.
-- **Whether dear diesel sold gas trucks.** No count of the year's sales was found.
+- **Whether dear diesel sold gas trucks.** No count of sales was found.
 - **Why OPAL's shares fell in November,** two weeks after its results.
 - **What Archaea is worth.** bp gives no separate figure for its write-down, but says 10% less revenue would have added USD 0.5 billion [S101].
 - **What dairy gas is worth after 2029,** when the 45Z credit ends and California's credit remains.

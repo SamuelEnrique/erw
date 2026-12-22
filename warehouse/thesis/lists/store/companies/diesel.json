@@ -985,19 +985,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Carries refined oil products on its own tankers, which earned an average of USD 40,102 a day across the fleet in the third quarter of 2026.",
+    "value": "Carries refined oil products on its own tankers, which earned an average of USD 40,102 a day across the fleet in the third quarter of 2026, against USD 31,012 a year before. By 28 October it had covered 53% of the fourth quarter's days at USD 78,419 a day, and its medium-size ships at USD 59,722",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_exh99-1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1655891/000091957426007482/p15147800ex_99-1.htm"
     ],
-    "said": "In its third quarter 2026 results announced on 4 November 2026, TORM reported record time charter equivalent earnings (\"TCE\") of USD 353m and an average fleet-wide TCE of USD 40,102. ... TORM is one of the world's leading carriers of refined oil products.",
+    "said": "TORM achieved fleet-wide TCE rates of USD/day 40,102 on average (2025, same period: USD/day 31,012) ... As of 28 October 2026, TORM had covered 53% of the Q4 2026 earning days at an average rate of USD/day 78,419. By vessel class, coverage stood at 68% for LR2s at USD/day 112,150, 38% for LR1s at USD/day 106,271 and 49% for MRs at USD/day 59,722.",
     "publisher": "TORM",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 1",
+     "by": "second reader, diesel 2",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-30",
-    "part": "Product tankers"
+    "as_of": "2026-11-04"
    }
   },
   {
@@ -1383,6 +1382,33 @@
     },
     "as_of": "2026-09-30"
    }
+  },
+  {
+   "name": "CVR Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm"
+    ],
+    "said": "Common Stock, $0.01 par value per share CVI The New York Stock Exchange",
+    "publisher": "CVR Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, diesel 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: CVI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
   }
  ],
  "plants": [

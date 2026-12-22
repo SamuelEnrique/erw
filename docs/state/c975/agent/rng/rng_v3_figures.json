@@ -3289,6 +3289,22 @@
      "tenm25"
     ]
    }
+  },
+  {
+   "name": "l2g",
+   "figure": "94",
+   "what": "Land2Gas, net proceeds over the face of its credits, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     21550,
+     "S33"
+    ],
+    "b": [
+     22926,
+     "S33"
+    ]
+   }
   }
  ],
  "counts": [],
