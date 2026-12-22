@@ -27,7 +27,7 @@ export function Pick<T extends string>({ label, value, of, onPick }: { label: st
   );
 }
 export function Choose<T extends string>({ label, value, of, onPick }: { label: string; value: T; of: readonly (readonly [T, string])[]; onPick: (v: T) => void }) {
-  return <label className="flex items-center gap-2 text-sm">{label} <select value={value} onChange={(e) => onPick(e.target.value as T)} className="min-h-[44px] min-w-0 max-w-full border border-muted bg-white px-2 text-sm">{of.map(([v, say]) => <option key={v} value={v}>{say}</option>)}</select></label>;
+  return <label className="flex max-w-full items-center gap-2 text-sm"><span className="whitespace-nowrap">{label}</span> <select value={value} onChange={(e) => onPick(e.target.value as T)} className="min-h-[44px] min-w-0 max-w-full border border-muted bg-white px-2 text-sm">{of.map(([v, say]) => <option key={v} value={v}>{say}</option>)}</select></label>;
 }
 export function Slide({ run, now, children }: { run: Run; now: string; children: ReactNode }) {
   const id = useId();

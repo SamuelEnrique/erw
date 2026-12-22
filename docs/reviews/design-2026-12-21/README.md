@@ -301,12 +301,46 @@ What the audit found on today's page: "Footprint MW" ranks the table and is neve
 
 Figures: `site/data/companies/index.json`, the page's own public file. The 85 of 6,087 is worked out here from its operating MW (716,593.8 of 1,428,117.4). A company is an operator as EIA names it, so sister companies count apart, and the holding companies behind them would be fewer.
 
+## Battery game, two directions (session 33015)
+
+What the audit found on today's page: a page of rules before the game, and on a phone the buttons that start it are off the screen. Both directions start by themselves and need no rules read first. Both use the game's own simulator (`site/lib/battery.ts`, the Easy rules), so a score here is a score there.
+
+| | A, "Buy low, sell high." | B, "Eight choices." |
+|---|---|---|
+| First screen | The perfect battery plays the day; one button hands it over | The day in eight parts, the best answer being filled in |
+| The motion is | The clock crossing 96 real prices, and the battery filling and emptying | The eight choices, and what each does to the battery |
+| Pictures | [1280](play-a_1280.png), [390](play-a_390.png), [film](play-a.mp4) | [1280](play-b_1280.png), [390](play-b_390.png), [film](play-b.mp4) |
+| Strong at | It feels like a game; three big buttons under one thumb, a day in forty seconds | No hurry, works for anybody, and there is an answer to find |
+| Weak at | Forty seconds is quick for a first try | Less of a thrill, and the best plan is on show before the first try |
+
+**Recommendation: A as the game, B as the version for a reader who wants no clock.** Neither has the leaderboard, the harder rules or today's prices; those stay on the full game.
+
+Figures: `site/data/design985/play.json`, seven of the game's own days (five of Texas, two of Southern California). The perfect scores are the full game's method; the best of eight is the best of all 6,561 plans, each one run. On five of the seven days more than half of those plans lose money, which is what the line on the page says. Both were played by touch at 390 px (`docs/state/c985/tools/play_test.mjs`): the chart and the three buttons fit in one screen, buying fills the battery, selling raises the score, and the best plan tapped in is known as the best.
+
+## EV game, two directions (session 33015)
+
+What the audit found on today's page: the answer is under the sliders, and the page never says that it counts only the price and the fuel. Both directions answer first and say it.
+
+| | A, "Should you get an EV?" | B, "Where an EV pays." |
+|---|---|---|
+| First screen | Yes or no in one sentence, for the reader's state, miles and years | The map, each state filling in when its EV has earned back its price |
+| The motion is | The two bills growing year by year until one passes the other | Eight years passing over fifty states and DC |
+| Pictures | [1280](ev-a_1280.png), [390](ev-a_390.png), [film](ev-a.mp4) | [1280](ev-b_1280.png), [390](ev-b_390.png), [film](ev-b.mp4) |
+| Strong at | The question the reader came with, answered before anything is touched | A picture worth sharing: 2.5 years in Washington, 14.2 in Hawaii |
+| Weak at | One pair of cars; a reader with another car goes to the full page | 42 states carry their region's gasoline price, since EIA publishes none of their own; the note says so |
+
+**Recommendation: A, with B under it.**
+
+Figures: `site/data/ev_prices.json` and the page's own arithmetic (`site/lib/ev.ts`), with the page's own starting values. Nothing is counted but the price of the car and what it runs on, and A says so in a full line, not a footnote. Left out and named: repairs, insurance, a home charger, resale.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
   `docs/state/c985/tools/still.mjs`, all pass.
 - AccessLint on each page: the faults it found (two button names, one link known only by its color, one name used twice) are mended.
-- Hallmark's static lint: its gate on focus rings is waived by the brand, which draws the ring for the whole site (`site/app/tokens.css`).
+- Hallmark's static lint, on the home and Thesis Builder pages only: its gate on focus rings is waived by the brand, which draws the ring for the whole site (`site/app/tokens.css`).
+- Each film's last frame against its page after the same ten seconds: `docs/state/c985/tools/last_frame.mjs`. It found nothing wrong but one film,
+  Generators B, which stopped a month before its answer; the recorder is mended and that film made again. Home A never stands still, so there only the dots differ.
 - Not checked: a real phone, a screen reader, a production build (this laptop cannot make one).
 
 ## For Samuel's ruling

@@ -18,7 +18,7 @@ export function Race({ cases }: { cases: Record<string, GenCase> }) {
   return (
     <div ref={box}>
       <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
-        <p className="m-0 max-w-[40ch] font-serif font-semibold leading-snug" style={{ fontSize: "clamp(22px, 2.6vw, 32px)" }}>{done === 12 ? <><span className="text-accent">{WORD[paid]} of six</span> made enough in a year of market prices to pay its debt and its upkeep.</> : <>{done === 0 ? "Six plants, one year, no contract." : <>{done} {done === 1 ? "month" : "months"} in: <span className="text-accent">{WORD[paid].toLowerCase()} of six</span> {paid <= 1 ? "has" : "have"} paid the year&apos;s bills.</>}</>}</p>
+        <p className="m-0 max-w-[40ch] font-serif font-semibold leading-snug" style={{ fontSize: "clamp(22px, 2.6vw, 32px)", minHeight: "2.75em" }}>{done === 12 ? <><span className="text-accent">{WORD[paid]} of six</span> made enough in a year of market prices to pay its debt and its upkeep.</> : <>{done === 0 ? "Six plants, one year, no contract." : <>{done} {done === 1 ? "month" : "months"} in: <span className="text-accent">{WORD[paid].toLowerCase()} of six</span> {paid <= 1 ? "has" : "have"} paid the year&apos;s bills.</>}</>}</p>
         <button type="button" disabled={calm} onClick={() => { if (k >= 12) { setK(0); setPlay(true); } else setPlay((x) => !x); }} className="min-h-[44px] min-w-[84px] border border-muted bg-white px-4 text-sm">{calm ? "Still" : running ? "Pause" : k >= 12 ? "Again" : "Play"}</button>
       </div>
       <figure className="m-0 mt-5">
@@ -32,7 +32,7 @@ export function Race({ cases }: { cases: Record<string, GenCase> }) {
             ); })}
           </ul>
         </div>
-        <p className="relative m-0 mt-1 text-xs" style={{ height: 18 }}><span className="absolute whitespace-nowrap" style={{ left: `${(100 * 100) / FULL}%`, transform: "translateX(-50%)" }}>pays its way</span></p>
+        <div className="relative mt-1 text-xs" style={{ height: 18 }}><span className="absolute whitespace-nowrap" style={{ left: `${(100 * 100) / FULL}%`, transform: "translateX(-50%)" }}>pays its way</span></div>
         <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2">
           <label htmlFor={`${id}m`} className="text-sm">{now ? <>Income to the end of <strong>{ym(now)}</strong></> : <>Before <strong>{ym(first)}</strong></>}</label>
           <input id={`${id}m`} type="range" min="0" max="12" step="1" value={done} aria-valuetext={now ? ym(now) : `before ${ym(first)}`} onChange={(e) => { setPlay(false); setK(Number(e.target.value)); }} className="h-[44px] min-w-[200px] max-w-[420px] flex-1" style={{ accentColor: "var(--color-accent)" }} />

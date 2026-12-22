@@ -18,7 +18,7 @@ export function Discount({ cases }: { cases: Record<string, GenCase> }) {
   const y = (v: number) => 100 - (100 * v) / TOP;
   return (
     <div ref={box}>
-      <p className="m-0 max-w-[44ch] font-serif font-semibold leading-snug" style={{ fontSize: "clamp(22px, 2.6vw, 32px)" }}>In the year to {ym(p.m)}, {a} in {place} was paid <span className="tabular-nums text-accent">{Math.round(p.cents)} cents</span> for every dollar of the average price.</p>
+      <p className="m-0 max-w-[44ch] font-serif font-semibold leading-snug" style={{ fontSize: "clamp(22px, 2.6vw, 32px)", minHeight: "4.125em" }}>In the year to {ym(p.m)}, {a} in {place} was paid <span className="tabular-nums text-accent">{Math.round(p.cents)} cents</span> for every dollar of the average price.</p>
       <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
         <div role="group" aria-label="Plant" className="flex">{KINDS.map(([x, say]) => <button key={x} type="button" aria-pressed={a === x} onClick={() => { setA(x); reset(); }} className={btn(a === x)}>{say[0].toUpperCase() + say.slice(1)}</button>)}</div>
         <div role="group" aria-label="Grid" className="flex flex-wrap">{GRIDS.map(([x, say]) => <button key={x} type="button" aria-pressed={g === x} onClick={() => { setG(x); reset(); }} className={btn(g === x)}>{say[0].toUpperCase() + say.slice(1)}</button>)}</div>

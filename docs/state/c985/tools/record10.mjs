@@ -106,12 +106,15 @@ for (const a of args) {
     await h.evaluate("window.__erwClock.start()");
     await h.send("Page.startScreencast", { format: "jpeg", quality: 92, maxWidth: W, maxHeight: H, everyNthFrame: 1 });
     for (let i = 0; i < 40 && !h.seen.data; i += 1) await sleep(50);
-    let still = 0;
+    let still = 0, held = 0;                                        // frames in a row the stream gave nothing for
     for (let i = 0; i < N; i += 1) {
       const n = h.seen.n;
       await h.evaluate(`(window.__erwClock.tick(${1000 / FPS}), new Promise((r) => window.__erwClock.real.raf(() => window.__erwClock.real.raf(() => r(1)))))`);
       for (let k = 0; k < 12 && h.seen.n === n; k += 1) await sleep(8);   // nothing changed on the page: the last picture stands
-      if (h.seen.n === n) still += 1;
+      if (h.seen.n === n) { still += 1; held += 1; } else held = 0;
+      // the stream can leave out the last change before the page comes to rest (found on 22 December: a race that ended in September), so a page
+      // that has stood still for six frames is asked for its picture outright, and the frames since it stood still are given that one
+      if (held === 6) { h.seen.data = (await h.send("Page.captureScreenshot", { format: "jpeg", quality: 92 })).data; for (let k = i - 5; k < i; k += 1) fs.writeFileSync(path.join(dir, `${k}.jpg`), Buffer.from(h.seen.data, "base64")); }
       fs.writeFileSync(path.join(dir, `${i}.jpg`), Buffer.from(h.seen.data, "base64"));
     }
     await h.send("Page.stopScreencast");
