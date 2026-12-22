@@ -5985,6 +5985,9 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     for x in changed:
         if any(x["date"][:7] == d_[:7] and ids_ & set(x["text"].get("sources") or []) for d_, ids_ in leaned_lines):
             weighty.add((x["date"], x["text"]["text"]))
+    named_ = {id(e) for e in st_.musts(getattr(r, "store_key", ""), getattr(r, "year_events", None))} if owned else set()
+    own_day = {x["date"]: [y for y in owned if y["date"] == x["date"] and id(y["ev"]) in named_] for x in owned or []}
+    must_ = {x["text"]["text"] for x in changed if any(set(x["text"].get("sources") or []) & set(y["ev"]["ids"]) and x["text"]["text"][:40] == y["what"][:40] for y in own_day.get(x["date"], []))}
     stage_ = tim["stage"]
     if stage_ == "not clear from the sources":
         stage_ = STAGE_APART      # chain 930 (C90): a state stored before the word changed
@@ -6037,7 +6040,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank);
               # chain 875 (cause B of docs/state/c875/missing_year.md: with 25 events of the niche's first and second rank
               # standing, the cut at 14 left out events the report's own Policy and Risks name): at most 20
-              "changed": ev.keep_first_rank(told_in_capital(changed, rounds, log) if owned else changed, r.year_events, OWNED_YEAR_MOST if owned else YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
+              "changed": ev.keep_first_rank(told_in_capital(changed, rounds, log, must_) if owned else changed, r.year_events, OWNED_YEAR_MOST if owned else YEAR_MOST, rounds, weighty, must_ if owned else None) if getattr(r, "year_events", None) else changed[:10]}
     told_twice = sentences(timing["text"]["text"]) if owned and timing["evidence"] else []
     if told_twice:
         # chain 975 (geothermal, EV and pellets: the stage's paragraph said again in the evidence under it, nearly word for
@@ -6423,7 +6426,7 @@ def amounts_in_millions(rounds, log):
     return out
 
 
-def told_in_capital(changed, rounds, log):
+def told_in_capital(changed, rounds, log, must=()):
     """Chain 975 (curtailment try 4: ten of the year's 28 lines were rounds and purchases the Capital table tells, two pages above, and
     readers of every niche name the repetition): the year's list without the money events that have a Capital row, of the same
     company and month, with the row's amount in the line."""
@@ -6434,7 +6437,7 @@ def told_in_capital(changed, rounds, log):
                     and any(opens_with_company(text, n_) for n_ in [str(y["company"])] + ([y["investors"]] if isinstance(y.get("investors"), str) else []))
                     and set(usd_amounts(y["amount"])) & set(usd_amounts(text))), None)
         # a line that says more than the row can (LanzaJet's value before the money, the new holder of a stake) stays
-        if row is None or len(sentences(text)) > 2 or re.search(r"\bvalu(?:es?|ed|ing|ation)\b", text):
+        if row is None or text in must or len(sentences(text)) > 2 or re.search(r"\bvalu(?:es?|ed|ing|ation)\b", text):
             kept.append(x)
         else:
             log(f"    last twelve months: told by the Capital row of {row['company']}, {row['date']}; not told twice: {text[:90]!r}")

@@ -1829,12 +1829,21 @@ def effective_rank(e, today=None):
     return int(e.get("rank") or 3)
 
 
-def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None):
+def quarter(date):
+    """The quarter a day of the year's list falls in; a day given by its year alone is a group of its own."""
+    return date[:4] + (f"Q{(int(date[5:7]) + 2) // 3}" if len(date) >= 7 else "")
+
+
+def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None, must=None):
     """The list of the last twelve months, cut to n by weight and not by recency (the verdicts of 10 December: "the list
     is chosen by recency, not weight"). An event of the report is ranked by the stage's event of the same month that
     shares a source with it; one the stage did not find ranks between the second and the third. A line that is a row of
     the Capital table (its month and a source of the row) ranks just under the first: both readers of nuclear try 5
-    missed the report's one private round in the list. Newest first."""
+    missed the report's one private round in the list. Newest first.
+
+    `must` (chain 975, a niche with a checked store: both readers of LNG try 4, whose sixteen lines of the first rank were the newest
+    sixteen, so that the year began on 13 July and the closing of the Strait of Hormuz was not in it): the texts the store says the
+    year cannot be told without; they stand, and the places left go to the first rank a quarter at a time."""
     def rank(x):
         ids = set(x["text"].get("sources") or [])
         hit = [effective_rank(e) for e in offered if e["date"][:7] == x["date"][:7] and ids & set(e["ids"])]
@@ -1843,7 +1852,21 @@ def keep_first_rank(changed, offered, n=12, rounds=None, weighty=None):
         if (x["date"], x["text"].get("text")) in (weighty or ()):      # a dated sentence of a Risk, or a Capital row in its own words
             hit.append(1.5)
         return min(hit) if hit else 2.5
-    order = sorted(changed, key=lambda x: (rank(x), [-ord(c) for c in x["date"]]))[:n]
+    order = sorted(changed, key=lambda x: (rank(x), [-ord(c) for c in x["date"]]))
+    if must is not None:
+        named = [x for x in order if x["text"].get("text") in must]
+        held = {}
+        for x in named:
+            held[quarter(x["date"])] = held.get(quarter(x["date"]), 0) + 1
+        rest = [x for x in order if x["text"].get("text") not in must]
+        while rest and len(named) < n:
+            top = [x for x in rest if rank(x) == rank(rest[0])]
+            x = min(top, key=lambda y: held.get(quarter(y["date"]), 0))      # the first of the least told quarter; ties keep the newest
+            held[quarter(x["date"])] = held.get(quarter(x["date"]), 0) + 1
+            named.append(x)
+            rest.remove(x)
+        order = named
+    order = order[:n]
     return sorted(order, key=lambda x: x["date"] + "-00" * (2 - x["date"].count("-")), reverse=True)
 
 

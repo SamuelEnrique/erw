@@ -437,6 +437,26 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         for own in ("Controlled by Michael Dorrell, its co-founder", "Run by a board of managers", "Majority-owned by Shell"):
             self.assertEqual(ST.owner_words({"owner": own, "owner_as": "owner"}), own + ".")
 
+    def test_the_year_is_told_from_its_start_and_holds_what_the_store_names(self):
+        import events as EV
+        import store_run as ST
+        import json
+        import tempfile
+        days = ["2026-02-28", "2026-03-18", "2026-05-02"] + [f"2026-1{m}-{k:02d}" for m in (0, 1, 2) for k in range(1, 9)]
+        lines = [{"date": d, "text": {"text": f"event of {d}", "sources": [f"S{i}"]}} for i, d in enumerate(days)]
+        offered = [{"date": d, "rank": 1, "ids": [f"S{i}"]} for i, d in enumerate(days)]
+        newest = EV.keep_first_rank(lines, offered, 6)
+        self.assertEqual(min(x["date"] for x in newest)[:7], "2026-12")
+        spread = [x["date"] for x in EV.keep_first_rank(lines, offered, 6, must={"event of 2026-03-18"})]
+        self.assertTrue({"2026-02-28", "2026-03-18", "2026-05-02"} <= set(spread))
+        self.assertEqual(spread, sorted(spread, reverse=True))
+        with tempfile.TemporaryDirectory() as d:
+            with open(d + "/must.json", "w", encoding="utf-8") as f:
+                json.dump({"lng": [{"date": "2026-02-28", "event": "The Strait"}]}, f)
+            got = ST.musts("lng", [{"date": "2026-02-28", "what": "The Strait of Hormuz closed."}, {"date": "2026-02-28", "what": "Another."}], d)
+            self.assertEqual([e["what"] for e in got], ["The Strait of Hormuz closed."])
+            self.assertEqual(ST.musts("ev", [], d), [])
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

@@ -402,6 +402,16 @@ def figures(key, events, checked_ids, folder=None):
     return [x for x in out if x not in acts] if len(out) - len(acts) >= 3 else out
 
 
+def musts(key, events, folder=None):
+    """The events the niche's year cannot be told without, named in lists/store/must.json by day and first words; [] when none are."""
+    path = os.path.join(folder or STORE, "must.json")
+    if not key or not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        want = json.load(f).get(key) or []
+    return [e for x in want for e in events or [] if e["date"] == x["date"] and e["what"].startswith(x["event"])]
+
+
 def tell_later(trends, later, events, checked_ids, log):
     """Each trend whose series a checked event carries further says so in its Fact, and takes the title written for it."""
     for x in later:
