@@ -18,6 +18,12 @@
    "what": "Net output of renewable diesel at US renewable fuels plants in the month, in thousand barrels, from January 2021. Imported fuel is not in it; fuel made here and later exported is. Renewable jet fuel is not in it. It is a volume of fuel in barrels, and cannot be set against EPA's volumes, which are in credits (RINs)."
   },
   {
+   "id": "erw:eia_retail_fuel_prices|eia:EMD_EPD2D_PTE_NUS_DPG|retail_price",
+   "title": "US retail price of highway diesel, weekly (EIA)",
+   "measure": "the pump price of diesel, the fuel renewable diesel and biodiesel replace",
+   "what": "The average price at US pumps of ultra low sulfur highway diesel, taxes included, in USD per gallon, by week. Renewable diesel and biodiesel are sold as diesel, so this price is the larger part of what their makers earn beside the credits. It is a pump price: a maker is paid the wholesale price, which is lower."
+  },
+  {
    "id": "erw:eia_biofuels_supply_monthly|eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL|biofuels_plant_net_production",
    "title": "Biodiesel made at US biofuels plants in the month (EIA)",
    "measure": "biodiesel made in the US",

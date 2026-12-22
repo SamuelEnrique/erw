@@ -292,6 +292,14 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
         self.assertEqual(out[0]["value"], "Buys a stake in Sempra Infrastructure. Also an owner or a backer of Port Arthur LNG, LLC, as that row says.")
         self.assertEqual(out[1]["value"], "Builds a plant.")
 
+    def test_a_series_cut_to_its_latest_values_says_so(self):
+        import run as R
+        s = {"freq": "P1W", "points": [("2025-06-02", 3.451), ("2025-12-15", 3.607), ("2026-09-21", 6.529), ("2026-12-14", 5.015)]}
+        e = {"id": "x", "source": "ERW", "span": "1994-03-21 to 2026-12-14"}
+        with mock.patch.object(R.sr, "pull", lambda *a, **k: s):
+            self.assertIn("of the 4 values read, from 2025-06-02; highest 6.529 in 2026-09-21; lowest 3.451 in 2025-06-02", R.values_of(e, lambda *_: None))
+            self.assertNotIn("values read", R.values_of(dict(e, span="2025-06-02 to 2026-12-14"), lambda *_: None))
+
     def test_a_price_told_in_parts_has_its_whole(self):
         import run as R
         cell = "4.56 billion in cash at closing, 4.14 billion and 1.20 billion in notes USD"

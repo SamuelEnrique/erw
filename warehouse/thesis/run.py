@@ -1886,8 +1886,12 @@ def values_of(e, log):
         near_ = [p for p in pts[:-1] if len(p[0]) == 10 and abs((dt.date.fromisoformat(p[0]) - day_).days) <= 7]
         before = min(near_, key=lambda p: abs((dt.date.fromisoformat(p[0]) - day_).days)) if near_ else None
     hi, lo = max(pts, key=lambda p: p[1]), min(pts, key=lambda p: p[1])
+    # chain 975 (the diesel price, weekly from 1994, "lowest 3.451 in 2025-06-02", of its latest 240 weeks alone; crude's weekly
+    # net imports the same): a series drawn from its latest values has the highest and the lowest of those, and says so
+    from_ = re.match(r"\d{4}(?:-\d\d)?", str(e.get("span") or ""))
+    cut_ = bool(from_) and from_.group(0) < pts[0][0][:len(from_.group(0))]
     return (f" values: latest {plain_num(last[1])} in {day(last[0])}" + (f", a year before {plain_num(before[1])}" if before else "")
-            + f"; highest {plain_num(hi[1])} in {day(hi[0])}; lowest {plain_num(lo[1])} in {day(lo[0])}")
+            + (f"; of the {len(pts)} values read, from {day(pts[0][0])}" if cut_ else "") + f"; highest {plain_num(hi[1])} in {day(hi[0])}; lowest {plain_num(lo[1])} in {day(lo[0])}")
 
 
 def shares_of(s, ws):
