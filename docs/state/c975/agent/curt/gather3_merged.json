@@ -1,0 +1,18 @@
+{
+ "kept": 29,
+ "dropped": [
+  {
+   "id": "c1.round",
+   "claim": "GridCARE: its latest funding round is Series A, USD 64 million, 2026-05-15, from led by Sutter Hill Ventures, with John Doerr, National Grid Partners and Future Energy Ventures",
+   "mark": "wrong",
+   "why": "The round, the sum and the investors stand, but the day is one late: 15 May 2026 is the day Future Energy Ventures put the text on its own site, and Latitude Media reported the closed round on 14 May 2026 (https://www.latitudemedia.com/news/gridcare-raises-oversubscribed-64-million-series-a/)."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital gets USD 10 million, USD 4.0 million of it at closing, and gives up its stakes in the two sites for minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.\" is still open as of 2026-12-03: The stakes pass only when each AI project is cleared to be built. Until then Soluna takes 75% of the free cash flow of the two Bitcoin sites, to recover USD 27.5 million it paid toward debt.",
+   "mark": "wrong",
+   "why": "The page does not say 'until then': it says Soluna now receives 75% of the free cash flow of the two sites to recover the USD 27.5 million it paid toward the Generate debt, and does not tie the end of that share to the AI projects being cleared to be built."
+  }
+ ],
+ "pointers": []
+}

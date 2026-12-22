@@ -1665,40 +1665,6 @@
    }
   },
   {
-   "name": "gap",
-   "figure": "47.7",
-   "what": "USD million between the two whole quotes for 100 MW, withdrawn against completed",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "bill_w"
-    ],
-    "b": [
-     "bill_c"
-    ]
-   }
-  },
-  {
-   "name": "cap20",
-   "figure": "25",
-   "what": "USD million of upgrades at which BPA's 20% charge reaches its cap",
-   "how": "a/(p/c)",
-   "in": {
-    "a": [
-     5,
-     "S69"
-    ],
-    "p": [
-     20,
-     "S69"
-    ],
-    "c": [
-     100,
-     "percent"
-    ]
-   }
-  },
-  {
    "name": "windsh",
    "figure": "32",
    "what": "percent, the mean quote of withdrawn projects against the average cost of a wind project of 2025",
@@ -1706,22 +1672,6 @@
    "in": {
     "a": [
      671,
-     "S65"
-    ],
-    "b": [
-     "wcap",
-     "2025"
-    ]
-   }
-  },
-  {
-   "name": "windshc",
-   "figure": "9",
-   "what": "percent, the mean quote of completed projects against the same",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     194,
      "S65"
     ],
     "b": [
@@ -1869,21 +1819,6 @@
     "b": [
      280,
      "S67"
-    ]
-   }
-  },
-  {
-   "name": "bpt",
-   "figure": "2.6",
-   "what": "times that figure stood to the average cost of a whole wind project of 2025",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "bpa"
-    ],
-    "b": [
-     "wcap",
-     "2025"
     ]
    }
   },
@@ -2163,22 +2098,6 @@
    }
   },
   {
-   "name": "pc6",
-   "figure": "119",
-   "what": "requests in PacifiCorp's Cluster 6, active and withdrawn",
-   "how": "a+b",
-   "in": {
-    "a": [
-     100,
-     "S46"
-    ],
-    "b": [
-     19,
-     "S46"
-    ]
-   }
-  },
-  {
    "name": "bzsec",
    "figure": "5.4",
    "what": "USD billion, security of the loads still to be studied at the required rate",
@@ -2219,22 +2138,6 @@
    }
   },
   {
-   "name": "nb",
-   "figure": "47",
-   "what": "USD million in the two rounds beside the niche",
-   "how": "a+b",
-   "in": {
-    "a": [
-     26,
-     "S115"
-    ],
-    "b": [
-     21,
-     "S116"
-    ]
-   }
-  },
-  {
    "name": "iashw",
    "figure": "25",
    "what": "percent of the active capacity in the lab's project file that had a signed agreement at the end of 2025",
@@ -2249,6 +2152,93 @@
      "2025"
     ]
    }
+  },
+  {
+   "name": "canot",
+   "figure": "286",
+   "what": "California requests of 2023 not filed again",
+   "how": "a-b",
+   "in": {
+    "a": [
+     541,
+     "S119"
+    ],
+    "b": [
+     255,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "cascore",
+   "figure": "78",
+   "what": "of those filed again, those that did not pass the scoring",
+   "how": "a-b",
+   "in": {
+    "a": [
+     255,
+     "S119"
+    ],
+    "b": [
+     177,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "caaft",
+   "figure": "32",
+   "what": "of those that passed the scoring, those that did not go on to study",
+   "how": "a-b",
+   "in": {
+    "a": [
+     177,
+     "S119"
+    ],
+    "b": [
+     145,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "f20kw",
+   "figure": "114",
+   "what": "USD per kW, the national rule's 20% charge at the leavers' mean quote",
+   "how": "a*m/(b*c)",
+   "in": {
+    "a": [
+     "f20_w"
+    ],
+    "m": [
+     1000000,
+     "dollars in a million"
+    ],
+    "b": [
+     100,
+     "MW, the size of the example project"
+    ],
+    "c": [
+     1000,
+     "kW in a MW"
+    ]
+   }
+  },
+  {
+   "name": "gtnet",
+   "figure": "252",
+   "what": "GW by which withdrawals exceeded new requests in 2025, GridTracker's count",
+   "how": "a-b",
+   "in": {
+    "a": [
+     733,
+     "S44"
+    ],
+    "b": [
+     481,
+     "S44"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -2258,7 +2248,7 @@
    "why": "these are the tests of a tariff as FERC's public order in EL26-39 states them (S47), read there word by word; no queue total, cost average or price of that operator is shown"
   },
   {
-   "said": "Two solar projects in PJM's queue were refused the return of USD 44.1 million",
+   "said": "PJM, a regional grid operator in the East, has its own rule: there two solar projects were refused",
    "why": "one public order of FERC on two named projects (S55): the deposits and the size are the order's own words; no total or average of that operator is shown"
   },
   {
@@ -2290,12 +2280,20 @@
    "why": "searched the words of every source that names the company for private, public, shareholder, investor and raised: none; S102 tells the founder and S47 and S55 its subsidiaries"
   },
   {
-   "said": "None of these pages gives a valuation or a purchase price, so what investors and buyers paid",
+   "said": "None of these pages gives a valuation or a purchase price",
    "why": "searched all sources for valuation, purchase price, valued at, terms and undisclosed: no hit in S5, S20, S35, S36, S38, S49, S50, S52, S61, S111, S115 or S116, which give the size of a round at most"
   },
   {
    "said": "- No total of what developers forfeit in a year, or have written off in queue deposits, was found",
    "why": "searched all sources for forfeit, write-off, written off, impairment, spend on software, market size and license fee: only the single deposit of S58 and the rule of S21, no total"
+  },
+  {
+   "said": "In PJM two solar projects saw their upgrades rise 75.3% and 57.7% after others left",
+   "why": "two named projects in one public order of FERC (S47), whose words give both rises and the operator's reason; no total or average of that operator is shown"
+  },
+  {
+   "said": "At the end of 2025 the queue held 993 GW of solar and wind, begun or not",
+   "why": "searched all sources for began or begun construction, started construction, under construction and safe harbor: S114 alone, on the rule and not on a count"
   }
  ]
 }

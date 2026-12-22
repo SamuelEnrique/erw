@@ -1785,22 +1785,6 @@
    }
   },
   {
-   "name": "wmavg",
-   "figure": "80",
-   "what": "WM, plan's cost for each plant, USD million",
-   "how": "1000*a/b",
-   "in": {
-    "a": [
-     1.6,
-     "S72"
-    ],
-    "b": [
-     20,
-     "S72"
-    ]
-   }
-  },
-  {
    "name": "bowlo",
    "figure": "65",
    "what": "Montauk Bowerman, low cost for each MMBtu a year, USD",
@@ -2300,22 +2284,6 @@
     "b": [
      0.8,
      "S40"
-    ]
-   }
-  },
-  {
-   "name": "size26",
-   "figure": "3.3",
-   "what": "cost of the cellulosic RINs required for 2026 at the year's average price so far, USD billion",
-   "how": "a*b",
-   "in": {
-    "a": [
-     1.36,
-     "S22"
-    ],
-    "b": [
-     "d3y",
-     "2026"
     ]
    }
   },

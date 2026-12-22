@@ -9,7 +9,7 @@
 | a5, b2 | margins before and after depreciation mixed | mended: one basis in finding 4, table and payback (23 and 3.8 years). The title of finding 4 changed: before depreciation the two are level |
 | a6, b6 | credit sales missing | mended: Aemetis 22.4, OPAL 23. Two other Aemetis sales told from the press |
 | a7, b6 | press turns waved at | mended: Divert, Sevana, the 45Z rule, the class action, each with paper and month |
-| a8, b11 | too long, repeated | mended in part: 18 events for 20, 16 capital rows for 23, "none applies" gone, [a] explained once. The mark stays wherever a sum is, as the brief asks |
+| a8, b11 | too long, repeated | mended in part: 17 events for 20, 17 capital rows for 23, "none applies" gone, [a] explained once. The mark stays wherever a sum is, as the brief asks |
 | a9 | five wordings | mended, all five |
 | a10 | Vanguard's plants partly Canadian | mended |
 | b1 | Montauk's trouble without its cause | mended: finding 7, section 7, with the repair's cost and order |

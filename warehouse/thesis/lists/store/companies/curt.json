@@ -1499,18 +1499,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Software that lets data centers move their load with the grid; its first full data center deployment, in California, cut use at CAISO's peak on a hot day, after sunset when solar output is gone",
+    "value": "Its Emerald Conductor software steers the computing jobs of an AI data center, and the power sources on its site, to lower the center's draw when the grid is under stress; it runs at an entire data center in California",
     "pages": [
-     "https://www.emeraldai.co/"
+     "https://emerald.ai/blog/emerald-ai-raises-150-million-series-a"
     ],
-    "said": "Counteracting the California Duck Curve Emerald's first multi-MW, full data center deployment cut power use during peak California CAISO demand on a hot summer day, reducing load after sunset when solar generation goes dark.",
+    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed while protecting the performance of critical AI workloads. ... deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain",
     "publisher": "Emerald AI",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_companies",
-     "day": "2026-12-21"
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
     },
-    "as_of": "2026"
+    "as_of": "2026-08-25"
    }
   },
   {
@@ -2657,6 +2657,96 @@
     },
     "as_of": "2026-12-11"
    }
+  },
+  {
+   "name": "GridCARE",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Sutter Hill Ventures (lead), John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... National Grid Partners and Future Energy Ventures; Laurene Powell Jobs‘ Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: the second reader marked what was found wrong: The round, the sum and the investors stand, but the day is one late: 15 May 2026 is the day Future Energy Ventures put the text on its own site, and Latitude Media reported the closed round on 14 May 2026 (https://www.latitudemedia.com/news/gridcare-raises-oversubscribed-64-million-series-a/)."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Its software models the state of the grid in real time to find spare capacity in the grid already built, so that a data center can connect in months rather than years",
+    "pages": [
+     "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/"
+    ],
+    "said": "unlocking capacity in the grid we’ve already built ... GridCare Energize ™ evaluates quadrillions of grid conditions in real time, modeling congestion, outages, weather, and demand variability simultaneously to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months",
+    "publisher": "Future Energy Ventures, an investor in GridCARE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-15"
+   }
+  },
+  {
+   "name": "IREN",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+    ],
+    "said": "Our Ordinary shares have been listed on the Nasdaq Global Select Market since November 17, 2021 under the symbol “IREN.”",
+    "publisher": "IREN",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: IREN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs data centers at Childress in the Texas Panhandle, a region with much renewable power, planned at 750 MW, on power bought at prices linked to the wholesale market; it is taking out its Bitcoin machines to make room for AI",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+    ],
+    "said": "During the year ended June 30, 2026, we commenced decommissioning Bitcoin mining hardware and reallocating power and data center capacity toward AI Cloud Services ... we procure electricity under market-based arrangements linked to wholesale energy prices. ... Childress, Texas, United States 750MW ... our Childress site is located in the Panhandle region of Texas, which generates significant renewable energy.",
+    "publisher": "IREN",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt 3",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-27"
+   }
   }
  ],
  "plants": [
@@ -2734,6 +2824,7 @@
   }
  ],
  "gaps": [
-  "Rune: round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025"
+  "Rune: round: the USD 40 million round of 16 September 2026 is on Rune's Business Wire release (20260916606335), which the reader could not open on three tries; Rune's own site and the sites of Spark, Union Square Ventures, Lowercarbon, Activate and Vestas Ventures give no sum. A Form D of April 2025 shows USD 4,749,999 of equity sold from 27 March 2025",
+  "GridCARE: round: the second reader marked what was found wrong: The round, the sum and the investors stand, but the day is one late: 15 May 2026 is the day Future Energy Ventures put the text on its own site, and Latitude Media reported the closed round on 14 May 2026 (https://www.latitudemedia.com/news/gridcare-raises-oversubscribed-64-million-series-a/)."
  ]
 }
