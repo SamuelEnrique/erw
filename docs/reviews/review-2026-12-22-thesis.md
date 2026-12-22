@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 13:13 UTC, 22 December: not ready.** All twelve niches have used their five tries, and none has
+**Where it stands at 13:23 UTC, 22 December: not ready.** All twelve niches have used their five tries, and none has
 reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium, time to connect and geothermal have 7 and 6.
 One reader in two said "show it", narrowly, of uranium's last two tries and of the last tries of time to connect, crude and geothermal; both readers said it of renewable
 gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
@@ -70,7 +70,7 @@ that count each niche may have five.
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
-| Geothermal | 6.5 and 6 | 7 and 6 | 5, the last | Its figures held. Both readers marked down TerraWave's round, whose investors only the press names (question 5). Also: a pending merger missing from its company's row and a company with a round of USD 54 million missing (an agent is on both now); an officer's share sale told without its trading plan, and a title that said "still below 2008" though 2026 is higher (both mended in code since) |
+| Geothermal | 6.5 and 6 | 7 and 6 | 5, the last | Its figures held. Both readers marked down TerraWave's round, whose investors only the press names (question 5). Also: a pending merger missing from its company's row and a company with a round of USD 54 million missing (both in the store since, and with them a cut of the merger's value from USD 4.5 to 3.15 billion that neither reader saw); an officer's share sale told without its trading plan, and a title that said "still below 2008" though 2026 is higher (both mended in code since) |
 | Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (what bp paid is in the store since; Divert's purchase is told by the press only); figures spelled in words (mended in code since) |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (in the store since) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
@@ -92,17 +92,17 @@ Each was taken from the news of the last twelve months, and each has current pub
 - **Renewable diesel and biodiesel made in the US.** New federal fuel volumes, the small refinery decisions and the rules of
   the 45Z credit all changed its economics this year.
 
-## What the store holds (13:13 UTC, 22 December)
+## What the store holds (13:23 UTC, 22 December)
 
 A cell counts only when a second reader opened its page and marked it right.
 
 | | Now | Still empty |
 |---|---|---|
-| Companies | 422, of which 397 have a status, an owner and a round, or "no round applies" | 25 |
+| Companies | 423, of which 398 have a status, an owner and a round, or "no round applies" | 25 |
 | Plants with an owner | 102 of 103 | 1: Rio Grande LNG, whose partners changed in July 2026 |
-| Events of the year | 980, of which 976 say where they stand now | 4 |
+| Events of the year | 985, of which 981 say where they stand now | 4 |
 
-Among the 397, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
+Among the 398, seven private companies publish no owner. Their cell names the founder and says the shareholders are not
 published. Whether that meets your bar is yours to say.
 
 Most of the empty cells are rounds or owners that only the press tells, or that no page states.

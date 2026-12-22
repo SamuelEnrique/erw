@@ -2294,6 +2294,55 @@
    }
   },
   {
+   "date": "2026-08-11",
+   "what": "A California Court of Appeal ruled that Imperial County must revise its environmental review of Controlled Thermal Resources' Hell's Kitchen geothermal and lithium project, on water and air, and that the county had consulted the affected tribes as state law requires. So says Earthworks, one of the two groups that sued.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Controlled Thermal Resources; Imperial County; Comite Civico del Valle; Earthworks",
+   "sources": [
+    {
+     "url": "https://earthworks.org/releases/appeals-court-decision-marks-a-win-for-public-health-air-and-water-in-imperial-valley/",
+     "title": "Appeals Court Decision Marks a Win for Public Health, Air and Water in Imperial Valley",
+     "page_age": "",
+     "passages": [
+      "August 12, 2026 ... California Court of Appeal requires revisions to review of water and air impacts of the Hell’s Kitchen lithium project ... A California Court of Appeal decision issued Tuesday requires Imperial County, California to revise its environmental review of Controlled Thermal Resources’ proposed Hell’s Kitchen geothermal and lithium project. ... Comite Civico del Valle and Earthworks filed suit ... The court also found that Imperial County followed the requirements under state law to consult with affected California Indian Tribes."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v25",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "August 12, 2026 ... California Court of Appeal requires revisions to review of water and air impacts of the Hell’s Kitchen lithium project ... A California Court of Appeal decision issued Tuesday requires Imperial County, California to revise its environmental review of Controlled Thermal Resources’ proposed Hell’s Kitchen geothermal and lithium project. ... Comite Civico del Valle and Earthworks filed suit ... The court also found that Imperial County followed the requirements under state law to consult with affected California Indian Tribes.",
+   "checked": {
+    "by": "second reader, geo_v25",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-02",
+    "what": "The court listed the ruling among its published opinions on 2 September 2026. No page read here says that the county has revised its review.",
+    "pages": [
+     "https://courts.ca.gov/opinion/published/2026-09-02/d085747"
+    ],
+    "said": "D085747 September 2, 2026 Comite Civico del Valle v. County of Imperial 8/11/26 CA4/1 4th District Court of Appeal, Division One Published Opinion",
+    "publisher": "California Courts",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v25",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-07-10",
    "what": "The Department of the Interior cancelled Invenergy's two offshore wind leases in the Gulf of Maine, by letters of 10 July 2026, under settlements signed on 12 June 2026.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
