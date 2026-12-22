@@ -247,7 +247,7 @@
     "class": "debt"
    },
    "gaps": [
-    "status: its own releases and site, and its filings with the Department of Energy of 2018, 2024, 2025, 1 July and 1 October 2026: they name holders and never say whether it is private or listed. The SEC's company and full-text searches are shut to automated reading. A news story calls it closely held: see press_only"
+    "status: the second reader marked what was found wrong: The page (DOE filing of 1 July 2026) says Delfin LNG is wholly owned by Delfin Midstream and that a MOL subsidiary took 3.18% of Delfin Midstream; it does not say that Delfin Midstream itself is privately held."
    ],
    "leads": [
     {
@@ -1409,8 +1409,8 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: the releases of 20 January, 13 July and 30 September 2026 call it privately held and name no holder; its own site's robots file could not be read (HTTP 403)",
-    "round: the second reader marked what was found wrong: The page holds the USD 500 million led by HPS for Texas LNG on 13 July 2026, but not that it is the latest: on 30 September 2026 Glenfarne itself announced a USD 50 billion-plus South Korean investment in Alaska LNG, of which it owns 75% (structure still to be finalized; https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf)."
+    "owner: the second reader marked what was found wrong: The page is an annual report for 2021, filed in 2022, and its title for Duval is old: Glenfarne's release of 30 September 2026 (alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf) calls him 'CEO and Founder of Glenfarne', not managing partner. The founding in 2011 stands.",
+    "round: glenfarnegroup.com refuses the reader (robots file, HTTP 403); its releases of 2026, the Department of Energy's dockets of Magnolia LNG and Alaska LNG and the SEC filings of its affiliates tell of no equity raised by the group itself"
    ],
    "leads": [],
    "role": {
@@ -1571,14 +1571,38 @@
   },
   {
    "name": "Stonepeak",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: stonepeak.com, its SEC ownership filings and Louisiana LNG's filing of May 2025 to the Department of Energy: none says how the firm is held",
-    "owner: the same pages name funds and general partners, not the firm's owners; the SEC's adviser register refuses the reader",
-    "round: the same pages: none"
-   ],
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1984149/000110465924109644/tm2426418d1_sc13da.htm"
+    ],
+    "said": "Stonepeak GP Investors Holdings Manager LLC is the general partner of Stonepeak GP Investors Upper Holdings LP. Mr. Dorrell serves as the sole member of Stonepeak GP Investors Holdings Manager LLC.",
+    "publisher": "Stonepeak (its filing of 17 October 2024 to the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Controlled by Michael Dorrell, its co-founder, chairman and chief executive, as sole member of the company at the head of its general partners",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1984146/000114036123033518/brhc20055610_sc13d.htm"
+    ],
+    "said": "Stonepeak GP Investors Holdings Manager LLC is the general partner of Stonepeak GP Investors Upper Holdings LP. Mr. Michael B. Dorrell is the Chairman, Chief Executive Officer, co-founder and sole member of Stonepeak GP Investors Holdings Manager LLC.",
+    "publisher": "Stonepeak (its filing of July 2023 to the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Infrastructure investor that holds 40% of Louisiana LNG Infrastructure and agreed to provide USD 5.7 billion for its foundation development.",
@@ -1765,9 +1789,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: its own site, Commonwealth LNG's filings of 15 and 24 June 2026 and Caturus's releases: none says whether it is private or who owns it",
-    "owner: its own site, Commonwealth LNG's filings of 15 and 24 June 2026 and Caturus's releases name no holder",
-    "round: no raising of its own in the span was found on its site or in Caturus's releases"
+    "status: the second reader marked what was found wrong: The page says Kimmeridge is a Delaware limited liability company run by a board of managers; it does not say that it is privately held, and the form of the company is no proof.",
+    "owner: the second reader marked what was found wrong: The page says the seven named people manage the company and that each is 'a Managing Member'; it does not say that they own it, alone or in what shares, nor that there are no other members.",
+    "round: not found on a primary page"
    ],
    "leads": [],
    "role": {
@@ -2673,15 +2697,12 @@
   }
  ],
  "gaps": [
-  "Delfin Midstream Inc.: status: its own releases and site, and its filings with the Department of Energy of 2018, 2024, 2025, 1 July and 1 October 2026: they name holders and never say whether it is private or listed. The SEC's company and full-text searches are shut to automated reading. A news story calls it closely held: see press_only",
-  "Glenfarne: owner: the releases of 20 January, 13 July and 30 September 2026 call it privately held and name no holder; its own site's robots file could not be read (HTTP 403)",
-  "Glenfarne: round: the second reader marked what was found wrong: The page holds the USD 500 million led by HPS for Texas LNG on 13 July 2026, but not that it is the latest: on 30 September 2026 Glenfarne itself announced a USD 50 billion-plus South Korean investment in Alaska LNG, of which it owns 75% (structure still to be finalized; https://alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf).",
-  "Stonepeak: status: stonepeak.com, its SEC ownership filings and Louisiana LNG's filing of May 2025 to the Department of Energy: none says how the firm is held",
-  "Stonepeak: owner: the same pages name funds and general partners, not the firm's owners; the SEC's adviser register refuses the reader",
-  "Stonepeak: round: the same pages: none",
-  "Kimmeridge: status: its own site, Commonwealth LNG's filings of 15 and 24 June 2026 and Caturus's releases: none says whether it is private or who owns it",
-  "Kimmeridge: owner: its own site, Commonwealth LNG's filings of 15 and 24 June 2026 and Caturus's releases name no holder",
-  "Kimmeridge: round: no raising of its own in the span was found on its site or in Caturus's releases",
+  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The page (DOE filing of 1 July 2026) says Delfin LNG is wholly owned by Delfin Midstream and that a MOL subsidiary took 3.18% of Delfin Midstream; it does not say that Delfin Midstream itself is privately held.",
+  "Glenfarne: owner: the second reader marked what was found wrong: The page is an annual report for 2021, filed in 2022, and its title for Duval is old: Glenfarne's release of 30 September 2026 (alaska-lng.com/wp-content/uploads/2026/09/2026-09-30-Glenfarne-Commerce-Press-Release-vf-web.pdf) calls him 'CEO and Founder of Glenfarne', not managing partner. The founding in 2011 stands.",
+  "Glenfarne: round: glenfarnegroup.com refuses the reader (robots file, HTTP 403); its releases of 2026, the Department of Energy's dockets of Magnolia LNG and Alaska LNG and the SEC filings of its affiliates tell of no equity raised by the group itself",
+  "Kimmeridge: status: the second reader marked what was found wrong: The page says Kimmeridge is a Delaware limited liability company run by a board of managers; it does not say that it is privately held, and the form of the company is no proof.",
+  "Kimmeridge: owner: the second reader marked what was found wrong: The page says the seven named people manage the company and that each is 'a Managing Member'; it does not say that they own it, alone or in what shares, nor that there are no other members.",
+  "Kimmeridge: round: not found on a primary page",
   "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
  ]
 }

@@ -314,7 +314,9 @@ def by_rule(capital, players=None, looked="", texts_of=None, today=None, log=Non
     # 2. new money leads, in the table
     lead_rows = [i for i, c in enumerate(classes) if is_new(c) and inside[i]]
     order = lead_rows + [i for i in range(len(rounds)) if i not in lead_rows]
-    if order != list(range(len(rounds))):
+    # chain 975 (six readers of six reports: "The Capital table is not in date order", "no visible order"): beside a checked
+    # store the lead names the largest of each kind of money and each row's kind says what it is, so the table keeps its dates
+    if order != list(range(len(rounds))) and not led:
         first_other = next(i for i in range(len(rounds)) if i not in lead_rows)
         moved = [i for i in lead_rows if i > first_other]
         did("rows ordered", f"{len(moved)} row(s) of new money moved above {_name(rounds[first_other])}'s row ({shown[first_other]})",

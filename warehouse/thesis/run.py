@@ -1760,13 +1760,40 @@ def on_the_niche(pol, niche, fit, log, store):
     return left
 
 
+_PART = r"\d[\d,]*(?:\.\d+)? (?:million|billion)"
+
+
+def whole_price(amount):
+    """Chain 975 (both LNG readers of try 3: Commonwealth's USD 9.75 billion led as the largest deal above Sempra's "4.56
+    billion in cash at closing, 4.14 billion and 1.20 billion in notes USD", USD 9.90 billion): the sum of an amount told in
+    its parts, in millions; None when the cell gives one amount, or one amount and a part of it."""
+    if not isinstance(amount, str) or re.search(r"\b(?:of which|includ|part of|out of|up to|valu|raised|from|to|or|reduced|cut|then)\b", amount) or re.search(r"[€£]|\b(?:EUR|GBP|CAD|AUD)\b", amount):
+        return None
+    parts = re.findall(_PART, amount)
+    if len(parts) < 2 or not re.search(r"\bUSD\b", amount):
+        return None
+    return round(sum(float(p.split()[0].replace(",", "")) * (1000 if p.endswith("billion") else 1) for p in parts), 2)
+
+
+def in_parts(row, log):
+    """An amount in parts, its whole first and its currency once: "USD 9.90 billion: 4.56 billion in cash at closing, 4.14 billion
+    and 1.20 billion in notes"."""
+    n = whole_price(row.get("amount"))
+    if not n or re.match(r"USD [\d.,]+ (?:million|billion):", row["amount"]):
+        return row
+    words = f"{n / 1000:.2f} billion" if n >= 1000 else f"{n:g} million"
+    said = re.sub(r"\s{2,}", " ", re.sub(r"\bUSD\b", "", row["amount"])).strip(" ,")
+    log(f"    capital: an amount told in parts has its whole: {row['company']}, USD {words}")
+    return dict(row, amount=f"USD {words}: {said}")
+
+
 def lead_of_rows(rounds, log):
     """Chain 975 (every rehearsal's writer: "Among the public money found is in federal loans", "Among the new money is
     Aemetis Biogas' amendment", a lead that cited pages of other rows): the Capital lead of a niche with a checked store,
     written from the table under it: its largest private round, its largest public award, its largest other deal, each by
     the row's own words and pages. "Below" is all it claims."""
     def of(rows, name):
-        best = max(((max(usd_amounts(x["amount"]) or [0]), x) for x in rows), key=lambda t: t[0], default=(0, None))
+        best = max(((whole_price(x["amount"]) or max(usd_amounts(x["amount"]) or [0]), x) for x in rows), key=lambda t: t[0], default=(0, None))
         if not best[0]:
             return None
         x = best[1]
@@ -1775,7 +1802,8 @@ def lead_of_rows(rounds, log):
         if name.startswith("public") and len(same_) > 1:      # chain 975 (uranium: one of three awards of USD 900 million named as the largest)
             return (f"The largest {name.split(',')[0].replace('award or loan', 'awards or loans').replace('commitment', 'commitments')} below are of {re.sub('^(.*) USD$', 'USD ' + chr(92) + '1', x['amount'])} each, "
                     f"in {' and '.join(months_)}: {', '.join(y['company'] for y in same_[:-1])} and {same_[-1]['company']}.", dict(x, sources=list(dict.fromkeys(i for y in same_ for i in y["sources"][:1]))))
-        amount = re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", x["amount"])
+        whole_ = whole_price(x["amount"])
+        amount = f"USD {whole_ / 1000:.2f} billion in all" if whole_ and whole_ >= 1000 else f"USD {whole_:g} million in all" if whole_ else re.sub(r"^((?:up to|more than|over|about|nearly|almost|at least|approximately) )?(.*) USD$", r"\1USD \2", x["amount"])
         when = iso_in_words(str(x["date"]))
         when = when.split(" ", 1)[1] if re.match(r"\d{1,2} [A-Z]", when) else when
         who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named", x["investors"]) else ""
@@ -1787,7 +1815,8 @@ def lead_of_rows(rounds, log):
         # chain 975 (both renewable gas readers: "the largest deal" of USD 180 million above a row of no stated amount, USD 400 million)
         silent = " with its amount stated" if any(not isinstance(y.get("amount"), str) or not usd_amounts(y["amount"]) for y in rounds) else ""
         if re.match(r"(?:acquisition|purchase) of (?:the|its|a|an) ", kind) or re.match(r"acquisition\b", kind, re.I):      # "Tallgrass Energy's crude oil business': acquisition ..., from Enbridge"
-            return (f"The largest {name.split(',')[0]} below{silent} is the acquisition of {x['company']}{who.replace(', from ', ' by ')}, {amount} in {when}.", x)
+            part_ = re.match(r"acquisition of (an? [^,;]*?(?:interest|stake|share))\b", kind, re.I)      # "the acquisition of Sempra Infrastructure Partners", of 45% of it
+            return (f"The largest {name.split(',')[0]} below{silent} is the acquisition of {part_.group(1) + ' in ' if part_ else ''}{x['company']}{who.replace(', from ', ' by ')}, {amount} in {when}.", x)
         return (f"The largest {name.split(',')[0]} below{silent}{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {x['company']}{"'" if x['company'].endswith('s') else "'s"}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
@@ -6009,7 +6038,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     report = {"version": REPORT_VERSION, "niche": niche, "stage": stage, "geography": geography, "built": ip.utc_iso(dt.datetime.now(dt.timezone.utc)),
               "sources": [], "scope": scope, "trends": trends,
               "landscape": {"fact": {"text": "", "sources": []}, "rule": "", "companies": []}, "funnel": {"stages": [], "companies": []}, "pipeline": {"companies": []},
-              "capital": {"fact": (lead_of_rows(rounds, log) if getattr(r, "store_rows", None) else None) or public_offering_not_private(financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), rounds, log), "rounds": [buyers_words(x) for x in rounds]},
+              "capital": {"fact": (lead_of_rows(rounds, log) if getattr(r, "store_rows", None) else None) or public_offering_not_private(financings_word(lead_sources_of_rows(capital_lead(gone_named(no_rows_talk(found_not_largest(largest_checked(F(T(w.get("capital", "") or cap["fact"], cap_ids or cap["fact_sources"], "capital fact")), rounds, changed, log), log), log), log, rounds), rounds, log), rounds, log), rounds, log), rounds, log), "rounds": [in_parts(buyers_words(x), log) if getattr(r, "store_rows", None) else buyers_words(x) for x in rounds]},
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}

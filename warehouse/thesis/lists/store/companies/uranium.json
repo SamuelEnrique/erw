@@ -210,18 +210,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Is developing a laser enrichment plant at Paducah, Kentucky. It would first turn the government's depleted stockpile into up to 5 million pounds a year of natural-grade uranium for up to 30 years, with first commercial operations aimed at by 2030; about USD 600 million has been invested in it over 20 years.",
+    "value": "Holds the NRC licence, issued on 30 November 2026, to build and run a laser enrichment plant at Paducah, Kentucky, for up to 2,000 tonnes a year of natural-grade uranium and 6 million SWU a year of enrichment. It would start by enriching over 200,000 tonnes of the government's depleted stock; its technology is still to be shown at full scale.",
     "pages": [
-     "https://clients3.weblink.com.au/pdf/SLX/03149163.pdf"
+     "https://www.silex.com.au/silex-technology/global-laser-enrichment/"
     ],
-    "said": "potential production of up to 5 million lbs p.a. ... Paducah, KY ... ~US$600m invested in GLE over 20 years ... Production of up to 5 million pounds natural grade ... annually for up to 30 years ... Aim to commence ... initial commercial ... operations by 20301",
+    "said": "remain focused on the TRL-7 program, which will result in the detailed design and demonstration of the SILEX technology with full-scale production equipment ... acquisition of over 200,000 metric tonnes of depleted tails owned by the DOE, provides the feedstock ... On 30 November 2026, the US Nuclear Regulatory Commission (NRC) issued GLE a full licence under 10 CFR Part 70, which authorises the construction and operation of the planned PLEF in Paducah, Kentucky. ... annual production of up to 2,000 MTU of natural UF6 and up to 6 million units of enrichment (i.e., Separative Work Units (SWU)) to produce LEU",
     "publisher": "Silex Systems (its majority owner)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v5",
      "day": "2026-12-22"
     },
-    "as_of": "2026-10-16"
+    "as_of": "2026-11-30"
    }
   },
   {
@@ -254,22 +254,22 @@
     "as": "investors"
    },
    "round": {
-    "value": "growth, not disclosed",
+    "value": "growth investment, not disclosed",
     "pages": [
      "https://antifund.com/"
     ],
-    "said": "General Matter Nuclear fuel infrastructure. Invested 2026",
-    "publisher": "Anti Fund (an investor)",
+    "said": "General Matter Nuclear fuel infrastructure. Invested 2026·Growth",
+    "publisher": "Anti Fund (an investor in General Matter)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_s1",
      "day": "2026-12-22"
     },
     "date": "2026",
-    "kind": "growth",
+    "kind": "growth investment",
     "amount": "not disclosed",
     "investors": "Anti Fund",
-    "class": "investment"
+    "class": "equity round"
    },
    "gaps": [],
    "leads": [
@@ -376,18 +376,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns the Metropolis, Illinois, plant, the only one in the United States that turns uranium into hexafluoride for enrichment. The plant stood idle from 2017 to 2023 and had about USD 2.2 billion of orders at the end of 2025.",
+    "value": "Sells uranium conversion services, the step that turns uranium concentrate into the gas that enrichment plants take in. Orders of its nuclear business stood at USD 2.6 billion when it reported on 4 November 2026; nuclear sales were USD 66 million in the third quarter of 2026, up 4% on a year before.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000008/sols-20251231.htm"
+     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000098/exhibit991-earningsrelease.htm"
     ],
-    "said": "After a temporary production halt from 2017 to mid-2023 ... we restarted operations in 2023 ... with approximately $2.2 billion in backlog orders as of December 31, 2025 ... Because the AES Facility is the sole domestic facility producing uranium hexafluoride gas",
-    "publisher": "Solstice Advanced Materials (annual report to the SEC)",
+    "said": "MORRIS PLAINS, N.J., November 4, 2026 ... Nuclear 66 63 4% ... Nuclear revenues increased 4% in the third quarter of 2026 compared to the third quarter of 2025. ... Demand for the Company’s conversion services continues to be robust, with the backlog for Nuclear now at $2.6 billion.",
+    "publisher": "Solstice Advanced Materials (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v5",
      "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-11-04"
    }
   },
   {
@@ -861,7 +861,20 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Founded by Mike Chilton, its chief executive; its shareholders are not published",
+    "pages": [
+     "https://www.fluxpointenergy.com/"
+    ],
+    "said": "said Mike Chilton, Founder & CEO of FluxPoint Energy.",
+    "publisher": "FluxPoint Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": {
     "value": "seed, not disclosed",
     "pages": [
@@ -880,9 +893,7 @@
     "investors": "",
     "class": "equity round"
    },
-   "gaps": [
-    "owner: its two PR Newswire releases (26 March and 10 November 2026) and fluxpointenergy.com (home, about, news) name no investor; no Form D under its name in EDGAR's company index, 2022 to 2026"
-   ],
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Plans a new US uranium conversion plant of 10,000 tonnes of uranium a year, with commercial operation targeted for 2031.",
@@ -1102,21 +1113,21 @@
     "as": "investors"
    },
    "round": {
-    "value": "private placement, USD 105 million closed, with more than USD 45 million of further commitments announced on 14 December 2026",
+    "value": "private placement, more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm"
+     "https://www.sec.gov/Archives/edgar/data/1997377/000127956926001147/ex991.htm"
     ],
-    "said": "DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million. ... As its largest shareholder ... DISA Uranium is backed by a broad consortium of strategic and institutional investors with expertise across nuclear energy, mining and technology including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten",
+    "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million. ... including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten",
     "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v5",
+     "day": "2026-12-22"
     },
-    "date": "2026-08-19",
+    "date": "2026-12-14",
     "kind": "private placement",
-    "amount": "USD 105 million closed, with more than USD 45 million of further commitments announced on 14 December 2026",
-    "investors": "IsoEnergy (the largest shareholder), Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten; the further commitments are from Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
+    "amount": "more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December",
+    "investors": "IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs, Veriten, Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
     "class": "investment"
    },
    "gaps": [],
@@ -1526,10 +1537,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: DCVC's own page for Radiant (https://www.dcvc.com/companies/radiant/) lists a later Axios report of 7 January 2026, 'Radiant boosts round to $350M', so the figure and date of 17 December 2025 are not the latest state of the round (the Axios page itself answers 403)."
-   ],
+   "round": {
+    "value": "Series D, more than USD 300 million, as announced on 17 December 2025",
+    "pages": [
+     "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding"
+    ],
+    "said": "December.17.2025 ... has successfully closed a Series D financing raising more than $300 million to advance its mission of developing mass-produced nuclear microreactors. The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors. Orrick advised Radiant.",
+    "publisher": "Orrick (Radiant's counsel in the round)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v5",
+     "day": "2026-12-22"
+    },
+    "date": "2025-12-17",
+    "kind": "Series D",
+    "amount": "more than USD 300 million, as announced on 17 December 2025",
+    "investors": "led by Draper Associates and Boost VC, with existing investors",
+    "class": "equity round"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Developer of the portable Kaleidos microreactor that has signed a multi-year contract to buy HALEU from Centrus, with deliveries to begin before the end of the decade and payments in advance.",
@@ -1851,10 +1877,8 @@
   }
  ],
  "gaps": [
-  "FluxPoint Energy: owner: its two PR Newswire releases (26 March and 10 November 2026) and fluxpointenergy.com (home, about, news) name no investor; no Form D under its name in EDGAR's company index, 2022 to 2026",
   "Nusano: owner: the store holds this cell; not one to mend",
   "Nusano: round: the store holds this cell; not one to mend",
-  "Radiant: round: the second reader marked what was found wrong: DCVC's own page for Radiant (https://www.dcvc.com/companies/radiant/) lists a later Axios report of 7 January 2026, 'Radiant boosts round to $350M', so the figure and date of 17 December 2025 are not the latest state of the round (the Axios page itself answers 403).",
   "Uranium Digital: round: its investor Blockchain Capital tells its investment and no sum, series or day; the company's site tells no round. Press only: see press_only."
  ]
 }

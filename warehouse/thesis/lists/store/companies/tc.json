@@ -16,16 +16,16 @@
   {
    "name": "PJM Interconnection, L.L.C.",
    "status": {
-    "value": "Private",
+    "value": "Nonprofit",
     "pages": [
-     "https://services.pjm.com/annualreport2025/assets/PJM_2025_Financial-Report.pdf"
+     "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/pjm-at-a-glance.ashx"
     ],
-    "said": "PJM is a limited liability, nonstock company incorporated in the state of ... PJM operates independently from its members",
+    "said": "PJM operates as a nonprofit. It is an independent, federally regulated organization headquartered near Valley Forge, Pennsylvania.",
     "publisher": "PJM Interconnection",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -42,10 +42,11 @@
     },
     "as": "owner"
    },
-   "round": null,
-   "gaps": [
-    "round: PJM is a nonstock company whose members do not buy their interests (its 2025 financial report and its July 2024 court disclosure), so there is no equity round to give, and none of the kinds a private company may give fits it"
-   ],
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -211,19 +212,59 @@
   },
   {
    "name": "California ISO",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
-    "owner: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
-    "round: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate"
-   ],
-   "leads": []
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/iso-board-of-governors-approves-2025-2026-transmission-plan"
+    ],
+    "said": "The California Independent System Operator (ISO) is a nonprofit public-benefit corporation",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Grid operator that studies new power plants in clusters before they connect to its grid; it told FERC in June 2026 that 301 projects were active in its queue",
+    "pages": [
+     "https://www.caiso.com/documents/jun-5-2026-tariff-amendment-interconnection-process-enhancements-5-er26-2747.pdf"
+    ],
+    "said": "The California Independent System Operator Corporation (CAISO) submits these tariff amendments to enhance its interconnection procedures. ... Of the 301 active projects in queue, 45 are currently subject to the commercial viability criteria. ... because of the nature of the cluster study process",
+    "publisher": "California ISO (its filing to FERC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-06-05"
+   }
   },
   {
    "name": "Tapestry",
-   "status": null,
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.tapestryenergy.com/en"
+    ],
+    "said": "From X, Alphabet's innovation lab ... Tapestry is a group within Google applying AI to the electric grid.",
+    "publisher": "Tapestry",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    }
+   },
    "owner": {
     "value": "Google, through X, its Moonshot Factory",
     "pages": [
@@ -238,11 +279,11 @@
     },
     "as": "owner"
    },
-   "round": null,
-   "gaps": [
-    "status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
-    "round: a group within Google: no page gives a round, and none is to be expected"
-   ],
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -272,20 +313,25 @@
   },
   {
    "name": "Grid United",
-   "status": {
-    "value": "Private",
+   "status": null,
+   "owner": {
+    "value": "Co-founded by John Arnold, its chairman; its shareholders are not published",
     "pages": [
-     "https://www.linkedin.com/company/grid-united",
-     "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower"
+     "https://www.arnoldventures.org/people/john-arnold"
     ],
-    "from": "docs/state/c930/reports/tc_try5.md",
-    "said": "| Grid United | | Private |"
+    "said": "John is co-founder and chairman of Grid United, a developer of interregional, high-voltage transmission projects",
+    "publisher": "Arnold Ventures (the page of Grid United's chairman)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
    },
-   "owner": null,
    "round": null,
    "gaps": [
-    "owner: gridunited.com (about, news) and its chief executive's testimony to the House name no owner; only the press names a backer",
-    "round: gridunited.com gives none; no Form D found"
+    "status: the second reader marked what was found wrong: The page is John Arnold's biography: co-founder and chairman of Grid United, a developer; it does not say the company is privately held.",
+    "round: gridunited.com, its founders' pages and the SEC's name list give no equity round; only the press tells of its chairman's money"
    ],
    "leads": [
     {
@@ -807,20 +853,25 @@
   },
   {
    "name": "GridUnity",
-   "status": {
-    "value": "Private",
+   "status": null,
+   "owner": {
+    "value": "Founded by Brian Fitzsimons, its chief executive; its shareholders are not published",
     "pages": [
-     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
-     "https://www.linkedin.com/company/gridunity"
+     "https://www.gridunity.com/resources/canary-media-this-doe-backed-software-is-helping-to-unclog-the-grid"
     ],
-    "from": "docs/state/c930/reports/tc_try5.md",
-    "said": "| GridUnity | | Private |"
+    "said": "GridUnity and Founder/CEO Brian Fitzsimons",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
    },
-   "owner": null,
    "round": null,
    "gaps": [
-    "owner: gridunity.com, its about page and every release it lists to 13 October 2026 name no owner or investor",
-    "round: its releases tell only of a USD 45 million matching federal grant, which is not equity; no equity round on its own pages"
+    "status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
+    "round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026"
    ],
    "leads": [
     {
@@ -1776,15 +1827,9 @@
  ],
  "plants": [],
  "gaps": [
-  "PJM Interconnection, L.L.C.: round: PJM is a nonstock company whose members do not buy their interests (its 2025 financial report and its July 2024 court disclosure), so there is no equity round to give, and none of the kinds a private company may give fits it",
-  "California ISO: status: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
-  "California ISO: owner: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
-  "California ISO: round: the same body as the store's row California Independent System Operator Corporation (CAISO), whose cells are filled and checked: this row is a duplicate",
-  "Tapestry: status: tapestryenergy.com calls it 'a group within Google', not a company: none of the statuses fits",
-  "Tapestry: round: a group within Google: no page gives a round, and none is to be expected",
-  "Grid United: owner: gridunited.com (about, news) and its chief executive's testimony to the House name no owner; only the press names a backer",
-  "Grid United: round: gridunited.com gives none; no Form D found",
-  "GridUnity: owner: gridunity.com, its about page and every release it lists to 13 October 2026 name no owner or investor",
-  "GridUnity: round: its releases tell only of a USD 45 million matching federal grant, which is not equity; no equity round on its own pages"
+  "Grid United: status: the second reader marked what was found wrong: The page is John Arnold's biography: co-founder and chairman of Grid United, a developer; it does not say the company is privately held.",
+  "Grid United: round: gridunited.com, its founders' pages and the SEC's name list give no equity round; only the press tells of its chairman's money",
+  "GridUnity: status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
+  "GridUnity: round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026"
  ]
 }

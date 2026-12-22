@@ -187,6 +187,13 @@ def owner_words(row):
         return row["owner"].strip()[:1].upper() + row["owner"].strip()[1:].rstrip(".") + "."
     head = "Backed by " if row["owner_as"] == "investors" else "Owned by "
     who = re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".")
+    # chain 975 (both home solar readers: "Backed by Wellington Management, ... and Amazon's Alexa Fund are backers it names.",
+    # "Owned by ARC Energy Fund 9 ..., with their co-investors, hold the majority"): names alone follow the head words; a cell
+    # that is a sentence of its own stands as one
+    who = re.sub(r",? (?:is|are) (?:(?:its|the) )?(?:latest |named )?(?:backers?|investors?|shareholders)\b(?: (?:it|the company|its own page) (?:names|named|has announced))?$", "", who)
+    main_ = re.sub(r"\b(?:which|that|who|where|when)\b[^,;]*", " ", re.sub(r"\([^)]*\)", " ", who.split(";")[0]))
+    if re.search(r"\b(?:holds?|owns?|leads?|is|are) (?:the |a |an |its |\d)", main_) and not re.match(r"(?:its|a|an|the) [a-z]", who, re.I):
+        return who[:1].upper() + who[1:] + "."
     who = re.sub(r"^(Local|Regional|Private|Funds|Members|Former|Individual|Farmers?|Employees|Several|Other|Most|All|Unit holders|Shareholders)\b(?= [a-z])", lambda m: m.group(1)[:1].lower() + m.group(1)[1:], who)
     return head + re.sub(r"^(?:(?=An? )(An?)|(The|Its|Their)(?= [a-z]| [A-Z][A-Za-z]* (?:government|state|family|public)\b| (?:State|Government|Republic|Kingdom) of))", lambda m: m.group(0).lower(), who) + "."
 
@@ -352,7 +359,7 @@ def figures(key, events, checked_ids, folder=None):
         if e is None:
             continue
         what, now = sy.plain(e["what"]), sy.stands(e)
-        if not re.search(r"\b20\d\d\b", what):      # queue try 3: "Texas's interconnection rule for large loads took effect.", with no day
+        if not re.search(r"\b20\d\d\b", re.sub(r"\b(?:No\.|Order|Act of|for) 20\d\d\b|\b20\d\d(?:-20\d\d)? (?:edition|plan|transmission)", " ", what)):      # "Order No. 2023" is no date (both queue readers); queue try 3: "Texas's interconnection rule for large loads took effect.", with no day
             what = what.rstrip(". ") + f" ({sy.in_words(e['date'])})."
         add = bool(now) and not sy.told(what, now)
         out.append({"text": what + (" " + now if add else ""), "sources": list(dict.fromkeys(list(e["ids"]) + (list((e.get("state") or {}).get("ids") or []) if add else []))), "ev": e})
@@ -441,8 +448,32 @@ def stand(players, got, corp_keys, log, asked=()):
         if x["status"] != "Public" and (x["round"] or x["status"] == "Private"):
             q["round"] = x["round"] or NO_ROUND_FOUND
         out.append(q)
+    out = named_as_owner(out, got, corp_keys, log)
     if kinds:      # the writer's order, a company it did not name after the last
         out.sort(key=lambda p: next((kinds[y["name"]][0] for y in [match(p["name"], got, corp_keys)] if y and y["name"] in kinds), 999))
+    return out
+
+
+def named_as_owner(players, got, corp_keys, log):
+    """Chain 975 (both LNG readers of try 3: "KKR: the row omits the 42% of Port Arthur Phase 1 that the report's Port Arthur
+    LNG, LLC row states"; Global Infrastructure Partners the same): a holder's row points to the rows that name it as an
+    owner, so that a reader can follow the money both ways. It claims no share: the other row gives it."""
+    out = []
+    for p in players:
+        core = re.sub(r"\s*\([^)]*\)", "", p["name"]).strip()
+        core = re.sub(r",? (?:Inc\.?|LLC|L\.?P\.?|LP|Corp\.?|Corporation|plc|PLC|Ltd\.?|Limited|Partners|Infrastructure|SE|S\.?A\.?|Company|Co\.?|Energy|Group|Holdings)$", "", core).strip() if len(core.split()) > 1 else core
+        value = p.get("value") if isinstance(p.get("value"), str) else ""
+        rows_ = []
+        for x in got:
+            if len(core) < 3 or x["name"] == p["name"] or not x["owner"] or not (x["role"] and x["status"]) or core.lower() in x["name"].lower():
+                continue
+            if re.search(rf"(?<![\w-]){re.escape(core)}(?![\w-])", x["owner"]) and re.sub(r",? (?:LLC|Inc\.?|L\.P\.|LP)$", "", x["name"]) not in value:
+                rows_.append(x["name"])
+        if rows_ and value:
+            said = ", ".join(rows_[:-1]) + (" and " if len(rows_) > 1 else "") + rows_[-1] if len(rows_) <= 5 else ", ".join(rows_[:4]) + f" and {len(rows_) - 4} more"
+            p = dict(p, value=value.rstrip() + f" Also an owner or a backer of {said}, as {'that row says' if len(rows_) == 1 else 'their rows say'}.")
+            log(f"    store: {p['name']}: named as an owner in {len(rows_)} other row(s), and its own row says so")
+        out.append(p)
     return out
 
 

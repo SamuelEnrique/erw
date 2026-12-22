@@ -1,0 +1,10 @@
+{
+ "by": "second reader, biodiesel s1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page is a Form D of NEXT Renewable Fuels, Inc. for notes and warrants: an exempt offering does not prove a company private, and the page does not hold the name NXTClean Fuels. The SEC's record of its filings (data.sec.gov/submissions/CIK0001755471.json) shows no ticker and only Forms D, which is better support but is not the page cited."
+  }
+ }
+}

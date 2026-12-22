@@ -646,6 +646,55 @@
    }
   },
   {
+   "date": "2026-11-02",
+   "what": "International Seaways completed its purchase of Bruton Limited, which brought it one very large crude carrier at sea and three being built. It issued about 1.6 million of its shares in October for part of Bruton and expected to issue about 1.1 million more and pay some cash. USD 279 million was still to be paid to the builders of the three ships.",
+   "kind": "acquisition or merger",
+   "rank": 2,
+   "parties": "International Seaways, Bruton Limited",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123078/insw-20260930x10q.htm",
+     "title": "International Seaways' quarterly report for the three months to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "The Exchanges closed on October 20 and 21, 2026 with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton, with Bruton surviving the merger as an indirect wholly owned subsidiary of INSW ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock and the payment of cash ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Exchanges closed on October 20 and 21, 2026 with the issuance of approximately 1.6 million shares of INSW Common Stock. ... on November 2, 2026, Merger Sub merged with and into Bruton, with Bruton surviving the merger as an indirect wholly owned subsidiary of INSW ... with the issuance of approximately 1.1 million additional shares of INSW Common Stock and the payment of cash ... one 2026-built, scrubber-fitted, dual-fuel (LNG) VLCC and three VLCC newbuildings ... The remaining commitments on the contracts for the construction of the three VLCC newbuilds total $279 million",
+   "checked": {
+    "by": "second reader, crude_v2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The purchase is complete. The ship at sea is hired out at USD 95,000 a day until April 2027, and the one due in November 2026 at USD 107,000 a day for 12 months.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1679049/000110465926123058/tm2629068d1_ex99-1.htm"
+    ],
+    "said": "The completion of the Bruton transaction demonstrates our disciplined approach to deploying capital ... The VLCC currently on the water is contracted at $95,000 per day for a firm period ending April 2027. The second scrubber-fitted, dual-fuel (LNG) VLCC scheduled for delivery in November 2026 has secured a 12 month time charter at a rate of $107,000 per day.",
+    "publisher": "International Seaways",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-30",
    "what": "The appeals court's judgment against the approval of the Texas GulfLink port took effect, when the court issued its mandate.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1625,7 +1674,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-08-12",
+    "what": "A federal appeals court vacated the decision that had approved the port and sent the application back to the government.",
+    "pages": [
+     "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf"
+    ],
+    "said": "FILED August 12, 2026 ... Accordingly, we grant the petition for review, vacate the record of decision (“ROD”) approving Texas GulfLink’s application, and remand for further proceedings.",
+    "publisher": "US Court of Appeals for the Fifth Circuit",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v2",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2265,7 +2326,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-08-12",
+    "what": "A federal appeals court vacated the decision approving the port's application and sent it back, because the port's area, properly drawn, would cross another deepwater port's pipeline.",
+    "pages": [
+     "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf"
+    ],
+    "said": "FILED August 12, 2026 ... Texas GulfLink’s application area, properly drawn, would intersect with another deepwater port’s pipeline, violating the DWPA’s requirement that there be only one deepwater port per application area. Accordingly, we grant the petition for review, vacate the record of decision (“ROD”) approving Texas GulfLink’s application, and remand for further proceedings.",
+    "publisher": "US Court of Appeals for the Fifth Circuit",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v2",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2370,8 +2443,5 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": [
-  "2026-05-05 Sentinel Midstream announced the start of construction of Texas: told once, and no later held line says where it stands",
-  "2026-02-03 The Transportation Department announced a federal license for Texas: told once, and no later held line says where it stands"
- ]
+ "gaps": []
 }

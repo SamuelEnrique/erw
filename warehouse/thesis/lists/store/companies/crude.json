@@ -699,20 +699,20 @@
     "as": "owner"
    },
    "round": {
-    "value": "Purchase of shares by a new investor, over $1.5bn",
+    "value": "Purchase of shares in the company by a new investor, over USD 1.5 billion",
     "pages": [
      "https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
     ],
-    "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company.",
+    "said": "London, 20 November 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. ... The investment brings Sixth Street on board as a partner for Kpler's next phase of growth",
     "publisher": "Kpler",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 2",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v2",
+     "day": "2026-12-22"
     },
     "date": "2026-11-20",
-    "kind": "Purchase of shares by a new investor",
-    "amount": "over $1.5bn",
+    "kind": "Purchase of shares in the company by a new investor",
+    "amount": "over USD 1.5 billion",
     "investors": "Sixth Street",
     "class": "investment"
    },

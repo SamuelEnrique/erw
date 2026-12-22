@@ -896,6 +896,55 @@
    }
   },
   {
+   "date": "2026-10-28",
+   "what": "WM, whose RNG comes from its landfills, booked USD 60 million of Section 45Z clean fuel credits in the nine months to 30 September 2026: USD 33 million for the gas made and sold in those months and USD 27 million for 2025. It expects as much as USD 225 million in all through 2029.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "WM",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/823768/000162828026067830/wm-20260930.htm",
+     "title": "WM, Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "we have invested in building landfill gas-to-energy facilities ... Our RNG facilities in the U.S. qualify for investment tax credits and clean fuel production tax credits, pursuant to Sections 48 and 45Z of the Internal Revenue Code ... During the three and nine months ended September 30, 2026, we recognized a reduction in our income tax expense of $16 million and $60 million, respectively, related to clean fuel production tax credits from our RNG production and sales activity, with $33 million attributable to production and sales during the nine months ended September 30, 2026 and $27 million attributable to 2025 operations. ... We expect our cumulative benefit from this clean fuel production tax credit to be as much as $225 million through 2029."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v4",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "we have invested in building landfill gas-to-energy facilities ... Our RNG facilities in the U.S. qualify for investment tax credits and clean fuel production tax credits, pursuant to Sections 48 and 45Z of the Internal Revenue Code ... During the three and nine months ended September 30, 2026, we recognized a reduction in our income tax expense of $16 million and $60 million, respectively, related to clean fuel production tax credits from our RNG production and sales activity, with $33 million attributable to production and sales during the nine months ended September 30, 2026 and $27 million attributable to 2025 operations. ... We expect our cumulative benefit from this clean fuel production tax credit to be as much as $225 million through 2029.",
+   "checked": {
+    "by": "second reader, rng_v4",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-28",
+    "what": "WM's filing for the third quarter of 2026 is its latest count: USD 16 million of the credits fell in that quarter.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/823768/000162828026067830/wm-20260930.htm"
+    ],
+    "said": "During the three and nine months ended September 30, 2026, we recognized a reduction in our income tax expense of $16 million and $60 million, respectively, related to clean fuel production tax credits from our RNG production and sales activity",
+    "publisher": "WM (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v4",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
    "date": "2026-10-27",
    "what": "WM reported that it began operating a new RNG plant in New York in the third quarter, its eighteenth new facility completed since 2022, and that the federal fuel credits it sold fetched an average of USD 2.32 in the quarter, against USD 2.56 a year before. Its sustainability growth investments fell to USD 55 million from USD 141 million.",
    "kind": "construction, first operation or restart step",
@@ -994,12 +1043,27 @@
    }
   },
   {
-   "date": "2026-10-13",
-   "what": "EPA proposed to reallocate the additional exempted volume of 2025 under the Renewable Fuel Standard, either equally between 2026 and 2027 or all to 2027.",
+   "date": "2026-10-16",
+   "what": "EPA's proposal to add 770 million RINs to the requirements of 2026 and 2027, equally or all in 2027, was published in the Federal Register on 16 October 2026. They are the part of the 2025 volume exempted for small refineries that is beyond the 990 million RINs EPA had projected. Nothing is added for cellulosic biofuel, whose standard stays at 0.79% for 2026 and 0.84% for 2027 under both options.",
    "kind": "law, tax guidance or tariff",
-   "rank": 1,
+   "rank": 2,
    "parties": "Environmental Protection Agency",
    "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+     "title": "Proposed Reallocation of Additional 2025 Small Refinery Exemptions, 91 FR, 16 October 2026",
+     "page_age": "",
+     "passages": [
+      "(Friday, October 16, 2026) ... reallocate an additional 770 million RINs as a result of this significant increase in the actual 2025 exempted RVO as compared to the projected 2025 exempted RVO. ... (i.e., the volume beyond the 990 million RINs originally projected for 2025) ... The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... the additional 770 million RINs would be reallocated equally between the 2026 and 2027 compliance years. Under the 2027 reallocation approach, the additional 770 million RINs would be reallocated only to the 2027 compliance year ... Cellulosic biofuel................ 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v4",
+      "day": "2026-12-21"
+     }
+    },
     {
      "url": "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions",
      "title": "Proposed Reallocation of Additional 2025 Small Refinery Exemptions",
@@ -1018,26 +1082,26 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "On October 13, 2026, EPA announced a proposed rule ... One approach would reallocate the additional 2025 SRE volume equally between the 2026 and 2027 SRE reallocation volumes, while the other approach would reallocate all the additional 2025 SRE volume to the 2027 SRE reallocation volume.",
+   "read": "2026-12-22",
+   "said": "(Friday, October 16, 2026) ... reallocate an additional 770 million RINs as a result of this significant increase in the actual 2025 exempted RVO as compared to the projected 2025 exempted RVO. ... (i.e., the volume beyond the 990 million RINs originally projected for 2025) ... The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... the additional 770 million RINs would be reallocated equally between the 2026 and 2027 compliance years. Under the 2027 reallocation approach, the additional 770 million RINs would be reallocated only to the 2027 compliance year ... Cellulosic biofuel................ 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%",
    "checked": {
-    "by": "second reader, rng_events",
+    "by": "second reader, rng_v4",
     "day": "2026-12-21"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-04",
-    "what": "Still a proposal. The Renewable Fuels Association, an ethanol trade body, asked EPA on 4 December 2026 to finalize it in full: 770 million RINs, counted over all renewable fuel and not cellulosic.",
+    "what": "Still a proposal. On 4 December 2026 the Renewable Fuels Association, an ethanol trade body, asked EPA to finalize it in full, all 770 million RINs, and to put the whole volume on 2027.",
     "pages": [
      "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-urges-epa-to-fully-reallocate-newly-waived-rfs-volumes"
     ],
     "said": "December 4, 2026 ... “RFA urges EPA to act promptly to finalize 100 percent reallocation of the additional 770 million RINs and recommends that the Agency reallocate that entire volume onto the 2027 RVO,”",
     "publisher": "Renewable Fuels Association",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
+     "by": "second reader, rng_v4",
      "day": "2026-12-21"
     }
    }
@@ -1517,7 +1581,19 @@
     "day": "2026-12-21"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-10-13",
+    "what": "EPA announced on 13 October 2026 a proposed rule to add the 2025 exemptions beyond what it had projected to the volumes of 2026 and 2027, either equally between the two years or all in 2027.",
+    "pages": [
+     "https://www.epa.gov/renewable-fuel-standard/proposed-reallocation-additional-2025-small-refinery-exemptions"
+    ],
+    "said": "On October 13, 2026, EPA announced a proposed rule to revise the existing 2026 and 2027 small refinery exemption reallocation volumes under the Renewable Fuel Standard program in response to a higher volume of 2025 SREs than previously projected when the Agency set the renewable fuel volumes and percentage standards on April 1, 2026. One approach would reallocate the additional 2025 SRE volume equally between the 2026 and 2027 SRE reallocation volumes, while the other approach would reallocate all the additional 2025 SRE volume to the 2027 SRE reallocation volume.",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v4",
+     "day": "2026-12-21"
+    }
    }
   },
   {
@@ -1859,6 +1935,55 @@
     "read": "2026-12-21",
     "checked": {
      "by": "second reader, rng_evmend",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-06-01",
+   "what": "The RNG Coalition sued in the D.C. Circuit against EPA's partial waiver of the cellulosic requirement for 2025. Its earlier suit, against the cut of the 2024 requirement from 1.09 billion to 1.01 billion RINs, is pending too.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "Coalition for Renewable Natural Gas, Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Montauk Renewables, Form 10-Q for the quarter ended 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "On June 1, 2026, the Coalition for Renewable Natural Gas (RNG Coalition) filed a lawsuit in the U.S. Court of Appeals for the D.C. Circuit challenging the EPA’s decision to partially waive the 2025 cellulosic renewable volume obligation (RVO). The RNG Coalition also has a legal challenge pending against a final rule issued by EPA in mid-2025 that reduced the 2024 cellulosic RVO from 1.09 billion RINs, as finalized in July 2023, to 1.01 billion RINs."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v4",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "On June 1, 2026, the Coalition for Renewable Natural Gas (RNG Coalition) filed a lawsuit in the U.S. Court of Appeals for the D.C. Circuit challenging the EPA’s decision to partially waive the 2025 cellulosic renewable volume obligation (RVO). The RNG Coalition also has a legal challenge pending against a final rule issued by EPA in mid-2025 that reduced the 2024 cellulosic RVO from 1.09 billion RINs, as finalized in July 2023, to 1.01 billion RINs.",
+   "checked": {
+    "by": "second reader, rng_v4",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "Both suits were still before the court when Montauk Renewables filed its report for the third quarter of 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "On June 1, 2026, the Coalition for Renewable Natural Gas (RNG Coalition) filed a lawsuit in the U.S. Court of Appeals for the D.C. Circuit ... The RNG Coalition also has a legal challenge pending against a final rule issued by EPA in mid-2025",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v4",
      "day": "2026-12-21"
     }
    }
@@ -3247,7 +3372,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-08-31 EPA decided 34 small refinery petitions for the 2025: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
   "missing or stale (a reader's lead): The February 2026 proposed 45Z regulations are missing (rng_try5 a)",

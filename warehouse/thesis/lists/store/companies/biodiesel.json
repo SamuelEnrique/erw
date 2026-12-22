@@ -1472,7 +1472,7 @@
     "class": "equity round"
    },
    "gaps": [
-    "status: the store holds this cell; not one to mend"
+    "status: the second reader marked what was found wrong: The page is a Form D of NEXT Renewable Fuels, Inc. for notes and warrants: an exempt offering does not prove a company private, and the page does not hold the name NXTClean Fuels. The SEC's record of its filings (data.sec.gov/submissions/CIK0001755471.json) shows no ticker and only Forms D, which is better support but is not the page cited."
    ],
    "leads": [],
    "role": {
@@ -1873,6 +1873,6 @@
   }
  ],
  "gaps": [
-  "NXTClean Fuels (was NEXT Renewable Fuels): status: the store holds this cell; not one to mend"
+  "NXTClean Fuels (was NEXT Renewable Fuels): status: the second reader marked what was found wrong: The page is a Form D of NEXT Renewable Fuels, Inc. for notes and warrants: an exempt offering does not prove a company private, and the page does not hold the name NXTClean Fuels. The SEC's record of its filings (data.sec.gov/submissions/CIK0001755471.json) shows no ticker and only Forms D, which is better support but is not the page cited."
  ]
 }

@@ -142,12 +142,24 @@
   {
    "name": "GridUnity",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "Founded by Brian Fitzsimons, its chief executive; its shareholders are not published",
+    "pages": [
+     "https://www.gridunity.com/resources/canary-media-this-doe-backed-software-is-helping-to-unclog-the-grid"
+    ],
+    "said": "GridUnity and Founder/CEO Brian Fitzsimons",
+    "publisher": "GridUnity",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: gridunity.com and every release it lists to 13 October 2026 do not say how it is held; no filer of that name at the SEC",
-    "owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
-    "round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC"
+    "status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
+    "round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026"
    ],
    "leads": [
     {
@@ -384,7 +396,19 @@
   },
   {
    "name": "Tapestry",
-   "status": null,
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.tapestryenergy.com/en"
+    ],
+    "said": "From X, Alphabet's innovation lab ... Tapestry is a group within Google applying AI to the electric grid.",
+    "publisher": "Tapestry",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    }
+   },
    "owner": {
     "value": "Google, of which it is a group",
     "pages": [
@@ -399,11 +423,11 @@
     },
     "as": "owner"
    },
-   "round": null,
-   "gaps": [
-    "status: the store holds this cell; not one to mend",
-    "round: the store holds this cell; not one to mend"
-   ],
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -511,12 +535,24 @@
   {
    "name": "PowerWorld Corporation",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "Founded in 1996 by Professor Thomas Overbye, two colleagues and Mark Laufenberg, now its president; its shareholders are not published",
+    "pages": [
+     "https://www.powerworld.com/company/history"
+    ],
+    "said": "Professor Thomas Overbye of the University of Illinois ... PowerWorld Corporation was founded in 1996 by Professor Overbye, two of his colleagues, and a doctoral student in the University's Power and Energy Systems research area. ... The erstwhile doctoral student, Mark Laufenberg, PhD, still serves as our president.",
+    "publisher": "PowerWorld",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: powerworld.com does not say how it is held; no filer of that name at the SEC",
-    "owner: powerworld.com names the founders of 1996, not today's owners",
-    "round: no primary page and no Form D"
+    "status: the second reader marked what was found wrong: The page tells who founded the company in 1996 and who is president; it never says the company is privately held or who owns it, so the status is only inferred.",
+    "round: powerworld.com (home, history, news, partners) names no round and does not say whether its founders still hold it; no filer of that name at the SEC"
    ],
    "leads": [
     {
@@ -940,17 +976,17 @@
     ],
     "said": "Cleanview was founded by Michael Thomas ... We're a small, bootstrapped team based in Colorado.",
     "publisher": "Cleanview",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v2",
-     "day": "2026-12-21"
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
     }
    },
    "owner": null,
    "round": null,
    "gaps": [
-    "owner: its home and about pages name its founder, Michael Thomas, and call it a small, bootstrapped team; neither names an owner",
-    "round: its home and about pages name no financing"
+    "owner: the second reader marked what was found wrong: The page says 'founded by Michael Thomas' and 'a small, bootstrapped team'; it does not say that he owns the company. It supports only: founded by Michael Thomas, bootstrapped, shareholders not published.",
+    "round: not found on a primary page"
    ],
    "leads": [],
    "role": {
@@ -971,12 +1007,24 @@
   {
    "name": "GridTracker",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "Built by Steven Zhang and Chris Talley of Interconnection.fyi; its shareholders are not published",
+    "pages": [
+     "https://newsletter.interconnection.fyi/p/announcing-gridtracker"
+    ],
+    "said": "Interconnection.fyi, Steven Zhang, and Chris Talley ... So we built something to solve that. ... Introducing GridTracker",
+    "publisher": "GridTracker (its Interconnection.fyi newsletter)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com does not answer",
-    "owner: the same pages name no owner",
-    "round: no primary page and no Form D"
+    "status: interconnection.fyi (home, about, terms of January 2026) and its newsletter do not say what kind of company it is or how it is held; gridtracker.com is now another firm's site; no filer of that name at the SEC",
+    "round: the same pages name no round"
    ],
    "leads": [],
    "role": {
@@ -1087,14 +1135,52 @@
   },
   {
    "name": "Agilitas Energy",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: its About page names its co-founder and a private equity affiliate, Madbury Capital, but does not say whether the company is privately held",
-    "owner: its About, home and news pages: none says who owns it",
-    "round: its news pages: its latest financing is a loan and tax equity package from 1st Source Bank of 19 November 2024, with no amount; no equity round"
-   ],
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://agilitasenergy.com/agilitas-energy-listed-as-one-of-the-regions-fastest-growing-private-companies/"
+    ],
+    "said": "Agilitas Energy ranks in Inc. Magazine's 2022 list of the Northeast's Economic All-Stars as one of the region's fastest growing private companies.",
+    "publisher": "Agilitas Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Funds managed by CarVal Investors, which took a minority position in June 2022",
+    "pages": [
+     "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/"
+    ],
+    "said": "June 8, 2022 ... Funds managed by CarVal have assumed a minority position in Agilitas Energy and the companies have established a joint venture to own and operate the energy assets.",
+    "publisher": "Agilitas Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "equity investment, USD 350 million",
+    "pages": [
+     "https://agilitasenergy.com/agilitas-energy-raises-350-million-to-build-national-renewable-energy-storage-platform-2/"
+    ],
+    "said": "June 8, 2022 ... today announced it has raised $350 million of equity in a two-tiered investment from funds managed by CarVal Investors L.P. ... The investment amount may be further upsized to $650 million upon the completion of certain projects.",
+    "publisher": "Agilitas Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    },
+    "date": "2022-06-08",
+    "kind": "equity investment",
+    "amount": "USD 350 million",
+    "investors": "funds managed by CarVal Investors",
+    "class": "investment"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Develops, owns and runs energy projects. Its 30 MW Tygart hydroelectric project was removed from the interconnection process over faults in its application, and FERC denied its complaint in December 2026.",
@@ -1113,14 +1199,38 @@
   },
   {
    "name": "Lanyard Power Holdings",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: its site is a page that announces a launch, and FERC's order does not say",
-    "owner: its site and FERC's order name no owner; one web search named none",
-    "round: its site and FERC's order name no financing"
-   ],
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2025-12/ER11-2508-028.pdf"
+    ],
+    "said": "The GenOn Northeast Sellers state that they are each an indirect subsidiary of GenOn Holdings, Inc. (GenOn Holdings). ... The GenOn Northeast Sellers represent that each of the GenOn Northeast Sellers ... Lanyard Power Holdings, LLC (Lanyard Power) owns and operates four oil-fired generating facilities",
+    "publisher": "Federal Energy Regulatory Commission, order of December 2025",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "GenOn Holdings, Inc.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2025-12/ER11-2508-028.pdf"
+    ],
+    "said": "The GenOn Northeast Sellers state that they are each an indirect subsidiary of GenOn Holdings, Inc. (GenOn Holdings). ... The GenOn Northeast Sellers represent that each of the GenOn Northeast Sellers ... Lanyard Power Holdings, LLC (Lanyard Power) owns and operates four oil-fired generating facilities",
+    "publisher": "Federal Energy Regulatory Commission, order of December 2025",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Once owned and ran the Morgantown coal units in Maryland, and now plans the 1,122 MW Morgantown Battery Project. It was removed from the interconnection process, and FERC denied its complaint in December 2026.",
@@ -1143,9 +1253,9 @@
    "owner": null,
    "round": null,
    "gaps": [
-    "status: its home, history, team and news pages do not say whether it is privately held",
-    "owner: the same pages name its founder, Kenny Habul, but no owner",
-    "round: its news page to 10 September 2026 names project sales to Brookfield and no round"
+    "status: the second reader marked what was found wrong: The page only names 'SunEnergy1, LLC (SE1)' and what it builds; it says nothing of being privately held, and 'LLC' is no proof.",
+    "owner: the second reader marked what was found wrong: The founding by Kenny Habul stands, but 'its chief executive' is not safe today: the company's own team page (sunenergy1.com/about/team/) lists Larry Ostema as CEO and does not list Habul, while a release of 18 August 2026 still calls Habul CEO.",
+    "round: sunenergy1.com (home, history, team, news to 10 September 2026) tells only of project sales to Brookfield; it names no round and does not say whether its founder holds it alone; no filer of that name at the SEC"
    ],
    "leads": [],
    "role": {
@@ -1182,8 +1292,8 @@
    },
    "round": null,
    "gaps": [
-    "status: Advantage Capital's page calls itself the company's sponsor and does not say whether it is a subsidiary",
-    "round: Advantage Capital's page and FERC's order name no round"
+    "status: the second reader marked what was found wrong: The page describes two partners of Advantage Renewables and never says that the company is privately held or whose company it is; the status is only inferred.",
+    "round: held until its status is proven: a joint venture's part, no round of its own, by advantagerenew.com's partners page"
    ],
    "leads": [],
    "role": {
@@ -1203,14 +1313,38 @@
   },
   {
    "name": "Current Hydro",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: its home, about and news pages do not say",
-    "owner: the same pages name its managers and no owner",
-    "round: its news page to 20 November 2026 names no financing"
-   ],
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction"
+    ],
+    "said": "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm.",
+    "publisher": "Current Hydro",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Conifer Infrastructure Partners, an infrastructure investment firm",
+    "pages": [
+     "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction"
+    ],
+    "said": "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm.",
+    "publisher": "Current Hydro",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Develops run-of-river hydropower projects at existing dams that make no power today. Its program is to add about 500 MW at dams of the US Army Corps of Engineers.",
@@ -1230,32 +1364,18 @@
  ],
  "plants": [],
  "gaps": [
-  "GridUnity: status: gridunity.com and every release it lists to 13 October 2026 do not say how it is held; no filer of that name at the SEC",
-  "GridUnity: owner: gridunity.com and every release it lists to 13 October 2026 name no owner or investor",
-  "GridUnity: round: its releases tell only of a federal grant, which is not equity; no Form D under its name at the SEC",
-  "Tapestry: status: the store holds this cell; not one to mend",
-  "Tapestry: round: the store holds this cell; not one to mend",
-  "PowerWorld Corporation: status: powerworld.com does not say how it is held; no filer of that name at the SEC",
-  "PowerWorld Corporation: owner: powerworld.com names the founders of 1996, not today's owners",
-  "PowerWorld Corporation: round: no primary page and no Form D",
-  "Cleanview: owner: its home and about pages name its founder, Michael Thomas, and call it a small, bootstrapped team; neither names an owner",
-  "Cleanview: round: its home and about pages name no financing",
-  "GridTracker: status: interconnection.fyi and Berkeley Lab's page do not say how it is held; gridtracker.com does not answer",
-  "GridTracker: owner: the same pages name no owner",
-  "GridTracker: round: no primary page and no Form D",
-  "Agilitas Energy: status: its About page names its co-founder and a private equity affiliate, Madbury Capital, but does not say whether the company is privately held",
-  "Agilitas Energy: owner: its About, home and news pages: none says who owns it",
-  "Agilitas Energy: round: its news pages: its latest financing is a loan and tax equity package from 1st Source Bank of 19 November 2024, with no amount; no equity round",
-  "Lanyard Power Holdings: status: its site is a page that announces a launch, and FERC's order does not say",
-  "Lanyard Power Holdings: owner: its site and FERC's order name no owner; one web search named none",
-  "Lanyard Power Holdings: round: its site and FERC's order name no financing",
-  "SunEnergy1: status: its home, history, team and news pages do not say whether it is privately held",
-  "SunEnergy1: owner: the same pages name its founder, Kenny Habul, but no owner",
-  "SunEnergy1: round: its news page to 10 September 2026 names project sales to Brookfield and no round",
-  "Advantage Capital Renewables: status: Advantage Capital's page calls itself the company's sponsor and does not say whether it is a subsidiary",
-  "Advantage Capital Renewables: round: Advantage Capital's page and FERC's order name no round",
-  "Current Hydro: status: its home, about and news pages do not say",
-  "Current Hydro: owner: the same pages name its managers and no owner",
-  "Current Hydro: round: its news page to 20 November 2026 names no financing"
+  "GridUnity: status: the second reader marked what was found wrong: The page is a privacy policy that only names 'GridUnity, Inc., a New Jersey company'; it says nothing of being privately held, and 'Inc.' is no proof. No later page read says otherwise.",
+  "GridUnity: round: gridunity.com's releases to 13 October 2026, its privacy policy and terms of use tell of no equity round, only of a federal grant of October 2024; no filer of that name, nor of its former name Qado Energy, in the SEC's name list of 22 December 2026",
+  "PowerWorld Corporation: status: the second reader marked what was found wrong: The page tells who founded the company in 1996 and who is president; it never says the company is privately held or who owns it, so the status is only inferred.",
+  "PowerWorld Corporation: round: powerworld.com (home, history, news, partners) names no round and does not say whether its founders still hold it; no filer of that name at the SEC",
+  "Cleanview: owner: the second reader marked what was found wrong: The page says 'founded by Michael Thomas' and 'a small, bootstrapped team'; it does not say that he owns the company. It supports only: founded by Michael Thomas, bootstrapped, shareholders not published.",
+  "Cleanview: round: not found on a primary page",
+  "GridTracker: status: interconnection.fyi (home, about, terms of January 2026) and its newsletter do not say what kind of company it is or how it is held; gridtracker.com is now another firm's site; no filer of that name at the SEC",
+  "GridTracker: round: the same pages name no round",
+  "SunEnergy1: status: the second reader marked what was found wrong: The page only names 'SunEnergy1, LLC (SE1)' and what it builds; it says nothing of being privately held, and 'LLC' is no proof.",
+  "SunEnergy1: owner: the second reader marked what was found wrong: The founding by Kenny Habul stands, but 'its chief executive' is not safe today: the company's own team page (sunenergy1.com/about/team/) lists Larry Ostema as CEO and does not list Habul, while a release of 18 August 2026 still calls Habul CEO.",
+  "SunEnergy1: round: sunenergy1.com (home, history, team, news to 10 September 2026) tells only of project sales to Brookfield; it names no round and does not say whether its founder holds it alone; no filer of that name at the SEC",
+  "Advantage Capital Renewables: status: the second reader marked what was found wrong: The page describes two partners of Advantage Renewables and never says that the company is privately held or whose company it is; the status is only inferred.",
+  "Advantage Capital Renewables: round: held until its status is proven: a joint venture's part, no round of its own, by advantagerenew.com's partners page"
  ]
 }

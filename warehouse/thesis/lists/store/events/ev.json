@@ -161,6 +161,55 @@
    }
   },
   {
+   "date": "2026-12-12",
+   "what": "The President signed H.R. 1520, a stopgap that pays for the federal agencies it does not fund for the whole year through 19 March 2027, and extends various programs that were about to expire.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "US Congress; The White House",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+     "title": "Congressional Bill H.R. 1520 Signed into Law",
+     "page_age": "",
+     "passages": [
+      "On Saturday, December 12, 2026, the President signed into law: H.R. 1520 ... provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; and extends various expiring programs and authorities."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v5",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "On Saturday, December 12, 2026, the President signed into law: H.R. 1520 ... provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; and extends various expiring programs and authorities.",
+   "checked": {
+    "by": "second reader, ev_v5",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "Among the programs it extends through 19 March 2027 are the federal surface transportation programs, each at a share of its 2026 sum for the days covered.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm"
+    ],
+    "said": "The term ``extension end date'' means March 19, 2027. ... The term ``extension fraction'' means the quotient, expressed as a fraction, obtained by dividing-- (A) the number of days in the extension period; by (B) 365. ... EXTENSION OF FEDERAL SURFACE TRANSPORTATION PROGRAMS. ... an amount equal to the extension fraction of the amount authorized for appropriation with respect to the program from such account under the covered laws for fiscal year 2026.",
+    "publisher": "US Government Publishing Office",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v5",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
    "what": "ChargePoint reported its first quarter of positive adjusted EBITDA, USD 1.3 million against a loss of USD 19.4 million a year earlier, on revenue up 14% to USD 121 million.",
    "kind": "record or published count",
@@ -1694,7 +1743,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "In place of a long-term bill Congress passed a second stopgap, H.R. 1520, which carries the federal surface transportation programs and their rules on from 12 December 2026 through 19 March 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm"
+    ],
+    "said": "[H.R. 1520 Enrolled Bill (ENR)] ... The term ``extension end date'' means March 19, 2027. ... the period that begins on December 12, 2026, and ends on the extension end date. ... EXTENSION OF FEDERAL SURFACE TRANSPORTATION PROGRAMS. ... the requirements, authorities, conditions, eligibilities, limitations, and other provisions authorized under the covered laws, which would otherwise expire on or cease to apply after December 11, 2026, are incorporated by reference and shall continue in effect through the extension end date.",
+    "publisher": "US Government Publishing Office",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v5",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1976,7 +2037,19 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "WattUp USA's site listed 29 locations. Those at Los Alamitos, Cerritos and Gardena, California, were under construction, and the one at Long Beach, with 16 chargers, was marked as coming soon, to open in 2027.",
+    "pages": [
+     "https://wattupusa.com/locations/long-beach-249-e-ocean-blvd"
+    ],
+    "said": "310kW ultra fast EV charging with 16 chargers at 249 E Ocean Blvd, Long Beach, CA 90802. Coming soon. ... Availability Coming soon Opening 2027 ... Under constructionLos Alamitos ... Under constructionCerritos ... Under constructionGardena ... See all 29 locations",
+    "publisher": "WattUp USA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v5",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -2574,8 +2647,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-05-19 A five-year highway bill, H.R. 8870, was introduced in: told once, and no later held line says where it stands",
-  "2026-03-12 WattUp USA announced a structured capital facility of at: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): EVgo's third quarter told without the 29% rise in charging revenue (ev_try5 a)",
   "missing or stale (a reader's lead): Tesla's Supercharger for Business passing 600 stalls missing (ev_try5 a)",
   "missing or stale (a reader's lead): ChargePoint's first positive EBITDA quarter missing (ev_try5 a)",

@@ -279,7 +279,29 @@ class WhatTheWritersOfTryThreeListed(unittest.TestCase):
     def test_the_owner_opens_small(self):
         row = {"owner": "The Government of Singapore's fund GIC", "owner_as": "owner"}
         self.assertEqual(SR.owner_words(row), "Owned by the Government of Singapore's fund GIC.")
+        self.assertEqual(SR.owner_words(dict(row, owner="Wellington Management, Fifth Wall and Amazon's Alexa Fund are backers it names", owner_as="investors")), "Backed by Wellington Management, Fifth Wall and Amazon's Alexa Fund.")
+        self.assertEqual(SR.owner_words(dict(row, owner="ARC Energy Fund 9 and ARC Energy Fund 10, with their co-investors, hold the majority; the founder holds a minority")),
+                         "ARC Energy Fund 9 and ARC Energy Fund 10, with their co-investors, hold the majority; the founder holds a minority.")
+        self.assertEqual(SR.owner_words(dict(row, owner="Its members, which hold interests they did not buy; PJM has no parent company")), "Owned by its members, which hold interests they did not buy; PJM has no parent company.")
         self.assertEqual(SR.owner_words(dict(row, owner="A Global Infrastructure Partners vehicle")), "Owned by a Global Infrastructure Partners vehicle.")
+
+    def test_a_holder_points_to_the_rows_that_name_it(self):
+        base = {"role": "x", "status": "Private", "owner_as": "", "round": "", "ids": {}}
+        got = [dict(base, name="Port Arthur LNG, LLC", owner="Sempra Infrastructure Partners, KKR (42%) and ConocoPhillips"), dict(base, name="KKR", owner="")]
+        out = SR.named_as_owner([{"name": "KKR", "value": "Buys a stake in Sempra Infrastructure."}, {"name": "Port Arthur LNG, LLC", "value": "Builds a plant."}], got, None, lambda *_: None)
+        self.assertEqual(out[0]["value"], "Buys a stake in Sempra Infrastructure. Also an owner or a backer of Port Arthur LNG, LLC, as that row says.")
+        self.assertEqual(out[1]["value"], "Builds a plant.")
+
+    def test_a_price_told_in_parts_has_its_whole(self):
+        import run as R
+        cell = "4.56 billion in cash at closing, 4.14 billion and 1.20 billion in notes USD"
+        self.assertEqual(R.whole_price(cell), 9900.0)
+        self.assertIsNone(R.whole_price("4.8 billion USD, of which 1.2 billion in cash"))
+        self.assertIsNone(R.whole_price("up to 375 million USD"))
+        self.assertEqual(R.in_parts({"company": "X", "amount": cell}, lambda *_: None)["amount"], "USD 9.90 billion: 4.56 billion in cash at closing, 4.14 billion and 1.20 billion in notes")
+        rows_ = [{"company": "Caturus", "kind": "project financing", "amount": "9.75 billion USD", "date": "2026-05-15", "investors": "banks", "sources": ["S1"]},
+                {"company": "Sempra Infrastructure Partners, LP", "kind": "Acquisition of a 45% equity interest from Sempra", "amount": cell, "date": "2026-11-12", "investors": "KKR", "sources": ["S2"]}]
+        self.assertIn("the acquisition of a 45% equity interest in Sempra Infrastructure Partners, LP by KKR, USD 9.90 billion in all in November 2026", R.lead_of_rows(rows_, lambda *_: None)["text"])
 
     def test_the_lead_names_the_largest_of_each_kind(self):
         import run as R

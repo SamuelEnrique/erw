@@ -3,7 +3,7 @@
  "key": "geo",
  "niche": "Geothermal power in the US",
  "geography": "United States",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "built_from": [
   "docs/state/c930/reports/geo_try1.md",
   "docs/state/c930/reports/geo_try2.md",
@@ -1319,19 +1319,32 @@
      "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf"
     ],
     "said": "Cyrq is the second largest privately held geothermal power producer in the U.S.",
-    "publisher": "Cyrq Energy (slides, on Southwest Research Institute's site)",
-    "read": "2026-12-21",
+    "publisher": "Cyrq Energy (its presentation, kept by Southwest Research Institute)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_s1",
+     "day": "2026-12-22"
     }
    },
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "owner: cyrqenergy.com and its news name no owner; Macquarie's pages do not name Cyrq; only a slide of November 2023 names Macquarie Asset Management, too old for today",
-    "round: no page of its own, of Macquarie or of the SEC gives a round"
-   ],
+   "owner": {
+    "value": "Funds of Macquarie Asset Management, as Cyrq said in November 2023",
+    "pages": [
+     "https://www.swri.org/sites/default/files/documents/gems-donald-leger-2023.pdf"
+    ],
+    "said": "Cyrq Energy GEMS Workshop November 2023 ... Cyrq is a portfolio company of Macquarie Asset",
+    "publisher": "Cyrq Energy (its presentation, kept by Southwest Research Institute)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Owns and runs geothermal plants: Soda Lake and Patua in Nevada, Thermo in Utah and Hudson Ranch in California. It sold Blue Mountain in Nevada to Ormat for USD 88 million in 2025.",
@@ -1720,7 +1733,7 @@
    },
    "round": null,
    "gaps": [
-    "round: criticalenergy.com links only to a press headline on its seed round of June 2026; Susa Ventures, Upfront Ventures, MaC Venture Capital, Scribble Ventures and Humba Ventures pages: none tells of it; no Form D found; only the press gives the sum"
+    "round: the second reader marked what was found wrong: The same page has, on the same day, 06.18.26, 'TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants': the round's amount is published as USD 22 million, not undisclosed, and MaC is told only as one investor in Critical, not as the round's sole source."
    ],
    "leads": [],
    "role": {
@@ -1741,12 +1754,24 @@
   {
    "name": "AlterG Resources",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "Founded by Itzhak Gartenberg, its chief executive, and Nicholas Goodman, its president; its shareholders are not published",
+    "pages": [
+     "https://altergresources.com/"
+    ],
+    "said": "Itzhak Gartenberg CEO & Co-Founder ... Nicholas Goodman President & Co-Founder",
+    "publisher": "AlterG Resources",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: altergresources.com calls it an LLC and does not say how it is held; no filer of that name at the SEC",
-    "owner: its own site names managers, not owners",
-    "round: no primary page and no Form D"
+    "status: the second reader marked what was found wrong: The page only names 'AlterG Resources LLC' and its founders; it does not say the company is privately held, and 'LLC' is no proof.",
+    "round: altergresources.com names no financing; no filer of that name at the SEC"
    ],
    "leads": [],
    "role": {
@@ -1767,12 +1792,40 @@
   {
    "name": "GreenFire Energy",
    "status": null,
-   "owner": null,
-   "round": null,
+   "owner": {
+    "value": "Baker Hughes, Helmerich & Payne and Vallourec",
+    "pages": [
+     "https://www.vallourec.com/app/uploads/2022/05/20220518-Vallourec-Press-Release-Q1-2022-results.pdf"
+    ],
+    "said": "On May 3, 2022, Vallourec announced an investment in GreenFire Energy Inc., an American start-up developing Advanced Geothermal Systems ... This transaction was carried out alongside other major investors, Baker Hughes and Helmerich & Payne.",
+    "publisher": "Vallourec (an investor in GreenFire Energy)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_s1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "venture investment, not disclosed",
+    "pages": [
+     "https://www.vallourec.com/app/uploads/2022/05/20220518-Vallourec-Press-Release-Q1-2022-results.pdf"
+    ],
+    "said": "On May 3, 2022, Vallourec announced an investment in GreenFire Energy Inc., an American start-up developing Advanced Geothermal Systems ... This transaction was carried out alongside other major investors, Baker Hughes and Helmerich & Payne.",
+    "publisher": "Vallourec (an investor in GreenFire Energy)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_s1",
+     "day": "2026-12-22"
+    },
+    "date": "2022-05-03",
+    "kind": "venture investment",
+    "amount": "not disclosed",
+    "investors": "Vallourec, alongside Baker Hughes and Helmerich & Payne",
+    "class": "equity round"
+   },
    "gaps": [
-    "status: its own site refuses the reader (robots file, HTTP 403); its one SEC filing, a Form D of June 2015, is too old",
-    "owner: its site is refused; the Department of Energy's page of its geothermal awards names no owner",
-    "round: its only Form D is of June 2015; no later round on a primary page"
+    "status: the second reader marked what was found wrong: The page, of May 2022, calls GreenFire an American start-up in which Vallourec invested; it does not say it is privately held, and at more than four years old it cannot say what is so today (the company's own site could not be read)."
    ],
    "leads": [],
    "role": {
@@ -1793,12 +1846,24 @@
   {
    "name": "400C Energy",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "Co-founded by Blake Wood, its chief executive; its shareholders are not published",
+    "pages": [
+     "https://www.400cenergy.com/general-8"
+    ],
+    "said": "said Blake Wood, Cofounder and CEO of 400C Energy.",
+    "publisher": "400C Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": null,
    "gaps": [
-    "status: the Department of Energy's page of its geothermal awards and the University of Utah do not say how it is held; no filer of that name at the SEC",
-    "owner: the Department of Energy's page of its geothermal awards and the University of Utah name no owner",
-    "round: no primary page and no Form D"
+    "status: 400cenergy.com (home, media, release of 22 September 2026), Stanford's TomKat Center and the Department of Energy do not say what kind of company it is or how it is held; no filer of that name at the SEC",
+    "round: the same pages name no round; the money they name is federal, up to USD 7.8 million"
    ],
    "leads": [],
    "role": {
@@ -1947,18 +2012,12 @@
  ],
  "gaps": [
   "XGS Energy: round: the second reader marked what was found wrong: ClimateIC's page is only a dated headline (25 March 2025, additional 13 million dollars) and names no investor; XGS's own release (www.xgsenergy.com/xgs-energy-secures-additional-13-million-to-accelerate/) names four: Aligned Climate Capital, ClearSky, ClimateIC and WovenEarth Ventures, so giving ClimateIC alone is a guess from whose page it was and leaves three out.",
-  "Cyrq Energy: owner: cyrqenergy.com and its news name no owner; Macquarie's pages do not name Cyrq; only a slide of November 2023 names Macquarie Asset Management, too old for today",
-  "Cyrq Energy: round: no page of its own, of Macquarie or of the SEC gives a round",
   "Controlled Thermal Resources: round: the second reader marked what was found wrong: The form's figures are read right, but it is not the latest funding round and the form does not say what the claim adds about it: it says nothing of a last equity sale or of convertible notes, while the company's own pages give a Stellantis investment of more than 100 million dollars in 2023 and, on 1 October 2026, about 245 million dollars of convertible notes expected at closing.",
-  "Critical Energy: round: criticalenergy.com links only to a press headline on its seed round of June 2026; Susa Ventures, Upfront Ventures, MaC Venture Capital, Scribble Ventures and Humba Ventures pages: none tells of it; no Form D found; only the press gives the sum",
-  "AlterG Resources: status: altergresources.com calls it an LLC and does not say how it is held; no filer of that name at the SEC",
-  "AlterG Resources: owner: its own site names managers, not owners",
-  "AlterG Resources: round: no primary page and no Form D",
-  "GreenFire Energy: status: its own site refuses the reader (robots file, HTTP 403); its one SEC filing, a Form D of June 2015, is too old",
-  "GreenFire Energy: owner: its site is refused; the Department of Energy's page of its geothermal awards names no owner",
-  "GreenFire Energy: round: its only Form D is of June 2015; no later round on a primary page",
-  "400C Energy: status: the Department of Energy's page of its geothermal awards and the University of Utah do not say how it is held; no filer of that name at the SEC",
-  "400C Energy: owner: the Department of Energy's page of its geothermal awards and the University of Utah name no owner",
-  "400C Energy: round: no primary page and no Form D"
+  "Critical Energy: round: the second reader marked what was found wrong: The same page has, on the same day, 06.18.26, 'TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants': the round's amount is published as USD 22 million, not undisclosed, and MaC is told only as one investor in Critical, not as the round's sole source.",
+  "AlterG Resources: status: the second reader marked what was found wrong: The page only names 'AlterG Resources LLC' and its founders; it does not say the company is privately held, and 'LLC' is no proof.",
+  "AlterG Resources: round: altergresources.com names no financing; no filer of that name at the SEC",
+  "GreenFire Energy: status: the second reader marked what was found wrong: The page, of May 2022, calls GreenFire an American start-up in which Vallourec invested; it does not say it is privately held, and at more than four years old it cannot say what is so today (the company's own site could not be read).",
+  "400C Energy: status: 400cenergy.com (home, media, release of 22 September 2026), Stanford's TomKat Center and the Department of Energy do not say what kind of company it is or how it is held; no filer of that name at the SEC",
+  "400C Energy: round: the same pages name no round; the money they name is federal, up to USD 7.8 million"
  ]
 }

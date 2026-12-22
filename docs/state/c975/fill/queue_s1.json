@@ -186,12 +186,9 @@
     "publisher": "Advantage Renewables",
     "as": "owner"
    },
-   "round": {
-    "applies": false,
-    "why": "joint venture"
-   },
    "not_found": {
-    "role": "the store holds this cell; not one to mend"
+    "role": "the store holds this cell; not one to mend",
+    "round": "held until its status is proven: a joint venture's part, no round of its own, by advantagerenew.com's partners page"
    }
   },
   {

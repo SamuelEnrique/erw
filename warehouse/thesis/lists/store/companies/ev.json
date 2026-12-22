@@ -1510,12 +1510,24 @@
   {
    "name": "Gravity",
    "status": null,
-   "owner": null,
+   "owner": {
+    "value": "GV",
+    "pages": [
+     "https://www.gv.com/portfolio/"
+    ],
+    "said": "Gravity Website Investors Erik Nordlander",
+    "publisher": "GV (an investor in Gravity; the entry links to gravitytechnologies.com)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_s1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
    "round": null,
    "gaps": [
-    "status: gravitytechnologies.com (home, press room) and GV's portfolio page: neither says how it is held; SEC filer Gravity Platform I LLC is another body",
-    "owner: GV's portfolio page gives only the name Gravity, with no business or address to tie it to this company; gravitytechnologies.com names no backer",
-    "round: no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press"
+    "status: the second reader marked what was found wrong: The page is GV's list of 'active and past investments' with the name Gravity; it does not say that Gravity is privately held today.",
+    "round: gravitytechnologies.com (home, press room, terms) and GV's portfolio page give no day or sum; no Form D under its name; only the press tells of a seed round led by GV in November 2023"
    ],
    "leads": [],
    "role": {
@@ -1569,7 +1581,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: no page of its own says it is private (home, about, privacy policy, releases of 2022 and 2026, five-years post); Vision Ridge's investments page does not say so; no Form D was found, since the SEC's company search is closed to automated reading"
+    "status: the second reader marked what was found wrong: The page is Vision Ridge's list of investments, where TeraWatt is not marked exited; it does not say that the company is privately held or who owns it."
    ],
    "leads": [],
    "role": {
@@ -1602,7 +1614,20 @@
      "day": "2026-12-21"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Founded by Harshil Goel, its chief executive, and Ken Cheng, its chief operating officer; its shareholders are not published",
+    "pages": [
+     "https://wattupusa.com/press-release"
+    ],
+    "said": "said Harshil Goel, Co-Founder and CEO of WattUp USA. ... said Ken Cheng, Co-Founder and COO of WattUp USA. ... WattUp USA is a privately held electric vehicle charging infrastructure company",
+    "publisher": "WattUp USA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_s1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
    "round": {
     "value": "structured capital facility, at least USD 130 million",
     "pages": [
@@ -1621,32 +1646,28 @@
     "investors": "lender not named; arranged by Founders First Advisory, an adviser to business owners",
     "class": "debt"
    },
-   "gaps": [
-    "owner: wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
-   ],
+   "gaps": [],
    "leads": [],
    "role": {
-    "value": "Installs and runs ultra-fast public charging with battery storage on site at shopping centers, grocery stores, restaurants and convenience stores, at no upfront cost to the property owner.",
+    "value": "Is building public fast charging sites in California with chargers of 310 kW. Its site listed 29 locations in December 2026; the one at Riverside, with 24 chargers, was under construction and marked to open in 2026, and the one at Ontario was still marked as coming soon.",
     "pages": [
-     "https://wattupusa.com/press-release"
+     "https://wattupusa.com/locations/riverside-10170-indiana-ave"
     ],
-    "said": "WattUp USA installs ultra-fast DC fast charging stations at shopping centers, grocery stores, restaurants, convenience stores, and mixed-use developments ... What sets the platform apart is the integration of onsite battery storage with the fast chargers. ... Property owners participate at no upfront cost. WattUp USA takes on the full project scope with a turnkey solution including site evaluation, engineering, permitting, utility coordination, equipment procurement, construction, and ongoing operations",
+    "said": "310kW ultra fast EV charging with 24 chargers at 10170 Indiana Ave, Riverside, CA 92503. Under construction. ... Availability Under construction Opening 2026 ... 16 mi awayComing soonOntario1108 W Mission Blvd Ontario, CA 91762310kW · 8 chargersView ... See all 29 locations",
     "publisher": "WattUp USA",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v3",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v5",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-03-12"
+    "as_of": "2026-12-22"
    }
   }
  ],
  "plants": [],
  "gaps": [
-  "Gravity: status: gravitytechnologies.com (home, press room) and GV's portfolio page: neither says how it is held; SEC filer Gravity Platform I LLC is another body",
-  "Gravity: owner: GV's portfolio page gives only the name Gravity, with no business or address to tie it to this company; gravitytechnologies.com names no backer",
-  "Gravity: round: no release of a round in its press room, no Form D under its name at the SEC; web search gave only the press",
-  "Terawatt Infrastructure: status: no page of its own says it is private (home, about, privacy policy, releases of 2022 and 2026, five-years post); Vision Ridge's investments page does not say so; no Form D was found, since the SEC's company search is closed to automated reading",
-  "WattUp USA: owner: wattupusa.com (about, press release, capital partners): it says it is privately held and names no owner, backer or lender"
+  "Gravity: status: the second reader marked what was found wrong: The page is GV's list of 'active and past investments' with the name Gravity; it does not say that Gravity is privately held today.",
+  "Gravity: round: gravitytechnologies.com (home, press room, terms) and GV's portfolio page give no day or sum; no Form D under its name; only the press tells of a seed round led by GV in November 2023",
+  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The page is Vision Ridge's list of investments, where TeraWatt is not marked exited; it does not say that the company is privately held or who owns it."
  ]
 }

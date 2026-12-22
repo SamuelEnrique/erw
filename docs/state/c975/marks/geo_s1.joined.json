@@ -1,0 +1,42 @@
+{
+ "by": "second reader, geo_s1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page only names 'AlterG Resources LLC' and its founders; it does not say the company is privately held, and 'LLC' is no proof."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "wrong",
+   "why": "The page, of May 2022, calls GreenFire an American start-up in which Vallourec invested; it does not say it is privately held, and at more than four years old it cannot say what is so today (the company's own site could not be read)."
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.round": {
+   "mark": "wrong",
+   "why": "The same page has, on the same day, 06.18.26, 'TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants': the round's amount is published as USD 22 million, not undisclosed, and MaC is told only as one investor in Critical, not as the round's sole source."
+  }
+ }
+}

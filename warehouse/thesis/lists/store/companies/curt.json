@@ -952,14 +952,29 @@
   },
   {
    "name": "Black Hills Corp.",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
-    "owner: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
-    "round: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate"
-   ],
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm"
+    ],
+    "said": "Common stock of $1.00 par value HZN The New York Stock Exchange ... Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation",
+    "publisher": "Bright Horizon Energy, Form 8-K of 13 November 2026",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_s1",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: HZN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
    "leads": [
     {
      "cell": "status or owner",
@@ -971,7 +986,21 @@
      "reader": "curt_try4 b",
      "says": "Black Hills row has a wrong name and ticker"
     }
-   ]
+   ],
+   "role": {
+    "value": "Two of the group's electric utilities, Black Hills Power and Cheyenne Light, Fuel and Power, entered California ISO's Western Energy Imbalance Market on 6 May 2026",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/black-hills-corp-s-south-dakota-and-wyoming-electric-utility-subsidiaries-join-western-energy-imbalance-market"
+    ],
+    "said": "Two electric utility subsidiaries of Black Hills Corporation, a utility based in Rapid City, South Dakota ... are now participating in the Western Energy Imbalance Market (WEIM). Black Hills Power Inc. and Cheyenne Light, Fuel and Power Company, which both do business as Black Hills Energy, entered the WEIM market on May 6.",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, curt_s1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-05-06"
+   }
   },
   {
    "name": "WeaveGrid",
@@ -1920,9 +1949,5 @@
    }
   }
  ],
- "gaps": [
-  "Black Hills Corp.: status: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
-  "Black Hills Corp.: owner: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate",
-  "Black Hills Corp.: round: the same company as the store's row Bright Horizon Energy Corporation: it took that name on closing its merger with NorthWestern in November 2026, so this row is a duplicate"
- ]
+ "gaps": []
 }
