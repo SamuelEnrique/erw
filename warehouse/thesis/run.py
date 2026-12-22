@@ -3861,6 +3861,15 @@ def same_months(text, s, log, where):
     prior = [pts.get(f"{y - 2}-{k:02d}") for k in run]
     back = 100 * (now / sum(prior) - 1) if None not in prior and sum(prior) > 0 else 0
     two = f" and {abs(back):.0f}% {'above' if back > 0 else 'below'} {'that' if average else 'those'} of {y - 2}" if back * year_ < 0 and abs(back) >= 2 and abs(year_) >= 2 else ""
+    # renewable diesel try 5, mended: "From January to November 2026 they generated ..., 18% more than a year before" and then "stands 18%
+    # above the same months of 2025": the writer's own sentence stands, and only the year before last is added
+    told = re.search(rf"\bJanuary to {MONTHS[m - 1]}(?: {y})?\b[^;]*?\b{abs(year_):.0f}% (?:more|less|higher|lower|above|below)\b(?! than in {MONTHS[m - 1]})", text)
+    if told and run[0] == 1:
+        if not two:
+            return text
+        add = f"Against the same months of {y - 2}, {average}{y} stands {abs(back):.0f}% {'above' if back > 0 else 'below'}."
+        log(f"    {where}: {add}")
+        return text.rstrip() + " " + add
     add = f"Over {MONTHS[run[0] - 1]} to {MONTHS[m - 1]}, {average}{y} stands {how} {'that of ' if average else ''}the same months of {y - 1}{two}."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add

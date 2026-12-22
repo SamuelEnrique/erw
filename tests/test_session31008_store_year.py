@@ -704,6 +704,17 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             r2 = SimpleNamespace(texts_of=lambda ids: ["exports to Japan"], sources={"u": dict(page, checked=checked)})
             self.assertEqual(R.only_confirmed(r2, s, ["E4"], lambda *_: None, "trend 4 fact")[1], left)
 
+    def test_the_year_so_far_is_told_once(self):
+        import run as R
+        pts = [(f"{y}-{m:02d}", v) for y, v in ((2024, 130.0), (2025, 100.0), (2026, 120.0)) for m in range(1, 10)]
+        pts = [(d, v + (0 if d[5:] != "09" else 0.5 * v * (d[:4] == "2026"))) for d, v in pts]
+        s = {"points": pts, "freq": "monthly", "unit": "thousand barrels"}
+        now, was, two = (sum(v for d, v in pts if d[:4] == y) for y in ("2026", "2025", "2024"))
+        pct = f"{100 * (now / was - 1):.0f}%"
+        t = f"US plants made 180 in September 2026, 80% more than in September 2025; from January to September 2026 they made 1,140, {pct} more than a year before."
+        self.assertEqual(R.same_months(t, s, lambda *_: None, "trend 1"), t + f" Against the same months of 2024, 2026 stands {100 * (1 - now / two):.0f}% below.")
+        self.assertIn("the same months of 2025 and", R.same_months("US plants made 180 in September 2026.", s, lambda *_: None, "trend 1"))
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])
