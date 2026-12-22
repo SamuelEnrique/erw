@@ -421,7 +421,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium 4",
+      "by": "second reader, uranium 4b",
       "day": "2026-12-22"
      }
     }
@@ -433,11 +433,23 @@
    "read": "2026-12-22",
    "said": "projected U.S. separative work unit (“SWU”) requirements range from approximately 11 million SWU in 2045 under the low-case scenario to approximately 39 million SWU in 2045 under a high-growth scenario in which U.S. nuclear capacity approximately triples by 2050. By comparison, current U.S. domestic enrichment capacity is less than 5 million SWU per year",
    "checked": {
-    "by": "second reader, uranium 4",
+    "by": "second reader, uranium 4b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-15",
+    "what": "These are scenarios of a market study, not orders. The low case itself has about 114 GWe of US reactors in 2045, against about 99 GWe on 31 March 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm"
+    ],
+    "said": "Under the low-case scenario presented in the UxC Report, U.S. nuclear capacity is projected to be approximately 114 GWe in 2045, compared to approximately 99 GWe of operable capacity as of March 31, 2026.",
+    "publisher": "LIS Technologies (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -752,7 +764,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium 4",
+      "by": "second reader, uranium 4b",
       "day": "2026-12-22"
      }
     }
@@ -764,11 +776,23 @@
    "read": "2026-12-22",
    "said": "Signs Utah MOU to Advance Facility and Mine Waste Cleanup ... today announced that it plans to build its Critical Mineral Recycling Facility at the Lisbon Valley Mill site in San Juan County, Utah. The site is owned by Rio Algom Mining LLC, a BHP subsidiary",
    "checked": {
-    "by": "second reader, uranium 4",
+    "by": "second reader, uranium 4b",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "DISA is still weighing whether to buy the site and rebuild there. For the site it has a memorandum of understanding, which is not binding, and an agreement that gives it access.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm"
+    ],
+    "said": "Under a Memorandum of Understanding (MOU) and site access agreement with BHP Legacy Assets and Rio Algom Mining LLC, DISA Uranium is evaluating a potential acquisition and redevelopment of the site. ... the non-binding nature of the MOUs",
+    "publisher": "IsoEnergy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4b",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -4443,6 +4467,43 @@
    }
   },
   {
+   "date": "2026-08-13",
+   "what": "Urenco reported on its expansion in Europe: at Almelo in the Netherlands a new hall for centrifuges has been built, and at Gronau in Germany the first new centrifuges are installed.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "Urenco",
+   "sources": [
+    {
+     "url": "https://www.urenco.com/news/global/2026/half-year-2026-unaudited-financial-results",
+     "title": "Urenco: half-year 2026 unaudited financial results",
+     "page_age": "",
+     "passages": [
+      "In Almelo, a new centrifuge hall has been built; and in Gronau, the first new centrifuges have been installed in an existing plant"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "In Almelo, a new centrifuge hall has been built; and in Gronau, the first new centrifuges have been installed in an existing plant",
+   "checked": {
+    "by": "second reader, uranium 4b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-08-12",
    "what": "The NRC gave notice that it had received Orano's application to build and operate the Project IKE enrichment facility in Oak Ridge, Tennessee, enriching to at most 8 percent uranium-235, and offered an opportunity to request a contested hearing.",
    "kind": "licence or permit",
@@ -6256,6 +6317,55 @@
    }
   },
   {
+   "date": "2026-05",
+   "what": "Antares signed a multi-year contract with Urenco for HALEU for its microreactors, which Urenco calls the first of its kind.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 1,
+   "parties": "Antares; Urenco",
+   "sources": [
+    {
+     "url": "https://www.urenco.com/services/advanced-fuels",
+     "title": "Urenco: advanced fuels",
+     "page_age": "",
+     "passages": [
+      "On track to make customer deliveries in the early 2030s. Antares Nuclear and Urenco signed the first long-term, multi-year commercial contract for a supply of HALEU in May, 2026. This is to power Antares' factory-produced microreactors."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, uranium 4b",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On track to make customer deliveries in the early 2030s. Antares Nuclear and Urenco signed the first long-term, multi-year commercial contract for a supply of HALEU in May, 2026. This is to power Antares' factory-produced microreactors.",
+   "checked": {
+    "by": "second reader, uranium 4b",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "Urenco's HALEU plant at Capenhurst is still being developed and is planned to come online in 2031.",
+    "pages": [
+     "https://www.urenco.com/news/global/2026/urenco-signs-haleu-deal-with-swedish-amr-company"
+    ],
+    "said": "16 November 2026 ... a HALEU facility that is already under development ... our Advanced Fuels Facility in Capenhurst, which is planned to come online in 2031.",
+    "publisher": "Urenco",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium 4b",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-04-30",
    "what": "DISA Technologies, now part of DISA Uranium, closed a USD 33 million financing led by Galvanize and supported by BHP Ventures, with Evok Innovations, Constellation Energy, Halliburton Labs, Valor Equity Partners and Veriten taking part again.",
    "kind": "private round or project finance",
@@ -8018,8 +8128,7 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-12-15 How much enrichment the United States will need is: told once, and no later held line says where it stands",
-  "2026-12-03 DISA Uranium said it plans to build a uranium: told once, and no later held line says where it stands",
+  "2026-08-13 Urenco reported on its expansion in Europe: at Almelo: told once, and no later held line says where it stands",
   "2017-05-09 The Department of Energy recorded that the Metropolis, Illinois: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",

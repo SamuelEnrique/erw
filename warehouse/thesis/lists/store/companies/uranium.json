@@ -1113,21 +1113,21 @@
     "as": "investors"
    },
    "round": {
-    "value": "private placement, more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December",
+    "value": "private placement, more than USD 45 million of further commitments, which take the placement to more than USD 150 million",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1997377/000127956926001147/ex991.htm"
+     "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm"
     ],
-    "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund (\"Tribeca\"). The initial closing on August 19, 2026, raised US$105 million. ... including, IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten",
+    "said": "has upsized its oversubscribed private placement financing to more than US$150 million. DISA Uranium secured more than US$45 million in additional investment commitments from Constellation, two major pension funds and Tribeca Nuclear Energy Opportunities Fund",
     "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v5",
+     "by": "second reader, uranium 4b",
      "day": "2026-12-22"
     },
     "date": "2026-12-14",
     "kind": "private placement",
-    "amount": "more than USD 150 million in commitments, of which USD 105 million closed on 19 August 2026 and more than USD 45 million was added in December",
-    "investors": "IsoEnergy, Tembo Capital, BHP, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs, Veriten, Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
+    "amount": "more than USD 45 million of further commitments, which take the placement to more than USD 150 million",
+    "investors": "Constellation, two pension funds and Tribeca Nuclear Energy Opportunities Fund",
     "class": "investment"
    },
    "gaps": [],

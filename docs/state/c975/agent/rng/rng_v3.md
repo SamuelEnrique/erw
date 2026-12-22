@@ -3,12 +3,12 @@ Geography United States | written 22 December 2026 | 156 sources cited | every f
 
 ## 1. The market on one page
 
-1. **2026 looks about even with the law: far more gas is made than counts, because only gas burned in vehicles counts.** A plant earns a federal credit, a RIN, for renewable fuel; D3 is the class for gas from landfills and manure. By EPA's file of November, 1,290.8 million D3 RINs of 2026 had been made, but only 1,000.8 million [a] had been separated, the step that lets them count, against a requirement of 1,360 million. That was 14.2% [a] more than a year before; the year needs 12.8% [a] more than 2025 came to in the end. If it closes as 2025 did, it ends between about 31 million [a] below and 16 million [a] above. That is arithmetic, not a forecast, and 2025, the first year of the rule, may flatter it. [S201, S210, S22] (section 5)
+1. **2026 looks about even with the law: more gas is made than counts, because only gas burned in vehicles counts.** A plant earns a federal credit, a RIN, for renewable fuel; D3 is the class for gas from landfills and manure. By EPA's file of November, 1,290.8 million D3 RINs of 2026 had been made, but only 1,000.8 million [a] separated, the step that lets them count, against a requirement of 1,360 million. That was 14.2% [a] more than a year before; the year needs 12.8% [a] more than all of 2025. If it closes as 2025 did, it ends between about 31 million [a] below and 16 million [a] above. That is arithmetic, not a forecast, and 2025, the first year of the rule, may flatter it. [S201, S210, S22] (section 5)
 2. **The limit is use on the road, by EPA's own reading, and use stopped gaining in the autumn.** To the end of September the gas shown as burned in vehicles grew 18.6% [a] on a year before, nearly as fast as output. October and November together added no more than the same months of 2025. Two months are few, and they follow the dates of companies' reports. At the end of November 219.4 million [a] RINs of 2026 still waited for their gas to be burned, 1.8 times [a] a year before. [S92, S203, S211, S200, S208, S201, S210] (section 5)
 3. **The D3 credit has lost most of its lead over the ordinary ethanol credit, mainly because the other rose.** The lead averaged USD 2.41 [a] in 2024 and USD 0.69 [a] in 2026 so far. Plants are paid the D3 price itself: USD 3.11 in 2024, USD 2.51 in 2025, USD 2.41 this year. [T1, S193] (section 4)
-4. **Before the tax credit and the wear of the plants, two companies' landfill gas and dairy gas earned about the same; the one dairy plant priced here cost far more to build.** In the third quarter Montauk, mostly landfills, kept USD 10.96 [a] an MMBtu (million British thermal units) and Aemetis' dairies USD 11.40 [a], before head office, interest and tax. The dairy plant cost about six times as much for the same gas. What pays for that is a federal tax credit that stops for fuel sold after 31 December 2029. [S25, S39, S63, S119, S72, S123] (section 3)
+4. **Before the tax credit and the wear of the plants, two companies' landfill gas and dairy gas earned about the same; the one dairy plant priced here cost far more to build.** In the third quarter Montauk, mostly landfills, kept USD 10.96 [a] an MMBtu (million British thermal units) and Aemetis' dairies USD 11.40 [a], before head office, interest and tax. The dairy plant cost about six times as much for the same gas. A federal tax credit pays for that, for fuel sold to 31 December 2029. [S25, S39, S63, S119, S72, S123] (section 3)
 5. **A small move in the credit price is a large move in profit.** A fall of USD 0.71 [a] a RIN would take all that Montauk's gas plants earned in the quarter, after depreciation and with royalties unchanged. EPA's latest weekly average is already USD 0.20 [a] below its own average for that quarter. [S25, T1] (section 3)
-6. **The year's largest new financings mostly replaced older money, at 10.25% and 12% a year where a rate is given.** Up to USD 488.8 million [a] of the three largest repaid lenders, redeemed an earlier investor or went to the seller. That is 96% [a] of what was paid at closing and about 80% [a] with later draws. The first rate is Montauk's loan, the second OPAL's preferred stock, held on its majority shareholder's side. [S82, S99, S100, S25, S33, S31] (section 7)
+6. **The year's largest new financings mostly replaced older money, at 10.25% and 12% a year where a rate is given.** Up to USD 488.8 million [a] of the three largest repaid lenders, redeemed an earlier investor or went to the seller. That is 96% [a] of what was paid at closing and about 80% [a] with later draws. The first rate is Montauk's loan, the second OPAL's preferred stock, held by its majority shareholder's side. [S82, S99, S100, S25, S33, S31] (section 7)
 7. **Two listed producers face a test on 31 December, and two big owners are selling.** Montauk expects to be in default of its loan as of that day unless its lender gives relief, which it expects, on a term sheet that binds no one. Aemetis Biogas must buy back USD 117.3 million of preferred units by then or turn them into a one-year loan. OPAL is within its loan's terms, but its shares sold at USD 0.69 on 14 December, under the USD 1.00 that Nasdaq asks. bp has put Archaea up for sale, and DTE has agreed to sell DTE Vantage. [S25, S39, S33, S5, S70, S41] (sections 6 and 7)
 
 ## 2. What this report covers
@@ -29,7 +29,7 @@ Renewable natural gas (RNG) is methane from landfills, manure or food waste, cle
 - **LCFS credit:** one metric ton of greenhouse gas under California's Low Carbon Fuel Standard.
 - **45Z:** the federal tax credit for making clean fuel, sized by the fuel's carbon score.
 
-Since 1 January 2025 a RIN is generally generated when the gas enters a commercial pipeline. Before, it waited until the gas was shown to have been used as transport fuel. It counts for compliance only once the gas has been so used [S92]. Counts before and after that day are not made alike.
+Since 1 January 2025 a RIN is generally generated when the gas enters a commercial pipeline. Before, it waited until the gas was shown to have been used as transport fuel. It counts for compliance only once the gas has been so used [S92]. Counts before and after that day are not alike.
 
 ## 3. What one MMBtu earns and costs
 
@@ -46,7 +46,7 @@ Since 1 January 2025 a RIN is generally generated when the gas enters a commerci
 | Left before tax credit | 6.40 | 3.72 |
 | 45Z credit of the quarter itself | not in the lines used | 57.21 |
 
-Sources: Montauk's quarterly report [S25]; Aemetis' quarterly report [S39]. Montauk's costs are all those of its RNG segment, Aemetis' its cost of goods sold, which it says includes depreciation. The charge shown is that of its whole dairy segment; if part sits outside cost of goods sold, the USD 11.40 is a little high.
+Sources: quarterly reports of Montauk [S25] and Aemetis [S39]. Montauk's costs are all those of its RNG segment, Aemetis' its cost of goods sold, which it says includes depreciation. The charge shown is that of its whole dairy segment; if part sits outside cost of goods sold, the USD 11.40 is a little high.
 
 **Where the money comes from.** The gas itself is the small part: natural gas averaged USD 2.95 in the quarter, a full set of 11.6935 RINs at Montauk's USD 2.58 comes to USD 30.17 [a] [S25]. But Montauk sold 13,927 thousand RINs in the quarter and made 1,542 thousand MMBtu: about 9.0 [a] RINs each, worth USD 23.30 [a].
 
@@ -86,9 +86,9 @@ WM's price fell 9% [a] while Montauk's rose 13% [a]. Montauk says it sells ahead
 
 The one dairy plant here cost about six times WM's landfill plants for the same gas; its investment tax credit had a face value of USD 26 million, or 31% [a] of the cost [S57].
 
-**A rough reading of the two together, both margins before depreciation.** At Montauk's USD 10.96, Fairless's cost is covered in 4.0 years [a]. At Aemetis' USD 11.40, South Fork's takes about 23 years [a] without the 45Z credit and 3.8 years [a] with it, while the credit has three years left to run. These sums cross companies and states, assume full output, and leave out head office, interest and tax: they show scale, not a return.
+**A rough reading of the two together, both margins before depreciation.** At Montauk's USD 10.96, Fairless's cost is covered in 4.0 years [a]. At Aemetis' USD 11.40, South Fork's takes about 23 years [a] without the 45Z credit and 3.8 years [a] with it, while the credit has three years left to run. These sums cross companies and states and assume full output, before head office, interest and tax: they show scale, not a return.
 
-**What the sums leave out: running below design, and debt.** OPAL's landfill plants took in 76.0% of the gas they are designed for and got RNG from 75.0% of that, about 57% [a] in all; it expects 80% to 90% at the second step [S31]. OPAL's bank loan of USD 396.7 million costs an effective 9.1% [S33]: about USD 7.13 [a] for each MMBtu at its nine-month rate of output, though that debt also stands behind its fuelling stations.
+**What the sums leave out: running below design, and debt.** OPAL's landfill plants took in 76.0% of the gas they are designed for and got RNG from 75.0% of that, about 57% [a] in all; it expects 80% to 90% at the second step [S31]. OPAL's bank loan of USD 396.7 million costs an effective 9.1% [S33]: about USD 7.13 [a] for each MMBtu at its nine-month rate of output, though it also stands behind its fuelling stations.
 
 ## 4. The series that decide the argument
 
@@ -136,7 +136,7 @@ Sources: T2 for RINs, T1, T4 and T8 for prices (means of weekly averages). EPA's
 
 RIN output has levelled off since August at about 136 to 137 million a month.
 
-**Diesel, RNG's rival in heavy trucks, set a record and has come part of the way back.** The weekly average was USD 3.459 a gallon on 12 January and USD 6.529 on 21 September, a rise of 88.8% [a] to the highest week of a series that starts in 1994 [S185]. On 21 December it was USD 4.786, still USD 1.242 above a year before [S186]. EIA expects USD 5.21 for the whole of 2026, against USD 3.66 in 2025, and USD 4.66 for 2027 [S180].
+**Diesel, RNG's rival in heavy trucks, set a record and has come part of the way back.** The weekly average was USD 3.459 a gallon on 12 January and USD 6.529 on 21 September, a rise of 88.8% [a] to the highest week of a series that starts in 1994 [S185]. On 21 December it was USD 4.786 [S186]. EIA expects USD 5.21 for the whole of 2026, against USD 3.66 in 2025, and USD 4.66 for 2027 [S180].
 
 ### 4.3 What the D3 RINs were made from
 
@@ -217,7 +217,7 @@ The credit is recovering from the lowest year of the series. It stood at USD 90.
 
 ## 5. The sum that decides the market
 
-A RIN from this gas is made when the gas enters the pipeline. It can be used against the requirement only once separated, and may be separated only if the gas was used as transportation fuel [S93, S202]. EPA publishes both counts.
+A RIN can be used against the requirement only once separated, and one from this gas may be separated only if the gas was used as transportation fuel [S93, S202]. EPA counts both steps.
 
 **Table 5a. D3 RINs made, separated and required, million**
 
@@ -227,9 +227,9 @@ A RIN from this gas is made when the gas enters the pipeline. It can be used aga
 | 2025, November 2026 | 1,291.6 | 1,205.3 [a] | 93.3% [a] | 1.1 [a] | 1,210, after a cut |
 | 2026, November 2026 | 1,290.8 | 1,000.8 [a] | 77.5% [a] | 219.4 [a] | 1,360 |
 
-Sources: S201, S209, S210; S22 for the requirements. "Waiting" means still tied to gas not yet shown as burned; the rest were cancelled. Of those separated of 2026, 922.0 million were for use in vehicles and 9.7 million for fuel exported [S200]. EPA's figures may change as reports are corrected. This year's file already held 22.1 million RINs made in November, last year's about 5.5 million [a], which explains a small part of the lower share. Before 2025 a RIN was not made until the gas had been used; the 1,017.1 million of 2024 stood against 1,010 million, cut from 1,090 million [T2, S25].
+Sources: S201, S209, S210; S22 for the requirements. "Waiting" means still tied to gas not yet shown as burned; the rest were cancelled. Of those separated of 2026, 922.0 million were for use in vehicles and 9.7 million for fuel exported [S200]. EPA's figures may change as reports are corrected. This year's file already held 22.1 million RINs made in November, last year's about 5.4 million [a], a small part of the lower share. The 1,017.1 million of 2024, made under the older rule, stood against 1,010 million, cut from 1,090 million [T2, S25].
 
-**Table 5b. What 2026 comes to if its last weeks and late reports go as 2025's did, million (worked out, not counted)**
+**Table 5b. What 2026 comes to if it closes as 2025 did, million (worked out, not counted)**
 
 | Way of scaling | Separated in the end [a] | Against 1,360 [a] |
 |---|---|---|
@@ -245,7 +245,7 @@ Sources: S201, S209, S210; S22 for the requirements. "Waiting" means still tied 
 | January to March | 265.9 [a] | 339.2 [a] | +27.6% | 86.3 | 117.8 | +36.4% |
 | April to June | 331.4 [a] | 385.5 [a] | +16.3% | 255.4 [a] | 299.2 [a] | +17.1% |
 | July to September | 350.8 [a] | 407.3 [a] | +16.1% | 277.6 [a] | 317.3 [a] | +14.3% |
-| Nine months together | 948.1 [a] | 1,132.0 [a] | +19.4% | 619.4 | 734.4 | +18.6% |
+| Nine months together | 948.1 [a] | 1,131.9 [a] | +19.4% | 619.4 | 734.4 | +18.6% |
 | October and November | - | - | - | 188.0 [a] | 187.7 [a] | -0.2% |
 
 Sources: T2 for RINs made, in millions, by month of making; S200, S203, S204, S205, S208, S211, S212 and S213 for RINs separated as "Used as Transportation Fuel", by what each of EPA's files added to the one before. November's making is listed in part, so that row holds use alone. The new rule's first quarter was early 2025, which lifts early growth; use is dated by its reporting.
@@ -254,9 +254,9 @@ At October's rate 2026 would end with 1,542.2 million [a] RINs made, well over w
 
 **What the plants could make is not a surplus for vehicles.** The 659 plants counted in December 2025 can make 226 million MMBtu a year, whoever buys the gas [S118]. The RNG RINs of 2025 stand for 103 million [a], or 46% [a] of it. Some of the rest is plants running below design (section 3), some gas sold outside transport; no page cited here splits it.
 
-**Reading three: the trucks named so far are few beside the growth.** By Clean Energy's count 4.1 million heavy trucks burn over 40 billion gallons a year [S40], or about 9,756 gallons [a] each. The step from 2025's separations to 2026's requirement is 154.7 million RINs [a], or 106 million GGE [a] if all of it is gas: the yearly fuel of about 10,900 such trucks [a], or fewer, since a gallon of diesel holds more energy than a GGE. By the end of November EPA's count had grown by 78 million GGE [a]. Against that, Penske has four trucks with the new 15-liter engine on trial [S14], Sagepoint runs 120 [S69], and Clean Energy's California fund, which pays up to USD 50,000 a truck, contracted none in 2025 and expected 50 in 2026 [S108]. A count of gas trucks sold or ordered across the country in the year was looked for and not found. Heavy Duty Trucking reported in September 2026, from the nonprofit Energy Vision, that trucks with that engine are still few, and that dear diesel shortens the time in which they earn back their higher price.
+**Reading three: the trucks named so far are few beside the growth.** By Clean Energy's count 4.1 million heavy trucks burn over 40 billion gallons a year [S40], or about 9,756 gallons [a] each. The step from 2025's separations to 2026's requirement is 154.7 million RINs [a], or 106 million GGE [a] if all of it is gas: the yearly fuel of about 10,900 such trucks [a], or fewer, since a gallon of diesel holds more energy. By the end of November EPA's count had grown by 78 million GGE [a]. Against that, Penske has four trucks with the new 15-liter engine on trial [S14], Sagepoint runs 120 [S69], and Clean Energy's California fund contracted none in 2025 and expected 50 in 2026 [S108]. A count of gas trucks sold or ordered across the country in the year was looked for and not found. Heavy Duty Trucking reported in September 2026, from the nonprofit Energy Vision, that trucks with that engine are still few, and that dear diesel shortens their payback.
 
-**Who earns from the limit.** Montauk holds 51% of GreenWave, a venture that moves other producers' gas through what it calls expanded transportation fuel uses, and is paid in separated RINs. Its share of the venture's income was USD 9.7 million in nine months, against USD 1.5 million in all of 2025; its report does not say what burns the gas. The outlets that put Montauk's own gas in vehicles kept 11.4% [a] of its RINs in nine months, against 13.6% [a] a year before [S25]. More outlets are planned: OPAL is to weigh stations at about 100 sites of the waste hauler Waste Pro, one of them agreed, for about 5.5 million GGE over ten years [S8], and BerQ is to invest in PSI Fuels' stations [S23].
+**Who earns from the limit.** Montauk holds 51% of GreenWave, a venture that moves other producers' gas through what it calls expanded transportation fuel uses, and is paid in separated RINs: income of USD 9.7 million in nine months, against USD 1.5 million in all of 2025. Its report does not say what burns the gas. The outlets that put Montauk's own gas in vehicles kept 11.4% [a] of its RINs in nine months, against 13.6% [a] a year before [S25]. More outlets are planned: OPAL is to weigh stations at about 100 sites of the waste hauler Waste Pro, one of them agreed, for about 5.5 million GGE over ten years [S8], and BerQ is to invest in PSI Fuels' stations [S23].
 
 **What the price says.** Compressed gas of all kinds was USD 1.36 cheaper than diesel at the pump in July 2026, before September's record, for the energy of a gallon of diesel [S190]. On 9,756 gallons it is about USD 13,300 [a] a year for one truck, if a gas engine needed no more energy; against it stands the truck's higher price [S108].
 
@@ -264,7 +264,7 @@ At October's rate 2026 would end with 1,542.2 million [a] RINs made, well over w
 
 ## 6. Who is where
 
-Status and owner are as each company's page or filing gives them. Money is in USD. A dash means that no round applies: the company is listed, a subsidiary, a joint venture or owned by funds.
+Status and owner are as each company's page or filing gives them. Money is in USD. A dash: no round applies.
 
 **Landfill gas first**
 
@@ -274,7 +274,7 @@ Status and owner are as each company's page or filing gives them. Money is in US
 | Archaea Energy | Subsidiary of bp, for sale since 4 August 2026 [S102] | 19 landfill plants added since 2023, with a capacity of 18 million MMBtu a year [S101] | bp paid 3,137 million in cash in December 2022 [S127] |
 | OPAL Fuels | Public (Nasdaq: OPAL); Fortistar is majority shareholder [S100] | 3.8 million MMBtu made in nine months, landfill and dairy; stations [S33] | preferred stock of up to 180 million, March 2026 |
 | Montauk Renewables | Public (Nasdaq: MNTK) [S24] | 13 projects; 5.8 to 6.0 million MMBtu expected in 2026 [S24] | loan of up to 200.0 million, March 2026 |
-| Neogenyx Fuels | Subsidiary: Ameresco (NYSE: AMRC) 70%, HASI 30% [S82] | Ameresco's former biogas business; in nine months of 2026 its segment had an adjusted EBITDA (profit before interest, tax, depreciation and amortization) of 53.3 million, a net loss of 3.2 million [S34] | 400.0 million committed, May 2026 |
+| Neogenyx Fuels | Subsidiary: Ameresco (NYSE: AMRC) 70%, HASI 30% [S82] | Ameresco's former biogas business; adjusted EBITDA (profit before interest, tax, depreciation and amortization) of its segment in nine months of 2026: 53.3 million [S34] | 400.0 million committed, May 2026 |
 | DTE Vantage | Subsidiary of DTE Energy; sale agreed, not closed [S41] | 22 gas sites in 10 states, some making RNG; also energy services [S166] | 2,970.7 million agreed |
 | Republic Services | Public (NYSE: RSG) [S138] | 40% of Lightning Renewables, formed in 2022 with Archaea (60%) for 39 plants at its landfills [S130]; its venture stake is carried at about 300 million [S131] | - |
 | Enbridge | Public (NYSE, TSX: ENB) [S125] | Six plants in Texas and Arkansas, bought for 1.0 billion in 2024 [S124]; 10% of Divert | - |
@@ -315,9 +315,9 @@ Status and owner are as each company's page or filing gives them. Money is in US
 | U.S. Energy (U.S. Gain) | Subsidiary of U.S. Venture [S153] | Over 140 transport distribution points [S152] | - |
 | UGI Energy Services | Subsidiary of UGI [S56] | GHI delivers RNG to fleets; stakes in plants | - |
 | Cummins | Public (NYSE: CMI) [S151] | The 15-liter X15N gas engine, introduced in 2024 [S108] | - |
-| Hexagon Agility | Subsidiary of Hexagon Composites [S176] | Fuel tanks; parent's fuel systems revenue up 41% in the third quarter, mainly on trucks for Mexico and US demand [S35] | - |
+| Hexagon Agility | Subsidiary of Hexagon Composites [S176] | Fuel tanks; parent's fuel systems revenue up 41% in the third quarter, on trucks for Mexico and US demand [S35] | - |
 
-**Privately held, and raised from outside investors in the twelve months:** Divert, Sagepoint, Novilla, Viridi (for one project), Maas (for projects), and Pine Creek RNG, a private maker that agreed to sell Constellation a minority interest in its five plants [S80].
+**Privately held, and raised from outside investors in the twelve months:** Divert, Sagepoint, Novilla, Viridi (for one project), Maas (for projects), and Pine Creek RNG, by its agreed sale to Constellation [S80].
 
 ## 7. Capital in the twelve months
 
@@ -325,7 +325,7 @@ Amounts are in USD million. "No sum" means that the page cited gives none; total
 
 | Kind | Who | Amount | Date | Source |
 |---|---|---|---|---|
-| Sale of company, agreed | DTE Vantage, to investors advised by J.P. Morgan Asset Management | 2,970.7 before adjustments | 1 November 2026 | S41 |
+| Sale of company, agreed | DTE Vantage, to investors advised by J.P. Morgan | 2,970.7 before adjustments | 1 November 2026 | S41 |
 | Equity in joint venture | Neogenyx Fuels, from HASI for 30% | 400.0 committed; 233.8 paid to Ameresco at closing | 12 May 2026 | S82 |
 | Senior loan | Montauk, from HASI | up to 200.0; 155.0 drawn | 9 March 2026 | S99 |
 | Preferred stock | OPAL, from an affiliate of its majority shareholder Fortistar | up to 180; 120 at closing, 154.8 [a] by 30 September | 9 March 2026 | S100, S31 |
@@ -342,13 +342,13 @@ Amounts are in USD million. "No sum" means that the page cited gives none; total
 | Series C | Divert, led by Mitsubishi | no sum; company valued at over 1,000 | 14 April 2026 | S89 |
 | Other funding | Divert, led by Wittington; Viridi's first tax credits; Viridi's Marathon plant, from HASI; Sagepoint's trucks, from Power Sustainable | no sum for any | January, January, March and August 2026 | S114, S115, S98, S68 |
 | Minority stake, agreed | Five Pine Creek plants, to Constellation, which will sell the gas on; fleets are one possible use | no sum | 14 May 2026 | S80 |
-| Plants or stakes bought | Mobius, from Air Liquide; CalBio, from Sevana; Vanguard, from Generate Capital; BerQ, from Sevana; Redtail, a landfill project not yet built; Peaks, of Summit Utilities, Laurel Ridge from Vision RNG | no sum for any | May, August, October, October, July and December 2026 | S85, S58, S61, S23, S62, S12 |
+| Plants or stakes bought | Mobius, from Air Liquide; CalBio, from Sevana; Vanguard, from Generate Capital; BerQ, from Sevana; Redtail, a landfill project not yet built; Peaks, Laurel Ridge from Vision RNG | no sum for any | May, August, October, October, July and December 2026 | S85, S58, S61, S23, S62, S12 |
 
 Waste Dive reported in October 2026 that Divert is the buyer of Anaergia's two plants, and that Sevana keeps one digester, in Idaho. Bioenergy News reported another sale of tax credits by Aemetis in July 2026, and Barchart one in December 2025.
 
 **Who provided it.** HASI alone stands behind USD 600 million [a] of the stated commitments; Power Sustainable lent USD 130 million [a], and more without a sum.
 
-**What it paid for.** Montauk's USD 155.0 million repaid all its debt; about USD 100 million of OPAL's USD 120 million redeemed Mendocino Capital's units; Neogenyx's USD 233.8 million went to Ameresco, which repaid USD 57.9 million of project debt with it. So up to USD 488.8 million [a] of the USD 508.8 million [a] at closing, 96% [a], replaced older money or paid a seller; with OPAL's later USD 34.8 million [a] and HASI's of August counted in, about 80% [a]; of the USD 780 million [a] committed, 63% [a].
+**What it paid for.** Montauk's USD 155.0 million repaid all its debt; about USD 100 million of OPAL's USD 120 million redeemed Mendocino Capital's units; Neogenyx's USD 233.8 million went to Ameresco, which repaid USD 57.9 million of project debt with it. So up to USD 488.8 million [a] of the USD 508.8 million [a] at closing, 96% [a], replaced older money or paid a seller: about 80% [a] with OPAL's later USD 34.8 million [a] and HASI's of August counted in, and 63% [a] of the USD 780 million [a] committed.
 
 The rest is named for growth: HASI's further USD 166.2 million for Neogenyx, of which USD 66.0 million came in August [S82]; the Sagepoint loan, for landfill plants; and, in part, the Novilla loan, for two new dairy projects.
 
@@ -361,17 +361,15 @@ The rest is named for growth: HASI's further USD 166.2 million for Neogenyx, of 
 | OPAL [S33] | preferred units, held by a company under the same control | 12%, compounding quarterly | not a price between strangers |
 | Aemetis Biogas [S39] | the loan it falls to if it does not redeem | the greater of 12.0% and prime plus 5.0% | due 1 January 2028 |
 
-D3 stood at USD 2.28 in the week of 23 November, far above Montauk's floor [T1].
-
-**What a business is worth.** Neogenyx was struck at an enterprise value, equity and debt together, of USD 1.8 billion with the new money in [S86]. USD 400.0 million for 30% means all its equity is worth USD 1,333 million [a], which leaves USD 467 million [a] for debt and other claims. The value is about 26 times [a] the 2025 adjusted EBITDA, USD 69.1 million, of the Ameresco segment that is now nearly all Neogenyx [S34]. DTE Vantage's price also covers other energy businesses. bp wrote off USD 3,537 million in 2025 on businesses that were principally Archaea and Lightsource bp, without a split; it had bought Archaea at an enterprise value of about USD 4.1 billion [S101, S128].
+**What a business is worth.** Neogenyx was struck at an enterprise value, equity and debt together, of USD 1.8 billion with the new money in [S86]: USD 1,333 million [a] of equity, at USD 400.0 million for 30%, and USD 467 million [a] of debt and other claims. That is about 26 times [a] the 2025 adjusted EBITDA, USD 69.1 million, of the Ameresco segment that is now nearly all Neogenyx [S34]. DTE Vantage's price also covers other energy businesses. bp wrote off USD 3,537 million in 2025 on businesses that were principally Archaea and Lightsource bp, without a split; it had bought Archaea at an enterprise value of about USD 4.1 billion [S101, S128].
 
 **What has no price.** The pages cited here state no price for a single US RNG plant.
 
-**OPAL: a fallen share, not an empty till.** Its Class A shares last sold at USD 1.99 on 2 September 2026 [S188]. A director paid USD 1.17 on 23 November, USD 0.94 the next day and USD 0.61 the day after [S181, S189]. Fortistar paid USD 0.91 on average on 11 December and USD 0.69 on 14 December [S5]. The cause of the November fall was looked for and not found. Against that, OPAL had USD 122.0 million at hand on 30 September: USD 86.0 million of cash, up from USD 24.4 million at the end of 2025, and the rest undrawn. It met its loan's terms, expects its money to last at least twelve months, and kept its profit guidance, at the low end [S31, S33]. In May it had put about USD 8.0 million into its borrowing subsidiary to stay within those terms [S33].
+**OPAL: a fallen share, not an empty till.** Its Class A shares last sold at USD 1.99 on 2 September 2026 [S188]. A director paid USD 1.17 on 23 November, USD 0.94 the next day and USD 0.61 the day after [S181, S189]. Fortistar paid USD 0.91 on average on 11 December and USD 0.69 on 14 December [S5]. The cause of the November fall was looked for and not found. Against that, OPAL had USD 122.0 million at hand on 30 September: USD 86.0 million of cash, up from USD 24.4 million at the end of 2025, and the rest undrawn. It met its loan's terms, expects its money to last at least twelve months, and kept its profit guidance, at the low end [S31, S33]. In May it had put about USD 8.0 million into its borrowing subsidiary for that [S33].
 
 **The exchange's rule.** Nasdaq asks a listed company to keep its share price at USD 1.00 or more; Montauk names that among its risks [S25], and OPAL gives no assurance of meeting the listing standards [S206]. Montauk's shares stood at USD 1.06 on 24 November [S182].
 
-**The strain at Montauk.** In October its plant in Turkey, North Carolina, which makes power, not vehicle gas, ran into difficulty with engineering reviews and operating requirements. That cut its ability to draw more debt and sent it back to its lender. It met its covenants, the loan's terms, at 30 September. For 31 December it expects default unless it gets relief, which it expects for twelve months, on a non-binding term sheet. It holds back spending on new plants and may sell assets [S25]. The repair would cost about USD 15.0 million, take about three months, and start once the loan is amended [S24]. Its finance chief gave notice on 15 November, the day before the late quarterly report, and left on 9 December; the company says there was no disagreement [S26]. The chief accounting officer took the post [S9].
+**The strain at Montauk.** In October its plant in Turkey, North Carolina, which makes power, not vehicle gas, ran into difficulty with engineering reviews and operating requirements. That cut its ability to draw more debt and sent it back to its lender. It met its covenants, the loan's terms, at 30 September. For 31 December it expects default unless it gets relief, which it expects for twelve months, on a non-binding term sheet. It holds back spending on new plants and may sell assets [S25]. The repair, about USD 15.0 million and three months, starts once the loan is amended [S24]. Its finance chief gave notice on 15 November, the day before the late quarterly report, and left on 9 December, by its account without disagreement [S26]; the chief accounting officer took the post [S9].
 
 **The strain at Aemetis.** The whole company, ethanol included, held USD 3.4 million of cash on 30 September, against USD 316.4 million of long-term debt due within a year and USD 60.5 million of short-term borrowings [S38]. The USD 117.3 million its biogas unit must pay is 5.0 times [a] a year of dairy sales to customers at the third quarter's rate, or about 2.0 times [a] with the 45Z credit counted in [S39].
 
@@ -382,12 +380,12 @@ D3 stood at USD 2.28 in the week of 23 November, far above Montauk's floor [T1].
 | 27 March 2026 | EPA's volumes for 2026 and 2027 | 1.36 and 1.43 billion cellulosic RINs; 2025 cut to 1.21 billion [S22] | In force; suits by refiners, environmental groups and the RNG coalition joined in one case [S25] |
 | 31 August and 16 October 2026 | Small refinery exemptions | For 2025, exemptions worth 1.76 billion RINs of all kinds; EPA proposes to add 770 million back, none of it cellulosic [S47] | Proposal open; standards stay 0.79% and 0.84% |
 | 13 November 2026 | Request by the governors of Alabama and Louisiana | A general waiver of the 2027 requirements [S27] | EPA had not ruled by 8 December [S28] |
-| 16 December 2026 | H.R. 11115 | Against corn ethanol's place in the standard; its first version would have ended the whole standard by 2034 [S2] | Failed in the House, 117 to 301 [S3] |
+| 16 December 2026 | H.R. 11115 | Against corn ethanol's place in the standard [S2] | Failed in the House, 117 to 301 [S3] |
 | 18 December 2026 | EPA's truck engine rule for model year 2027 | Keeps shorter warranties and puts off the longer useful life to 2031; EPA says it saves up to USD 6,000 on a new diesel vehicle [S177] | Signed, not yet in the Federal Register |
 | 18 December 2026 | Farm bill, H.R. 11270 | Recognizes biogas more broadly, by its trade council [S178] | Passed by the Senate |
 | 3 February 2026 | Proposed 45Z rules | How the credit is worked out; negative carbon scores for manure fuels alone [S109] | Under final consideration on 8 September [S110]; Argus Media reported in November 2026 that the final rules would likely slip to late December |
 | 8 September 2026 | Notice 2026-53 and the new emissions model | Dairy and swine manure get rates of their own; a farm's earlier practice can count [S63, S74] | In force; fuel sold by 31 December 2029 |
-| 1 July 2025 | California's amended LCFS | Projects that break ground after 2029 lose the extra credit for avoided methane in vehicle gas after 2040 [S121] | In force |
+| 1 July 2025 | California's amended LCFS | Projects that break ground after 2029 lose the extra credit for avoided methane after 2040 [S121] | In force |
 | March 2026 | California's automatic tightening | First announcement on 15 May 2027, on 2026 data; a tighter schedule would follow on 1 January [S104] | Open |
 | 1 April 2026 | New Mexico's fuel program | A new credit market that biomethane may enter [S91] | First period runs to 31 December 2027 |
 
@@ -396,11 +394,11 @@ EPA wrote that the exemptions could lower RIN prices and demand [S47]. The truck
 ## 9. The last twelve months, in order of weight
 
 1. **EPA set 2026 and 2027 and cut 2025** (27 March), the rule on which section 5 turns.
-2. **Use in vehicles grew 14.2% [a] to the end of November,** none of it in the last two months, and the stock of RINs waiting for a vehicle nearly doubled.
+2. **Use in vehicles grew 14.2% [a] to the end of November,** all of it before October, and the stock of RINs waiting for a vehicle nearly doubled.
 3. **The 45Z model gave dairy gas its own score** (8 September), and Aemetis' credit rose about fourfold.
 4. **Diesel hit its highest price since the series began** (21 September), then fell by about a quarter to 21 December.
 5. **bp put Archaea up for sale** (4 August), after the write-down. It was still for sale on 30 October [S71].
-6. **Montauk warned of a doubt that it can carry on as a going concern** (10 November), then reported without one six days later, though its lender's relief is not yet binding [S29, S24].
+6. **Montauk warned of a doubt that it can carry on as a going concern** (10 November), then reported without one six days later; its lender's relief is not yet binding [S29, S24].
 7. **Aemetis Biogas signed its thirteenth amendment** (10 October) on the preferred units it has yet to redeem [S39].
 8. **OPAL's shares fell by about half in three days** (23 to 25 November), by what a director paid. Two weeks before, it had put its 2026 RNG output modestly below its range [S31].
 9. **EPA exempted small refineries beyond what it had projected** (31 August).

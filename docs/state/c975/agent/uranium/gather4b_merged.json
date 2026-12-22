@@ -1,0 +1,12 @@
+{
+ "kept": 8,
+ "dropped": [
+  {
+   "id": "e3.state",
+   "claim": "the event \"Urenco reported on its expansion in Europe: at Almelo in the Netherlands a new hall for centrifuges has been built, and at Gronau in Germany the first new centrifuges are installed.\" is still open as of 2026-12-22: Urenco's page, read that day, says it is adding a further 1.5 million SWU a year at Almelo, the later part from 2030, and about 20% in Germany. It says its new US plant, once it runs from 2032, will let it supply more than 45% of US demand for enriched uranium.",
+   "mark": "wrong",
+   "why": "The page does say 'a further 1.5 million SWU', but Urenco's own release of 20 October 2025 says the two stages at Almelo are about 750,000 SWU each and 'in total' about 1.5 million, the first being the hall the event says is built; 'a further 1.5 million' beside that hall counts the first stage twice. Say 'adding about 1.5 million SWU a year in all at Almelo'; the rest of the cell is right."
+  }
+ ],
+ "pointers": []
+}

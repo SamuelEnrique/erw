@@ -354,6 +354,22 @@
    }
   },
   {
+   "name": "ntshare",
+   "figure": "5.4",
+   "what": "share of 2026's D3 RINs already retired for use outside transport, percent",
+   "how": "100*a/b/1000000",
+   "in": {
+    "a": [
+     69538532,
+     "S19"
+    ],
+    "b": [
+     "gy",
+     "2026"
+    ]
+   }
+  },
+  {
    "name": "rng25",
    "figure": "1,207.3",
    "what": "D3 RINs of 2025 from renewable natural gas in all its forms, million",
@@ -3197,7 +3213,7 @@
   },
   {
    "name": "made9",
-   "figure": "1,132.0",
+   "figure": "1,131.9",
    "what": "D3 RINs made in January to September 2026, million",
    "how": "a+b+c",
    "in": {
@@ -3276,7 +3292,7 @@
   },
   {
    "name": "nov25",
-   "figure": "5.5",
+   "figure": "5.4",
    "what": "RINs made in EPA's file of November 2025 less today's count of January to October 2025, million",
    "how": "m/1000000-a",
    "in": {
