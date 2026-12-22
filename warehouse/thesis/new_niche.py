@@ -124,6 +124,8 @@ def frame_faults(frame, cat, ft, today):
             wrong.append(f"{x['id']}: {e['n']} values, fewer than {ft.MIN_POINTS}")
         else:
             good.append(dict(x, table=e.get("table")))
+    # chain 975 (coal, 22 December: MISO's capacity margin came in as a series that bears on the niche): near ones are drawn too
+    wrong += [f"{x['id']}: a series near the niche that the catalog does not offer (a grid held for a license, or no such series)" for x in frame["near"] if x["id"] not in by_id]
     if not frame["question"].strip().endswith("?"):
         wrong.append("the question is not a question")
     if len(frame["parts"]) < 3:
@@ -223,7 +225,7 @@ def build(a, cat, sr, ft, today, log=print, read=None, about=None):
     unknown = [t for t in tables if t not in held]
     if unknown or len(tables) > 8:
         raise si.Waiting(f"mend {w('frame')}/01_choose-the-tables.json: " + (f"no table named {', '.join(unknown)}" if unknown else "more than eight tables"))
-    frame = desk.answer("frame the niche", FRAME_SYSTEM, frame_message(a.niche, a.geo, cat, sr, today.isoformat(), tables, about), FRAME)
+    frame = desk.answer("frame the niche", FRAME_SYSTEM, frame_message(a.niche, a.geo, ft.offered(cat), sr, today.isoformat(), tables, about), FRAME)
     wrong, drawable = frame_faults(frame, cat, ft, today)
     if len(drawable) < ft.MIN_FIT:
         raise Refused(f"Thesis Builder does not write {a.niche!r}: {len(drawable)} current series of the warehouse measure its question ({frame['question']}), "
