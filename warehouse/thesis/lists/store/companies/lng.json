@@ -2662,7 +2662,21 @@
     "class": "debt"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Measures methane from satellites. S&P Global used its readings in a 2025 study of US LNG exports, to set the US LNG sector's emissions beside those of other sources, Russia among them.",
+    "pages": [
+     "https://www.ghgsat.com/resources/sp-globals-latest-us-lng-impact-study-leverages-ghgsat-data-for-international-oil-gas-benchmarking/"
+    ],
+    "said": "Mar 13 2025 ... High-resolution satellite methane measurements from GHGSat’s pioneering constellation ensured a robust and comprehensive analysis of the emissions landscape associated with U.S. LNG activities, enabling benchmarking of the U.S. LNG sector to other sources, including countries with opaque methane reporting practices, such as Russia.",
+    "publisher": "GHGSat",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v11",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-03-13"
+   }
   },
   {
    "name": "Spark Commodities",

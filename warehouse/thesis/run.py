@@ -5016,6 +5016,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = says_high(said, s, log, f"trend {n} fact")
             said = low_base(said, s, log, f"trend {n} fact")
             said = same_months(said, s, log, f"trend {n} fact")
+            if said and sr.metric_ton(s) is not None and "metric ton" not in said:      # chain 975: export contracts are priced by the metric ton
+                said = f"{said.rstrip()} That latest price is USD {sr.metric_ton(s):.2f} per metric ton, the unit export contracts are priced in."
             said = whole_record(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()

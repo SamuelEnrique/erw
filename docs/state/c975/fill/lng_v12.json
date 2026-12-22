@@ -1,0 +1,37 @@
+{
+ "key": "lng",
+ "niche": "US LNG export terminals",
+ "geography": "United States",
+ "by": "mender, lng_v11",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "US developers signed contracts in 2025 to sell 40 million to",
+   "date": "2026-03-03",
+   "what": "US developers signed contracts in 2025 to sell 40 million tonnes a year of LNG from planned plants, equal to 5.2 billion cubic feet a day and the most since 2022. Port Arthur's second phase sold 1.4 billion cubic feet a day, Rio Grande's second phase 1.2, CP2 1.1 and Commonwealth 0.7.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67264",
+   "title": "U.S. LNG developers sign highest volume of sale and purchase contracts since 2022",
+   "said": "U.S. developers signed sale and purchase agreements (SPA) for 40 million tons per annum of liquefied natural gas (LNG) in 2025 from planned export facilities ... This LNG volume equals 5.2 billion cubic feet per day (Bcf/d), the highest volume since 7.0 Bcf/d in 2022. ... Developers of Port Arthur Phase 2 contracted 1.4 Bcf/d of export capacity in 2025, the most nationwide, followed by Rio Grande Phase 2 with 1.2 Bcf/d, CP2 with 1.1 Bcf/d, and Commonwealth LNG with 0.7 Bcf/d.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "CP2 went on to sign or enlarge three contracts of 20 years in 2026 for 3.0 million tonnes a year more, which takes it to 29.0 million under contract. Its permits allow 28.0 million; requests to raise them to 35.0 million are pending.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
+    "said": "In 2026, the CP2 Project entered into or increased contracted capacity under three 20-year post-COD SPAs for the delivery of a combined 3.0 mtpa from Phase 2, increasing total post-COD capacity contracted from 26.0 mtpa to 29.0 mtpa. ... Our applications with the FERC and DOE to increase the CP2 Project's permitted production and authorized export capacity from 28.0 mtpa to 35.0 mtpa are pending approval.",
+    "publisher": "Venture Global, Inc. (Form 10-Q)"
+   },
+   "replaces": {
+    "date": "2026-03-03",
+    "what": "US developers signed contracts in 2025 to sell 40 million tonnes a year of LNG from planned plants, equal to 5.2 billion cubic feet a day and the most since 2022. Port Arthur's second phase sold 1.4 billion cubic feet a day, Rio Grande's second phase 1.2, CP2 1.1 and Commonwealth 0.7."
+   }
+  }
+ ],
+ "permission": []
+}

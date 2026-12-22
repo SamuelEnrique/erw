@@ -506,6 +506,17 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertIn("below with its amount stated in dollars is the acquisition of Westerman", lead)
         self.assertIn("The row of companies that build or run reactors (Antares) is in the table and not in this comparison.", lead)
 
+    def test_a_price_per_short_ton_is_given_per_metric_ton_and_a_month_beside_its_own_five_years_before(self):
+        import series as sr
+        pts = [(f"{y}-{m:02d}-01", 100.0 + y - 2016 + m) for y in range(2016, 2027) for m in range(1, 13) if (y, m) <= (2026, 9)]
+        s = {"title": "price of exports", "unit": "USD/short_ton", "source": "ERW", "freq": "monthly", "points": pts}
+        self.assertAlmostEqual(sr.metric_ton(s), 119 / 0.90718474)
+        self.assertIsNone(sr.metric_ton(dict(s, unit="short_ton")))
+        said = sr.describe(s, for_writer=True)
+        self.assertRegex(said, r"the latest in metric tons: 131\.1[78] \(131\) USD/metric ton")
+        self.assertIn("change over five years, the same month, 2021-09-01 to 2026-09-01", said)
+        self.assertIn("change over ten years, the same month, 2016-09-01 to 2026-09-01", said)
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

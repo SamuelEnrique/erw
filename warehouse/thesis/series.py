@@ -1283,6 +1283,17 @@ def year_to_date(vals, unit, plain=str, title=""):
 MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 
+def clean_unit(s):
+    return str(s.get("unit") or "").strip()
+
+
+def metric_ton(s):
+    """The latest value of a price per short ton, per metric ton; else None. Chain 975 (reader a of pellets try 4: USD 203.47 a
+    short ton set against contracts of USD 200 to 220 a metric ton, which turns the comparison round)."""
+    vals = [p[1] for p in s.get("points") or [] if p[1] is not None]
+    return vals[-1] / 0.90718474 if vals and clean_unit(s) == "USD/short_ton" else None
+
+
 def describe(s, for_writer=False):
     """The series' numbers as text, for the literal-number check of the sentence written about it: every value with
     its period, then the first and the latest value and the change between them, as the sentence may state them."""
@@ -1329,6 +1340,13 @@ def describe(s, for_writer=False):
                 if then is not None and then[0] != first[0]:
                     change(then, last, words)
                     recent = True
+        elif dated:      # chain 975 (pellets try 4: a month of a series from 2016, and its doubling since told nowhere)
+            for n, words in ((5, "change over five years, the same month,"), (10, "change over ten years, the same month,")):
+                then = back(n)
+                if then is not None:
+                    change(then, last, words)
+        if metric_ton(s) is not None:
+            extra.append(f"the latest in metric tons: {metric_ton(s):.2f} ({metric_ton(s):.0f}) {clean_unit(s).replace('short_ton', 'metric ton')}")
         extra += year_to_date(vals, s.get("unit") or "", plain, s.get("title") or "") if not annual else []
         hi, lo = max(vals, key=lambda p: p[1]), min(vals, key=lambda p: p[1])
         extra.append(f"highest value {plain(hi[1])} in {hi[0]}; lowest value {plain(lo[1])} in {lo[0]}")
