@@ -17,7 +17,8 @@ One pass alone stays at 7.** The two nearest reports were then mended twice, eac
 and read alone by new readers after each pass. After one pass: 7, 7, 7, 7. After a second pass, in which the editor
 first reads as the next reader will: wood pellets 7 and 7, **LNG export terminals 8 and 8. That is the first report
 to meet your bar, two fresh readers at 8 who saw it alone** (`docs/state/c995/agent/lng_agent3.md`); two more
-readers, with fuller web search, then gave it 8 and 8 as well. That editor's way of reading was then written into
+readers, with fuller web search, then gave it 8 and 8 as well, and so did two readers of a fourth version mended
+from their lists (`lng_agent4.md`, the one to show). That editor's way of reading was then written into
 the writer's brief and tried in one pass on two niches no agent had written: home solar 8 and 7, renewable diesel 8
 and 7.5, where the tool alone had 6 and 6 on each. It took a
 writer, two editors and six readers, about two million tokens, and the same course left pellets at 7.
@@ -151,6 +152,13 @@ include. Then mend. Two new readers read each result alone.
   8**, with no blocking fault, no row wrong, and every sum they rebuilt right. What the two with fuller search
   added is small and named: a second train's start slipped to 2027 (Reuters, 30 November), two more sales in the
   year's list, November's record exports.
+- **Mended once more from those four lists, and read again: 8 and 8.** A narrow fourth version
+  (`docs/state/c995/agent/lng_agent4.md`: 40 faults named by the four, 33 mended, six pages added, nothing
+  restructured; 212,000 tokens) went to two more fresh readers alone. Both gave 8, found no row wrong and no
+  blocking fault, and one confirmed every one of 18 dated events. **Six fresh readers of six have now given this
+  report 8, over two versions. The fourth version is the one to show.** What they still list is short: a first-page
+  cost range that leaves two table rows out without saying so, a lenders' share that partly rests on an assumed
+  cost, no freight figure.
 
 **Written into the writer's brief, the same reading gives 7.5 to 8 in one pass.** The second brief
 (`docs/state/c995/agent_writer_brief2.md`) tells the writer to draft, then be the next reader with 30 to 40
@@ -209,7 +217,7 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
    a niche whose store is built can be: written by an agent, checked, read cold, mended, and dated.
 6. **The bar can be met, at about two million tokens a report and not every time.** One of two reports reached 8
    and 8 after two passes; the other stayed at a 7 that every reader would show. So keep the bar for what carries
-   ERW's name on the first day, and show the LNG report's third version first. For the rest, decide whether "every
+   ERW's name on the first day, and show the LNG report's fourth version first. For the rest, decide whether "every
    cold reader shows it, no blocking fault, no fact found wrong" is enough to sell, because that is what an agent
    writer gives on every niche tried, and the 8 is not promised by any course tested here.
 7. **Use the second brief for every first draft.** Being the next reader first is what moved LNG, and written into

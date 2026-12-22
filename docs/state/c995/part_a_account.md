@@ -316,3 +316,13 @@ sec.gov). Verdicts: `homesolar_solo1.md` (8; 26 searches), `homesolar_solo2.md` 
   of 18 December, and LanzaJet carrying a headline outside the niche's own definition.
 - Twenty-two solo readings of agent-written reports in all: thirteen 7s, one 7.5, eight 8s; every one says show.
 
+## 11. The LNG report's fourth version
+
+A narrow mend under `docs/state/c995/mend_brief.md` from the four verdicts on version 3, with the instruction to
+restructure nothing: `docs/state/c995/agent/lng_agent4.md` and `lng_mend3_notes.md` (211,830 tokens, 50 minutes, 7
+searches; 40 faults named, 33 mended, 5 stay with reasons, 2 not settled; six pages added; the agreements table
+now 20 rows and 25.25 Mt/y). Two fresh readers alone: `lng_solo9.md` (8; 8 searches, 27 pages read) and
+`lng_solo10.md` (8; 3 searches, 54 pages read). Neither finds a blocking fault or a wrong row. The LNG report's
+solo readings by version: 7, 8; 7, 7; 8, 8, 8, 8; 8, 8. Twenty-four solo readings of agent-written reports in all:
+thirteen 7s, one 7.5, ten 8s; every one says show.
+
