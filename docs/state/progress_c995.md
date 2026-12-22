@@ -30,7 +30,7 @@ or four editor's passes have been made on the report. Versions are `docs/state/c
 | Niche | Before part E | Pass 1 | Pass 2 | Pass 3 | Pass 4 | Now |
 |---|---|---|---|---|---|---|
 | EV fast charging | written: 7, 7 | edited 22:06 (`ev_agent2.md`): 8, 7 (30 searches each) | editor running since 22:15 (`ev_agent3.md`) | | | `ev_agent2.md`, readers' copy `blind/ev_p1.md` |
-| Geothermal | written: 7, 7 | edited 22:01 (`geo_agent2.md`): **8, 8** (30 searches each); two confirming readers running since 22:10 | narrow mend of what the two named, running since 22:10 (`geo_agent3.md`) | | | `geo_agent2.md`, readers' copy `blind/geo_p1.md` |
+| Geothermal | written: 7, 7 | edited 22:01 (`geo_agent2.md`): 8, 8, then two confirming readers 7, 7 (29 or 30 searches each): not confirmed | a mend of what the four named, running since 22:10 (`geo_agent3.md`) | | | `geo_agent2.md`, readers' copy `blind/geo_p1.md` |
 | Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | edited 22:07 (`homesolar_agent3.md`): 7, 7 (33 and 36 searches) | editor running since 22:15 (`homesolar_agent4.md`) | | `homesolar_agent3.md`, readers' copy `blind/homesolar_p2.md` |
 | Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | edited 22:17 (`pellets_agent4.md`); two readers running since 22:17 | | `pellets_agent4.md`, readers' copy `blind/pellets_p3.md` |
 | Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | editor running since 21:31 | | `biodiesel_agent4.md` being written |
@@ -64,6 +64,7 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its t
 | 21:23 | A version that two readers both score 8 is read by two more fresh readers before it is called at the bar | About one fresh reader in five gives an agent-written report an 8 whatever is done to it (5 of 24); over fifteen pairs of readings a chance 8 and 8 is more likely than not. The LNG report was confirmed the same way |
 | 21:24 | Editors of part E are given the two pages the next reader is given, and are told to check every company and capital row and the last twelve months first, reading pages directly where they can | That is where every reader spends thirty searches; the search allowance is shared and the readers need it more. Editors are started in two groups for the same reason |
 | 21:49 | Part F is given one trial: a report on a niche chain 975 never gathered (small modular reactors in the US), written by an agent with no store, then read alone by two fresh readers | The offer is a niche the buyer names; every report so far was written from a store the pipeline had gathered, so neither the cost nor the score of the offer is known without it. A niche with listed and private companies and an agency's dockets, one an energy investor would name |
+| 22:18 | Geothermal's 8 and 8 was not confirmed (the two confirming readers gave 7 and 7), so its course goes on: the mend already running was sent the two new verdicts and is counted as its second pass | All four readers named the same first-page faults, which that mend was already briefed on; a second editor started beside it would have worked on the same file |
 
 ## Steps
 
@@ -120,3 +121,4 @@ Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written. Its t
 | 22:15 | 36078 | Part E. Home solar after its second editor's pass, two readers alone: 7 and 7 (33 and 36 searches; no blocking fault; both found on other hosts what the report says could not be opened). Its third editor started. EV fast charging after its first pass: the first reader 8 |
 | 22:15 | 36079 | Part E. EV fast charging after its first editor's pass, two readers alone: 8 and 7 (30 searches each; no blocking fault; every status right). Its second editor started |
 | 22:17 | 36080 | Part E. Wood pellets' third editor's pass done (349,381 tokens, 46 minutes, 21 searches); two fresh readers started on it |
+| 22:18 | 36081 | Part E. Geothermal's first-pass version read by two confirming readers: 7 and 7 (four readers: 8, 8, 7, 7; none with a blocking fault or a wrong row). The 8 and 8 is not confirmed; the mend that was running was given all four verdicts |
