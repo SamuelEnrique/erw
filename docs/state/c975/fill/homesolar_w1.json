@@ -1,0 +1,66 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "by": "mender of the look-again pass (homesolar_w1)",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Maryland passed the Utility RELIEF Act, which closes the state's net metering programme to new homes by 1 July 2027 and orders a successor meant to pay less.",
+   "date": "2026-05-12",
+   "what": "Maryland passed the Utility RELIEF Act, which closes the state's net metering programme to new homes by 1 July 2027 and orders a successor meant to pay less.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Maryland General Assembly; Maryland Public Service Commission",
+   "law": true,
+   "rank": 1,
+   "url": "https://mgaleg.maryland.gov/2026RS/fnotes/bil_0002/hb1532.pdf",
+   "title": "Fiscal and Policy Note, House Bill 1532, Enrolled - Revised",
+   "said": "took effect May 12, 2026, upon enactment ... a net energy metering program that provides incentives for the development of distributed generation that are less than the incentives provided by the existing program ... End the availability of new contracts or tariffs under the existing net energy metering program at the earlier of (1) the date on which the generating capacity under the program reaches 3,000 megawatts or (2) July 1, 2027.",
+   "publisher": "Maryland Department of Legislative Services",
+   "state": {
+    "is": "still open",
+    "date": "2026-05-14",
+    "what": "The state's commission opened a proceeding on 14 May 2026 to design the successor programme, and its working group was to file a draft by 27 October 2026. The commission has until 1 February 2027 to approve a framework for a programme that begins on 1 July 2027.",
+    "url": "https://psc.maryland.gov/wp-content/uploads/2026/05/Notice_Convening-a-PC-PC-78.pdf",
+    "said": "May 14, 2026 ... the Act requires the Commission by February 1, 2027 to approve, as a successor program to the net energy metering program under § 7-306 of the Public Utilities Article ... a framework for a new net energy metering program to begin July 1, 2027. ... The Commission initiates Public Conference 78 (“PC 78”) as the proceeding under which it will conduct the activities required under the Act related to the net energy metering successor program. ... The NEM Successor Working Group shall file a draft report and framework with the Commission by October 27, 2026.",
+    "publisher": "Maryland Public Service Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-27",
+   "what": "A judge of Arizona's utility commission recommended rejecting a plan by the utility Arizona Public Service to more than double its extra charge on homes with rooftop solar, in the utility's new rate case.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Arizona Corporation Commission; Arizona Public Service; Vote Solar",
+   "law": false,
+   "rank": 2,
+   "url": "https://votesolar.org/aps-rate-case-draft-decision-proposes-rejecting-solar-fee-increase",
+   "title": "APS Rate Case Draft Decision Proposes Rejecting Solar Fee Increase",
+   "said": "In a recommended decision on Arizona Public Service’s (APS) latest rate case on November 27, an Administrative Law Judge of the Arizona Corporation Commission (ACC) recommended rejecting APS’s proposal to more than double the Grid Access Charge (GAC), marking another step toward ending the discriminatory charge imposed on Arizona customers with rooftop solar.",
+   "publisher": "Vote Solar, a party to the case",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "The commission approved the judge's order on 17 December 2026 with various amendments, and the new rates are expected from 1 January 2027. The utility's summary of the amended order does not mention the charge on solar homes.",
+    "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/pnw-20261217.htm",
+    "said": "On November 27, 2026, an Administrative Law Judge issued a Recommended Opinion and Order (the “2025 Rate Case ROO”), which was approved by the ACC on December 17, 2026 with various amendments. In summary, the 2025 Rate Case ROO, as amended and approved, included the following: ... APS expects the new rates to become effective on and after January 1, 2027.",
+    "publisher": "Pinnacle West Capital, parent of Arizona Public Service"
+   }
+  }
+ ],
+ "press_only": [],
+ "not_found": [
+  "The petition of Arizona Public Service to the Arizona Supreme Court on the solar charge.",
+  "What the amended order of 17 December 2026 does with the solar charge.",
+  "The draft framework of Maryland's working group, due on 27 October 2026.",
+  "The closing of Sunrun's notes of August 2026."
+ ],
+ "permission": [
+  {
+   "url": "https://webpscxb.pscmaryland.com/DMS/pc/PC78",
+   "why": "its robots file names and shuts out this reader: the filings of Maryland's proceeding PC 78"
+  }
+ ]
+}

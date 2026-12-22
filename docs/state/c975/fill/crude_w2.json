@@ -1,0 +1,35 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "session 31008, pages the look-again pass found",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "DHT Holdings said it had bought ten companies, each with a contract for a new very large crude carrier, from an affiliate of Eastern Pacific Shipping. It paid in shares: 16,925,281 of its own.",
+   "kind": "acquisition or merger",
+   "parties": "DHT Holdings; TankerInvest; Eastern Pacific Shipping",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm",
+   "title": "DHT Holdings, Form 6-K of December 2026",
+   "publisher": "DHT Holdings (SEC filing)",
+   "said": "announced that it had completed the acquisition of all of the outstanding shares of ten wholly-owned subsidiaries of TankerInvest Ltd (“TankerInvest”), each of which has entered into a newbuild contract for the purchase of a very large crude carrier, in exchange for aggregate consideration consisting of 16,925,281 shares of the Company’s common stock ... TankerInvest and QCT are both affiliates of Eastern Pacific Shipping Pte. Ltd.",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "The purchase was completed, and the same day DHT registered the new shares so that their holder may sell them.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm",
+    "publisher": "DHT Holdings (SEC filing)",
+    "said": "announced that it had completed the acquisition ... the Company filed the Prospectus Supplement for the purpose of registering the offer and resale from time to time of up to 16,925,281 shares of Common Stock held by QCT."
+   }
+  }
+ ],
+ "permission": [],
+ "press_only": [],
+ "not_found_events": []
+}
