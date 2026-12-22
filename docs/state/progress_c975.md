@@ -5,13 +5,12 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (03:10, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
+**If this window stops here:** (03:22, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
 `figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: see the last row of the
-table. Part B: done. Part C: readers are out on `ev_t6b`, `homesolar_t4b`, `curt_t6b`, `biodiesel_t6b` and `rng_t5b` (reader b);
-writers on LNG 6, pellets 6 and crude 5 (copy r22). When a writer is done: mend what it lists, `replay_over.sh KEY TRY` (the try's
-store with today's side lists), save `KEY_tNb.md`, two fresh readers. Then geo 3 after its mender. Five read tries at most.
-Uranium, queue and time to connect have had their five.
+table. Part B: done. Part C: readers are out on `lng_t6b`, `crude_t5b` and `pellets_t6b`. When a writer is done: mend what it lists, `replay_over.sh KEY TRY` (the try's
+store with today's side lists), save `KEY_tNb.md`, two fresh readers. Then geo 3, homesolar 5 and rng 6, each after its mender's cells are merged. Five read tries at most.
+Uranium, queue, time to connect, EV, curtailment and renewable diesel have had their five.
 Tests: `bash docs/state/c975/tests.sh`. Push: `bash docs/state/c975/push.sh`. A saved try is re-assembled with
 `docs/state/c975/replay.sh KEY TRY`, which pins the store that try was written from and says when it did not finish.
 
@@ -26,13 +25,13 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | geo | rehearsal | 5, 5 | | |
 | rng | rehearsal | 4, 5 | 6, 6 | 6, 6 | t5: 7, 7 (both SHOW) |
 | tc | rehearsal | 5, 4 (page numbers wrong by my re-assembly) | 6, 6 | 6, 5 | 6, 6 | t6: 6, 7 (SHOW) |
-| ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 | 6, 5.5 |
-| curt | rehearsal | 5, 4 (the same) | 6, 6 | 6, 5.5 | 5, 6 |
+| ev | rehearsal | 4, 4 | 6, 6 | 6.5, 6 | 6, 5.5; t6: 6, 6 |
+| curt | rehearsal | 5, 4 (the same) | 6, 6 | 6, 5.5 | 5, 6; t6: 6, 6 |
 | queue | rehearsal | 6, 5 | 6, 6 | 6, 6 | 6, 6 | t6: 6, 6 |
 | pellets | rehearsal | 5.5, 5 | 5, 5 (page numbers from S40 wrong by my re-assembly) | 6, 6 | 6, 6 |
-| biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 | 6, 6 |
-| crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | | 6, 5 |
-| homesolar | 5, 5 | 6, 6 | 6, 5 | |
+| biodiesel | 5, 4 | 6, 6 | written, not read | 6, 6 | 6, 6; t6: 6, 6 |
+| crude | 5, 4 | 7, 6.5 | written, not read (its charts changed under it) | 6, 5 | |
+| homesolar | 5, 5 | 6, 6 | 6, 5 | 6, 6 | |
 
 | UTC | Session | Step |
 |---|---|---|
@@ -58,3 +57,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 02:51 | 31008 | Crude 4: 6 and 5. Merged: home solar 30, queue 36, curtailment 39, time to connect 22, EV 37, renewable diesel 52 (commit 671cc2b79c says 142 more cells; the ones it holds come to 125). Found: checked events that name a held grid beside any digit were never offered; mended by the sentence, with a test and `reach.py`. Copy r20 = 671cc2b79c. Writers out: RNG 5, queue 6, time to connect 6. Menders out: geo_v2, crude_v13, uranium_v14, pellets_v14. Second readers out: lng_v13; four small fills (homesolar_v15, curt_v15, biodiesel_v14, ev_v16) |
 | 03:10 | 31008 | Verdicts: queue 6: 6 and 6; time to connect 6: 6 and 7 (SHOW); renewable gas 5, reader a: 7 (SHOW). Checked and merged: uranium 44, crude 35, wood pellets 22, LNG 3; the wrong ones left out. Mended in code with tests, from seven writers and five readers: a ruling on one company's project keeps its sentence and its size; one deal of one day is one row; a share or a gap worked out from held figures stands; a private company is no longer lost to a listed namesake (Gravity); a title that says "each later year" is checked against its series; a median says when the regions behind it changed; "No US listing" now reads "Private (no US listing)". New: `replay_over.sh`. Writers out: LNG 6, pellets 6, crude 5. Readers out: EV 6, home solar 4, curtailment 6, renewable diesel 6, RNG 5 b. Menders out: geothermal, queue and time to connect |
 | 03:12 | 31008 | Renewable gas 5, reader b: 7 (SHOW): the first niche both readers would show. Its named gaps are with a mender (rng_v15) before its last try. Mended in code with a test: every Capital amount of a million dollars or more is told in one form |
+| 03:22 | 31008 | Verdicts: EV 6, curtailment 6, renewable diesel 6 and home solar 4: 6 and 6 each. LNG 6, crude 5 and wood pellets 6 written and with their readers. Mended in code with tests: an offer priced by the share leads the money, at the size the store gives it; one day's events are joined only up to 60 words; "nearly all" must hold in every month; a title that tells a level is not turned by another span; a Capital amount takes its source only from a page on its own company; two amounts in one passage may stand as their sum, marked computed; a company listed abroad is no longer called private. Found: two events of crude's must list no longer matched after a mender rewrote them, so the end of the Sea Port terminal was cut from the year; `reach.py` now stops on that |

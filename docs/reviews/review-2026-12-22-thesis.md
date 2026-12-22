@@ -2,14 +2,15 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 03:12 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 03:22 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports had 7 and 6.5 on its second try and 6 and 5 on its latest.
-Uranium, queue withdrawals and time to connect have used their five tries without reaching the bar. One reader in two said
+Six niches have used their five tries without reaching the bar: uranium, queue withdrawals, time to connect, EV charging,
+curtailment and renewable diesel. One reader in two said
 "show it", narrowly, of uranium's last two tries and of time to connect's last; both readers said it of renewable
 gas try 5 (7 and 7), the first niche where both would show it; it has one try left. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 90 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 98 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -68,13 +69,13 @@ that count each niche may have five.
 | Geothermal | 6 and 6 | 5 and 5 | 1 | Its store is being mended: Fervo's costs and contracts, four private rounds |
 | Renewable gas for transport | 6 and 6 | 7 and 7 | 4 | The credit surplus of 2026 left as "not known", though the report's own monthly figures give it; one plant sale without its seller; two prices of the same credit with no word on whose each is |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (being mended) |
-| EV fast charging | 5 and 5 | 6 and 5.5 | 4 | The money section led with a USD 130 million facility known only from its borrower, above LS Power's offer for the whole of EVgo; two wrong latest rounds (Francis Energy, Terawatt); no use rate for the whole country: see the question below |
-| Curtailment, California | 5 and 5 | 5 and 6 | 4 | SunZia's new wind, and what the state's largest buyer signed, missing; now found, and with the second reader |
+| EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
+| Curtailment, California | 5 and 5 | 6 and 6 | 5, the last | Form Energy, an obvious company, missing (its store is being mended); "nearly all" said of a share that was half in January (mended in code since) |
 | Projects that leave the queue | refused | 6 and 6 | 5, the last | A title its own chart contradicts (mended in code since); no chart of capacity leaving by year; how much of the exits was a clean-out of old requests called "not known", though a cited page says it (being mended) |
 | Wood pellets | refused | 6 and 6 | 4 | TTEP's price called "not disclosed", though a cited page gives it in shares; the Tees station's contract to 2038 missing; three buyers described from 2023 |
 | US crude oil exports (new) | none | 6 and 5 (7 and 6.5 before) | 3 | The story of the port projects: who owns two of them, one approved in November and not told, one whose license a court voided but whose builder goes on. The Japanese loan told at three sizes. The store is being mended |
-| Home solar after the tax credit (new) | none | 6 and 5 | 3 | Base Power stood as "no round found" although a page the report cites names its Series C, and it is one of the sector's largest raises; a headline on one month (both mended in the tool); no permitted source shows the share of leases |
-| Renewable diesel and biodiesel (new) | none | 6 and 6 | 4 | The money section led with USD 10 million of notes above a USD 34 million federal loan (mended in code); LanzaJet's February round called "not disclosed", though the cited page gives USD 47 million |
+| Home solar after the tax credit (new) | none | 6 and 6 | 4 | Sunrun's sentence quoted for a ruling it does not speak of; the growth of prepaid leases, which a cited page gives, left out; two of the charts miss the question. Being mended for the last try |
+| Renewable diesel and biodiesel (new) | none | 6 and 6 | 5, the last | Six events of one day run together in one long block (mended in code since); California's credit price, the tariffs proposed in November and how full the plants run are missing (being mended) |
 
 ## The three new niches, and why
 
