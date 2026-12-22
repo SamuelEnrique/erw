@@ -1,0 +1,22 @@
+{
+ "by": "second reader, queue s2",
+ "day": "2026-12-22",
+ "marks": {
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "The founding stands. The page's word 'CEO' for Habul is not in the claim and should stay out: the company's team page lists Larry Ostema as CEO."
+  },
+  "c5.status": {
+   "mark": "wrong",
+   "why": "The release, of 21 May 2024, calls Advantage Renewables 'a solar and energy storage development company sponsored by' Advantage Capital and 'the firm's' platform; it does not say that the company is privately held, and at two and a half years old it cannot show the status today."
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

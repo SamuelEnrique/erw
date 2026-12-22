@@ -1,0 +1,80 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "filler, the cells the second reader of queue_v5 marked wrong",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Cleanview",
+   "role": {
+    "value": "Sells data on US power projects and data centers. Its clean energy tracker covers planned projects in the major interconnection queues, which are the lists of projects waiting to connect to a grid: it counts 2,857 solar, 2,064 battery and 550 wind projects. For each kind it gives the share with a signed interconnection agreement, and it names the developers behind the projects",
+    "as_of": "2026-12-21",
+    "url": "https://www.cleanview.co/",
+    "publisher": "Cleanview",
+    "said": "Track every data center and power project in the US ... Contact salesSee pricing ... Every planned solar, wind and battery project in the major interconnection queues, with the developer behind each one. 403 developers identified and counting. Solar 2,857 planned projects ... Signed interconnection agreement 54% ... Battery storage 2,064 planned projects ... Signed interconnection agreement 35% ... Wind 550 planned projects ... Signed interconnection agreement 56%"
+   },
+   "not_found": {
+    "status": "the store holds this cell; not one to mend",
+    "owner": "the store holds this cell; not one to mend",
+    "round": "the store holds this cell; not one to mend"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Texas's interconnection rule for large loads took effect. A ",
+   "date": "2026-10-08",
+   "what": "Texas's interconnection rule for large loads took effect. A customer of 75 megawatts (MW) or more must post security of USD 50,000 per MW. The rule also sets what a load gets back if it withdraws from Batch Zero, the study that the Electric Reliability Council of Texas (ERCOT), the grid operator, requires before such loads can connect. The deadline to withdraw is the deadline to sign a connection agreement, 60 days after the study report. A load that ERCOT classes as advancing gets back all its security less what it owes. A committed load that was allotted capacity also loses 50% of the security tied to that capacity, and one that ERCOT classes as a load to be studied loses 20%. A load to be studied that is allotted nothing loses only what it owes. A load that neither withdraws nor signs may forfeit all its security.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "title": "Interconnection Standards for Large Load Customers, 16 TAC section 25.194",
+   "said": "equal to or exceeds 75 megawatts (MW) ... effective 10/08/2026 (P-58481) ... $50,000 per MW of the requested peak demand ... Not later than 60 days after ERCOT issues a study report ... must return to the large load customer the remaining balance ... Section 9.2.1.1(1)(e) ... is allocated zero MW across all study years ... 50% of the financial security associated with the transmission capacity allocated by ERCOT to a large load customer that meets the criteria in ERCOT Planning Guide Section 9.2.1.1(1)(f) ... or (ii) 20% of the financial security ... Section 9.2.1.2(1) ... A large load customer that does not withdraw its interconnection request before the deadline to execute a SLLIA and does not execute a SLLIA before the deadline ... may be deemed to have forfeited any financial security",
+   "publisher": "Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "The rule is in force, and two days matter for the Batch Zero loads. By 29 January 2027 utilities must tell ERCOT which loads withdraw or shrink before the study, and those get their security back less what they owe. 7 December 2027 is the deadline to sign and commit. ERCOT counts 14 committed loads, for 6,183 MW.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+    "said": "Committed Large Load - 9.2.1.1(1)(f) 6183 MW, 14 projects ... Financial security is returned for the ... withdrawn or reduced ... less ... amounts owed. ... Jan. 29,2027 Deadline for TSP/DSP to inform ERCOT a Large Load is ... reducing, withdrawing, or changing load composition ... Dec. 7,2027 Large Load commitment deadline 60-day window, PG 9.3.1(2)(c); P. U.C. Subst. R. 25.194",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-10",
+   "what": "The large load that ERCOT must still study in Batch Zero fell to 107,296 megawatts (MW) in 136 projects on 10 December 2026. On 3 September it was 127.9 gigawatts (GW, a thousand MW each) in 158 projects. ERCOT is the Electric Reliability Council of Texas, the grid operator, and Batch Zero is its one-time study of projects of 75 MW or more that seek to connect. ERCOT's audit disqualified 6 of the loads to be studied, for 3,648 MW.",
+   "kind": "record or published count",
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "law": false,
+   "rank": 1,
+   "url": "https://interchange.puc.texas.gov/Documents/59142_100_1708798.PDF",
+   "title": "ERCOT, Batch Zero Eligibility Verification and Audit Report, 10 December 2026, Project No. 59142",
+   "said": "ERCOT's Batch Zero Process is a one-time, transitional study of the reliability impacts of Large Loads (projects of 75 megawatts (MW) or more) that are seeking to interconnect to the ERCOT System ... S UM MARY OF BATCH ZERO VERIFICATION RESULTS AS OF DECEMBER 10, 2026 Pathway Qualified Qualified Disqualified Disqualified MW MW ... Studied load - 9.2.1.2(1) 136 107,296 6 3,648 ... Conditional Classification (Sept. 3,2026) Number of Capacity (GW) Projects ... Conditionally included as studied load 158 127.9",
+   "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "ERCOT gives three reasons for the changes since September: disputes that moved loads from one class to another, the disqualification of 18 large loads in its audit, and withdrawals and cancellations. It says the numbers will keep changing. Loads may withdraw or ask for less until 29 January 2027, and some disputes are still before the Public Utility Commission of Texas.",
+    "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+    "publisher": "ERCOT, filed at the Public Utility Commission of Texas",
+    "said": "Filed Date - 2026-12-16 ... Why the numbers changed Why the numbers will continue to change · Dispute resolutions: reclassifications and ADRs changed · Dispute resol utions: PUC complaints, modeling disputes ~ whether and how a Large Load was included ... Verification: 18 Large Loads disqualified · Withdrawals and cancelations · Withdrawals and reductions: Allowed until Jan. 29,2027"
+   }
+  }
+ ],
+ "not_found": [
+  "ERCOT's presentation of 16 December 2026 prints 125.4 GW as the September total of the loads to be studied, but its own three parts (107,428, 8,515 and 11,960 MW) add up to 127.9 GW, the figure of Table 2 of the audit report; the event uses the audit report's."
+ ],
+ "key_figures": [
+  {
+   "date": "2026-12-10",
+   "event": "The large load that ERCOT must still study in Batch Zero fell"
+  }
+ ],
+ "press_only": [],
+ "permission": []
+}
