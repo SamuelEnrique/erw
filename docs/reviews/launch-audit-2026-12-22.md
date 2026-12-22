@@ -2,11 +2,11 @@
 
 Energy Research Warehouse (ERW), chain 990, 22 December 2026, from the portable laptop. Fourth version, corrected after
 two second readers tried to refute it (section "What the second readers changed"),
-and kept current until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release line
-opened, as a visitor with no cookie. Nothing was landed and production was not touched.
+and kept current until the chain ends. Read on `origin/main` at `578d7259fe`, a production build on this machine with every page's release
+line opened, as a visitor with no cookie. Nothing was landed and production was not touched.
 
 **In one paragraph.** Many tools can open, as you asked. Of the nineteen addresses that make up your sixteen tools,
-1 are ready now, 15 are ready once named mends land, and 3 should wait: Thesis Builder (no report to show),
+ready now: 1; ready once named mends land: 15; to wait: 3, which are Thesis Builder (no report to show),
 the Datacenters tracker (its list is held) and Deals (every deal is held). No page fails to load, none is wider than a
 phone, and every checked figure agrees with its table: 14,933 match, and 3 more on the home page had only been overtaken by a
 newer price. That check is thin on the tools (Board, Queues, Policy, the map, Companies and one grid's page have no checked
