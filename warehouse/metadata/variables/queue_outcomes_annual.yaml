@@ -1,0 +1,326 @@
+# The codebook's metadata of table queue_outcomes_annual (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: queue_outcomes_annual
+family: ''
+shape: series
+row: 'One measure of one grid''s interconnection requests in one year: by the year they entered (cohort_...), or by the year
+  they were withdrawn (withdrawn_dated_...).'
+time: 'ts_utc is 1 January of the year at 00:00:00Z (freq P1Y): the year of entry or of withdrawal, as the variable says.'
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is not filled.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: derived
+interval: P1Y
+source:
+- name: erw:queue_outcomes_annual ERW derived table (docs/methods/queue_outcomes.md)
+  url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/queue_outcomes.md
+- name: 'lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file'
+  url: https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+cite: Berkeley Lab. Via the Energy Research Warehouse (ERW), table `queue_outcomes_annual`.
+method: docs/methods/queue_outcomes.md
+header_title: What became of the requests in the US interconnection queues, by the year they entered, and Berkeley Lab's own
+  yearly withdrawals (session 31003)
+header_shape: 'Shape: series (docs/datastandard.md v0). freq P1Y: ts_utc is 1 January of the year. entity queue:<grid>:all,
+  the us, ercot, caiso, west and southeast (outside the ISOs). cohort_*: requests that ENTERED in the year, by their status
+  at the end of 2025 (withdrawn, operating, active, suspended; the four shares sum to 100). withdrawn_dated_*: requests WITHDRAWN
+  in the year, only those that give a date (64 percent), so less than the year''s total. withdrawn_implied_mw: Berkeley Lab''s
+  estimate of all of 2025.'
+read:
+  date: '2026-12-22'
+  rows: 1917
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    list:
+      queue:caiso:all: 324
+      queue:ercot:all: 378
+      queue:southeast:all: 306
+      queue:us:all: 495
+      queue:west:all: 414
+  missing_cells: 0
+  particular: queue:<grid>:all, the grids us, ercot, caiso, west and southeast (the last two outside the grid operators)
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2003-01-01T00:00:00Z': 37
+      '2004-01-01T00:00:00Z': 37
+      '2005-01-01T00:00:00Z': 73
+      '2006-01-01T00:00:00Z': 73
+      '2007-01-01T00:00:00Z': 91
+      '2008-01-01T00:00:00Z': 91
+      '2009-01-01T00:00:00Z': 76
+      '2010-01-01T00:00:00Z': 76
+      '2011-01-01T00:00:00Z': 94
+      '2012-01-01T00:00:00Z': 94
+      '2013-01-01T00:00:00Z': 94
+      '2014-01-01T00:00:00Z': 94
+      '2015-01-01T00:00:00Z': 94
+      '2016-01-01T00:00:00Z': 94
+      '2017-01-01T00:00:00Z': 94
+      '2018-01-01T00:00:00Z': 94
+      '2019-01-01T00:00:00Z': 94
+      '2020-01-01T00:00:00Z': 94
+      '2021-01-01T00:00:00Z': 94
+      '2022-01-01T00:00:00Z': 76
+      '2023-01-01T00:00:00Z': 94
+      '2024-01-01T00:00:00Z': 78
+      '2025-01-01T00:00:00Z': 81
+  missing_cells: 0
+- name: value
+  shared: true
+  type: number
+  values:
+    distinct: 1399
+    lowest: 0.0
+    highest: 2290386.6
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      MW: 534
+      count: 567
+      pct: 816
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1Y: 1917
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    list:
+      US: 495
+      US-CA: 324
+      US-TX: 378
+  missing_cells: 720
+  particular: US, US-TX for ERCOT, US-CA for CAISO; the West and the Southeast carry US
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 1917
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 1917
+  particular: 'Not filled: no cell holds a value'
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      erw:queue_outcomes_annual: 1859
+      lbnl:queued_up: 58
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx: 58
+      https://github.com/SamuelEnrique/erw/blob/main/docs/methods/queue_outcomes.md: 1859
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-12-22T00:02:28Z': 1917
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 1917
+  particular: 'Not filled: no cell holds a value'
+variables:
+- name: active_year_end_mw
+  label: Capacity active in the queues at the end of the year, MW
+  unit: MW
+  rows: 2
+  first: '2024-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_active_mw
+  label: Of the capacity that entered in the year, the part still active at the end of 2025, MW
+  unit: MW
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_active_mw_pct
+  label: Share of the year's requested capacity still active at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_active_requests
+  label: Of the requests that entered in the year, those still active at the end of 2025
+  unit: count
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_active_requests_pct
+  label: Share of the year's requests still active at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_mw
+  label: Capacity of the requests that entered a queue in the year, MW
+  unit: MW
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_operating_mw
+  label: Of the capacity that entered in the year, the part operating at the end of 2025, MW
+  unit: MW
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_operating_mw_pct
+  label: Share of the year's requested capacity operating at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_operating_requests
+  label: Of the requests that entered in the year, those operating at the end of 2025
+  unit: count
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_operating_requests_pct
+  label: Share of the year's requests operating at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_regions_held
+  label: How many of the nine regions hold at least ten requests that entered in the year
+  unit: count
+  rows: 23
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_requests
+  label: Requests that entered a queue in the year
+  unit: count
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_suspended_mw
+  label: Of the capacity that entered in the year, the part suspended at the end of 2025, MW
+  unit: MW
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_suspended_mw_pct
+  label: Share of the year's requested capacity suspended at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_suspended_requests
+  label: Of the requests that entered in the year, those suspended at the end of 2025
+  unit: count
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_suspended_requests_pct
+  label: Share of the year's requests suspended at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_withdrawn_mw
+  label: Of the capacity that entered in the year, the part withdrawn at the end of 2025, MW
+  unit: MW
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_withdrawn_mw_pct
+  label: Share of the year's requested capacity withdrawn at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_withdrawn_requests
+  label: Of the requests that entered in the year, those withdrawn at the end of 2025
+  unit: count
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: cohort_withdrawn_requests_pct
+  label: Share of the year's requests withdrawn at the end of 2025, percent
+  unit: pct
+  rows: 102
+  first: '2003-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: entered_mw
+  label: Capacity of the requests of the year, as Berkeley Lab's balance of 2025 counts it, MW
+  unit: MW
+  rows: 1
+  first: '2025-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: online_mw
+  label: Capacity that came online in the year, as Berkeley Lab's balance of 2025 counts it, MW
+  unit: MW
+  rows: 1
+  first: '2025-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: suspended_year_end_mw
+  label: Capacity suspended in the queues at the end of the year, MW
+  unit: MW
+  rows: 2
+  first: '2024-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: withdrawn_dated_mw
+  label: Capacity of the requests withdrawn in the year that give a withdrawal date, MW; less than the year's whole
+  unit: MW
+  rows: 17
+  first: '2009-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: withdrawn_dated_regions_held
+  label: How many of the nine regions hold at least ten dated withdrawals in the year
+  unit: count
+  rows: 17
+  first: '2009-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: withdrawn_dated_requests
+  label: Requests withdrawn in the year that give a withdrawal date (64 percent of withdrawn requests give one)
+  unit: count
+  rows: 17
+  first: '2009-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: withdrawn_implied_mw
+  label: Berkeley Lab's estimate of all the capacity withdrawn in 2025, a balance of the queues' totals, MW
+  unit: MW
+  rows: 1
+  first: '2025-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+second_look: null

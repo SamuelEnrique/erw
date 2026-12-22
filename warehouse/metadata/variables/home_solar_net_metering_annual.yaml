@@ -1,0 +1,159 @@
+# The codebook's metadata of table home_solar_net_metering_annual (warehouse/codebook/build_variables.py; chain 630).
+# Read fields are rewritten from the table by the script; written fields (row, time, vintage_rule,
+# label, unit, missing_meaning, source_name, documented_by, particular) are kept. Shared column names
+# are defined in _shared.yaml.
+table: home_solar_net_metering_annual
+family: ''
+shape: series
+row: One count of homes with solar on net metering in the US or a state, in one year.
+time: ts_utc is 1 January of the year at 00:00:00Z (freq P1Y); a value is of the end of that year.
+vintage_rule: Rewritten whole by each run (write_snapshot). vintage is not filled.
+keys:
+- entity
+- variable
+- ts_utc
+license: public
+tier: derived
+interval: P1Y
+source:
+- name: erw:home_solar_net_metering_annual ERW derived table (docs/methods/home_solar_net_metering.md)
+  url: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/home_solar_net_metering.md
+- name: eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861, checked against
+  url: https://www.eia.gov/electricity/annual/html/epa_04_10.html
+cite: EIA. Via the Energy Research Warehouse (ERW), table `home_solar_net_metering_annual`.
+method: docs/methods/home_solar_net_metering.md
+header_title: US homes with solar on net metering, and the change each year (session 31005)
+header_shape: 'Shape: series (docs/datastandard.md v0). freq P1Y: ts_utc is 1 January of the year; a value is of the end of
+  that year. entity home_solar:<US or state>. systems: homes with solar panels on net metering. systems_added: the change
+  from the end of the year before, net of systems taken off and of utilities that report in one year and not the other.'
+read:
+  date: '2026-12-22'
+  rows: 1071
+  key_duplicates: 0
+columns:
+- name: entity
+  shared: true
+  type: text
+  values:
+    distinct: 51
+    examples:
+    - home_solar:US
+    - home_solar:US-AK
+    - home_solar:US-AR
+    - home_solar:US-AZ
+    - home_solar:US-CA
+  missing_cells: 0
+  particular: home_solar:US or home_solar:US-<state>
+- name: variable
+  shared: true
+  type: text
+  values:
+    see: variables
+  missing_cells: 0
+- name: ts_utc
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2015-01-01T00:00:00Z': 51
+      '2016-01-01T00:00:00Z': 102
+      '2017-01-01T00:00:00Z': 102
+      '2018-01-01T00:00:00Z': 102
+      '2019-01-01T00:00:00Z': 102
+      '2020-01-01T00:00:00Z': 102
+      '2021-01-01T00:00:00Z': 102
+      '2022-01-01T00:00:00Z': 102
+      '2023-01-01T00:00:00Z': 102
+      '2024-01-01T00:00:00Z': 102
+      '2025-01-01T00:00:00Z': 102
+  missing_cells: 0
+- name: value
+  shared: true
+  type: integer
+  values:
+    distinct: 1018
+    lowest: -1872
+    highest: 5513622
+  missing_cells: 0
+- name: unit
+  shared: true
+  type: text
+  values:
+    list:
+      count: 1071
+  missing_cells: 0
+- name: freq
+  shared: true
+  type: text
+  values:
+    list:
+      P1Y: 1071
+  missing_cells: 0
+- name: geo
+  shared: true
+  type: text
+  values:
+    distinct: 51
+    examples:
+    - US
+    - US-AK
+    - US-AR
+    - US-AZ
+    - US-CA
+  missing_cells: 0
+- name: market
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 1071
+  particular: 'Not filled: no cell holds a value'
+- name: node
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 1071
+  particular: 'Not filled: no cell holds a value'
+- name: source
+  shared: true
+  type: text
+  values:
+    list:
+      erw:home_solar_net_metering_annual: 1071
+  missing_cells: 0
+- name: source_url
+  shared: true
+  type: text
+  values:
+    list:
+      https://github.com/SamuelEnrique/erw/blob/main/docs/methods/home_solar_net_metering.md: 1071
+  missing_cells: 0
+- name: retrieved_at
+  shared: true
+  type: utc time
+  values:
+    list:
+      '2026-10-21T17:49:02Z': 1071
+  missing_cells: 0
+- name: vintage
+  shared: true
+  type: empty
+  values:
+    note: no cell holds a value
+  missing_cells: 1071
+  particular: 'Not filled: no cell holds a value'
+variables:
+- name: systems
+  label: Homes with solar panels on a net metering tariff at the end of the year, the sum of the utilities' reports
+  unit: count
+  rows: 561
+  first: '2015-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+- name: systems_added
+  label: Change of that count from the end of the year before, net of systems taken off
+  unit: count
+  rows: 510
+  first: '2016-01-01T00:00:00Z'
+  last: '2025-01-01T00:00:00Z'
+second_look: null

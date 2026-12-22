@@ -2,7 +2,7 @@
 
 Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`; never written by hand. The column names many tables share (`ts_utc`, `value`, `entity` and the others) are defined once in [`_shared.yaml`](../../warehouse/metadata/variables/_shared.yaml) and in the [index](README.md).
 
-**What the family holds.** 109 public tables (10 entities, 7 events, 92 series; tiers: 4 derived, 105 source); 109 documented in full.
+**What the family holds.** 113 public tables (10 entities, 7 events, 96 series; tiers: 6 derived, 107 source); 113 documented in full.
 
 - [`abs_suriname_electricity_annual`](#abs_suriname_electricity_annual): One year's value of one Suriname electricity measure (EBS's demand by category, net generation, net consumption or capacity, or a Staatsolie plant's generation), from the statistics office's Environment Statistics Publication.
 - [`aedg_alaska_generation_monthly`](#aedg_alaska_generation_monthly): One Alaska service area's electricity generation from one fuel in one month, from the Alaska Energy Data Gateway.
@@ -42,6 +42,8 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`eia411_capacity_margins_annual`](#eia411_capacity_margins_annual): One NERC assessment area's value of one supply and demand measure (peak load, net internal demand, capacity resources, capacity margin) for one summer or winter season, actual or projected.
 - [`eia861m_utility_sales_monthly`](#eia861m_utility_sales_monthly): One sampled utility's retail sales, revenue or customers in one state and sector in one month, from Form EIA-861M.
 - [`eia930_ba_wind_solar_hourly`](#eia930_ba_wind_solar_hourly): One balancing authority's net generation from wind, or from solar, for one UTC hour, as EIA-930's six-month file prints it (adjusted where EIA adjusts).
+- [`eia_biofuels_supply_monthly`](#eia_biofuels_supply_monthly): One month's net production, or imports, of biodiesel or of renewable diesel fuel in the United States.
+- [`eia_uranium_supply_annual`](#eia_uranium_supply_annual): One yearly figure of US uranium supply: concentrate produced, or enrichment services bought by US reactors from one country.
 - [`elexon_gb_demand_daily`](#elexon_gb_demand_daily): Great Britain's Initial National Demand Outturn summed over one settlement day, from Elexon's BMRS.
 - [`emi_nz_generation_demand_monthly`](#emi_nz_generation_demand_monthly): New Zealand's, the North Island's or the South Island's grid generation or demand in one month, from the Electricity Authority's EMI reports.
 - [`energinet_dk_production_hourly`](#energinet_dk_production_hourly): One Danish price area's (DK1 or DK2) value of one production, consumption or exchange measure in one hour, from Energinet's settlement data.
@@ -62,6 +64,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`hagstofa_iceland_power_annual`](#hagstofa_iceland_power_annual): Iceland's installed capacity or generation in public power plants in one year, from Statistics Iceland's table IDN02101.
 - [`hagstova_faroe_electricity_annual`](#hagstova_faroe_electricity_annual): SEV's electricity production from one source, or its sales to one consumer group, in one year, from Statistics Faroe Islands tables UO03020 and UO03030.
 - [`hifld_transmission_lines`](#hifld_transmission_lines): One electric transmission line of 230 kV and above in HIFLD's Electric Power Transmission Lines layer.
+- [`home_solar_net_metering_annual`](#home_solar_net_metering_annual): One count of homes with solar on net metering in the US or a state, in one year.
 - [`ieso_generation_fuel_hourly`](#ieso_generation_fuel_hourly): Ontario's generation from one fuel (or the IESO's control actions line) in one hour, from the IESO's Generator Output by Fuel Type Hourly Report.
 - [`ieso_ontario_demand_hourly`](#ieso_ontario_demand_hourly): Ontario's demand or market demand in one hour, from the IESO's Hourly Demand Report.
 - [`ilr_luxembourg_electricity`](#ilr_luxembourg_electricity): One month's or year's value of one Luxembourg electricity measure (withdrawals by customer class, generation, capacity, injection, trade, customers, self-consumption), from the regulator ILR's statistics workbook.
@@ -83,6 +86,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`predict_price_forecasts`](#predict_price_forecasts): One place's ERW forecast of its grid hub's day-ahead price for one UTC hour of a target day, as the forecast was made on its day (a model's output, not a published figure).
 - [`price_congestion_hourly`](#price_congestion_hourly): One part of the day-ahead price at one hub or load zone for one hour, as SPP or CAISO splits it.
 - [`price_congestion_monthly`](#price_congestion_monthly): One hub or load zone in one month, the means of its day-ahead price parts; derived from price_congestion_hourly.
+- [`queue_outcomes_annual`](#queue_outcomes_annual): One measure of one grid's interconnection requests in one year: by the year they entered (cohort_...), or by the year they were withdrawn (withdrawn_dated_...).
 - [`ree_spain_balance_monthly`](#ree_spain_balance_monthly): One month's value of one series of Spain's electrical energy balance (generation by technology, storage, exchanges, demand at busbars), from Red Electrica's REData.
 - [`rrc_lease_production_monthly`](#rrc_lease_production_monthly): One Texas Railroad Commission lease's reported production of oil, casinghead gas, gas or condensate in Martin County in one month.
 - [`rte_eco2mix_france_halfhourly`](#rte_eco2mix_france_halfhourly): France's consumption, production from one source or net physical exchanges in one half hour, from RTE's eco2mix national files.
@@ -1703,6 +1707,85 @@ Variables (2):
 | `net_generation_solar_mw` |  | MW | 2961743 | 2018-07-01T04:00:00Z | 2026-11-26T07:00:00Z |
 | `net_generation_wind_mw` |  | MW | 2100156 | 2018-07-01T04:00:00Z | 2026-11-26T07:00:00Z |
 
+### `eia_biofuels_supply_monthly`
+
+One month's net production, or imports, of biodiesel or of renewable diesel fuel in the United States.
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-22: 629.
+
+- **Time:** ts_utc is the first day of the month at 00:00:00Z (freq P1M).
+- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is not filled.
+- **Source:** eia:petroleum/sum/snd U.S. Energy Information Administration, Petroleum Supply Monthly, supply and disposition (API v2, route petroleum/sum/snd) (https://www.eia.gov/petroleum/supply/monthly/)
+- **Method note:** [`docs/methods/eia_biofuels_supply.md`](../methods/eia_biofuels_supply.md)
+- **Cite as:** EIA. Via the Energy Research Warehouse (ERW), table `eia_biofuels_supply_monthly`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_biofuels_supply:<EIA's series id> | none | text | eia_biofuels_supply:M_EPOORDB_IM0_NUS-Z00_MBBL, eia_biofuels_supply:M_EPOORDB_YNP_NUS_MBBL, eia_biofuels_supply:M_EPOORDO_IM0_NUS-Z00_MBBL, eia_biofuels_supply:M_EPOORDO_YNP_NUS_MBBL | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2009-01-01T00:00:00Z to 2026-09-01T00:00:00Z; 211 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 1.0 to 7894.0; 545 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | kbbl | 0 |
+| `freq` | How long the interval of the row is | none | text | P1M | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 629 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: EIA's name of the series, word for word | none | text | U.S. Biofuels Plant Net Production of Biodiesel (Thousand Barrels), U.S. Biofuels Plant Net Production of Renewable Diesel Fuel (Thousand Barrels), U.S. Imports of Biodiesel (Thousand Barrels), U.S. Imports of Renewable Diesel Fuel (Thousand Barrels) | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:petroleum/sum/snd | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://api.eia.gov/v2/petroleum/sum/snd/data/?api_key=REDACTED&frequency=monthly&data%5B%5D=value&facets%5Bseries%5D%5B%5D=M_EPOORDB_YNP_NUS_MBBL&facets%5Bseries%5D%5B%5D=M_EPOORDO_YNP_NUS_MBBL&facets%5Bseries%5D%5B%5D=M_EPOORDB_IM0_NUS-Z00_MBBL&facets%5Bseries%5D%5B%5D=M_EPOORDO_IM0_NUS-Z00_MBBL&offset=0&length=5000&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-22T00:45:18Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 629 |
+
+Variables (2):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `biofuels_plant_net_production` | Net production of the fuel by US biofuels plants in the month, thousand barrels; node says which fuel | kbbl | 258 | 2011-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+| `imports` | Imports of the fuel in the month, thousand barrels; node says which fuel | kbbl | 371 | 2009-01-01T00:00:00Z | 2026-09-01T00:00:00Z |
+
+### `eia_uranium_supply_annual`
+
+One yearly figure of US uranium supply: concentrate produced, or enrichment services bought by US reactors from one country.
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: source. Rows read on 2026-12-22: 120.
+
+- **Time:** ts_utc is 1 January of the year at 00:00:00Z (freq P1Y).
+- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is the time EIA last saved the file a row was read from; empty on the rows of the Monthly Energy Review.
+- **Source:** eia:uranium_production_annual U.S. Energy Information Administration, Domestic Uranium Production Report (Annual), Table 3 (https://www.eia.gov/uranium/production/annual/)
+- **Source:** eia:total_energy_table_8_2 U.S. Energy Information Administration, Monthly Energy Review, Table 8.2, Uranium Overview (https://www.eia.gov/totalenergy/data/monthly/)
+- **Source:** eia:uranium_marketing_table_16 U.S. Energy Information Administration, Uranium Marketing Annual Report, Table 16 (https://www.eia.gov/uranium/marketing/)
+- **Method note:** [`docs/methods/eia_uranium_supply.md`](../methods/eia_uranium_supply.md)
+- **Cite as:** EIA. Via the Energy Research Warehouse (ERW), table `eia_uranium_supply_annual`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: eia_uranium_supply:us on every row | none | text | eia_uranium_supply:us | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 1949-01-01T00:00:00Z to 2025-01-01T00:00:00Z; 77 distinct | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 21000.0 to 43700000.0; 120 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | SWU, lb | 0 |
+| `freq` | How long the interval of the row is | none | text | P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 120 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: EIA's row name in the publication | none | text | Domestic Concentrate Production, Foreign total, France, Germany, Netherlands, Russia, Total, Total uranium concentrate production, United Kingdom, United States | 0 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | eia:total_energy_table_8_2, eia:uranium_marketing_table_16, eia:uranium_production_annual | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T08.02, https://www.eia.gov/uranium/marketing/xls/umartable16figure15.xls, https://www.eia.gov/uranium/marketing/xls/umartable16figure15.xlsx, https://www.eia.gov/uranium/production/annual/xls/uprodshiptbl3.xlsx | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-22T00:45:21Z, 2026-12-22T00:45:24Z, 2026-12-22T00:45:26Z, 2026-12-22T00:45:29Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The file's last-modified time from EIA's server | none | utc time | 2025-09-22T12:31:58Z, 2026-06-23T13:28:28Z, 2026-07-29T14:20:48Z | 62 |
+
+Variables (9):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `enrichment_foreign_total` | The same, enriched outside the United States, as EIA totals it, SWU | SWU | 6 | 2020-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `enrichment_from_france` | Enrichment services bought in the year by owners and operators of US reactors, enriched in France, SWU | SWU | 3 | 2023-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `enrichment_from_germany` | Enrichment services bought in the year by owners and operators of US reactors, enriched in Germany, SWU | SWU | 5 | 2020-01-01T00:00:00Z | 2024-01-01T00:00:00Z |
+| `enrichment_from_netherlands` | Enrichment services bought in the year by owners and operators of US reactors, enriched in the Netherlands, SWU | SWU | 6 | 2020-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `enrichment_from_russia` | Enrichment services bought in the year by owners and operators of US reactors, enriched in Russia, SWU | SWU | 6 | 2020-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `enrichment_from_united_kingdom` | Enrichment services bought in the year by owners and operators of US reactors, enriched in the United Kingdom, SWU | SWU | 6 | 2020-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `enrichment_from_united_states` | Enrichment services bought in the year by owners and operators of US reactors, enriched in the United States, SWU | SWU | 6 | 2020-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `enrichment_total` | Enrichment services bought in the year by owners and operators of US reactors, all countries, SWU | SWU | 6 | 2020-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `us_production` | Uranium concentrate (U3O8) produced at US mills and in-situ plants in the year, pounds | lb | 76 | 1949-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+
 ### `elexon_gb_demand_daily`
 
 Great Britain's Initial National Demand Outturn summed over one settlement day, from Elexon's BMRS.
@@ -2512,6 +2595,42 @@ Shape: entities. Keys: `entity_id`. License: public; tier: source. Rows read on 
 | `x_source_date` | HIFLD's source date of the line (the source's name: SOURCEDATE) | none | date | 1996-01-01 to 2024-09-26; 752 distinct | 0 |
 | `x_val_date` | HIFLD's validation date of the line (the source's name: VAL_DATE) | none | date | 2014-06-06 to 2024-08-02; 635 distinct | 0 |
 | `x_raw_sha256` | The SHA-256 of the raw GeoJSON file the row was read from | none | text | ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10 | 0 |
+
+### `home_solar_net_metering_annual`
+
+One count of homes with solar on net metering in the US or a state, in one year.
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: derived. Rows read on 2026-12-22: 1071.
+
+- **Time:** ts_utc is 1 January of the year at 00:00:00Z (freq P1Y); a value is of the end of that year.
+- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is not filled.
+- **Source:** erw:home_solar_net_metering_annual ERW derived table (docs/methods/home_solar_net_metering.md) (https://github.com/SamuelEnrique/erw/blob/main/docs/methods/home_solar_net_metering.md)
+- **Source:** eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861, checked against (https://www.eia.gov/electricity/annual/html/epa_04_10.html)
+- **Method note:** [`docs/methods/home_solar_net_metering.md`](../methods/home_solar_net_metering.md)
+- **Cite as:** EIA. Via the Energy Research Warehouse (ERW), table `home_solar_net_metering_annual`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: home_solar:US or home_solar:US-<state> | none | text | for example home_solar:US, home_solar:US-AK, home_solar:US-AR; 51 distinct | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | integer | -1872 to 5513622; 1018 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | count | 0 |
+| `freq` | How long the interval of the row is | none | text | P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | for example US, US-AK, US-AR; 51 distinct | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1071 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1071 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | erw:home_solar_net_metering_annual | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://github.com/SamuelEnrique/erw/blob/main/docs/methods/home_solar_net_metering.md | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-10-21T17:49:02Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1071 |
+
+Variables (2):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `systems` | Homes with solar panels on a net metering tariff at the end of the year, the sum of the utilities' reports | count | 561 | 2015-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `systems_added` | Change of that count from the end of the year before, net of systems taken off | count | 510 | 2016-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `ieso_generation_fuel_hourly`
 
@@ -3388,6 +3507,67 @@ Variables (7):
 | `hours_held` | Hours of the month held, count | count | 326 | 2023-08-01T00:00:00Z | 2026-11-01T00:00:00Z |
 | `lmp_mean` | Mean day-ahead LMP over the hours held, USD/MWh | USD/MWh | 326 | 2023-08-01T00:00:00Z | 2026-11-01T00:00:00Z |
 | `loss_mean` | Mean loss part, USD/MWh | USD/MWh | 326 | 2023-08-01T00:00:00Z | 2026-11-01T00:00:00Z |
+
+### `queue_outcomes_annual`
+
+One measure of one grid's interconnection requests in one year: by the year they entered (cohort_...), or by the year they were withdrawn (withdrawn_dated_...).
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: derived. Rows read on 2026-12-22: 1917.
+
+- **Time:** ts_utc is 1 January of the year at 00:00:00Z (freq P1Y): the year of entry or of withdrawal, as the variable says.
+- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is not filled.
+- **Source:** erw:queue_outcomes_annual ERW derived table (docs/methods/queue_outcomes.md) (https://github.com/SamuelEnrique/erw/blob/main/docs/methods/queue_outcomes.md)
+- **Source:** lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file (https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics)
+- **Method note:** [`docs/methods/queue_outcomes.md`](../methods/queue_outcomes.md)
+- **Cite as:** Berkeley Lab. Via the Energy Research Warehouse (ERW), table `queue_outcomes_annual`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: queue:<grid>:all, the grids us, ercot, caiso, west and southeast (the last two outside the grid operators) | none | text | queue:caiso:all, queue:ercot:all, queue:southeast:all, queue:us:all, queue:west:all | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2003-01-01T00:00:00Z, 2004-01-01T00:00:00Z, 2005-01-01T00:00:00Z, 2006-01-01T00:00:00Z, 2007-01-01T00:00:00Z, 2008-01-01T00:00:00Z, 2009-01-01T00:00:00Z, 2010-01-01T00:00:00Z, 2011-01-01T00:00:00Z, 2012-01-01T00:00:00Z, 2013-01-01T00:00:00Z, 2014-01-01T00:00:00Z, 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 2290386.6; 1399 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | MW, count, pct | 0 |
+| `freq` | How long the interval of the row is | none | text | P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US, US-TX for ERCOT, US-CA for CAISO; the West and the Southeast carry US | none | text | US, US-CA, US-TX | 720 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1917 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1917 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | erw:queue_outcomes_annual, lbnl:queued_up | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/queue_outcomes.md | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-12-22T00:02:28Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 1917 |
+
+Variables (27):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `active_year_end_mw` | Capacity active in the queues at the end of the year, MW | MW | 2 | 2024-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_mw` | Of the capacity that entered in the year, the part still active at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_mw_pct` | Share of the year's requested capacity still active at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_requests` | Of the requests that entered in the year, those still active at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_active_requests_pct` | Share of the year's requests still active at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_mw` | Capacity of the requests that entered a queue in the year, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_mw` | Of the capacity that entered in the year, the part operating at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_mw_pct` | Share of the year's requested capacity operating at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_requests` | Of the requests that entered in the year, those operating at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_operating_requests_pct` | Share of the year's requests operating at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_regions_held` | How many of the nine regions hold at least ten requests that entered in the year | count | 23 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_requests` | Requests that entered a queue in the year | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_mw` | Of the capacity that entered in the year, the part suspended at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_mw_pct` | Share of the year's requested capacity suspended at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_requests` | Of the requests that entered in the year, those suspended at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_suspended_requests_pct` | Share of the year's requests suspended at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_mw` | Of the capacity that entered in the year, the part withdrawn at the end of 2025, MW | MW | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_mw_pct` | Share of the year's requested capacity withdrawn at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_requests` | Of the requests that entered in the year, those withdrawn at the end of 2025 | count | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `cohort_withdrawn_requests_pct` | Share of the year's requests withdrawn at the end of 2025, percent | pct | 102 | 2003-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `entered_mw` | Capacity of the requests of the year, as Berkeley Lab's balance of 2025 counts it, MW | MW | 1 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `online_mw` | Capacity that came online in the year, as Berkeley Lab's balance of 2025 counts it, MW | MW | 1 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `suspended_year_end_mw` | Capacity suspended in the queues at the end of the year, MW | MW | 2 | 2024-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_dated_mw` | Capacity of the requests withdrawn in the year that give a withdrawal date, MW; less than the year's whole | MW | 17 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_dated_regions_held` | How many of the nine regions hold at least ten dated withdrawals in the year | count | 17 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_dated_requests` | Requests withdrawn in the year that give a withdrawal date (64 percent of withdrawn requests give one) | count | 17 | 2009-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `withdrawn_implied_mw` | Berkeley Lab's estimate of all the capacity withdrawn in 2025, a balance of the queues' totals, MW | MW | 1 | 2025-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `ree_spain_balance_monthly`
 
