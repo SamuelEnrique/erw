@@ -784,6 +784,13 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(SR.no_listing(row("Fram Renewable Fuels, LLC", "Operates mills", "")), SR.NO_US_LISTING)
         self.assertEqual(SR.no_listing(row("Red E Charge", "Runs chargers", "")), "No US listing")
 
+    def test_a_sum_of_two_series_of_notes(self):
+        import run as R
+        t = "closed the sale of $1 billion aggregate principal amount of Senior Notes due 2036 and $750 million aggregate principal amount due 2056"
+        self.assertEqual(R.two_parts("1.75 billion", [t]), "1.75 billion USD (computed)")
+        self.assertEqual(R.two_parts("1.8 billion", [t]), "")
+        self.assertEqual(R.two_parts("1.75 billion", ["$1 billion here", "$750 million there"]), "")
+
     def test_a_level_has_no_direction_to_turn(self):
         import run as R
         self.assertFalse(R.turns("The United States again brings in more crude than it sends out"))

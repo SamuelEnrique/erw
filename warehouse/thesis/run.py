@@ -4772,6 +4772,18 @@ def usd_amounts(text):
     return out
 
 
+def two_parts(amount, passages):
+    """An amount in dollars that is exactly the sum of two one passage gives, as the row prints it, marked as computed; else ""."""
+    want = usd_amounts(amount if re.search(r"USD|\$", amount) else amount + " USD")
+    if len(want) != 1 or want[0] <= 0:
+        return ""
+    for t in passages:
+        got = sorted(set(usd_amounts(str(t))))
+        if any(abs(a + b - want[0]) < 1e-6 for i, a in enumerate(got) for b in got[i + 1:]):
+            return (f"{want[0] / 1000:g} billion" if want[0] >= 1000 else f"{want[0]:g} million") + " USD (computed)"
+    return ""
+
+
 def one_amount_form(amount):
     """Chain 975 (both renewable gas readers of try 5: "2,970,672,573 USD" beside "400.0 million USD", "one format, please"): a Capital
     amount of a million dollars or more is told in millions or billions, to four figures; a smaller one, and any other text, stays."""
@@ -5566,6 +5578,11 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             got_ = float(sold_.group(1).replace(",", "")) * float(sold_.group(2)) / 1e6
             row["amount"] = f"{got_ / 1000:.2f} billion USD (computed)" if got_ >= 1000 else f"{got_:.0f} million USD (computed)"
             log(f"    capital {x['company']}: its amount is computed from its shares and their price: {row['amount']}")
+        if not isinstance(row["amount"], str) and re.search(r"\d", asked_amount):
+            total_ = two_parts(asked_amount, [t_ for s_ in r.sources.values() if s_["id"] in ids for t_ in s_.get("cited") or []])
+            if total_:      # LNG try 6: Cheniere's June notes, USD 1 billion and USD 750 million in one sentence of its filing, left out for their sum
+                row["amount"] = total_
+                log(f"    capital {x['company']}: its amount is the sum of two in one passage: {total_}")
         if not isinstance(row["amount"], str) and re.search(r"\d", asked_amount):
             log(f"    capital {x['company']} ({x['kind'][:60]}): the amount offered ({asked_amount}) is in no cited passage; the row is left out")
             parts.append((len(rounds), x, ids, asked_amount))
