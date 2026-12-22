@@ -5310,22 +5310,6 @@
    }
   },
   {
-   "name": "dnld",
-   "figure": "113",
-   "what": "rise in exports to the Netherlands, March to September 2026 over 2025",
-   "how": "a - b",
-   "in": {
-    "a": [
-     "nldm26",
-     "all"
-    ],
-    "b": [
-     "nldm25",
-     "all"
-    ]
-   }
-  },
-  {
    "name": "deur",
    "figure": "110",
    "what": "rise in exports to Europe, March to September 2026 over 2025",
@@ -5802,33 +5786,6 @@
     ],
     "b": [
      "m4"
-    ]
-   }
-  },
-  {
-   "name": "gulfnov",
-   "figure": "168.97",
-   "what": "EIA's Gulf Coast price in November 2026, USD a barrel",
-   "how": "42 * a",
-   "in": {
-    "a": [
-     4.023,
-     "S45"
-    ]
-   }
-  },
-  {
-   "name": "fsh",
-   "figure": "9.6",
-   "what": "the ship's cost of 11 December as a share of that price, percent",
-   "how": "100 * a / b",
-   "in": {
-    "a": [
-     16.16,
-     "S7"
-    ],
-    "b": [
-     "gulfnov"
     ]
    }
   },
@@ -6592,10 +6549,6 @@
   {
    "said": "So outside investors money in private companies",
    "why": "gather1_note.md, part 8: searches for young private companies of this niche in the last 18 months gave Kpler and Voyager Portal; Vortexa's loan; no maker or mover of fuel."
-  },
-  {
-   "said": "This does not balance the world EIA s article puts no number",
-   "why": "S2 read whole: 'refineries in the rest of the world' without a volume."
   }
  ]
 }

@@ -323,37 +323,37 @@
       "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority over interstate electricity transmission under the Federal Power Act; expediting onshore and offshore energy projects"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_events",
-      "day": "2026-12-21"
+      "by": "second reader, curt 4b",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority over interstate electricity transmission under the Federal Power Act; expediting onshore and offshore energy projects",
    "checked": {
-    "by": "second reader, curt_events",
-    "day": "2026-12-21"
+    "by": "second reader, curt 4b",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
-    "date": "2026-12-03",
-    "what": "It is law. Its section 1402 lets the applicant for a federal permit of any listed kind of energy project, wind, solar, storage and transmission among them, sue in a federal district court over denials in bad faith or long delays that are part of a pattern of disparate treatment, and its new section 229 of the Federal Power Act bars passing the retail incremental cost of serving data centers to other customers.",
+    "date": "",
+    "what": "The text of the act, as enrolled: section 1402 lets the applicant for a federal permit of a listed kind of project, wind and solar among them, sue in a federal district court over denials in bad faith that are part of a pattern of disparate treatment. New section 229 of the Federal Power Act bars passing the retail incremental cost of serving data centers to other customers. Section 2109 makes public utilities use tools that get more from a power line, such as dynamic line ratings and power flow control, in the projects it covers whenever the benefit exceeds the cost; the federal commission has 1 year from enactment to issue the rule. Section 2214 gives the Interior and Agriculture Departments 180 days from enactment to write or adopt exclusions from full environmental review for grid work within an existing right-of-way and for batteries on land already disturbed or developed.",
     "pages": [
      "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
     ],
-    "said": "SEC. 1402. ENSURING FAIRNESS FOR SPECIFIC TYPES OF COVERED PROJECTS. ... electricity from onshore wind. ... electricity from solar. ... An energy storage project. ... An onshore electricity transmission project. ... The applicant seeking a Federal authorization or permit for a specific type of covered project may bring an action in a United States district court ... denied in bad faith as part of a pattern of disparate treatment by the Federal Government ... unreasonably delayed as part of a pattern ... SEC. 229. RATEPAYER PROTECTION WITH RESPECT TO DATA CENTERS. ... No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
+    "said": "SEC. 1402. ... onshore wind. ... electricity from solar. ... may bring an action in a United States district court ... denied in bad faith as part of a pattern of disparate treatment ... SEC. 229. ... DATA CENTERS. ... No portion of the retail incremental cost may be allocated to ... any customer other than a computational load owner ... SEC. 2109. ... dynamic line rating; ... advanced power flow control; ... public utilities-- ... when carrying out covered projects, use ... whenever the benefits of doing so would exceed the costs. ... Not later than 1 year after the date of enactment ... the Commission shall issue an order or rule ... SEC. 2214. ... Not later than 180 days ... the Secretary of the Interior and the Secretary of Agriculture shall each develop or adopt ... categorical exclusions ... within an existing right-of-way ... battery ... on previously disturbed or developed land.",
     "publisher": "Congress, by the Government Publishing Office",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, curt_events",
-     "day": "2026-12-21"
+     "by": "second reader, curt 4b",
+     "day": "2026-12-22"
     }
    }
   },
