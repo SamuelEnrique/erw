@@ -1,0 +1,24 @@
+{
+ "kept": 27,
+ "dropped": [
+  {
+   "id": "e2.state",
+   "claim": "the event \"A federal appeals court vacated the decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The law allows only one deepwater port to an application area, and the area, which must take in the port's pipeline, would have crossed the planned pipeline of another port, SPOT. The court said the agency could neither correct nor justify the error on remand.\" was followed on 2026-12-11: SPOT, the port whose pipeline stood in the way, gave up its license with effect from 11 December 2026, and the government withdrew its approval of 2022.",
+   "mark": "wrong",
+   "why": "The cited notice does say what the claim says of SPOT, but it is no longer the latest: on 18 December 2026 the Maritime Administration published a new application area for Texas GulfLink that takes in its offshore pipeline, as the court required, and called for rival applications, with notices of intent due by 16 February 2027 (https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm)."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Maritime Administration approved the application of Texas GulfLink for a deepwater crude export port off Texas. It is this approval that an appeals court later struck down.\" was followed on 2026-08-12: The appeals court vacated the approval and sent the application back.",
+   "mark": "wrong",
+   "why": "The opinion does vacate the approval of 14 February 2025 on 12 August 2026, but that is no longer the latest: on 18 December 2026 the Maritime Administration took the application up again, with a new application area that takes in the pipeline and a call for rival applications, notices of intent due by 16 February 2027 (https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm)."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-09-28: FTAI Infrastructure's Jefferson unit agreed to buy USD Group's Port Arthur terminal in Texas, with half of a unit in Hardisty, Alberta, for about USD 255 million, the debt it takes over included. The terminal is built to take about 50,000 barrels a day of crude by rail and sends it on to refiners in Beaumont, Lake Charles and other Gulf Coast markets.",
+   "mark": "wrong",
+   "why": "The release of 28 September 2026 announces the agreement, but the company's 8-K of 16 November 2026 dates the agreement itself 27 September 2026; everything else in the claim is on the page, so it is right if it says announced on 28 September."
+  }
+ ],
+ "pointers": []
+}

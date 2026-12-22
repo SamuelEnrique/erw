@@ -548,6 +548,153 @@
    }
   },
   {
+   "date": "2026-12-11",
+   "what": "By the weekly count of the Energy Information Administration, US crude exports in the four weeks that ended in November 2026 were 3,455, 4,488, 3,269 and 3,722 thousand barrels a day, against 2,816, 4,158, 3,598 and 3,613 in the four of November 2025. The first two weeks of December came to 3,538 and 4,284, against 4,009 and 4,664 a year before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCREXUS2&f=W",
+     "title": "Weekly U.S. Exports of Crude Oil",
+     "page_age": "",
+     "passages": [
+      "2025-Nov 11/07 2,816 11/14 4,158 11/21 3,598 11/28 3,613 2025-Dec 12/05 4,009 12/12 4,664 ... 2026-Nov 11/06 3,455 11/13 4,488 11/20 3,269 11/27 3,722 2026-Dec 12/04 3,538 12/11 4,284"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025-Nov 11/07 2,816 11/14 4,158 11/21 3,598 11/28 3,613 2025-Dec 12/05 4,009 12/12 4,664 ... 2026-Nov 11/06 3,455 11/13 4,488 11/20 3,269 11/27 3,722 2026-Dec 12/04 3,538 12/11 4,284",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "The week to 11 December 2026 is the latest on the page.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCREXUS2&f=W"
+    ],
+    "said": "2026-Dec 12/04 3,538 12/11 4,284",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Kpler, a data company, said Iran's crude exports had stopped under the blockade, and expected the blockade to remain in place into 2027.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "Kpler; Iran",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+     "title": "Risk premium unwinds as politics shift in Israel and the US; fundamentals still point lower",
+     "page_age": "",
+     "passages": [
+      "December 11, 2026 ... it does not end the blockade. ... We expect it to remain in place into 2027. ... The blockade is also working. Iranian crude exports have stopped"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 11, 2026 ... it does not end the blockade. ... We expect it to remain in place into 2027. ... The blockade is also working. Iranian crude exports have stopped",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "Kpler expects the blockade to last into 2027.",
+    "pages": [
+     "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower"
+    ],
+    "said": "December 11, 2026 ... it does not end the blockade. ... We expect it to remain in place into 2027. ... The blockade is also working. Iranian crude exports have stopped",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Kpler, a data company, told its readers that the House had voted 213 to 208 to demand the withdrawal of US forces from hostilities against Iran, in a resolution that does not bind, and that Democrats would hold 56 Senate seats and around 260 House seats from January, too few to override a veto.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Kpler; US House of Representatives",
+   "sources": [
+    {
+     "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+     "title": "Risk premium unwinds as politics shift in Israel and the US; fundamentals still point lower",
+     "page_age": "",
+     "passages": [
+      "December 11, 2026 ... the House voted 213-208 on Thursday to demand the withdrawal of US forces from hostilities against Iran. ... The resolution is non-binding, but the direction is clear. When the new Congress convenes in January, Democrats will hold 56 Senate seats and around 260 House seats. ... Democrats fall well short of the two-thirds majorities needed to override a presidential veto."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "December 11, 2026 ... the House voted 213-208 on Thursday to demand the withdrawal of US forces from hostilities against Iran. ... The resolution is non-binding, but the direction is clear. When the new Congress convenes in January, Democrats will hold 56 Senate seats and around 260 House seats. ... Democrats fall well short of the two-thirds majorities needed to override a presidential veto.",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "The new Congress convenes in January 2027.",
+    "pages": [
+     "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower"
+    ],
+    "said": "December 11, 2026 ... When the new Congress convenes in January, Democrats will hold 56 Senate seats and around 260 House seats.",
+    "publisher": "Kpler",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-08",
    "what": "Port Houston's commission approved a user fee by which industry would pay half of the local cost of Project 11, the widening and deepening of the Houston Ship Channel.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1266,7 +1413,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude 3p",
+      "by": "second reader, crude 4",
       "day": "2026-12-22"
      }
     }
@@ -1278,21 +1425,21 @@
    "read": "2026-12-22",
    "said": "December 4, 2026 ... Rate gains should moderate over the forecast as a $9.30 discount in the use of Suezmaxes instead of Aframaxes for transatlantic trades (Argus) should promote an upsizing of cargoes.",
    "checked": {
-    "by": "second reader, crude 3p",
+    "by": "second reader, crude 4",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
     "date": "2026-12-11",
-    "what": "The rate for an Aframax from the US Gulf to northwest Europe was USD 19.81 a barrel in the week to 11 December 2026.",
+    "what": "A week later Kpler said the gap from the US Gulf to Europe had steadied around USD 9 a barrel, near the top of its historic range, but had not yet brought more Suezmax bookings from the US Gulf, because West Africa and Latin America took most of the ships.",
     "pages": [
      "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge"
     ],
-    "said": "December 11, 2026 ... USG to UKC Aframax rates rose $0.74/bbl w/w to $19.81/bbl from $19.07/bbl, peaking at $20.10/bbl on 9 December before easing in the final session.",
+    "said": "December 11, 2026 ... The Aframax premium on USG-Europe stablised this week around $9/bbl. This is around the top of the historic range. The wide price spread is yet to drive an increase in Suezmax fixtures from the US Gulf however as demand from West Africa and Latin America continues to absorb the bulk of tonnage.",
     "publisher": "Kpler",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 3p",
+     "by": "second reader, crude 4",
      "day": "2026-12-22"
     }
    }
@@ -1587,6 +1734,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "The Federal Trade Commission asked Enbridge for more information in its review of Enbridge's purchase of the crude oil business of Tallgrass Energy.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Trade Commission; Enbridge; Tallgrass Energy",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-302954676.html",
+     "title": "Enbridge Declares 3% Dividend Increase, Announces 2027 Financial Guidance",
+     "page_age": "",
+     "passages": [
+      "On November 23, the U.S. Federal Trade Commission (FTC) issued a request to Enbridge for additional information in connection with FTC's review of Enbridge's proposed acquisition of Tallgrass Energy LP's (Tallgrass) crude oil business."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On November 23, the U.S. Federal Trade Commission (FTC) issued a request to Enbridge for additional information in connection with FTC's review of Enbridge's proposed acquisition of Tallgrass Energy LP's (Tallgrass) crude oil business.",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The purchase waits on the commission's clearance. The companies now expect to close late in the first quarter of 2027 or early in the second.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-302954676.html"
+    ],
+    "said": "Enbridge and Tallgrass now expect the proposed transaction to close in late Q1/27 or early Q2/27, subject to clearance from the FTC under the Hart-Scott-Rodino Antitrust Improvements Act of 1976 and other customary closing conditions.",
+    "publisher": "Enbridge",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
      "day": "2026-12-22"
     }
    }
@@ -2524,23 +2720,23 @@
   },
   {
    "date": "2026-11-05",
-   "what": "Energy Transfer reported that its crude business earned USD 2,574 million in the first nine months of 2026, against 2,220 million a year before. Trading brought in USD 365 million more, terminals 7 million more, and pipeline transport 78 million less.",
+   "what": "Energy Transfer reported segment earnings of USD 2,574 million before interest, tax and depreciation (its adjusted measure) from its crude business in the first nine months of 2026, against 2,220 million a year before. Trading brought in USD 365 million more, gathering 30 million more and terminals 7 million more; pipeline transport brought 78 million less. General costs were 34 million lower, mainly because it changed what it had set aside for a lawsuit, and running costs 6 million higher.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Energy Transfer",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
-     "title": "Energy Transfer, 10-Q for the third quarter of 2026",
+     "title": "Energy Transfer LP, Form 10-Q for the third quarter of 2026",
      "page_age": "",
      "passages": [
-      "Crude oil transportation and services 871 746 125 2,574 2,220 354 ... due to a $365 million increase from crude marketing activities due to more favorable market conditions (which we anticipate will be partially offset with $100 million in realized derivative losses in future periods), a $30 million increase in gathering revenue, and a $7 million increase in crude terminal revenue; partially offset by a $78 million decrease in transportation revenue"
+      "Segment Adjusted EBITDA $ 871 $ 746 $ 125 $ 2,574 $ 2,220 $ 354 ... due to a $365 million increase from crude marketing activities due to more favorable market conditions (which we anticipate will be partially offset with $100 million in realized derivative losses in future periods), a $30 million increase in gathering revenue, and a $7 million increase in crude terminal revenue; partially offset by a $78 million decrease in transportation revenue; •a decrease of $34 million in selling, general and administrative expenses primarily due to an adjustment to the accrual for a litigation contingency; and ... •an increase of $6 million in operating expenses"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude 3",
+      "by": "second reader, crude 4",
       "day": "2026-12-22"
      }
     }
@@ -2550,23 +2746,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Crude oil transportation and services 871 746 125 2,574 2,220 354 ... due to a $365 million increase from crude marketing activities due to more favorable market conditions (which we anticipate will be partially offset with $100 million in realized derivative losses in future periods), a $30 million increase in gathering revenue, and a $7 million increase in crude terminal revenue; partially offset by a $78 million decrease in transportation revenue",
+   "said": "Segment Adjusted EBITDA $ 871 $ 746 $ 125 $ 2,574 $ 2,220 $ 354 ... due to a $365 million increase from crude marketing activities due to more favorable market conditions (which we anticipate will be partially offset with $100 million in realized derivative losses in future periods), a $30 million increase in gathering revenue, and a $7 million increase in crude terminal revenue; partially offset by a $78 million decrease in transportation revenue; •a decrease of $34 million in selling, general and administrative expenses primarily due to an adjustment to the accrual for a litigation contingency; and ... •an increase of $6 million in operating expenses",
    "checked": {
-    "by": "second reader, crude 3",
+    "by": "second reader, crude 4",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-11-05",
-    "what": "The figures are for the nine months to 30 September 2026. The company expects USD 100 million of the trading gain to be given back as losses on derivatives later.",
+    "what": "In the third quarter alone less crude passed through its terminals than a year before, because customers sent less through those on the Gulf Coast; over the nine months more did, on barrels of the strategic reserve and on demand for exports.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm"
     ],
-    "said": "For the nine months ended September 30, 2026 compared to the same period last year ... (which we anticipate will be partially offset with $100 million in realized derivative losses in future periods)",
+    "said": "Crude terminal volumes were lower for the three-month period due to lower customer throughput at our Gulf Coast Terminals, but higher for the nine-month period due to higher customer throughput related to strategic petroleum reserve releases and crude export demand at our Gulf Coast terminals.",
     "publisher": "Energy Transfer (10-Q)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 3",
+     "by": "second reader, crude 4",
      "day": "2026-12-22"
     }
    }
@@ -2769,23 +2965,23 @@
   },
   {
    "date": "2026-11",
-   "what": "The Port of Corpus Christi counted crude exports of 2,144,680 barrels a day in November 2026, against 2,218,791 a year before. October was 2,296,922, and April, the highest month of the year so far, 2,518,931.",
+   "what": "The Port of Corpus Christi counted crude exports of 2,144,680 barrels a day in November 2026, against 2,218,791 a year before. October was 2,296,922, against 2,227,433 a year before, and April, the highest month of the year so far, 2,518,931.",
    "kind": "record or published count",
    "rank": 1,
-   "parties": "Port of Corpus Christi",
+   "parties": "Port of Corpus Christi Authority",
    "sources": [
     {
      "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
-     "title": "Outbound Crude Oil - Domestic and Export Markets",
+     "title": "Outbound Crude Oil, Domestic and Export Markets",
      "page_age": "",
      "passages": [
-      "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258"
+      "Outbound Crude Oil - Domestic and Export Markets 2026 BPD ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v13",
+      "by": "second reader, crude 4",
       "day": "2026-12-22"
      }
     }
@@ -2795,9 +2991,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan’26 Feb’26 Mar’26 Apr’26 May’26 Jun’26 Jul’26 Aug’26 Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258",
+   "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258",
    "checked": {
-    "by": "second reader, crude_v13",
+    "by": "second reader, crude 4",
     "day": "2026-12-22"
    },
    "state": {
@@ -2807,11 +3003,11 @@
     "pages": [
      "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/"
     ],
-    "said": "Sep’26 Oct’26 Nov’26 Dec’26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680",
+    "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680",
     "publisher": "Port of Corpus Christi",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v13",
+     "by": "second reader, crude 4",
      "day": "2026-12-22"
     }
    }
@@ -3386,6 +3582,55 @@
    }
   },
   {
+   "date": "2026-10-05",
+   "what": "The Energy Information Administration named a US blockade on Iran's oil exports among the military acts behind the rise of crude futures past USD 100 a barrel on 9 September 2026.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "US Energy Information Administration; Iran",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68245",
+     "title": "Crude oil prices and refinery margins generally increased throughout the third quarter",
+     "page_age": "",
+     "passages": [
+      "October 5, 2026 ... Crude oil futures prices passed $100/b again on September 9 following an escalation of military action against energy infrastructure in the Middle East and Russia, including: U.S. and Iranian attacks on crude oil tankers U.S. blockade on Iranian oil exports"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "October 5, 2026 ... Crude oil futures prices passed $100/b again on September 9 following an escalation of military action against energy infrastructure in the Middle East and Russia, including: U.S. and Iranian attacks on crude oil tankers U.S. blockade on Iranian oil exports",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "In December the agency expected Iran's exports to stay constrained through its forecast period, while output in the rest of the Middle East returns to its average before the war by the end of June 2027.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/report/global_oil.php"
+    ],
+    "said": "Release Date: December 8, 2026 ... We expect production in the Middle East, outside of Iran, to return to pre-conflict averages by the end of 2Q27. We expect exports from Iran, however, to remain constrained through the forecast period.",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-10-01",
    "what": "Plains All American closed its purchase of Silver Creek, for about USD 585 million. Silver Creek gathers crude and sends it by pipeline inland, in the Powder River Basin of Wyoming, and holds 49% of the Powder River Gateway joint venture.",
    "kind": "acquisition or merger",
@@ -3625,7 +3870,7 @@
     "publisher": "FTAI Infrastructure (8-K)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v14",
+     "by": "second reader, crude 4",
      "day": "2026-12-22"
     }
    }
@@ -3828,23 +4073,23 @@
   },
   {
    "date": "2026-08-12",
-   "what": "A federal appeals court vacated the record of decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The port's pipeline would cross that of another planned port, SPOT, and the law allows only one deepwater port to an area. It would have crossed the line of a third, Texas COLT, whose application had been withdrawn.",
+   "what": "A federal appeals court vacated the decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The law allows only one deepwater port to an application area, and the area, which must take in the port's pipeline, would have crossed the planned pipeline of another port, SPOT. The court said the agency could neither correct nor justify the error on remand.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "US Court of Appeals for the Fifth Circuit; Citizens for Clean Air & Clean Water in Brazoria County; Maritime Administration; Texas GulfLink (Sentinel Midstream)",
+   "parties": "US Court of Appeals for the Fifth Circuit; Maritime Administration; Texas GulfLink; SPOT",
    "sources": [
     {
      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
-     "title": "Citizens for Clean Air & Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+     "title": "Citizens for Clean Air and Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
      "page_age": "",
      "passages": [
-      "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC's application to construct a deepwater port, even though its proposed pipeline would intersect with another deepwater port's pipeline. ... its proposed pipeline would cross both SPOT's and Texas COLT's pipelines ... Texas COLT ultimately withdrew its application ... Texas GulfLink's application area, properly drawn, would have intersected with SPOT's planned pipeline; thus, MARAD's ROD approving Texas GulfLink's application violated the DWPA's requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
+      "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC’s application to construct a deepwater port ... This error was a serious procedural deficiency that the agency could neither correct nor justify on remand. ... The DWPA requires an application area to include a proposed deepwater port’s pipelines. ... Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v18",
+      "by": "second reader, crude 4",
       "day": "2026-12-22"
      }
     }
@@ -3854,25 +4099,13 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC's application to construct a deepwater port, even though its proposed pipeline would intersect with another deepwater port's pipeline. ... its proposed pipeline would cross both SPOT's and Texas COLT's pipelines ... Texas COLT ultimately withdrew its application ... Texas GulfLink's application area, properly drawn, would have intersected with SPOT's planned pipeline; thus, MARAD's ROD approving Texas GulfLink's application violated the DWPA's requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
+   "said": "In 2025, the Secretary approved Intervenor Texas GulfLink, LLC’s application to construct a deepwater port ... This error was a serious procedural deficiency that the agency could neither correct nor justify on remand. ... The DWPA requires an application area to include a proposed deepwater port’s pipelines. ... Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
    "checked": {
-    "by": "second reader, crude_v18",
+    "by": "second reader, crude 4",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-12-11",
-    "what": "SPOT, the port whose pipeline stood in the way, gave up its license with effect from 11 December 2026, and the government withdrew its approval of 2022.",
-    "pages": [
-     "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm"
-    ],
-    "said": "The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... MARAD has approved the surrender of the April 8, 2024, deepwater port license and rescinded the November 21, 2022, ROD.",
-    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, crude_v18",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -5215,23 +5448,23 @@
   },
   {
    "date": "2026-03-25",
-   "what": "Oil firms told the Federal Reserve Bank of Dallas they need a US crude price of USD 67 a barrel on average to drill a new well in the Permian Basin at a profit, up from USD 65 a year before.",
+   "what": "Oil firms told the Federal Reserve Bank of Dallas what US crude price they need to drill a new well at a profit. In the Permian Basin it is USD 67 a barrel on average, up from USD 65 a year before. Across the regions of the survey, large firms, which pump 10,000 barrels a day or more, need USD 59 and small ones USD 68.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Federal Reserve Bank of Dallas",
    "sources": [
     {
      "url": "https://www.dallasfed.org/research/surveys/des/2026/2601",
-     "title": "Dallas Fed Energy Survey, first quarter 2026",
+     "title": "Dallas Fed Energy Survey, First Quarter 2026",
      "page_age": "",
      "passages": [
-      "What WTI oil price does your firm need to profitably drill a new well? ... Break-even prices in the Permian Basin average $67 per barrel, up from $65 last year."
+      "What WTI oil price does your firm need to profitably drill a new well? ... Break-even prices in the Permian Basin average $67 per barrel, up from $65 last year. ... Large firms (with crude oil production of 10,000 barrels per day or more as of fourth quarter 2025) require a $59-per-barrel price to profitably drill, based on the average of company responses. That compares with $68 for small firms (fewer than 10,000 barrels per day)."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude 1",
+      "by": "second reader, crude 4",
       "day": "2026-12-22"
      }
     }
@@ -5241,23 +5474,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "What WTI oil price does your firm need to profitably drill a new well? ... Break-even prices in the Permian Basin average $67 per barrel, up from $65 last year.",
+   "said": "What WTI oil price does your firm need to profitably drill a new well? ... Break-even prices in the Permian Basin average $67 per barrel, up from $65 last year. ... Large firms (with crude oil production of 10,000 barrels per day or more as of fourth quarter 2025) require a $59-per-barrel price to profitably drill, based on the average of company responses. That compares with $68 for small firms (fewer than 10,000 barrels per day).",
    "checked": {
-    "by": "second reader, crude 1",
+    "by": "second reader, crude 4",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-03-25",
-    "what": "A well already drilled needs far less: large firms put its running cost at USD 32 a barrel and small ones at USD 46. The survey asks it once a year, in the first quarter.",
+    "what": "A well already drilled needs far less: large firms put its running cost at USD 32 a barrel and small ones at USD 46.",
     "pages": [
      "https://www.dallasfed.org/research/surveys/des/2026/2601"
     ],
-    "said": "require prices of $32 per barrel to cover operating expenses for existing wells, based on the average of company responses. That compares with $46 for small firms ... when this question was asked in last year’s first-quarter survey",
+    "said": "require prices of $32 per barrel to cover operating expenses for existing wells, based on the average of company responses. That compares with $46 for small firms",
     "publisher": "Federal Reserve Bank of Dallas",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
+     "by": "second reader, crude 4",
      "day": "2026-12-22"
     }
    }
@@ -5964,6 +6197,55 @@
    }
   },
   {
+   "date": "2026-01",
+   "what": "The US government eased its restrictions on PDVSA, Venezuela's state oil company, after the capture of President Nicolas Maduro in January 2026, and took more steps to let US companies invest in the country. US imports of its crude had stopped in 2019 and resumed in 2023 under waivers granted to Chevron.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "United States government; Petroleos de Venezuela (PDVSA); Chevron",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
+     "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
+     "page_age": "",
+     "passages": [
+      "U.S. crude oil imports from Venezuela stopped shortly after the United States imposed sanctions on state oil company Petróleos de Venezuela SA (PDVSA) in January 2019. ... granted Chevron waivers to resume exporting crude oil from its joint venture operations in Venezuela to U.S. Gulf Coast refineries; Chevron resumed these exports in January 2023. The U.S. government eased restrictions on PDVSA following the capture of Venezuelan President Nicolas Maduro in January 2026 and took additional measures to authorize U.S. companies to invest in the country"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "U.S. crude oil imports from Venezuela stopped shortly after the United States imposed sanctions on state oil company Petróleos de Venezuela SA (PDVSA) in January 2019. ... granted Chevron waivers to resume exporting crude oil from its joint venture operations in Venezuela to U.S. Gulf Coast refineries; Chevron resumed these exports in January 2023. The U.S. government eased restrictions on PDVSA following the capture of Venezuelan President Nicolas Maduro in January 2026 and took additional measures to authorize U.S. companies to invest in the country",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-28",
+    "what": "The US Treasury issued General License 46E, which authorizes certain activities with oil and petrochemical products from Venezuela.",
+    "pages": [
+     "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions"
+    ],
+    "said": "Venezuela General License 46E - Authorizing Certain Activities Involving Venezuelan-Origin Oil or Petrochemical Products (September 28, 2026)",
+    "publisher": "US Treasury, Office of Foreign Assets Control",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-12-31",
    "what": "Enterprise Products still held the federal license for the Sea Port Oil Terminal, its planned crude export port off Texas, at the end of 2025. It was designed to load very large crude carriers and other tankers at about 85,000 barrels an hour. The company had taken no final investment decision and was watching what customers wanted.",
    "kind": "record or published count",
@@ -6111,6 +6393,104 @@
    }
   },
   {
+   "date": "2025-12-31",
+   "what": "Enterprise Products held an undivided 29% of the Midland-to-Webster crude pipeline, a line of about 520 miles, at the end of 2025.",
+   "kind": "other",
+   "rank": 2,
+   "parties": "Enterprise Products Partners",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+     "title": "Enterprise Products Partners L.P., Form 10-K for 2025",
+     "page_age": "",
+     "passages": [
+      "We proportionately consolidate our 29% undivided interest in the approximately 520-mile Midland-to-Webster pipeline, which we refer to as the Midland-to-ECHO 3 Pipeline."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "We proportionately consolidate our 29% undivided interest in the approximately 520-mile Midland-to-Webster pipeline, which we refer to as the Midland-to-ECHO 3 Pipeline.",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-12-31",
+    "what": "The share is as of the annual report for 2025.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
+    ],
+    "said": "We proportionately consolidate our 29% undivided interest in the approximately 520-mile Midland-to-Webster pipeline, which we refer to as the Midland-to-ECHO 3 Pipeline.",
+    "publisher": "Enterprise Products Partners (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-09-11",
+   "what": "The Environmental Protection Agency issued the air permit of the Texas GulfLink crude export port, one permit for building and for running it.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "US Environmental Protection Agency; Texas GulfLink",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/caa-permitting/air-permitting-deepwater-port-act-projects-south-central-region",
+     "title": "Air Permitting for Deepwater Port Act Projects in EPA's South Central Region",
+     "page_age": "",
+     "passages": [
+      "Texas GulfLink (TGL) DWP: The proposed crude oil export DWP will be located 26.6 nautical miles offshore of Freeport, Texas. The CAA permit issued by EPA Region 6 on September 11, 2025, is a single combined synthetic minor new source review (NSR) preconstruction and Part 71 title V operating permit."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Texas GulfLink (TGL) DWP: The proposed crude oil export DWP will be located 26.6 nautical miles offshore of Freeport, Texas. The CAA permit issued by EPA Region 6 on September 11, 2025, is a single combined synthetic minor new source review (NSR) preconstruction and Part 71 title V operating permit.",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-09-11",
+    "what": "The permit stands on the agency's list of permits for deepwater ports.",
+    "pages": [
+     "https://www.epa.gov/caa-permitting/air-permitting-deepwater-port-act-projects-south-central-region"
+    ],
+    "said": "Texas GulfLink (TGL) DWP: The proposed crude oil export DWP will be located 26.6 nautical miles offshore of Freeport, Texas. The CAA permit issued by EPA Region 6 on September 11, 2025, is a single combined synthetic minor new source review (NSR) preconstruction and Part 71 title V operating permit.",
+    "publisher": "US Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-04-17",
    "what": "The US Trade Representative set port fees on Chinese ships, at USD 0 for the first 180 days, and left out of the fee on Chinese-built ships any that arrive empty. Ships owned or run by Chinese companies pay under a separate fee.",
    "kind": "law, tax guidance or tariff",
@@ -6157,6 +6537,43 @@
      "by": "second reader, crude_v11",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2025-02-14",
+   "what": "The Maritime Administration approved the application of Texas GulfLink for a deepwater crude export port off Texas. It is this approval that an appeals court later struck down.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "Maritime Administration; Texas GulfLink",
+   "sources": [
+    {
+     "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+     "title": "Citizens for Clean Air and Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+     "page_age": "",
+     "passages": [
+      "Then, on February 14, 2025, MARAD approved Texas GulfLink’s application."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude 4",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Then, on February 14, 2025, MARAD approved Texas GulfLink’s application.",
+   "checked": {
+    "by": "second reader, crude 4",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
    }
   },
   {
@@ -6310,5 +6727,8 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-08-12 A federal appeals court vacated the decision by which: told once, and no later held line says where it stands",
+  "2025-02-14 The Maritime Administration approved the application of Texas GulfLink: told once, and no later held line says where it stands"
+ ]
 }

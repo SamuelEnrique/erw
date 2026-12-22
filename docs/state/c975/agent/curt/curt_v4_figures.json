@@ -3819,10 +3819,6 @@
    "why": "A heading of the report, not a claim about a page; each item under it was read against the sources it names."
   },
   {
-   "said": "ERCOT publishes no monthly figure of curtailment",
-   "why": "T7's own header says that ERCOT publishes no curtailment figure; the gatherer's note says ERCOT's own PDF for 2026 holds none; S105 is the yearly count."
-  },
-  {
    "said": "ChronoScale | Public",
    "why": "S5's words: expected to use the facility to serve a U.S. hyperscaler, which it does not name."
   },
@@ -3833,14 +3829,6 @@
   {
    "said": "No figure here covers those grids",
    "why": "A statement on this report's own scope: its text was searched for the five other grid operators and holds no figure of theirs."
-  },
-  {
-   "said": "It models a later grid with other lines, so none of this",
-   "why": "A judgement on a comparison, not a claim that a page lacks something; both sides are printed beside it."
-  },
-  {
-   "said": "What the Kati 1 site pays at another wind farm",
-   "why": "S23, S53, S54 and S182 were searched for a price at Kati or Las Majadas: none."
   },
   {
    "said": "no financial close announced",
@@ -3877,6 +3865,18 @@
   {
    "said": "Emerald AI | Private",
    "why": "Not shown to use surplus power: S60, S211 and S212 speak of cutting use when the grid is short; none names curtailed or surplus power."
+  },
+  {
+   "said": "ERCOT publishes no monthly count of curtailment",
+   "why": "T7's own header says ERCOT publishes no curtailment figure; S105 is a yearly report of the market monitor; S213, a paper for ERCOT's board, gives one moment of 18 March 2026."
+  },
+  {
+   "said": "What its Kati 1 site pays at another wind farm",
+   "why": "S23, S53, S54 and S182 were searched for a price at Kati or Las Majadas: none; S53 and S182 opened again on 22 December 2026."
+  },
+  {
+   "said": "Texas has no such label",
+   "why": "S105's shares are of cuts due to full lines only, and T7's estimate has no cause; no page splits the Texas cut into full lines and a surplus of the whole grid."
   }
  ]
 }

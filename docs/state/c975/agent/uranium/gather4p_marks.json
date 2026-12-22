@@ -1,0 +1,30 @@
+{
+ "by": "second reader, uranium 4p",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "The report calls the dates 'a tentative list of Proposed Action milestones', and gives 'a production capacity of several million SWUs' without the words 'a year'; a capacity in SWU is a yearly one."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The letter does not itself set April 2028 beside General Matter's timetable; the comparison follows from the two documents."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The page gives it as a market price ('At today's long-term SWU price of US ~$180/SWU'), not as Silex's own assumption, and names no index or source beside the figure (slide 11, and 'current price ~US$180/SWU' on slide 5). The price chart on slide 25, 'Source: UxC', has a long-term label of USD 181, so UxC is the likely source, but the page does not say so."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Two price series: Centrus's figure is from published spot indicators and its chart credits TradeTech, while Silex's chart credits UxC and has a spot label of USD 215; the long-term price is below the spot price in either. Silex's list of announcements did not load, so a later figure of its own could not be looked for there."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The signer is a subsidiary of Quantum Leap Energy; the release's own heading says 'Quantum Leap Energy and Necsa Sign Binding Heads of Agreement'."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "The loan is for USD 22.0 million of which USD 20.0 million would be paid out. ASP Isotopes' company filings of 1 and 4 December 2026 do not mention TerraPower, Necsa or HALEU."
+  }
+ }
+}
