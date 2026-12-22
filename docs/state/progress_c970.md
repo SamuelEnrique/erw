@@ -5,15 +5,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 9, 11, 12 and 13 (the last at 08:48 UTC, 22 December).
-1. On GitHub: landing 10 (`a423b1ea78`). Gated clean, next to push: landing 14 (`b370412449`). In its gate: landing 15.
+0. Live, each with 0 differences in 29 pages: landings 1 to 14 (the last at 10:15 UTC, 22 December).
+1. On GitHub: landing 15 (`9e899e82b3`). Gated clean, next to push, in this order: 16 (`7487c533af`), 17 (`a78b2faad2`).
    The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
    and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
 2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land16`, `17`.
+   landing, each branch holding the ones before it: none after 17.
    The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
    `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
-3. **By 17:00 UTC on 22 December, landings 10, 14, 15 and 16 must be on main**, or these thirteen new tables must be set aside from
+3. **By 17:00 UTC on 22 December, landings 15 and 16 must be on main**, or their nine new tables of this list must be set aside from
    `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
    `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`, and landing 15's eight: `eia_net_metering_monthly`,
    `eia_small_scale_solar_monthly`, `interconnection_phases_annual`, `caiso_curtailment_causes_monthly`,
@@ -166,3 +166,11 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   request. A test now refuses any page that asks our own server without the sign-in.
 - Seen, not mended, a design question: on `/policy?view=monitor` the chart by sector leaves out the name of its last bar, since the
   shared chart leaves out a name that has no room; its Table button gives them all.
+- 09:32 Landing 10 live, 10:15 landing 14: 0 differences each. 09:55 gate 16 clean, 10:22 gate 17 clean.
+- 09:36 **Every tool opened with choices that do not exist** (23 addresses, 285 variants: an unknown word, nothing, a wrong
+  number or date): no crash, no error on a page but the one landing 17 mends.
+- 09:38 Every page timed twice on the live site: half answer within 0.4 seconds, nine in ten within 1.2, the slowest 2.0
+  (`/forecast`).
+- 10:28 The site as a visitor sees it, 15 addresses at 1,280 and 390 px: clean. `robots.txt` and the site map answer 404: a
+  question for Samuel on the review page.
+- `eia930_region_hourly` needs no rebuild by hand: the nightly run builds it whole from the saved files.

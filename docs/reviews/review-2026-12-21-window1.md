@@ -27,6 +27,14 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - Against: the new figure would be CAISO's gas times EIA's factor, so it is ours, not one EIA printed. The pages must say so.
 - **My default: yes, after your word.** Nothing is rebuilt until then. The pages it shows on are in review, not open to visitors.
 
+**4. Add a `robots.txt` and a site map for the opening on 4 January?**
+
+- Both addresses answer "not found" today. `docs/security.md` says a `robots.txt` comes with the first live page; four demo
+  pages have been open since 30 November.
+- They would name the open pages only, read from the one list (`site/lib/release.ts`), so opening a tool adds it by itself.
+  Search engines find a new site faster with them; without them nothing breaks.
+- **My default: yes, built and gated before 4 January, after your word.** It is one landing.
+
 ## Part A: the two branches, and what the other two hold
 
 - **Deleted from GitHub on 21 December at 21:40 UTC, on your yes:** `wip/c900-notes` and `wip/c940-large-load`. No other
