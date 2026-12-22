@@ -1,0 +1,343 @@
+#!/usr/bin/env python3
+"""Thesis Builder: from a niche's name to a report two cold readers have read, as one command (chain 975, session 31025). INTERNAL.
+
+Energy Research Warehouse (ERW). Chain 995 found that an agent writing from the checked store is read at 7 to 8 where the tool's own assembly
+is read at 5 to 7. This is that course with no person in it. Every step that is code is done here; every step that is a reader's or a
+writer's is a task file, answered by a file, by a session standing in for the model (USD 0). Run again, the command takes what has been
+answered and goes on. Tasks that do not wait on one another are named together, so that they can be done at once.
+
+    python warehouse/thesis/course.py --niche "US crude oil exports" --key crude --work DIR [--geo "United States"] [--passes 4]
+
+  lists    only for a niche the store does not hold: new_niche.py, its question, its series, both lists, their second reader
+  gather   the store brought to today before anyone writes (course/gather.md): the overtaken cells, the latest issues, the main companies'
+           last ninety days, the year's missing deals, what one unit earns; from the second pass on the editor's first half (course/look.md):
+           the report read as the next reader will read it. What is found is a fill: code checks that each passage stands in its page, another
+           agent marks each cell, and only what is right enters the store
+  write    the report from the store's text and the tables (course/writer.md), or the editor's mend of it (course/mend.md); then
+           course_check.py: every figure traced, every sum done again. A report with a fault goes back to its writer
+  read     two readers, each alone, each given a copy under a name that says nothing of the pass (course/reader.md)
+  again    until both give --bar (8), or --passes versions (4) have been read
+
+Exit 0: the course is over: DIR/summary.md (each version's scores, the meter of tokens and hours, course_meter.py). 3: tasks wait, one line each:
+TASK file -> the file that answers it. 4: the niche is refused, with the reason. 2: bad input. The keys of figures.json and must.json that name
+a rewritten event are pointed at it again.
+"""
+import argparse
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, HERE)
+import course_check as cc  # noqa: E402
+import course_meter as cm  # noqa: E402
+import course_store as cs  # noqa: E402
+import fill as fl  # noqa: E402
+
+BRIEFS = "warehouse/thesis/course"
+SCORE = re.compile(r"(?i)\b(SHOW|NOT YET)\b\W{1,6}(\d+(?:\.\d+)?)\s*(?:of|out of|/)\s*10\b")
+
+
+class Waiting(Exception):
+    """Tasks that wait: [(task file, answer file, why)]."""
+
+    def __init__(self, tasks):
+        super().__init__("; ".join(f"{t} -> {a}" for t, a, _ in tasks))
+        self.tasks = tasks
+
+
+def rel(p):
+    try:
+        r = os.path.relpath(p, ROOT)
+    except ValueError:
+        r = ".."
+    return (os.path.abspath(p) if r.startswith("..") else r).replace("\\", "/")
+
+
+def put(path, t):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(t if isinstance(t, str) else json.dumps(t, indent=1, ensure_ascii=False) + "\n")
+
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def repoint(key, fill, before, year, folder):
+    """The side lists' pointers (a date and an event's first words) that a rewritten event left behind, set to it again; the fill's own key
+    figures, for a niche that names none. Gives the pointers that still name no event."""
+    lost = []
+    moved = []      # (old event, new event)
+    for e in fill.get("events") or []:
+        old = fl.pointed_at(e, before) if before else None
+        new = next((o for o in year["events"] if o["date"] == e.get("date") and o["what"] == e.get("what")), None)
+        if old and new and (old["date"], old["what"]) != (new["date"], new["what"]):
+            moved.append((old, new))
+    first = lambda e: " ".join(e["what"].split()[:9])      # noqa: E731
+    names = lambda x: sum(o["date"] == x["date"] and o["what"].startswith(x["event"]) for o in year["events"])      # noqa: E731
+    for name in ("figures", "must", "aside"):
+        path = os.path.join(folder, name + ".json")
+        if not os.path.exists(path):
+            continue
+        side = load(path)
+        held = side.get(key) if name != "aside" else (side.get(key) or {}).get("ranks")
+        changed = False
+        for x in held or []:
+            if names(x) == 1:
+                continue
+            hit = next((n for o, n in moved if o["date"] == x["date"] and o["what"].startswith(x["event"])), None)
+            if hit:
+                x["date"], x["event"], changed = hit["date"], first(hit), True
+            else:
+                lost.append(f"{name}: {x['date']} {x['event']}")
+        if name == "figures" and not held and fill.get("key_figures"):
+            good = [dict(date=x["date"], event=x["event"]) for x in fill["key_figures"] if names(x) == 1]
+            if good:
+                side[key], changed = good, True
+        if changed:
+            put(path, side)
+    return lost
+
+
+class Course:
+    def __init__(self, a, today=None, read=None, series=None, values=None, log=print):
+        self.a, self.today, self.read, self.log = a, today or dt.datetime.now(dt.timezone.utc).date(), read, log
+        self.folder, self.series, self.values = fl.STORE, series, values or cc.tab.values
+        self.dir = os.path.abspath(a.work)
+        self.desk = os.path.join(ROOT, "runs", "course_read")      # a reader's copy and verdict, away from the other versions' (outside git)
+
+    def w(self, name):
+        return os.path.join(self.dir, name)
+
+    def v(self, n, tail):
+        return self.w(f"{self.a.key}_v{n}{tail}")
+
+    def task(self, name, answer, body, why=""):
+        """A task file is written once and not rewritten: its age is the stage's beginning."""
+        path = self.w(name)
+        if not os.path.exists(path):
+            put(path, f"# Task: {self.a.niche} ({self.a.key})\n\nWork in `{ROOT.replace(chr(92), '/')}`; begin every shell command with a cd to it. Today is {self.today} (read `date -u`).\n\n" + body.strip() + "\n")
+        return (rel(path), rel(answer), why)
+
+    # the store ----------------------------------------------------------------------------------------------------------------------
+
+    def lists(self):
+        import new_niche as nn
+        if os.path.exists(os.path.join(self.folder, "companies", self.a.key + ".json")):
+            return
+        import run as rn
+        rn.TABLE_DIR = rn.tb.TABLE_DIR = os.path.abspath(self.a.in_dir)
+        x = argparse.Namespace(niche=self.a.niche, geo=self.a.geo, key=self.a.key, work=self.w("lists"), in_dir=self.a.in_dir)
+        cat = rn.sr.catalog(rn.TABLE_DIR, lambda *_: None)
+        try:
+            comp, year, entry, missing, dropped = nn.build(x, cat, rn.sr, rn.ft, self.today, log=self.log, about=lambda t: rn.table_about(t, full=True))
+        except nn.si.Waiting as exc:
+            raise Waiting([("", "", str(exc))]) from exc
+        nn.keep(comp, year, entry, self.folder)
+        put(self.w("lists/lacking.txt"), "\n".join(missing + [f"not kept: {d['claim'][:160]} ({d['mark']}: {d['why'][:160]})" for d in dropped]) + "\n")
+        self.log(f"lists: {len(comp['companies'])} companies, {len(year['events'])} events, {len(entry['own'])} series; {len(missing)} things lacking")
+
+    def gather(self, n):
+        k, fill_p, note = self.a.key, self.w(f"gather{n}.json"), self.w(f"gather{n}_note.md")
+        done = self.w(f"gather{n}_merged.json")
+        if os.path.exists(done):
+            return
+        if not os.path.exists(fill_p):
+            where = (f"- key `{k}`, niche `{self.a.niche}`, geography `{self.a.geo}`\n- the store: `{rel(self.folder)}/companies/{k}.json` and `{rel(self.folder)}/events/{k}.json`; its key figures: `{rel(self.folder)}/figures.json` "
+                     f"(\"{k}\"; when it has none, name them in the fill as `\"key_figures\": [{{\"date\", \"event\": the event's first words}}]`)\n")
+            if n == 1:
+                again = fl.look_again(fl.store_companies(k), fl.store_events(k), self.today)
+                put(self.w(f"again{n}.txt"), "\n".join("- " + x for x in again) + "\n")
+                t = self.task(f"gather{n}.md", fill_p, f"Follow `{BRIEFS}/gather.md` whole.\n\n{where}- cells time may have overtaken: `{rel(self.w(f'again{n}.txt'))}`\n- write the fill: `{rel(fill_p)}` (\"by\": \"gatherer, {k} {n}\")\n"
+                              f"- write the note: `{rel(note)}`")
+            else:
+                m = n - 1
+                t = self.task(f"look{n}.md", fill_p, f"Follow `{BRIEFS}/look.md` whole.\n\n{where}- the report: `{rel(self.v(m, '.md'))}`; its writer's note: `{rel(self.v(m, '_notes.md'))}`; the store as its writer had it: `{rel(self.w(f'store{m}.md'))}`\n"
+                              f"- the verdicts: `{rel(self.v(m, '_a.md'))}` and `{rel(self.v(m, '_b.md'))}`\n- write the fill: `{rel(fill_p)}` (\"by\": \"editor, {k} {n}\")\n- write the note: `{rel(note)}`")
+            raise Waiting([t])
+        try:
+            fill = load(fill_p)
+        except ValueError as exc:
+            raise Waiting([("mend", rel(fill_p), f"it is not JSON: {exc}")]) from exc
+        fill.update(key=k, niche=(fl.store_companies(k) or {}).get("niche") or self.a.niche, geography=self.a.geo)
+        comp, year = fl.store_companies(k), fl.store_events(k)
+        faults = (fl.check(fill, self.read) if self.read else fl.check(fill)) + fl.told_twice(fill, year)
+        if faults:
+            put(self.w(f"gather{n}_faults.txt"), "\n".join(faults) + "\n")
+            raise Waiting([("mend", rel(fill_p), f"{len(faults)} lines in {rel(self.w(f'gather{n}_faults.txt'))}; the first: {faults[0][:200]}")])
+        cells = fl.cells(fill)
+        if not cells:
+            put(done, {"kept": 0, "dropped": [], "pointers": []})
+            return
+        sheet, marks_p = self.w(f"gather{n}_sheet.json"), self.w(f"gather{n}_marks.json")
+        s = fl.sheet(fill)
+        if not os.path.exists(marks_p):
+            put(sheet, json.loads(fl.hyphens(json.dumps(s, ensure_ascii=False))))
+            raise Waiting([self.task(f"mark{n}.md", marks_p, f"You are the second reader. Follow `docs/state/c975/second_reader.md` whole.\n\n- your sheet: `{rel(sheet)}` ({len(cells)} cells)\n- write the marks: `{rel(marks_p)}` (\"by\": \"second reader, {k} {n}\")\n"
+                                     "- the filler's note and fill are not yours to read.")])
+        marks = load(marks_p)
+        if not marks.get("by") or marks["by"] == fill.get("by"):
+            raise Waiting([("mend", rel(marks_p), "it is signed by the filler, or by nobody: the second reader is someone else")])
+        unread = [i for i, _, _ in cells if (marks.get("marks") or {}).get(i, {}).get("mark") not in fl.MARKS]
+        if unread:
+            raise Waiting([("mend", rel(marks_p), "no mark for " + ", ".join(unread[:12]))])
+        before = json.loads(json.dumps(year))
+        comp, year, kept, dropped = fl.merge(fill, marks, comp, year, self.today.isoformat())
+        wrong = fl.cl.validate(comp) + fl.yl.validate(year)
+        if wrong:
+            raise Waiting([("mend", rel(fill_p), "the merged store would not be sound: " + "; ".join(wrong[:4]))])
+        fl.cl.save(comp, os.path.join(self.folder, "companies"))
+        fl.yl.save(year, os.path.join(self.folder, "events"))
+        lost = repoint(k, fill, before, year, self.folder)
+        put(done, {"kept": kept, "dropped": dropped, "pointers": lost})
+        self.log(f"gather {n}: {kept} of {len(cells)} cells kept" + (f"; pointers that name no event: {'; '.join(lost)}" if lost else ""))
+
+    def store(self, n):
+        path = self.w(f"store{n}.md")
+        if os.path.exists(path):
+            return
+        series, tables = self.series(self.a) if self.series else ([], [])
+        text, src = cs.text(self.a.key, fl.store_companies(self.a.key), fl.store_events(self.a.key), self.today, self.w("ids.json"), series, tables, self.folder)
+        put(self.w(f"sources{n}.json"), src)
+        put(path, text)
+        self.log(f"store {n}: {len(text):,} characters, {len(src)} sources")
+
+    # the report ---------------------------------------------------------------------------------------------------------------------
+
+    def write(self, n):
+        report, figures, note = self.v(n, ".md"), self.v(n, "_figures.json"), self.v(n, "_notes.md")
+        full = self.v(n, "_full.md")
+        if os.path.exists(full) and os.path.getmtime(full) >= max(os.path.getmtime(report), os.path.getmtime(figures)):
+            return
+        if not (os.path.exists(report) and os.path.exists(figures)):
+            give = (f"- the store: `{rel(self.w(f'store{n}.md'))}`; its sources, for the check: `{rel(self.w(f'sources{n}.json'))}`\n- write the report: `{rel(report)}`\n- the figures file: `{rel(figures)}`\n- the note: `{rel(note)}`\n"
+                    f"- the check: `python {BRIEFS.rsplit('/', 1)[0]}/course_check.py {rel(report)} {rel(figures)} {rel(self.w(f'sources{n}.json'))}`")
+            if n == 1:
+                raise Waiting([self.task(f"write{n}.md", report, f"Follow `{BRIEFS}/writer.md` whole.\n\n- niche: {self.a.niche}; geography: {self.a.geo}\n{give}")])
+            m = n - 1
+            raise Waiting([self.task(f"mend{n}.md", report, f"Follow `{BRIEFS}/mend.md` whole.\n\n- the report to mend: `{rel(self.v(m, '.md'))}`, its figures file `{rel(self.v(m, '_figures.json'))}`\n- the verdicts: `{rel(self.v(m, '_a.md'))}` and `{rel(self.v(m, '_b.md'))}`\n"
+                                     f"- the first half's note: `{rel(self.w(f'gather{n}_note.md'))}`; the cells not kept: `{rel(self.w(f'gather{n}_merged.json'))}` (\"dropped\")\n{give}")])
+        try:
+            fig = load(figures)
+        except ValueError as exc:
+            raise Waiting([("mend", rel(figures), f"it is not JSON: {exc}")]) from exc
+        md, src = open(report, encoding="utf-8").read(), load(self.w(f"sources{n}.json"))
+        faults, look = cc.check(md, fig, src, self.values)
+        put(self.v(n, "_check.txt"), "\n".join([*(["FAULTS"] + ["- " + x for x in faults] if faults else ["clean"]), "LOOK AT", *("- " + x for x in look)]) + "\n")
+        if faults:
+            raise Waiting([("mend", rel(report), f"{len(faults)} lines in {rel(self.v(n, '_check.txt'))}; the first: {faults[0][:200]}")])
+        put(full, md.rstrip() + "\n\n" + cc.annex(fig, src, self.values))
+        self.log(f"write {n}: clean, {len(fig.get('sums') or [])} sums, {len(fig.get('tables') or [])} series")
+
+    def reads(self, n):
+        """The two scores of a version, or the readers' tasks."""
+        out, wait = [], []
+        text = open(self.v(n, "_full.md"), encoding="utf-8").read()
+        for who in "ab":
+            token = hashlib.sha256(f"{self.a.key} {who} {text}".encode("utf-8")).hexdigest()[:8]
+            copy, mine, kept = os.path.join(self.desk, token, "report.md"), os.path.join(self.desk, token, "verdict.md"), self.v(n, f"_{who}.md")
+            if not os.path.exists(mine) and not os.path.exists(kept):
+                put(copy, text)
+                wait.append(self.task(f"read{n}{who}.md", mine, f"Follow `{BRIEFS}/reader.md` whole.\n\n- the report: `{rel(copy)}`\n- write your verdict: `{rel(mine)}`\n- read nothing else in this folder or the one above it."))
+                continue
+            verdict = open(mine if os.path.exists(mine) else kept, encoding="utf-8").read()
+            m = SCORE.search("\n".join([l for l in verdict.split("\n") if l.strip()][:4]))
+            if not m:
+                wait.append(("mend", rel(mine), "its first line gives no score of the form \"SHOW, 8 of 10\""))
+                continue
+            if not os.path.exists(kept):
+                put(kept, verdict)
+            out.append((float(m.group(2)), m.group(1).upper()))
+        if wait:
+            raise Waiting(wait)
+        return out
+
+    def go(self):
+        self.lists()
+        got = []
+        for n in range(1, self.a.passes + 1):
+            self.gather(n)
+            self.store(n)
+            self.write(n)
+            got.append(self.reads(n))
+            self.log(f"read {n}: " + ", ".join(f"{s:g} {w}" for s, w in got[-1]))
+            if all(s >= self.a.bar for s, _ in got[-1]):
+                break
+        return got
+
+
+def series_of(a):
+    """(the niche's own and near series as lines, the other tables) from the warehouse's catalog."""
+    import new_niche as nn
+    import run as rn
+    rn.TABLE_DIR = rn.tb.TABLE_DIR = os.path.abspath(a.in_dir)
+    cat = rn.sr.catalog(rn.TABLE_DIR, lambda *_: None)
+    entry, today, lines, used = rn.ft.match(a.niche), dt.date.today(), [], set()
+    for kind in ("own", "near"):
+        for rule in (entry or {}).get(kind) or []:
+            hits = [e for e in rn.ft.offered(cat) if rn.ft.rule_matches(rule, e)]
+            for e in hits[:6]:
+                if e["id"] in used:
+                    continue
+                used.add(e["id"])
+                lines.append(f"{e.get('table') or e['id']} | {e.get('entity', '')} | {e.get('variable', '')} | {e.get('unit') or ''} | {e.get('span') or ''} | "
+                             + ("the niche's own question: " if kind == "own" else "bears on it: ") + str(rule.get("what") or e.get("title") or "")
+                             + (f" ({len(hits)} such series in the table)" if len(hits) > 6 else ""))
+    return lines, list(nn.us_tables(cat, rn.sr, rn.ft, today, lambda t: rn.table_about(t)[:200]).values())
+
+
+def summary(c, got):
+    rows = cm.write(c.dir)
+    best = max(range(len(got)), key=lambda i: (min(s for s, _ in got[i]), sum(s for s, _ in got[i]), i))      # the later of two equal ones: it holds the mends
+    t = (f"# {c.a.niche}: the course\n\n" + ("Both readers gave the bar." if all(s >= c.a.bar for s, _ in got[-1]) else f"{len(got)} versions were read and no version has two readers at {c.a.bar:g}.")
+         + f" The one to show: `{rel(c.v(best + 1, '_full.md'))}`.\n\n| Version | Reader a | Reader b |\n|---|---|---|\n"
+         + "\n".join(f"| {i} | " + " | ".join(f"{s:g}, {w.lower()}" for s, w in g) + " |" for i, g in enumerate(got, 1)) + "\n\n## What it took\n\n" + cm.table(rows))
+    put(c.w("summary.md"), t)
+    return best + 1
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Thesis Builder: from a niche's name to a report two cold readers have read (USD 0)")
+    for x in ("niche", "key", "work"):
+        ap.add_argument("--" + x, required=True)
+    ap.add_argument("--geo", default="United States")
+    ap.add_argument("--in-dir", default=cc.tab.MAIN)
+    ap.add_argument("--passes", type=int, default=4)
+    ap.add_argument("--bar", type=float, default=8)
+    a = ap.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if not re.fullmatch(r"[a-z][a-z0-9_]{1,30}", a.key):
+        print("the key is lower-case letters, digits and _")
+        return 2
+    os.environ.setdefault("ERW_LOCK_EXEMPT", "1")
+    over = os.environ.get("THESIS_TABLE_OVER")
+    if over:      # a reader's or a writer's own python reads the waiting tables too
+        put(os.path.join(ROOT, "runs", "tables_over.txt"), over + "\n")
+    import standin as si
+    c = Course(a, series=series_of)
+    with si.no_keys():
+        try:
+            got = c.go()
+        except Waiting as exc:
+            for t, answer, why in exc.tasks:
+                print(f"MEND {answer}: {why}" if t == "mend" else f"TASK {t} -> {answer}" if t else f"WAITING: {why}")
+            return 3
+        except Exception as exc:      # noqa: BLE001  a refusal is told, anything else is raised
+            if type(exc).__name__ == "Refused":
+                print(f"REFUSED: {exc}")
+                return 4
+            raise
+    best = summary(c, got)
+    print(f"DONE: {len(got)} versions read; the one to show is version {best}; {rel(c.w('summary.md'))}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
