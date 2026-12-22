@@ -1037,7 +1037,7 @@ For Samuel: today's page gives no end date for questions asked, theses, analysis
 - Each film's last frame against its page after the same ten seconds: `docs/state/c985/tools/last_frame.mjs`. It found nothing wrong but one film,
   Generators B, which stopped a month before its answer; the recorder is mended and that film made again. Home A never stands still, so there only the dots differ. Two more films, stor-a and big-a, differ from their page by 0.178 percent of the pixels, a little over the tool's limit of 0.15; read by eye they are the same picture, and the cause was not looked for.
 - On a phone the small state tiles of state-b, sales-b and stpol-a are 30 by 32 px; a State list beside them does the same job.
-- The film of queue-b opens with the site's short visitor menu for a moment. That is the site's header, not the design.
+
 - Not checked: a real phone, a screen reader, a production build (this laptop cannot make one).
 
 ## For Samuel's ruling
