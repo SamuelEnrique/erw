@@ -2813,45 +2813,6 @@
    }
   },
   {
-   "name": "vis_gen",
-   "figure": "19.6",
-   "what": "coal-fired output of Vistra's four plants in 2025, thousand GWh",
-   "how": "(a+b+c+d)/1000",
-   "in": {
-    "a": [
-     "g_miamifort",
-     2025
-    ],
-    "b": [
-     "g_baldwin",
-     2025
-    ],
-    "c": [
-     "g_kincaid",
-     2025
-    ],
-    "d": [
-     "g_newton",
-     2025
-    ]
-   }
-  },
-  {
-   "name": "vis_pc",
-   "figure": "2.7",
-   "what": "the same, percent of US coal power in 2025",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "vis_gen"
-    ],
-    "b": [
-     "gen",
-     2025
-    ]
-   }
-  },
-  {
    "name": "d_campbell",
    "figure": "37",
    "what": "fall of Campbell's coal power, January to October 2026 against the same months of 2025, whole plant, percent",
@@ -4480,10 +4441,6 @@
    "why": "S30 and S68 give the fixed payment and say that variable cost and projects are paid apart, without a sum; S22 and S23 give net cost of the orders without parts. No cited passage compares the two."
   },
   {
-   "said": "The pages do not say how much of this is repairs",
-   "why": "Searched the passages on Campbell (S15, S22), Schahfer (S6, S7, S23, S45, S55, S59) and Centralia (S9, S19, S41, S46) for outage, repair, maintenance and dispatch: S6 gives the two outages of Schahfer on 18 December 2026 and no length or share; the others give none."
-  },
-  {
    "said": "Under the first order alone the part met was 65 percent",
    "why": "S22 gives the sums, USD 42 million net and USD 78 million of revenue for the first order, and no reason for the change."
   },
@@ -4492,8 +4449,16 @@
    "why": "Searched S12, S13, S29 and T11, and the store's passages for settlement: the word stands in S12 alone, which names no plant."
   },
   {
-   "said": "What Culley 2 and Stanton 1 made in 2026",
-   "why": "T6 gives a plant's output by fuel and prime mover and no unit; the passages on Culley (S7, S33, S55, S59) and Stanton (S34, S35, S101) hold no output. For cost, the passages on Craig (S4, S54, S55, S60), Culley and Stanton hold no sum for an order."
+   "said": "The pages cited on Campbell do not say how much of its fall",
+   "why": "Opened S15 and S22 whole on 22 December 2026 and searched for outage and maintenance near Campbell: S15 gives the output and no cause; S22 has no sentence with Campbell and outage."
+  },
+  {
+   "said": "Output is shown for whole plants, and for a single unit",
+   "why": "Cost: opened the pages. S54 says that Tri-State is not providing estimates of the cost at this time; S33 says that a filing for the cost of Culley will be made later; S101 (Stanton) and S4 give no cost."
+  },
+  {
+   "said": "Federal programmes are the largest source",
+   "why": "'None is shown here as paid out' speaks of this report's own table: S37, S38, S39, S52, S53 speak of selections and funding, S32 of an award whose money Kentucky's approval waits for."
   }
  ]
 }

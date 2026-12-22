@@ -215,7 +215,7 @@ Source: EIA's list of planned generators, October 2026 edition, nameplate capaci
 | Wind | 220 | 76 | 33% | 22.5 | 13.4 | 6.3 |
 | All, with others | 2,061 | 549 | 26% | 288.5 | 98.4 | 57.8 |
 
-GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests only, 536 of the 2,061 GW. The 549 GW is its wider count of all that has an agreement and does not yet operate, with requests on hold perhaps the difference. The rest: EIA [T4] [T5]. A plant can be on one list and not on the other.
+GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests only, 536 of the 2,061 GW. The 549 GW is its wider count of all that has an agreement and does not yet operate. The rest: EIA [T4] [T5]. A plant can be on one list and not on the other.
 
 **The stock with an agreement is large against any building pace yet seen.** The 549 GW is 9.5 years of what started in 2025 [a]. If 41% withdrew, the part of the signed agreements of 2000 to 2022 that had done so by the end of 2025, 324 GW would be left, or 5.6 years [a]. That is a sum, not a forecast, and leans high: the older agreements had other rules, 15% of their capacity was still active, and the 549 GW holds drafts too. What is being built is 1.7 years [a], and 34% of the planned list [a].
 
@@ -270,7 +270,7 @@ Active requests on 21 December 2026, by the developers' own dates. Source: ERCOT
 
 The signed capacity, 118.6 GW, is 28% of the 430.2 GW on the list [a], and 7.7 years of what started on the ERCOT grid in 2025 [a], which was 15.4 GW, the most in the years since 2000 [T4]. If 41% of it withdrew, a sum with the limits given in section 5, 69.9 GW would be left, or 4.6 years [a].
 
-ERCOT told its Board of a somewhat larger total, 1,847 requests and 461 GW at the end of October 2026 [S8]. That count already leaves out projects marked inactive. The public list used above is seven weeks later and has 1,639; neither page explains the rest of the gap. Gas is what grows: 48 GW a year before, 65 GW in the Board paper of June, 80 GW in September and 95 GW in December, up 98% in the year [a] [S8].
+ERCOT told its Board of a somewhat larger total, 1,847 requests and 461 GW at the end of October 2026 [S8]. That count already leaves out projects marked inactive. The public list used above is seven weeks later and has 1,639, so the two are not one count. Gas is what grows: 48 GW a year before, 65 GW in the Board paper of June, 80 GW in September and 95 GW in December, up 98% in the year [a] [S8].
 
 ## 7. What one plant pays, and what a year of waiting is worth
 
@@ -398,7 +398,7 @@ Axios reported in July 2024 that TS Conductor's round of that month was its Seri
 | HyperQ, Tapestry; PJM | First check of land papers, not the engineering studies | Two months to under 24 hours | Tapestry, November 2026; PJM, quoted there, calls the results preliminary [S17] |
 | GridStrong; developers, grid operators | One round of tests on a plant's computer models | 26 to 42 engineer-hours to under 4 | The company, from its own surveys [S5] |
 | Amazon Web Services; utilities | Preparing data for a study | Two weeks to hours | Amazon, of Duke Energy [S34] |
-| SUGAR, Pearl Street; grid operators | Getting the study's model to solve | Three to four weeks, at times two months, to about a week or less | An unnamed customer, on its page [S172] |
+| SUGAR, Pearl Street; grid operators | Getting the study's model to solve | Three to four weeks, at times two months, to about a week or less | A customer quoted on its page [S172] |
 | ThinkLabs AI; Piq Energy | The study | To minutes; for Piq, from months | The companies [S117] [S137] |
 | GridInterConnect, GridUnity; line owners | The whole time in the queue | 30 months to 12 or less | The company, as what it can do [S173] |
 | GridCARE; Verse | Connecting a large load | Years to months; "by years" | An investor in each [S74] [S157] |

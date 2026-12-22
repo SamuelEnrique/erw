@@ -8,7 +8,7 @@ Geography United States | written 22 December 2026 | 138 sources cited | every f
 2. **Most of the rise came in April and May, and its cause is not settled.** Against 2025 the cut fell by 508 thousand MWh [a] in January to March, rose by 1,719 thousand [a] in April and May and rose by 652 thousand [a] in June to November. New wind power from New Mexico, more water in the Northwest and full lines are on record. That the first two crowded out California's solar power is this report's inference; no cited page divides the rise. (Section 4.2) [T1] [S21] [S89]
 3. **Texas cut more than California in 2025, by an estimate.** The market monitor of the Electric Reliability Council of Texas (ERCOT) gives shares, not energy, and only for cuts due to full lines. Set against federal output figures, with Berkeley Lab's higher share for solar at the upper end, they come to about 9.3 to 10.5 million MWh [a], against 3.8 million [a] in California. (Section 4.6) [S105] [S41] [S195] [T1]
 4. **In spring 2026 most of California's cut sat behind full lines, as filed.** CAISO filed 85 percent [a] of the April and May cut as local, a label that can also hide oversupply. The rest, about 7,257 MWh [a] a day, could have been taken by a store anywhere in the area; the batteries on the federal list of planned plants would hold over five times [a] that. On the average May day those already running took in 83 to 96 percent [a] of their rated energy, depending on whether the rating counts energy taken in or given back. The approved upgrade of the main north-south path is due in 2035. (Sections 4.2 to 5) [T1] [T2] [T3] [T4] [S110] [S99]
-5. **The one contract price found for surplus power is now paid inside one company.** Soluna's Dorothy data centers in Texas pay USD 20.70 per MWh when the wind farm beside them cannot export or its price is zero or below. Soluna bought that farm in April 2026, so what a stranger would pay is not shown. Its own Bitcoin mining, a use that can be cut back on request, lost USD 2.0 million in January to September 2026, and hosting other miners left USD 2.4 million [a], both before head-office costs; a Kentucky site on grid power is in both, and about USD 870 thousand of the hosting revenue came once. (Section 3.2) [S23]
+5. **The one contract price found for surplus power is now paid inside one company.** Soluna's Dorothy data centers in Texas pay USD 20.70 per MWh when the wind farm beside them cannot export or its price is zero or below. Soluna bought that farm in April 2026. Its own Bitcoin mining, a use that can be cut back on request, lost USD 2.0 million in January to September 2026, and hosting other miners left USD 2.4 million [a], both before head-office costs; a Kentucky site on grid power is in both, and about USD 870 thousand of the hosting revenue came once. (Section 3.2) [S23]
 6. **Texas approved three data centers behind the meters of wind and solar plants in 2026.** They come to 705 MW [a]: two at the 265.5 MW Goodnight wind farm, where 260 MW more wind is planned, and one at a 204 MW solar plant. Power can be a small line for an AI tenant: at the Soluna site, where one company controls landlord and tenant, a year of it at the curtailed price would be about 10 percent [a] of the rent; the real bill will differ, since that price holds only in curtailed hours. (Sections 3.2 and 6.3) [S74] [S196] [S5]
 7. **The largest round with a published sum went to a builder of AI data centers.** Crusoe, whose data centers are to stand behind the Goodnight wind farm's meter, raised USD 3.9 billion for its whole business. Eight others with firm dollar sums raised USD 3,096 million [a] together, part of it an earlier convertible note; five that make or own stores of power took USD 2,632 million [a] of that. Rune, which says it puts computers at solar plants, gives no sum on its own pages; SiliconANGLE reported a round in September 2026. (Sections 6.3 and 7) [S47] [S206] [S207]
 
@@ -45,11 +45,11 @@ Terms a newcomer needs:
 
 With tax credits the average plant breaks even. In ERCOT the same national average cost is USD 18 [a] above the worth.
 
-At those contract prices the power California cut in January to November 2026 stands for USD 140 million [a] to USD 196 million [a]. That is a scale, not a loss: the cited pages do not say who bears a cut under a contract.
+At those contract prices the power California cut in January to November 2026 stands for USD 140 million [a] to USD 196 million [a]. That is a scale, not a loss.
 
 ### 3.2 One megawatt-hour of wind power that cannot leave
 
-**The price.** When exports are physically curtailed, or the price at the Briscoe Wind Farm's node is zero or below, Soluna's Dorothy data centers beside it pay a fixed USD 20.70 per MWh. At other times they pay the local market price, floored at zero. The local cooperative adds USD 2.35 per MWh for passing the power on [S23], so a curtailed MWh costs USD 23.05 [a]. Since Soluna bought the wind farm on 1 April 2026 it books these sales as made inside one company and removes them from its accounts [S23]. The price is therefore no test of what a stranger would pay. What the Kati 1 site pays at another wind farm, Las Majadas [S53], is not shown. For scale, not a like-for-like match: the average paid to wind plants across ERCOT in 2025 was USD 19 per MWh [S105].
+**The price.** When exports are physically curtailed, or the price at the Briscoe Wind Farm's node is zero or below, Soluna's Dorothy data centers beside it pay a fixed USD 20.70 per MWh. At other times they pay the local market price, floored at zero. The local cooperative adds USD 2.35 per MWh for passing the power on [S23], so a curtailed MWh costs USD 23.05 [a]. Since Soluna bought the wind farm on 1 April 2026 it books these sales as made inside one company and removes them from its accounts [S23]. What the Kati 1 site pays at another wind farm, Las Majadas [S53], is not shown. For scale, not a like-for-like match: the average paid to wind plants across ERCOT in 2025 was USD 19 per MWh [S105].
 
 **The tax credit.** Wind plants that still earn the older federal credit get 3.1 cents per kWh in 2026, only on power they sell [S91]. Stopping forfeits about USD 31 per MWh, which is why such plants offer power below zero. The credit ends after some years, so none is counted for Briscoe, which has run since 2015 [S88].
 
@@ -219,7 +219,7 @@ A plant behind a full line sells below the hub: ERCOT's market monitor puts what
 
 ### 4.6 Texas, where the size has to be worked out
 
-ERCOT publishes no monthly figure of curtailment [T7]. Its market monitor gives yearly shares, not energy: about 4.7 percent of wind output and 6 percent of solar output cut in 2025 because of full lines [S105]. Berkeley Lab gives 6.9 percent for solar, against 3.8 percent in CAISO [S41].
+ERCOT publishes no monthly figure of curtailment [T7]. Its market monitor gives yearly shares: about 4.7 percent of wind output and 6 percent of solar output cut in 2025 because of full lines [S105]. Berkeley Lab gives 6.9 percent for solar, against 3.8 percent in CAISO [S41].
 
 | 2025 | Output, million MWh | Share cut, percent | Cut, million MWh [a] |
 |---|---|---|---|
@@ -378,7 +378,7 @@ What it shows:
 
 ## 10. What is not known
 
-- **What a stranger would pay for surplus power.** The one contract price found is now a payment inside Soluna.
+- **What surplus power sells for elsewhere.** The one contract price found is for one wind farm.
 - **What made California's jump.** How much belongs to SunZia, to new solar plants, to water in the Northwest or to the lines, and why November was so high. CAISO files cuts as local or system and no finer.
 - **Which plants are cut, and what it costs their owners.** CAISO's count is for the whole system. The cited pages show such a figure for Clearway alone, not split by state.
 - **Whether 2026 is a step or a peak.** Spring 2027 will be the first with SunZia and EDAM running from its start, and the Northwest's water changes from year to year.

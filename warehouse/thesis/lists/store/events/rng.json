@@ -14,6 +14,55 @@
  ],
  "events": [
   {
+   "date": "2026-12-22",
+   "what": "Seven US landfill RNG plants of Waga Energy are due next, by the start dates on the company's own list. All are under construction: SECCRA, Hay Road, Beaumont and Rockingham carry 2026, and Bena, Ostrom and Lanchester the first quarter of 2027.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Waga Energy",
+   "sources": [
+    {
+     "url": "https://waga-energy.com/projects/",
+     "title": "Our projects",
+     "page_age": "",
+     "passages": [
+      "Bena (Kern County) State: Under construction Region: United States ... Comissioning date: Q1-2027 ... SECCRA (SECCRA) State: Under construction Region: United States ... Comissioning date: 2026 ... Ostrom (G2) State: Under construction Region: United States ... Comissioning date: Q1-2027 ... Hay Road (G2) State: Under construction Region: United States ... Comissioning date: 2026 ... Beaumont (Methanex) State: Under construction Region: United States ... Comissioning date: 2026 ... Rockingham (Rockingham County) State: Under construction Region: United States ... Comissioning date: 2026 ... Lanchester (CCSWA) State: Under construction Region: United States ... Comissioning date: Q1-2027"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Bena (Kern County) State: Under construction Region: United States ... Comissioning date: Q1-2027 ... SECCRA (SECCRA) State: Under construction Region: United States ... Comissioning date: 2026 ... Ostrom (G2) State: Under construction Region: United States ... Comissioning date: Q1-2027 ... Hay Road (G2) State: Under construction Region: United States ... Comissioning date: 2026 ... Beaumont (Methanex) State: Under construction Region: United States ... Comissioning date: 2026 ... Rockingham (Rockingham County) State: Under construction Region: United States ... Comissioning date: 2026 ... Lanchester (CCSWA) State: Under construction Region: United States ... Comissioning date: Q1-2027",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The list carries no date of its own; it was read on 22 December 2026.",
+    "pages": [
+     "https://waga-energy.com/projects/"
+    ],
+    "said": "61 WAGABOX® units worldwide 23 under construction and 38 operational",
+    "publisher": "Waga Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-18",
    "what": "EPA finalized softer rules for the engines of heavy trucks from model year 2027. Warranties stay short, the longer useful life waits until model year 2031, and penalties are set for the diesel engines of heavy trucks that do not conform. EPA says nearly 90% of the cut in nitrogen oxides stays and that a new diesel vehicle may cost up to USD 6,000 less.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -303,6 +352,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "what": "OPAL Fuels' shares, listed on Nasdaq, have sold for less than a dollar: its controlling owner paid between USD 0.86 and USD 0.96 a share on 11 December 2026, and USD 0.69 on average on 14 December.",
+   "kind": "listing or filing to list",
+   "rank": 2,
+   "parties": "OPAL Fuels; Fortistar",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000121390026129834/xslSCHEDULE_13D_X02/primary_doc.xml",
+     "title": "Schedule 13D, amendment of 15 December 2026",
+     "page_age": "",
+     "passages": [
+      "On December 11, 2026, Fortistar LLC purchased 25,000 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.91 per share. The shares were purchased in multiple transactions at prices ranging from $0.86 to $0.96 per share, inclusive. On December 14, 2026, Fortistar LLC purchased 28,281 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.69 per share."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On December 11, 2026, Fortistar LLC purchased 25,000 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.91 per share. The shares were purchased in multiple transactions at prices ranging from $0.86 to $0.96 per share, inclusive. On December 14, 2026, Fortistar LLC purchased 28,281 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.69 per share.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-15",
+    "what": "Fortistar reported both purchases on 15 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000121390026129834/xslSCHEDULE_13D_X02/primary_doc.xml"
+    ],
+    "said": "The Reporting Persons are filing this Amendment to report the acquisition by Fortistar LLC of an aggregate of 53,281 shares of Class A common stock in open-market transactions",
+    "publisher": "Fortistar (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
@@ -960,6 +1058,104 @@
    }
   },
   {
+   "date": "2026-11-30",
+   "what": "EPA also counts the RINs whose fuel has been used in transport. Of the cellulosic (D3) RINs of 2026, 922,011,038 had been separated from the gas as \"Used as Transportation Fuel\" by its file of November 2026. With the other reasons for separating, such as receipt by a refiner, the D3 RINs of 2026 separated came to 1,000,837,062 (computed).",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/separatetransaction-nov2026.csv",
+     "title": "EPA, RINs separated by reason, file of November 2026 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2026 | 3 | Cellulosic Biofuel | 10 | Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1) | 62300891 ... 2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 922011038 ... 2026 | 3 | Cellulosic Biofuel | 20 | Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2) | 5968091 ... 2026 | 3 | Cellulosic Biofuel | 30 | Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4) | 857428 ... 2026 | 3 | Cellulosic Biofuel | 50 | Export of Renewable Fuel as per 40 CFR 80.1429(b)(3) | 9699614"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2026 | 3 | Cellulosic Biofuel | 10 | Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1) | 62300891 ... 2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 922011038 ... 2026 | 3 | Cellulosic Biofuel | 20 | Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2) | 5968091 ... 2026 | 3 | Cellulosic Biofuel | 30 | Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4) | 857428 ... 2026 | 3 | Cellulosic Biofuel | 50 | Export of Renewable Fuel as per 40 CFR 80.1429(b)(3) | 9699614",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "The file holds what was reported by the end of November 2026, so the year is not complete.",
+    "pages": [
+     "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard"
+    ],
+    "said": "Monthly updates to RFS program data will be posted publicly on the third Thursday of each month. EMTS data will include transactions such as RIN generation and RIN retirement reported through the last day of the previous month.",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "what": "A stock of cellulosic (D3) RINs waits for its gas to be burned in vehicles. By EPA's file of November 2026, 219,408,023 of the 1,290,777,387 RINs made of 2026 were still assigned to the gas and not yet separated (computed: locked and unlocked). Such a RIN cannot be used for compliance.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv",
+     "title": "EPA, available RINs to date, file of November 2026 (CSV)",
+     "page_age": "",
+     "passages": [
+      "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2026 | Cellulosic Biofuel (D3) | Assigned | 1290777387 | 70532302 | 8181092 | 211226931"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Available_RIN Year | Available_Fuel (D Code) | Available_Assignment | Available_Total Generated | Available_Total Retired | Available_Total Locked | Available_Total Unlocked ... 2026 | Cellulosic Biofuel (D3) | Assigned | 1290777387 | 70532302 | 8181092 | 211226931",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "EPA says a RIN must be separated before it can be used for compliance. The count moves each month.",
+    "pages": [
+     "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/available-rins"
+    ],
+    "said": "RINs must be separated before they can be used for compliance purposes.",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-24",
    "what": "OPAL Fuels' shares fell sharply in late November 2026. Nadeem Nisar, a director, bought 15,000 Class A shares at USD 1.17 each on 23 November and 15,000 more at USD 0.94 the next day, about 20% lower (computed).",
    "kind": "other",
@@ -1592,6 +1788,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Montauk Renewables made a net profit of USD 2,140 thousand in the third quarter of 2026, down from USD 5,205 thousand a year before. Before tax it was USD 612 thousand, and it owed that to its share of a venture, GreenWave, which brought USD 2,637 thousand; without it there would have been a loss before tax of USD 2,025 thousand (computed).",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "Income (loss) before income taxes $ 612 $ 3,360 $ 2,534 $ (1,032 ) Income tax (benefit) expense (1,528 ) (1,845 ) 163 (286 ) Net income (loss) $ 2,140 $ 5,205 $ 2,371 $ (746 ) ... In the third quarter of 2026, we recorded approximately $2,637 in income related to our joint venture investment in GreenWave."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Income (loss) before income taxes $ 612 $ 3,360 $ 2,534 $ (1,032 ) Income tax (benefit) expense (1,528 ) (1,845 ) 163 (286 ) Net income (loss) $ 2,140 $ 5,205 $ 2,371 $ (746 ) ... In the third quarter of 2026, we recorded approximately $2,637 in income related to our joint venture investment in GreenWave.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "It is the latest quarter Montauk has reported.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "Net income $ 2,140 $ 5,205 $ (3,065 ) (58.9 )%",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Montauk Renewables warned that it could lose its place on the Nasdaq exchange, which asks a listed company to keep its share price at USD 1.00 or more. Its shares had traded as low as USD 1.12 in 2026, up to 6 November.",
+   "kind": "listing or filing to list",
+   "rank": 2,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "The listing standards of Nasdaq provide that a company, in order to qualify for continued listing, must maintain a minimum stock price of $1.00 and satisfy standards relative to minimum stockholders’ equity ... in 2026, our stock has traded as low as $1.12 per share through November 6, 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The listing standards of Nasdaq provide that a company, in order to qualify for continued listing, must maintain a minimum stock price of $1.00 and satisfy standards relative to minimum stockholders’ equity ... in 2026, our stock has traded as low as $1.12 per share through November 6, 2026.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-24",
+    "what": "On 24 November 2026 the shares were counted at USD 1.06 each when the company withheld some of an officer's for tax.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526497950/xslF345X06/ownership.xml"
+    ],
+    "said": "11/24/2026 F 2,748(1) D $1.06",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
@@ -3475,7 +3769,7 @@
   },
   {
    "date": "2026-09-30",
-   "what": "OPAL Fuels drew USD 128.4 million of its bank term loan in the first nine months of 2026 and used part of it to repay USD 20.0 million of its revolving loan. The loan balance, the revolver included, stood at USD 396.7 million on 30 September 2026, against USD 341.6 million at the end of 2025.",
+   "what": "OPAL Fuels borrowed USD 128.4 million on its bank term loan in the first nine months of 2026 and repaid USD 75.0 million of loans, USD 20.0 million of it on its revolving loan, so its borrowing rose by about USD 53.4 million (computed). The term loan stood at USD 396.7 million on 30 September 2026, against USD 321.6 million at the end of 2025, when USD 20.0 million of the revolving loan was drawn as well.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "OPAL Fuels; Bank of America as agent of the lenders",
@@ -3485,13 +3779,13 @@
      "title": "Quarterly report, third quarter 2026",
      "page_age": "",
      "passages": [
-      "During the nine months ended September 30, 2026, the Company drew $128.4 million under its term loan facility pursuant to its existing credit agreement. A portion of the proceeds from the borrowing was used to repay $20.0 million outstanding under the revolving loan facility. ... As of September 30, 2026 and December 31, 2025, the outstanding loan balance (current and non-current) excluding deferred financing costs and including revolving borrowings was $396.7 million and $341.6 million, respectively."
+      "Proceeds from loans 128,382 60,000 Repayment of loans (74,958) (16,295) ... OPAL Term Loan 9.1 % $ 396,716 $ 321,618 Revolving Loan ... 20,000 ... During the nine months ended September 30, 2026, the Company drew $128,382 under its term loan facility pursuant to its existing credit agreement. A portion of the proceeds from the borrowing was used to repay $20,000 outstanding under the revolving loan facility."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng 2",
+      "by": "second reader, rng 3",
       "day": "2026-12-22"
      }
     }
@@ -3501,23 +3795,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "During the nine months ended September 30, 2026, the Company drew $128.4 million under its term loan facility pursuant to its existing credit agreement. A portion of the proceeds from the borrowing was used to repay $20.0 million outstanding under the revolving loan facility. ... As of September 30, 2026 and December 31, 2025, the outstanding loan balance (current and non-current) excluding deferred financing costs and including revolving borrowings was $396.7 million and $341.6 million, respectively.",
+   "said": "Proceeds from loans 128,382 60,000 Repayment of loans (74,958) (16,295) ... OPAL Term Loan 9.1 % $ 396,716 $ 321,618 Revolving Loan ... 20,000 ... During the nine months ended September 30, 2026, the Company drew $128,382 under its term loan facility pursuant to its existing credit agreement. A portion of the proceeds from the borrowing was used to repay $20,000 outstanding under the revolving loan facility.",
    "checked": {
-    "by": "second reader, rng 2",
+    "by": "second reader, rng 3",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-09-30",
-    "what": "The right to draw more for new plants ended in March 2026.",
+    "what": "The right to draw more for new plants ended in March 2026. Since the first quarter of 2026 a share of OPAL's distributable cash must go to repaying the loan each quarter, the share set by its debt against its cash flow.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm"
     ],
-    "said": "During the delayed draw availability period, which expired in March 2026, we had the ability ... to join other newly acquired subsidiaries with comparable renewable projects in development under the credit facility for comparable funding. This delayed draw feature was no longer available as a source of liquidity as of September 30, 2026",
+    "said": "beginning in the first quarter of 2026, the Company is subject to a quarterly cash sweep pursuant to which, within two business days after the required delivery of quarterly financial statements, a percentage of distributable cash is required to be applied to repay outstanding borrowings, with the applicable percentage determined based on the Company’s consolidated debt to cash flow ratio. ... During the delayed draw availability period, which expired in March 2026",
     "publisher": "OPAL Fuels (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng 2",
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
@@ -3567,6 +3861,153 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng 2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "OPAL Fuels had USD 122.0 million of money at hand on 30 September 2026: USD 86.0 million of cash, USD 25.2 million of preferred stock not yet drawn and USD 10.8 million left on its revolving loan. Cash alone was USD 24,408 thousand at the end of 2025. It was within the financial terms of its bank loan and expects its money to last at least twelve months.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "Cash and cash equivalents $ 86,004 $ 24,408 ... As of September 30, 2026, our liquidity was $122.0 million, consisting of $10.8 million of unused capacity under the revolver, $25.2 million of undrawn preferred stock facility commitments and $86.0 million of cash and cash equivalents. ... will be sufficient to meet our existing commitments for a period of at least twelve months from the date of this quarterly report. ... As of September 30, 2026, we are in compliance with the financial covenants under the OPAL Term Loan."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Cash and cash equivalents $ 86,004 $ 24,408 ... As of September 30, 2026, our liquidity was $122.0 million, consisting of $10.8 million of unused capacity under the revolver, $25.2 million of undrawn preferred stock facility commitments and $86.0 million of cash and cash equivalents. ... will be sufficient to meet our existing commitments for a period of at least twelve months from the date of this quarterly report. ... As of September 30, 2026, we are in compliance with the financial covenants under the OPAL Term Loan.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "It is the latest balance OPAL has reported. It kept its guidance for the year's adjusted EBITDA.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026071902/opalfuelsq326earningsrelea.htm"
+    ],
+    "said": "We maintain our 2026 Adjusted EBITDA guidance. •We expect RNG production to be modestly below our 2026 guidance.",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "A growing part of Montauk Renewables' gas had not yet reached a vehicle when the quarter ended. Of the 1,542 thousand MMBtu (million British thermal units) of RNG it made in the third quarter of 2026, 461 thousand, or 29.9%, had not been dispensed by the quarter's end, against 331 thousand of 1,445 thousand, or 22.9%, a year before (computed). Part of this is the usual lag of a month between making and burning.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Montauk Renewables",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "CY RNG production volumes (MMBtu) 1,542 1,445 97 6.7 % ... Less: Current period RNG production volumes not dispensed (461 ) (331 ) (130 ) (39.3 %) ... RINs are generated in the month that the gas is dispensed to generate RINs, which occurs the month after the gas is produced."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "CY RNG production volumes (MMBtu) 1,542 1,445 97 6.7 % ... Less: Current period RNG production volumes not dispensed (461 ) (331 ) (130 ) (39.3 %) ... RINs are generated in the month that the gas is dispensed to generate RINs, which occurs the month after the gas is produced.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "It is the latest quarter Montauk has reported.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "RNG Inventory (volumes not dispensed for RINs) (4) 461 331 130 39.3 %",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "By EPA's file of September 2026, 734,350,683 cellulosic (D3) RINs of 2026 had been separated as \"Used as Transportation Fuel\".",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-10/separatetransaction_sep2026.csv",
+     "title": "EPA, RINs separated by reason, file of September 2026 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 734350683"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 734350683",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "In the file of November 2026 the count stood at 922,011,038.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/separatetransaction-nov2026.csv"
+    ],
+    "said": "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 922011038",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
@@ -4582,6 +5023,55 @@
    }
   },
   {
+   "date": "2026-06-30",
+   "what": "By EPA's file of June 2026, 417,039,311 cellulosic (D3) RINs of 2026 had been separated as \"Used as Transportation Fuel\".",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-07/separatetransaction_jun2026.csv",
+     "title": "EPA, RINs separated by reason, file of June 2026 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 417039311"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 417039311",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "In the file of November 2026 the count stood at 922,011,038.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/separatetransaction-nov2026.csv"
+    ],
+    "said": "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 922011038",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-06-29",
    "what": "Power Sustainable Infrastructure Credit announced that it had closed a USD 45 million senior secured financing for Novilla RNG, which pays for growth including two new dairy RNG projects in South Dakota.",
    "kind": "private round or project finance",
@@ -5220,7 +5710,7 @@
   },
   {
    "date": "2026-05-05",
-   "what": "Vehicles in the United States burned 806 million gallons equivalent (GGE) of natural gas in 2025, by the count of The Transport Project, a trade association. RNG was 755 million of them, or 94% of the fuel used on the road, 13% more than in 2024. That leaves about 51 million gallons (computed) of ordinary gas for RNG to replace.",
+   "what": "Vehicles in the United States burned 806 million gallons equivalent (GGE) of natural gas in 2025, by the count of The Transport Project, a trade association. RNG was 755 million of them, or 94% of the fuel used on the road, 13% more than in 2024. The two figures have different sources: the total comes from the government's survey of gas companies and the association's own survey of its fuel providers, the RNG figure from what is reported to EPA for the RIN program. So the RNG figure is not a check on the RIN count: it is made from it.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "The Transport Project",
@@ -5230,13 +5720,13 @@
      "title": "Renewable Natural Gas Breaking Motor Fuel Usage Records",
      "page_age": "",
      "passages": [
-      "94 percent of all on-road fuel used in natural gas vehicles in calendar year 2025 was renewable natural gas (RNG) ... RNG use as a transportation fuel grew 13 percent over 2024 volumes, up 94 percent from 2021 levels. TTP reports that in 2025 a total of 806 million gallons (GGE)[2] of natural gas were used as motor fuel. Of that, 755 million gallons (GGE) were from renewable sources."
+      "94 percent of all on-road fuel used in natural gas vehicles in calendar year 2025 was renewable natural gas (RNG) ... RNG use as a transportation fuel grew 13 percent over 2024 volumes ... TTP reports that in 2025 a total of 806 million gallons (GGE)[2] of natural gas were used as motor fuel. Of that, 755 million gallons (GGE) were from renewable sources. ... Total Natural Gas in Transportation Figure derived from U.S. EIA’s Natural Gas Annual Respondent Query System and The Transport Project’s survey of member fuel providers. RNG numbers derived from U.S. EPA RFS Reporting."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng 1",
+      "by": "second reader, rng 3",
       "day": "2026-12-22"
      }
     }
@@ -5246,9 +5736,9 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "94 percent of all on-road fuel used in natural gas vehicles in calendar year 2025 was renewable natural gas (RNG) ... RNG use as a transportation fuel grew 13 percent over 2024 volumes, up 94 percent from 2021 levels. TTP reports that in 2025 a total of 806 million gallons (GGE)[2] of natural gas were used as motor fuel. Of that, 755 million gallons (GGE) were from renewable sources.",
+   "said": "94 percent of all on-road fuel used in natural gas vehicles in calendar year 2025 was renewable natural gas (RNG) ... RNG use as a transportation fuel grew 13 percent over 2024 volumes ... TTP reports that in 2025 a total of 806 million gallons (GGE)[2] of natural gas were used as motor fuel. Of that, 755 million gallons (GGE) were from renewable sources. ... Total Natural Gas in Transportation Figure derived from U.S. EIA’s Natural Gas Annual Respondent Query System and The Transport Project’s survey of member fuel providers. RNG numbers derived from U.S. EPA RFS Reporting.",
    "checked": {
-    "by": "second reader, rng 1",
+    "by": "second reader, rng 3",
     "day": "2026-12-22"
    },
    "state": {
@@ -5258,11 +5748,11 @@
     "pages": [
      "https://transportproject.org/2026/05/05/renewable-natural-gas-breaking-motor-fuel-usage-records-3/"
     ],
-    "said": "94 percent of all on-road fuel used in natural gas vehicles in calendar year 2025 was renewable natural gas (RNG) ... RNG use as a transportation fuel grew 13 percent over 2024 volumes, up 94 percent from 2021 levels. TTP reports that in 2025 a total of 806 million gallons (GGE)[2] of natural gas were used as motor fuel. Of that, 755 million gallons (GGE) were from renewable sources.",
+    "said": "TTP reports that in 2025 a total of 806 million gallons (GGE)[2] of natural gas were used as motor fuel.",
     "publisher": "The Transport Project",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng 1",
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
@@ -5758,6 +6248,55 @@
    }
   },
   {
+   "date": "2026-04-01",
+   "what": "EPA wrote in its final rule for 2026 and 2027 that cellulosic RINs from compressed or liquefied renewable gas can be separated, and so used to meet the requirement, only if the gas is used as transportation fuel. It therefore set its volumes by how much gas vehicles use.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+     "title": "Renewable Fuel Standard Program: standards for 2026 and 2027, final rule",
+     "page_age": "",
+     "passages": [
+      "Because cellulosic RINs can only be separated and made available to demonstrate compliance if the CNG/LNG is used as transportation fuel, EPA decided it was appropriate to consider constraints related to the use of CNG/LNG as transportation fuel in determining the Analyzed Volumes."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Because cellulosic RINs can only be separated and made available to demonstrate compliance if the CNG/LNG is used as transportation fuel, EPA decided it was appropriate to consider constraints related to the use of CNG/LNG as transportation fuel in determining the Analyzed Volumes.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04-01",
+    "what": "The rule was published on 1 April 2026.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm"
+    ],
+    "said": "in 2026 and 2027, cellulosic volumes from renewable CNG/LNG are constrained by total CNG/LNG transportation usage.",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-04",
    "what": "OPAL Fuels signed a USD 100 million master agreement that sets the terms on which it can sell its Section 45Z production tax credits. It is a framework for sales to come, not a completed sale.",
    "kind": "private round or project finance",
@@ -5803,6 +6342,104 @@
     "checked": {
      "by": "second reader, rng_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-31",
+   "what": "By EPA's file of March 2026, 117,796,127 cellulosic (D3) RINs of 2026 had been separated as \"Used as Transportation Fuel\".",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2026-04/separatetransaction_mar2026.csv",
+     "title": "EPA, RINs separated by reason, file of March 2026 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 117796127"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 117796127",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "In the file of November 2026 the count stood at 922,011,038.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/separatetransaction-nov2026.csv"
+    ],
+    "said": "2026 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 922011038",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-30",
+   "what": "Land2Gas, a venture in which OPAL Fuels holds half, sold USD 22.9 million of federal investment tax credits to two Athene insurance companies for USD 21.6 million net, about 94% of their face (computed). OPAL's half was USD 10.8 million, and OPAL guarantees half of what must be paid back if the credits are refused.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "OPAL Fuels; Land2Gas LLC; Athene Annuity and Life Company",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "On March 30, 2026, Land2Gas LLC, a 50%-owned equity method investee, sold $22,926 of investment tax credits to Athene Annuity and Life Company and Athene Annuity Re II Ltd. for net proceeds of $21,550, of which the Company's 50% share was $10,775. ... The Company and an unaffiliated third party (together, the \"Guarantors\") each guarantee 50% of these obligations"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On March 30, 2026, Land2Gas LLC, a 50%-owned equity method investee, sold $22,926 of investment tax credits to Athene Annuity and Life Company and Athene Annuity Re II Ltd. for net proceeds of $21,550, of which the Company's 50% share was $10,775. ... The Company and an unaffiliated third party (together, the \"Guarantors\") each guarantee 50% of these obligations",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "OPAL judged that no liability had to be booked for the guarantee at 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm"
+    ],
+    "said": "determined that no material liability was required to be recognized as of September 30, 2026.",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -5901,6 +6538,55 @@
     "checked": {
      "by": "second reader, rng_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-16",
+   "what": "OPAL Fuels told investors in its annual report that it could give no assurance of keeping to the listing standards of Nasdaq, where its shares trade.",
+   "kind": "listing or filing to list",
+   "rank": 3,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026017908/wdq-20251231.htm",
+     "title": "Annual report for 2025",
+     "page_age": "",
+     "passages": [
+      "There can be no assurance that we will be able to comply with the continued listing standards of Nasdaq. Our shares of Class A common stock are listed on Nasdaq under the symbol “OPAL”."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "There can be no assurance that we will be able to comply with the continued listing standards of Nasdaq. Our shares of Class A common stock are listed on Nasdaq under the symbol “OPAL”.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-14",
+    "what": "In December 2026 the shares sold for less than a dollar: USD 0.69 on average in its controlling owner's purchase of 14 December.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000121390026129834/xslSCHEDULE_13D_X02/primary_doc.xml"
+    ],
+    "said": "On December 14, 2026, Fortistar LLC purchased 28,281 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.69 per share.",
+    "publisher": "Fortistar (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
     }
    }
   },
@@ -6052,6 +6738,55 @@
    }
   },
   {
+   "date": "2026-03-10",
+   "what": "Cape May County, New Jersey, chose Waga Energy to build, own and run an RNG plant at its landfill in Woodbine under a 20-year agreement, of about 205,000 MMBtu (million British thermal units) a year. It is Waga's first in the state.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Waga Energy; Cape May County Municipal Utilities Authority",
+   "sources": [
+    {
+     "url": "https://waga-energy.com/news/cape-may-county-selects-waga-energy-for-its-first-project-in-new-jersey/",
+     "title": "Cape May County Selects Waga Energy for Its First Project in New Jersey",
+     "page_age": "",
+     "passages": [
+      "Cape May County Municipal Utilities Authority (CMCMUA) has selected Waga Energy to develop a renewable natural gas (RNG) facility at the CMCMUA’s Secure Sanitary Landfill in Woodbine. The project marks Waga Energy’s first development in New Jersey ... Waga Energy will build, own, and operate the facility under a 20-year agreement. ... the facility is designed to produce approximately 205,000 MMBtu of RNG annually."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Cape May County Municipal Utilities Authority (CMCMUA) has selected Waga Energy to develop a renewable natural gas (RNG) facility at the CMCMUA’s Secure Sanitary Landfill in Woodbine. The project marks Waga Energy’s first development in New Jersey ... Waga Energy will build, own, and operate the facility under a 20-year agreement. ... the facility is designed to produce approximately 205,000 MMBtu of RNG annually.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "Waga's list of projects shows the plant as under construction, with a start in the first quarter of 2028.",
+    "pages": [
+     "https://waga-energy.com/projects/"
+    ],
+    "said": "Cape May (CMCMUA) State: Under construction Region: United States Model: 1600 m3/h Comissioning date: Q1-2028 Installed capacity: 60 GWh/year",
+    "publisher": "Waga Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-03-09",
    "what": "Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with a company of HASI, of which it had drawn USD 155.0 million by 11 March 2026, and used the proceeds to repay all its outstanding debt.",
    "kind": "private round or project finance",
@@ -6145,6 +6880,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng_v15",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-09",
+   "what": "Montauk Renewables' new loan costs a fixed 10.25% a year, against 6.44% on the bank loan it replaced. It has a term of its own on the credit price: Montauk is in default if in a quarter the average monthly D3 RIN price is below USD 1.00 while its average quarterly EBITDA over the last four quarters is below USD 10 million. Montauk must also keep at least USD 10 million of money at hand, and a last payment of USD 131,750 thousand falls due in March 2031.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Montauk Renewables; HASI (HA Sustainable Infrastructure Capital)",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+     "title": "Quarterly report, third quarter 2026",
+     "page_age": "",
+     "passages": [
+      "would be in default if, for any fiscal quarter (x) the average monthly D3 RIN price is less than $1.00 per RIN and (y) the consolidated average quarterly trailing EBITDA over the previous four quarters is less than $10,000, as defined in the underlying agreement. The Company is also required to maintain minimum liquidity of $10,000 as of the end of each fiscal quarter ... A final $131,750 payment is due March 2031. The interest rate of the New Senior Credit Facility is 10.25%. ... The interest rate as of December 31, 2025 was 6.44%."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "would be in default if, for any fiscal quarter (x) the average monthly D3 RIN price is less than $1.00 per RIN and (y) the consolidated average quarterly trailing EBITDA over the previous four quarters is less than $10,000, as defined in the underlying agreement. The Company is also required to maintain minimum liquidity of $10,000 as of the end of each fiscal quarter ... A final $131,750 payment is due March 2031. The interest rate of the New Senior Credit Facility is 10.25%. ... The interest rate as of December 31, 2025 was 6.44%.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "Montauk is asking the lender to put off tests of the loan's terms for twelve months and to lend more, on a term sheet that does not bind the lender.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
+    ],
+    "said": "executed a non-binding term sheet for an amendment to borrow additional debt and forbear and standstill certain debt covenant requirements for a period of twelve months",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
@@ -7473,6 +8257,202 @@
    }
   },
   {
+   "date": "2025-11-30",
+   "what": "A year earlier, EPA's file of November 2025 counted 807,427,044 cellulosic (D3) RINs of 2025 separated as \"Used as Transportation Fuel\", and 876,633,943 separated for all reasons (computed).",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2025-12/separatetransaction_nov2025.csv",
+     "title": "EPA, RINs separated by reason, file of November 2025 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2025 | 3 | Cellulosic Biofuel | 10 | Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1) | 56676011 ... 2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 807427044 ... 2025 | 3 | Cellulosic Biofuel | 20 | Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2) | 5503570 ... 2025 | 3 | Cellulosic Biofuel | 30 | Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4) | 1065916 ... 2025 | 3 | Cellulosic Biofuel | 50 | Export of Renewable Fuel as per 40 CFR 80.1429(b)(3) | 5961402"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025 | 3 | Cellulosic Biofuel | 10 | Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1) | 56676011 ... 2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 807427044 ... 2025 | 3 | Cellulosic Biofuel | 20 | Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2) | 5503570 ... 2025 | 3 | Cellulosic Biofuel | 30 | Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4) | 1065916 ... 2025 | 3 | Cellulosic Biofuel | 50 | Export of Renewable Fuel as per 40 CFR 80.1429(b)(3) | 5961402",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "Separations of the RINs of 2025 went on for months after: in the file of November 2026 the same count for 2025 stands at 1,121,705,501.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/separatetransaction-nov2026.csv"
+    ],
+    "said": "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 1121705501",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-11-30",
+   "what": "EPA's file of November 2025 counted 1,068,468,472 cellulosic (D3) RINs made of 2025 up to then, imports included.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2025-12/generationbreakout_nov2025.csv",
+     "title": "EPA, RINs generated by origin, file of November 2025 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2025 | 3 | 1032074393 | 36394079 | 0 | 1068468472"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025 | 3 | 1032074393 | 36394079 | 0 | 1068468472",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "The same file a year later counts 1,290,777,387 made of 2026.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/generationbreakout-nov2026.csv"
+    ],
+    "said": "2026 | 3 | 1244390333 | 46387054 | 0 | 1290777387",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-11-30",
+   "what": "A year earlier the stock of cellulosic (D3) RINs still assigned to their gas was much smaller: 122,734,859 of 2025 in EPA's file of November 2025 (computed: the locked and available figures of its two lines).",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2025-12/availablerins_nov2025.csv",
+     "title": "EPA, available RINs to date, file of November 2025 (CSV)",
+     "page_age": "",
+     "passages": [
+      "RIN Year | Fuel(D Code) | Assignment | Total Generated | Total Retired | Total Locked | Total Available ... 2025 | Cellulosic Biofuel (D3) | Assigned | 1068468472 | 3036699 | 8996 | 188788834 ... 2025 | Cellulosic Biofuel (D3) | Assigned | 0 | 66062971 | 7461994 | -73524965"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "RIN Year | Fuel(D Code) | Assignment | Total Generated | Total Retired | Total Locked | Total Available ... 2025 | Cellulosic Biofuel (D3) | Assigned | 1068468472 | 3036699 | 8996 | 188788834 ... 2025 | Cellulosic Biofuel (D3) | Assigned | 0 | 66062971 | 7461994 | -73524965",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "Of the RINs of 2025, 1,146,174 were still assigned a year later (computed): nearly all the rest had been separated or cancelled.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2026-12/availablerins-nov2026.csv"
+    ],
+    "said": "2025 | Cellulosic Biofuel (D3) | Assigned | 1291640381 | 85227021 | 472882 | 673292",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-09-30",
+   "what": "By EPA's file of September 2025, 619,408,736 cellulosic (D3) RINs of 2025 had been separated as \"Used as Transportation Fuel\".",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2025-10/separatetransaction_sep2025.csv",
+     "title": "EPA, RINs separated by reason, file of September 2025 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 619408736"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 619408736",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2025-11-30",
+    "what": "In the file of November 2025 the count stood at 807,427,044.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2025-12/separatetransaction_nov2025.csv"
+    ],
+    "said": "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 807427044",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-08-07",
    "what": "A D3 RIN was worth USD 2.11 on 30 June 2025, by OPAL Fuels' second-quarter report; OPAL sold its RINs at an average of USD 2.50 over the quarter.",
    "kind": "record or published count",
@@ -7571,6 +8551,55 @@
    }
   },
   {
+   "date": "2025-06-30",
+   "what": "By EPA's file of June 2025, 341,789,051 cellulosic (D3) RINs of 2025 had been separated as \"Used as Transportation Fuel\".",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2025-07/separatetransaction_jun2025.csv",
+     "title": "EPA, RINs separated by reason, file of June 2025 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 341789051"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 341789051",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2025-11-30",
+    "what": "In the file of November 2025 the count stood at 807,427,044.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2025-12/separatetransaction_nov2025.csv"
+    ],
+    "said": "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 807427044",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-04-24",
    "what": "WM opened a USD 131 million RNG plant at its Fairless landfill near Philadelphia. It is expected to make about 3 million MMBtu (million British thermal units) a year, which puts the cost at about USD 44 for each MMBtu a year (computed).",
    "kind": "construction, first operation or restart step",
@@ -7615,6 +8644,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng 1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2025-03-31",
+   "what": "By EPA's file of March 2025, 86,341,478 cellulosic (D3) RINs of 2025 had been separated as \"Used as Transportation Fuel\".",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/other-files/2025-04/separatetransaction_mar2025.csv",
+     "title": "EPA, RINs separated by reason, file of March 2025 (CSV)",
+     "page_age": "",
+     "passages": [
+      "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 86341478"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 86341478",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2025-11-30",
+    "what": "In the file of November 2025 the count stood at 807,427,044.",
+    "pages": [
+     "https://www.epa.gov/system/files/other-files/2025-12/separatetransaction_nov2025.csv"
+    ],
+    "said": "2025 | 3 | Cellulosic Biofuel | 110 | Used as Transportation Fuel | 807427044",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
@@ -7713,6 +8791,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, rng_v18",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2023-03-01",
+   "what": "Enbridge announced that it was buying 10% of Divert, which turns unsold food into RNG.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Enbridge; Divert",
+   "sources": [
+    {
+     "url": "https://www.enbridge.com/stories/2023/march/enbridge-and-divert-inc-collaboration-to-grow-rng-supply-from-wasted-food",
+     "title": "Collaboration between Enbridge, Divert aims to grow RNG supply",
+     "page_age": "",
+     "passages": [
+      "Published: March 01, 2023 ... Enbridge is acquiring a 10% stake in Divert Inc."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 3",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Published: March 01, 2023 ... Enbridge is acquiring a 10% stake in Divert Inc.",
+   "checked": {
+    "by": "second reader, rng 3",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-02-13",
+    "what": "Enbridge's annual report for 2025 says it bought the stake in 2023 and has an option to put up to USD 1.0 billion into food waste to RNG projects across the US.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm"
+    ],
+    "said": "In 2023, Enbridge acquired a 10% cost investment in Divert Inc., a RNG infrastructure company, which provides Enbridge with an option to invest up to $1.3 billion (US$1.0 billion) in food waste to RNG projects across the US.",
+    "publisher": "Enbridge (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng 3",
      "day": "2026-12-22"
     }
    }
