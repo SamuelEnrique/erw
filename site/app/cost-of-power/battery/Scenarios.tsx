@@ -389,7 +389,7 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
   const row = (key: string, label: string, note: string, cell: (c: Col) => Cell): Row => ({ key, label, note, cell: (p) => cell(cols[p]) });
   const contractNote = (c: Col) => (c.y.cshare > 0 ? `contract ${plain(c.y.cshare)} percent at USD ${plain(c.y.cprice)} per kW-month; ` : "");
   const rows: Row[] = [
-    row("revenue", win ? `Revenue, ${windowWords(win).label.toLowerCase()}` : "Revenue, last twelve months", win ? "USD per kW a year, the market's, price_years_by_window" : "USD per kW, the market's",
+    row("revenue", win ? `Revenue, ${windowWords(win).label.replace(/^The/, "the").replace(/^Every/, "every")}` : "Revenue, last twelve months", win ? "USD per kW a year, the market's, price_years_by_window" : "USD per kW, the market's",
       (c) => (c.rev && c.rev.l12 !== null ? { v: `USD ${num(c.rev.l12)}`, raw: c.rev.l12, note: `${monthName(c.rev.first!)} to ${monthName(c.rev.last!)}` } : none)),
     row("p10", "The 10th-percentile month", `for ${size}, last 36 months`,
       (c) => (c.rev?.bad ? { v: usd(c.rev.bad.total! * x.mw), raw: Math.round(c.rev.bad.total! * x.mw), note: `${monthName(c.rev.bad.m)}, of ${c.rev.n36} months` } : none)),
