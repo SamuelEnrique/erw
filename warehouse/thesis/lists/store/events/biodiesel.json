@@ -2125,7 +2125,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, biodiesel_v3",
+      "by": "second reader, biodiesel_w1",
       "day": "2026-12-22"
      }
     }
@@ -2137,21 +2137,21 @@
    "read": "2026-12-22",
    "said": "With Data for January 1, 2026 Release Date: September 24, 2026 ... PAD District Fuel Ethanol Biodiesel Renewable Diesel Fuel and Other Biofuels Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) Number of Plants Production Capacity (Mb/d) ... U.S. Total 189 1,202 45 128 19 324",
    "checked": {
-    "by": "second reader, biodiesel_v3",
+    "by": "second reader, biodiesel_w1",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-09-25",
-    "what": "Clean Fuels Alliance America, the producers' association, said plants across the industry ran above 85 percent of capacity in June and July 2026.",
+    "date": "2026-11-23",
+    "what": "Clean Fuels Alliance America, the producers' association, said US biodiesel plants ran at more than 90 percent of capacity in October 2026 and made more than 154 million gallons that month.",
     "pages": [
-     "https://cleanfuels.org/rfs-volumes-are-driving-rural-investment-securing-americas-energy-future/"
+     "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/"
     ],
-    "said": "In June and July this year, producers generated the largest and third-largest domestic volumes in the RFS program's history, exceeding 85% capacity utilization rates across the industry.",
+    "said": "Nov 23, 2026 ... U.S. companies produced more than 154 million gallons of biodiesel in October ... meaning the biodiesel industry ran at more than 90% of operable capacity.",
     "publisher": "Clean Fuels Alliance America",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, biodiesel_v3",
+     "by": "second reader, biodiesel_w1",
      "day": "2026-12-22"
     }
    }
@@ -2269,38 +2269,26 @@
       "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, biodiesel 1",
-      "day": "2026-12-21"
+      "by": "second reader, biodiesel_w1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production.",
    "checked": {
-    "by": "second reader, biodiesel 1",
-    "day": "2026-12-21"
+    "by": "second reader, biodiesel_w1",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-09-08",
-    "what": "The Department of Energy is still updating the emissions model that the credit uses.",
-    "pages": [
-     "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture"
-    ],
-    "said": "The DOE is developing corresponding updates to the 45ZCF-GREET model.",
-    "publisher": "IRS",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, biodiesel 1",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   },
   {
@@ -3660,5 +3648,7 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-09-08 The IRS published the 2026 emissions rate table for: told once, and no later held line says where it stands"
+ ]
 }

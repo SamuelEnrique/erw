@@ -1,0 +1,18 @@
+{
+ "by": "second reader, crude_w1",
+ "day": "2026-12-22",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "The DOE page does print 269.8 million barrels as of 9 December 2026, but EIA's weekly count gives 267.1 million on 4 December and 263.1 million on 11 December, falling every week, so 269.8 on 9 December does not fit and a later, lower figure is out. The 411 million (end of 2025) and 714 million (authorized storage) are on the DOE page. Right would be: The reserve held 263.1 million barrels on 11 December 2026 by EIA's weekly count, against 413.2 million on 26 December 2025. It is allowed to store 714 million.",
+   "pages": [
+    "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W",
+    "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm"
+   ]
+  }
+ }
+}

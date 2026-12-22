@@ -2796,6 +2796,43 @@
    }
   },
   {
+   "date": "2026-07-08",
+   "what": "Pattern Energy agreed to sell 600 MW of its SunZia wind power to Salt River Project, a public utility in central Arizona: 400 MW from the fall of 2026, rising to 600 MW by the summer of 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Pattern Energy; Salt River Project",
+   "sources": [
+    {
+     "url": "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/",
+     "title": "Salt River Project to add 600 MW of wind energy to Arizona grid from Pattern Energy's SunZia project",
+     "page_age": "",
+     "passages": [
+      "announced they have signed a Power Purchase Agreement (PPA) for 600 megawatts (MW) of SunZia. ... SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt_w2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "announced they have signed a Power Purchase Agreement (PPA) for 600 megawatts (MW) of SunZia. ... SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027.",
+   "checked": {
+    "by": "second reader, curt_w2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-07-04",
    "what": "The 12 months that Public Law 119-21, enacted on 4 July 2025, gave wind and solar facilities to begin construction ended: a facility begun later loses the clean electricity production credit of section 45Y if it is placed in service after 31 December 2027.",
    "kind": "law, tax guidance or tariff",
@@ -5344,6 +5381,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-07-08 Pattern Energy agreed to sell 600 MW of its: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Bonneville's 16 March 2026 proposed decision is missing (curt_try5 a)",
   "missing or stale (a reader's lead): Record April and May 2026 curtailment is not told (curt_try5 a)",
   "missing or stale (a reader's lead): ROWE loan guarantee told only to the request, not FERC's August acceptance (curt_try5 a)",

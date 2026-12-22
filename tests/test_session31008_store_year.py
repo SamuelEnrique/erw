@@ -1099,6 +1099,11 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
             self.assertEqual(FL.not_primary(u), "not a primary page")
         self.assertEqual(FL.not_primary("https://www.sec.gov/Archives/x.htm"), "")
 
+    def test_a_decimal_comma_is_read_as_one(self):
+        import fill as FL
+        self.assertTrue({"79.2", "15.0"} <= FL._numbers("Heimdall Power AS 79,2 15,0 18,9 %"))
+        self.assertEqual(FL._numbers("USD 6,300,000 for 1,054 MW at 27.5"), {"6300000", "1054", "27.5"})
+
     def test_what_the_writer_of_geothermal_try_6_found(self):
         import run as R
         s = {"title": "nameplate capacity of the units that started in the year", "id": "x", "unit": "MW", "points": [["2008-01-01", 64], ["2025-01-01", 23]]}

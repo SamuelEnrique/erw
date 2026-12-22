@@ -1,0 +1,71 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "session 31008, the second readers' corrections of the look-again pass",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Heimdall Power",
+   "round": {
+    "date": "2026",
+    "kind": "new capital in the first half of 2026, series not named",
+    "amount": "NOK 79.2 million",
+    "investors": "Investinor, the Norwegian state's investment company, with NOK 15.0 million (18.9%); the others are not named",
+    "url": "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf",
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor"
+   },
+   "not_found": {
+    "role": "the store's cell stands",
+    "status": "the store's cell stands",
+    "owner": "the store's cell stands"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "2026-07-08 Pattern Energy agreed to sell 600 MW",
+   "date": "2026-07-08",
+   "what": "Pattern Energy agreed to sell 600 MW of its SunZia wind power to Salt River Project, a public utility in central Arizona: 400 MW from the fall of 2026, rising to 600 MW by the summer of 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Pattern Energy; Salt River Project",
+   "law": false,
+   "rank": 2,
+   "url": "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/",
+   "title": "Salt River Project to add 600 MW of wind energy to Arizona grid from Pattern Energy's SunZia project",
+   "publisher": "Pattern Energy",
+   "said": "announced they have signed a Power Purchase Agreement (PPA) for 600 megawatts (MW) of SunZia. ... SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027.",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-08",
+    "what": "On 8 July 2026 both steps were still ahead: 400 MW from the fall of 2026 and 600 MW by the summer of 2027. No later page read says whether the first deliveries have begun.",
+    "url": "https://patternenergy.com/salt-river-project-to-add-600-mw-of-wind-energy-to-arizona-grid-from-pattern-energys-sunzia-project/",
+    "publisher": "Pattern Energy",
+    "said": "SRP will receive 400 MW of energy beginning this fall and will increase its allocation to 600 MW by summer of 2027."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-23",
+   "what": "Investinor, a shareholder of Heimdall Power, reported on 23 September 2026 that the maker of power line sensors took in NOK 79.2 million of new capital in the first half of the year, of which Investinor gave NOK 15.0 million.",
+   "kind": "private round or project finance",
+   "parties": "Heimdall Power; Investinor",
+   "law": false,
+   "rank": 2,
+   "url": "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf",
+   "title": "Investinor, half-year report, first half of 2026 (in Norwegian)",
+   "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+   "publisher": "Investinor",
+   "state": {
+    "is": "final",
+    "date": "2026-09-23",
+    "what": "The money was paid in by the end of June 2026.",
+    "url": "https://investinor.no/wp-content/uploads/Investinor-delarsrapport-H1-2026.pdf",
+    "said": "Totalt ble porteføljeselskapene tilført 519,7 millioner kroner i ny kapital, hvorav 110,8 millioner kroner fra Investinor. ... Trondheim 23.09.2026 ... Nedenfor følger en oversikt over alle fondenes oppfølgingsinvesteringer som er gjennomført i første halvår. Fond Selskap Totalt tilført* Investinors andel Kroner Prosent ... Direkte 2013 Heimdall Power AS 79,2 15,0 18,9 %",
+    "publisher": "Investinor"
+   }
+  }
+ ]
+}

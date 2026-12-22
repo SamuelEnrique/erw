@@ -172,7 +172,10 @@ def cells(fill):
 
 
 def _numbers(t):
-    return set(re.findall(r"\d[\d,]*(?:\.\d+)?", (t or "").replace(",", "")))
+    """The numbers of a text. A comma before one or two last digits is a decimal one ("79,2" on a Norwegian page), read both ways."""
+    t = t or ""
+    comma = re.sub(r"(?<![\d.,])(\d{1,3}),(\d{1,2})(?![\d,])", r"\1.\2", t)
+    return set(re.findall(r"\d[\d,]*(?:\.\d+)?", t.replace(",", ""))) | set(re.findall(r"\d+\.\d+", comma.replace(",", "")))
 
 
 def check(fill, read=None):

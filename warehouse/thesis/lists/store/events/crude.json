@@ -352,6 +352,55 @@
    }
   },
   {
+   "date": "2026-12-08",
+   "what": "DHT Holdings said it had bought ten companies, each with a contract for a new very large crude carrier, from an affiliate of Eastern Pacific Shipping. It paid in shares: 16,925,281 of its own.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "DHT Holdings; TankerInvest; Eastern Pacific Shipping",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm",
+     "title": "DHT Holdings, Form 6-K of December 2026",
+     "page_age": "",
+     "passages": [
+      "announced that it had completed the acquisition of all of the outstanding shares of ten wholly-owned subsidiaries of TankerInvest Ltd (“TankerInvest”), each of which has entered into a newbuild contract for the purchase of a very large crude carrier, in exchange for aggregate consideration consisting of 16,925,281 shares of the Company’s common stock ... TankerInvest and QCT are both affiliates of Eastern Pacific Shipping Pte. Ltd."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_w2",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "announced that it had completed the acquisition of all of the outstanding shares of ten wholly-owned subsidiaries of TankerInvest Ltd (“TankerInvest”), each of which has entered into a newbuild contract for the purchase of a very large crude carrier, in exchange for aggregate consideration consisting of 16,925,281 shares of the Company’s common stock ... TankerInvest and QCT are both affiliates of Eastern Pacific Shipping Pte. Ltd.",
+   "checked": {
+    "by": "second reader, crude_w2",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "The purchase was completed, and the same day DHT registered the new shares so that their holder may sell them.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/form6k.htm"
+    ],
+    "said": "announced that it had completed the acquisition ... the Company filed the Prospectus Supplement for the purpose of registering the offer and resale from time to time of up to 16,925,281 shares of Common Stock held by QCT.",
+    "publisher": "DHT Holdings (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_w2",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-01",
    "what": "Applied Impact Robotics, whose robot inspects crude oil storage tanks while they stay in use, raised a USD 5 million Series A round led by Chrysalix Venture Capital.",
    "kind": "private round or project finance",
@@ -1088,7 +1137,7 @@
   },
   {
    "date": "2026-10-29",
-   "what": "The Energy Department awarded contracts for more than 40 million barrels from the Strategic Petroleum Reserve, completing the 172 million it had promised.",
+   "what": "The Energy Department awarded contracts for more than 40 million barrels from the Strategic Petroleum Reserve, completing the 172 million it had promised. The oil is lent: more than 216 million barrels are to come back, beginning early in 2027.",
    "kind": "loan, guarantee, award or programme",
    "rank": 1,
    "parties": "US Department of Energy",
@@ -1098,41 +1147,29 @@
      "title": "Energy Department Awards Contracts from the Strategic Petroleum Reserve as Part of President Trump's Emergency Exchange",
      "page_age": "",
      "passages": [
-      "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve"
+      "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve ... we have secured the return of more than 216 million barrels to the Reserve beginning early next year"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude 1",
-      "day": "2026-12-21"
+      "by": "second reader, crude_w1",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve",
+   "read": "2026-12-22",
+   "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve ... we have secured the return of more than 216 million barrels to the Reserve beginning early next year",
    "checked": {
-    "by": "second reader, crude 1",
-    "day": "2026-12-21"
+    "by": "second reader, crude_w1",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-10-29",
-    "what": "The borrowers owe the reserve more than 216 million barrels, to come back from early next year.",
-    "pages": [
-     "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president"
-    ],
-    "said": "we have secured the return of more than 216 million barrels to the Reserve beginning early next year",
-    "publisher": "US Department of Energy",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   },
   {
@@ -3404,5 +3441,7 @@
  "leads": [],
  "left_out": [],
  "passes": [],
- "gaps": []
+ "gaps": [
+  "2026-10-29 The Energy Department awarded contracts for more than 40: told once, and no later held line says where it stands"
+ ]
 }

@@ -1,0 +1,32 @@
+{
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "by": "session 31008, the second readers' corrections of the look-again pass",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "The IRS published the 2026 emissions rate table for the 45Z credit",
+   "date": "2026-09-08",
+   "what": "The IRS published the 2026 emissions rate table for the 45Z credit, with a safe harbor for fuel made in 2025.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "IRS; Treasury",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture",
+   "title": "IRS issues notice on 45Z Clean Fuel Production Tax Credit",
+   "said": "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production.",
+   "publisher": "IRS",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-25",
+    "what": "The Department of Energy's page on the emissions model that the credit uses gave the September 2026 version, since amended, as the latest. The page was last updated on 25 November 2026.",
+    "url": "https://www.energy.gov/cmei/greet",
+    "said": "45ZCF-GREET has been specifically designed to determine emissions rates under the Clean Fuel Production Credit, Section 45Z of the Internal Revenue Code. ... Download the latest version of the model: 45ZCF-GREET. ... The 45ZCF-GREET (Rev. September 2026, amended) user manual ... This was last updated November 25, 2026.",
+    "publisher": "US Department of Energy"
+   }
+  }
+ ]
+}
