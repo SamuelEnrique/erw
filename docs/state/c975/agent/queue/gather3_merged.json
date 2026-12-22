@@ -1,0 +1,24 @@
+{
+ "kept": 43,
+ "dropped": [
+  {
+   "id": "e8",
+   "claim": "on 2026-10-23: GridTracker counted 8.00 GW of withdrawals in 38 projects in early October 2026. Its next issue gives 16 GW for the same period.",
+   "mark": "wrong",
+   "why": "The issue of 23 October holds the 8.00 GW in 38 projects, but not the second sentence: the 16 GW stands only in the issue of 5 November (\"In the prior period, we saw 43 GW of additions and 16 GW of withdrawals\"), so a figure of the claim is not on its page or its day; the state cell already says it from the right page."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-06-17: Invenergy agreed with the Interior Department to end four offshore wind leases, in the New York Bight, off central California and in the Gulf of Maine, totaling USD 765 million. It is to put that amount into gas-fired power plants in five Midwestern states and geothermal projects in the West.",
+   "mark": "wrong",
+   "why": "The page says that Invenergy will redirect the amount towards other domestic energy sources, \"including\" gas plants in Indiana, Wisconsin, Iowa, Kansas and Missouri and geothermal projects in the West; the claim makes these the whole use of the USD 765 million."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-12-10: The loads that ERCOT leaves out of Batch Zero have grown. They were 373 projects for 302.2 GW in the classification of 3 September 2026. A load that does not meet the criteria could be studied in a future interconnection process, if it complies with ERCOT's later requirements.",
+   "mark": "wrong",
+   "why": "The report of 10 December gives one count of the excluded loads, 373 projects for 302.2 GW on 3 September, and says nothing of growth; the later and higher count (406 projects, 321.2 GW) is only in the filing of 16 December, so \"have grown\" is not on this page."
+  }
+ ],
+ "pointers": []
+}
