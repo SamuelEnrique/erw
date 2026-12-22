@@ -197,7 +197,7 @@ class LA11HeldGridsByAnyWord(unittest.TestCase):
 
     def test_the_page_stops_a_held_grid_behind_the_proxy(self):
         p = src("site", "app", "grid", "page.tsx")
-        stop = 'if (!internal && (HELD_GRID.test(grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) notFound();'
+        stop = 'if (!internal && (HELD_GRID.test(grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) return <HeldGrid slug={HELD_GRID.test(grid.slug) ? grid.slug : null} />;'   # session 30039: a page of words, no longer a bare 404
         self.assertIn(stop, p)
         # before the region's tool and before any read
         self.assertLess(p.index(stop), p.index("if (inRegion) return <RegionTool "))
