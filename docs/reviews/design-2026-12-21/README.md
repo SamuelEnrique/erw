@@ -397,6 +397,86 @@ What the audit found on today's page: "Held, not shown" is about thirty rows of 
 
 Figures: year to October 2026, 13 places in ERCOT, CAISO and SPP. The southern Plains is cheapest at 28.95 USD a MWh (8,736 of 8,760 hours held), Austin dearest at 39.01. The two ERCOT averages and four load zones that repeat a hub are left out.
 
+## Demand growth, two directions (session 33020)
+
+What the audit found on today's page: it opens on a note about its other two views, before its own answer. Both directions open on the answer. The second copy, `/explore/demand-growth`, should go.
+
+| | A, "Who is using more?" | B, "Which hours grew." |
+|---|---|---|
+| First screen | Seven grids and the Lower 48, each above or below 2019 | The day in 24 bars: how much more is used at each hour than in 2019 |
+| The motion is | 2019 to 2025, the bars parting from one line | The same years, the night growing past the day |
+| Pictures | [1280](demand-a_1280.png), [390](demand-a_390.png), [film](demand-a.mp4) | [1280](demand-b_1280.png), [390](demand-b_390.png), [film](demand-b.mp4) |
+| Strong at | The ranking everybody asks for: Texas 27.2 percent up, New York 2.7 down | A finding few have seen: the country's demand grew most at 2 a.m., by 40 GW, and least at 10 a.m., by 23 |
+| Weak at | Says nothing of when | Needs a word about panels on roofs, which the note gives |
+
+**Recommendation: A, with B as the second look.**
+
+Figures: `site/data/design985/use.json`, from the page's own file (`site/data/demand_growth.json`, EIA-930). Full years only; weather is not taken out, and the page says so.
+
+## Supply, two directions (session 33021)
+
+What the audit found on today's page: it was six weeks old (stocks of 6 November), nothing on the first screen says its figures are changes, and regional flows read like a different page. Both directions keep to what is in store, say the date of the newest week in the headline, and compare it with the five years before by the page's own rule.
+
+| | A, "Gas for the winter." | B, "Six tanks." |
+|---|---|---|
+| First screen | Gas in the ground against the usual, in one sentence and one line | Six stocks as six tanks, each drawn to the most it ever held |
+| The motion is | The last twelve months, week by week, moving through the five-year range | The same weeks, all six tanks rising and falling |
+| Pictures | [1280](supply-a_1280.png), [390](supply-a_390.png), [film](supply-a.mp4) | [1280](supply-b_1280.png), [390](supply-b_390.png), [film](supply-b.mp4) |
+| Strong at | The one number a gas trader opens the page for | The strategic reserve's fall, 412 to 267 million barrels in a year, needs no words |
+| Weak at | Gas only | Six things to watch at once |
+
+**Recommendation: B, with A opened by a tap on the first tank.**
+
+Figures: `site/data/design985/use.json`, by `docs/state/c985/tools/design_use_data.py`, from EIA's weekly stocks to 4 December 2026. Its own five-year mean for 6 November, 3,808.6 Bcf, is the page's.
+
+## Severance tax, two directions (session 33022)
+
+What the audit found on today's page: the first screen is an eight-line caveat, no input shows on a phone, and "Savings $0.00" says nothing about what an exemption is worth. Both directions answer first and keep the caveat in the note. The lease tab stays the tool it is.
+
+| | A, "What the state takes." | B, "What an exemption is worth." |
+|---|---|---|
+| First screen | One barrel, three states, the tax in dollars | Your barrels and your price; the tax with no break, then with each |
+| The motion is | The price of oil from 2016 to November 2026, the four taxes swelling with it | The breaks taken one after another, the tax falling |
+| Pictures | [1280](sever-a_1280.png), [390](sever-a_390.png), [film](sever-a.mp4) | [1280](sever-b_1280.png), [390](sever-b_390.png), [film](sever-b.mp4) |
+| Strong at | A story for a reader with no well | The calculator with its answer on top |
+| Weak at | Today's rates on old prices, which the note has to say | Dry, for whoever has no well |
+
+**Recommendation: B for the page, A for the way in to it.**
+
+Figures: the page's own rules file and its own function (`site/lib/severance.ts`), so the two cannot differ: 1,000 barrels in Texas at 89.38 USD owe 4,111.48 USD. The gas price in B is a round figure for the reader to change, and says so. New Mexico's fourth tax is set by district; the middle one is used and the range is given.
+
+## What Texas's batteries were awarded, two directions (session 33023)
+
+What the audit found on today's page: it opens with what it is not, three periods compete, and on a phone the money columns are cut off. Both directions use one period, January to August 2026.
+
+| | A, "On paper and in Texas." | B, "Paid for what?" |
+|---|---|---|
+| First screen | Two bars: what the batteries were awarded, and what a perfect plan made | One dollar split in six: selling power, and five ways of standing ready |
+| The motion is | Eight months piling up, one bar outrunning the other | The dollar re-dividing month by month |
+| Pictures | [1280](award-a_1280.png), [390](award-a_390.png), [film](award-a.mp4) | [1280](award-b_1280.png), [390](award-b_390.png), [film](award-b.mp4) |
+| Strong at | The gap a lender must know about | What a battery is for |
+| Weak at | Says how big the gap is, not why | No model beside it |
+
+**Recommendation: A, with B under it.** The three-way split of the gap stays on the full page: the page itself calls it an allocation, not a measurement.
+
+Figures: `site/data/design985/money.json`, by `docs/state/c985/tools/design_money_data.py`, from the public live set: 7.55 against 33.71 USD a kW, as on the page. Day-ahead awards are not a battery's income, and both say so.
+
+## Local impact, two directions (session 33024)
+
+What the audit found on today's page: scenarios A and B open identical, and the tax total leaves out property tax without saying so beside it. Neither direction shows a tax total.
+
+| | A, "Who builds it, who stays." | B, "Seven plants, one size." |
+|---|---|---|
+| First screen | One plant, its jobs as marks: on the site, at suppliers, where wages are spent | Seven kinds of plant of 100 MW, ranked by the work they give |
+| The motion is | The building crowd leaving and the few who run it staying | Thirty years of running added to the building, the ranking changing on the way |
+| Pictures | [1280](impact-a_1280.png), [390](impact-a_390.png), [film](impact-a.mp4) | [1280](impact-b_1280.png), [390](impact-b_390.png), [film](impact-b.mp4) |
+| Strong at | The question a county asks | A real comparison, in place of two identical scenarios |
+| Weak at | One plant at a time | Compares plants, not power: a MW of wind makes less over a year than a MW of coal |
+
+**Recommendation: A.**
+
+Figures: by `docs/state/c985/tools/design_jobs_data.mjs`, which runs the live tool's own function at its own settings: 200 MW of wind in Texas is 515 years of building work and 44.7 jobs a year, as on the page.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:

@@ -103,6 +103,8 @@ for (const a of args) {
     await h.go(url.startsWith("http") || url.startsWith("file:") ? url : `http://localhost:3985${url}`);
     await h.evaluate("document.fonts.ready.then(() => { const s = document.createElement('style'); s.textContent = 'nextjs-portal{display:none!important} ::-webkit-scrollbar{display:none}'; document.head.appendChild(s); return true; })");
     await sleep(Number(warm ?? 500));
+    // the header first draws the visitor's short menu, then the full one: wait for it, or the film's first frame differs from the rest
+    if (url.startsWith("/design/")) for (let i = 0; i < 160 && !(await h.evaluate("(document.querySelector('header')?.innerText ?? '').includes('Economics')")); i += 1) await sleep(50);
     await h.evaluate("window.__erwClock.start()");
     await h.send("Page.startScreencast", { format: "jpeg", quality: 92, maxWidth: W, maxHeight: H, everyNthFrame: 1 });
     for (let i = 0; i < 40 && !h.seen.data; i += 1) await sleep(50);

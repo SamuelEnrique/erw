@@ -16,7 +16,7 @@ export default function Page() {
         <div className="flex flex-col gap-6">
           <header className="flex flex-wrap items-end justify-between gap-x-14 gap-y-3 border-b border-rule pb-4">
             <h1 className="m-0">Twelve crowded lines.</h1>
-            <p className="m-0 max-w-[58ch] text-base">For a trader, a developer or their lender: the lines on the Plains that cost the most in 2026, by name.</p>
+            <p className="m-0 max-w-[58ch] text-base">For a trader, a developer or their lender: the lines and transformers on the Plains that cost the most in 2026.</p>
           </header>
           <Lines lines={where.lines as unknown as Line[]} />
         </div>

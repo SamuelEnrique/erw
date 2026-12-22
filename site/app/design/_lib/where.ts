@@ -8,8 +8,8 @@ export type Spare = [string, string, string, number[][], number[][]];
 /** id, name, grid, [month, mean price, mean congestion], by year [mean price, mean congestion, hours] */
 export type Jam = [string, string, string, [string, number | null, number | null][], Record<string, [number, number, number]>];
 export type Line = [string, string, string, number, number, number];
-/** by region: the carbon-free share by month and clock hour, of the year 2019, and of the newest twelve months, percent */
-export type Clean = Record<string, { name: string; months: Record<string, number[]>; then: number; now: number }>;
+/** by region: the carbon-free share by month and clock hour, of November 2019, and of November 2026, percent */
+export type Clean = Record<string, { name: string; months: Record<string, number[]>; then: number | null; now: number | null }>;
 export type Trade = [string, string, number, number][];
 export const FUELS: [string, string][] = [["Coal", "#2E2D29"], ["Gas", "#A39C8D"], ["Nuclear", "#6B5E7A"], ["Water", "#3F6C86"], ["Wind", "#7FA88B"], ["Solar", "#D9A441"], ["Oil and other", "#8C1515"]];
 export const REGION: Record<string, string> = { CAL: "California", CAN: "Canada", CAR: "The Carolinas", CENT: "The Plains", FLA: "Florida", MEX: "Mexico", MIDA: "The Mid-Atlantic", MIDW: "The Midwest", NE: "New England", NW: "The Northwest", NY: "New York", SE: "The Southeast", SW: "The Southwest", TEN: "Tennessee", TEX: "Texas" };

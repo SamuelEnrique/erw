@@ -8,7 +8,7 @@ Exchange directions, all from the site's own page files. No request is made.
   spare    site/data/curtailment/where_when.json: hours below zero by month and hour, by place, newest 12 months; CAISO's cut energy by month and hour
   jam      site/data/conditions/congestion.json: what congestion adds to or takes from the price at nine places a year, and SPP's costliest lines of 2026
   clean    site/data/regions/mix/*.json (public, EIA-930): the carbon-free share of generation by clock hour, newest twelve months, 13 regions, and of
-           the whole year 2019. Not site/data/clean/: its table, clean_energy_summary, needs a license.
+           November 2019 against November 2026. Not site/data/clean/: its table, clean_energy_summary, needs a license.
   trade    site/data/regions/trade_matrix.json: energy between the 13 regions, Canada and Mexico, a year
 Writes site/data/design985/where.json.
 """
@@ -75,16 +75,21 @@ for i in c["top"]["2026"]["by_cost"][:12]:
     print("  line", lines[-1])
 
 CF, REST = ("nuclear", "wind", "solar", "hydro"), ("natural_gas", "coal", "other")
+MONTH = "2026-11"  # the newest month; Florida's is incomplete, so it is null
 clean = {}
 for k in sorted(os.listdir(os.path.join(D, "regions", "mix"))):
     j = load("regions", "mix", k)
     assert j["license"] == "public"
-    ms, day, yr = sorted(j["months"])[-12:], {}, {}
+    ms, day, batt = sorted(j["months"])[-12:], {}, []
     for m in ms:
         v = j["months"][m]["avg"]
         put = lambda ns, h: sum(max(0, v[n][h] or 0) for n in ns if v.get(n))
-        day[m] = [round(100 * put(CF, h) / (put(CF, h) + put(REST, h)), 1) for h in range(24)]
-    # a year's share, energy over energy: 2019, and the newest twelve months; null where a month of the twelve is missing
+        # where EIA's "other" goes below zero it holds batteries charging: they store power and make none, so that month's "other" is left out
+        bat = min(q for q in v["other"] if q is not None) < 0 if v.get("other") and any(q is not None for q in v["other"]) else False
+        rest = REST[:2] if bat else REST
+        if bat: batt.append(m)
+        day[m] = [round(100 * put(CF, h) / (put(CF, h) + put(rest, h)), 1) for h in range(24)]
+    # a month's share, energy over energy: the newest November and November 2019; null where the month is not held whole
     def share(q):
         rows = [j["months"].get(m) for m in q]
         if None in rows:
@@ -92,10 +97,8 @@ for k in sorted(os.listdir(os.path.join(D, "regions", "mix"))):
         big = [max(CF + REST[:2], key=lambda n: r.get(n + "_mwh") or 0) for r in rows]
         total = sum(100 * r[n + "_mwh"] / r[n + "_share_pct"] for r, n in zip(rows, big))
         return round(100 * sum(max(0, r.get(n + "_mwh") or 0) for r in rows for n in CF) / total, 1)
-    last12 = ["%d-%02d" % divmod(int(ms[-1][:4]) * 12 + int(ms[-1][5:]) - 1 - i, 12) for i in range(12)]
-    last12 = [q[:5] + "%02d" % (int(q[5:]) + 1) for q in last12]
-    clean[k[:-5].upper()] = {"name": j["name"], "months": day, "then": share(["2019-%02d" % i for i in range(1, 13)]), "now": share(last12)}
-    print(k, j["name"], j["tz"], ms[0], ms[-1], clean[k[:-5].upper()]["then"], clean[k[:-5].upper()]["now"], day[ms[-1]][::6])
+    clean[k[:-5].upper()] = {"name": j["name"], "months": day, "then": share([MONTH.replace("2026", "2019")]), "now": share([MONTH])}
+    print(k, j["name"], j["tz"], ms[0], ms[-1], clean[k[:-5].upper()]["then"], clean[k[:-5].upper()]["now"], day[ms[-1]][::6], "batteries in other:", len(batt), "storage printed:", any(q for q in (j["months"][ms[-1]]["avg"].get("storage") or [])))
 t = load("regions", "trade_matrix.json")
 trade = [[r["a"], r["b"], r["year"], round(r["mean_mwh"] / 1e6, 3)] for r in t["region_pairs"] if r["mean_mwh"] is not None and r["year"] >= 2019]
 print("trade", len(trade), t["years"], t["upto"])

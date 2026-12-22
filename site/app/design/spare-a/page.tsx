@@ -21,7 +21,7 @@ export default function Page() {
           <Calendar spare={where.spare as unknown as Spare[]} />
         </div>
         <section className="grid items-end gap-x-14 gap-y-6 border-t border-rule pt-8 lg:grid-cols-2">
-          <Character size={96}><p className="m-0 text-sm"><strong>Below zero, somebody pays you to take it.</strong> Be home at noon, in spring.</p></Character>
+          <Character size={96}><p className="m-0 text-sm"><strong>Below zero, the seller pays the buyer.</strong> Be home at noon, in spring.</p></Character>
           <p className="m-0 max-w-[62ch] text-sm">Every place, year and hour: <Link href="/curtailment/where-when">the full where and when page</Link>.</p>
         </section>
       </div>
