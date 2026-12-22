@@ -165,3 +165,5 @@ Each can be undone with one commit, or as said.
 47. **`/companies` draws no "Policy actions" column while that table is held,** since every cell was 0, and the deals tracker draws no form while
     its table is held. Both return by themselves. Undo: revert sessions 30061 and 30063.
 48. **The car game opens with "Yes" or "No",** from its own net present value, and says what it does not count. Undo: revert session 30065.
+49. **"(passed)" is added to a date in a policy summary** when the date came after the document and is before today. A date something starts on is
+    left alone. The CSV keeps the summary as the model wrote it. Undo: revert session 30066.
