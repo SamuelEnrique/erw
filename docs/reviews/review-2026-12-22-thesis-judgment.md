@@ -9,10 +9,11 @@ Chain 995, 22 December 2026. For Samuel. If you read one part, read the first: i
 writes.** The store is the asset: readers marked 975 of its rows right and 38 wrong. The assembly is what holds the
 score at 6: it prints true rows in fixed boxes, and its rules forbid the sums that readers call analysis. From the
 same store, four reports written outside the assembly were read blind beside the tool's last try by ten fresh
-readers. All ten forwarded the other report and none the tool's. The two written by agents under one brief scored
-8, 7.5, 8 and 8 beside the tool's, and 7, 7, 7 and 8 when four more readers read them alone. Read alone, the
-tool's own reports of those two niches had 6, 6, 6.5 and 6.5. **So the honest size of the gain is one point: from
-6 to 7, with an 8 in reach. No report yet has two readers at 8 who saw it alone.**
+readers. All ten forwarded the other report and none the tool's. Then agents wrote four niches under one brief, and
+eight more fresh readers each read one of those reports alone, as your bar asks: 7, 7, 7, 8, 8, 7, 7, 7. The tool's
+own reports of the same four niches, read alone, had 6, 6, 6.5, 6.5, 6, 6, 5, 5. **So the honest size of the gain
+is a point to a point and a half: from 6 to 7, with every reader saying show and none finding a blocking fault. An
+8 is in reach and not yet held: no report has two readers at 8 who saw it alone.**
 
 ## A. Why it stays at 6
 
@@ -74,27 +75,37 @@ a false sentence on the LNG report's first page ("No loan's margin is published"
 and both found a column wrongly named. A cold reader is still needed before a report is shown.
 
 **Read alone, the 8s shrink.** A score moves with what is read beside it, and your bar is a report read alone. So
-four more fresh readers each read one of the two agent-written reports with nothing beside it.
+fresh readers each read one agent-written report with nothing beside it: the two above, and two more niches written
+the same way afterwards, the tool's lowest (geothermal) and its smallest store (wood pellets).
 
-| | Beside the tool's | Alone | The tool's own, alone (chain 975) |
+| Written by an agent, one pass | Beside the tool's | Alone | The tool's own, alone (chain 975) |
 |---|---|---|---|
-| EV fast charging, written by an agent | 8, 7.5 | 7, 7 | 6, 6 |
-| LNG export terminals, written by an agent | 8, 8 | 7, 8 | 6.5, 6.5 |
+| EV fast charging | 8, 7.5 | 7, 7 | 6, 6 |
+| LNG export terminals | 8, 8 | 7, 8 | 6.5, 6.5 |
+| Wood pellets | not read so | 8, 7 | 6, 6 |
+| Geothermal | not read so | 7, 7 | 5, 5 (its second try, an older store) |
+| Mean | | 7.25 | 5.9 |
 
-All four said show, none found a blocking fault, and every figure they traced to its page stood. What kept them
-from 8 was the same in each pair of readers, which is why I trust it: in EV, one sum that counts restricted cash
-as cash and leaves out part of a company's debt, and Tesla's share, which a public report gives and the store lacks;
-in LNG, a lost supply counted at its first size when it has partly returned, and two facts called "not given" that
-stand on pages the report cites. Three of these four are the store's search or a check against a cited page. (The
-solo readers' web search was cut off early by this session's allowance; they read 35 to 45 pages directly instead.)
+- **Eight of eight say show. None found a blocking fault.** In 112 readings the tool's best was 7; here 7 is the
+  floor. Every figure the readers traced to its page stood, and the sums held (one reader redid about sixty).
+- **It holds on the weak niches.** Geothermal gains two points.
+- **One fault recurs in all four reports**, in three of them found by both readers: the report says the pages do
+  not give something that a page it cites gives. A buyer list in a prospectus, a loan and a bond of the largest company, a
+  contract's price and date, a success rate. The writer's own script cannot see it. A check that tests every "not
+  given" and every "none" against the store's passages can, and it is cheap.
+- **The rest is the store's search**: Tesla's share, a supply that has partly returned, Lynemouth's fuel, a
+  company's first plant.
+
+(Web search was cut off part of the way for six of the eight by this session's allowance: they had between 1 and
+13 searches and read 35 to 48 pages directly. The two pellets readers had about 20 each.)
 
 ## What each costs for one report
 
 | Way | Tokens for the writing, measured | Note |
 |---|---|---|
 | The pipeline's writing calls (4 to 7 calls) | about 73,000 to 154,000 in and 6,000 to 14,000 out, ten niches' last tries, counted at four characters a token | The paid runs of 14 December cost USD 0.77 each on average; the plan with the store is USD 1.00 |
-| An agent with the store and the tables | 353,000 (EV, 48 tool calls, 21 minutes) and 158,000 (LNG, 98 tool calls, 43 minutes), as this session counts an agent's tokens | One pass, no second try |
-| One cold reader with thirty searches, as a gate | about 110,000 | Half of the 209,000 to 231,000 a reader used for a pair |
+| An agent with the store and the tables | 158,000 to 353,000, four reports (LNG 158,000; geothermal 208,000; pellets 346,000; EV 353,000), 21 to 43 minutes each, as this session counts an agent's tokens | One pass, no second try |
+| One cold reader with thirty searches, as a gate | 172,000 to 212,000 | Eight readers of one report each |
 
 Both ways need the store first, and its cost is the same for both. The pipeline's low price a run is not its price
 a report: chain 975 ran each niche six times, with a mend of the code between, to reach 6.3.
@@ -106,7 +117,8 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
    marked and redone by a script.
 2. **A check of the writing, in code, kept from the pipeline:** every figure traced to a passage, a table or a
    recorded sum; page one against the body; a count against its rows; a total against the twelve months; the words
-   a report may not use. These are the faults the hand-written reports had.
+   a report may not use; and every "not given" and "none" against the store's passages. These are the faults the
+   hand-written and the agent-written reports had.
 3. **One cold reader with web search before any report is shown.** What it finds missing goes back into the store,
    not into the prose.
 4. **Spend the mending on the store's search**: latest rounds, the companies a search finds in a minute, deal
@@ -117,10 +129,9 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
    launch audit already holds the tool back.
 
 What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of:
-whether the last point, from 7 to 8, comes from one more pass (the reader's finds mended, then a new reader) or
-needs the store's search mended first; I think the second, and it is not tested here. Four niches are four niches,
-and none was one of the tool's weakest. And an agent's cost varies more than a pipeline's: the two measured differ
-by more than two to one.
+whether the last point, from 7 to 8, comes from the "not given" check and one mending pass, or needs the store's
+search mended first. I think both, and neither is tested here. Four niches of twelve were written this way. And an
+agent's cost varies more than a pipeline's: the four measured differ by more than two to one.
 
 ## B. The investor's five minutes
 

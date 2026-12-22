@@ -197,3 +197,34 @@ readers each read one agent-written report alone, under chain 975's reader brief
 - Limits of this reading: the session's web search allowance ran out, and the four readers had 13, 12, 5 and 1
   searches; they read 35 to 45 pages each directly, and marked what they could not open "could not verify".
 
+## 7. Two weak niches, written by an agent and read alone
+
+To see whether the result holds where the tool is weakest, two more agents wrote under the same brief (with its
+word list mended): geothermal, the tool's lowest at 5 and 5, from its third try's store, and wood pellets, the
+smallest store. `docs/state/c995/agent/geo_agent.md` (208,420 tokens, 34 minutes) and `pellets_agent.md` (345,684
+tokens, 21 minutes). Two fresh readers read each alone (`geo_solo1.md`, `geo_solo2.md`, `pellets_solo1.md`,
+`pellets_solo2.md` under `docs/state/c995/verdicts/`).
+
+| Report, written by an agent | Alone | The tool's own, alone (chain 975) |
+|---|---|---|
+| EV fast charging | 7, 7 | 6, 6 |
+| LNG export terminals | 7, 8 | 6.5, 6.5 |
+| Wood pellets | 8, 7 | 6, 6 |
+| Geothermal | 7, 7 | 5, 5 (second try; the report read here is from the third try's store) |
+| Mean of eight | 7.25 | 5.9 |
+
+- Eight readings of eight say show; none marks a blocking fault. The lowest is 7, which was the highest of chain
+  975's 112.
+- Two readings of eight are 8, on two different reports. No report has two.
+- The fault that recurs in all four, and in EV, pellets and geothermal was found by both readers apart: a statement
+  that the pages read do not give something which a cited page gives. EV: a first-attempt success rate, the credits left. LNG: Train 7's
+  contract and date. Pellets: "No pellet maker raised priced capital", when a cited page reports the largest
+  maker's term loan and bond; a share count "not given" that its page gives. Geothermal: the buyers of Fervo's
+  first 658 MW "not on the pages read", when the cited prospectus lists them. The pipeline's last step ("last read
+  the report against its pages") was built for this kind of fault; the agent's brief has no such step. It should.
+- A second recurring kind: a computed figure whose inputs are the wrong lines (EV: restricted cash as cash, one
+  loan for all debt; geothermal: a purchase price divided by one plant's earnings when it also buys two battery
+  projects). The arithmetic is right and the reading is wrong; only a reader of the source page catches it.
+- Searches each solo reader had before the allowance ran out: EV 13 and 12, LNG 5 and 1, pellets 19 and 21,
+  geothermal 11 and 8. Each then read 30 to 48 pages directly.
+

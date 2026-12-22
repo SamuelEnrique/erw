@@ -7,13 +7,13 @@ reads and tests, and builds nothing that lands. Branch `wip/c995-judgment` only,
 install, no build, never the whole test suite. Model spend: USD 0 (no model API; the readers are agents of this
 session).
 
-**If this window stops here:** (12:34, 22 December) All four parts are written and pushed. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish" for another window. Running since 12:36, as a check of the page's own doubts and not yet in it: four readers who each read one agent-written report alone (LNG and EV, `docs/state/c995/solo_brief.md`, verdicts to `docs/state/c995/verdicts/*_solo*.md`), and two more agent writers on the tool's weakest niches (geothermal, wood pellets, to `docs/state/c995/agent/`). If they are lost, the four parts stand as pushed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
+**If this window stops here:** (13:25, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". Nothing is running. To push: `bash docs/state/c995/push.sh` from the worktree's root.
 
 ## The four parts
 
 | Part | What | Where it ends | State |
 |---|---|---|---|
-| A | Why the Thesis Builder stays at 6: the verdicts read, two reports written by hand from the store, three fresh readers each, the line by line account | `docs/reviews/review-2026-12-22-thesis-judgment.md` | written. Ten blind readers of four pairs all forward the report written outside the assembly; the agent-written LNG report has two readers at 8 |
+| A | Why the Thesis Builder stays at 6: the verdicts read, two reports written by hand from the store, three fresh readers each, the line by line account | `docs/reviews/review-2026-12-22-thesis-judgment.md` | written. Ten blind readers of four pairs all forward the report written outside the assembly. Four agent-written reports read alone by eight readers: 7 to 8, all show, against 5 to 6.5 for the tool's; no report has two readers at 8 |
 | B | The investor's five minutes: three investors open the best report | the same page | written, on the same page |
 | C | The research editor: what Samuel's yes and no have in common, a proposed standard, tested on thirty findings | `docs/reviews/` (a proposal beside the present standard) | written: proposal with the test's results (six markers, two versions of the gates) |
 | D | The stranger on 4 January: the launch audit's ready pages read by three strangers | one ranked list | written: `docs/reviews/review-2026-12-22-strangers.md` (first version of the audit, read at second hand) |
@@ -56,3 +56,6 @@ session).
 | 11:56 | 36015 | Part C. Three more markers on the gates' second version; the results in the proposal. Of the thirty filmed findings refused: 17, 20, 19; all six markers refuse the same 17; the divorce post kept; NVIDIA one clause short |
 | 12:07 | 36017 | Part A. The EV charging report an agent wrote under the brief (353,133 tokens), read blind by two: agent 8 and 7.5, tool 6 and 5.5 |
 | 12:34 | 36020 | Part A. The LNG report an agent wrote under the brief (157,896 tokens), read blind by two: agent 8 and 8, tool 6.5 and 6. The page for Samuel, the evidence file and the session report (`docs/state/c995/report.md`) finished |
+| 12:49 | 36023 | Part A. The two agent-written reports read alone by four fresh readers: EV 7 and 7, LNG 7 and 8. The page corrected: the paired 8s were lifted by what was read beside them |
+| 13:10 | 36025 | Part A. Wood pellets written by an agent (345,684 tokens) and read alone by two: 8 and 7 (the tool's own: 6 and 6) |
+| 13:25 | 36028 | Part A. Geothermal written by an agent (208,420 tokens) and read alone by two: 7 and 7 (the tool's own: 5 and 5). The page, the evidence file (sections 6 and 7) and the report brought to these results |
