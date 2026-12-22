@@ -303,19 +303,34 @@ fi
 # Session 16: the project map table (tool 3), derived from the EIA-860M inventories and the six
 # queues, geocoded with the Census county gazetteer (docs/methods/energy_projects.md). In CI the
 # queues exist only on the days they are pulled; other days it skips with a warning.
+# Session 30026 (chain 970): the queues are pulled on Mondays and EIA-860M is written when EIA publishes, so a runner
+# almost never holds both on one day: on 14 December the table was built without SPP and ISO-NE (their pulls failed) and
+# then skipped for eight days, and /grid/spp said SPP's queue was not in the warehouse. What a run lacks is restored
+# from the archive as it was last pulled (a table already here is never replaced). MISO's and NYISO's are left out.
+# What is restored to be read is set aside after the last builder that reads it (below): the archive's copy says when a
+# row was first retrieved, so the loader would refuse it each day as older than the live copy.
+# In the same call, so that the archive's run log is read once: eia860m_retired_generators_all, which no step of this run
+# builds and the storage build-out below needs (session 12006), and the held deals' tables, read further down (session 11405).
+inputs_lacked=""
+if [ "${RESTORE_FROM_REDIVIS:-0}" = "1" ]; then
+  project_inputs="eia860m_operating_generators eia860m_planned_generators eia860m_retired_generators ercot_interconnection_queue caiso_interconnection_queue spp_interconnection_queue isone_interconnection_queue"
+  for t in $project_inputs; do [ -f "warehouse/output/$t.csv" ] || inputs_lacked="$inputs_lacked $t"; done
+  echo "== restore the project map's inputs (session 30026), the list of retired generators (session 12006) and the held deals' tables (session 11405): the archive"
+  "$PYTHON" warehouse/restore_tables.py $project_inputs \
+    eia860m_retired_generators_all energy_deals energy_deals_evidence --no-redivis || echo "a table of the project map's inputs, the list of retired generators and the held deals' tables was not restored"
+fi
 run_other energy_projects "$PYTHON" warehouse/derived/energy_projects.py
 # Session 31: the battery units of the EIA-860M tables (storage_capacity); skips when the runner has no EIA-860M tables
 run_other storage_capacity "$PYTHON" warehouse/derived/storage_capacity.py
 # Session 72 (session 69): the storage build-out by grid and month, from the same EIA-860M tables; skips without them
-# Session 12006 (chain 795): and from eia860m_retired_generators_all, which no step of this run builds, so a runner
-# (RESTORE_FROM_REDIVIS=1) restores it from the archive here. Without it the step skips and the table stays as it is: a
-# build without the list would take the batteries retired before 2025 out again. The held deals' tables (session 11405,
-# read further down) are restored in the same call, so that the archive's run log is read once.
-if [ "${RESTORE_FROM_REDIVIS:-0}" = "1" ]; then
-  echo "== restore the list of retired generators (session 12006) and the held deals' tables (session 11405): the archive"
-  "$PYTHON" warehouse/restore_tables.py eia860m_retired_generators_all energy_deals energy_deals_evidence --no-redivis || echo "a table of the list of retired generators and the held deals' tables was not restored"
-fi
+# Session 12006 (chain 795): and from eia860m_retired_generators_all, restored above with the project map's inputs: without
+# it the step skips and the table stays as it is (a build without the list would take the batteries retired before 2025 out).
 run_other storage_buildout "$PYTHON" warehouse/derived/storage_buildout.py
+for t in $inputs_lacked; do  # session 30026: read above, not this run's own pulls; out of the validation, coverage and loads
+  if [ -f "warehouse/output/$t.csv" ]; then
+    mkdir -p "${RUNNER_TEMP:-runs}/restored_inputs" && mv "warehouse/output/$t.csv" "${RUNNER_TEMP:-runs}/restored_inputs/" && echo "$t: restored to be read, set aside"
+  fi
+done
 
 # News (session 6): ingest the feeds, then score new stories with the Claude API
 # (ANTHROPIC_API_KEY). The digest is written after validation and coverage, below.

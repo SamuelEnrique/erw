@@ -98,3 +98,9 @@ Each can be undone with one commit, or as said.
     revert session 30024.
 20. **What a generator earns, "your plant's profile", works again** for a signed-in reader. It had failed on every grid since
     4 December, when its price files were closed to requests without the sign-in. Undo: revert session 30025.
+21. **The stale IEA source is deleted from the live database**, as you asked. It had held the nightly load since 7 December. The full
+    prune would also have loaded older tables from this machine, so the loader got an option that deletes one named source. The row
+    is saved. Undo: put it back.
+22. **The project map's table leaves out the queues of MISO and NYISO on every machine,** as GitHub's runner already did: requests to MISO
+    are paused, and NYISO grants no reuse. SPP's and ISO-NE's are back in it, after eight days without. Undo: `LEFT_OUT` in
+    `warehouse/derived/energy_projects.py`.

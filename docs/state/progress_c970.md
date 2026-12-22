@@ -5,22 +5,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 14 (the last at 10:15 UTC, 22 December).
-1. On GitHub: landing 15 (`9e899e82b3`). Gated clean, next to push, in this order: 16 (`7487c533af`), 17 (`a78b2faad2`).
-   The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
-   and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
-2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: none after 17.
-   The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
-   `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
-3. **By 17:00 UTC on 22 December, landings 15 and 16 must be on main**, or their nine new tables of this list must be set aside from
-   `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
-   `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`, and landing 15's eight: `eia_net_metering_monthly`,
-   `eia_small_scale_solar_monthly`, `interconnection_phases_annual`, `caiso_curtailment_causes_monthly`,
-   `census_wood_pellet_exports_monthly`, `us_lng_capacity_annual`, `crude_price_gap_monthly`, `epa_rin_prices_weekly`, and landing 16's `geothermal_additions_annual`. A table the coverage rules do not know stops the nightly run.
-4. After landing 16: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
-   tables are not the ones coverage describes; `runs/c900/sources_diff.py` must show the IEA row as the only extra); then
-   `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
+0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
+1. Landing 18 (session 30026, branch `wip/c970-land18`): gate it if `runs/c970/gate18.log` does not end `gate=0 cv_diff=0 hand=0`, and
+   push it to `task/c970-land-18` after 16:15 UTC, once GitHub's daily run has pushed. The steps are scripts (`runs/c970/`):
+   `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and compares; `next_gate.sh <gated N> <next X>`
+   readies X and starts its gate. Each stops at the first thing not clean.
+2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
+   `sources.csv` and `redivis_uploads.csv` (kept in `runs/c970/ep_meta/` on the data machine; the builders write them again).
+3. `python warehouse/metadata/build_status.py --gate` after GitHub's run of 14:00 UTC, 22 December: it should exit 0, by 27 December at the latest.
+4. `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
 5. The oil reserve (Part 1, item 1) on or after 23 December.
 
 ## 21 December
@@ -174,3 +167,20 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 10:28 The site as a visitor sees it, 15 addresses at 1,280 and 390 px: clean. `robots.txt` and the site map answer 404: a
   question for Samuel on the review page.
 - `eia930_region_hourly` needs no rebuild by hand: the nightly run builds it whole from the saved files.
+- 10:49 landing 15 live, 11:31 landing 16, 12:17 landing 17 (the box for a reader's own plant): 0 differences each.
+- 12:28 This machine's copies brought up to GitHub's: `scripts/sync.py --no-git` restored 55 tables, 0 failed.
+- 12:43 **The IEA prune is done, and the hold on the nightly live-set load since 7 December with it.** `load.py --prune` refuses
+  here, rightly: 35 tables of this machine differ from `coverage.csv` (some older, some newer than GitHub's), and a load would have put
+  older rows over newer ones. So the loader has a narrow option, `--prune-source NAME`: one source, by name, and only when
+  `sources.csv` no longer has it. The one row was read, saved (`runs/c970/iea_row_deleted.json` on this machine) and deleted; Supabase
+  and `sources.csv` now hold the same 792 sources, and the loader ended 0.
+- 12:42 **SPP's queue was missing on `/grid/spp`, and the project map drew the queues of 5 November (session 30026, landing 18).**
+  Found from the loader's list. `energy_projects` was built on 14 December without SPP and ISO-NE, whose pulls had failed that day, and
+  then not again: GitHub's run almost never holds the queues and EIA's list on one day. The page then said the queue was "not in
+  the warehouse yet". And `scripts/sync.py` judged this machine's copy by a plant's own date (to 2039), so the November copy was
+  never replaced. Mended: the run restores what it lacks and sets it aside after reading; a table of things is judged by when it was
+  retrieved; the page's sentence says what is so and links the queue itself. The table was rebuilt from Monday's queues (39,967 rows,
+  34,799 of them live), loaded and sent to the Redivis draft; the live pages show 0 differences. The map takes them in tonight's run.
+  Its lines in `coverage.csv`, `sources.csv` and the upload record go with the landing after the daily run's own push.
+- Rows C975-10 and C975-11 go with C975-6, which is not asked to land yet. `wip/c985-launch` holds three home pages for Samuel's pick
+  and asks for no landing.

@@ -14,6 +14,8 @@ One table that puts every generator EIA lists and every interconnection queue po
 | planned | `eia860m_planned_generators` | 2,316 | EIA's plant lat and lon |
 | queue | `ercot_`, `caiso_`, `nyiso_`, `miso_`, `spp_`, `isone_interconnection_queue` | 14,567 | none from the ISOs: county internal point |
 
+**The queues it holds (22 December 2026).** ERCOT, CAISO, SPP and ISO-NE. MISO's and NYISO's are left out on every machine: requests to MISO are paused while its terms are reviewed ([`miso_pause.md`](miso_pause.md)), and NYISO's legal notice grants no reuse. The two rows of the table above that name them are the count of September. The queues are pulled on Mondays and EIA's list is written when EIA publishes a new month, so the daily run restores whichever it lacks from the archive, as last pulled, before it builds this table. Before that the build of 14 December went without SPP and ISO-NE, whose pulls had failed that day, and the table was not built again until 22 December.
+
 ## Columns
 
 The entities standard columns first (`docs/datastandard.md`), then:

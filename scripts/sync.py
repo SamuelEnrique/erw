@@ -135,13 +135,16 @@ def norm_ts(v):
     return t[:19]
 
 
-def local_state(path):
-    """(data rows, time column, newest timestamp) of a local CSV, in one pass over its records."""
+def local_state(path, snapshot=False):
+    """(data rows, time column, newest timestamp) of a local CSV, in one pass over its records. snapshot (coverage.csv's
+    interval): a table of things rewritten whole, judged by retrieved_at although it has a date column. Session 30026:
+    energy_projects' date is a plant's own day, to 2039, so a copy of 5 November read as ahead of GitHub's later one for
+    six weeks and the project map drew November's queue positions."""
     import csv
     with open(path, encoding="utf-8", newline="") as f:
         reader = csv.reader(ln for ln in f if not ln.startswith("#"))
         head = next(reader, [])
-        col = next((c for c in TIME_COLUMNS if c in head), None)
+        col = "retrieved_at" if snapshot and "retrieved_at" in head else next((c for c in TIME_COLUMNS if c in head), None)
         k = head.index(col) if col else None
         n, newest = 0, None
         for rec in reader:
@@ -333,10 +336,11 @@ def main(argv=None, cloud_reader=None, restorer=None):
     lic = dict(zip(cov["table"], cov["license"]))
     os.makedirs(OUT, exist_ok=True)
     local, cols = {}, {}
+    snapshots = set(cov.loc[cov["interval"] == "snapshot", "table"]) if "interval" in cov.columns else set()
     for t in cov["table"]:
         path = os.path.join(OUT, t + ".csv")
         if os.path.exists(path):
-            n, col, newest = local_state(path)
+            n, col, newest = local_state(path, snapshot=t in snapshots)
             local[t], cols[t] = (n, newest), col
     cloud = cloud_reader(list(cov["table"]), lic, cols, log)
     unread = [t for t in cov["table"] if t not in cloud]

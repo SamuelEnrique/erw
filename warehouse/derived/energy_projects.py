@@ -84,6 +84,12 @@ QUEUE_ISOS = ["ercot", "caiso", "nyiso", "miso", "spp", "isone"]
 REQUIRED = ["eia860m_operating_generators", "eia860m_planned_generators"]
 QUEUES = [f"{i}_interconnection_queue" for i in QUEUE_ISOS]
 INPUTS = REQUIRED + QUEUES
+# Session 30026 (chain 970): two queues are left out on every machine, as GitHub's runner has left them out since October
+# (it cannot pull them), so that the table is the same wherever it is built. The words go into the table's header.
+LEFT_OUT = {
+    "miso_interconnection_queue": "left out: requests to MISO are paused since 4 October 2026 while its terms are reviewed",
+    "nyiso_interconnection_queue": "left out: NYISO's legal notice grants no reuse",
+}
 
 EXTRA = ["project_id", "kind", "technology_group", "mw", "state", "county", "geo_precision", "geo_note",
          "operator_role", "date", "date_kind", "technology", "source_status", "source_table", "proposed_date"]
@@ -367,8 +373,8 @@ def main():
     os.makedirs(ip.LOG_DIR, exist_ok=True)
     run_id = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     log = ip.Log(os.path.join(ip.LOG_DIR, f"energy_projects_{run_id}.log"))
-    have = lambda n: os.path.exists(os.path.join(ip.OUT_DIR, n + ".csv"))  # noqa: E731
-    absent = [n for n in INPUTS if not have(n)]
+    have = lambda n: n not in LEFT_OUT and os.path.exists(os.path.join(ip.OUT_DIR, n + ".csv"))  # noqa: E731
+    absent = [n for n in INPUTS if not have(n) and n not in LEFT_OUT]
     present_queues = [q for q in QUEUES if have(q)]
     # session 18: some queues absent, the rest present: build from what is here
     partial = bool(present_queues) and all(have(n) for n in REQUIRED)
@@ -385,7 +391,7 @@ def main():
         if absent and not partial:
             raise RuntimeError(f"input tables absent: {absent}")
         inputs = REQUIRED + present_queues
-        missing_q = [(q, absent_reason(q)) for q in QUEUES if q not in present_queues]
+        missing_q = [(q, LEFT_OUT.get(q) or absent_reason(q)) for q in QUEUES if q not in present_queues]
         for q, why in missing_q:
             log(f"ABSENT input {q}: {why}; the table is built from the other queues")
             print(f"::warning::energy_projects: {q} absent ({why}); built from {len(present_queues)} queues")

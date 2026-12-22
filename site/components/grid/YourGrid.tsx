@@ -1,3 +1,4 @@
+import { QUEUE_ADDRESS } from "@/lib/queueaddress";
 import { AskErcotLink } from "@/components/AskErcotLink";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { Cite } from "@/components/Cite";
@@ -347,7 +348,13 @@ function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; revi
     // session 9811: a held grid's queue positions never reach the page (lib/supabase.ts heldRowId); its cell says why
     queue = <span className="text-muted" role="status" data-license-held={`${g.iso}'s interconnection queue`} title={licenseTitle("energy_projects")}>{LICENSE_NEEDED}</span>;
   } else if (!d.queue.length) {
-    queue = <NotYet what={`${g.iso}'s interconnection queue in the live set`} where={`${g.iso} publishes it`} href="https://www.eia.gov/electricity/data/eia860m/" />;
+    // session 30026: the queue is held, so an empty read is not "not in the warehouse yet"; the address is the queue's own
+    const at = QUEUE_ADDRESS[g.queue_table.split("_")[0]];
+    queue = (
+      <p className="border border-dashed border-rule bg-panel px-3 py-2 text-sm text-muted" role="status">
+        No position of {g.iso}&apos;s interconnection queue could be read for this page.{at ? <> {g.iso} publishes the queue: <a href={at} className="break-all">{at}</a>.</> : null}
+      </p>
+    );
   } else {
     const techs = Array.from(new Set(d.queue.map((q) => q.tech ?? "unknown")));
     const rows = techs.map((t) => {

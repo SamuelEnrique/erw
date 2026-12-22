@@ -37,6 +37,7 @@ Session 18: GitHub run 4 failed twice over: "sources: CSV 100, Supabase 101" (a 
 left sources.csv stayed in Supabase, as sources were only upserted) and pg_database_size
 300.6 MB, over max_mb (the series table held 62,631 dead row versions). Deleting from and
 compacting the shared database is left to a person: every run now names the stale sources,
+--prune-source NAME deletes one such source by name and nothing else (session 30026).
 --prune deletes them and the rows of every table in coverage.csv no live-set rule matches,
 and --vacuum-full compacts the shape tables through SUPABASE_DB_URL (only VACUUM FULL
 shrinks pg_database_size). The scheduled run passes neither flag.
@@ -733,7 +734,16 @@ def sources_held(want, n, stale, prune):
     person deletes (load.py --prune, session 18). A hold with the names, not a failure. None when it is anything else."""
     if prune or not stale or n != want + len(stale):
         return None
-    return f"sources: {len(stale)} in Supabase and not in sources.csv ({', '.join(stale[:3])}); only a person prunes them (load.py --prune)"
+    return f"sources: {len(stale)} in Supabase and not in sources.csv ({', '.join(stale[:3])}); only a person prunes them (load.py --prune, or --prune-source NAME)"
+
+
+def sources_to_prune(stale, asked, registry):
+    """Session 30026: the sources --prune-source may delete: asked for by name, in Supabase (stale) and gone from
+    sources.csv. A name sources.csv still has stops the load before anything is written."""
+    kept = sorted(set(asked) & set(registry))
+    if kept:
+        raise SystemExit(f"--prune-source: sources.csv still has {kept}; nothing loaded")
+    return [s for s in stale if s in set(asked)]
 
 
 def gate(probe=None, url=None):
@@ -922,6 +932,10 @@ def main(argv=None):
     ap.add_argument("--prune", action="store_true",
                     help="session 18: also delete sources gone from sources.csv and the rows of tables "
                          "no live-set rule matches; for a person to run, never the schedule")
+    ap.add_argument("--prune-source", action="append", default=[], metavar="NAME",
+                    help="session 30026: delete this one source from Supabase, by its exact name (repeatable), and only when "
+                         "sources.csv no longer has it; nothing else is pruned. Works with --only, so a machine whose other "
+                         "tables differ from coverage.csv can do it. For a person to run, never the schedule")
     ap.add_argument("--vacuum-full", action="store_true",
                     help="session 18: after loading, VACUUM FULL the shape tables through SUPABASE_DB_URL "
                          "(a direct Postgres connection; locks each table for seconds) and measure again. "
@@ -938,6 +952,8 @@ def main(argv=None):
         lock.require(what="the Supabase load")
     now = pd.Timestamp.now(tz="UTC")
     loaded_at = now.strftime(TS_FMT)
+    if args.prune_source:
+        sources_to_prune([], args.prune_source, pd.read_csv(os.path.join(ROOT, LIVE["sources"]), dtype=str, keep_default_na=False)["source"])
     cov = pd.read_csv(os.path.join(ROOT, LIVE["catalogue"]), dtype=str, keep_default_na=False)
     lic = dict(zip(cov["table"], cov["license"]))
     plan = select_live()
@@ -1126,6 +1142,11 @@ def main(argv=None):
     # run; only --prune (run by a person, never by the schedule) deletes it.
     stale = [r["source"] for r in client.table("sources").select("source").execute().data
              if r["source"] not in set(reg["source"])]
+    named = sources_to_prune(stale, args.prune_source, reg["source"])
+    if named:
+        client.table("sources").delete().in_("source", named).execute()
+        stale = [s for s in stale if s not in named]
+        print(f"sources: deleted {len(named)} asked for by name, no longer in {LIVE['sources']}: {named}")
     if stale and not args.prune:
         print(f"sources: {len(stale)} in Supabase but not in {LIVE['sources']}: {stale[:5]} "
               "(run load.py --prune to delete them)")
