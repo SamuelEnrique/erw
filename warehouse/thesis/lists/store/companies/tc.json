@@ -585,18 +585,18 @@
     }
    ],
    "role": {
-    "value": "Makes SUGAR and Interconnect, software that automates the studies grid operators and developers run before a plant connects; it has modeled more than 2,000 generation and storage projects",
+    "value": "Makes SUGAR, software with which grid operators run connection studies faster. The Southwest Power Pool and the Midcontinent ISO have deployed SUGAR, the company says. A customer quoted on its page says that a step in building the study model, which took three to four weeks and up to two months, now takes about a week or less",
     "pages": [
-     "https://pearlstreettechnologies.com/"
+     "https://pearlstreettechnologies.com/transmission-providers/"
     ],
-    "said": "Pearl Street’s software solutions SUGAR™ and Interconnect® empower transmission providers, project developers, and other stakeholders to overcome the interconnection backlog. ... 500+ GW contracted by ISOs to automate interconnection processes ... Modeled more than 2000 generation and storage projects",
+    "said": "SUGAR™ helps transmission providers manage an increasing volume of interconnection applications by accelerating time-consuming study processes. ... Follow the lead of SPP and MISO, both of which have deployed SUGAR™ ... Previously it would take our engineers, using the brute-force engineering judgment method, three to four weeks, up to two months, to get these models to a solved, converged state. Pearl Street can do that for us in about a week or less.",
     "publisher": "Pearl Street Technologies",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -898,7 +898,7 @@
     "class": "grant or award"
    },
    "gaps": [
-    "status: not looked at again in this fill: the store's cell stands"
+    "status: its about, careers, lab and news pages, all read 22 December 2026: none says who owns it"
    ],
    "leads": [
     {
@@ -928,18 +928,18 @@
     }
    ],
    "role": {
-    "value": "Makes the software in which most U.S. regional grid operators take in and manage requests to connect power plants and loads, from start to finish. It is being deployed to more than 70 transmission owners and utilities, and the company is investing an additional USD 100 million in it, supported by a USD 45 million federal matching grant",
+    "value": "Makes GridInterConnect, software in which transmission providers run requests to connect from application to commissioning. The company says that it can bring delays in the queue down from 30 months to 12 or less",
     "pages": [
-     "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition"
+     "https://www.gridunity.com/gridinterconnect-for-transmission"
     ],
-    "said": "October 13, 2026 ... The GridUnity platform manages generation and load interconnection end-to-end, across both transmission and distribution. ... The platform is used by the majority of U.S. ISOs/RTOs and is being deployed to more than 70 transmission owners and utilities ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy.",
+    "said": "GridInterConnect for Transmission Streamlining Transmission Interconnection from Request to Commissioning Drive interconnection queue delays down from 30 to 12 months or less with GridUnity's data-driven Interconnection solutions. ... from application submission through study and final commissioning",
     "publisher": "GridUnity",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_v12",
+     "by": "second reader, tc 3",
      "day": "2026-12-22"
     },
-    "as_of": "2026-10-13"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -1453,18 +1453,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes an advanced conductor that it says gives a line 2 to 3 times more capacity; Montana-Dakota Utilities used it to reconductor 11 miles of 230 kV line without modifying the towers",
+    "value": "Makes an advanced conductor that it says gives a line 2 to 3 times more capacity. It says that Montana-Dakota Utilities finished rewiring 11 miles of 230 kV line with it a year ahead of schedule and saved 40% of the estimated construction cost",
     "pages": [
      "https://tsconductor.com/"
     ],
-    "said": "TS Conductor is the most capital-efficient path to 2–3× more capacity. ... Montana-Dakota Utilities (MDU) – Napoleon to Heskett DETAILS MDU completed a 11-mile reconductoring project on a 230kV line, avoiding all structure modifications required by ACSS.",
+    "said": "TS Conductor is the most capital-efficient path to 2-3× more capacity. ... Montana-Dakota Utilities (MDU) - Napoleon to Heskett DETAILS MDU completed a 11-mile reconductoring project on a 230kV line ... The project saved 40% on estimated construction costs. Reconductoring was completed a year ahead of schedule",
     "publisher": "TS Conductor",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 3",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   {
@@ -1919,15 +1919,15 @@
    "name": "CTC Global",
    "status": null,
    "owner": {
-    "value": "Endeavour Capital and Greenbelt Capital Partners",
+    "value": "Greenbelt Capital Partners, among others",
     "pages": [
-     "https://www.greenbeltcapital.com/news/ctc-global-strategic-investment.html"
+     "https://www.greenbeltcapital.com/portfolio.html"
     ],
-    "said": "Endeavour Capital (“Endeavour”) and Greenbelt Capital Partners (“Greenbelt”) (collectively, the “Investors”) are pleased to announce the close of a strategic investment in CTC Global Corporation",
+    "said": "Greenbelt Capital Partners portfolio ... CTC Global Advanced conductors for high-voltage transmission cables enabling grid modernization and capacity expansion.",
     "publisher": "Greenbelt Capital Partners",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, tc 1",
+     "by": "second reader, tc 3",
      "day": "2026-12-22"
     },
     "as": "investors"
@@ -1951,7 +1951,7 @@
     "class": "equity round"
    },
    "gaps": [
-    "status: its own site (its robots file cannot be read) and its investor's pages: neither says private or listed in words"
+    "status: its own site cannot be read; Greenbelt lists it in its portfolio on 22 December 2026 and does not say private"
    ],
    "leads": [],
    "role": {
@@ -2142,7 +2142,7 @@
  "plants": [],
  "gaps": [
   "Grid United: round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
-  "GridUnity: status: not looked at again in this fill: the store's cell stands",
-  "CTC Global: status: its own site (its robots file cannot be read) and its investor's pages: neither says private or listed in words"
+  "GridUnity: status: its about, careers, lab and news pages, all read 22 December 2026: none says who owns it",
+  "CTC Global: status: its own site cannot be read; Greenbelt lists it in its portfolio on 22 December 2026 and does not say private"
  ]
 }
