@@ -17,7 +17,7 @@
 | a8, b9 | Papers named without an address; Finviz weak | Mended in part: each one sentence with paper and month, no figure, one line at the end; Divert's row no longer rests on one. Finviz and its class action notice are out. An address is not given, by the brief |
 | a9, b9 | Dense; section 7 repeats finding 6 | Mended in part: page one about 650 words from 825, with fewer figures; the text stays near 7,500 words, as new facts took the room |
 | a10 | Waste Pro, PSI Fuels, Archaea's capacity, co-chief, Clean Energy's finance chief, non-binding relief, Enbridge and Divert, Viridi's credits, a project counted as a purchase | Mended, each in its place |
-| a10 | Trillium not named | Stays: no page read for this report names it |
+| a10 | Trillium not named | Stays: none of the passages gathered for this niche names it |
 | b wants | Separations beside RINs made; who earns from the limit; dates ahead; cost of money in one place | All four in |
 
 **What my own reading added**
