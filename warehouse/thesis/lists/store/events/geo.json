@@ -470,6 +470,55 @@
    }
   },
   {
+   "date": "2026-11-24",
+   "what": "US geothermal plants had 2,713.9 MW of net summer capacity in service at the end of September 2026, 30.0 MW more than a month before, by the count of the Energy Information Administration. The net change over the past 12 months was also 30.0 MW.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01",
+     "title": "Electric Power Monthly, Table 6.1, Electric Generating Summer Capacity Changes (MW), August 2026 to September 2026",
+     "page_age": "",
+     "passages": [
+      "Data for September 2026 Release Date: November 24, 2026 ... Table 6.1. Electric Generating Summer Capacity Changes (MW), August 2026 to September 2026 ... Net Change in Capacity - Current Month and Prior Periods ... Geothermal Utility Scale Facilities 2,683.9 30.0 0.0 2,713.9 30.0 30.0 30.0 0.0 60.0 0.0 0.0 0.0 60.0 2,713.9 2,773.9"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, geo_v16",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Data for September 2026 Release Date: November 24, 2026 ... Table 6.1. Electric Generating Summer Capacity Changes (MW), August 2026 to September 2026 ... Net Change in Capacity - Current Month and Prior Periods ... Geothermal Utility Scale Facilities 2,683.9 30.0 0.0 2,713.9 30.0 30.0 30.0 0.0 60.0 0.0 0.0 0.0 60.0 2,713.9 2,773.9",
+   "checked": {
+    "by": "second reader, geo_v16",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-24",
+    "what": "Plants report plans to add 60.0 MW in the 12 months after September 2026, which would bring the total to 2,773.9 MW.",
+    "pages": [
+     "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01"
+    ],
+    "said": "Changes in and Total Net Summer Capacity -- Outlook Based on Reports to EIA ... Geothermal Utility Scale Facilities 2,683.9 30.0 0.0 2,713.9 30.0 30.0 30.0 0.0 60.0 0.0 0.0 0.0 60.0 2,713.9 2,773.9",
+    "publisher": "U.S. Energy Information Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, geo_v16",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-19",
    "what": "Fervo Energy was sued in a securities class action, Nikolov v. Fervo Energy Company, in the federal court for the Southern District of Texas, by buyers of its shares who allege that the documents of its public offering misled them on production temperatures, water loss, drilling costs and transmission capacity. The shares had closed as low as USD 7.79 on 5 November 2026, against an offering price of USD 27.00.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1286,7 +1335,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v9",
+      "by": "second reader, geo_v15",
       "day": "2026-12-22"
      }
     }
@@ -1298,21 +1347,21 @@
    "read": "2026-12-22",
    "said": "Published on 06 Oct 2026 ... reveals that Fervo has failed to disclose existential issues related to inconsistent production temperatures and premature thermal decline, excessive water loss, seismicity-related equipment damage, transmission capacity, and ballooning costs.",
    "checked": {
-    "by": "second reader, geo_v9",
+    "by": "second reader, geo_v15",
     "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-11-10",
-    "what": "Fervo's next quarterly report does not mention the short seller's report. It says that Fervo was not then a party to any material legal proceedings, and it names premature thermal decline of the wells among the risks to its output.",
+    "date": "2026-11-19",
+    "what": "A securities class action was filed on 19 November 2026 by buyers of the shares sold in the public offering. The law firm that tells of it says the complaint counts the report among the disclosures after which the shares fell.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm"
+     "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html"
     ],
-    "said": "We are not currently a party to any material legal proceedings. ... Our GeoBlocks may suffer an unexpected decline in the capacity of their respective geothermal wells ... If well performance degradation occurs due to any of (or a combination of) premature thermal decline, production rate decline, changes in injectivity",
-    "publisher": "Fervo Energy (SEC filing)",
+    "said": "The federal securities class action was filed on November 19, 2026 ... According to the complaint, the truth emerged through a series of disclosures that drove FRVO stock down more than 71% below its $27.00 IPO price: October 6, 2026 Investigative Report: Short-seller and investigative research firm Morpheus Research published a report",
+    "publisher": "Hagens Berman, a law firm that seeks clients for the suit",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v9",
+     "by": "second reader, geo_v15",
      "day": "2026-12-22"
     }
    }

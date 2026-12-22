@@ -1,0 +1,7 @@
+{"by": "second reader, geo v15", "day": "2026-12-22",
+ "marks": {
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": ""},
+  "e2": {"mark": "wrong", "why": "The first sentence stands, but the last says more than the table: the 30.0 under Past 12 Months is in the block 'Net Change in Capacity', additions less reductions, and the only gross additions column is for September, so the page does not say nothing else was added in the past 12 months. Right would be: 'US geothermal plants had 2,713.9 MW of net summer capacity in service at the end of September 2026, 30.0 MW more than a month before, by the count of the Energy Information Administration. The net change over the past 12 months was also 30.0 MW.'"},
+  "e2.state": {"mark": "right", "why": ""}
+ }}

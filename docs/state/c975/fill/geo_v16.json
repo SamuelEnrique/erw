@@ -1,0 +1,32 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "by": "session 31008, in the second reader's words",
+ "day": "2026-12-22",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-11-24",
+   "what": "US geothermal plants had 2,713.9 MW of net summer capacity in service at the end of September 2026, 30.0 MW more than a month before, by the count of the Energy Information Administration. The net change over the past 12 months was also 30.0 MW.",
+   "kind": "record or published count",
+   "parties": "Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01",
+   "title": "Electric Power Monthly, Table 6.1, Electric Generating Summer Capacity Changes (MW), August 2026 to September 2026",
+   "publisher": "U.S. Energy Information Administration",
+   "said": "Data for September 2026 Release Date: November 24, 2026 ... Table 6.1. Electric Generating Summer Capacity Changes (MW), August 2026 to September 2026 ... Net Change in Capacity - Current Month and Prior Periods ... Geothermal Utility Scale Facilities 2,683.9 30.0 0.0 2,713.9 30.0 30.0 30.0 0.0 60.0 0.0 0.0 0.0 60.0 2,713.9 2,773.9",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-24",
+    "what": "Plants report plans to add 60.0 MW in the 12 months after September 2026, which would bring the total to 2,773.9 MW.",
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01",
+    "publisher": "U.S. Energy Information Administration",
+    "said": "Changes in and Total Net Summer Capacity -- Outlook Based on Reports to EIA ... Geothermal Utility Scale Facilities 2,683.9 30.0 0.0 2,713.9 30.0 30.0 30.0 0.0 60.0 0.0 0.0 0.0 60.0 2,713.9 2,773.9"
+   }
+  }
+ ]
+}

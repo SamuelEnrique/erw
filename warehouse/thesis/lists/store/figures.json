@@ -65,6 +65,10 @@
  ],
  "geo": [
   {
+   "date": "2026-11-24",
+   "event": "US geothermal plants had 2,713.9 MW"
+  },
+  {
    "date": "2026-11-09",
    "event": "Fervo Energy reported an expected total cost"
   },
@@ -95,10 +99,6 @@
   {
    "date": "2026-11-30",
    "event": "Ormat Technologies announced an agreement to acquire from affiliates"
-  },
-  {
-   "date": "2026-12-16",
-   "event": "The Department of Energy's Office of Energy Dominance"
   }
  ],
  "rng": [
