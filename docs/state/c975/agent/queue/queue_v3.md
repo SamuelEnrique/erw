@@ -1,6 +1,6 @@
 # Projects that leave the US interconnection queue: who goes, what it costs, and who is left with the bill
 
-Geography United States | written 22 December 2026 | 126 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 22 December 2026 | 124 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 ## 1. The market on one page
 
@@ -44,7 +44,7 @@ Withdrawal covers three things, and a national total mixes them.
 
 It can also happen later. PJM closed its old queue, and the projects in it had to apply again by 27 April 2026. GridTracker therefore calls most of the May wave administrative. The other causes it names for the 144 GW that left in April and May are study groups of MISO and of the Southwest Power Pool [S34].
 
-**The exit is older than the record.** Of the 55.5 GW that GridTracker counted for two weeks of August 2026, Los Angeles, with 27 projects and 14.8 GW, was a late record: 24 had left between February and June. BPA's part was 24.7 GW in 58 projects, all from its first group study [S28]. Lists can also turn back: in November GridTracker counted 32 BPA requests as active again, without saying which [S46].
+**The exit is older than the record.** Of the 55.5 GW that GridTracker counted for two weeks of August 2026, Los Angeles, with 27 projects and 14.8 GW, was a late record: 24 had left between February and June. BPA's part was 24.7 GW in 58 projects, all from its first group study [S28].
 
 ### Who goes, and at what stage
 
@@ -89,8 +89,8 @@ The removals turned on paperwork and models, not on cost: a transformer rating, 
 
 ### What a developer can do instead of leaving
 
-- **Use a connection that exists.** Surplus service adds a project where service is already secured. It made up 17 of 72 new requests, for 1.76 GW, in GridTracker's issue of 29 July 2026, a possible sign, it says, that developers want a way round long studies and upgrade bills [S124]. In September it called this path viable and faster [S121].
-- **Ask for time.** On 22 January 2026 FERC let Greenswitch Wind, in Illinois, start 16 months later, by 15 April 2029, and Byron Solar, in Minnesota, two years later, by 1 September 2029 [S130][S131]. Without that the operator would have had to end their agreements.
+- **Use a connection that exists.** Surplus service adds a project where service is already secured. It made up 17 of 72 new requests, for 1.76 GW, in GridTracker's issue of 29 July 2026, a possible sign, it says, that developers want a way round long studies and upgrade bills [S124].
+- **Ask for time.** On 22 January 2026 FERC let Greenswitch Wind, in Illinois, start 16 months later, by 15 April 2029, and Byron Solar, in Minnesota, two years later, by 1 September 2029 [S130][S131].
 - **Take a faster track.** In June 2026 FERC accepted an expedited track in PJM with stricter tests of readiness, and found its projects less likely to be speculative and withdraw [S41]. Public interest organizations have asked for a rehearing, which PJM answered in July [S42].
 
 ## 4. What leaving costs one project
@@ -145,7 +145,7 @@ Sources: [S58], with the sums as RWE stated them, [S47] and [S55]. No finding of
 
 The operator put the rises at Gaston and Bethel down to other projects' exits [S47]. At 75.3% and 57.7% both pass the 25% test of the national rule and BPA's 40% test, but in their own group no free exit was left after the last decision point [S47].
 
-Murphy and Bells left, their owner said, because a change in the tax credits made both uneconomic. Their deposits go first to upgrades that the exits left short of money; what remains is paid back in proportion [S55]. The sum in the table is the most they can lose, not a known loss.
+The deposits of Murphy and Bells go first to upgrades that the exits left short of money; what remains is paid back in proportion [S55]. The sum in the table is the most they can lose, not a known loss.
 
 Two projects that stayed, and got more time, say what they had spent on development: Byron Solar over USD 5.3 million, Greenswitch Wind about USD 12.5 million [S131][S130].
 
@@ -331,8 +331,6 @@ GridTracker put the queue at 1,919 GW at the end of June [S34] and at about 2.00
 
 Source: [T1]. The US row holds every region, those not shown included. It counts areas with full status records only, so its active total is below the lab's 2,061 GW.
 
-Of these four regions ERCOT built the most of what was asked for from 2011 to 2018 and lost the least; California lost most of 2023.
-
 ### What falls due
 
 | Date | What happens | What hangs on it |
@@ -388,7 +386,7 @@ BPA, a federal agency in the Pacific Northwest, runs the third queue followed he
 | LandGate | Subsidiary [S39] | Wood Mackenzie, purchase announced on 24 June 2026 [S38] | Capacity studies at grid points [S92] | None applies |
 | Cleanview | Private [S94] | Its staff in part; calls itself bootstrapped [S94] | Data on planned and operating grid projects [S132] | None applies |
 | GridTracker | No listing found; ownership not published | Run by CS Technology Ventures, LLC [S96] | Daily records of more than 50 operators and utilities; supplies Berkeley Lab [S95] | No round found |
-| Enverus | Private [S104] | Private equity funds of Blackstone, which agreed on 6 August 2025 to buy it from Hellman & Friedman and Genstar Capital [S104] | Energy data; owns Pearl Street and, since 16 December 2026, the adviser Grid Strategies [S74][S5] | That buyout, no sum given |
+| Enverus | Private [S104] | Private equity funds of Blackstone, which agreed on 6 August 2025 to buy it from Hellman & Friedman and Genstar Capital [S104] | Energy data; owns Pearl Street and, since 16 December 2026, the adviser Grid Strategies [S74][S5] | That buyout; Enverus spoke in December 2026 of "the backing of Blackstone" [S5] |
 | E Source | Private [S111] | Align Capital Partners [S111] | Serves utilities; bought Aneden, engineers to operators and developers, in August 2026 [S111][S112] | None applies |
 
 ### Developers whose projects left or were removed
@@ -427,7 +425,6 @@ None of these pages gives a valuation or a purchase price.
 
 | Date | Measure | What it does | Where it stands |
 |---|---|---|---|
-| 1 October 2025 | BPA's withdrawal charge | 10% or 20% of network upgrades, capped | In force, with rates approved on an interim basis; the present group has not reached the stage where it starts [S69][S13] |
 | 13 March 2026 | FERC on the Southwest Power Pool's Consolidated Planning Process | One entry charge per MW toward the grid; its security is not refunded after the decision point | Accepted, with a condition [S117] |
 | 6 June 2026 | Federal court on IRS Notice 2025-42 | Struck down the notice that let most wind and solar projects show a start only by physical work, not by spending | Vacated in full and sent back; the agency may adopt new guidance, and none was seen [S114] |
 | 18 June 2026 | FERC's orders to all six regional operators under it on large loads | Each is to defend or mend its rules for connecting large loads [S28][S40] | All six have answered [S19]; no ruling on the proposals was seen |
@@ -435,7 +432,6 @@ None of these pages gives a valuation or a purchase price.
 | 31 July 2026 | Court of Appeals on FERC's Order No. 2023 | Upheld group studies, deposits and rising fines for leaving | Petitions denied [S33] |
 | 4 August 2026 | FERC on CAISO's queue changes | Extended a test that a project is commercially ready to more projects; kept the duty to repay upgrades | In force from 5 August [S31][S32] |
 | 8 October 2026 | Texas rule on large loads, section 25.194 | Security of USD 50,000 per MW or the share of upgrades, if greater; part is lost on a late exit, by class | In force [S21] |
-| 5 November 2026 | Texas draft of one standard agreement for large loads | A load more than 24 months behind its schedule would see its capacity given to others [S16] | Not adopted; comments closed on 14 December [S17] |
 | 23 November 2026 | CAISO's next queue rules | No more waiting for a project not allotted grid capacity at its first request; it may ask again | Before FERC; effect asked for 12 February 2027 [S14] |
 | 3 December 2026 | Bipartisan American Affordability and Jobs Act, section 2106 | A fixed fee per MW published in advance, a single decision point, security that is not refunded, and penalties after the full cost is known; section 2110 orders a second rule, on automated studies | Law; FERC's rule is due within 18 months, the operators' filings within two years, unless FERC finds a present process compliant [S10][S11] |
 
@@ -496,8 +492,6 @@ None of these pages gives a valuation or a purchase price.
 - S12: Bonneville Power Administration, Generator Interconnection Phase Two Cluster Study Begins Dec. 1, 2026. https://www.bpa.gov/energy-and-services/transmission/notices/20261120-generator-interconnection-phase-two-cluster-study-begins-dec-1-2026
 - S13: Bonneville Power Administration, status page of the Transition Cluster Study, updated 2 December 2026. https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process
 - S14: California ISO, Interconnection Process Enhancements 5.0 and Interconnection Service Capacity and Deliverability Retention, Tariff Amendment, Docket No. ER27-620. https://www.caiso.com/documents/nov-23-2026-tariff-amendment-interconnection-process-enhancements-5-interconnection-service-capacity-and-deliverability-retention-er27-620.pdf
-- S16: Public Utility Commission of Texas, Request for Comments on the Standardized Large Load Interconnection Agreement, 5 November 2026, Project No. 59999. https://interchange.puc.texas.gov/Documents/59999_4_1699922.PDF
-- S17: Public Utility Commission of Texas, list of filings in Project No. 59999, to 14 December 2026. https://interchange.puc.texas.gov/search/filings/?ControlNumber=59999
 - S18: GridTracker (Interconnection.fyi), newsletter of 5 November 2026: queue update. https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from
 - S19: GridTracker (Interconnection.fyi), newsletter of 2 December 2026. https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew
 - S20: GridUnity, page of 13 October 2026: GridUnity is named Clean Energy Company of the Year by the Alliance for Climate Transition. https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition

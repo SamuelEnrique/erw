@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 23:34 UTC, 22 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 23:51 UTC, 22 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -204,6 +204,14 @@ fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdal
    The same question holds for a company's own release that we can read only as a copy on a finance site, because its publisher refuses
    our reader. On 18 November Fervo said it had signed for 105 MW more transmission, 505 MW in all, from 2028, subject to approvals. The report leaves it out,
    and leaves out the older line it overtakes. I suggest: yes, when two copies agree, marked "copy of the release".
+
+   The same holds for crude exports: only the press gives the day (5 November) and the cost (USD 1 billion) of Blue Marlin's license, the one offshore
+   port approved this year. Its government page and its owner's site refuse our reader. Both readers of version 3 put this first.
+   And for coal: only the press reports that a court approved the sale of the Pleasants plant in November. The reports give such a turn in one
+   sentence, with the paper and the month, and no sum.
+
+One smaller point. Uranium's prices for enrichment, and one forecast of its need, come from companies' own filings that quote paid price
+services (UxC, TradeTech). I left them in, because the filing is the page we cite. If you want only figures the companies own, say so and they go.
 
 ## Sources that need permission
 
