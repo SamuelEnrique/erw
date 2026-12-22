@@ -961,6 +961,13 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertNotIn("Beta", got)
         self.assertIn("up to approximately USD 35 million", R.lead_of_rows([row("Beta", "federal award", "up to approximately 35 million USD")], lambda *_: None)["text"])
 
+    def test_a_sum_a_page_writes_out_whole_is_the_same_sum(self):
+        import run as R
+        f = R.tb.written_whole
+        self.assertTrue(f("6.3", "USD 6.3 million", ["an award of $6,300,000 to Blade"]))
+        self.assertFalse(f("6.3", "USD 6.3 million", ["an award of $6,300,000,000 to Blade"]))
+        self.assertFalse(f("6.3", "6.3 MW", ["an award of $6,300,000 to Blade"]))
+
     def test_a_role_does_not_say_its_kind_twice(self):
         f = lambda k, v: SR.kind_said_once({"kind": k, "value": v})["value"]      # noqa: E731
         self.assertEqual(f("Buyer", "Buyer: its datacenters in New Mexico take the power."), "Its datacenters in New Mexico take the power.")

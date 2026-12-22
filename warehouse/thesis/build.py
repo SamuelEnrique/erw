@@ -505,6 +505,16 @@ company and the agency as the investor, never the reverse; a law or a program is
 # checks
 # ---------------------------------------------------------------------------------------------
 
+def written_whole(n, text, pool):
+    """Chain 975 (geothermal try 3: three research awards of "6.3 million" lost beside a page's "$6,300,000"): a number the text gives
+    in millions or billions and a cited page writes out whole."""
+    m = re.search(rf"(?<![\d.]){re.escape(str(n))}\s*(million|billion)\b", text, re.I)
+    if not m:
+        return False
+    whole = round(float(str(n).replace(",", "")) * (1e6 if m.group(1).lower() == "million" else 1e9))
+    return any(re.search(rf"(?<![\d,.]){whole:,}(?![\d,]*\d)", str(t)) for t in pool or [])
+
+
 def check_numbers(r, text, ids, log, where):
     """The text with every number not found in the cited sources replaced by "not confirmed"."""
     import ask as chat_ask
@@ -519,7 +529,7 @@ def check_numbers(r, text, ids, log, where):
     # chain 905 (time-to-connect run f622a6: "... CLAI Ventures, 9Zero (not confirmed: 9)"): a name that begins with its
     # digits (9Zero, 8 Rivers' "8Rivers", 3Degrees) is a name, not a figure
     ident |= set(re.findall(r"\b(\d+)[A-Z][a-z]+\b", text))
-    bad = [b for b in bad if b.replace(",", "") not in ident]
+    bad = [b for b in bad if b.replace(",", "") not in ident and not written_whole(b, text, pool)]
     figures = [n for n in re.findall(r"\d[\d,.]*", text) if n.rstrip(".,").replace(",", "") not in ident]
     if bad and pool and "fact" in where and len({b.rstrip(".,") for b in bad}) >= len({f.rstrip(".,") for f in figures}):
         log(f"    {where}: no number in it is in the cited sources {bad[:6]}; written as not confirmed")
