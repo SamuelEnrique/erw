@@ -1,0 +1,30 @@
+{
+ "kept": 54,
+ "dropped": [
+  {
+   "id": "c3.role",
+   "claim": "Fermi America: what it does in the niche: Plans about 17 GW of power, a large gas plant included, for a data center campus in Texas, delivered behind the meter on a private grid on the site; it signed its first customer, for 222 MW, in August 2026 (as of 2026-08-10)",
+   "mark": "wrong",
+   "why": "The first customer is gone: Fermi's release of 12 November 2026 (https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm) says Fermi and TensorWave have terminated the 222 MW lease signed in August 2026 and that the company is pre-lease, with an unnamed hyperscaler's agreements for 600 MW ahead of a lease; the 17 GW, the gas plant and the private grid still stand."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-03-05: Crux, a finance platform for clean energy, estimated that developers had secured the tax credits for about 170 GW of wind and solar by an early start of construction: 147 GW of solar and 23 GW of wind.",
+   "mark": "wrong",
+   "why": "5 March 2026 is only the 'Last updated' day of a Crux blog post that repeats the figure from an earlier report; Crux's own Q&A last updated 24 February 2026 (https://www.crux.com/blog/the-state-of-clean-energy-finance-in-2025-q-a-with-cruxs-katie-bays) already gives it, as what 'will be safe harbored' by mid-2026, not as already secured."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Fermi America signed the first binding lease at Project Matador, its data center campus in Texas: TensorWave, an AI cloud provider, takes 222 MW for 15 years. The company plans about 17 GW of power there, delivered behind the meter on a private grid that it builds and runs on the site.\" is still open as of 2026-08-10: The lease still depends on project guaranties and financing, and the larger campus on further customers. About 6 GW of the 17 GW had permits.",
+   "mark": "wrong",
+   "why": "The lease no longer waits on guaranties and financing: Fermi's release of 12 November 2026 (https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm) says the TensorWave lease of August 2026 and the AMD credit support tied to it are terminated."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2025-11-18: Clean Wisconsin, the Natural Resources Defense Council and the Sierra Club asked the U.S. Court of Appeals for the D.C. Circuit to set aside FERC's approval of the Midcontinent ISO's fast study of new power plants, the Expedited Resource Addition Study.",
+   "mark": "wrong",
+   "why": "The page names no court: it says only that a lawsuit was filed that day challenging FERC's approval, and the words 'Court of Appeals' or 'D.C. Circuit' stand nowhere on it; the parties, the day and the study are right."
+  }
+ ],
+ "pointers": []
+}

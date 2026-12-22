@@ -1968,6 +1968,161 @@
     },
     "as_of": "2024-02-12"
    }
+  },
+  {
+   "name": "Neara",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://neara.com/resources/press/neara-raises-90-million-to-solve-the-global-infrastructure-crisis-with-ai/"
+    ],
+    "said": "today announced it has closed an AUD 90 million Series D funding round ... The round was led by TCV, a leading global growth equity firm",
+    "publisher": "Neara",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "TCV, Partners Group, EQT, Square Peg Capital and Skip Capital",
+    "pages": [
+     "https://neara.com/resources/press/neara-raises-90-million-to-solve-the-global-infrastructure-crisis-with-ai/"
+    ],
+    "said": "The round was led by TCV ... Returning investors included Partners Group, EQT, Square Peg Capital, and Skip Capital",
+    "publisher": "Neara",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series D, AUD 90 million",
+    "pages": [
+     "https://neara.com/resources/press/neara-raises-90-million-to-solve-the-global-infrastructure-crisis-with-ai/"
+    ],
+    "said": "10 February 2026 ... today announced it has closed an AUD 90 million Series D funding round ... The round was led by TCV ... Returning investors included Partners Group, EQT, Square Peg Capital, and Skip Capital",
+    "publisher": "Neara",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    },
+    "date": "2026-02-10",
+    "kind": "Series D",
+    "amount": "AUD 90 million",
+    "investors": "TCV, which led it, with Partners Group, EQT, Square Peg Capital and Skip Capital",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes digital models of power networks with which utilities find unused capacity on the lines they have and speed up the connection of renewable plants; Southern California Edison and CenterPoint Energy are among its US customers",
+    "pages": [
+     "https://neara.com/resources/press/neara-raises-90-million-to-solve-the-global-infrastructure-crisis-with-ai/"
+    ],
+    "said": "10 February 2026 ... identifying significant underutilised existing network capacity, accelerating new network infrastructure and renewable generation connections ... partnerships with global utilities, including Southern California Edison and CenterPoint Energy, in the United States.",
+    "publisher": "Neara",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-02-10"
+   }
+  },
+  {
+   "name": "Gridsight",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+    ],
+    "said": "today announced it has raised a US$26 million Series B led by Insight Partners, with participation from Galvanize and existing investors Airtree, Energy Transition Ventures and Aera VC.",
+    "publisher": "Gridsight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Insight Partners, Galvanize, Airtree, Energy Transition Ventures and Aera VC",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+    ],
+    "said": "led by Insight Partners, with participation from Galvanize and existing investors Airtree, Energy Transition Ventures and Aera VC",
+    "publisher": "Gridsight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series B, USD 26 million",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+    ],
+    "said": "Sept. 1, 2026 ... today announced it has raised a US$26 million Series B led by Insight Partners, with participation from Galvanize and existing investors Airtree, Energy Transition Ventures and Aera VC.",
+    "publisher": "Gridsight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    },
+    "date": "2026-09-01",
+    "kind": "Series B",
+    "amount": "USD 26 million",
+    "investors": "Insight Partners, which led it, with Galvanize, Airtree, Energy Transition Ventures and Aera VC",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells software that shows utilities how much spare capacity their networks have, mostly to connect new demand and small plants; Xcel Energy and United Illuminating are US customers",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+    ],
+    "said": "Sept. 1, 2026 ... connecting a surge of data centers, EVs and distributed energy resources ... Our platform helps utilities quantify that capacity, connect customers faster ... Gridsight is already working with leading US utilities, including Xcel Energy and United Illuminating, an Avangrid subsidiary.",
+    "publisher": "Gridsight",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-09-01"
+   }
+  },
+  {
+   "name": "Fermi America",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/correction-from-source-fermi-announces-binding-lease-agreement-with-tensorwave-1205913"
+    ],
+    "said": "Fermi Inc. (NASDAQ:FRMI)(LSE:FRMI), operating as Fermi America",
+    "publisher": "Fermi America",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, tc 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "NASDAQ: FRMI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
   }
  ],
  "plants": [],

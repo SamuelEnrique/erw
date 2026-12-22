@@ -1,0 +1,24 @@
+{
+ "kept": 36,
+ "dropped": [
+  {
+   "id": "c2.owner",
+   "claim": "Wink to Webster Pipeline LLC: is owned by A joint venture; MPLX holds 16% of it, through W2W Holdings LLC",
+   "mark": "wrong",
+   "why": "It names one partner of several, and not the largest it could: the Plains report on this same sheet gives Plains 17% of Wink to Webster Pipeline LLC, and Energy Transfer's report for 2025 gives it 5%; MPLX's page gives only MPLX's own 16% indirect interest, held through its half of W2W Holdings."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The Energy Department asked for bids to borrow up to 40 million barrels from the Strategic Petroleum Reserve, to be delivered in November and December 2026. Its four earlier exchanges had awarded more than 133 million barrels, to be paid back with 25% more.\" was followed on 2026-10-29: The department awarded more than 40 million barrels, which completed the release of 172 million.",
+   "mark": "wrong",
+   "why": "The page says the awards of 29 October complete the department's commitment to release 172 million barrels, not that the release was complete: by the page of 29 September this crude was to be delivered in November and December."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-12-08: DHT Holdings registered 16,925,281 of its shares for sale by their holders, the number it had just paid for ten contracts for new very large crude carriers. At the average share price of 3 December 2026, USD 22.14, they were worth about USD 374.7 million (computed).",
+   "mark": "wrong",
+   "why": "The page cited, a filing-fee table, gives the 16,925,281 shares, USD 22.14 and USD 374.7 million, but nothing of ten contracts or of what the shares paid for; the prospectus in the same filing (form424b7.htm) says they were issued on 8 December for all the shares of ten companies, each holding a contract for one new very large crude carrier."
+  }
+ ],
+ "pointers": []
+}

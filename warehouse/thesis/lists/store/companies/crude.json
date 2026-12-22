@@ -1734,6 +1734,134 @@
     },
     "as_of": "2026-11-20"
    }
+  },
+  {
+   "name": "S&P Global",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/64040/000110465926129710/tm2629623d6_8k.htm"
+    ],
+    "said": "Common stock (par value $1.00 per share) SPGI New York Stock Exchange",
+    "publisher": "S&P Global (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: SPGI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Through Platts, publishes Dated Brent, the price that around two-thirds of the world's oil trade refers to, and counts cargoes of WTI Midland, a US crude, in it from the June 2023 deliveries on.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/platts-to-include-us-wti-midland-in-brent-complex-to-strengthen-pricing-benchmarks-into-the-future-301563954.html"
+    ],
+    "said": "Platts, part of S&P Global Commodity Insights, today announced that it will reflect cargoes of WTI Midland crude oil in its Dated Brent, Cash BFOE and all related assessments across the Brent complex with effect from June 2023 cargo deliveries. ... Dated Brent price assessments, the benchmark for North Sea light sweet crude and reference point for around two-thirds of the world's oil trade.",
+    "publisher": "S&P Global (release)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2022-06-08"
+   }
+  },
+  {
+   "name": "Wink to Webster Pipeline LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "indirect equity interests in unconsolidated entities including, but not limited to, BridgeTex Pipeline Company, LLC, Capline Pipeline Company LLC, Diamond Pipeline LLC, Eagle Ford Pipeline LLC, Eagle Ford Terminals Corpus Christi LLC, Saddlehorn Pipeline Company, LLC, White Cliffs Pipeline, L.L.C. and Wink to Webster Pipeline LLC.",
+    "publisher": "Plains All American Pipeline (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: the second reader marked what was found wrong: It names one partner of several, and not the largest it could: the Plains report on this same sheet gives Plains 17% of Wink to Webster Pipeline LLC, and Energy Transfer's report for 2025 gives it 5%; MPLX's page gives only MPLX's own 16% indirect interest, held through its half of W2W Holdings.",
+    "round: not found on a primary page"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Owns most of the Wink to Webster pipeline, which takes crude from the Permian Basin to the Houston and Galveston markets, about 1.5 million barrels a day in all.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
+    ],
+    "said": "which in turn owns 100% of certain segments of the W2W Pipeline and a 71% UJI in the segment from Midland, Texas to Webster, Texas. The W2W Pipeline originates in the Permian Basin in West Texas and transports crude oil to multiple destinations in the Houston and Galveston market areas. The pipeline system provides approximately 1.5 million barrels per day of crude oil capacity",
+    "publisher": "Plains All American Pipeline (10-K)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-31"
+   }
+  },
+  {
+   "name": "Blue Marlin Offshore Port LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm"
+    ],
+    "said": "Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K, list of subsidiaries)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Energy Transfer",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm"
+    ],
+    "said": "Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K, list of subsidiaries)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Plans a crude export port about 99 miles off Cameron Parish, Louisiana, that would load very large crude carriers one at a time, up to about 2 million barrels a day.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14336.htm"
+    ],
+    "said": "approximately 99 statute miles off the coast of Cameron Parish, Louisiana ... would allow for up to one Very Large Crude Carrier (VLCC) or other crude oil carrier to moor ... The maximum volume of loading VLCCs or other crude oil carriers would be approximately 2 million barrels per day, 365 days per year.",
+    "publisher": "Maritime Administration and US Coast Guard (Federal Register)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude 2",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-07-16"
+   }
   }
  ],
  "plants": [
@@ -1938,6 +2066,8 @@
  ],
  "gaps": [
   "STAX Engineering: owner: not looked at again in this fill: the store's cell stands",
-  "Japan Invest 2 LLC: status: the bank calls it a US company set up with its equity and does not say who holds the rest"
+  "Japan Invest 2 LLC: status: the bank calls it a US company set up with its equity and does not say who holds the rest",
+  "Wink to Webster Pipeline LLC: owner: the second reader marked what was found wrong: It names one partner of several, and not the largest it could: the Plains report on this same sheet gives Plains 17% of Wink to Webster Pipeline LLC, and Energy Transfer's report for 2025 gives it 5%; MPLX's page gives only MPLX's own 16% indirect interest, held through its half of W2W Holdings.",
+  "Wink to Webster Pipeline LLC: round: not found on a primary page"
  ]
 }
