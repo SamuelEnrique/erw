@@ -410,6 +410,10 @@ class ThePage(unittest.TestCase):
     def test_the_page_face_carries_no_method(self):
         face = src("site", "components", "board", "BoardView.tsx") + src("site", "components", "board", "Workbench.tsx") + src("site", "app", "board", "page.tsx")
         shown = re.sub(r"(?m)^\s*//.*$", "", face)                 # the code's own comments are not on the page
+        # session 30037 (row C990-8): one fold is allowed, the tables and their licenses, which stood open above the first price
+        licenses = '<Fold label="Tables and licenses" value={`${new Set(TABLES).size} tables`}><TableLicenses tables={TABLES} /></Fold>'
+        self.assertEqual(shown.count(licenses), 1)
+        shown = shown.replace(licenses, "")
         for word in ("methodology", "limitation", "disputed", "What is on this board", "<Fold", "SourceLine"):
             self.assertNotIn(word, shown, word)
         self.assertIn('"/data/methods/price_board"', shown)
