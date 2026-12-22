@@ -30,6 +30,14 @@ const ISO: Record<string, { name: string; hub: string; grid: string }> = {
   nyiso: { name: "NYISO", hub: "N.Y.C. (zone J)", grid: "/grid?grid=nyiso" },
   spp: { name: "SPP", hub: "SPP North Hub", grid: "/grid?grid=spp" },
 };
+// Session 30031 (row C990-25): the one hub this view compares for each grid, by its code in the tables. The tables also
+// hold CAISO's NP15 (session 49) and ERCOT's Houston and North load zones (session 7052) for the bill's page. The view
+// left out NP15 alone, so three bars and three rows read "ERCOT" and three heat maps "ERCOT HB_HUBAVG", each with
+// another place's figures. A place added to the tables later stays out by itself
+const MAIN_HUB: Record<string, string> = {
+  ercot: "ercot:HB_HUBAVG", caiso: "caiso:TH_SP15_GEN-APND", isone: "isone:.H.INTERNAL_HUB", miso: "miso:INDIANA.HUB",
+  nyiso: "nyiso:N.Y.C.", spp: "spp:SPPNORTH_HUB",
+};
 const { mw: MW, loadFactor: LF, days: DAYS, share: SHARE } = DEFAULTS;
 
 function Tier() {
@@ -58,8 +66,7 @@ export async function GridsView() {
   const d = got.ok ? got.data : { monthly: [], profile: [], carbon: [] };
   const find = (rows: SeriesRow[], entity: string, variable: string, m: string) =>
     rows.find((r) => r.entity === entity && r.variable === variable && month(r.ts_utc) === m);
-  // session 49: CAISO's NP15 is in the table for PG&E's bill (/learn/bill); the ISO comparison keeps each ISO's main hub
-  const entities = [...new Set(d.monthly.map((r) => r.entity))].filter((e) => e !== "caiso:TH_NP15_GEN-APND")
+  const entities = [...new Set(d.monthly.map((r) => r.entity))].filter((e) => MAIN_HUB[isoOf(e)] === e)
     .sort((a, b) => Object.keys(ISO).indexOf(isoOf(a)) - Object.keys(ISO).indexOf(isoOf(b)));
   const monthsOf = (e: string) => new Set(d.monthly.filter((r) => r.entity === e && r.variable === "rt_load_weighted").map((r) => month(r.ts_utc)));
   // the ranked month (session 49, now that iso_hub_prices_history holds a year of every hub): the latest month complete
