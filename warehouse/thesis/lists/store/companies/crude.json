@@ -35,15 +35,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs the Enbridge Ingleside Energy Center near Corpus Christi, the largest crude export terminal by volume in North America, which loads about 25% of the crude exported from the US Gulf Coast. Enbridge gave its export capacity as 2.4 million barrels a day in July 2026.",
+    "value": "Owns the Enbridge Ingleside Energy Center near Corpus Christi, the largest crude export terminal by volume in North America, which loads about 25% of the crude exported from the US Gulf Coast. It can export 2.4 million barrels a day over 4 berths, 2 of which take very large crude carriers. Enbridge also runs the Gray Oak pipeline, which can carry 1,020,000 barrels a day to Corpus Christi, and holds 68.5% of it, with 30% of the Cactus II pipeline.",
     "pages": [
      "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf"
     ],
-    "said": "Last Updated: July 28, 2026 ... EIEC is the largest crude oil export terminal by volume in the North America, loading an average of 25% of all U.S. Gulf Coast crude exports every year. ... Export capacity: 2.4 million barrels per day",
+    "said": "Last Updated: July 28, 2026 ... Enbridge has a 30% ownership interest in the pipeline. ... The 850-mile Gray Oak crude oil pipeline, operated by Enbridge ... Average annual capacity: 1,020,000 bpd to Corpus Christi ... Ownership: Enbridge (68.5%). ... EIEC is the largest crude oil export terminal by volume in the North America, loading an average of 25% of all U.S. Gulf Coast crude exports every year. ... Export capacity: 2.4 million barrels per day ... 4 deep-water vessel berths, 2 of which can handle Very Large Crude Carriers (VLCCs)",
     "publisher": "Enbridge",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v10",
+     "by": "second reader, crude_v17",
      "day": "2026-12-22"
     },
     "as_of": "2026-07-28"
@@ -118,15 +118,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Moves crude oil by pipeline and through its marine terminals, which handled 926 thousand barrels a day in the third quarter of 2026, against 720 thousand a year before. Volumes at the terminal it calls EHT rose by 163 thousand barrels a day.",
+    "value": "Moves crude oil by pipeline and through its marine terminals, which handled 926 thousand barrels a day in the third quarter of 2026, against 720 thousand a year before, and 974 thousand over the first nine months, against 757 thousand.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm"
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm"
     ],
-    "said": "Total crude oil pipeline volumes were 2.7 MMBPD in the third quarter of 2026 ... Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025. ... Crude oil marine terminal volumes at EHT increased 163 MBPD.",
-    "publisher": "Enterprise Products Partners (release)",
+    "said": "Crude oil pipeline transportation volumes (MBPD) 2,679 2,631 2,785 2,581 Crude oil marine terminal volumes (MBPD) 926 720 974 757",
+    "publisher": "Enterprise Products Partners (10-Q)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v14",
+     "by": "second reader, crude_v17",
      "day": "2026-12-22"
     },
     "as_of": "2026-09-30"
@@ -1513,22 +1513,22 @@
     "class": "debt"
    },
    "gaps": [
-    "status: the Japan Bank for International Cooperation's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with the bank's equity and do not say what share the bank holds or who holds the rest, so private, state-owned or subsidiary cannot be told apart"
+    "status: the bank calls it a US company set up with its equity and does not say who holds the rest"
    ],
    "leads": [],
    "role": {
-    "value": "A US company set up with equity from the Japan Bank for International Cooperation to invest in a US crude transport and export project. The bank raised the ceiling of its loan to it in October 2026, from about USD 138 million to about USD 283 million; with private banks beside it the whole is about USD 850 million.",
+    "value": "A US company set up with equity from the Japan Bank for International Cooperation. It puts money into a crude export terminal to be built in deep water off Texas, where very large crude carriers could berth and load directly: one of the first projects under the strategic investment initiative of the United States and Japan. The bank does not name the terminal.",
     "pages": [
-     "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html"
+     "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html"
     ],
-    "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project",
+    "said": "May 1, 2026 ... Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. ... The loan is intended to provide the funds necessary for JI2 to invest in a crude oil transportation and export infrastructure project for industrial use. This project constitutes one of the first batch of projects under the Strategic Investment Initiative ... This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs).",
     "publisher": "Japan Bank for International Cooperation",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v13",
+     "by": "second reader, crude_v17",
      "day": "2026-12-22"
     },
-    "as_of": "2026-11-13"
+    "as_of": "2026-05-01"
    }
   },
   {
@@ -1579,6 +1579,147 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-09-09"
+   }
+  },
+  {
+   "name": "SPOT Terminal Services LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231xexx211.htm"
+    ],
+    "said": "LIST OF SUBSIDIARIES ... SPOT Terminal Services LLC Texas Enterprise Products Operating LLC - 100%",
+    "publisher": "Enterprise Products Partners (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Enterprise Products Partners",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231xexx211.htm"
+    ],
+    "said": "LIST OF SUBSIDIARIES ... SPOT Terminal Services LLC Texas Enterprise Products Operating LLC - 100%",
+    "publisher": "Enterprise Products Partners (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Held the federal license of April 2024 for the Sea Port Oil Terminal, a crude export port planned off Brazoria County, Texas. It told the government on 30 November 2026 that it would not go ahead, and the license ended on 11 December 2026. Nothing was built.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm"
+    ],
+    "said": "The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026. ... On November 30, 2026, MARAD received written notification from the licensee, SPOT, of its decision not to proceed with the project and its request to surrender its license to own, construct, and operate the Sea Port Oil Terminal deepwater port--a crude oil export deepwater port ... off the coast of Brazoria County, Texas. Construction and operation of the deepwater port never commenced. MARAD has approved the surrender of the April 8, 2024, deepwater port license",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-17"
+   }
+  },
+  {
+   "name": "Texas GulfLink LLC",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.crestafunds.com/sentinel-midstreams-texas-gulflink-deepwater-port-receives-approval-from-u-s-maritime-administration/"
+    ],
+    "said": "Sentinel is the parent company of the deepwater port license applicant, Texas GulfLink, LLC.",
+    "publisher": "Sentinel Midstream (release on Cresta Fund Management's site)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Sentinel Midstream",
+    "pages": [
+     "https://www.crestafunds.com/sentinel-midstreams-texas-gulflink-deepwater-port-receives-approval-from-u-s-maritime-administration/"
+    ],
+    "said": "Sentinel is the parent company of the deepwater port license applicant, Texas GulfLink, LLC.",
+    "publisher": "Sentinel Midstream (release on Cresta Fund Management's site)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Applied in 2019 for a federal license for a deepwater port off Brazoria County, Texas, that would export oil. In 2026 an appeals court found that the government had wrongly left the port's offshore pipeline out of the area it set for the application. On 18 December 2026 the Maritime Administration marked the area out again, with the pipeline in it, and called for rival applications, which must be announced by 16 February 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+    ],
+    "said": "must file with MARAD a notice of intent to file an application not later than February 16, 2027. ... On May 30, 2019, MARAD and the U.S. Coast Guard (USCG) received an application from Texas GulfLink ... for the export of oil ... did not include the entirety of the proposed deepwater port's offshore pipeline ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline ... off the coast of Brazoria County",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-18"
+   }
+  },
+  {
+   "name": "Frontline",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://data.sec.gov/submissions/CIK0000913290.json"
+    ],
+    "said": "Frontline plc, CIK 913290 ... tickers: FRO",
+    "publisher": "US Securities and Exchange Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE: FRO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns very large crude carriers and smaller tankers. On the spot market its very large crude carriers earned USD 148,500 a day in the third quarter of 2026, and it had 68% of their spot days of the fourth quarter booked at USD 562,600 a day by 20 November.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm"
+    ],
+    "said": "20 November 2026 ... Achieved average daily spot time charter equivalent earnings (\"TCEs\")2 for VLCCs, Suezmax tankers and LR2/Aframax tankers in the third quarter of 2026 of $148,500 ... TCE currently contracted % Covered ... Q4 2026 ... VLCC - Spot TCE 131,500 148,500 152,700 562,600 68%",
+    "publisher": "Frontline (release for the third quarter of 2026)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v17",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-20"
    }
   }
  ],
@@ -1784,6 +1925,6 @@
  ],
  "gaps": [
   "STAX Engineering: owner: not looked at again in this fill: the store's cell stands",
-  "Japan Invest 2 LLC: status: the Japan Bank for International Cooperation's releases of 1 May, 14 August and 13 November 2026 call it a US company set up with the bank's equity and do not say what share the bank holds or who holds the rest, so private, state-owned or subsidiary cannot be told apart"
+  "Japan Invest 2 LLC: status: the bank calls it a US company set up with its equity and does not say who holds the rest"
  ]
 }
