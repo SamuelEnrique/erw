@@ -261,3 +261,34 @@ added, 11 of them from 6 new pages). Two new readers read each alone (`pellets_s
   without table bars), and the pellets editor cut the fourth series for room. Neither new reader of pellets named
   the missing series; both passed the trends line on the three that remain.
 
+## 9. A second pass: the editor reads as the next reader first
+
+Brief: `docs/state/c995/mend_brief2.md` (half one, six things to search and read before mending; half two, mend
+from the two newest verdicts and from half one). Results: `docs/state/c995/agent/pellets_agent3.md` with
+`pellets_mend2_notes.md` (232,249 tokens, 30 minutes, 21 searches before refusal) and `lng_agent3.md` with
+`lng_mend2_notes.md` (368,187 tokens, 40 minutes, 8 searches before refusal, about 40 pages read directly). Two new
+readers read each alone (`pellets_solo5.md`, `pellets_solo6.md`, `lng_solo5.md`, `lng_solo6.md`).
+
+| Report | Version 1 | Version 2 | Version 3 | Searches the last two readers had |
+|---|---|---|---|---|
+| LNG export terminals | 7, 8 | 7, 7 | 8, 8 | 13, 1 |
+| Wood pellets | 8, 7 | 7, 7 | 7, 7 | 24, 22 |
+
+- What half one found that no reader had named. LNG: lenders' margins published for three companies where the
+  report said one; a second published fee; three agreements no reader had listed (the list went from 11 rows and
+  16.6 Mt/y to 18 and 23.8); the three-year repair figure dating from 22 September. Pellets: the December edition
+  of the UK generation table (plant biomass level with a year earlier in January to September 2026); new buyers in
+  US customs (Poland, Italy, France); the July price issue opened by the editor itself; the bond's coupon.
+- LNG version 3: both readers pass all seven lines, find no figure, date, status or row wrong, and put what remains
+  "between this and a 9". One reader listed the names of the files in the verdicts folder while checking that it
+  existed and says it opened none.
+- Pellets version 3: both pass all seven lines and find no fact wrong (about 40 and 45 checked). What remains is
+  the reasoning of first-page findings 2, 5 and 7, and a seller silent since December 2024.
+- All sixteen solo readings of agent-written reports say show; twelve are 7 and four are 8.
+- Searches and score, the sixteen: the four 8s came from readers with 19, 1, 13 and 1 searches; the twelve 7s
+  from readers with 13, 12, 5, 21, 11, 8, 27, 30, 21, 16, 24 and 22. Three of four 8s at 13 searches or fewer;
+  five of twelve 7s at 13 or fewer. The numbers are too few to settle it and enough to say it.
+- Tokens for the whole course. LNG: writer 157,896, first editor 196,450, second editor 368,187, and six solo
+  readers at 177,827 to 245,185 each: about 2.0 million with six readers. Pellets: 345,684, 203,822, 232,249 and
+  six readers summing to 1,214,540: 1,996,295.
+

@@ -13,8 +13,11 @@ readers. All ten forwarded the other report and none the tool's. Then agents wro
 eight more fresh readers each read one of those reports alone, as your bar asks: 7, 7, 7, 8, 8, 7, 7, 7. The tool's
 own reports of the same four niches, read alone, had 6, 6, 6.5, 6.5, 6, 6, 5, 5. **So the honest size of the gain
 is a point to a point and a half: from 6 to 7, with every reader saying show and none finding a blocking fault.
-And it stops at 7.** The two nearest reports were then mended once from their readers' lists and read by four new
-readers: 7, 7, 7, 7. Of twelve readings alone, ten are 7 and two are 8, and no report has two readers at 8.
+One pass alone stays at 7.** The two nearest reports were then mended twice, each time from new readers' lists,
+and read alone by new readers after each pass. After one pass: 7, 7, 7, 7. After a second pass, in which the editor
+first reads as the next reader will: wood pellets 7 and 7, **LNG export terminals 8 and 8. That is the first report
+to meet your bar, two fresh readers at 8 who saw it alone** (`docs/state/c995/agent/lng_agent3.md`). It took a
+writer, two editors and six readers, about two million tokens, and the same course left pellets at 7.
 
 ## A. Why it stays at 6
 
@@ -116,9 +119,33 @@ new readers then read each mended report alone (`docs/state/c995/mend_brief.md`,
 - **They are of one kind: the report is behind the day it is read on**, or says "not given" of what one search
   gives. A store gathered once and a writer held to it cannot see this. A reader with thirty searches always can.
 - **The scale itself matters.** The readers' brief says "7 or more means SHOW" and says nothing of what an 8 is.
-  Ten of twelve fresh readers gave exactly 7: show, with a list. Each of the two 8s sits beside a 7 from the other
-  reader of the same report. On this instrument an 8 and a 7 are within its noise, and "two readers at 8" is
-  partly a matter of which two readers.
+  Ten of these twelve fresh readers gave exactly 7: show, with a list. Each of the two 8s sat beside a 7 from the
+  other reader of the same report, and neither report kept its 8 at the next reading. One 8 is within the noise.
+
+**A second pass of another kind made one.** The next editor was told to be the next reader first
+(`docs/state/c995/mend_brief2.md`): put every first-page finding against anything later from its own publisher,
+find the latest issue of every dated source, read the five main companies' last ninety days, search for the deals
+the year's list lacks, test every "not given" that is left, and read what each divided figure's top and bottom
+include. Then mend. Two new readers read each result alone.
+
+| Report | First version | After one pass | After the second | The second pass |
+|---|---|---|---|---|
+| LNG export terminals | 7, 8 | 7, 7 | **8, 8** | 368,000 tokens, 40 minutes; 26 faults named, 24 mended in full or part; about 40 facts added; the year's agreements from 11 to 18 |
+| Wood pellets | 8, 7 | 7, 7 | 7, 7 | 232,000 tokens, 30 minutes; 20 named, 17 mended; about 24 facts added |
+
+- **LNG at 8 and 8:** one reader put about 45 facts against their pages and the other read 44 pages; neither found
+  a figure, a date, a status or a row wrong, or a blocking fault. What they put between it and a 9 is the writer's, and small: a published return and a spot
+  fee on cited pages left unused, one key point that undercounts the owners' money against the report's own
+  tables, two events outside the events list.
+- **Pellets at 7 and 7, with no fact found wrong** in about 45 checked at source. Its faults moved, from missing
+  facts, to stale ones, to the reasoning of three first-page findings (a delivered price set against a price at the
+  port; a rise measured from a trough year; a bond that was shelved counted as priced). The market itself is thin:
+  the largest seller has published nothing since December 2024, and no editor can find what is not there.
+- **A doubt about the 8s that I have not removed.** This session's allowance of web searches was spent when the
+  two LNG readers ran: they had 13 searches and 1, and read 22 and 44 pages directly. Across the sixteen solo
+  readings, three of the four 8s came from readers with 13 searches or fewer, and five of the twelve 7s. A reader who searches less finds
+  less that is missing. A third reader of the same version, started when the allowance had come back, is
+  reported below.
 
 ## What each costs for one report
 
@@ -127,7 +154,9 @@ new readers then read each mended report alone (`docs/state/c995/mend_brief.md`,
 | The pipeline's writing calls (4 to 7 calls) | about 73,000 to 154,000 in and 6,000 to 14,000 out, ten niches' last tries, counted at four characters a token | The paid runs of 14 December cost USD 0.77 each on average; the plan with the store is USD 1.00 |
 | An agent with the store and the tables | 158,000 to 353,000, four reports (LNG 158,000; geothermal 208,000; pellets 346,000; EV 353,000), 21 to 43 minutes each, as this session counts an agent's tokens | One pass, no second try |
 | One mending pass by an agent, from two to four verdicts | 196,000 and 204,000, 50 and 31 minutes | Did not raise the score |
-| One cold reader with thirty searches, as a gate | 172,000 to 245,000 | Twelve readers of one report each |
+| A second pass, the editor reading as the next reader first | 368,000 and 232,000, 40 and 30 minutes | LNG to 8 and 8; pellets stayed at 7 and 7 |
+| One cold reader with thirty searches | 172,000 to 245,000 | Sixteen readers of one report each |
+| **The whole course for one report: writer, two readers, editor, two readers, second editor, two readers** | **about 2.0 million each (LNG and pellets)** | Three versions; about three hours end to end when the steps run one after another |
 
 Both ways need the store first, and its cost is the same for both. The pipeline's low price a run is not its price
 a report: chain 975 ran each niche six times, with a mend of the code between, to reach 6.3.
@@ -148,17 +177,19 @@ a report: chain 975 ran each niche six times, with a mend of the code between, t
 5. **On 4 January, sell reports, not a button.** A box that writes any niche in minutes cannot be promised by
    then: no paid run can be tested before 1 January, and the launch audit already holds the tool back. A report on
    a niche whose store is built can be: written by an agent, checked, read cold, mended, and dated.
-6. **Decide what the bar is, because no report meets "two readers at 8, read alone" today**, and one mending pass
-   did not bring one there. What the evidence supports for 4 January is a report that twelve of twelve cold readers
-   would show, with no blocking fault, at 7. If the bar stays at 8, the reader's brief should first say what an 8
-   is, or the bar cannot be told from noise.
+6. **The bar can be met, at about two million tokens a report and not every time.** One of two reports reached 8
+   and 8 after two passes; the other stayed at a 7 that every reader would show. So keep the bar for what carries
+   ERW's name on the first day, and show the LNG report's third version first. For the rest, decide whether "every
+   cold reader shows it, no blocking fault, no fact found wrong" is enough to sell, because that is what an agent
+   writer gives on every niche tried, and the 8 is not promised by any course tested here.
+7. **Fold the second editor's reading into the first writer's brief.** Being the next reader first is what moved
+   LNG. It belongs before the first reading, not after the fourth.
 
 What this gives up: a fixed price near a dollar a run, and the same layout every time. What I am not sure of:
-whether an 8 can be reached at all by reading and mending in turn. One pass did not. A second pass of another kind
-(the editor first reads as the next reader will: every first-page claim against anything later, every dated source
-against its latest issue) is running on the same two reports as this is written; its result is added below when
-it is in. Four niches of twelve were written this way. And an agent's cost varies more than a pipeline's: the four
-measured differ by more than two to one.
+whether LNG's 8 and 8 would stand with readers who had their full searches (see the doubt above and the check
+below); whether pellets is held at 7 by its thin market or by chance; and whether the course works on the eight
+niches not tried. Two reports went through it, and one arrived. And an agent's cost varies more than a pipeline's:
+the four first drafts differ by more than two to one.
 
 ## B. The investor's five minutes
 
