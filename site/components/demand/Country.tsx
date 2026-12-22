@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
@@ -574,7 +575,7 @@ export function Country({ q, index, fileOf, forecast = false }: { q: Q; index: I
         Source: EIA Form EIA-930, hourly demand by balancing authority and region (public domain){wSlots.length ? `; the weather view also from the weather record the files name${wSlots[0].file!.weather!.weather_table ? ` (table ${wSlots[0].file!.weather!.weather_table})` : ""}` : ""}
         {tables.length ? <>; ERW table{tables.length > 1 ? "s" : ""} {tables.map((t, i) => <span key={t}>{i ? ", " : ""}<SiteLink href={`/data#${t}`} className="font-mono" gate="plain">{t}</SiteLink></span>)}</> : null}
         {withFile.map((s) => (s.file!.built ? <span key={s.mark}>; the file of {s.name} built {s.file!.built.slice(0, 10)}</span> : null))}
-        {index?.built ? <>; the index built {index.built.slice(0, 10)}</> : null}. This page is in review and reads the site&apos;s own copies of the files.
+        {index?.built ? <>; the index built {index.built.slice(0, 10)}</> : null}.<InReview page="/demand" copy="the files" />
         {notes.map((m) => <span key={m}>{" "}<SiteLink href={`/data/methods/${m.replace(/^docs\/methods\//, "").replace(/\.md$/, "")}`}>The files&apos; method</SiteLink>.</span>)}
       </p>
     </div>

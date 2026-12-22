@@ -48,7 +48,7 @@ class TheTablesAreNotOnRedivis(unittest.TestCase):
 
     def test_the_shared_line_still_sends_other_pages_to_redivis(self):
         c = src("site", "components", "tool", "TableDownloads.tsx")
-        self.assertIn("every table is on <a href={site.redivis.url}>Redivis</a> (version 1 pending release)", c)
+        self.assertIn("tables are not offered as downloads yet", c)
 
 
 class TheLineSaysWhereTheFiguresAre(unittest.TestCase):

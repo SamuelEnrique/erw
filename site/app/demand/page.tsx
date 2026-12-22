@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Hint } from "@/components/demand/Hint";
@@ -168,7 +169,7 @@ function MeteredView({ q }: { q: Record<string, string | undefined> }) {
           ) : null}
 
           <DecisionsBlock id="7018-demand" title="Decisions on this page (each with its default and its source on hover)" items={DEMAND_DECISIONS} />
-          <SourceLine tables={[TABLE]} note={<>Derived from EIA Form EIA-930, hourly demand (public domain); built {file.built.slice(0, 10)}. This page is in review and reads the site&apos;s own copy of the table.</>} />
+          <SourceLine tables={[TABLE]} note={<>Derived from EIA Form EIA-930, hourly demand (public domain); built {file.built.slice(0, 10)}.<InReview page="/demand" copy="the table" /></>} />
         </div>
       </div>
     </div>

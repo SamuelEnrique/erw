@@ -32,7 +32,7 @@ export async function TableDownloads({ tables, missing }: { tables: string[]; mi
       ) : !shown.length ? (
         // session 333: a page none of whose tables is in the site's live catalogue (held for review, or public in the
         // warehouse and not loaded: /supply's) is not sent to /data, which lists none of them either
-        <span data-not-held="catalogue">this page&apos;s tables are not in the site&apos;s live set; every table is on <a href={site.redivis.url}>Redivis</a> (version 1 pending release)</span>
+        <span data-not-held="catalogue">this page&apos;s tables are not offered as downloads yet</span>
       ) : (
         shown.map((t, i) => (
           <span key={t} data-download-table={t}>
