@@ -798,16 +798,16 @@
     }
    ],
    "role": {
-    "value": "Has assembled nearly 20 geothermal projects in Idaho, Nevada, Utah, New Mexico and California, with more than 151,000 acres under lease.",
+    "value": "Has assembled nearly 20 geothermal projects in Idaho, Nevada, Utah, New Mexico and California, with more than 151,000 acres under lease. It plans enhanced geothermal systems, with wells more than 12,000 feet deep, and said in September 2026 that it had secured over 1 GW of interconnection queue positions that year.",
     "pages": [
      "https://invenergy.com/2026/09/24/tapping-the-earths-heat-a-qa-on-invenergys-geothermal-strategy-with-james-j-murphy/"
     ],
-    "said": "Invenergy has assembled a portfolio of nearly 20 geothermal projects across Idaho, Nevada, Utah, New Mexico, and California, representing multiple gigawatts of potential generating capacity or enough to power millions of homes. We're now one of the largest federal geothermal leaseholders in the country, with more than 151,000 acres under lease.",
+    "said": "September 24, 2026 ... Our approach involves drilling wells more than 12,000 feet down into granite formations ... The industry calls this an “enhanced geothermal system,” or EGS ... Invenergy has assembled a portfolio of nearly 20 geothermal projects across Idaho, Nevada, Utah, New Mexico, and California, representing multiple gigawatts of potential generating capacity or enough to power millions of homes. We’re now one of the largest federal geothermal leaseholders in the country, with more than 151,000 acres under lease. This year alone, we secured over a gigawatt of interconnection queue positions.",
     "publisher": "Invenergy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v17",
+     "day": "2026-12-22"
     },
     "as_of": "2026-09-24"
    }
@@ -1133,18 +1133,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "California utility that signed two contracts with Fervo totaling 320 MW, for power from an expansion that was planned for 2028 when the Energy Information Administration reported it in February 2026.",
+    "value": "California utility with contracts to buy geothermal power from Fervo Energy. Fervo said in November 2026 that it was renegotiating the delivery timing of certain of its contracts for Phase II of Cape Station, in Utah, with delivery expected in the early 2030s. It did not name the buyers concerned.",
     "pages": [
-     "https://www.eia.gov/todayinenergy/detail.php?id=67204"
+     "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm"
     ],
-    "said": "The company is planning further expansion in 2028 after signing two power purchase agreements totaling 320 MW with Southern California Edison.",
-    "publisher": "U.S. Energy Information Administration",
+    "said": "Separately, we are currently renegotiating the delivery timing under certain of our existing Cape Station Phase II PPAs, with delivery expected to occur in the early 2030s. ... Under our PPAs, including those with Southern California Edison, we are required to deliver product from our interconnection point to designated delivery points on the applicable transmission system",
+    "publisher": "Fervo Energy (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_v2",
+     "by": "second reader, geo_v17",
      "day": "2026-12-22"
     },
-    "as_of": "2026-02-19"
+    "as_of": "2026-11-10"
    }
   },
   {
@@ -1520,16 +1520,16 @@
     }
    },
    "owner": {
-    "value": "Backed by the Canada Growth Fund, the only backer named on the page",
+    "value": "Backed by OMV, which led its equity round of October 2023, with the Canada Growth Fund, Japan Energy Fund, Monaco Asset Management, Microsoft's Climate Innovation Fund, BDC, bp Ventures, Eversource Energy, Temasek and Vickers Venture Partners",
     "pages": [
-     "https://eavor.com/year-in-review-2025/"
+     "https://eavor.com/press-releases/capital-raise-of-182-million-confirms-eavor-as-the-leader-in-scalable-geothermal/"
     ],
-    "said": "supported by programs like the Canada Growth Fund (CGF) ... CGF first invested $90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise.",
+    "said": "The equity round was led by OMV AG, with participation from Canada Growth Fund (“CGF”), Japan Energy Fund, Monaco Asset Management and Microsoft’s Climate Innovation Fund. Existing investors BDC, bp Ventures, Eversource Energy, Temasek and Vickers Venture Partners contributed and supported the funding round, while Chubu Electric Power Co., Inc. completed the conversion of their debentures. ... Oct 25, 2023",
     "publisher": "Eavor Technologies",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
+     "by": "second reader, geo_v17",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
