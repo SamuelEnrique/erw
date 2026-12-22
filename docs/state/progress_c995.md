@@ -7,7 +7,7 @@ reads and tests, and builds nothing that lands. Branch `wip/c995-judgment` only,
 install, no build, never the whole test suite. Model spend: USD 0 (no model API; the readers are agents of this
 session).
 
-**If this window stops here:** (18:21, 22 December) All four parts are written and pushed, and the two checks of part A's own doubts are in the page. A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md` (evidence `docs/state/c995/part_a_account.md`). C: `docs/reviews/research-editor-proposal-2026-12-22.md`. D: `docs/reviews/review-2026-12-22-strangers.md`. The session report: `docs/state/c995/report.md`, with what is for Samuel's ruling and a "To finish". The page's first part is the whole answer on the Thesis Builder, with one table: agent-written reports read alone at 7 to 8 on six niches (thirty readings, all show), one report at Samuel's bar (LNG, 8 from six readers of six; read `docs/state/c995/agent/lng_agent4.md`), and no course that reaches 8 and 8 every time. Nothing is running and nothing is owed. To push: `bash docs/state/c995/push.sh` from the worktree's root.
+**If this window stops here:** (21:28, 22 December) Parts A to D are written and pushed (A and B: `docs/reviews/review-2026-12-22-thesis-judgment.md`, evidence `docs/state/c995/part_a_account.md`; C: `docs/reviews/research-editor-proposal-2026-12-22.md`; D: `docs/reviews/review-2026-12-22-strangers.md`; the session report `docs/state/c995/report.md`). The chain's second prompt (21:22) added E and F, and E is running: the table "Part E" below says, niche by niche, which version is the newest, who has read it and what is running. An editor or reader that was running when the window stopped has left nothing committed: its report or verdict, if it finished, is on disk under `docs/state/c995/agent/` or `verdicts/` and may be committed as it stands; if the file is not there, start that step again from the table (the editor's brief is `docs/state/c995/course_brief.md`, the reader's `docs/state/c995/solo_brief.md`, and the prompts are in the decisions below). F (`docs/reviews/review-2026-12-22-thesis-offer.md`) is not yet written. To push: `bash docs/state/c995/push.sh` from the worktree's root.
 
 ## The four parts
 
@@ -17,6 +17,26 @@ session).
 | B | The investor's five minutes: three investors open the best report | the same page | written, on the same page |
 | C | The research editor: what Samuel's yes and no have in common, a proposed standard, tested on thirty findings | `docs/reviews/` (a proposal beside the present standard) | written: proposal with the test's results (six markers, two versions of the gates) |
 | D | The stranger on 4 January: the launch audit's ready pages read by three strangers | one ranked list | written: `docs/reviews/review-2026-12-22-strangers.md` (first version of the audit, read at second hand) |
+
+<!-- part E table begins -->
+## Part E: the LNG course on five niches (second prompt, 21:22 UTC 22 December)
+
+The course: an editor reads the report as its next reader will, then mends (`docs/state/c995/course_brief.md` over
+`mend_brief2.md`); two fresh readers read the mended report, each alone (`solo_brief.md`); repeat until both give 8,
+or four editor's passes have been made on the report. Versions are `docs/state/c995/agent/<niche>_agent<N>.md`
+(`<niche>_agent.md` is the first), the readers' copy of each is under `docs/state/c995/blind/`, verdicts are
+`docs/state/c995/verdicts/<niche>_solo<N>.md`.
+
+| Niche | Before part E | Pass 1 | Pass 2 | Pass 3 | Pass 4 | Now |
+|---|---|---|---|---|---|---|
+| EV fast charging | written: 7, 7 | editor running since 21:24 | | | | `ev_agent2.md` being written |
+| Geothermal | written: 7, 7 | editor running since 21:24 | | | | `geo_agent2.md` being written |
+| Home solar | written: 8, 7; pass 1: 7, 7 | (made before) | editor running since 21:24 | | | `homesolar_agent3.md` being written |
+| Wood pellets | written: 8, 7; pass 1: 7, 7; pass 2: 7, 7 | (made before) | (made before) | not begun | | newest `pellets_agent3.md` |
+| Renewable diesel | written: 8, 7.5; pass 1: 8, 7; pass 2: 7.5, 7 | (made before) | (made before) | not begun | | newest `biodiesel_agent3.md` |
+
+Part F: `docs/reviews/review-2026-12-22-thesis-offer.md`, not yet written.
+<!-- part E table ends -->
 
 ## Decisions made without a person
 
@@ -40,6 +60,9 @@ session).
 | 15:26 | The yardstick is dropped, unread | Two reasons. Its question (can this reader give an 8 at all) was answered at 15:21 by the LNG report's 8 and 8. And nothing fitting could be reached: the agent found no open 2026 report of a research house on US LNG exports (one house's robots file bars this reader by name, another answered 403) and saved the nearest, the IEA's Global Gas Security Review 2026, 102 pages on the world's gas, which is another kind of document. Reading it under a brief written for a market report would measure the mismatch. The file stays outside git in `runs/c995/calib/` |
 | 15:49 | The second editor's reading was folded into the writer's brief (`agent_writer_brief2.md`: draft, be the next reader, rewrite; a page the writer opens may add to the store) and tried on two niches no agent had written: renewable diesel (the tool alone: 6 and 6 at its last tries) and home solar (6 and 6) | The course that reached 8 costs about two million tokens and three hours. If the same reading done once by the writer gets there in one pass, the cost falls to a writer and two readers. This is step 7 of the page, and it can be tested today |
 | 15:49 | A last narrow mend of the LNG report from its four verdicts, then two confirming readers; version 3 stays the report of record unless version 4 reads as well | What would be sold should not carry faults four readers named (a train's start that has slipped, two sales missing from a list). But a mend can break what was read, so it is read again before it replaces anything |
+| 21:23 | Part E's "four passes" are counted on the report, with the passes made before the second prompt: wood pellets and renewable diesel have had two, home solar one, EV fast charging and geothermal none | The prompt says "repeat to 8 and 8 or four passes" of the LNG course, and the LNG report's course is counted from its first editor |
+| 21:23 | A version that two readers both score 8 is read by two more fresh readers before it is called at the bar | About one fresh reader in five gives an agent-written report an 8 whatever is done to it (5 of 24); over fifteen pairs of readings a chance 8 and 8 is more likely than not. The LNG report was confirmed the same way |
+| 21:24 | Editors of part E are given the two pages the next reader is given, and are told to check every company and capital row and the last twelve months first, reading pages directly where they can | That is where every reader spends thirty searches; the search allowance is shared and the readers need it more. Editors are started in two groups for the same reason |
 
 ## Steps
 
