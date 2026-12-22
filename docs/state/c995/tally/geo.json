@@ -1,0 +1,108 @@
+{
+  "niche": "geo",
+  "verdicts": [
+    {
+      "file": "geo_t2_a.md",
+      "try": 2,
+      "reader": "a",
+      "decision": "NOT YET",
+      "score": 5.0,
+      "bar": {"1": "pass", "2": "fail", "3": "fail", "4": "fail", "5": "pass", "6": "pass", "7": "fail"},
+      "faults": [
+        {"n": 1, "class": "A", "part": "several", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "TerraWave's USD 22 million round dated 6 December not 3, investors called not disclosed though public (Square One Labs led, Ormat's venture arm in)."},
+        {"n": 2, "class": "B", "part": "several", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "Critical Energy's USD 22 million seed has no amount or capital row, though the cited home page headlines it; the row cites an unrelated release."},
+        {"n": 3, "class": "C", "part": "several", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "XGS Energy's round called not disclosed; USD 13 million in March 2025 is public. The row is eight months old, missing drilling and federal awards."},
+        {"n": 4, "class": "D", "part": "several", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "Capacity factor trend stops at December 2025 while EIA runs to September 2026 and shows a rise; the 'little changed' message no longer holds."},
+        {"n": 5, "class": "C", "part": "several", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "Amazon, the buyer behind Zanskar's 100 MW through NV Energy, is named nowhere, so the buyer picture is wrong."},
+        {"n": 6, "class": "C", "part": "several", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "The geothermal leasing act is cited as an enrolled bill with its date but never said to be law, signed on 3 December 2026."},
+        {"n": 7, "class": "C", "part": "several", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "Hephae's USD 17.8 million round is not named a Series A, its co-leads are absent, and 'conversion of SAFEs' sits in the investors column."},
+        {"n": 8, "class": "B", "part": "several", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "No cost figure anywhere, though the cited Fervo release gives USD per kW now, target and long term, plus contracted megawatts and revenue."},
+        {"n": 9, "class": "G", "part": "several", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "A filler Stage sentence; the Timing evidence bullets repeat the Stage paragraph; three companies' investor lists appear two or three times."},
+        {"n": 10, "class": "H", "part": "several", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "Broken or machine-made sentences: the Invenergy ownership line, the TerraWave and Hephae stub lines, an awkward trend title."},
+        {"n": 11, "class": "E", "part": "several", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "Trend 1's title says 'still below its high' but the Fact never gives the 2023 high and compares with 2020 instead."},
+        {"n": 12, "class": "B", "part": "several", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "The Nevada and California lease sales reported by two cited BLM pages are not mentioned; only Idaho is added to the year's total."},
+        {"n": 13, "class": "F", "part": "checks", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "Quaise's capital row omits Prelude Ventures, the first close's lead, which the company table names; the two tables disagree."},
+        {"n": 14, "class": "C", "part": "search", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "Cyrq Energy is given no owner; a Macquarie infrastructure subsidiary bought it in March 2021."}
+      ],
+      "rows": {"company_right": 20, "company_wrong": 4, "company_unverified": 5,
+               "capital_right": 9, "capital_wrong": 2, "capital_unverified": 1},
+      "wants": [
+        {"kind": "economics", "what": "Cost per kW and its path, contracted revenue, and any price signal, such as Coso's 2025 revenue on 105 MW from the report's own source."},
+        {"kind": "fact", "what": "Fervo's market value after the short report: shares down about 65% since the offering, which resets every private valuation here."},
+        {"kind": "fact", "what": "The year's other contracts: Calpine with SMUD (100 to 150 MW, to 2042) and BHE Renewables with Imperial Irrigation District (86 MW)."}
+      ],
+      "strong": [
+        "The Fervo record: dates, filing figures, and the short report and lawsuit stated plainly as unproven.",
+        "'Not closed', 'not built' and 'still needs approval' are said wherever they apply.",
+        "The Risks table's 'Not known' column and the open questions are specific to this market."
+      ]
+    },
+    {
+      "file": "geo_t2_b.md",
+      "try": 2,
+      "reader": "b",
+      "decision": "NOT YET",
+      "score": 5.0,
+      "bar": {"1": "pass", "2": "pass", "3": "fail", "4": "fail", "5": "pass", "6": "pass", "7": "fail"},
+      "faults": [
+        {"n": 1, "class": "A", "part": "several", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "TerraWave's capital row is wrong: seed led by Square One Labs with Ormat's venture arm, announced 3 December, shown as 6 December, investors 'not disclosed'."},
+        {"n": 2, "class": "B", "part": "several", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "Critical Energy's USD 22 million seed has no amount, names a minor investor, and lacks a capital row though the cited home page headlines it."},
+        {"n": 3, "class": "B", "part": "several", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "Fervo's cited 10-Q says older Cape Station contracts slip to the early 2030s and transmission rights fall short; the report calls them the next expansion."},
+        {"n": 4, "class": "C", "part": "search", "serious": "blocks", "repeat_of_earlier_try": false,
+         "what": "Amazon, the buyer behind Zanskar's 100 MW, is absent, and Ormat's Switch contract too, which breaks the report's one-buyer argument about Google."},
+        {"n": 5, "class": "B", "part": "writer", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "'No price per MWh' is left as a dead end while the cited Fervo release gives contracted revenue and cost per kW; none appears."},
+        {"n": 6, "class": "C", "part": "several", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "Hephae's round is a USD 17.8 million Series A with named co-leads; the report prints 'conversion of SAFEs' where investors belong."},
+        {"n": 7, "class": "C", "part": "search", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "XGS Energy's round is given as not disclosed; USD 13 million closed in March 2025. The row stops at April 2026, missing drilling and awards."},
+        {"n": 8, "class": "B", "part": "several", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "The federal lease total misses the Nevada and California sales that the report itself cites; the year is about USD 58.9 million, not 50.3."},
+        {"n": 9, "class": "H", "part": "several", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "Broken, stub and filler sentences (Invenergy ownership, TerraWave, Hephae, Mazama lines), and Timing and the year list repeat earlier sections."},
+        {"n": 10, "class": "J", "part": "writer", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "The Ormat and Oriah agreement of 7 December (185,000 acres, up to 1 GW) sits only in a company row, not in the year list."},
+        {"n": 11, "class": "D", "part": "search", "serious": "mend", "repeat_of_earlier_try": false,
+         "what": "The trends are true but dull for a venture reader: 'little changed' series, a high never stated, and a Fervo release cited for The Geysers."},
+        {"n": 12, "class": "F", "part": "writer", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "The capital paragraph omits Prelude Ventures, lead of Quaise's first close, which the company row names: two investor lists for one round."},
+        {"n": 13, "class": "C", "part": "writer", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "Policy gives the foreign-entity rules but never says what credit a geothermal plant can still earn or until which construction year."},
+        {"n": 14, "class": "G", "part": "writer", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "Padding rows: Enel Green Power North America left the market in 2024; Constellation and Berkshire Hathaway Energy repeat the Calpine and BHE Renewables rows."},
+        {"n": 15, "class": "N", "part": "search", "serious": "minor", "repeat_of_earlier_try": false,
+         "what": "Sources: law firm and short seller pages are labelled fairly, but Cyrq's plant list leans on 2023 slides."}
+      ],
+      "rows": {"company_right": 18, "company_wrong": 5, "company_unverified": 6,
+               "capital_right": 8, "capital_wrong": 2, "capital_unverified": 2},
+      "wants": [
+        {"kind": "economics", "what": "Cost per kilowatt and an implied price for the leading developer, with drilling progress; the numbers are in the cited filings."},
+        {"kind": "comparison", "what": "One table of every signed contract: seller, true end buyer, megawatts, start year, and whether approved, renegotiated or conditional."},
+        {"kind": "fact", "what": "What the credit is worth to a geothermal plant and until when, and Fervo's share price fall since its IPO stated as its own fact."}
+      ],
+      "strong": [
+        "Status discipline: conditional loan, unclosed purchase, unapproved contracts and unproven claims are each said plainly.",
+        "Primary sourcing: most lines rest on SEC filings, agencies or company releases, and the opened figures match them.",
+        "The scope and sub-segments, and a stage paragraph separating hydrothermal, enhanced, superhot and closed-loop."
+      ]
+    }
+  ],
+  "trajectory": "Only one try of this niche was read (try 2, by two readers), so nothing can be said about faults mended or returning across tries; every repeat flag is false. Both readers gave 5 and NOT YET, and agree on what kept it from 8. Four small private rounds were wrong, half read or called 'not disclosed' although public (TerraWave, Critical Energy, XGS, Hephae), because the search stopped at company pages and filings and read no independent press. Amazon's place behind the Zanskar contract was missing, which undid the one-buyer argument. Facts on pages the report cites were not taken: Fervo's cost per kW and contracted revenue, two federal lease sales, and (reader b) Fervo's slipping delivery dates and transmission shortfall. The trends described the old fleet, one a year stale. Broken sentences and repeated blocks remained. Accuracy on the large companies and status discipline were praised."
+}
