@@ -33,7 +33,8 @@ words, copied. Two rules above all: primary pages only, and never a guess.
    price, a buyer, a partner, a total, a condition the store's passage leaves out. A report that says "not given" of a thing its
    own cited page gives lost a point in every reading so far.
 7. **The law and the courts.** For each rule, notice, credit or order the store leans on: was it vacated, stayed, replaced or taken up again? One search
-   each, by its own number. Then one search for the laws signed in the last 90 days that touch the niche. (On 22 December a court had struck down the
+   each, by its own number. Of each law, order or rule cited, read the list of its sections, and open every one whose title touches the niche: the law of
+   3 December 2026 was in the store by two sections, and two more in the same text, on the queues themselves, cost a report its third reading. Then one search for the laws signed in the last 90 days that touch the niche. (On 22 December a court had struck down the
    tax notice one report leaned on, and a law of three weeks before had changed the timetable of another: both readers of each saw it.)
 8. **The young companies.** Two or three searches in the niche's own words with "raises", "Series A", "Series B" and the year: every private company
    whose business is this niche and that raised in the last eighteen months, with its own release or its investor's. One missing name can undo a first-page

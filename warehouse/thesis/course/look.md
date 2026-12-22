@@ -24,7 +24,8 @@ never a guess; to rewrite an event of the store, `gap` is its first eight to twe
 6. **Every figure made by dividing**: what the page says its top includes and its bottom leaves out.
 7. **Every cell the second reader refused last time.** The reason says what the page really says or what came later: open the page and write the cell right,
    with its passage, or leave it out and say why in your note.
-8. **The law and the courts.** For each rule, notice, tax provision or order the report leans on: was it vacated, stayed, replaced or added to since? One
+8. **The law and the courts.** Of each law or order the report cites, read the list of its sections and open every one whose title touches the niche (two sections of
+   a law cited for two others cost a report its third reading). For each rule, notice, tax provision or order the report leans on: was it vacated, stayed, replaced or added to since? One
    search each, by the rule's own number with "vacated", "rehearing" or "final rule", and one for laws signed in the last 90 days that touch the niche.
 9. **Every round, price or sum the report calls not given.** One search each. When the company's, an investor's or an adviser's own page gives it, it
    goes in the fill; when only the press does, it is listed in your note, so that the report never calls it undisclosed.

@@ -109,6 +109,10 @@ The order of sections is yours, but each must be there.
 - A planned plant told without its buyer, or a round without its sum, when a passage of the store gives it.
 - A figure told without its publisher's own warning on it (under review, preliminary, a partial year, one respondent missing) when the store gives the
   warning. EIA was reviewing its uranium output report "for inconsistencies" and the store said so; the report gave the figure flat.
+- A share or a rate set beside our own table's when the two count different things (rooftop solar in the one, large plants in the other): say it, or do not set
+  them side by side. Do the division: Berkeley Lab's 3.8 percent beside our 4.2 percent cost a report both its readers' trust.
+- A table named in the references whose figures the report calls unknown: use it, or say why not.
+- A battery called anything but a battery. The rule is on titles and on trends: in the text, name the thing.
 - "Has restarted", "has closed" on the strength of a headline: the word is the one in the page's text.
 - What is counted "in California" or "in the country" when the page counts a region, a balancing area or a sample that is wider or narrower.
 
