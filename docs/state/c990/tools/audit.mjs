@@ -144,6 +144,7 @@ fs.mkdirSync(out, { recursive: true });
 const code = await withBrowser(async (h) => {
   await h.send("Network.setBlockedURLs", { urls: ["*/api/usage*", "*/api/ask*", "*/api/thesis*", "*/api/subscribe*", "*/api/play*"] });
   await h.send("Page.addScriptToEvaluateOnNewDocument", { source: `new PerformanceObserver((l) => { for (const e of l.getEntries()) window.__lcp = e.startTime; }).observe({ type: "largest-contentful-paint", buffered: true }); window.__cls = 0; new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: "layout-shift", buffered: true });` });
+  if (args.includes("--unlock")) await h.unlock(base);   // the internal view, by the form (one try, counted)
   for (const p of list) {
     for (const [name, width, height, mobile] of [["1280", 1280, 800, false], ["390", 390, 844, true]]) {
       const f = path.join(out, `${slug(p)}_${name}`);

@@ -1,0 +1,14 @@
+# A fresh reader on `/storage` (chain 990, 22 December 2026)
+
+A subagent's own words, from four pictures of the local build and the page's text. Not checked: a reader can misread.
+
+**Stranger's read of /storage.** I opened the other four files together before writing down my first impression, so item 1 rests on the first screen but was written afterwards. I read it as a developer or lender.
+
+1. **Thirty seconds:** a US grid battery page showing how much is installed and when batteries charge and discharge in each grid. It is for people who follow power markets. I can read the total, view a chart or table, and jump to the build-out, owners and earnings pages. The big chart is cut off, and I did not yet know that "above zero" means discharging.
+2. **Takeaway:** "56,772.20 MW" of batteries operating, as of October 2026. I would trust it: it names EIA-860M, and the by-grid column adds up to it. The two decimals look like false precision; "56.8 GW" is what I would repeat.
+3. **Lost the thread:** in "The daily cycle", at "Out over in" and at US Lower 48 "69,148" discharged against "40,351" charged. Batteries appear to give out far more than they take in until I read three paragraphs of small print. Also "What a battery earns doing it is on What a battery earns."
+4. **Looks broken:** ISO-NE and SPP "Charged MWh 0" with peak charge hour "none", and "-" under "Out over in". The "last 24 hours" are 12-20 while most rows of the daily table are "2026-12-17". The time axis reads "03:50", "07:40" on hourly data. The 30-day charts are a solid scribble. The first big number sits alone beside a wide blank and then repeats under "The fleet".
+5. **For insiders:** "Source: ERW tables storage_capacity, storage_daily_cycle, eia930_all_storage, caiso_battery_storage", "Derived from eia930_all_storage", "prime mover BA", "EIA's codes SB, OS and OA", the "derived" tags, and "Decisions on this page (each with its default and its source on hover)". The caveats are stacked under nearly every block, and the ISO-NE/SPP and CAISO notes appear more than once.
+6. **Phone:** "By ISO" is cut at "Under constructio" and "Planned MW" is off screen. "By state" loses its second column, and "The daily cycle" shows little past "Charged MWh". All three need sideways scrolling, with no visible cue beyond the cut text. Footnotes are tiny, the charts are squeezed, and the 30-day ones are unreadable. The menu wraps to three lines.
+7. **Stay and send?** Yes. The by-grid and by-state tables of operating against coming capacity are useful and sourced, and I would send them to a colleague with a desk screen.
+8. **One change:** open with a short plain-words answer, for example "56.8 GW operating, 25.3 GW being built; in Texas and California they charge at midday and discharge at the peak" (check that claim against the data first). Then fold the method notes and table names away under "Method".
