@@ -410,7 +410,7 @@ body:has(.brand-a) > footer :focus-visible {
   .brand-a figure:not([data-chart-width]) > svg[role="img"] {
     min-width: 600px;
   }
-  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg) {
+  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg, .sr-only) {
     position: sticky;
     left: 0;
   }
@@ -425,7 +425,7 @@ body:has(.brand-a) > footer :focus-visible {
   .brand-a figure:not([data-chart-width]) > [data-bars-hover]:has(> svg[role="img"]) {
     min-width: 600px;
   }
-  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover]) {
+  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover], .sr-only) {
     position: sticky;
     left: 0;
   }
