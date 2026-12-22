@@ -1,0 +1,142 @@
+{
+ "by": "second reader, ev_v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page says less than the claim: it gives only 'Backed by leading climate and infrastructure investors', and nowhere says that the company is private or privately held."
+  },
+  "c2.role": {
+   "mark": "wrong",
+   "why": "'Serves only vehicle fleets' is not what the page says: it names 'rideshare operators, logistics and delivery fleets, real estate site hosts, and more', and the company's own site also sells its mobile fast charger to towing and roadside assistance operators and to cities; the 10 GWh, the 250,000 sessions and the generators with batteries are on the page."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "wrong",
+   "why": "The page does not settle the number of states: its counter says '12 States active' while its own answer on finding a station says 'covering 9 states', the counters carry no date and the newest item on the page is of September 2024, so 12 states as of 2026-12-22 is not shown; the 200 stations are on the page."
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The words of the promise are on the page, but not the day: the page has no date, 2026-12-22 is only the day it was read, and IONNA already said 'never more than $0.39' in its post of 27 August 2026 (https://www.ionna.com/blog/public-ev-charging-prices/)."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

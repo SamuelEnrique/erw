@@ -63,6 +63,104 @@
    }
   },
   {
+   "date": "2026-12-16",
+   "what": "The House of Representatives rejected, by 301 votes to 117, a bill against the place of corn ethanol in the Renewable Fuel Standard, H.R. 11115. Its first version would have ended the whole standard, on which D3 credits rest, by 2034.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "House of Representatives",
+   "sources": [
+    {
+     "url": "https://www.rngcoalition.com/news",
+     "title": "U.S. House Rejects Proposed Changes to Renewable Fuel Standard",
+     "page_age": "",
+     "passages": [
+      "The U.S. House of Representatives on Dec. 16 rejected a bill that aimed to prevent corn ethanol from participating in the Renewable Fuel Standard by a vote of 117 to 301. ... H.R. 11115, was introduced on Nov. 19 ... The initial version of the bill aimed to completely phase out and terminate the RFS by 2034"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "The U.S. House of Representatives on Dec. 16 rejected a bill that aimed to prevent corn ethanol from participating in the Renewable Fuel Standard by a vote of 117 to 301. ... H.R. 11115, was introduced on Nov. 19 ... The initial version of the bill aimed to completely phase out and terminate the RFS by 2034",
+   "checked": {
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "The bill failed in the House.",
+    "pages": [
+     "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-house-for-rejecting-attack-on-renewable-fuel-standard"
+    ],
+    "said": "overwhelmingly failed on a bipartisan basis in the House on a vote of 117-301",
+    "publisher": "Renewable Fuels Association",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "what": "Fortistar, the controlling owner of OPAL Fuels, bought 28,281 of OPAL's Class A shares in the open market at an average of USD 0.69 each, in trades between USD 0.60 and USD 0.85. On 11 December 2026 it had paid an average of USD 0.91.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "OPAL Fuels; Fortistar",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000121390026129834/xslSCHEDULE_13D_X02/primary_doc.xml",
+     "title": "Fortistar Schedule 13D amendment on OPAL Fuels",
+     "page_age": "",
+     "passages": [
+      "83.4 % ... On December 11, 2026, Fortistar LLC purchased 25,000 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.91 per share. ... On December 14, 2026, Fortistar LLC purchased 28,281 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.69 per share. The shares were purchased in multiple transactions at prices ranging from $0.60 to $0.85 per share, inclusive."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "83.4 % ... On December 11, 2026, Fortistar LLC purchased 25,000 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.91 per share. ... On December 14, 2026, Fortistar LLC purchased 28,281 shares of Class A common stock in open-market transactions at a weighted average purchase price of $0.69 per share. The shares were purchased in multiple transactions at prices ranging from $0.60 to $0.85 per share, inclusive.",
+   "checked": {
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-14",
+    "what": "Fortistar's own holding of Class A shares stood at 991,806 after the purchase.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026079454/xslF345X06/wk-form4_1797423204.xml"
+    ],
+    "said": "12/14/2026 P 28,281 A $0.69(1) 991806 I Through Fortistar LLC",
+    "publisher": "Fortistar (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-13",
    "what": "California's Low Carbon Fuel Standard credits changed hands at an average of USD 90.93 a tonne in the week of 7 to 13 December 2026, by the Air Resources Board's weekly report.",
    "kind": "record or published count",
@@ -162,11 +260,26 @@
   },
   {
    "date": "2026-12-07",
-   "what": "Peaks Renewables, a subsidiary of Summit Utilities, announced that it had bought the Laurel Ridge landfill RNG facility.",
+   "what": "Peaks Renewables, a subsidiary of Summit Utilities, announced that it had bought the Laurel Ridge landfill RNG facility in Laurel County, Kentucky, which can make about 525,000 MMBtu (million British thermal units) of RNG a year. Vision RNG had created the plant. No price was given.",
    "kind": "acquisition or merger",
-   "rank": 2,
-   "parties": "Peaks Renewables; Summit Utilities",
+   "rank": 1,
+   "parties": "Peaks Renewables; Summit Utilities; Vision RNG",
    "sources": [
+    {
+     "url": "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility",
+     "title": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility",
+     "page_age": "",
+     "passages": [
+      "announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky ... produce roughly 525,000 MMBtu of RNG each year ... the strong foundation Vision RNG created"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
+     }
+    },
     {
      "url": "https://peaksrenewables.com/news",
      "title": "Peaks Renewables newsroom",
@@ -185,27 +298,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility Dec 7, 2026 by Peaks Renewables Acquisition expands Peaks' landfill RNG portfolio ... Peaks Renewables (Peaks), a subsidiary of Summit Utilities, Inc.",
+   "read": "2026-12-22",
+   "said": "announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility in Lily, Laurel County, Kentucky ... produce roughly 525,000 MMBtu of RNG each year ... the strong foundation Vision RNG created",
    "checked": {
-    "by": "second reader, rng_events",
-    "day": "2026-12-21"
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-07",
-    "what": "Announced as bought; the newsroom page gives no price.",
+    "what": "The purchase was announced as made.",
     "pages": [
-     "https://peaksrenewables.com/news"
+     "https://peaksrenewables.com/news/2026/12/07/peaks-renewables-acquires-laurel-ridge-renewable-natural-gas-facility"
     ],
-    "said": "Peaks Renewables Acquires Laurel Ridge Renewable Natural Gas Facility Dec 7, 2026 by Peaks Renewables Acquisition expands Peaks' landfill RNG portfolio",
+    "said": "announced the acquisition of the Laurel Ridge renewable natural gas (RNG) facility",
     "publisher": "Peaks Renewables",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_events",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -255,6 +368,55 @@
     "checked": {
      "by": "second reader, rng_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "what": "Waga Energy and the Dalton-Whitfield Solid Waste Authority signed an agreement for an RNG plant at the Old Dixie landfill in Dalton, Georgia, of up to 203,000 MMBtu (million British thermal units) a year. Waga finances the plant and sells the gas under an initial agreement of 20 years; the authority takes a share of the sales.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Waga Energy; Dalton-Whitfield Solid Waste Authority",
+   "sources": [
+    {
+     "url": "https://waga-energy.com/wp-content/uploads/2026-12-07_PR-Old-Dixie_WagaEnergy_EN.pdf",
+     "title": "Dalton-Whitfield Solid Waste Authority and Waga Energy to produce RNG at Old Dixie Landfill",
+     "page_age": "",
+     "passages": [
+      "have signed an agreement to build an RNG production facility in Dalton, Georgia. ... designed to produce up to 203,000 MMBtu (60 GWh) of RNG per year at full capacity. ... Under an initial 20-year agreement, Waga Energy will finance the facility and market the RNG it produces; in return, the Authority will receive a share of the revenue generated by these sales."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "have signed an agreement to build an RNG production facility in Dalton, Georgia. ... designed to produce up to 203,000 MMBtu (60 GWh) of RNG per year at full capacity. ... Under an initial 20-year agreement, Waga Energy will finance the facility and market the RNG it produces; in return, the Authority will receive a share of the revenue generated by these sales.",
+   "checked": {
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "The plant is not built: it is expected to start in 2028.",
+    "pages": [
+     "https://waga-energy.com/wp-content/uploads/2026-12-07_PR-Old-Dixie_WagaEnergy_EN.pdf"
+    ],
+    "said": "Commercial operations are expected in 2028.",
+    "publisher": "Waga Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -392,16 +554,16 @@
    "state": {
     "is": "still open",
     "date": "2026-11-16",
-    "what": "The amendment was not yet signed. Without it Montauk expects to be in default of its covenants as of 31 December 2026, and it judged that it would probably lack the cash to last twelve months.",
+    "what": "Montauk said it expects to win an amendment that puts off certain covenant tests for twelve months, and more shareholder money. It met its covenants at 30 September 2026; without relief from the lender it expects to be in default as of 31 December 2026.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
     ],
-    "said": "without such an amendment we believe it is probable we will not have sufficient liquidity to fund our operations and meet our existing debt covenant requirements through the twelve months following the issuance of these financials. If we are unsuccessful in obtaining relief from the Lender under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026.",
+    "said": "We are in compliance with the financial covenants under our New Senior Credit Facility as of September 30, 2026. ... If we are unsuccessful in obtaining relief from the Lender under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026. ... we expect to be successful in obtaining an amendment to our New Senior Credit Facility to forbear and standstill certain debt covenant requirements for a period of twelve months",
     "publisher": "Montauk Renewables (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -507,7 +669,7 @@
    "date": "2026-11-13",
    "what": "The Renewable Fuels Association urged EPA to deny a request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard requirements.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
+   "rank": 3,
    "parties": "Governors of Alabama and Louisiana; Environmental Protection Agency; Renewable Fuels Association",
    "sources": [
     {
@@ -518,23 +680,23 @@
       "November 13, 2026 ... urged the agency to “promptly deny” a recent request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard (RFS) blending requirements."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
-      "day": "2026-12-21"
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "November 13, 2026 ... urged the agency to “promptly deny” a recent request from the governors of Alabama and Louisiana for a general waiver of the 2027 Renewable Fuel Standard (RFS) blending requirements.",
    "checked": {
-    "by": "second reader, rng_events",
-    "day": "2026-12-21"
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -545,10 +707,10 @@
     ],
     "said": "December 8, 2026 ... commended the governors of Iowa, Nebraska, and South Dakota for encouraging EPA Administrator Lee Zeldin to uphold the integrity of the Renewable Fuel Standard and deny a recent request from the governors of Louisiana and Alabama to waive RFS requirements for 2027. ... wrote in a Dec. 7 letter to Zeldin.",
     "publisher": "Renewable Fuels Association",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_events",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -745,6 +907,55 @@
     "checked": {
      "by": "second reader, rng_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "what": "OPAL Fuels said the Section 45Z tax credit was the main reason its cost of making RNG fell in 2026. The credit took USD 7.9 million off the cost in the third quarter, net of some certificate and transaction costs, and USD 18 million over the first nine months.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+     "title": "OPAL Fuels quarterly report, 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "The decrease was primarily attributable to $7.9 million 45z (net of RECs and transaction costs) ... for the nine months ended September 30, 2026 ... The decrease was primarily attributable to $18 million of 45z"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The decrease was primarily attributable to $7.9 million 45z (net of RECs and transaction costs) ... for the nine months ended September 30, 2026 ... The decrease was primarily attributable to $18 million of 45z",
+   "checked": {
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "It is the latest quarter OPAL has reported.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm"
+    ],
+    "said": "for the three months ended September 30, 2026",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1551,7 +1762,7 @@
    "date": "2026-08-31",
    "what": "EPA decided 34 small refinery petitions for the 2025 compliance year of the Renewable Fuel Standard: 18 full exemptions, 11 half exemptions, three denied and two ineligible.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 2,
+   "rank": 3,
    "parties": "Environmental Protection Agency",
    "sources": [
     {
@@ -1562,23 +1773,23 @@
       "On August 31, 2026, EPA announced its decisions on 34 individual small refinery exemption petitions from 34 refineries seeking an exemption from their Renewable Fuel Standard obligations for the 2025 compliance year. ... EPA is granting full (100 percent) exemptions to 18 petitions, granting partial (50 percent) exemptions to 11 petitions, denying three petitions, and determining two petitions to be ineligible."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "On August 31, 2026, EPA announced its decisions on 34 individual small refinery exemption petitions from 34 refineries seeking an exemption from their Renewable Fuel Standard obligations for the 2025 compliance year. ... EPA is granting full (100 percent) exemptions to 18 petitions, granting partial (50 percent) exemptions to 11 petitions, denying three petitions, and determining two petitions to be ineligible.",
    "checked": {
-    "by": "second reader, rng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
@@ -1591,8 +1802,8 @@
     "publisher": "Environmental Protection Agency",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v4",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1691,6 +1902,55 @@
     "checked": {
      "by": "second reader, rng_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-05",
+   "what": "Sagepoint Logistics, the trucking arm of the RNG producer Sagepoint Energy, closed a senior secured financing with Power Sustainable Infrastructure Credit to buy 60 heavy trucks for its fleet, which runs on RNG, and the equipment to fuel them. The amount was not disclosed.",
+   "kind": "private round or project finance",
+   "rank": 1,
+   "parties": "Sagepoint Energy; Power Sustainable Infrastructure Credit",
+   "sources": [
+    {
+     "url": "https://www.sagepointenergy.com/post/sagepoint-logistics-closes-financing-to-expand-rng-fueled-logistics-platform",
+     "title": "Sagepoint Logistics closes financing to expand RNG-fueled logistics platform",
+     "page_age": "",
+     "passages": [
+      "August 5, 2026 ... Sagepoint Logistics (\"Sagepoint\"), a subsidiary of Sagepoint Energy, announced today it has closed a senior secured financing with Power Sustainable Infrastructure Credit Manager L.P. ... The financing funds the acquisition of a dedicated fleet of 60 Class 8 heavy-duty trucks and related fueling infrastructure"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "August 5, 2026 ... Sagepoint Logistics (\"Sagepoint\"), a subsidiary of Sagepoint Energy, announced today it has closed a senior secured financing with Power Sustainable Infrastructure Credit Manager L.P. ... The financing funds the acquisition of a dedicated fleet of 60 Class 8 heavy-duty trucks and related fueling infrastructure",
+   "checked": {
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-22",
+    "what": "Sagepoint Logistics announced the addition of 60 RNG trucks, which doubled its fleet to 120 vehicles.",
+    "pages": [
+     "https://www.sagepointenergy.com/post/sagepoint-logistics-doubles-its-fleet-with-60-rng-powered-trucks-to-meet-growing-demand"
+    ],
+    "said": "September 22, 2026 ... addition of 60 heavy-duty Renewable Natural Gas (RNG) trucks powered by the Cummins X15N ... engine, doubling its low-carbon fleet to 120 vehicles",
+    "publisher": "Sagepoint Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1989,6 +2249,55 @@
    }
   },
   {
+   "date": "2026-05-30",
+   "what": "OPAL Fuels put about USD 8.0 million into the company that borrows under its credit facility, so that the borrower would keep to certain financial covenants.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "OPAL Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+     "title": "OPAL Fuels quarterly report, 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "On May 30, 2026, OPAL Fuels Inc. exercised its right ... to contribute approximately $8.0 million to the Borrower in order for the Borrower to maintain compliance with certain financial covenants under its credit facility."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "On May 30, 2026, OPAL Fuels Inc. exercised its right ... to contribute approximately $8.0 million to the Borrower in order for the Borrower to maintain compliance with certain financial covenants under its credit facility.",
+   "checked": {
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09-30",
+    "what": "OPAL met the loan's financial covenants at 30 September 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm"
+    ],
+    "said": "As of September 30, 2026, we are in compliance with the financial covenants under the OPAL Term Loan.",
+    "publisher": "OPAL Fuels (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-05-29",
    "what": "The American Fuel & Petrochemical Manufacturers sued in the D.C. Circuit to challenge EPA's Renewable Fuel Standard volumes for 2026 and 2027.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -2023,17 +2332,17 @@
    },
    "state": {
     "is": "still open",
-    "date": "2026-06-03",
-    "what": "The case was filed and its brief was still to come at the last dated page found; no decision was found.",
+    "date": "2026-11-16",
+    "what": "The D.C. Circuit has joined the challenges to the rule into one case, among them suits by small refiners, refining companies, environmental groups and the RNG industry's own coalition.",
     "pages": [
-     "https://www.afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation"
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
     ],
-    "said": "June 3, 2026 ... AFPM’s full case against the RFS Set 2 rule will be detailed in a coming brief.",
-    "publisher": "American Fuel & Petrochemical Manufacturers",
-    "read": "2026-12-21",
+    "said": "The D.C. Circuit Court of Appeals has consolidated legal challenges of the RFS \"Set 2\" rule, including those filed by the Center for Biological Diversity, Sierra Club, Small Refineries of America, the Coalition for Renewable Natural Gas, Biogas Works for America LLC and Biogas Works Coalition, and several refining companies. On May 29, 2026, the American Fuel & Petrochemical Manufacturers (AFPM) filed a lawsuit",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_events",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2550,17 +2859,17 @@
    },
    "state": {
     "is": "still open",
-    "date": "2026-06-03",
-    "what": "The refiners' trade body has challenged the rule's volumes in the D.C. Circuit.",
+    "date": "2026-11-16",
+    "what": "The rule is challenged from both sides in the D.C. Circuit: by refiners, and by the RNG industry's own coalition. The court has joined the cases into one.",
     "pages": [
-     "https://www.afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation"
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
     ],
-    "said": "June 3, 2026 ... filed a lawsuit Friday in the DC Circuit court challenging the 2026-2027 Renewable Fuel Standard (RFS) volumes finalized by the Environmental Protection Agency (EPA) in March.",
-    "publisher": "American Fuel & Petrochemical Manufacturers",
-    "read": "2026-12-21",
+    "said": "The D.C. Circuit Court of Appeals has consolidated legal challenges of the RFS \"Set 2\" rule, including those filed by the Center for Biological Diversity, Sierra Club, Small Refineries of America, the Coalition for Renewable Natural Gas, Biogas Works for America LLC and Biogas Works Coalition, and several refining companies.",
+    "publisher": "Montauk Renewables (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2615,7 +2924,7 @@
   },
   {
    "date": "2026-03-27",
-   "what": "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027, with nothing added to the cellulosic volumes for exempted small refineries. The same rule cut the 2025 cellulosic requirement to 1.21 billion because too little was produced.",
+   "what": "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027: 1.36 billion cellulosic RINs for 2026 and 1.43 billion for 2027, with nothing added to the cellulosic volumes for exempted small refineries. The same rule cut the 2025 cellulosic requirement to 1.21 billion because too little was produced. It also ended the standing of renewable electricity as a fuel that can qualify, the so-called eRINs.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "Environmental Protection Agency",
@@ -2625,41 +2934,29 @@
      "title": "Final Renewable Fuel Standards for 2026 and 2027",
      "page_age": "",
      "passages": [
-      "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... This rule also partially waives the 2025 cellulosic biofuel volume requirement and revises the associated percentage standard due to a shortfall in cellulosic biofuel production. ... Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 ... All volumes in billion RINs."
+      "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... This rule also partially waives the 2025 cellulosic biofuel volume requirement and revises the associated percentage standard due to a shortfall in cellulosic biofuel production. ... Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 ... All volumes in billion RINs. ... removing renewable electricity as a qualifying renewable fuel under the RFS program (eRINs)"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... This rule also partially waives the 2025 cellulosic biofuel volume requirement and revises the associated percentage standard due to a shortfall in cellulosic biofuel production. ... Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 ... All volumes in billion RINs.",
+   "read": "2026-12-22",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027 ... This rule also partially waives the 2025 cellulosic biofuel volume requirement and revises the associated percentage standard due to a shortfall in cellulosic biofuel production. ... Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 ... All volumes in billion RINs. ... removing renewable electricity as a qualifying renewable fuel under the RFS program (eRINs)",
    "checked": {
-    "by": "second reader, rng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-10-13",
-    "what": "EPA proposed to revise other volumes of the rule for exempted small refineries; the cellulosic standards stay at 0.79% for 2026 and 0.84% for 2027 in the proposal.",
-    "pages": [
-     "https://www.govinfo.gov/content/pkg/FR-2026-10-16/pdf/2026-21155.pdf"
-    ],
-    "said": "The EPA did not establish SRE reallocation ... volumes for cellulosic biofuel for the reasons ... Percentage Standard: Cellulosic biofuel ... 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%",
-    "publisher": "Environmental Protection Agency (Federal Register)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
-    }
+    "is": "not known"
    }
   },
   {
@@ -2845,16 +3142,16 @@
    "state": {
     "is": "still open",
     "date": "2026-11-16",
-    "what": "Montauk is seeking relief on its covenants: it has signed only a non-binding term sheet to borrow more, and without relief expects to be in default as of 31 December 2026.",
+    "what": "Montauk met its covenants at 30 September 2026. It is negotiating an amendment with the lender, on the basis of a non-binding term sheet, to borrow more and put off certain covenant tests.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462117/mntk-ex99_1.htm"
+     "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm"
     ],
-    "said": "November 16, 2026 ... We have executed a non-binding term sheet with the lender of our New Senior Credit Facility for an amendment to borrow additional debt and temporarily forbear and standstill certain debt covenant requirements. ... If we are unsuccessful in obtaining relief from the lenders under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026.",
+    "said": "As of September 30, 2026, the Company was in compliance with all applicable financial covenants under the New Senior Credit Facility. ... the Company is in active negotiations with the Lender of our New Senior Credit Facility and executed a non-binding term sheet for an amendment to borrow additional debt ... of which $155,000 is outstanding as of September 30, 2026.",
     "publisher": "Montauk Renewables (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3156,7 +3453,7 @@
    "date": "2026-01-20",
    "what": "Washington's Department of Ecology opened a rulemaking on its Clean Fuels Program to carry out its 2025 law, which sets a cut of 45 percent below 2017 levels by 2038 in the life cycle greenhouse gases of transport fuels, with adoption planned for fall 2027.",
    "kind": "law, tax guidance or tariff",
-   "rank": 2,
+   "rank": 3,
    "parties": "Washington State Department of Ecology",
    "sources": [
     {
@@ -3167,23 +3464,23 @@
       "which was signed into law on May 17, 2025. ... Now, the CFS will reduce the life cycle greenhouse gas emissions from transportation fuels by 45% below 2017 levels by 2038 ... January 20 2026 Announce rulemaking (file the CR-101 form) ... Fall 2027 Adopt rule (file the CR-103 form)"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_events",
-      "day": "2026-12-21"
+      "by": "second reader, rng_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "which was signed into law on May 17, 2025. ... Now, the CFS will reduce the life cycle greenhouse gas emissions from transportation fuels by 45% below 2017 levels by 2038 ... January 20 2026 Announce rulemaking (file the CR-101 form) ... Fall 2027 Adopt rule (file the CR-103 form)",
    "checked": {
-    "by": "second reader, rng_events",
-    "day": "2026-12-21"
+    "by": "second reader, rng_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -3194,10 +3491,10 @@
     ],
     "said": "Spring 2027 Propose rule (file the CR-102 form) ... Closed: October 14, 2026 at 12 a.m. - November 4, 2026 at 11:59 p.m. View comments submitted to Ecology on the Washington GREET model update to WA-GREET 4.0.",
     "publisher": "Washington State Department of Ecology",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_events",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -3410,6 +3707,7 @@
  "passes": [],
  "gaps": [
   "2026-05-14 Constellation agreed to buy a minority equity interest in: told once, and no later held line says where it stands",
+  "2026-03-27 EPA announced its final Renewable Fuel Standard volumes for: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
   "missing or stale (a reader's lead): The February 2026 proposed 45Z regulations are missing (rng_try5 a)",

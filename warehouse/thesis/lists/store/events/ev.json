@@ -211,50 +211,50 @@
   },
   {
    "date": "2026-12-03",
-   "what": "ChargePoint reported its first quarter of positive adjusted EBITDA, USD 1.3 million against a loss of USD 19.4 million a year earlier, on revenue up 14% to USD 121 million.",
+   "what": "ChargePoint's revenue grew 14% to USD 120.7 million in the quarter to 31 October 2026, with charger sales up 12% to USD 63.0 million and subscriptions up 7% to USD 44.8 million, and it reported its first quarter of positive adjusted EBITDA, USD 1.3 million against a loss of USD 19.4 million a year earlier.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "ChargePoint",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
-     "title": "ChargePoint Reports Third Quarter Fiscal Year 2027 Financial Results",
+     "title": "ChargePoint reports third quarter fiscal 2027 results",
      "page_age": "",
      "passages": [
-      "Achieved first-ever positive quarterly non-GAAP adjusted EBITDA of $1.3 million, an improvement from a loss of $19.4 million year-over-year •Revenue grew 14% year-over-year to $121 million, above the guidance range"
+      "third quarter of fiscal year 2027, which ended October 31, 2026. ... Achieving positive adjusted EBITDA for the first time ... Third quarter revenue was $120.7 million, up 14% from $105.7 million in the prior year’s same quarter. Networked charging systems revenue for the third quarter was $63.0 million, up 12% from $56.4 million in the prior year’s same quarter. Subscription revenue was $44.8 million, up 7% from $42.0 million ... non-GAAP adjusted EBITDA income was $1.3 million, an improvement from non-GAAP adjusted EBITDA loss of $19.4 million"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_events",
-      "day": "2026-12-21"
+      "by": "second reader, ev_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Achieved first-ever positive quarterly non-GAAP adjusted EBITDA of $1.3 million, an improvement from a loss of $19.4 million year-over-year •Revenue grew 14% year-over-year to $121 million, above the guidance range",
+   "read": "2026-12-22",
+   "said": "third quarter of fiscal year 2027, which ended October 31, 2026. ... Achieving positive adjusted EBITDA for the first time ... Third quarter revenue was $120.7 million, up 14% from $105.7 million in the prior year’s same quarter. Networked charging systems revenue for the third quarter was $63.0 million, up 12% from $56.4 million in the prior year’s same quarter. Subscription revenue was $44.8 million, up 7% from $42.0 million ... non-GAAP adjusted EBITDA income was $1.3 million, an improvement from non-GAAP adjusted EBITDA loss of $19.4 million",
    "checked": {
-    "by": "second reader, ev_events",
-    "day": "2026-12-21"
+    "by": "second reader, ev_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-12-03",
-    "what": "The quarter is reported; under GAAP ChargePoint still lost USD 25.2 million in it, and it expects revenue of USD 110 million to USD 120 million in the next one.",
+    "what": "Under GAAP it still lost USD 25.2 million in the quarter, about half the USD 52.5 million of a year earlier, and it expects revenue of USD 110 million to USD 120 million in the next one.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm"
     ],
-    "said": "Third quarter GAAP net loss was $25.2 million ... For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million.",
+    "said": "Third quarter GAAP net loss was $25.2 million, improved 52% from $52.5 million in the prior year's same quarter. ... For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million.",
     "publisher": "ChargePoint (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_events",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -455,6 +455,55 @@
    }
   },
   {
+   "date": "2026-11-16",
+   "what": "The Senate Appropriations Committee counted 147 federal grants worth USD 1,779,000,000 awarded over three rounds of the Charging and Fueling Infrastructure program, and said many of them were still under review by the Department of Transportation.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 2,
+   "parties": "Senate Appropriations Committee; Federal Highway Administration",
+   "sources": [
+    {
+     "url": "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thud_explanatory_stmt.pdf",
+     "title": "Explanatory statement, transportation spending bill for 2027",
+     "page_age": "",
+     "passages": [
+      "across three grant rounds, the FHWA awarded 147 grants totaling $1,779,000,000 to recipients in 44 States, D.C., and Puerto Rico. The Committee is concerned that a significant number of the more than 300 previously awarded competitive grants that remain under review by the Department are these CFI grants."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "across three grant rounds, the FHWA awarded 147 grants totaling $1,779,000,000 to recipients in 44 States, D.C., and Puerto Rico. The Committee is concerned that a significant number of the more than 300 previously awarded competitive grants that remain under review by the Department are these CFI grants.",
+   "checked": {
+    "by": "second reader, ev_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The committee said the department kept delaying the signing of grant agreements, and would have it report on every award within 30 days of the bill becoming law.",
+    "pages": [
+     "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thud_explanatory_stmt.pdf"
+    ],
+    "said": "the Department continues to delay executing grant agreements and obligating these grant awards. The Committee directs the FHWA to provide a briefing to the House and Senate Committees on Appropriations not later than 30 days after the date of enactment of this act on the status of all previously awarded CFI grants",
+    "publisher": "US Senate Committee on Appropriations",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-12",
    "what": "Terawatt Infrastructure announced four fleet charging depots, in South San Francisco, Nashville, Miami and Dallas, with 22 MW between them.",
    "kind": "construction, first operation or restart step",
@@ -505,23 +554,23 @@
   },
   {
    "date": "2026-11-09",
-   "what": "EVgo's charging network revenue rose 29% to USD 71.8 million in the third quarter of 2026, by USD 16.0 million: USD 8.6 million of the rise came from its contracts with carmakers, mainly charging credits that expired unused, USD 4.4 million from retail charging and USD 3.9 million from the sale of regulatory credits.",
+   "what": "EVgo's total revenue slipped 1% to USD 91.4 million in the third quarter of 2026: its charging network brought in USD 16.0 million more than a year earlier, at USD 71.8 million, while eXtend, its business of building and running stations for others, brought in USD 15.7 million less, at USD 16.2 million.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "EVgo",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm",
-     "title": "EVgo quarterly report, 30 September 2026",
+     "title": "EVgo Form 10-Q for the quarter ended September 30, 2026",
      "page_age": "",
      "passages": [
-      "Any unused charging credits are recognized as breakage ... Total charging network increased $16.0 million, or 29%, to $71.8 million for the three months ended September 30, 2026 compared to $55.8 million for the three months ended September 30, 2025. Period-over-period growth was primarily due to a $8.6 million increase in network revenue, OEM, due to increased breakage revenue, and to a lesser extent, increased marketing revenue, a $4.4 million increase in retail charging revenue, primarily attributable to higher pay-per-use revenue, and to a lesser extent, increased retail charging usage, and a $3.9 million increase in regulatory credit sales"
+      "Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million compared to $92.3 million for the three months ended September 30, 2025. As further discussed below, the decrease in total revenue was primarily due to a $15.7 million decrease in eXtend revenue and a $1.2 million decrease in AV and ancillary revenue, partially offset by a $16.0 million increase in charging network revenue. ... Total charging network increased $16.0 million, or 29%, to $71.8 million ... eXtend revenue for the three months ended September 30, 2026 decreased $15.7 million, or 49%, to $16.2 million compared to $31.9 million"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v4",
+      "by": "second reader, ev_v10",
       "day": "2026-12-22"
      }
     },
@@ -546,23 +595,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Any unused charging credits are recognized as breakage ... Total charging network increased $16.0 million, or 29%, to $71.8 million for the three months ended September 30, 2026 compared to $55.8 million for the three months ended September 30, 2025. Period-over-period growth was primarily due to a $8.6 million increase in network revenue, OEM, due to increased breakage revenue, and to a lesser extent, increased marketing revenue, a $4.4 million increase in retail charging revenue, primarily attributable to higher pay-per-use revenue, and to a lesser extent, increased retail charging usage, and a $3.9 million increase in regulatory credit sales",
+   "said": "Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million compared to $92.3 million for the three months ended September 30, 2025. As further discussed below, the decrease in total revenue was primarily due to a $15.7 million decrease in eXtend revenue and a $1.2 million decrease in AV and ancillary revenue, partially offset by a $16.0 million increase in charging network revenue. ... Total charging network increased $16.0 million, or 29%, to $71.8 million ... eXtend revenue for the three months ended September 30, 2026 decreased $15.7 million, or 49%, to $16.2 million compared to $31.9 million",
    "checked": {
-    "by": "second reader, ev_v4",
+    "by": "second reader, ev_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-11-09",
-    "what": "Its total revenue slipped 1% to USD 91.4 million, its operating loss widened to USD 49.4 million from USD 34.1 million, with USD 13.1 million more of impairment, and its net loss grew by 74%.",
+    "what": "Of the charging network's rise, USD 8.6 million was network fees from carmakers, mainly charging credits that expired unused, USD 4.4 million retail charging and USD 3.9 million regulatory credits, while charging paid for by carmakers fell by about half; the operating loss widened to USD 49.4 million from USD 34.1 million and the net loss grew by 74%.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1821159/000182115926000034/evgo-20260930.htm"
     ],
-    "said": "Net loss (49,207) (28,356) (20,851) 74 % ... Total revenue for the three months ended September 30, 2026 decreased $0.9 million, or 1%, to $91.4 million ... a $13.1 million increase in impairment expense ... we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million for the three months ended September 30, 2025.",
+    "said": "Charging, OEM 3,091 6,417 11,252 19,583 ... unused charging credits are recognized as breakage ... Net loss (49,207) (28,356) (20,851) 74 % ... Period-over-period growth was primarily due to a $8.6 million increase in network revenue, OEM, due to increased breakage revenue, and to a lesser extent, increased marketing revenue, a $4.4 million increase in retail charging revenue ... and a $3.9 million increase in regulatory credit sales ... we had an operating loss of $49.4 million, an increase of $15.4 million, or 45%, compared to $34.1 million",
     "publisher": "EVgo (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v4",
+     "by": "second reader, ev_v10",
      "day": "2026-12-22"
     }
    }
@@ -723,7 +772,7 @@
    "sources": [
     {
      "url": "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf",
-     "title": "Kempower Interim Report, 1 January to 30 September 2026",
+     "title": "Kempower interim report, January to September 2026",
      "page_age": "",
      "passages": [
       "Kempower lowered its outlook on 3 November 2026. ... 2026 revenue is expected to grow approximately 5% compared to year 2025 ... CPOs have continued to prioritize network utilization and ... profitability over new capacity ... Previous outlook: • 2026 revenue is expected to grow between 10%-25% compared to year 2025 ... North America 6.9 16.7 -59%"
@@ -732,7 +781,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v4",
+      "by": "second reader, ev_v10",
       "day": "2026-12-22"
      }
     }
@@ -744,21 +793,21 @@
    "read": "2026-12-22",
    "said": "Kempower lowered its outlook on 3 November 2026. ... 2026 revenue is expected to grow approximately 5% compared to year 2025 ... CPOs have continued to prioritize network utilization and ... profitability over new capacity ... Previous outlook: • 2026 revenue is expected to grow between 10%-25% compared to year 2025 ... North America 6.9 16.7 -59%",
    "checked": {
-    "by": "second reader, ev_v4",
+    "by": "second reader, ev_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-11-03",
-    "what": "Kempower put new public fast charging installations in North America 21% lower in the first nine months of 2026 than a year earlier, on EcoMovement's data, and raised its target for yearly cost savings to more than EUR 15 million.",
+    "what": "New public fast charging points put in across North America were 3% fewer than a year earlier in the third quarter of 2026 and 21% fewer in the first nine months, on EcoMovement's data.",
     "pages": [
      "https://investors.kempower.com/wp-content/uploads/sites/2/2026/11/kempower-q3-2026-interim-report.pdf"
     ],
-    "said": "Kempower has increased its target for the fixed cost reduction program and now targets total annual cost savings of more than EUR 15 million ... In North America, the ... public DC fast charging installations down 21% in January-September. ... New public DC charging point installations decreased by 3% in the third ... and by 21% in January-September 2026 compared to the ... Source: EcoMovement, Cox Automotive (Kelly Blue Book)",
+    "said": "In North America, the ... public DC fast charging installations down 21% in January-September. ... New public DC charging point installations decreased by 3% in the third ... and by 21% in January-September 2026 compared to the ... Source: EcoMovement, Cox Automotive (Kelly Blue Book)",
     "publisher": "Kempower",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v4",
+     "by": "second reader, ev_v10",
      "day": "2026-12-22"
     }
    }
@@ -814,50 +863,50 @@
   },
   {
    "date": "2026-10-21",
-   "what": "Tesla said its program that sells Superchargers to other owners, Supercharger for Business, had passed 600 stalls; its network had 84,465 Supercharger connectors at 8,904 stations worldwide at the end of September 2026.",
+   "what": "Tesla counted 84,465 Supercharger connectors at 8,904 stations worldwide at the end of September 2026, against 73,817 at 7,753 stations a year earlier, and said its program that sells Superchargers to other owners had passed 600 stalls.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Tesla",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
-     "title": "Tesla third quarter 2026 update",
+     "title": "Tesla Q3 2026 update",
      "page_age": "",
      "passages": [
       "Supercharger stations 7,753 8,182 8,463 8,704 8,904 Supercharger connectors 73,817 77,682 79,918 82,357 84,465 ... Our Supercharger for Business program also grew to over 600 stalls."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_events",
-      "day": "2026-12-21"
+      "by": "second reader, ev_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-22",
    "said": "Supercharger stations 7,753 8,182 8,463 8,704 8,904 Supercharger connectors 73,817 77,682 79,918 82,357 84,465 ... Our Supercharger for Business program also grew to over 600 stalls.",
    "checked": {
-    "by": "second reader, ev_events",
-    "day": "2026-12-21"
+    "by": "second reader, ev_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2026-10-21",
-    "what": "The count is published, and Tesla said the customer-owned chargers let it grow the network further.",
+    "what": "The count is published, and Tesla said the chargers other owners buy let it grow the network further.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
     ],
     "said": "These customer- owned chargers allow us to further scale the charging network",
     "publisher": "Tesla (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_events",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1102,6 +1151,104 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, ev_v4",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "The Department of Energy's station table counted 77,269 public DC fast charging ports in the US at the end of September 2026.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "US Department of Energy",
+   "sources": [
+    {
+     "url": "https://afdc.energy.gov/stations/states?date=2026-09-30",
+     "title": "Alternative Fueling Station Counts by State, 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Historical Data: You are viewing historical station counts from 9/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,996 697 4,804 82,511 | 260,097 698 | 182,118 | 77,269",
+   "checked": {
+    "by": "second reader, ev_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "The same table stood at 73,060 at the end of June 2026, so the count grew by about 6% in the third quarter.",
+    "pages": [
+     "https://afdc.energy.gov/stations/states?date=2026-06-30"
+    ],
+    "said": "Historical Data: You are viewing historical station counts from 6/30/2026. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,998 710 4,993 80,883 | 250,928 710 | 177,139 | 73,060",
+    "publisher": "US Department of Energy, Alternative Fuels Data Center",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Charging stations paid for by the federal charger program (NEVI) in Pennsylvania gave 49,378 charging sessions and 1,928,079 kWh in the third quarter of 2026.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Pennsylvania Department of Transportation",
+   "sources": [
+    {
+     "url": "https://www.pa.gov/agencies/penndot/research-planning-and-innovation/electric-vehicles-and-alternative-fuels/national-electric-vehicle-infrastructure-nevi-formula-program",
+     "title": "PennDOT National Electric Vehicle Infrastructure (NEVI) Formula Program",
+     "page_age": "",
+     "passages": [
+      "3rd Quarter 2026 PennDOT NEVI Usage Information 7/1/26 to 9/30/26 EV Charging Sessions Electricity Dispensed ... 49,378 1,928,079 kWh"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "3rd Quarter 2026 PennDOT NEVI Usage Information 7/1/26 to 9/30/26 EV Charging Sessions Electricity Dispensed ... 49,378 1,928,079 kWh",
+   "checked": {
+    "by": "second reader, ev_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-15",
+    "what": "The state had more than 50 NEVI stations open, by its own account the most of any state, and 159 active projects in 46 counties with USD 93.7 million of federal money in them.",
+    "pages": [
+     "https://www.pa.gov/agencies/penndot/research-planning-and-innovation/electric-vehicles-and-alternative-fuels/national-electric-vehicle-infrastructure-nevi-formula-program"
+    ],
+    "said": "A total of 159 active NEVI projects in 46 counties are now in varying stages of implementation, and include a total federal investment of $93.7 million. Pennsylvania has the most operational NEVI-funded charging stations of any state, with more than 50 operational stations. ... Updated 12.15.26",
+    "publisher": "Pennsylvania Department of Transportation",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
      "day": "2026-12-22"
     }
    }
@@ -1612,6 +1759,55 @@
    }
   },
   {
+   "date": "2026-06-05",
+   "what": "The House Appropriations Committee reported H.R. 9170, the 2027 transportation spending bill, which would move unspent money of the infrastructure law's charger program (NEVI, paragraph (2) of its Highway Infrastructure Programs) to other uses: USD 1,000,000,000 to the Federal Aviation Administration and USD 900,000,000 to other highway and tribal road projects.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "House Appropriations Committee; Federal Highway Administration",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9170rh/html/BILLS-119hr9170rh.htm",
+     "title": "H.R. 9170, reported in House",
+     "page_age": "",
+     "passages": [
+      "[H.R. 9170 Reported in House (RH)] ... June 5, 2026 Mr. Womack, from the Committee on Appropriations, reported the following bill ... employees of the Federal Aviation Administration (FAA) stationed at remote localities ... $1,000,000,000 shall be derived by transfer from the unobligated balances of amounts previously appropriated for apportionment in fiscal years 2022 through 2026 under paragraph (2) of the heading ``Highway Infrastructure Programs'' in division J of the Infrastructure Investment and Jobs Act ... $900,000,000 from amounts previously appropriated in paragraph (2) of such title VIII"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "[H.R. 9170 Reported in House (RH)] ... June 5, 2026 Mr. Womack, from the Committee on Appropriations, reported the following bill ... employees of the Federal Aviation Administration (FAA) stationed at remote localities ... $1,000,000,000 shall be derived by transfer from the unobligated balances of amounts previously appropriated for apportionment in fiscal years 2022 through 2026 under paragraph (2) of the heading ``Highway Infrastructure Programs'' in division J of the Infrastructure Investment and Jobs Act ... $900,000,000 from amounts previously appropriated in paragraph (2) of such title VIII",
+   "checked": {
+    "by": "second reader, ev_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The Senate committee's own text of the bill would move USD 1,071,937,936 of the same unspent money to other highway programs.",
+    "pages": [
+     "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/thudfy2027.pdf"
+    ],
+    "said": "November 16, 2026 ... $1,071,937,936 shall be derived by transfer from the un- 7 obligated balances of amounts previously appropriated for 8 apportionment in fiscal years 2022 through 2026 under 9 paragraph (2) of the heading",
+    "publisher": "US Senate Committee on Appropriations",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-05-28",
    "what": "The California Energy Commission announced USD 55.2 million for public fast chargers, in two application windows, paying up to USD 100,000 a port in the first.",
    "kind": "loan, guarantee, award or programme",
@@ -1711,23 +1907,23 @@
   },
   {
    "date": "2026-05-19",
-   "what": "A five-year highway bill, H.R. 8870, was introduced in the House with a federal registration fee of USD 130 a year on each electric vehicle.",
+   "what": "A five-year highway bill, H.R. 8870, was introduced in the House: it would make states spend at least 10% of their federal clean-air road money (CMAQ) in 2027, falling to 7% in 2030, on public charging and other alternative fuel stations, and would charge each electric vehicle a federal fee of USD 130 a year.",
    "kind": "law, tax guidance or tariff",
-   "rank": 2,
+   "rank": 1,
    "parties": "US House of Representatives; Sam Graves; Rick Larsen",
    "sources": [
     {
      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8870ih/html/BILLS-119hr8870ih.htm",
-     "title": "H.R. 8870, BUILD America 250 Act, as introduced",
+     "title": "H.R. 8870, introduced in House",
      "page_age": "",
      "passages": [
-      "[H.R. 8870 Introduced in House (IH)] ... May 19, 2026 Mr. Graves (for himself, Mr. Larsen of Washington ... introduced the following bill ... shall impose for each year the following registration fee amounts on the owner of a vehicle registered for operation by a State motor vehicle department: ``(1) $130 for a covered electric vehicle."
+      "[H.R. 8870 Introduced in House (IH)] ... May 19, 2026 Mr. Graves (for himself, Mr. Larsen of Washington ... SEC. 1118. CMAQ PROGRAM. ... for projects described in section 151(f)(6) or section 151(f)(8)(D) ... ``(C) shall obligate not less than the following amounts of such funds for such projects: ``(i) 10 percent of funds in fiscal year 2027. ... ``(iv) 7 percent of funds in fiscal year 2030. ... shall impose for each year the following registration fee amounts on the owner of a vehicle registered for operation by a State motor vehicle department: ``(1) $130 for a covered electric vehicle."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v4",
+      "by": "second reader, ev_v10",
       "day": "2026-12-22"
      }
     }
@@ -1737,9 +1933,9 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "[H.R. 8870 Introduced in House (IH)] ... May 19, 2026 Mr. Graves (for himself, Mr. Larsen of Washington ... introduced the following bill ... shall impose for each year the following registration fee amounts on the owner of a vehicle registered for operation by a State motor vehicle department: ``(1) $130 for a covered electric vehicle.",
+   "said": "[H.R. 8870 Introduced in House (IH)] ... May 19, 2026 Mr. Graves (for himself, Mr. Larsen of Washington ... SEC. 1118. CMAQ PROGRAM. ... for projects described in section 151(f)(6) or section 151(f)(8)(D) ... ``(C) shall obligate not less than the following amounts of such funds for such projects: ``(i) 10 percent of funds in fiscal year 2027. ... ``(iv) 7 percent of funds in fiscal year 2030. ... shall impose for each year the following registration fee amounts on the owner of a vehicle registered for operation by a State motor vehicle department: ``(1) $130 for a covered electric vehicle.",
    "checked": {
-    "by": "second reader, ev_v4",
+    "by": "second reader, ev_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -1753,7 +1949,7 @@
     "publisher": "US Government Publishing Office",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v5",
+     "by": "second reader, ev_v10",
      "day": "2026-12-22"
     }
    }
@@ -1951,6 +2147,55 @@
     "checked": {
      "by": "second reader, ev_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04",
+   "what": "The President's budget for 2027 asked Congress to cancel USD 4.2 billion of charging money not yet committed under the NEVI program and the Charging and Fueling Infrastructure grants.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "The White House; Congress",
+   "sources": [
+    {
+     "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/budget_fy2027.pdf",
+     "title": "Budget of the US Government, Fiscal Year 2027",
+     "page_age": "",
+     "passages": [
+      "Terminates Unnecessary Subsidies for Electric Vehicle Chargers (-$4.2 billion). The Budget safeguards taxpayer dollars by canceling unobligated funding provided by the Infrastructure Investment and Jobs Act for the unnecessary and inefective National Electric Vehicle Infrastructure and Charging and Fueling Infrastructure grant programs."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, ev_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "Terminates Unnecessary Subsidies for Electric Vehicle Chargers (-$4.2 billion). The Budget safeguards taxpayer dollars by canceling unobligated funding provided by the Infrastructure Investment and Jobs Act for the unnecessary and inefective National Electric Vehicle Infrastructure and Charging and Fueling Infrastructure grant programs.",
+   "checked": {
+    "by": "second reader, ev_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-12",
+    "what": "A stopgap law pays for the agencies that have no full-year budget through 19 March 2027.",
+    "pages": [
+     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+    ],
+    "said": "provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; and extends various expiring programs and authorities.",
+    "publisher": "The White House",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -2462,7 +2707,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, ev_v4",
+      "by": "second reader, ev_v10",
       "day": "2026-12-22"
      }
     }
@@ -2474,13 +2719,13 @@
    "read": "2026-12-22",
    "said": "Historical Data: You are viewing historical station counts from 12/21/2025. Station Counts by State and Fuel Type ... (station locations | charging ports Level 1 | Level 2 | DC Fast) ... Total 1,334 717 4,823 78,341 | 237,597 735 | 170,140 | 66,700",
    "checked": {
-    "by": "second reader, ev_v4",
+    "by": "second reader, ev_v10",
     "day": "2026-12-22"
    },
    "state": {
     "is": "final",
     "date": "2025-12-21",
-    "what": "The same table had stood at 49,801 a year before that, on 21 December 2024, so the count had grown by about a third in those twelve months, faster than in the twelve months since.",
+    "what": "The same table had stood at 49,801 a year before that, on 21 December 2024, so the count grew by about a third in those twelve months; about 7% fewer ports were added in the twelve months to 21 December 2026.",
     "pages": [
      "https://afdc.energy.gov/stations/states?date=2024-12-21"
     ],
@@ -2488,7 +2733,7 @@
     "publisher": "US Department of Energy, Alternative Fuels Data Center",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v4",
+     "by": "second reader, ev_v10",
      "day": "2026-12-22"
     }
    }

@@ -1,0 +1,154 @@
+{
+ "by": "second reader, crude v10",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": "Note: an earlier company page (18 December 2024) says the Series B closed in November 2024; the cited page of 15 December 2025 puts Marathon's money in the same Series B, and the company's news list shows no later round."
+  },
+  "c5.role": {
+   "mark": "wrong",
+   "why": "The cited page says 'pipeline control with closed-loop autonomy', not that the software runs control rooms by itself; the company's own pipeBOT page (cruxocm.com/products/pipebot) says controllers 'supervise instead of execute', with up to 85% fewer manual commands and authority to override at any time."
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "wrong",
+   "why": "The page gives 1 January 2027 only as a coming tanker compliance deadline; the California Air Resources Board's At Berth page (ww2.arb.ca.gov/our-work/programs/ocean-going-vessels-berth-regulation) says the rule has covered tankers at the Ports of Los Angeles and Long Beach since 1 January 2025, and tankers at all regulated terminals from 1 January 2027."
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "Note: true as of its date; the House Rules Committee's page for H.R. 8800 still lists the amendment (number 468) as 'Submitted', not 'Made in Order', after the House agreed to the second rule on 21 July 2026."
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "The day is wrong: 23 April 2025 is only the day the notice was printed; the fees were set on 17 April 2025 (the page counts 180 days 'from the date of determination (that is, until October 14, 2025)' and makes the fees effective as of April 17, 2025, and USTR's November 2026 notice says 'the action taken on April 17, 2025'). The rest of the sentence is on the page."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

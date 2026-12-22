@@ -104,15 +104,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs the only commercial-scale uranium enrichment plant in the United States, at Eunice, New Mexico: 4.3 million SWU a year, about one third of US demand, with 350,000 SWU added in 2026 and more than 7 million SWU a year planned by 2036.",
+    "value": "Runs the only commercial-scale uranium enrichment plant in the United States, at Eunice, New Mexico: 4.3 million SWU a year, about one third of US demand. It is adding 700,000 SWU from 2025 to 2027, the last of it in the spring of 2027. A new plant there of 2.1 million SWU is to be built from 2029 and to produce from 2032, for more than 7 million SWU a year by 2036.",
     "pages": [
      "https://www.urenco.com/news/uusa/2026/urenco-usa-expands-us-uranium-enrichment-capacity-by-350000-swu-in-2026"
     ],
-    "said": "added 350,000 separative work units (SWU) of production capacity to the plant ... to more than 7 million SWU by 2036 ... commercial-scale producer of enriched uranium, Urenco USA operates the National Enrichment Facility ... The facility's existing annual capacity of 4.3 million SWU can meet approximately one-third of current U.S. demand for low enriched uranium.",
+    "said": "current capacity expansion campaign to install 700,000 SWU of new capacity between 2025-2027 through the installation of eight centrifuge cascades ... expects to install and begin operations of the final cascade in the spring of 2027. ... to more than 7 million SWU by 2036. In 2029, Urenco USA will begin construction of a new enrichment plant at the facility and will install 2.1 million SWU of new enrichment capacity, with the initial cascades starting production in 2032 ... As America’s only commercial-scale producer of enriched uranium ... existing annual capacity of 4.3 million SWU can meet approximately one-third of current U.S. demand for low enriched uranium.",
     "publisher": "Urenco",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-17"
@@ -160,15 +160,15 @@
     }
    ],
    "role": {
-    "value": "Is developing the Project IKE enrichment plant at Oak Ridge, Tennessee: a first 4 million SWU a year under a licence it has asked for up to 7 million, with construction from September 2027 and first production in 2031 or 2032. It supplies 12% of the world's enrichment capacity from France.",
+    "value": "Is developing the Project IKE enrichment plant at Oak Ridge, Tennessee, with a USD 900 million federal award: 4 million SWU a year at first, under a license it has asked for up to 7 million. The NRC has had the application under review since May 2026. Construction is planned from September 2027 and first production in 2031 or 2032. From France it supplies 12% of the world's enrichment capacity.",
     "pages": [
      "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment"
     ],
-    "said": "with an initial 4 million separative work units (SWU) capacity coming online in the early 2030s. ... Orano provides 12% of global uranium enrichment capacity through its Tricastin fuel enrichment site in France ... construction begins September 2027, ramp-up to initial commercial production begins in 2031/2032 ... With an initial capacity of 4 million SWU, the Project IKE enrichment facility's license is for a 7 million SWU capacity.",
-    "publisher": "Orano",
+    "said": "expandable commercial production facility with an initial 4 million separative work units (SWU) capacity coming online in the early 2030s. ... Orano provides 12% of global uranium enrichment capacity through its Tricastin fuel enrichment site in France ... to receive a $900 million award ... Orano is using the funding to develop Project IKE. In May 2026, the Nuclear Regulatory Commission accepted Orano’s Project IKE facility license submission for review ... construction begins September 2027, ramp-up to initial commercial production begins in 2031/2032 ... With an initial capacity of 4 million SWU, the Project IKE enrichment facility's license is for a 7 million SWU capacity.",
+    "publisher": "Orano USA",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
@@ -285,18 +285,18 @@
     }
    ],
    "role": {
-    "value": "Has applied to the NRC for a licence for a commercial enrichment plant at Paducah, Kentucky, and says it will make LEU, LEU+ and HALEU by 2030. HALEU needs a change to that licence, which it means to ask for in 2027.",
+    "value": "Plans an enrichment plant at Paducah, Kentucky, on land leased from the Department of Energy, to make LEU and HALEU: two halls of several million SWU a year together, which its own timetable has starting up in 2028 and 2029. It applied to the NRC for a license in 2026, and that timetable counts on having it in 2027.",
     "pages": [
-     "https://www.generalmatter.com/news/submitted-our-first-nrc-license"
+     "https://www.nrc.gov/docs/ML2627/ML26273A150.pdf"
     ],
-    "said": "General Matter has submitted our first license application to the U.S. Nuclear Regulatory Commission ... at our facility in Paducah, Kentucky. Next year, we intend to submit an amendment to produce High-Assay Low-Enriched Uranium (HALEU). ... This approach is how we will produce LEU, LEU+, and HALEU by 2030.",
-    "publisher": "General Matter",
+    "said": "produce both LEU (up to 5 percent uranium-235 [U-235]) and HALEU (up to 20 percent U-235) ... As part of the lease signed in 2025, GeM entered into an agreement with DOE ... Two Production Halls (Production Halls A and B) with a production capacity of several million Separative Work Units (SWUs) that could be used in any combination of enrichment configurations ... 2026 - Submit NRC Part 70 license application • 2027 - NRC license issuance • 2028 - Initial Construction Completion • 2028 - Commissioning of Production Hall A • 2029 - Commissioning of Production Hall B",
+    "publisher": "General Matter (its environmental report to the NRC)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v10",
      "day": "2026-12-22"
     },
-    "as_of": "2026-09-28"
+    "as_of": "2026-09-27"
    }
   },
   {
@@ -978,16 +978,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Is developing a laser enrichment process at Oak Ridge, Tennessee. It plans a pilot plant of about 0.5 million SWU a year around 2030 and a larger plant to begin around 2033 at about 3.0 million SWU a year, which it may later expand to about 5.0 million; it has no revenue yet.",
+    "value": "Is developing a laser enrichment process at Oak Ridge, Tennessee, and has no revenue yet. It plans a pilot plant of about 0.5 million SWU a year around 2030 and a larger plant around 2033, of about 3.0 million SWU a year at first and perhaps 5.0 million later. It expects to apply for the larger plant's NRC license in the first quarter of 2027.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/0001973276/000149315226057152/form424b4.htm"
     ],
-    "said": "As of the date of this prospectus, we have not generated any revenues. ... serves as our Oak Ridge Test Demonstration Facility for our CRISLA laser enrichment process ... (“Pilot Plant”) toward operational readiness in or around 2030, with a planned annual production capacity of approximately 50 metric tons of LEU and approximately 0.5 million separative work units ... our LEU-3 Facility will commence operations in or around 2033 and be developed in phases. The initial phase is expected to have a planned enrichment capacity of approximately 3.0 million SWU per year. ... we may subsequently expand the LEU-3 Facility to a planned enrichment capacity of approximately 5.0 million SWU per year.",
+    "said": "As of the date of this prospectus, we have not generated any revenues. ... toward operational readiness in or around 2030, with a planned annual production capacity of approximately 50 metric tons of LEU and approximately 0.5 million separative work units ... the LEU-3 Facility is expected to commence operations in or around 2033 and be developed in phases. The initial phase is expected to have a planned enrichment capacity of approximately 3.0 million SWU per year. ... we may subsequently expand the LEU-3 Facility to a planned enrichment capacity of approximately 5.0 million SWU per year. ... we currently anticipate submitting the license application to the NRC during the first quarter of 2027",
     "publisher": "LIS Technologies (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_mend",
-     "day": "2026-12-21"
+     "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
     },
     "as_of": "2026-12-15"
    }
@@ -1291,20 +1291,20 @@
     "as": "owner"
    },
    "round": {
-    "value": "convertible notes, USD 72.2 million, of which USD 30.0 million came from its parent, ASP Isotopes",
+    "value": "convertible notes, USD 72.2 million, of which USD 30.0 million came from its parent, ASP Isotopes; with older notes converted, the issue came to USD 189.9 million; in July 2026 holders swapped about USD 109.2 million of it for shares of the parent, which left about USD 80.6 million with outside holders",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm"
     ],
-    "said": "On November 19, 2025, QLE received gross proceeds of $72.2 million through the issuance of convertible promissory notes with a stated interest rate of 8% (the \"2025 Convertible Notes\"), including $30.0 million in gross proceeds from ASP Isotopes, its parent.",
+    "said": "In November 2025, QLE issued convertible notes payable (“2025 Convertible Notes”) totaling $72.2 million and received aggregate cash of $69.6 million, including $30.0 million in gross proceeds from ASP Isotopes, its parent. Together with the conversion of the 2024 Convertible Notes, the Company issued 2025 Convertible Notes totaling $189.9 million. ... noteholders exchanged approximately $109.2 million in aggregate principal amount of the outstanding 2025 Convertible Notes ... The Exchange Transactions closed on July 16, 2026. ... held by third party investors was reduced to approximately $80.6 million",
     "publisher": "ASP Isotopes (SEC filing)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, uranium_v4",
+     "by": "second reader, uranium_v10",
      "day": "2026-12-22"
     },
-    "date": "2025-11-19",
+    "date": "2025-11",
     "kind": "convertible notes",
-    "amount": "USD 72.2 million, of which USD 30.0 million came from its parent, ASP Isotopes",
+    "amount": "USD 72.2 million, of which USD 30.0 million came from its parent, ASP Isotopes; with older notes converted, the issue came to USD 189.9 million; in July 2026 holders swapped about USD 109.2 million of it for shares of the parent, which left about USD 80.6 million with outside holders",
     "investors": "ASP Isotopes (its parent) and outside holders of the notes",
     "class": "debt"
    },
@@ -1603,7 +1603,7 @@
    },
    "round": null,
    "gaps": [
-    "round: its investor Blockchain Capital tells its investment and no sum, series or day; the company's site tells no round. Press only: see press_only."
+    "round: the second reader marked what was found wrong: The amount is disclosed: two pages opened on 22 December 2026 (thesaasnews.com and techflowpost.com, the second citing Fortune) give a $16.5 million Series A led by Blockchain Capital, with Portal Ventures and Apeiron Investment Group, announced 5 November 2026 and completed in October 2026. The cited post gives only its own date and 'we invested', no round, amount or closing day."
    ],
    "leads": [],
    "role": {
@@ -1619,6 +1619,115 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
+   }
+  },
+  {
+   "name": "NANO Nuclear Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm"
+    ],
+    "said": "Common Stock, par value $0.0001 per share NNE The Nasdaq Stock Market LLC",
+    "publisher": "NANO Nuclear Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "NASDAQ: NNE"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Reactor developer that has agreed to buy the plans and the NRC license for an unbuilt uranium deconversion plant in Lea County, New Mexico, with the purchase expected to close in early 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm"
+    ],
+    "said": "we agreed to acquire all of the Radnostix Assets, including, among others, a NRC license and related intellectual property and technical materials associated with a previously planned DUF6 deconversion and fluorine extraction facility in Lea County, New Mexico ... At the closing of the Radnostix Acquisition (expected in early 2027)",
+    "publisher": "NANO Nuclear Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-11-30"
+   }
+  },
+  {
+   "name": "Sprott Physical Uranium Trust",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+    ],
+    "said": "the Sprott Physical Uranium Trust (“SPUT”) (TSX: U.UN, U.U)",
+    "publisher": "Sprott",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "TSX: U.UN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "IsoEnergy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html"
+    ],
+    "said": "IsoEnergy Ltd. (\"IsoEnergy\") (NYSE American: ISOU) (TSX: ISO)",
+    "publisher": "IsoEnergy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "NYSE American: ISOU"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Uranium company with resources in Canada, the United States and Australia. In August 2026 it put its past-producing Utah mines into DISA Uranium and invested USD 33 million there, for about 33% of that company.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html"
+    ],
+    "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis and is DISA Uranium's largest shareholder. ... mineral resources in top uranium mining jurisdictions of Canada, the U.S. and Australia",
+    "publisher": "IsoEnergy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, uranium_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-08-19"
    }
   }
  ],
@@ -1879,6 +1988,6 @@
  "gaps": [
   "Nusano: owner: the store holds this cell; not one to mend",
   "Nusano: round: the store holds this cell; not one to mend",
-  "Uranium Digital: round: its investor Blockchain Capital tells its investment and no sum, series or day; the company's site tells no round. Press only: see press_only."
+  "Uranium Digital: round: the second reader marked what was found wrong: The amount is disclosed: two pages opened on 22 December 2026 (thesaasnews.com and techflowpost.com, the second citing Fortune) give a $16.5 million Series A led by Blockchain Capital, with Portal Ventures and Apeiron Investment Group, announced 5 November 2026 and completed in October 2026. The cited post gives only its own date and 'we invested', no round, amount or closing day."
  ]
 }

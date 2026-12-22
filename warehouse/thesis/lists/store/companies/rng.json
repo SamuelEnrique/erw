@@ -915,12 +915,12 @@
     "pages": [
      "https://www.sagepointenergy.com/who-we-are"
     ],
-    "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management’s Infrastructure Opportunities strategy (“Ares”)",
+    "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management's Infrastructure Opportunities strategy (\"Ares\")",
     "publisher": "Sagepoint Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_mend",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -928,12 +928,12 @@
     "pages": [
      "https://www.sagepointenergy.com/who-we-are"
     ],
-    "said": "Sagepoint Energy is a portfolio company of funds managed by Ares Management’s Infrastructure Opportunities strategy (“Ares”), a leading alternative investment manager across the infrastructure value chain. Ares serves as majority owner of the platform. In addition, an unregulated affiliate of NorthWestern Energy (“NorthWestern”) executed a minority investment in Sagepoint Energy.",
+    "said": "Ares serves as majority owner of the platform. In addition, an unregulated affiliate of NorthWestern Energy (\"NorthWestern\") executed a minority investment in Sagepoint Energy.",
     "publisher": "Sagepoint Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_mend",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -1059,21 +1059,21 @@
     "as": "owner"
    },
    "round": {
-    "value": "Majority equity investment, not disclosed",
+    "value": "Senior secured financing, USD 45 million",
     "pages": [
-     "https://www.erapartners.com/era-completes-strategic-investment-in-novilla-rng/"
+     "https://powersustainable.com/en/news/power-sustainable-infrastructure-credit-closes-senior-secured-financing-for-novilla-rngs-dairy-renewable-natural-gas-platform/"
     ],
-    "said": "December 22, 2021 ... ERA Infra Fund I LP, advised by ERA Partners LLC (“ERA”), has completed a majority equity investment in Novilla Investment Holdings, LLC (“Novilla RNG”).",
-    "publisher": "ERA Partners",
-    "read": "2026-12-21",
+    "said": "June 29, 2026 - Power Sustainable Infrastructure Credit (\"PSIC\") recently closed a US$45 million senior secured financing for Novilla RNG",
+    "publisher": "Power Sustainable",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     },
-    "date": "2021-12-22",
-    "kind": "Majority equity investment",
-    "amount": "not disclosed",
-    "investors": "ERA Infra Fund I LP, advised by ERA Partners LLC",
+    "date": "2026-06-29",
+    "kind": "Senior secured financing",
+    "amount": "USD 45 million",
+    "investors": "Power Sustainable Infrastructure Credit",
     "class": "investment"
    },
    "gaps": [],
@@ -1408,18 +1408,18 @@
     }
    },
    "owner": {
-    "value": "Warburg Pincus, which led an equity commitment of about USD 320 million in June 2022",
+    "value": "Warburg Pincus and Green Rock Energy Partners",
     "pages": [
-     "https://www.prnewswire.com/news-releases/veteran-renewable-natural-gas-management-team-forms-viridi-energy-with-equity-commitment-from-warburg-pincus-301560125.html"
+     "https://viridirng.com/article/viridi_closes_structured_equity_investment_with_hasi_to_advance_marathon_rng_facility"
     ],
-    "said": "June 2, 2022 ... today announced an approximately $320 million line of equity commitment led by Warburg Pincus, a leading global growth investor.",
+    "said": "Viridi Energy (\"Viridi\"), a portfolio company of Warburg Pincus and Green Rock Energy Partners",
     "publisher": "Viridi Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     },
-    "as": "investors"
+    "as": "owner"
    },
    "round": {
     "value": "Structured equity investment in one project, its Marathon landfill RNG plant, not in the company itself, not disclosed",
@@ -1853,16 +1853,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG and to develop about 3.0 million MMBtu a year more with it; it can also market the gas and its credits.",
+    "value": "Power producer and energy supplier that agreed in May 2026 to buy a minority interest in five RNG plants of Pine Creek RNG. The agreement only creates the framework for the two to develop about 3.0 million MMBtu (million British thermal units) of RNG a year more.",
     "pages": [
      "https://www.constellationenergy.com/news/2026/05/constellation-and-pine-creek-rng-announce-equity-purchase-agreement-in-rng-facilities.html"
     ],
-    "said": "Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production. ... our ability to market the RNG production and environmental attributes",
+    "said": "Constellation's purchase of a minority equity interest in five operating Pine Creek RNG production facilities. ... and the agreement creates the framework for Constellation and Pine Creek to develop approximately 3.0 million MMBtus annually of additional RNG production.",
     "publisher": "Constellation",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, rng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
     },
     "as_of": "2026-05-14"
    }
@@ -2006,6 +2006,168 @@
     },
     "as_of": "2026-11-19"
    }
+  },
+  {
+   "name": "DTE Vantage",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm"
+    ],
+    "said": "DTE Energy Resources, LLC (d/b/a DTE Vantage), a Delaware limited liability company and wholly owned subsidiary of DTE",
+    "publisher": "DTE Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "DTE Energy (NYSE: DTE), which has agreed to sell it to a company owned by institutional investors advised by J.P. Morgan Asset Management's infrastructure group",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/936340/000119312526448536/d143691d8k.htm"
+    ],
+    "said": "to acquire from DTE all of the issued and outstanding equity interests in DTE Energy Resources, LLC (d/b/a DTE Vantage), a Delaware limited liability company and wholly owned subsidiary of DTE ... Buyer is owned by institutional investors advised by the Global Infrastructure group at J.P. Morgan Asset Management.",
+    "publisher": "DTE Energy (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Gevo",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1392380/000162828026074966/gevo_rngxcixscorex2027xout.htm"
+    ],
+    "said": "Gevo, Inc. (NASDAQ: GEVO)",
+    "publisher": "Gevo (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "ticker": "Nasdaq: GEVO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Amp Americas",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.ampamericas.com/our-team"
+    ],
+    "said": "its capital sponsors EIV Capital and Generate Capital ... EIV Capital, LLC is a Houston-based private equity firm",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "EIV Capital and Generate Capital, its capital sponsors",
+    "pages": [
+     "https://www.ampamericas.com/our-team"
+    ],
+    "said": "Amp Americas secured a new $400M commitment from its capital sponsors EIV Capital and Generate Capital",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Commitment from its existing sponsors for more dairy RNG, USD 400 million",
+    "pages": [
+     "https://www.ampamericas.com/our-team"
+    ],
+    "said": "2023 Amp Americas secured a new $400M commitment from its capital sponsors EIV Capital and Generate Capital to continue investing in dairy RNG operations",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2023",
+    "kind": "Commitment from its existing sponsors for more dairy RNG",
+    "amount": "USD 400 million",
+    "investors": "EIV Capital and Generate Capital",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Develops and runs RNG plants on dairy farms, and also sources and markets RNG: eight facilities take the waste of more than 150,000 cows at 12 dairies.",
+    "pages": [
+     "https://www.ampamericas.com/"
+    ],
+    "said": "Eight facilities across a broad geographic range ... 12 dairies Processing waste from over 150,000 cows ... Amp Americas develops and operates on-farm dairy RNG projects, sources and markets RNG",
+    "publisher": "Amp Americas",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Vision RNG",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://visionrng.com/"
+    ],
+    "said": "We are backed by Vision Ridge Partners, a leading investment firm",
+    "publisher": "Vision RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Vision Ridge Partners, an investment firm that backs it",
+    "pages": [
+     "https://visionrng.com/"
+    ],
+    "said": "We are backed by Vision Ridge Partners, a leading investment firm",
+    "publisher": "Vision RNG",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, rng_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: visionrng.com/news carries the headline that HASI is to finance two of its Ohio projects with USD 207 million, without a date; the release itself is on businesswire.com, whose robots file could not be read"
+   ],
+   "leads": []
   }
  ],
  "plants": [
@@ -2121,6 +2283,7 @@
  "gaps": [
   "PSI Fuels: status: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
   "PSI Fuels: owner: the release of 19 November 2026 on berqrng.com names Jeff Lucero and Aaron Lay as co-founders and says neither who owns the company nor whether it is privately held; psifuels.com is not used, since its terms of use bar automated extraction",
-  "PSI Fuels: round: no round on that release"
+  "PSI Fuels: round: no round on that release",
+  "Vision RNG: round: visionrng.com/news carries the headline that HASI is to finance two of its Ohio projects with USD 207 million, without a date; the release itself is on businesswire.com, whose robots file could not be read"
  ]
 }

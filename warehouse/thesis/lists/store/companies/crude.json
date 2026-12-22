@@ -35,19 +35,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns the Enbridge Ingleside Energy Center near Corpus Christi, the largest crude export terminal by volume in North America, able to load 1.6 million barrels a day.",
+    "value": "Runs the Enbridge Ingleside Energy Center near Corpus Christi, the largest crude export terminal by volume in North America, which loads about 25% of the crude exported from the US Gulf Coast. Enbridge gave its export capacity as 2.4 million barrels a day in July 2026.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm"
+     "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf"
     ],
-    "said": "We own 100% of the EIEC, the largest crude oil export terminal by volume in North America. EIEC has an export capability of 1.6 mmbpd.",
-    "publisher": "Enbridge (10-K)",
-    "read": "2026-12-21",
+    "said": "Last Updated: July 28, 2026 ... EIEC is the largest crude oil export terminal by volume in the North America, loading an average of 25% of all U.S. Gulf Coast crude exports every year. ... Export capacity: 2.4 million barrels per day",
+    "publisher": "Enbridge",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 1",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31",
-    "part": "Marine terminals"
+    "as_of": "2026-07-28"
    }
   },
   {
@@ -119,15 +118,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Runs crude docks on the Houston Ship Channel that can load up to 2.9 million barrels a day.",
+    "value": "Runs crude docks on the Houston Ship Channel that can load up to 2.9 million barrels a day, onto ships no larger than a Suezmax tanker. At the end of 2025 it still held the federal license for the Sea Port Oil Terminal (SPOT), a port planned at sea for the largest tankers, and had not decided to build it.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm"
     ],
-    "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil.",
+    "said": "The EHT marine terminal located on the Houston Ship Channel includes export assets capable of loading up to 2.9 MMBPD of crude oil. ... EHT can accommodate vessels with up to a 45-foot draft, including Suezmax tankers, which are the largest tankers that can navigate the Houston Ship Channel. ... SPOT is designed to load VLCCs and other crude oil tankers at rates of approximately 85,000 barrels per hour. ... In April 2024, we received the deepwater port license for SPOT from the U.S. Department of Transportation's Maritime Administration. While we have not made a final investment decision, we continue to hold the license and monitor customer demand for this project.",
     "publisher": "Enterprise Products Partners (10-K)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v1",
+     "by": "second reader, crude_v10",
      "day": "2026-12-22"
     },
     "as_of": "2025-12-31"
@@ -1233,6 +1232,223 @@
     },
     "as_of": "2026-01-23"
    }
+  },
+  {
+   "name": "Applied Impact Robotics",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Chrysalix Venture Capital (lead), Cottonwood Technology Fund, Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, $5 million",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-12-01",
+    "kind": "Series A",
+    "amount": "$5 million",
+    "investors": "Chrysalix Venture Capital (lead), Cottonwood Technology Fund, Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes a robot that inspects the floors of crude oil storage tanks while the tanks stay in use; it was still in field trials in December 2026.",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... Proceeds from the Series A round will accelerate robot and software development, fund completion of field trials",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-01"
+   }
+  },
+  {
+   "name": "Square Robot",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Marathon Petroleum, with several others that are not named",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series B, not disclosed",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "December 15, 2025 ... announced the completion of a new funding and collaboration with Marathon Petroleum Corp.(NYSE: MPC) ... Marathon will participate in the Series B funding round alongside several other investors.",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2025-12-15",
+    "kind": "Series B",
+    "amount": "not disclosed",
+    "investors": "Marathon Petroleum and several others",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Inspects above-ground storage tanks with robots that go into the tank while it stays in use; Marathon Petroleum, one of its investors, uses them at its terminals and refineries.",
+    "pages": [
+     "https://squarerobot.com/resources/news/square-robot-inc.-announces-new-funding-and-collaboration"
+    ],
+    "said": "Marathon will participate in the Series B funding round ... while continuing to deploy Square Robot's existing fleet to conduct critical tank inspections across its nationwide network of terminals and refineries. ... a US-based robotics technology company specializing in submersible robotic inspections of above-ground storage tanks. With a mission to keep tanks online, eliminate confined space entry",
+    "publisher": "Square Robot",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2025-12-15"
+   }
+  },
+  {
+   "name": "CruxOCM",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy"
+    ],
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "M12 (lead), ONEOK, Raven Indigenous Capital Partners, EIC Rose Rock Fund, Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners and Golden Ventures",
+    "pages": [
+     "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy"
+    ],
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, $17 million",
+    "pages": [
+     "https://cruxocm.com/resources/cruxocm-featured-by-m12-meet-the-founders-automating-energy"
+    ],
+    "said": "In August 2024, CruxOCM announced their Series A funding round of $17M, proudly led by M12. ... This investment was made alongside ONEOK, Raven Indigenous Capital Partners and EIC Rose Rock Fund and with continued support from existing investors Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners, and Golden Ventures.",
+    "publisher": "CruxOCM",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2024-08",
+    "kind": "Series A",
+    "amount": "$17 million",
+    "investors": "M12 (lead), ONEOK, Raven Indigenous Capital Partners, EIC Rose Rock Fund, Angular Ventures, Bullpen Capital, Root Ventures, Industry Ventures, Cendana Capital, Pipeline Capital Partners and Golden Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "STAX Engineering",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/"
+    ],
+    "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment to complete contracted builds through 2027.",
+    "publisher": "STAX Engineering",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": null,
+   "round": {
+    "value": "financing commitment, part of it to refinance debt, $150 million",
+    "pages": [
+     "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/"
+    ],
+    "said": "June 30, 2026 ... today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment to complete contracted builds through 2027.",
+    "publisher": "STAX Engineering",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2026-06-30",
+    "kind": "financing commitment, part of it to refinance debt",
+    "amount": "$150 million",
+    "investors": "Bain Capital's Private Capital Group",
+    "class": "part refinancing"
+   },
+   "gaps": [
+    "owner: its about page and its releases of 2025 and 2026 name its founders and its lenders, not who owns its shares"
+   ],
+   "leads": []
   }
  ],
  "plants": [
@@ -1397,7 +1613,45 @@
     },
     "role": "owner"
    }
+  },
+  {
+   "plant": "Sea Port Oil Terminal (SPOT), planned off Brazoria County, Texas, license given up in December 2026",
+   "counted": "a crude export port planned at sea, not built",
+   "owner": {
+    "value": "Enterprise Products Operating, the operating company of Enterprise Products Partners (100% of SPOT Terminal Services)",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231xexx211.htm"
+    ],
+    "said": "SPOT Terminal Services LLC Texas Enterprise Products Operating LLC - 100%",
+    "publisher": "Enterprise Products Partners (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Blue Marlin Offshore Port, planned off Cameron Parish, Louisiana",
+   "counted": "a crude export port planned at sea, not built",
+   "owner": {
+    "value": "Energy Transfer, through its subsidiary Blue Marlin Offshore Port LLC",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm"
+    ],
+    "said": "SUBSIDIARIES OF ENERGY TRANSFER LP, a Delaware limited partnership ... Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K for 2025, Exhibit 21.1)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
   }
  ],
- "gaps": []
+ "gaps": [
+  "STAX Engineering: owner: its about page and its releases of 2025 and 2026 name its founders and its lenders, not who owns its shares"
+ ]
 }

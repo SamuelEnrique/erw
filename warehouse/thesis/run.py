@@ -3428,6 +3428,11 @@ def other_figure(r, s, ids, log, where):
                     sent = re.sub(r"^(?:Tables?|Figures?|Summary|Overview)\s+(?=The\b)", "", sent)
                     if str(passage).startswith("Checked on this page by"):      # chain 975: the store's claim, not the page's words
                         break
+                    # chain 975 (a reader of time to connect try 4: "hovers around 30 months", a line on the wait from request to
+                    # agreement, quoted under the wait after it; the passage held it in pieces, with no word of the stage): a
+                    # passage kept in pieces, or one copied for another claim that a second reader checked, is not quoted here
+                    if x.get("checked") or " ..." in sent:
+                        break
                     if not tb.established(x.get("url")):      # chain 825 (storage try 2): a vendor blog's figure is not set beside the series
                         break
                     if 30 <= len(sent) <= 220 and not NOT_SHOWN_TEXT.search(sent) and no_second_figure(sent, s, lambda *_: None, where, every=True) != sent:
@@ -3653,7 +3658,7 @@ def says_gaps(text, s, log, where):
 def says_open(text, s, log, where):
     """Chain 975 (both queue readers: "a smaller share reached operation", where a fifth of the later year's capacity had
     neither left nor started): a share of the requests of one year says how much of that year is still undecided."""
-    m = re.search(r"queue_outcomes_annual\|([^|]+)\|cohort_(operating)_mw_pct$", str(s.get("id")))
+    m = re.search(r"queue_outcomes_annual\|([^|]+)\|cohort_(operating|withdrawn)_mw_pct$", str(s.get("id")))
     if not m or not text:
         return text
     try:
@@ -3706,6 +3711,34 @@ def low_base(text, s, log, where):
         return text
     by = pts[last] / pts[two] - 1
     add = f"{iso_in_words(ago)} was itself a low month: against {iso_in_words(two)}, {iso_in_words(last)} was {abs(by) * 100:.0f}% {'higher' if by > 0 else 'lower'}."
+    log(f"    {where}: {add}")
+    return text.rstrip() + " " + add
+
+
+def same_months(text, s, log, where):
+    """Chain 975 (both readers of home solar try 2: "47% less" in September 2026 at the head of a year only 3% down): a monthly series
+    whose latest month moved otherwise than its year so far, by ten points or more, gives the year so far beside it: the months both
+    years hold, in line, up to the latest. A count that only grows (a stock) has no year so far."""
+    pts = {str(p[0])[:7]: float(p[1]) for p in s.get("points") or [] if p[1] is not None}
+    if str(s.get("freq", "")).lower() not in ("p1m", "monthly", "m") or not text or len(pts) < 20 or re.search(r"\bsame (?:\w+ )?months\b|\byear to date\b", text):
+        return text
+    last = max(pts)
+    y, m = int(last[:4]), int(last[5:7])
+    keys = sorted(pts)[-24:]
+    if clean(s.get("unit", "")).lower() in ("pct", "percent", "%", "ratio") or all(pts[b] >= pts[a] for a, b in zip(keys, keys[1:])):
+        return text
+    both = [k for k in range(m, 0, -1) if f"{y}-{k:02d}" in pts and f"{y - 1}-{k:02d}" in pts]
+    run = [k for i, k in enumerate(both) if k == m - i][::-1]
+    if len(run) < 4 or run[-1] != m:
+        return text
+    now, was = (sum(pts[f"{x}-{k:02d}"] for k in run) for x in (y, y - 1))
+    if was <= 0 or pts[f"{y - 1}-{m:02d}"] <= 0:
+        return text
+    year_, month_ = 100 * (now / was - 1), 100 * (pts[last] / pts[f"{y - 1}-{m:02d}"] - 1)
+    if abs(year_ - month_) < 10:
+        return text
+    how = f"{abs(year_):.0f}% {'above' if year_ > 0 else 'below'}" if abs(year_) >= 0.95 else "level with"
+    add = f"Over {MONTHS[run[0] - 1]} to {MONTHS[m - 1]}, {y} stands {how} the same months of {y - 1}."
     log(f"    {where}: {add}")
     return text.rstrip() + " " + add
 
@@ -4925,6 +4958,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             said = says_open(said, s, log, f"trend {n} fact")
             said = says_high(said, s, log, f"trend {n} fact")
             said = low_base(said, s, log, f"trend {n} fact")
+            said = same_months(said, s, log, f"trend {n} fact")
             said = whole_record(said, s, log, f"trend {n} fact")
         if s and said:
             said = f"{said} {other_figure(r, s, ids, log, f'trend {n} fact')}".strip()
@@ -5978,7 +6012,7 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               # chain 845: with the stage's events the list is cut by weight, not by recency (events.keep_first_rank);
               # chain 875 (cause B of docs/state/c875/missing_year.md: with 25 events of the niche's first and second rank
               # standing, the cut at 14 left out events the report's own Policy and Risks name): at most 20
-              "changed": ev.keep_first_rank(changed, r.year_events, YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
+              "changed": ev.keep_first_rank(told_in_capital(changed, rounds, log) if owned else changed, r.year_events, OWNED_YEAR_MOST if owned else YEAR_MOST, rounds, weighty) if getattr(r, "year_events", None) else changed[:10]}
     told_twice = sentences(timing["text"]["text"]) if owned and timing["evidence"] else []
     if told_twice:
         # chain 975 (geothermal, EV and pellets: the stage's paragraph said again in the evidence under it, nearly word for
@@ -6364,6 +6398,23 @@ def amounts_in_millions(rounds, log):
     return out
 
 
+def told_in_capital(changed, rounds, log):
+    """Chain 975 (curtailment try 4: ten of the year's 28 lines were rounds and purchases the Capital table tells, two pages above, and
+    readers of every niche name the repetition): the year's list without the money events that have a Capital row, of the same
+    company and month, with the row's amount in the line."""
+    kept = []
+    for x in changed:
+        text = x["text"]["text"]
+        row = next((y for y in rounds if isinstance(y.get("date"), str) and isinstance(y.get("amount"), str) and y["date"][:7] == x["date"][:7]
+                    and any(opens_with_company(text, n_) for n_ in [str(y["company"])] + ([y["investors"]] if isinstance(y.get("investors"), str) else []))
+                    and set(usd_amounts(y["amount"])) & set(usd_amounts(text))), None)
+        if row is None:
+            kept.append(x)
+        else:
+            log(f"    last twelve months: told by the Capital row of {row['company']}, {row['date']}; not told twice: {text[:90]!r}")
+    return kept
+
+
 def one_row_a_round(rounds, log):
     """Chain 845 (both readers of storage try 5: Peak Energy's one Series B stood as two Capital rows, its first close
     of October and its extension of November): two rows of one company whose kinds name the same round (Series B) are
@@ -6482,6 +6533,7 @@ def out_of_scope_asked(r, niche, sc, players, rounds, changed, log):
     return _scope_kept(r, sc, players, rounds, changed, out_c, out_e, log)
 
 
+OWNED_YEAR_MOST = 16      # chain 975 (readers of uranium, crude and curtailment: 28 lines, "about 15 wanted"): of a checked store, the 16 of most weight
 YEAR_MOST = 28      # chain 875: the most lines of the last twelve months a report lists (14 in chain 845; 20 until reader A of
 # datacenter try 6 named FERC's PJM co-location order of 18 December 2025 and Google's purchase of Intersect, both held first-rank; 24 until datacenter try 7, where 27 lines of the first rank stood
 # after the checks and the newest of the second rank, both readers' first fault, were cut)

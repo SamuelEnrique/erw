@@ -1173,15 +1173,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Brings batteries, generators and mobile fast charging, at 320 kW and more, to the sites of vehicle fleets and runs them there; it now sells the same on-site power to data centers and industry as well.",
+    "value": "Serves vehicle fleets and other businesses on their own sites: it brings batteries, generators and mobile fast charging, at 320 kW and more, and now sells the same on-site power to data centers and industry.",
     "pages": [
      "https://www.sparkcharge.io/"
     ],
-    "said": "SparkCharge deploys intelligent microgrids that deliver grid-scale power in days, not years. Battery storage, PowerHub generation, and 24/7 intelligence in one turnkey system. ... Electric Vehicle Fleets Autonomous Vehicles Data Centers Ports & Logistics Construction & Industrial ... 320+ kW DCFC speeds ... SparkCharge deploys, operates, and manages your mobile EV charging infrastructure.",
+    "said": "SparkCharge is the nation's leading distributed energy network delivering immediate, intelligent, on-site power to enterprises that can't wait for the grid. ... Electric Vehicle Fleets Autonomous Vehicles Data Centers Ports & Logistics Construction & Industrial ... 320+ kW DCFC speeds ... SparkCharge deploys, operates, and manages your mobile EV charging infrastructure.",
     "publisher": "SparkCharge",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v4",
+     "by": "second reader, ev_v10",
      "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
@@ -1301,16 +1301,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds and runs charging hubs shared by truck fleets: a 9 MW hub in San Bernardino, California, open since April 2026, and a second in Torrance, 9 MW with 50 ports, under construction and due to open in mid-2027.",
+    "value": "Serves only vehicle fleets, not the public: it builds and runs charging hubs that truck fleets share, a 9 MW hub in San Bernardino, California, open since April 2026, and one of 9 MW and 50 ports under construction in Torrance, due to open in mid-2027.",
     "pages": [
      "https://evrealtyus.com/2026/11/ev-realty-breaks-ground-on-9-mw-truck-charging-hub-in-torrance/"
     ],
-    "said": "today announced it has broken ground and begun construction on a Powered Properties® truck charging hub at 18715 S. Western Avenue in Torrance, California. ... The 9 MW charging hub will have 50 high-power charging ports ... is scheduled to open for commercial fleet charging in mid-2027 ... The company opened a 9 MW fleet charging hub in San Bernardino in April 2026",
+    "said": "a leader in the development and operation of high-power fleet charging hubs, today announced it has broken ground and begun construction on a Powered Properties® truck charging hub at 18715 S. Western Avenue in Torrance, California. ... The 9 MW charging hub will have 50 high-power charging ports ... is scheduled to open for commercial fleet charging in mid-2027 ... The company opened a 9 MW fleet charging hub in San Bernardino in April 2026",
     "publisher": "EV Realty",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
     },
     "as_of": "2026-11-17"
    }
@@ -1493,18 +1493,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Leases EVs to small commercial fleets and gives them a network of DC fast charging stations that drivers find and reserve in an app.",
+    "value": "Serves only vehicle fleets, not the public: it leases electric vehicles to small and mid-sized businesses and larger fleets, with overnight charging and a growing network of fast charging hubs that those fleets share.",
     "pages": [
-     "https://www.mitra-ev.com/"
+     "https://www.vcaonline.com/news/2026020305/mitra-ev-raises-27-million-to-scale-capital-efficient-fleet-electrification/"
     ],
-    "said": "EV Leasing Explore our tailored leasing plans for eco-friendly fleet solutions. ... Fast Charging Access our specially designed network of DCFC fast-charging stations. ... Find and reserve fast chargers across the network",
-    "publisher": "Mitra EV",
-    "read": "2026-12-21",
+    "said": "Mitra EV solves this challenge with a fully managed electrification model that serves SMBs as well as larger fleets. By combining no-upfront-cost EV leasing of vehicles from top-tier OEMs including GM, Ford, and Mercedes-Benz, dedicated overnight charging, and access to a growing network of shared DC fast-charging hubs",
+    "publisher": "Mitra EV (release at VCAonline)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-02-03"
    }
   },
   {
@@ -1581,20 +1581,20 @@
     "class": "investment"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The SEC's list holds two Forms D, of 29 August and 16 September 2022, and no ticker: it shows exempt offerings four years ago and does not say who holds the company today. The company's own about page, read today, says 'Backed by leading climate and infrastructure investors', and nothing read says it was sold or listed, but that is not the page cited."
+    "status: the second reader marked what was found wrong: The page says less than the claim: it gives only 'Backed by leading climate and infrastructure investors', and nowhere says that the company is private or privately held."
    ],
    "leads": [],
    "role": {
-    "value": "Builds, owns and runs charging depots for robotaxi, ride-hail and truck fleets, with nearly 30 sites in construction or development across 16 US markets in November 2026.",
+    "value": "Serves only vehicle fleets, not the public: it builds, owns and runs charging depots for robotaxi, ride-hail and truck fleets, with nearly 30 sites in construction or development across 16 US markets in November 2026.",
     "pages": [
      "https://www.terawattinfrastructure.com/blog/terawatt-expands-national-charging-network-with-four-new-fleet-depots"
     ],
     "said": "Serving the largest industry fleet operators, including Waymo and Flexdrive by Lyft, Terawatt acquires, develops, and operates purpose-built depots for autonomous vehicles, heavy-duty logistics, and commercial electric fleets ... including nearly 30 sites in active construction or development across 16 markets",
     "publisher": "Terawatt Infrastructure",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
     },
     "as_of": "2026-11-12"
    }
@@ -1662,12 +1662,77 @@
     },
     "as_of": "2026-12-22"
    }
+  },
+  {
+   "name": "Francis Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://francisenergy.com/about-us/"
+    ],
+    "said": "Operating one of the largest privately held EV charging networks in the U.S., Francis Energy is expanding",
+    "publisher": "Francis Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Alliance Resource Partners, with about 15.2% of its equity",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1086600/000110465926020468/arlp-20251231x10k.htm"
+    ],
+    "said": "Our convertible note matured on April 1, 2023 and was converted into a preferred equity interest in Francis. As of December 31, 2025, we held approximately 15.2% of Francis’ equity.",
+    "publisher": "Alliance Resource Partners (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: no round of the last years was found on Francis Energy's own pages; Alliance Resource Partners' filing names one note of USD 20 million, since turned into equity, with no date of its signing beside it"
+   ],
+   "leads": []
+  },
+  {
+   "name": "Red E Charge",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its about page and home page say neither who owns it nor whether its shares trade",
+    "owner: its about page and home page name no owner or investor",
+    "round: its about page, home page and list of news name no round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Sells, installs and runs chargers, fast ones among them, for businesses that host them, as one public network of more than 1,500 locations across the US.",
+    "pages": [
+     "https://www.redecharge.com/about"
+    ],
+    "said": "DC Fast Stellar 40kW ... we build, manage, and support EV charging infrastructure for businesses and drivers across the United States. With 1,500+ charging locations nationwide and a headquarters in Detroit, Michigan",
+    "publisher": "Red E Charge",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, ev_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-22"
+   }
   }
  ],
  "plants": [],
  "gaps": [
   "Gravity: status: gravitytechnologies.com (home, press room, careers, terms) does not say how it is held, and GV's portfolio lists active and past investments alike; no filer of that name at the SEC",
   "Gravity: round: the same pages give no day or sum; only the press tells of a seed round led by GV in 2023",
-  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The SEC's list holds two Forms D, of 29 August and 16 September 2022, and no ticker: it shows exempt offerings four years ago and does not say who holds the company today. The company's own about page, read today, says 'Backed by leading climate and infrastructure investors', and nothing read says it was sold or listed, but that is not the page cited."
+  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The page says less than the claim: it gives only 'Backed by leading climate and infrastructure investors', and nowhere says that the company is private or privately held.",
+  "Francis Energy: round: no round of the last years was found on Francis Energy's own pages; Alliance Resource Partners' filing names one note of USD 20 million, since turned into equity, with no date of its signing beside it",
+  "Red E Charge: status: its about page and home page say neither who owns it nor whether its shares trade",
+  "Red E Charge: owner: its about page and home page name no owner or investor",
+  "Red E Charge: round: its about page, home page and list of news name no round"
  ]
 }

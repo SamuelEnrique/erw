@@ -58,6 +58,55 @@
    }
   },
   {
+   "date": "2026-12-16",
+   "what": "WTI, the US crude price, averaged USD 89.38 a barrel on the spot market in November 2026, down from USD 102.07 in October and up from USD 60.06 in November 2025.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RWTC&f=M",
+     "title": "Cushing, OK WTI Spot Price FOB, monthly",
+     "page_age": "",
+     "passages": [
+      "2025 75.74 71.53 68.24 63.54 62.17 68.17 68.39 64.86 63.96 60.89 60.06 57.97 2026 60.04 64.51 91.38 100.32 102.13 84.81 80.46 83.90 97.31 102.07 89.38 ... Release Date: 12/16/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "2025 75.74 71.53 68.24 63.54 62.17 68.17 68.39 64.86 63.96 60.89 60.06 57.97 2026 60.04 64.51 91.38 100.32 102.13 84.81 80.46 83.90 97.31 102.07 89.38 ... Release Date: 12/16/2026",
+   "checked": {
+    "by": "second reader, crude_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-16",
+    "what": "Brent, the world price, averaged USD 95.66 in November, about USD 6 more than WTI, and USD 123.93 in October, about USD 22 more.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M"
+    ],
+    "said": "2025 79.27 75.44 72.73 68.13 64.45 71.44 71.04 67.87 67.99 64.54 63.80 62.54 2026 66.60 70.89 103.13 117.29 107.14 85.40 83.76 91.08 114.16 123.93 95.66 ... Release Date: 12/16/2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-11",
    "what": "SPOT Terminal Services gave up the federal license for the Sea Port Oil Terminal, a crude export port planned off Brazoria County, Texas, after deciding not to go ahead with it; nothing was ever built, and the Maritime Administration also withdrew its 2022 approval.",
    "kind": "licence or permit",
@@ -249,6 +298,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Applied Impact Robotics, whose robot inspects crude oil storage tanks while they stay in use, raised a USD 5 million Series A round led by Chrysalix Venture Capital.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Applied Impact Robotics; Chrysalix Venture Capital; Cottonwood Technology Fund",
+   "sources": [
+    {
+     "url": "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen",
+     "title": "Applied Impact Robotics Raises $5 Million",
+     "page_age": "",
+     "passages": [
+      "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round to advance field trials and commercialization of its Oil Tank Inspection Robot, or OTIR (pronounced \"otter\"), which is designed to perform in-service inspections of aboveground crude oil storage tanks. ... The funding round was led by Chrysalix Venture Capital, with participation from Cottonwood Technology Fund, a new investor in Applied Impact Robotics. ... Additional investors in the round include the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund, and the Charlottesville Angel Network.",
+   "checked": {
+    "by": "second reader, crude_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-01",
+    "what": "The round is complete.",
+    "pages": [
+     "https://www.appliedimpactrobotics.com/post/applied-impact-robotics-raises-5-million-to-tackle-one-of-oil-and-gas-inspection-s-toughest-challen"
+    ],
+    "said": "Applied Impact Robotics today announced it has completed a $5 million Series A funding round",
+    "publisher": "Applied Impact Robotics",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
      "day": "2026-12-22"
     }
    }
@@ -1136,6 +1234,55 @@
    }
   },
   {
+   "date": "2026-09",
+   "what": "The Port of Corpus Christi counted crude exports of 2,178,429 barrels a day in September 2026, against 2,254,031 a year before.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Port of Corpus Christi; US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://portofcc.com/transparency/by-the-numbers/outbound-crude-oil-domestic-and-export-markets/",
+     "title": "Outbound Crude Oil - Domestic and Export Markets",
+     "page_age": "",
+     "passages": [
+      "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan'26 Feb'26 Mar'26 Apr'26 May'26 Jun'26 Jul'26 Aug'26 Sep'26 Oct'26 Nov'26 Dec'26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Outbound Crude Oil - Domestic and Export Markets 2026 BPD Jan'26 Feb'26 Mar'26 Apr'26 May'26 Jun'26 Jul'26 Aug'26 Sep'26 Oct'26 Nov'26 Dec'26 ... Exports 2,125,295 2,167,672 2,462,665 2,518,931 2,402,899 2,230,426 1,924,566 2,011,175 2,178,429 2,296,922 2,144,680 ... Outbound Crude Oil - Domestic and Export Markets 2025 BPD ... Exports 2,410,546 2,341,867 2,342,595 2,181,462 2,156,680 2,239,314 2,022,517 2,228,194 2,254,031 2,227,433 2,218,791 2,088,258",
+   "checked": {
+    "by": "second reader, crude_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "The Energy Information Administration counted 4,098 thousand barrels a day from the whole country in the same month, so the port's count is a little over half of it.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M"
+    ],
+    "said": "2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098 ... Release Date: 11/30/2026",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-08-26",
    "what": "Enbridge agreed to buy Salt Creek Midstream's crude gathering business in the Permian for $600 million.",
    "kind": "acquisition or merger",
@@ -1189,47 +1336,47 @@
    "what": "A federal appeals court vacated the Maritime Administration's approval of Texas GulfLink, because the port's pipeline would cross the planned pipeline of the SPOT port and the law allows one deepwater port to an area.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
-   "parties": "US Court of Appeals for the Fifth Circuit, Citizens for Clean Air & Clean Water in Brazoria County, Maritime Administration, Texas GulfLink",
+   "parties": "US Court of Appeals for the Fifth Circuit; Citizens for Clean Air & Clean Water in Brazoria County; Maritime Administration; Texas GulfLink",
    "sources": [
     {
      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
      "title": "Citizens for Clean Air & Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
      "page_age": "",
      "passages": [
-      "Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
+      "Texas GulfLink's application area, properly drawn, would have intersected with SPOT's planned pipeline; thus, MARAD's ROD approving Texas GulfLink's application violated the DWPA's requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude 3",
-      "day": "2026-12-21"
+      "by": "second reader, crude_v10",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": true,
-   "read": "2026-12-21",
-   "said": "Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
+   "read": "2026-12-22",
+   "said": "Texas GulfLink's application area, properly drawn, would have intersected with SPOT's planned pipeline; thus, MARAD's ROD approving Texas GulfLink's application violated the DWPA's requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
    "checked": {
-    "by": "second reader, crude 3",
-    "day": "2026-12-21"
+    "by": "second reader, crude_v10",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "followed",
-    "date": "2026-12-18",
-    "what": "The Maritime Administration designated the port's application area again, now with its offshore pipeline, because an appeals court had found the first area in error, and called for any other applications for a port there.",
+    "date": "2026-12-11",
+    "what": "The federal license of SPOT, the port whose planned pipeline stood in the way, was given up, and SPOT's own approval of 2022 was withdrawn.",
     "pages": [
-     "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm"
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25682.htm"
     ],
-    "said": "calls for submission of any applications for licenses for the ownership, construction, and operation of a deepwater port within the designated application area. ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
-    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
-    "read": "2026-12-21",
+    "said": "announces the surrender of the license to own, construct, and operate a deepwater port issued to SPOT Terminal Services LLC (SPOT) on April 8, 2024, the termination of all agency actions related to the license, and the rescission of the November 21, 2022, Record of Decision (ROD). ... The surrender of the license and cancellation of all actions related to the license are effective December 11, 2026.",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83400)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude 3",
-     "day": "2026-12-21"
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
     }
    }
   },
@@ -1366,6 +1513,55 @@
    },
    "state": {
     "is": "not known"
+   }
+  },
+  {
+   "date": "2026-06-30",
+   "what": "STAX Engineering, which captures the exhaust of ships at berth, took a USD 150 million financing commitment from Bain Capital to build for tankers in California; part of it refinances existing debt.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "STAX Engineering; Bain Capital",
+   "sources": [
+    {
+     "url": "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/",
+     "title": "STAX Engineering Secures $150 Million Financing from Bain Capital",
+     "page_age": "",
+     "passages": [
+      "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... With this financing, we can build the capacity needed to serve our Northern California tanker customers ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027 ... With this financing, we can build the capacity needed to serve our Northern California tanker customers ... Bain Capital is serving as the sole financing partner on the transaction, which refinances STAX's existing debt and provides new capital investment",
+   "checked": {
+    "by": "second reader, crude_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-30",
+    "what": "The commitment was announced as made, for builds through 2027.",
+    "pages": [
+     "https://www.staxengineering.com/stax-hub/stax-engineering-150m-financing-bain-capital-maritime-emissions-capture-carb-2027/"
+    ],
+    "said": "today announced a $150 million financing commitment from Bain Capital's Private Capital Group to fund contracted builds through 2027",
+    "publisher": "STAX Engineering",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
    }
   },
   {
@@ -1630,23 +1826,23 @@
   },
   {
    "date": "2026-05-07",
-   "what": "A bill in the House, H.R. 8670, would bar exports of crude oil, gasoline and diesel during military operations against Iran; it was referred to the Committee on Foreign Affairs.",
+   "what": "A bill in the House, H.R. 8670, would ban exports of crude oil, gasoline and diesel until the President declares that the military operations against Iran have ceased and certifies that the Strait of Hormuz is fully open. He could waive the ban only for crude that cannot be refined efficiently in the United States, and that crude would have to be refined abroad and brought back.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
-   "parties": "US House of Representatives, Representative Brad Sherman",
+   "parties": "US House of Representatives; Representative Brad Sherman",
    "sources": [
     {
      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8670ih/html/BILLS-119hr8670ih.htm",
      "title": "H.R. 8670, Stop Oil Exports to Lower Gas Prices Act",
      "page_age": "",
      "passages": [
-      "H. R. 8670 ... May 7, 2026 Mr. Sherman introduced the following bill; which was referred to the Committee on Foreign Affairs ... To provide for the prohibition on exports of crude oil, gasoline, and diesel fuel during period of military operations against Iran."
+      "H. R. 8670 ... May 7, 2026 ... prohibited during the period beginning on the date of the enactment of this subsection and ending on the date on which the President-- ``(A) declares that military operations against Iran which began in March 2026 have ceased; and ``(B) determines and certifies to Congress that the Strait of Hormuz is fully open and global shipping through the Strait has resumed ... In the case of a proposed export of crude oil, the President may waive the prohibition in paragraph (1) if the President determines that crude oil cannot be efficiently refined in the United States. ... further require that such crude oil is to be refined abroad and imported back into the United States."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v1",
+      "by": "second reader, crude_v10",
       "day": "2026-12-22"
      }
     }
@@ -1656,9 +1852,9 @@
    "day": "2026-12-22",
    "law": true,
    "read": "2026-12-22",
-   "said": "H. R. 8670 ... May 7, 2026 Mr. Sherman introduced the following bill; which was referred to the Committee on Foreign Affairs ... To provide for the prohibition on exports of crude oil, gasoline, and diesel fuel during period of military operations against Iran.",
+   "said": "H. R. 8670 ... May 7, 2026 ... prohibited during the period beginning on the date of the enactment of this subsection and ending on the date on which the President-- ``(A) declares that military operations against Iran which began in March 2026 have ceased; and ``(B) determines and certifies to Congress that the Strait of Hormuz is fully open and global shipping through the Strait has resumed ... In the case of a proposed export of crude oil, the President may waive the prohibition in paragraph (1) if the President determines that crude oil cannot be efficiently refined in the United States. ... further require that such crude oil is to be refined abroad and imported back into the United States.",
    "checked": {
-    "by": "second reader, crude_v1",
+    "by": "second reader, crude_v10",
     "day": "2026-12-22"
    },
    "state": {
@@ -1672,7 +1868,7 @@
     "publisher": "US House of Representatives, Committee on Rules (amendment text)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, crude_v1",
+     "by": "second reader, crude_v10",
      "day": "2026-12-22"
     }
    }
@@ -2021,6 +2217,55 @@
    }
   },
   {
+   "date": "2026-04-07",
+   "what": "The Energy Information Administration said Brent cost USD 11 a barrel more than WTI on average in March 2026, the widest gap in over five years, and USD 25 more on 31 March. Brent was more exposed to higher shipping costs and lost oil flows near the Strait of Hormuz, while large US stocks held WTI back.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67424",
+     "title": "Today in Energy, 7 April 2026",
+     "page_age": "",
+     "passages": [
+      "The Brent price increased more sharply than the WTI price due to exposure to higher shipping costs and reduced oil flows between regions near the Strait of Hormuz, while strong U.S. inventories and plans to release crude oil from the Strategic Petroleum Reserve helped limit WTI price increases. After beginning the quarter around $4/b, the Brent-WTI spread increased in March, peaking at $25/b on March 31 and averaging $11/b in the month, the highest in over five years."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The Brent price increased more sharply than the WTI price due to exposure to higher shipping costs and reduced oil flows between regions near the Strait of Hormuz, while strong U.S. inventories and plans to release crude oil from the Strategic Petroleum Reserve helped limit WTI price increases. After beginning the quarter around $4/b, the Brent-WTI spread increased in March, peaking at $25/b on March 31 and averaging $11/b in the month, the highest in over five years.",
+   "checked": {
+    "by": "second reader, crude_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "In the third quarter of 2026 Brent averaged USD 95.95 a barrel on the spot market and WTI USD 87.02.",
+    "pages": [
+     "https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf"
+    ],
+    "said": "Short-Term Energy Outlook - December 2026 ... West Texas Intermediate Spot Average ............................ 71.85 64.63 65.78 59.64 72.74 95.48 87.02 92.23 ... Brent Spot Average ........................................................... 75.83 68.01 69.00 63.63 81.11 102.93 95.95 105.15",
+    "publisher": "EIA",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-04",
    "what": "Crude exports through the Port of Corpus Christi averaged 2,518,931 barrels a day in April 2026, their highest month of the year so far.",
    "kind": "record or published count",
@@ -2310,6 +2555,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, crude_v1",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-13",
+   "what": "Enbridge said in its annual report for 2025 that its Ingleside terminal could export 1.6 million barrels of crude a day, and that the two docks it bought next door in October 2024 add to that capacity.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Enbridge",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526049810/enb-20251231.htm",
+     "title": "Enbridge 10-K for 2025",
+     "page_age": "",
+     "passages": [
+      "EIEC has an export capability of 1.6 mmbpd. ... in October 2024 we completed the acquisition of two marine docks and land adjacent to EIEC. This acquisition adds crude oil export capacity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, crude_v10",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "EIEC has an export capability of 1.6 mmbpd. ... in October 2024 we completed the acquisition of two marine docks and land adjacent to EIEC. This acquisition adds crude oil export capacity",
+   "checked": {
+    "by": "second reader, crude_v10",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-07-28",
+    "what": "Enbridge gave the terminal's export capacity as 2.4 million barrels a day, over 4 berths, 2 of which can take very large crude carriers.",
+    "pages": [
+     "https://www.enbridge.com/~/media/enb/documents/factsheets/fs_energyinfrastructureassets.pdf"
+    ],
+    "said": "Last Updated: July 28, 2026 ... Export capacity: 2.4 million barrels per day ... Loading capacity: 200,000 barrels per hour across 4 deep-water vessel berths, 2 of which can handle Very Large Crude Carriers (VLCCs)",
+    "publisher": "Enbridge",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, crude_v10",
      "day": "2026-12-22"
     }
    }

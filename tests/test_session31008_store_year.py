@@ -4,6 +4,7 @@ import datetime as dt
 import json
 import os
 import sys
+from types import SimpleNamespace
 import unittest
 from unittest import mock
 
@@ -381,6 +382,39 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(R.whole_of(base + "4120|export_quantity", held), base + "all|export_quantity")
         self.assertIsNone(R.whole_of(base + "all|export_quantity", held))
         self.assertTrue(R.whole_of("erw:eia_uranium_supply_annual|eia_uranium_supply:us|enrichment_from_russia", held).endswith("enrichment_total"))
+
+    def test_a_passage_in_pieces_is_not_quoted_beside_a_series(self):
+        import run as R
+        s = {"title": "median months from agreement to operation", "unit": "months", "freq": "P1Y", "points": [("2024-01-01", 33.6), ("2025-01-01", 30.8)]}
+        sent = "The median duration for projects 20 MW or larger hovers around 28 months in 2025."
+        page = lambda text, **more: SimpleNamespace(sources={"u": dict(id="S1", url="https://www.eia.gov/x", title="t", cited=[text], **more)})      # noqa: E731
+        self.assertEqual(R.other_figure(page(sent.replace("20 MW or", "20 MW or ..."))  , s, ["S1"], lambda *_: None, "t"), "")
+        self.assertEqual(R.other_figure(page(sent, checked=True), s, ["S1"], lambda *_: None, "t"), "")
+
+    def test_a_deal_of_the_capital_table_is_not_told_again_in_the_year_s_list(self):
+        import run as R
+        line = lambda day, text: {"date": day, "text": {"text": text, "sources": ["S1"]}}      # noqa: E731
+        rows = [{"date": "2026-10-08", "company": "Voltus", "amount": "225 million USD", "investors": "Generation (lead)", "sources": ["S1"]},
+                {"date": "2026-08-12", "company": "Hydrostor", "amount": {"missing": "not_disclosed"}, "investors": "x", "sources": ["S1"]}]
+        kept = R.told_in_capital([line("2026-10-08", "Voltus, which pays homes to cut their use, raised a USD 225 million Series D."),
+                                  line("2026-10-20", "Voltus opened an office in 225 cities."),
+                                  line("2026-08-12", "Hydrostor raised an amount it did not give.")], rows, lambda *_: None)
+        self.assertEqual([x["date"] for x in kept], ["2026-10-20", "2026-08-12"])
+
+    def test_a_month_that_moved_otherwise_than_its_year_gives_the_year_so_far(self):
+        import run as R
+        no = lambda *_: None      # noqa: E731
+        pts = [(f"2025-{k:02d}-01", 100.0) for k in range(2, 13)] + [(f"2026-{k:02d}-01", 105.0) for k in range(2, 9)] + [("2024-%02d-01" % k, 90.0) for k in range(1, 13)]
+        s = {"freq": "P1M", "unit": "MW", "points": sorted(pts) + [("2026-09-01", 53.0)]}
+        self.assertEqual(R.same_months("It fell 47%.", s, no, "t"), "It fell 47%. Over February to September, 2026 stands 2% below the same months of 2025.")
+        self.assertEqual(R.same_months("Down 2% on the same months of 2025.", s, no, "t"), "Down 2% on the same months of 2025.")
+        stock = {"freq": "P1M", "unit": "count", "points": [(f"{y}-{k:02d}-01", float(y * 12 + k)) for y in (2024, 2025) for k in range(1, 13)]}
+        self.assertEqual(R.same_months("It grew.", stock, no, "t"), "It grew.")
+
+    def test_a_low_month_a_year_before_is_named(self):
+        import run as R
+        s = {"freq": "P1M", "unit": "MWh", "points": [("2024-11-01", 142.0), ("2025-11-01", 22.7), ("2026-11-01", 192.6)]}
+        self.assertEqual(R.low_base("747% more.", s, lambda *_: None, "t"), "747% more. November 2025 was itself a low month: against November 2024, November 2026 was 36% higher.")
 
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R

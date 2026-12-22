@@ -93,6 +93,10 @@
    {
     "name": "Critical Loop",
     "why": "serves industrial power users, not power plants"
+   },
+   {
+    "name": "GridCARE",
+    "why": "it finds power for datacenters, which connect as load; the niche is power plants (both readers of time to connect try 4)"
    }
   ],
   "ranks": []
