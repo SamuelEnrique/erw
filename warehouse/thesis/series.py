@@ -401,7 +401,7 @@ TITLE_WORDS.update({
     ("caiso_curtailment_causes_monthly", "caiso:ISO", "solar_local_share_pct"): "share of CAISO's curtailed solar output put down to local congestion, by month",
     ("epa_rin_prices_weekly", "epa_rin:d3", "price_weekly_avg"): "average price of a cellulosic (D3) fuel credit, by week (EPA)",
     ("epa_rin_prices_weekly", "epa_rin:d4", "price_weekly_avg"): "average price of a biomass-based diesel (D4) fuel credit, by week (EPA)",
-    ("crude_price_gap_monthly", "crude_price_gap:brent_wti", "brent_over_wti"): "what a barrel of Brent crude cost above US crude (WTI at Cushing), the month's average (EIA)",
+    ("crude_price_gap_monthly", "crude_price_gap:brent_wti", "brent_over_wti"): "what a barrel of Brent crude cost above US crude (WTI at Cushing), averaged over the days of the month that have both prices (EIA)",
     ("us_lng_capacity_annual", "lng_capacity:us", "baseload_shipping"): "liquefaction capacity of the US LNG plants that had begun shipping by the end of the year, in normal running (EIA)",
     ("interconnection_phases_annual", "queue:us:all", "request_to_agreement_median_months"): "median months from interconnection request to signed agreement, US power projects by the year they signed (Berkeley Lab)",
     ("interconnection_phases_annual", "queue:us:all", "agreement_to_operation_median_months"): "median months from signed interconnection agreement to operation, US power projects by the year they began operating (Berkeley Lab)",

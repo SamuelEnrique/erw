@@ -723,6 +723,15 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(SR.told_by_trends(figs[:4], facts), figs[:4])      # four stay
         self.assertEqual(SR.told_by_trends(figs, ["In 2025 a plant of 100,000 pounds opened."]), figs)
 
+    def test_a_checked_event_that_names_a_held_grid(self):
+        a = "FERC refused to let PJM return approximately USD 44.1 million to two projects. Both had left the queue."
+        self.assertEqual(ev.without_held(a, True), a)
+        self.assertEqual(ev.without_held(a), "")      # an event no second reader went through goes as before
+        b = "Two utilities committed to join Markets+, Southwest Power Pool's market, on 1 October 2028."
+        self.assertEqual(ev.without_held(b), b)
+        self.assertEqual(ev.without_held("Tapestry published the results of its tool. PJM used it on 811 papers.", True), "Tapestry published the results of its tool.")
+        self.assertEqual(ev.without_held("PJM's auction cleared at USD 329 per MW-day.", True), "")
+
     def test_the_bound_and_the_day_of_a_round_stay_with_it(self):
         import run as R
         row = R.round_row("Radiant", "Series D, more than USD 300 million, as announced on 17 December 2025, December 2025, led by Draper Associates", ["S1"])

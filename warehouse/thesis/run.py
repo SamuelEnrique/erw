@@ -7184,7 +7184,9 @@ def table_publishers(table):
         for row in csv.DictReader(f):
             if row.get("table") == table:
                 return [p.strip() for p in (row.get("publishers") or "").split(";") if p.strip() and not p.strip().startswith(("ERW", "Energy Research Warehouse"))]
-    return []
+    # chain 975 (crude try 4, reader a: "its source line does not name EIA as the other three charts' lines do"): a new table waits for
+    # its license record; what its publisher is stands in its own name
+    return ["EIA"] if table.startswith("eia_") or table == "crude_price_gap_monthly" else []
 
 
 def series_line(s):

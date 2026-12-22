@@ -1,0 +1,31 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464): what it does in the niche: Utility group formed when Black Hills Corporation and NorthWestern Energy Group merged in November 2026; as Black Hills Energy and NorthWestern Energy it runs power plants and power lines in eight states, Montana and Wyoming among them (as of 2026-11-16)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_ex99-1.htm",
+   "said": "Black Hills Corp. and NorthWestern Energy Complete Merger, Forming Bright Horizon Energy Corporation ... serves 2.2 million electric and natural gas utility customers across eight states ... doing business as Black Hills Energy and NorthWestern Energy, the company's operations include electric generation, natural gas production and storage, and electric and natural gas transmission and distribution across Arkansas, Colorado, Iowa, Kansas, Montana, Nebraska, South Dakota, and Wyoming."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464): is Public, listed as NYSE: HZN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+   "said": "Common stock of $1.00 par value HZN The New York Stock Exchange ... Bright Horizon Energy Corporation, a South Dakota corporation formerly known as Black Hills Corporation"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-09-16: Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan. It closed in four deals between April and July 2026: project loans, tax equity bridge loans and a private sale of notes.",
+   "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+   "said": "Austin, TX - September 16, 2026 - Jupiter Power LLC (“Jupiter Power”) today announced the closing of $1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The transactions include senior secured project debt, tax equity bridge loans, and an investment-grade U.S. private placement ... Closing between April and July 2026"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan. It closed in four deals between April and July 2026: project loans, tax equity bridge loans and a private sale of notes.\" is done, and nothing later changed it: The largest of the four, USD 536 million lent by HSBC and SMBC, pays for three more batteries in Texas: Tidwell Prairie II, Bee Branch and Barton Branch. Another, of USD 281 million, joins an issue of notes, which AB CarVal and Nuveen bought, with a letter of credit facility. ING Capital and Societe Generale lent USD 294 million, and Societe Generale and MUFG arranged USD 258 million.",
+   "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+   "said": "a $536 million senior secured facility ... This will finance the construction of three other Texas projects, Tidwell Prairie II, Bee Branch and Barton Branch. HSBC Bank US, N.A. and SMBC served as lenders. ... a $281 million senior secured note issuance and Letter of Credit Facility ... AB CarVal and Nuveen served as note purchasers ... a $294 million financing package ... ING Capital and Societe Generale served as lenders. ... a $258 million senior secured facility ... Societe Generale and MUFG served as Coordinating Lead Arrangers."
+  }
+ ]
+}

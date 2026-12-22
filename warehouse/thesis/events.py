@@ -1639,6 +1639,28 @@ def page_title(title, text, what=""):
     return words or title
 
 
+_A_DAY = re.compile(r"\b(?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,2},)?(?: (?:19|20)\d\d)?\b"
+                    r"|\b(?:19|20)\d\d\b|\bwithin \d+ days\b|\bOrder No\. \d+(?:-[A-Z])?|\bMarkets\+")
+
+
+def without_held(what, read=False):
+    """The event's words with nothing a held grid measures, "" when nothing is left to tell. A date, a year and an order's number are
+    no figures of a grid. Chain 975 (the mender of time to connect v11): of the store's checked events thirteen vanished with no word,
+    since a grid held for a license stood anywhere beside any digit: FERC's refusal of USD 44.1 million to two solar projects, Berkeley
+    Lab's 41 percent of signed capacity that left, two public utilities that joined Markets+ in 2028. For an event a second reader
+    went through, only the sentence that holds both the grid and a figure goes, and a ruling of the federal regulator or a court on one
+    project keeps that project's own size."""
+    fig = lambda t: re.search(r"\d", _NAME_NUMBER.sub("", _A_DAY.sub(" ", t))) is not None      # noqa: E731
+    if not _HELD_NAME.search(what) or not fig(what):
+        return what
+    if not read:
+        return ""
+    parts = re.split(r"(?<=[.!?]) (?=[A-Z])", what)
+    ruling = re.compile(r"^(?:FERC|The Federal Energy Regulatory Commission|The (?:US|U\.S\.) Court)\b[^.]*\b(?:denied|refused|rejected|granted|vacated|held)\b")
+    kept = [p for p in parts if not (_HELD_NAME.search(p) and fig(p)) or ruling.search(p)]
+    return " ".join(kept) if kept and kept[0] == parts[0] else ""
+
+
 def register(r, store, today=None, pages=None, older=False):
     """The store's events as this run's sources: each page is a source of the run with its passages (a blocked host as
     the list stands today is not carried, and an event left with no primary page is not offered). Returns the events
@@ -1660,7 +1682,8 @@ def register(r, store, today=None, pages=None, older=False):
         # chain 905 (time to connect try 3: "PJM Interconnection's Cycle 1 interconnection review", a name's number, kept
         # Tapestry's HyperQ event out as a held grid's figure): a name's own number (Cycle 1, Order No. 2023, Section 2110)
         # is not a figure
-        if _HELD_NAME.search(what) and re.search(r"\d", _NAME_NUMBER.sub("", what)):
+        what = without_held(what, any(s.get("checked") for s in e.get("sources") or []))
+        if not what:
             # a held grid's own figure (an auction's megawatts): the writer would cut the sentence, and its page would
             # stand among the references with the figure in its title or address (a reader of nuclear try 4)
             continue

@@ -149,7 +149,7 @@
   {
    "gap": "Berkeley Lab's three median waits for 2025 do not rest on the same grids. The 61",
    "date": "2026-06",
-   "what": "Berkeley Lab's yearly median waits do not rest on the same grids from one year to the next, so a small change between its two latest years can come from the mix alone. In the latest year, the waits that end with a plant in operation include no project of the Midcontinent ISO, which gave many the year before, and far more of the Southwest Power Pool. The New York ISO gave none in either year. The wait from request to signed agreement includes no project of PJM in its three latest years.",
+   "what": "Berkeley Lab's yearly median waits do not rest on the same grids from one year to the next. In the latest year, the waits that end with a plant in operation include no project of the Midcontinent ISO, which gave many the year before, and far more of the Southwest Power Pool. The New York ISO gave none in either year. The wait from request to signed agreement includes no project of PJM in its three latest years.",
    "kind": "record or published count",
    "parties": "Lawrence Berkeley National Laboratory",
    "law": false,
@@ -220,7 +220,7 @@
   {
    "gap": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power",
    "date": "2026-12-03",
-   "what": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power plants connect to the grid. Section 2106 gives the Federal Energy Regulatory Commission (FERC) 18 months to order each regional grid organization to join the study of new connections and the planning of transmission lines in one process. It must publish planned connection locations, each with one upfront fixed fee per megawatt. Requests are to be studied with a single decision point, security that is not refunded, and penalties for withdrawing once the costs are known. The organizations have two years to file it. Section 2110 gives FERC one year to start a rule on the use of artificial intelligence and automation in those studies.",
+   "what": "The Bipartisan American Affordability and Jobs Act of 2026 changes how new power plants connect to the grid. Section 2106 gives the Federal Energy Regulatory Commission (FERC) 18 months to order each regional grid organization to join the study of new connections and the planning of transmission lines in one process. That process must publish planned connection locations, each with one upfront fixed fee per megawatt. Requests are to be studied with a single decision point, security that is not refunded, and penalties for withdrawing once the costs are known. The organizations have two years to file it. Section 2110 gives FERC one year to start a rule on the use of artificial intelligence and automation in those studies.",
    "kind": "law, tax guidance or tariff",
    "parties": "U.S. Congress; Federal Energy Regulatory Commission; Transmission Organizations",
    "law": true,
@@ -278,7 +278,7 @@
    "state": {
     "is": "still open",
     "date": "2026-12",
-    "what": "The study process that commenced on 5 October 2026 runs on. In December 2026 ISO New England listed the lessons of the trial cluster before it, whose final report it had issued on 6 August 2026.",
+    "what": "The study process that commenced on 5 October 2026 runs on. In December 2026 ISO New England listed the lessons of the transitional cluster before it, whose final report it had issued on 6 August 2026.",
     "url": "https://www.iso-ne.com/committees/key-projects/order-no-2023-key-project",
     "said": "the regular Cluster Study process that commenced October 5, 2026 ... Final Transitional Cluster Study (TCS) Report issued August 6, 2026 ... December 2026 TCS Lessons Learned",
     "publisher": "ISO New England"
