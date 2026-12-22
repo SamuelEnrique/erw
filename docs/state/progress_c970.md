@@ -6,6 +6,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## If this window stops here (kept current)
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
+0b. **In order after 16:15 UTC on 22 December:** 18, 19 (both gated clean, 13:23 and 13:52 UTC), 20 (rows C980-4 to C980-7), then
+   21 to 26, one launch audit mend each on `wip/c970-land21` to `wip/c970-land26`, each stacked on the one before.
 1. Landing 18 (session 30026, branch `wip/c970-land18`): gate it if `runs/c970/gate18.log` does not end `gate=0 cv_diff=0 hand=0`, and
    push it to `task/c970-land-18` after 16:15 UTC, once GitHub's daily run has pushed. The steps are scripts (`runs/c970/`):
    `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and compares; `next_gate.sh <gated N> <next X>`
@@ -194,3 +196,5 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   thinned under ruling 23: each was clean and its last commit is on GitHub, none was in use. Their tracked files are hidden, logs and
   untracked files stay, and `git sparse-checkout disable` in the folder brings everything back. 29 GB free after. Left alone: three with
   a changed file, `erw-c940` (its commits are only on this machine since its branch was deleted from GitHub), and every open window's.
+- 13:54 Landing 20: rows C980-4 (the Christmas stills), C980-5 (the benchmark), C980-6 (the read-only connector; its code read line by
+  line: it reads, holds what the site holds, and carries no key) and C980-7 (the January posts), merged as window C980 asked.
