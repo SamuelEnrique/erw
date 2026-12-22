@@ -100,6 +100,43 @@ The audit's complaint: the sample answer reads like a database log, and nobody c
 
 No model was called for either. The Ask button is off on both, and says so.
 
+## Grid, the Lower 48
+
+The audit's complaint: the seven-day mix chart is painted over in red once a day, and there is too much page. The red is storage filling up: its
+hours fall below zero and the stack is drawn over them. (Read from the data, not from the chart's code.)
+
+| | A, a week, hour by hour | B, seven grids, seven habits |
+|---|---|---|
+| Files | `grid-a` | `grid-b` |
+| It bets on | The question the page is opened for: how much, and from what. The same seven days, with storage in a row of its own | A thing few people have seen: when each grid works hardest |
+| The motion | A hand walks through 168 hours; the figure and the table are the hour under it | A hand crosses the average day; each grid's row says its busiest hour as the hand reaches it |
+| Who it is for, on the first screen | "For anyone who trades power, plans around it or writes about it" | "For whoever has to buy power, move it or keep it on" |
+| Weak at | The mix since 2001 and the carbon intensity need a page or a tab of their own | It does not say what makes the power; the order of the rows can change from week to week |
+
+**Recommendation: A for the page. B would make a good second tab, or a post.**
+B began as "the evening peak rolls west". The week's figures do not say that (Texas, the Plains and the Midwest peaked in the morning), so the page does not.
+
+## Grid, one grid (ERCOT)
+
+The audit's complaint: "today", "yesterday" and "newest" name three different days on one page.
+
+| | A, one day, named once | B, what the wind and sun left |
+|---|---|---|
+| Files | `ercot-a` | `ercot-b` |
+| It bets on | Order: the newest day that use, generation and price all hold whole, named in the title, on one clock | One idea: take wind and sun off demand and look at what is left beside the price |
+| The motion | A hand crosses the day over five strips; the five figures are its hour's | The wind's megawatts come off the bars, then the sun's; the least and most hours light up, with their prices |
+| Who it is for, on the first screen | "For anyone with a plant, a load or a position in Texas" | "For anyone who buys, sells or finances power in Texas" |
+| Weak at | A day old by design; the live demand figure of today's page is gone from the first screen | One day is an example, not evidence; the page says so |
+
+**Recommendation: A, with B's picture as its second block.** A works for any grid whose three series are open (ERCOT, CAISO, SPP).
+
+| Figure | Source |
+|---|---|
+| Generation by source and demand, 13 to 19 December 2026 | EIA, Form EIA-930, `eia930_all_generation`, `eia930_all_demand` |
+| The price of 19 December 2026 | ERCOT, real-time at the hub average, `iso_rtm_hub_prices`, the plain mean of each hour's four quarters. No other grid's price is read |
+
+All from the live set by `docs/state/c985/tools/design_grid_data.mjs`; an hour not held would stop it or stay empty, and none was.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
@@ -114,6 +151,8 @@ No model was called for either. The Ask button is off on both, and says so.
    stands still when the reader's system asks for less motion; nothing else on the page moves. A pick is also a ruling on that line.
 2. **The character still wears the old E.** Only the files already in the repository are used (`site/public/brand/erw-character.svg`); the new mark
    is not on its chest yet.
-3. **B names batteries once,** in one line under the table that says why they are not among the hundred squares. The ruling of 4 December keeps battery tools from
+3. **Home B names batteries once,** in one line under the table that says why they are not among the hundred squares. The ruling of 4 December keeps battery tools from
    reviewers; this is a figure of EIA's and not a tool. Say if it should go: without it the shares are hard to check.
 4. **The line on who ERW is for** differs on each. It can be moved from one direction to another.
+5. **Storage on Grid A** has a row and the character's line ("A battery is not a power plant"). It is there because leaving it out unsaid is what makes the
+   totals look wrong. The same question as 3.

@@ -33,3 +33,9 @@ export function useFrames(on: boolean, seen: RefObject<Element | null>, frame: (
     return () => cancelAnimationFrame(id);
   }, [on, inView]);
 }
+
+/** Where the hand stands when a reader moves it: the hour under the pointer or the one a range input holds. */
+export function useHand(n: number, start = 0) {
+  const [t, setT] = useState(start);          // hours, a fraction while it runs
+  return { t, setT, i: Math.min(n - 1, Math.max(0, Math.floor(t))) };
+}

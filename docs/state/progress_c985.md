@@ -43,3 +43,5 @@ Go on from the last line below.
   `origin/wip/c990-launch-audit`). Next: Part E, two directions each in its table's order: Research, Ask, the Lower 48 grid, one grid, Datacenters.
 - 12:02 UTC, 22 December 2026 (s33003): Part E, Research and Ask, two directions each, from the approved findings and the stored answers. The five stored answers were
   added up again from their rows and agree. Next in the audit's order: the Lower 48 grid, one grid (ERCOT), Datacenters, Batteries, Generators, Board.
+- 12:15 UTC, 22 December 2026 (s33004): Part E, the Lower 48 grid and one grid (ERCOT), two directions each, from the live set (`design_grid_data.mjs`). "The evening
+  peak rolls west" was tried and dropped: the week's figures do not show it. Next in the audit's order: Datacenters, Batteries, Generators, Board.
