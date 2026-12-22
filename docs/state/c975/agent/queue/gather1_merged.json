@@ -1,0 +1,18 @@
+{
+ "kept": 33,
+ "dropped": [
+  {
+   "id": "e9",
+   "claim": "on 2026-11-18: PacifiCorp posted the requests of its Cluster 6, and 19 of them, for about 1.9 GW, had already withdrawn before they appeared in the queue data, GridTracker reported. The cluster holds 100 active requests for about 15 GW and is smaller than the ones before it.",
+   "mark": "wrong",
+   "why": "The page does not date PacifiCorp's posting to 18 November 2026: that is the day of the GridTracker newsletter, which says only that Cluster 6 was posted during the two weeks it covers; the figures themselves (100 active requests, about 15 GW, 19 withdrawn, roughly 1.9 GW) are on the page."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-10-08: The Public Utility Commission of Texas's interconnection rule for large loads took effect, and it sets a price on leaving Batch Zero, the study that ERCOT, the grid operator, requires first. A load of 75 megawatts (MW) or more posts security of USD 50,000 per MW. If it withdraws after the study has allotted it capacity, a load that had still to be studied gives up 20% of the security on that capacity, or USD 10,000 per MW (computed), and one that ERCOT had classed as committed gives up 50%, or USD 25,000 per MW (computed). A load that neither withdraws in time nor signs an agreement may lose it all.",
+   "mark": "wrong",
+   "why": "The rule sets USD 50,000 per MW for the intermediate agreement and the later standard agreement, but for Batch Zero loads it speaks only of security \"posted under ERCOT Planning Guide Section 9\" and gives no amount; ERCOT's own question sheet for committed loads (RFI Verification F, 18 September 2026) sets that security from the cost of the upgrades, with USD 50,000 per MW only as a fallback and USD 0 possible, so USD 25,000 per MW for a committed load does not hold; the USD 10,000 for a studied load does (its own question sheet asks USD 50,000 per MW), and the 50% and 20% shares and the date are on the page."
+  }
+ ],
+ "pointers": []
+}

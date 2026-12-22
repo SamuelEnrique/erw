@@ -1,0 +1,150 @@
+{
+ "by": "second reader, queue 1",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "Note: the page is of August 2025 and reports an agreement, not the closing; the release of 16 December 2026 (backing of Blackstone) agrees with it, and no page of the closing was found."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": "Note: the release says only \"backing\"; Blackstone's funds agreed in August 2025 to acquire the company from Hellman & Friedman and Genstar, so it is the buyer and not one investor among several; no page of the closing was found."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": "Note: the page says \"officially joins\" and \"part of\", not \"acquired\"; Enverus's chief executive speaks of acquisitions in the same release."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "Note: no request for rehearing was found in a search on 22 December 2026."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "Note: the notice says a late exit is \"subject to the financial security provisions of Section 25.194(h)(1)\"; under that rule some classes of load get all of it back."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "The page does not date PacifiCorp's posting to 18 November 2026: that is the day of the GridTracker newsletter, which says only that Cluster 6 was posted during the two weeks it covers; the figures themselves (100 active requests, about 15 GW, 19 withdrawn, roughly 1.9 GW) are on the page."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "wrong",
+   "why": "The rule sets USD 50,000 per MW for the intermediate agreement and the later standard agreement, but for Batch Zero loads it speaks only of security \"posted under ERCOT Planning Guide Section 9\" and gives no amount; ERCOT's own question sheet for committed loads (RFI Verification F, 18 September 2026) sets that security from the cost of the upgrades, with USD 50,000 per MW only as a fallback and USD 0 possible, so USD 25,000 per MW for a committed load does not hold; the USD 10,000 for a studied load does (its own question sheet asks USD 50,000 per MW), and the 50% and 20% shares and the date are on the page."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": "Note: the report between the two, of 18 November 2026, counted 15.5 GW in 95 projects."
+  }
+ }
+}

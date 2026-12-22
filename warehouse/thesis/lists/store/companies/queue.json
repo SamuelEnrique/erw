@@ -20,10 +20,10 @@
     ],
     "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
     "publisher": "CLAI Ventures (an investor in Piq Energy)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
     }
    },
    "owner": {
@@ -33,10 +33,10 @@
     ],
     "said": "Today, we are pleased to announce our investment in PIQ Energy, a San Francisco-based company building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
     "publisher": "CLAI Ventures (an investor in Piq Energy)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
     },
     "as": "investors"
    },
@@ -47,10 +47,10 @@
     ],
     "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026",
     "publisher": "Piq Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
     },
     "date": "2026-07-08",
     "kind": "Seed",
@@ -61,18 +61,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells software that runs power system studies, and lets project developers model withdrawal and cluster scenarios to see how their share of grid costs moves from one study round to the next.",
+    "value": "Sells software that automates the power system studies a project needs to connect, and reruns them as the queue changes. All its revenue comes from subscriptions. An investor says that the tool helped one customer avoid USD 10 million of queue deposits.",
     "pages": [
-     "https://www.piqenergy.com/"
+     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
     ],
-    "said": "Model hundreds of withdrawal and cluster scenarios to see how your cost allocation shifts across study rounds, so you can identify the best path to interconnection - potentially saving millions in queue deposits.",
-    "publisher": "Piq Energy",
-    "read": "2026-12-21",
+    "said": "building an agentic grid planning platform that automates the power system studies needed to connect new energy and large load projects to the grid. ... PIQ’s queue management tooling helped one customer avoid $10 million in MISO queue deposits by refining their portfolio composition. ... based on rapidly rerunning scenarios as queue conditions change ... its revenue is entirely subscription-based",
+    "publisher": "CLAI Ventures (an investor in Piq Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_all",
-     "day": "2026-12-21"
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-08-10"
    }
   },
   {
@@ -1411,6 +1411,106 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-12-21"
+   }
+  },
+  {
+   "name": "Enverus",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.gencap.com/blackstone-announces-agreement-to-acquire-enverus/"
+    ],
+    "said": "private equity funds affiliated with Blackstone (“Blackstone”) have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
+    "publisher": "Genstar Capital (a seller of Enverus)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Blackstone, whose backing over the last year its chief executive names; the size of the stake is not given",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+    ],
+    "said": "\"Over the last three years and specifically in the last year with the backing of Blackstone, acquisitions that continue to enhance energy performance",
+    "publisher": "Enverus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Sells energy data and software; its datasets include transmission and interconnection. In December 2026 it took in Grid Strategies, a grid policy consultancy, as part of its power and renewables team.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+    ],
+    "said": "Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Enverus' proprietary power, transmission, gas, land, interconnection, and market datasets. Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Enverus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-16"
+   }
+  },
+  {
+   "name": "Grid Strategies",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+    ],
+    "said": "officially joins Enverus, the Energy Performance Company. ... Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+    "publisher": "Enverus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
+    }
+   },
+   "owner": {
+    "value": "Enverus, which it joined on 16 December 2026",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+    ],
+    "said": "Dec. 16, 2026 /PRNewswire/ -- Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Enverus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Advises on transmission planning, interconnection, load growth and the rules of FERC and the states.",
+    "pages": [
+     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+    ],
+    "said": "Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus",
+    "publisher": "Enverus",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 1",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12-16"
    }
   }
  ],
