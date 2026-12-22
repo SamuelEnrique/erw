@@ -3,7 +3,7 @@
   {
    "id": "russia",
    "sentence": "In 2025 Russia enriched more uranium for America's reactors than America did: 26% of the work against 23%.",
-   "title": "Russia enriched more of America's<br>reactor fuel than America in 2025",
+   "title": "Russia enriched more of America's<br>reactor fuel than America did",
    "source": "Source: EIA, uranium marketing annual report, 2025, via ERW. Share of the enrichment work bought by the owners of US reactors, by country.",
    "size": 56
   },
@@ -23,15 +23,15 @@
   },
   {
    "id": "chinasolar",
-   "sentence": "China added more solar power in 2024 than America had in all by the end of that year, even counting America's the larger Chinese way.",
-   "title": "China added more solar in one year<br>than America has in all",
+   "sentence": "China added more solar power in 2024 than America had in all by the end of that year.",
+   "title": "China added more solar in 2024<br>than America had in all",
    "source": "Source: EIA, solar capacity by country, 2024, via ERW. Rooftops included. China counts some panels by a larger measure; counted that way America has about 235 gigawatts.",
    "size": 55
   },
   {
    "id": "prompt",
    "sentence": "The average American home uses as much electricity in a day as 120,000 of Google's AI text prompts.",
-   "title": "A home uses as much power in a day<br>as 120,000 of Google's AI prompts",
+   "title": "A home uses as much power in a day<br>as 120,000 Gemini text prompts",
    "source": "Source: Google, its median Gemini text prompt, 2025; EIA, the average home, 2025, via ERW. Pictures, video and the training of the models are not in it.",
    "size": 52
   },
@@ -39,7 +39,7 @@
    "id": "microsoft",
    "sentence": "Microsoft uses about as much electricity in a year as Denmark.",
    "title": "Microsoft uses about as much<br>electricity as Denmark",
-   "source": "Source: Microsoft, its year to June 2025, worldwide; EIA, countries, 2024, via ERW.",
+   "source": "Source: Microsoft, its year to June 2025, worldwide; EIA, countries, 2024, via ERW. The cloud it rents out to others is included.",
    "size": 56
   },
   {
@@ -52,16 +52,16 @@
   {
    "id": "energy",
    "sentence": "Inside its own borders, America used no more energy in 2025 than in 2000.",
-   "title": "America uses no more energy<br>than it did in 2000",
+   "title": "Inside its borders, America uses<br>no more energy than in 2000",
    "source": "Source: EIA, primary energy consumption, 1973 to 2025, via ERW. All energy, cars and heating included. The energy used abroad to make imported goods is not in it.",
    "size": 58
   },
   {
    "id": "newpower",
    "sentence": "Of the power plants switched on in America this year, 89% by size were solar, batteries and wind. Gas was 11%.",
-   "title": "Nine tenths of America's new power<br>this year is solar, batteries and wind",
-   "source": "Source: EIA, generator inventory, October 2026, via ERW. By size. Batteries store power and do not make it.",
-   "size": 53
+   "title": "Nine tenths of new US power capacity<br>is solar, batteries and wind",
+   "source": "Source: EIA, generator inventory, October 2026, via ERW. By size, January to October 2026. Batteries store power and do not make it.",
+   "size": 50
   },
   {
    "id": "netoil",
@@ -72,7 +72,7 @@
   },
   {
    "id": "eugas",
-   "sentence": "In 2021 the EU bought five times as much gas from Russia as from America. In 2025 it bought almost twice as much from America.",
+   "sentence": "In 2021 the EU bought five times as much gas from Russia as from America. In 2025 America sold it almost twice what Russia did.",
    "title": "The EU now buys almost twice as<br>much gas from the US as from Russia",
    "source": "Source: Eurostat, imports of natural gas by partner, the 27 countries of the EU, via ERW. By pipe and by ship, as each country reports the origin.",
    "size": 52
@@ -86,7 +86,7 @@
   },
   {
    "id": "worldcoal",
-   "sentence": "The world burned more coal in 2024 than in any year since at least 1980. America burned the least.",
+   "sentence": "The world burned more coal in 2024 than in any year since at least 1980. America burned its least.",
    "title": "The world burned record coal in 2024.<br>America burned its least since 1980",
    "source": "Source: EIA, coal consumption by country, 1980 to 2024, via ERW. Each line is set to 100 in 1980. In 2024 the world burned 9.7 billion tons and America 0.4.",
    "size": 51
@@ -101,7 +101,7 @@
   {
    "id": "refineries",
    "sentence": "America has fewer than half the oil refineries it had in 1982, and they can refine as much oil.",
-   "title": "Half of America's refineries are gone.<br>The rest can refine as much oil",
+   "title": "Over half of US refineries are gone.<br>The rest can refine as much oil",
    "source": "Source: EIA, refinery capacity report, 1 January of each year, 1982 to 2026, via ERW.",
    "size": 53
   },
@@ -109,7 +109,7 @@
    "id": "windy",
    "sentence": "In the ten states with the most wind and solar, home power prices typically rose 22% in ten years, no faster than elsewhere.",
    "title": "Power prices rose no faster in the<br>states with the most wind and solar",
-   "source": "Source: EIA, home electricity prices, 2015 to 2025, before inflation, and generation by state, 2025, via ERW. Outlined: the ten with the largest share of wind and sun.",
+   "source": "Source: EIA, home electricity prices, 2015 to 2025, before inflation, and generation by state, 2025, via ERW. Outlined: the ten with the largest share. In California prices rose 85%.",
    "size": 55
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "id": "venezuela",
-   "sentence": "America has bought more oil from Venezuela than from Saudi Arabia since April. In September it was four times as much.",
+   "sentence": "In September America bought four times as much crude oil from Venezuela as from Saudi Arabia. Venezuela passed Saudi Arabia in April.",
    "title": "America now buys more oil from<br>Venezuela than from Saudi Arabia",
    "source": "Source: EIA, crude oil imports by country, to September 2026, via ERW. EIA gives no figure for Saudi Arabia in July 2026.",
    "size": 56
@@ -198,9 +198,9 @@
   },
   {
    "id": "chips",
-   "sentence": "Spending on building American chip and electronics factories fell by almost half in a year. After inflation it is still over five times 2019's.",
-   "title": "Spending on new chip and electronics<br>factories has almost halved in a year",
-   "source": "Source: US Census Bureau, private construction spending, computer, electronic and electrical factories, via ERW. Buildings only. Dollars of each year.",
+   "sentence": "Spending on building American chip and electronics factories is down almost half this year. After inflation it is still over five times 2019's.",
+   "title": "Spending on new chip and electronics<br>factories is down almost half this year",
+   "source": "Source: US Census Bureau, private construction spending, computer, electronic and electrical factories, via ERW. Buildings only. The bars are in dollars of each year.",
    "size": 50
   },
   {
