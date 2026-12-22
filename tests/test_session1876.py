@@ -91,7 +91,7 @@ class TheView(unittest.TestCase):
         self.assertIn('<span className="whitespace-nowrap">{nx.date}</span>', self.view)
 
     def test_row_14_the_cell_and_the_csv_cut_the_clause(self):
-        self.assertIn("{impactText(r.impact.text)}", self.view)
+        self.assertIn("const text = r.impact ? impactText(r.impact.text) : r.plain;", self.lib)   # session 30066: summaryOf cuts it for the cell
         self.assertIn("r.impact ? impactText(r.impact.text) : undefined", self.lib)
 
     def test_rows_16_and_17_the_next_step_as_of_today_keyed_to_its_document(self):
