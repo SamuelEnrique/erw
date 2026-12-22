@@ -2008,6 +2008,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     comp_block, r.store_rows = st_.notes(r, store_list) if store_list else ("", [])
     r.store_key = str((store_list or {}).get("key") or "")
     st_.newest(r.store_rows, offered, tb.corp_keys)
+    figs_ = st_.figures(r.store_key, offered, {x["id"] for x in r.sources.values() if x.get("checked")})
+    if figs_:
+        comp_block += ("\n\nThe niche's key figures, checked, which the report prints under Timing. A risk, a trend or an open question that turns on one of them gives it, "
+                       "and nothing given here is called unknown:\n" + "\n".join(f"- {x['text']} [{', '.join(x['sources'])}]" for x in figs_))
     if store_list:
         log(f"  the niche's store: {len(r.store_rows)} of {len(store_list['companies'])} companies hold a checked cell; they head the notes")
     if research_from:
@@ -5549,6 +5553,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
     # chain 975 (the nine writers of the second try): with a checked store the list is the store's own lines, each once
     owned = getattr(r, "store_rows", None) and sy_.lines(getattr(r, "year_events", None) or [], {x["id"] for x in r.sources.values() if x.get("checked")},
                                                          today - dt.timedelta(days=365)) or []
+    figs_ = st_.figures(getattr(r, "store_key", ""), getattr(r, "year_events", None) or [], {x["id"] for x in r.sources.values() if x.get("checked")}) if owned else []
+    if figs_:
+        owned = [x for x in owned if not any(x["ev"] is f_["ev"] for f_ in figs_)]
+        log(f"    timing: the niche's {len(figs_)} key figures of the checked store are its evidence, and not again in the year's list")
     if len(owned) >= 5:
         log(f"    last twelve months: the {len(owned)} checked events of the store's first and second rank are the list, each once with where it stands now; the writer's {len(tim.get('changed') or [])} retellings are not used")
         tim = dict(tim, changed=owned)
@@ -5830,6 +5838,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         if few and len(few) < len(timing["text"]["sources"]):
             log(f"    timing: its paragraph cites the {len(few)} source(s) of the evidence it says, not all {len(timing['text']['sources'])}")
             timing["text"]["sources"] = few
+    if figs_:      # the store's figures first; of the writer's lines those that say something else
+        more = [e for e in timing["evidence"] if max(sy_.share(f_["text"], e["text"]) for f_ in figs_) < 0.5]
+        timing["evidence"] = [{"text": f_["text"], "sources": f_["sources"]} for f_ in figs_] + more[:3]
+        used.update(i for f_ in figs_ for i in f_["sources"])
     if getattr(r, "year_events", None) and len(changed) > YEAR_MOST:
         log(f"    last twelve months: {len(changed)} lines stand, the {YEAR_MOST} of most weight are listed")
         listed_ = {(x["date"], x["text"]["text"]) for x in timing["changed"]}

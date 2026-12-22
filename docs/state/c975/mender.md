@@ -37,3 +37,12 @@ no other file; no commit, no push; never rm with a wildcard.
 - A subsidiary or a project company that did raise money from outside in the span has that as its round, not "no round
   applies".
 - A deal's amount is its whole price. The part paid in cash is said beside it.
+
+## Added at 00:06 on 22 December: the key figures
+
+The report now prints, under Timing and from the store itself, the niche's key figures: the 5 to 8 checked events that size its
+market (the price today, the volume, the capacity at work and being built, a cost, how much is used, what sets the price). They
+are named in `warehouse/thesis/lists/store/figures.json`. When the readers miss a market number, or a figure in the store is
+not the latest its page gives, write it as an event with its day, the latest value, the one a year before when the page has it,
+and what it counts, in one or two sentences. In your reply name the events, old and new, that should be the niche's key
+figures, in the order an investor would read them.

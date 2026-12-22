@@ -336,6 +336,27 @@ def later_figures(key, folder=None):
         return json.load(f).get(key) or []
 
 
+def figures(key, events, checked_ids, folder=None):
+    """The niche's key figures: the checked events of the store that size its market (a price today, a volume, what is being
+    built, a cost, how much is used), named in lists/store/figures.json in the order they are read. The assembly prints them
+    under Timing as they were checked (chain 975: twelve of fourteen readers missed a number of this kind that the store held
+    or a cited page gave, whatever the writer had been asked)."""
+    path = os.path.join(folder or STORE, "figures.json")
+    if not key or not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        want = json.load(f).get(key) or []
+    out = []
+    for x in want:
+        e = next((e for e in events or [] if e["date"] == x["date"] and e["what"].startswith(x["event"]) and set(e["ids"]) & set(checked_ids)), None)
+        if e is None:
+            continue
+        what, now = sy.plain(e["what"]), sy.stands(e)
+        add = bool(now) and not sy.told(what, now)
+        out.append({"text": what + (" " + now if add else ""), "sources": list(dict.fromkeys(list(e["ids"]) + (list((e.get("state") or {}).get("ids") or []) if add else []))), "ev": e})
+    return out
+
+
 def tell_later(trends, later, events, checked_ids, log):
     """Each trend whose series a checked event carries further says so in its Fact, and takes the title written for it."""
     for x in later:
