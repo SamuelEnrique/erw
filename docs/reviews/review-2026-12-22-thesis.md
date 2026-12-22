@@ -2,14 +2,14 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-**Where it stands at 12:19 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
+**Where it stands at 12:39 UTC, 22 December: not ready.** Every niche has been read by two fresh readers at least once, and most
 of them four or five times. No niche has reached the bar of 8 and 8. The best is renewable gas (7 and 7). Crude exports, uranium and time
-to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has tries left: two, after 6.5 and 6 on its fourth. One reader in two said
+to connect have 7 and 6. Eleven niches have used their five tries without reaching the bar. Only geothermal has a try left: one, after 6 and 6 on its fifth. One reader in two said
 "show it", narrowly, of uranium's last two tries, of time to connect's last and of crude's last; both readers said it of renewable
 gas tries 5 and 6 (7 and 7 each time), the only niche where both would show it. The scores have stood near 6 since the third try: each round mends what the last readers named, and new readers name
 other gaps. This page changes as each part finishes.
 
-**What 116 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
+**What 118 readings say, in one line:** the rows are nearly all right, and no reader found a storage title or a
 market-report seller. But the page a report cites often holds a bigger fact than the one the report took. Three examples:
 
 - LNG: the report gave a claim capped at USD 170 million. The same filing holds BP's, of USD 3.7 billion to over 6 billion.
@@ -71,7 +71,7 @@ that count each niche may have five.
 |---|---|---|---|---|
 | Uranium and enrichment | 7 and 7 | 6 and 7 | 5, the last | Output of 2026 read as a fall, though nine months already passed the whole of 2025; owners' stocks of enriched uranium called "not known", though the cited page gives them; Centrus's plan of 7 December missing |
 | LNG export terminals | 6 and 7 | 6.5 and 6.5 | 5, the last | "Eleven large terminals" counts two in Mexico (being corrected in the store); a South Korean plan with no settled terms stood in the money table (taken out in code since); plants run above the capacity drawn, and the report did not say so |
-| Geothermal | 6 and 6 | 6.5 and 6 | 3 | Its figures held. It leaves out the earthquakes near Fervo's Utah plant, Fervo's cash, Sage's plant in Texas and Invenergy's settlement of USD 765 million (all in the store since; try 5 is being written); a well blowout in May and who led two rounds are told by the press only |
+| Geothermal | 6.5 and 6 | 6 and 6 | 4 | Its figures held. It missed news after a filing (105 MW of transmission Fervo is said to have secured on 18 November, a February round of XGS), gave one officer's sale as the share price, and set lease receipts beside bonus bids without saying they differ (mended in code since). Who led two rounds, and that Sage's Texas plant sells power, are told by the press only |
 | Renewable gas for transport | 6 and 6 | 7 and 7 | 5, the last | No wrong row. It asks what plants are worth and leaves out what bp paid for Archaea; Divert's purchase of two plants is missing (what bp paid is in the store since; Divert's purchase is told by the press only); figures spelled in words (mended in code since) |
 | Time to connect to the grid | 6 and 6 | 6 and 7 | 5, the last | The projects behind each median came from other regions a year before, and the trends did not say so (mended in code since); GridUnity's row lacks money its own cited page gives (in the store since) |
 | EV fast charging | 5 and 5 | 6 and 6 | 5, the last | LS Power's offer for the whole of EVgo was left out of the money lead, being priced by the share (mended in code since); no use rate for the whole country: see the question below |
@@ -146,7 +146,7 @@ Most of the empty cells are rounds or owners that only the press tells, or that 
    readings on the paid run's own report than on a sixth free try.
 
 5. **May the press name who put money in a round?** The store takes primary pages only, as you asked. Both readers of geothermal's third
-   try, and both of its fourth, marked it down for one round: TerraWave's USD 22 million, whose lead investor is in the trade press and on no page of the company that
+   try, and of its fourth and fifth, marked it down for one round: TerraWave's USD 22 million, whose lead investor is in the trade press and on no page of the company that
    can be read. The same holds for Critical Energy. The report now says "not named on the page cited". I suggest: yes, for
    investors' names only, from two outlets that agree, marked "press" in the row.
 

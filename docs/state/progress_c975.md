@@ -7,8 +7,8 @@ USD 0 (no model API called, no paid report run; the fillers, readers and writers
 
 **If this window stops here:** (12:32, 22 December) Part A: a mender writes `docs/state/c975/fill/KEY_vN.json` (`mender.md`), a
 fresh second reader marks it (`marks/KEY_vN.json`), `pass.py merge KEY_vN` keeps the right cells; then key figures go in
-`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: two
-fresh readers on geothermal 5 (`geo_t5b.md`). Next: mend what they name, freeze, try 6, the last. Part B: done. Part C: only geothermal has tries left (three, this one included). 
+`figures.json`, the events a year cannot be told without in `must.json`, and `reach.py` must exit 0. Out now: the
+mender of geo_v22. Next: a second reader on it, merge, freeze, and geothermal 6, the last try. Part B: done. Part C: only geothermal has tries left (three, this one included). 
 For a further try: mend what they name, `freeze.sh`, a writer (`writer.md`),
 `last.sh geo N` twice with a fresh agent between (`last_reader.md`), then two fresh readers (`reader_brief.md`) on `geo_tNb.md`.
 
@@ -68,3 +68,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 12:13 | 31008 | Geothermal 4 scored 6.5 and 6: its figures held, and it leaves things out (earthquakes near Cape Station, Fervo's cash, Sage's Texas plant, Invenergy's settlement). Two fills of 28 cells, geo_v17 and geo_v18, are with two second readers and not merged. In code: a high is told against the whole of the chart when it holds there |
 | 12:19 | 31008 | 38 cells for geothermal merged from five small fills (geo_v17 to geo_v21), each marked right by a second reader; eight marked wrong went back and were rewritten. In the store now: three earthquakes above magnitude 3 near Milford and the count of the year, Fervo's cash, the Coso price in two parts, Invenergy's settlement and its cancelled leases, Sage's facility in Texas. Frozen copy r29; the writer of geothermal 5 is out |
 | 12:32 | 31008 | Geothermal 5 written on r29, its writer's list mended in assembly (row C975-12 covers the try before; these go into the next row), last-read (15 faults named, 14 mended) and with its two readers. The lease trend now tells 2026 beside 2025, and the capacity trend the two plants that started this year |
+| 12:39 | 31008 | Geothermal 5 scored 6 and 6. In code since: plain words for two stock phrases, the year named in a title, a sentence that lease receipts are a wider count than bonus bids. The mender's fill geo_v22 is being written (Fervo's transmission of 18 November, XGS's round, the loan's two parts) |
