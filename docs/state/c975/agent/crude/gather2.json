@@ -1,0 +1,445 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "editor, crude 2",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "S&P Global",
+   "role": {
+    "value": "Through Platts, sets Dated Brent, the price that much of the world's crude is sold against. Since 2 May 2023 WTI Midland from the US Gulf has been one of the six grades that make that price.",
+    "url": "https://press.spglobal.com/2023-05-02-Platts-Dated-Brent-Now-Reflects-WTI-Midland-Crude-Oil%2C-Completes-Inclusion-in-Brent-Complex",
+    "said": "Platts Dated Brent - the world's most widely-used physical crude oil benchmark -- today began reflecting US WTI Midland crude oil as part of the basket of deliverable grades. ... according to Platts, part of S&P Global Commodity Insights ... the benchmark today comprised of six streams of crude oil: Brent, Forties, Oseberg, Ekofisk, Troll, and WTI Midland. ... US Gulf Coast terminals from which WTI Midland could be loaded",
+    "publisher": "S&P Global",
+    "as_of": "2023-05-02"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926129710/tm2629623d6_8k.htm",
+    "said": "Common stock (par value $1.00 per share) SPGI New York Stock Exchange",
+    "publisher": "S&P Global (SEC filing)",
+    "ticker": "NYSE: SPGI"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Wink to Webster Pipeline LLC",
+   "role": {
+    "value": "Owns most of the Wink to Webster pipeline, which takes crude from the Permian Basin to the Houston and Galveston markets, about 1.5 million barrels a day in all.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+    "said": "which in turn owns 100% of certain segments of the W2W Pipeline and a 71% UJI in the segment from Midland, Texas to Webster, Texas. The W2W Pipeline originates in the Permian Basin in West Texas and transports crude oil to multiple destinations in the Houston and Galveston market areas. The pipeline system provides approximately 1.5 million barrels per day of crude oil capacity",
+    "publisher": "Plains All American Pipeline (10-K)",
+    "as_of": "2025-12-31"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+    "said": "indirect equity interests in unconsolidated entities including, but not limited to, BridgeTex Pipeline Company, LLC, Capline Pipeline Company LLC, Diamond Pipeline LLC, Eagle Ford Pipeline LLC, Eagle Ford Terminals Corpus Christi LLC, Saddlehorn Pipeline Company, LLC, White Cliffs Pipeline, L.L.C. and Wink to Webster Pipeline LLC.",
+    "publisher": "Plains All American Pipeline (10-K)"
+   },
+   "owner": {
+    "value": "A joint venture; MPLX holds 16% of it, through W2W Holdings LLC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1552000/000155200026000009/mplx-20251231.htm",
+    "said": "The investment in W2W Holdings LLC includes our 16 percent indirect interest in Wink to Webster Pipeline LLC.",
+    "publisher": "MPLX (10-K)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Blue Marlin Offshore Port LLC",
+   "role": {
+    "value": "Plans a crude export port about 99 miles off Cameron Parish, Louisiana, that would load very large crude carriers one at a time, up to about 2 million barrels a day.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-16/html/2026-14336.htm",
+    "said": "approximately 99 statute miles off the coast of Cameron Parish, Louisiana ... would allow for up to one Very Large Crude Carrier (VLCC) or other crude oil carrier to moor ... The maximum volume of loading VLCCs or other crude oil carriers would be approximately 2 million barrels per day, 365 days per year.",
+    "publisher": "Maritime Administration and US Coast Guard (Federal Register)",
+    "as_of": "2026-07-16"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm",
+    "said": "Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K, list of subsidiaries)"
+   },
+   "owner": {
+    "value": "Energy Transfer",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et12312025ex211.htm",
+    "said": "Blue Marlin Offshore Port LLC Delaware",
+    "publisher": "Energy Transfer (10-K, list of subsidiaries)",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "US crude exports were 4,098 thousand barrels a day in September 2026",
+   "date": "2026-11-30",
+   "what": "US crude exports were 4,098 thousand barrels a day in September 2026, against 4,356 a year before. They had peaked at 5,728 in May and fallen to 3,556 by July, below every month from January to April.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCREXUS2&f=M",
+   "title": "Monthly U.S. Exports of Crude Oil",
+   "said": "2025 3,968 4,263 3,985 3,835 3,610 3,761 3,499 3,998 4,356 4,401 3,818 4,068 2026 3,922 4,345 4,043 5,593 5,728 4,735 3,556 3,992 4,098",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "The Census Bureau, which counts by its own method, put exports at 4,145 thousand barrels a day in October and 4,079 thousand in September.",
+    "url": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf",
+    "said": "September 295,903 28,331,650 122,357 4,079 12,113,711 99.00 October 296,598 30,770,872 128,491 4,145 14,149,930 110.12",
+    "publisher": "US Census Bureau and Bureau of Economic Analysis"
+   }
+  },
+  {
+   "gap": "The Environmental Protection Agency proposed air permits for the Blue Marlin",
+   "date": "2026-10-01",
+   "what": "The Environmental Protection Agency proposed air permits for the Blue Marlin crude export port off Cameron Parish, Louisiana, which could load about 80,000 barrels an hour, about 605 million barrels a year. The agency called its own review one part of the port's permitting.",
+   "kind": "licence or permit",
+   "parties": "US Environmental Protection Agency; Blue Marlin Offshore Port LLC (a subsidiary of Energy Transfer)",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-action-unleash-american-energy-gulf-america",
+   "title": "EPA Proposes Action to Unleash American Energy in Gulf of America",
+   "said": "proposed air permits to allow for construction on the Blue Marlin Offshore Port in the Gulf of America off the coast of Cameron Parish, Louisiana. If finalized as proposed, EPA's actions will enable Blue Marlin to export around 80,000 barrels of crude oil per hour resulting in around 605 million barrels per year. ... EPA's review and issuance of air permits is just one part of the overall permitting process for the Blue Marlin Deepwater Port.",
+   "publisher": "US Environmental Protection Agency",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The air permits, which are separate from the port's federal license, were still called proposed on the agency's own page, last updated on 8 December 2026. Comments on them were taken through 29 October.",
+    "url": "https://www.epa.gov/publicnotices/blue-marlin-offshore-port-llc-clean-air-act-permits-public-hearing",
+    "said": "If finalized, the proposed permits would regulate air pollutant emissions associated with the project ... The public comment period is open through October 29, 2026. ... Last updated on December 8, 2026",
+    "publisher": "US Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "Enterprise Products reported crude volumes at its marine terminals of 926",
+   "date": "2026-10-29",
+   "what": "Enterprise Products reported crude volumes at its marine terminals of 926 thousand barrels a day in the third quarter, against 720 thousand a year before. Its crude business as a whole earned slightly less: a gross operating margin of USD 367 million, against 371 million.",
+   "kind": "record or published count",
+   "parties": "Enterprise Products Partners",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000028/epd-20261029xex991q.htm",
+   "title": "Enterprise Reports Third Quarter 2026 Earnings",
+   "said": "Gross operating margin from the Crude Oil Pipelines & Services segment was $367 million for the third quarter of 2026 compared to $371 million for the third quarter of 2025. ... Total crude oil marine terminal volumes were 926 MBPD in the third quarter of 2026 compared to 720 MBPD in the third quarter of 2025.",
+   "publisher": "Enterprise Products Partners (earnings release)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "Most of the rise in volume, 163 thousand barrels a day, came at its terminal on the Houston Ship Channel, whose crude business earned USD 6 million more, mainly from loading fees and other revenue.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+    "said": "Gross operating margin from crude oil activities at EHT increased $6 million quarter-to-quarter primarily due to higher loading and other revenues. Crude oil marine terminal volumes at EHT increased 163 MBPD quarter-to-quarter.",
+    "publisher": "Enterprise Products Partners (10-Q)"
+   }
+  },
+  {
+   "gap": "Energy Transfer reported that 4,167 thousand barrels a day",
+   "date": "2026-11-05",
+   "what": "Energy Transfer reported that 4,167 thousand barrels a day of crude passed through its terminals in the third quarter of 2026, against 4,262 thousand a year before: customers sent less through its Gulf Coast terminals. Over the nine months it was 4,533 against 4,500, helped by oil from the strategic reserve and demand for crude exports. The figures count all crude handled, not what is loaded for export.",
+   "kind": "record or published count",
+   "parties": "Energy Transfer",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+   "title": "Energy Transfer 10-Q for the third quarter of 2026",
+   "said": "Crude oil terminal volumes (MBbls/d) 4,167 4,262 (95) 4,533 4,500 33 ... Crude terminal volumes were lower for the three-month period due to lower customer throughput at our Gulf Coast Terminals, but higher for the nine-month period due to higher customer throughput related to strategic petroleum reserve releases and crude export demand at our Gulf Coast terminals.",
+   "publisher": "Energy Transfer (10-Q)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "Its crude business earned USD 871 million before interest, tax and depreciation in the quarter, against 746 million. Trading crude brought USD 193 million more than a year before, and the crude terminals USD 7 million more.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000070/et-20260930.htm",
+    "said": "Segment Adjusted EBITDA $ 871 $ 746 $ 125 ... a $193 million increase from crude marketing activities due to more favorable market conditions ... and a $7 million increase from crude terminal revenue",
+    "publisher": "Energy Transfer (10-Q)"
+   }
+  },
+  {
+   "gap": "The Japan Bank for International Cooperation, Japan's state bank, signed a loan of about USD 104 million",
+   "date": "2026-04-17",
+   "what": "The Japan Bank for International Cooperation, Japan's state bank, signed a loan of about USD 104 million to Japan Invest 2 LLC, a US company set up with the bank's equity, for its first investment in a crude export terminal to be built in deep water off Texas, able to load very large crude carriers; with private banks' lending the whole came to about USD 313 million. The bank's release does not name the terminal.",
+   "kind": "private round or project finance",
+   "parties": "Japan Bank for International Cooperation; Japan Invest 2 LLC; Nippon Export and Investment Insurance",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00016.html",
+   "title": "Financing for Crude Oil Transportation and Export Infrastructure Project in United States, 1 May 2026",
+   "said": "signed on April 17 a loan agreement amounting to approximately USD104 million with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC. The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD313 million. ... This loan corresponds to the initial investment for this project. This project will develop a crude oil export terminal in deep waters off the coast of Texas, capable of directly berthing and loading very large crude carriers (VLCCs).",
+   "publisher": "Japan Bank for International Cooperation",
+   "state": {
+    "is": "followed",
+    "date": "2026-05-29",
+    "what": "The bank's environmental review of its crude export project in Texas names the port: Texas GulfLink, with its tanks on land near Jones Creek in Brazoria County.",
+    "url": "https://www.jbic.go.jp/ja/business-areas/environment/projects/image/000015806.pdf",
+    "said": "2026 年5 月29 日 株式会社 国際協力銀行 環境チェックレポート ... Developing a crude oil export terminal approximately 30.5 miles off the Texas Gulf Coast that will be able to safely fully load tankers called Very Large Crude Carriers ... Texas GulfLink’s onshore terminal will be located near Jones Creek in Brazoria County, Texas",
+    "publisher": "Japan Bank for International Cooperation"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-29",
+   "what": "The Japan Bank for International Cooperation published its environmental review of the crude export project in Texas, and the form filed with it names the port the money is for: Texas GulfLink, with tanks on land near Jones Creek in Brazoria County and a loading point about 30.5 miles offshore.",
+   "kind": "private round or project finance",
+   "parties": "Japan Bank for International Cooperation; Texas GulfLink LLC",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.jbic.go.jp/ja/business-areas/environment/projects/image/000015806.pdf",
+   "title": "Environmental check report, crude oil transportation and export infrastructure project (in Japanese and English)",
+   "said": "2026 年5 月29 日 株式会社 国際協力銀行 環境チェックレポート ... Developing a crude oil export terminal approximately 30.5 miles off the Texas Gulf Coast that will be able to safely fully load tankers called Very Large Crude Carriers ... Texas GulfLink’s onshore terminal will be located near Jones Creek in Brazoria County, Texas",
+   "publisher": "Japan Bank for International Cooperation",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "The bank raised the ceiling of its loan for its crude export project to about USD 283 million, and the co-financing to about USD 850 million, two months after a court had vacated the port's federal approval.",
+    "url": "https://www.jbic.go.jp/en/information/press/press-2026/press_00100.html",
+    "said": "increased on October 20 the maximum amount of financing available under its loan agreement with Japan Invest 2 LLC (JI2), a U.S. company established with equity investment from JBIC, to approximately USD283 million (from approximately USD138 million*1). The loan is co-financed with private financial institutions, bringing the total co-financing amount to approximately USD850 million.",
+    "publisher": "Japan Bank for International Cooperation"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-10",
+   "what": "The Energy Department lent up to 4 million barrels more from the Strategic Petroleum Reserve after a hurricane in the Gulf, up to 2 million each to ExxonMobil and BP America, to be returned with extra barrels in 2027. ExxonMobil's part only brings forward crude it had already been awarded.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy; ExxonMobil; BP America",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/articles/energy-department-authorizes-strategic-petroleum-reserve-exchange-address-supply",
+   "title": "Energy Department Authorizes Strategic Petroleum Reserve Exchange to Address Supply Disruptions Due to Hurricane",
+   "said": "Exchange to Address Supply Disruptions Due to Hurricane ... an emergency exchange of up to 4 million barrels of crude oil from the Strategic Petroleum Reserve (SPR) to address supply disruptions due to inclement weather in the Gulf of America. ... will return the borrowed crude oil with additional premium barrels in 2027 ... authorized exchanges of up to 2 million barrels each for ExxonMobil and BP America. ExxonMobil's exchange will accelerate deliveries of previously awarded SPR crude oil",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-23",
+    "what": "The department lent up to 400,000 barrels more from the reserve, to the Phillips 66 refinery at Lake Charles, Louisiana, after its crude supply was disrupted.",
+    "url": "https://www.energy.gov/articles/energy-department-authorizes-strategic-petroleum-reserve-exchange-support-fuel-supply",
+    "said": "an emergency exchange of up to 400,000 barrels of crude oil from the Strategic Petroleum Reserve (SPR) to address a crude oil supply disruption affecting the Phillips 66 Lake Charles Refinery in Louisiana.",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-29",
+   "what": "The Energy Department asked for bids to borrow up to 40 million barrels from the Strategic Petroleum Reserve, to be delivered in November and December 2026. Its four earlier exchanges had awarded more than 133 million barrels, to be paid back with 25% more.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments",
+   "title": "The United States Energy Department Continues Execution of Strategic Reserve Release Commitments",
+   "said": "an exchange of up to 40 million barrels of crude oil from the Strategic Petroleum Reserve (SPR) ... the Department's five previous solicitations that collectively awarded more than 133 million barrels across four completed exchanges. ... achieving a 25 percent premium in returned barrels ... Deliveries under awarded exchanges are scheduled for November and December 2026.",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-29",
+    "what": "The department awarded more than 40 million barrels, which completed the release of 172 million.",
+    "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president",
+    "said": "DOE's latest awards of more than 40 million barrels complete our commitment to release 172 million barrels from the Strategic Petroleum Reserve",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-17",
+   "what": "The Energy Department awarded contracts to lend 26 million barrels from the Strategic Petroleum Reserve, to be returned with extra barrels by the next year, 2027.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "US Department of Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-new-contracts-strategic-petroleum-reserve-advancing",
+   "title": "Energy Department Awards New Contracts from Strategic Petroleum Reserve, Advancing Emergency Exchange",
+   "said": "April 17, 2026 ... DOE will move forward with an exchange of 26 million barrels of crude oil, which will be returned with additional premium barrels by next year",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-05-11",
+    "what": "The department awarded 53.3 million barrels more, for a return of about 28% on top, 15.1 million barrels.",
+    "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-advancing",
+    "said": "May 11, 2026 ... DOE will move forward with an exchange of more than 53.3 million barrels of crude oil, while securing an approximately 28 percent return premium-representing 15.1 million barrels.",
+    "publisher": "US Department of Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-11",
+   "what": "Brent futures for February fell below USD 87 a barrel, the lowest since late August. Kpler, a data company, laid the fall to a lower risk of new war with Iran after political change in Israel and the United States, and put this quarter's world surplus of oil at 1.4 million barrels a day.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+   "title": "Risk premium unwinds as politics shift in Israel and the US; fundamentals still point lower",
+   "said": "Brent extended its slide on Friday, with the February contract falling below $87/bbl, its lowest level since late August. The market is increasingly confident that political change in Israel and the US has reduced the risk of a return to hot war ... Our S&D shows a ~1.4 mbd global surplus in Q4 2026 and a ~1.7 mbd crude surplus in 2027.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "Kpler expected Brent to come under more pressure and perhaps test the low 80s into January, and warned that lower prices make Iran likelier to escalate.",
+    "url": "https://www.kpler.com/blog/risk-premium-unwinds-as-politics-shift-in-israel-and-the-us-fundamentals-still-point-lower",
+    "said": "Political momentum toward de-escalation and a 1.4 mbd Q4 surplus keep pressure on Brent, which could test the low $80s into January. ... The further prices fall, the stronger Iran's incentive to escalate",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-14",
+   "what": "Crude moving out through the Strait of Hormuz averaged 7.5 million barrels a day in the week to 12 December 2026, against 13.5 million before the war, by the count of Kpler, a data company.",
+   "kind": "record or published count",
+   "parties": "Kpler",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+   "title": "Mideast Gulf freight: A correction, not a collapse",
+   "said": "Hormuz crude clearance averaged 7.5 Mbd over the week to 12 December, nearly than half the pre-war 13.5 Mbd.",
+   "publisher": "Kpler",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "Attacks went on: at least four tankers were hit off the United Arab Emirates on 5 and 6 December. Much of the crude is carried through the strait by shuttle tankers and moved to other ships outside it.",
+    "url": "https://www.kpler.com/blog/mideast-gulf-freight-a-correction-not-a-collapse",
+    "said": "Attacks on at least four tankers off the UAE on 5-6 December, including the VLCC Desh Viraat at Fujairah, have extended the threat into the Gulf of Oman. ... using tankers to move crude through the Strait of Hormuz before transferring cargoes onto vessels in the Gulf of Oman for onward delivery to Asia.",
+    "publisher": "Kpler"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The Energy Information Administration expected oil production in the Middle East outside Iran to be back at its average from before the war by the end of the second quarter of 2027, and exports from Iran to stay constrained.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+   "title": "Short-Term Energy Outlook, December 2026: Global oil markets",
+   "said": "We expect production in the Middle East, outside of Iran, to return to pre-conflict averages by the end of 2Q27. We expect exports from Iran, however, to remain constrained through the forecast period.",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "In November 2026 some 3.2 million barrels a day of Middle East production were still shut in, by its estimate, up from 1.8 million in October and down from a peak of 10.9 million in May.",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+    "said": "We assess that production shut-ins in the Middle East averaged 3.2 million barrels per day (b/d) in November, up from 1.8 million b/d in October but below the 10.9 million b/d peak in May.",
+    "publisher": "US Energy Information Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "DHT Holdings registered for resale the 16,925,281 shares it had given for ten contracts for new very large crude carriers. At the average share price of 3 December 2026, USD 22.14, they were worth about USD 374.7 million (computed).",
+   "kind": "acquisition or merger",
+   "parties": "DHT Holdings; Quantum Crude Tankers",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001329/ex107.htm",
+   "title": "DHT Holdings, filing fee table of the prospectus of 8 December 2026",
+   "said": "16,925,281 $ 22.14 $ 374,725,721.34 ... based upon the average of the high and low prices of the registrant's common stock as reported on the New York Stock Exchange on December 3, 2026, which was $22.14.",
+   "publisher": "DHT Holdings (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "The price is an estimate made to work out a filing fee, not a price paid.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001329/ex107.htm",
+    "said": "are estimated solely for the purpose of calculating the amount of the registration fee pursuant to Rule 457(c) under the Securities Act",
+    "publisher": "DHT Holdings (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "374.7",
+     "how": "374,725,721.34 / 1000000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-01",
+   "what": "Frontline agreed to sell eight of its oldest very large crude carriers, built in 2015 and 2016, for USD 831.5 million, as it agreed to buy nine new ones.",
+   "kind": "acquisition or merger",
+   "parties": "Frontline",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426001430/d12109952_6-k.htm",
+   "title": "Frontline plc, results for the fourth quarter of 2025",
+   "said": "In January 2026, the Company announced that it had entered into agreements to sell eight of our oldest first- generation ECO VLCCs, built between 2015 and 2016 to an unrelated third party, for a total sales price of $831.5 million. ... In parallel, the Company announced that it had entered into agreements to acquire nine latest generation scrubber-fitted ECO VLCC newbuildings",
+   "publisher": "Frontline (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-02-27",
+    "what": "Six of the eight had been handed over by late February 2026, and the last two were due in March.",
+    "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426001430/d12109952_6-k.htm",
+    "said": "As of today, six of the vessels have been delivered to the new owner with the remaining two vessels scheduled to be delivered during March 2026.",
+    "publisher": "Frontline (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07",
+   "what": "Frontline agreed to sell two very large crude carriers built in 2017 for USD 270.0 million.",
+   "kind": "acquisition or merger",
+   "parties": "Frontline",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+   "title": "Frontline plc, results for the third quarter of 2026",
+   "said": "In July 2026, the Company entered into agreements to sell two VLCCs built in 2017 to an unrelated party for a total sales price of $270.0 million.",
+   "publisher": "Frontline (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-09",
+    "what": "Both ships were handed over, one in early August and one in early September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/913290/000091957426008221/p15160196_exh-1.htm",
+    "said": "One of the vessels was delivered to the new owner in early August 2026 and one was delivered in early September 2026.",
+    "publisher": "Frontline (SEC filing)"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.transportation.gov/briefing-room/trumps-transportation-secretary-sean-p-duffy-approves-1-billion-blue-marlin-offshore",
+   "why": "robots file answers 403; the release on the approval of Blue Marlin, 5 November 2026"
+  },
+  {
+   "url": "https://www.maritime.dot.gov/ports/deepwater-ports-and-licensing/pending-applications",
+   "why": "robots file answers 403"
+  },
+  {
+   "url": "https://www.regulations.gov/docket/MARAD-2020-0127",
+   "why": "robots file answers 403, downloads.regulations.gov too; the docket that holds the record of decision"
+  },
+  {
+   "url": "https://ir.energytransfer.com/news-releases",
+   "why": "robots file answers 403, www.energytransfer.com too"
+  },
+  {
+   "url": "https://www.commerce.gov/node/7236",
+   "why": "robots file answers 403; the fact sheet that names Texas GulfLink at USD 2.1 billion"
+  },
+  {
+   "url": "https://www.sentinelmidstream.com/tgl-project/",
+   "why": "robots file shuts ClaudeBot out by name"
+  },
+  {
+   "url": "https://www.meti.go.jp/press/2025/02/20260218002/20260218002.html",
+   "why": "robots file answers 403; the first projects of the Japan fund"
+  },
+  {
+   "url": "https://www.news.uscg.mil/maritime-commons/",
+   "why": "robots file answers 403"
+  }
+ ]
+}

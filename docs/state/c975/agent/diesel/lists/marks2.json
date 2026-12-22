@@ -1,0 +1,70 @@
+{
+ "by": "second reader, diesel 2",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "wrong",
+   "why": "The page says less than the claim: the ESG report speaks of 'Vitol's employee ownership model' and 'employee shareholder representatives', and nowhere says the company is private or unlisted; the status needs a page that says so."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The vote was not on 2 October 2026: the page says the name was decided by 'a full partnership referendum held in July 2026'. On 2 October the company announced the new name and its intention to move its headquarters from Cyprus to Singapore."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
