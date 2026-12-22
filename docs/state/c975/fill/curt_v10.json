@@ -1,0 +1,834 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "mender, after the two verdicts on curt_t4b",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "LineVision",
+   "role": {
+    "value": "Sensors and software that rate how much power a transmission line can carry at each hour, so utilities can send more over lines that are full; it names owners of heavily curtailed plants among those it serves",
+    "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+    "said": "LineVision’s position as the leading provider of transmission grid intelligence, including its Dynamic Line Ratings (DLR) solution, and enables the accelerated deployment of the company’s platform to help utilities around the world optimize and expand transmission grid capacity. ... the asset owner facing outsized curtailment",
+    "publisher": "LineVision",
+    "as_of": "2026-09-17"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+    "said": "today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision"
+   },
+   "owner": {
+    "value": "Centaurus Capital, New System Ventures, National Grid Partners and other existing investors",
+    "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+    "said": "today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-09-17",
+    "kind": "Series D",
+    "amount": "up to USD 37.5 million",
+    "investors": "Centaurus Capital and New System Ventures (leads), with National Grid Partners and other existing investors",
+    "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+    "said": "BOSTON, September 17, 2026 - LineVision, Inc. (“LineVision”) today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million.",
+    "publisher": "LineVision"
+   }
+  },
+  {
+   "name": "Smart Wires",
+   "role": {
+    "value": "Maker of SmartValve, a device that steers power from full lines to ones with room, and of line ratings that follow the weather; chosen in October 2026 for a federal grant with NorthWestern Energy on a Montana-Wyoming line",
+    "url": "https://www.smartwires.com/2026/10/05/northwestern-energy-and-smart-wires-to-deploy-advanced-transmission-technologies-on-montana-wyoming-transmission-corridor/",
+    "said": "NorthWestern Energy and Smart Wires are selected for grant funding ... The project will use advanced flow control and dynamic line rating technologies to address transmission constraints ... By deploying SmartValve™ advanced power flow control to address the corridor’s limiting element",
+    "publisher": "Smart Wires",
+    "as_of": "2026-10-05"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.smartwires.com/investors-landing-page/",
+    "said": "Smart Wires Technology Ltd was previously listed on the Nasdaq First North Growth Market. Its last trading day was 7 March 2023.",
+    "publisher": "Smart Wires"
+   },
+   "owner": {
+    "value": "BP Energy Partners and Keystone Group",
+    "url": "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/",
+    "said": "January 29, 2025 ... Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group.",
+    "publisher": "Smart Wires",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2025-01-29",
+    "kind": "Growth capital",
+    "amount": "USD 65 million",
+    "investors": "BP Energy Partners and Keystone Group",
+    "url": "https://www.smartwires.com/2025/01/29/smart-wires-raises-65-million-in-growth-capital-to-unlock-electric-grid-capacity-with-backing-from-bp-energy-partners/",
+    "said": "January 29, 2025 ... Smart Wires today announced it has raised $65 million to propel its growth ... The funding includes new investments from BP Energy Partners alongside significant contributions from Keystone Group.",
+    "publisher": "Smart Wires"
+   }
+  },
+  {
+   "name": "Heimdall Power",
+   "role": {
+    "value": "Norwegian maker of ball-shaped sensors that clip on to power lines and show how much more they can carry; Pacific Gas and Electric is testing them in California to reduce congestion",
+    "url": "https://www.heimdallpower.com/news/pg-e-powers-ahead-on-breakthrough-grid-innovation-with-heimdall-power",
+    "said": "Pacific Gas and Electric Company (PG&E) announced the successful launch of the Heimdall Power solution as part of a Dynamic Line Rating (DLR) and asset health monitoring pilot. ... PG&E is testing three solutions, including Heimdall Power’s, as part of ongoing efforts to reduce congestion",
+    "publisher": "Heimdall Power",
+    "as_of": "2025-12-16"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally",
+    "said": "today announced a $25 million USD capital raise in a Series B financing.",
+    "publisher": "Heimdall Power"
+   },
+   "owner": {
+    "value": "Orlen, NRP Zero, the Steinsvik Family Office, Investinor, Eviny, Hafslund, Lyse and Sarsia Seed",
+    "url": "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally",
+    "said": "The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed, participated in the round",
+    "publisher": "Heimdall Power",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2024-07-16",
+    "kind": "Series B",
+    "amount": "USD 25 million",
+    "investors": "Orlen, NRP Zero and the Steinsvik Family Office (co-leads)",
+    "url": "https://www.heimdallpower.com/news/heimdall-power-raises-25-million-usd-series-b-to-accelerate-power-grid-optimization-globally",
+    "said": "July 16, 2024 ... today announced a $25 million USD capital raise in a Series B financing. The round was co-led by the international energy company Orlen, Nordic cleantech fund NRP Zero, and the Steinsvik Family Office. Existing shareholders, including Investinor, Eviny, Hafslund, Lyse, and Sarsia Seed, participated in the round",
+    "publisher": "Heimdall Power"
+   }
+  },
+  {
+   "name": "Base Power",
+   "role": {
+    "value": "Texas company that puts batteries in homes, sells the homes their power and runs the batteries as one fleet for the grid; it counts more than 40,000 homes and USD 2.5 billion raised to date",
+    "url": "https://www.basepowercompany.com/careers",
+    "said": "Build the future of American power ... 2023 Founded in Austin, TX $2.5B Raised to date ... 40,000+ Homes powered ... Base Power is deploying a network of distributed batteries to protect American families from outages",
+    "publisher": "Base Power",
+    "as_of": "2026-12-22"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.lsvp.com/company/base-power/",
+    "said": "**Status:** Private",
+    "publisher": "Lightspeed Venture Partners, an investor"
+   },
+   "owner": {
+    "value": "Lightspeed Venture Partners, among others",
+    "url": "https://www.lsvp.com/company/base-power/",
+    "said": "**Invested:** 2025 - **Funds:** LSVP",
+    "publisher": "Lightspeed Venture Partners",
+    "as": "investors"
+   },
+   "not_found": {
+    "round": "Its Series D of 3 August 2026 stands on its release at businesswire.com, which could not be read (robots.txt timed out, tried five times), and in trade press; its own press, careers, core, about and utilities pages and its investors' pages (Lightspeed, a16z, CapitalG, Valor, Thrive, Altimeter, Addition, JPMorganChase) tell only the Series C or the USD 2.5 billion raised to date"
+   }
+  },
+  {
+   "name": "Jupiter Power",
+   "role": {
+    "value": "Austin owner and operator of large batteries, with projects running and being built in Texas; it has 5.6 GW and 19.7 GWh operating, in construction or under contract across the country",
+    "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+    "said": "supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The company currently has 5.6 GW / 19.7 GWh of projects operating, in construction or under contract",
+    "publisher": "Jupiter Power",
+    "as_of": "2026-09-16"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://jupiterpower.io/samsung-sdi-secures-16-gwh-lfp-battery-order-from-jupiter-power-in-u-s/",
+    "said": "Jupiter Power, backed by Global Infrastructure Partners (GIP), a part of BlackRock",
+    "publisher": "Jupiter Power (release of Samsung SDI)"
+   },
+   "owner": {
+    "value": "Global Infrastructure Partners, part of BlackRock",
+    "url": "https://jupiterpower.io/samsung-sdi-secures-16-gwh-lfp-battery-order-from-jupiter-power-in-u-s/",
+    "said": "Jupiter Power, backed by Global Infrastructure Partners (GIP), a part of BlackRock",
+    "publisher": "Jupiter Power (release of Samsung SDI)",
+    "as": "investors"
+   },
+   "round": {
+    "applies": false,
+    "why": "owned by funds"
+   }
+  },
+  {
+   "name": "Crusoe",
+   "role": {
+    "value": "Develops the two AI data centers, of 265 MW and 260 MW, that Texas approved behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County; Ensign Infrastructure is to run them",
+    "as_of": "2026-07-24",
+    "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+    "said": "a generating facility in Armstrong County with two intermittent, non-dispatchable wind generation resources that provide a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe is the current owner and developer of two AI data-center complexes located in Armstrong County: a 265-MW data center complex referred to as \"the Crusoe One Load\" and a 260-MW AI data-center complex referred to as \"the Crusoe Two Load.\" Both the Crusoe One and Crusoe Two loads are co-located with GOODNIT1. ... Ensign is the intended large load customer",
+    "publisher": "Public Utility Commission of Texas"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation",
+    "publisher": "Crusoe"
+   },
+   "owner": {
+    "value": "Atreides Management, Mubadala Capital, Valor Equity Partners, Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG, among others",
+    "as": "investors",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe"
+   },
+   "round": {
+    "date": "2026-09-17",
+    "kind": "Series F, first closing",
+    "amount": "anticipated USD 3.9 billion in all, the part closed so far not stated, at a valuation of USD 30.9 billion after the money",
+    "investors": "Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads), with Founders Fund, GIC, NVIDIA, Qatar Investment Authority, Radical Ventures and TPG among others",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "name": "MN8 Energy (MN8 Energy Holdings LLC)",
+   "owner": {
+    "value": "Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP, through preferred units; and the former holders of Greenbacker Renewable Energy Company, who received about 243.3 million common units when it merged into MN8's group on 1 December 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm",
+    "said": "Monarch Merger Sub merged with and into Greenbacker (the “Merger”), with Greenbacker surviving the Merger as a direct, wholly owned subsidiary of MN8 Energy ... MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration. ... Mercuria Clean Energy Investments BV and WSI Fund II Holdings, LP",
+    "publisher": "MN8 Energy Holdings, Form 8-K of 1 December 2026",
+    "as": "investors"
+   },
+   "not_found": {
+    "role": "the store's checked cell stands; not one to mend",
+    "status": "the store's checked cell stands; not one to mend",
+    "round": "the store's checked cell stands: the preferred units of March 2024 are the latest equity found, and the USD 225 million loan of November 2026 is told in the event of 1 December 2026"
+   }
+  },
+  {
+   "name": "Voltus",
+   "role": {
+    "value": "Pays businesses and homes to shift their power use when the grid needs it, CAISO's among them; since November 2026 it owns Athena, software that runs batteries at more than 800 sites",
+    "url": "https://www.voltus.co/press/voltus-to-acquire-stems-athena-platform",
+    "said": "Voltus, Inc., a leading distributed energy resource platform, today announced its acquisition of Athena®, the distributed battery optimization and management platform built by Stem, Inc. (NYSE: STEM). ... more than 800 BESS sites in North America ... About Voltus",
+    "publisher": "Voltus",
+    "as_of": "2026-11-16"
+   },
+   "not_found": {
+    "status": "the store's checked cell stands; not one to mend",
+    "owner": "the store's checked cell stands; not one to mend",
+    "round": "the store's checked cell stands; its release says raised, with no word of a first closing"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "CAISO curtailed 301,100 MWh of wind and solar power in Novem",
+   "date": "2026-11",
+   "what": "CAISO curtailed 301,100 MWh of wind and solar power in November 2026, 192,400 MWh of it solar and 108,700 MWh wind. That is about twice as much as in November 2024. November 2025, with about a tenth as much, was an unusually low month.",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-nov-2026.html",
+   "title": "Monthly Renewables Performance Report, November 2026",
+   "said": "192400MWh Nov Solar Energy Curtailed ... 108700MWh Nov Wind Energy Curtailed ... 301100MWh Nov Wind and Solar Energy Curtailed ... Monthly Economic Curtailment in the 5-minute Market (RTD) by Resource Type",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12",
+    "what": "CAISO has a second total for the same month, 310,250 MWh, on its Key Statistics sheet, about 3% more. The first counts output cut by its five-minute market; CAISO does not publish what the second adds.",
+    "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+    "said": "Nov. 2026 curtailment: 310,250 MWh",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-11",
+   "what": "CAISO curtailed 147,408 MWh of wind and solar power in November 2024, 142,080 MWh of it solar, and prices were below zero in 1.736% of its five-minute intervals.",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-november-2024.html",
+   "title": "Monthly Renewables Performance Report, November 2024",
+   "said": "142080MWh Nov Solar Energy Curtailed ... 1.736% Percent of 5-min Intervals with Negative Prices ... 147408MWh Nov Wind and Solar Energy Curtailed",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2025-11",
+    "what": "A year later, in November 2025, CAISO curtailed 28,933 MWh, about a fifth as much.",
+    "url": "https://www.caiso.com/documents/monthly-renewables-performance-report-november-2025.html",
+    "said": "28933MWh Nov Wind and Solar Energy Curtailed",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "CAISO's monthly counts of curtailed wind and solar power for",
+   "date": "2026-12",
+   "what": "CAISO's monthly counts of curtailed wind and solar power for January to November 2026 add up to more than five and a half million MWh, about half as much again as in the same months of 2025. April and May alone made up about half of it.",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+   "title": "Key Statistics, November 2026",
+   "said": "Wind and solar 1,500,000 1,460,0051,448,995 curtailment totals 1,200,000 Learn about curtailment and managing the evolving grid. 774,415 600,081 Nov. 2026 curtailment: 310,250 MWh 242,714 241,073 154,939166,629182,465 26,572 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-01",
+    "what": "By the same count the twelve months of 2025 add up to more than three and three quarter million MWh.",
+    "url": "https://www.caiso.com/documents/key-statistics-dec-2025.pdf",
+    "said": "Wind and solar 1,000,000 919,020 curtailment totals 800,000 December 2025 738,184 Learn about curtailment and curtailment: managing the evolving grid. 30,155 MWh 502,516 451,683 253,672 256,407 179,640 145,471 130,267 130,117 28,933 Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-27",
+   "what": "CAISO reported that the wind and solar output its market cut in 2025 came to about 4.5% of all renewable production, and that it has been rising steadily over the years. CAISO files a cut under congestion whenever congestion lowers the plant's price, so a cut filed there can also come from oversupply.",
+   "kind": "record or published count",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/presentation-market-performance-planning-forum-q2-apr-27-2026.pdf",
+   "title": "Market Performance and Planning Forum, 27 April 2026",
+   "said": "The volume of renewable energy reduced through the market has been steadily increasing over the years ... The annual volume of energy reductions in 2025 was about 4.5 percent of total renewable production. ... while any energy reduction for instances with negative marginal congestion component is classified as congestion, energy reduction may be the result of both congestion and oversupply",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-04-27",
+    "what": "About 94% of the energy cut was solar, and the most is cut from March to May, when demand is moderate.",
+    "url": "https://www.caiso.com/documents/presentation-market-performance-planning-forum-q2-apr-27-2026.pdf",
+    "said": "The highest levels of energy reduction occur between March and May, when demand is moderate and renewable and hydro generation increase. ... About 94% of all energy reduction is from solar resources",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "CAISO's market monitor named the lines that held power back in April to June 2026. The Gates-Midway 500 kV line, on the path from Southern to Northern California, was full mostly in solar hours, when power flowed north. The Moss Landing-Las Aguilas 230 kV line, which feeds the coast from the Central Valley, was full in 30 percent of hours.",
+   "kind": "record or published count",
+   "parties": "California ISO, Department of Market Monitoring",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "title": "2026 Second Quarter Report on Market Issues and Performance",
+   "said": "Gates-Midway #2 500 kV line The Gates-Midway #2 500 kV line (30056_GATES2_500_30060_MIDWAY_500_BR_2_1) contributed to south-to-north congestion. ... This line typically experienced congestion during solar hours. ... The Moss Landing-Las Aguilas #1 230 kV (30750_MOSSLD_230_30797_LASAGUIL_230_BR_1_1) line bound in 30 percent of hours over the quarter.",
+   "publisher": "California ISO, Department of Market Monitoring",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September 2026 the Moss Landing line was full in 24 percent of hours, and the line with the greatest effect on real-time prices, Midway-Vincent, was full with power flowing the other way, from north to south.",
+    "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+    "said": "Midway-Vincent #2 500 kV The Midway-Vincent #2 500 kV line (30060_MIDWAY_500_24156_VINCENT_500_BR_2_3) contributed to north-to-south congestion. ... The Moss Landing-Las Aguilas #1 230 kV (30750_MOSSLD_230_30797_LASAGUIL_230_BR_1_1) line bound in 24 percent of hours over the quarter.",
+    "publisher": "California ISO, Department of Market Monitoring"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-19",
+   "what": "CAISO's Board approved a USD 150 million upgrade of the Gates-Los Banos 500 kV line in Central California to ease congestion on Path 15, the corridor between the state's south and north. It is due in service in 2035.",
+   "kind": "market design or grid operator's rule",
+   "parties": "California ISO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan-appendix-h-projects.pdf",
+   "title": "Board Approved 2025-2026 Transmission Plan, Appendix H, Projects",
+   "said": "BOARD APPROVED 2025-2026 ISO TRANSMISSION PLAN MAY 19, 2026 Name Gates - Los Banos #3 500 kV line Series Compensation Description Add 70% series compensation on the Gates - Los Banos #3 500 kV line Type Economic-driven Objectives Balances flows among the three 500 kV lines of Path 15 and helps to reduce congestion on the Path 15 corridor. Project Need 2035 Date Expected In 2035 Service Date Interim None Solution Project Cost $150 million",
+   "publisher": "California ISO",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-27",
+    "what": "CAISO's updated plan says Path 15 also needs a new 500 kV line, from Windhub in Kern County to Tesla near the Bay Area. CAISO is to study it further in its next planning cycle before it recommends one.",
+    "url": "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf",
+    "said": "The ISO has also determined the need for a 500 kV line from Windhub to Tesla substation to address congestion on the Path 15 corridor. However, further technical bulk system assessment of the recommended alternative is required, which the ISO will conduct in the next planning cycle, prior to recommending approval of a transmission solution. ... August 27, 2026",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-26",
+   "what": "LS Power Grid California began construction of the Manning substation in Fresno County, a project of more than USD 200 million with a 12-mile, 230 kV line, meant to give the San Joaquin region access to lower-cost power.",
+   "kind": "construction, first operation or restart step",
+   "parties": "LS Power Grid California",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.lspower.com/news/ls-power-grid-california-begins-construction-of-the-manning-substation/",
+   "title": "LS Power Grid California Begins Construction of the Manning Substation",
+   "said": "ST. LOUIS, Feb. 26, 2026 - LS Power Grid California (LSPGC), an affiliate of LS Power and its transmission subsidiary, LS Power Grid, announced that it recently began construction of the Manning Substation (Manning) in Fresno County, Calif. Manning will reinforce the Central Valley electric grid with a new 500/230-kV substation and approximately a 12-mile, 230-kV double-circuit transmission line. The project will invest more than $200 million ... Once energized, Manning will enhance grid reliability and increase access to lower-cost and diverse generation resources for the San Joaquin region.",
+   "publisher": "LS Power",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-29",
+    "what": "It is due in service in June 2028, if the line outages needed to connect it to the existing grid are approved. Work on its 230 kV line is to start in early 2027.",
+    "url": "https://www.caiso.com/documents/iso-response-to-comments-matrix-transmission-development-forum-jul-29-2026.pdf",
+    "said": "Physical construction for the 230kV line June 2028. is expected to start in early 2027. ... between companies supports a June 2028 in-service data assuming the proper outage/clearance windows are approved.",
+    "publisher": "California ISO (answers of LS Power)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "In April to June 2026 a megawatt-hour in Southern California Edison's area cost minus USD 4 on average in the hour before noon and USD 25 in the hour before 8 in the evening, CAISO's market monitor reported. In Pacific Gas and Electric's area the two hours averaged USD 8 and USD 30.",
+   "kind": "record or published count",
+   "parties": "California ISO, Department of Market Monitoring",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/2026-second-quarter-report-on-market-issues-and-performance.pdf",
+   "title": "2026 Second Quarter Report on Market Issues and Performance, Table 4.3",
+   "said": "Table 4.3 Average hourly 15-minute market prices (April-June) ... PG&E (CAISO) $26 $25 $23 $23 $22 $25 $21 $15 $15 $12 $9 $8 $7 $8 $7 $8 $9 $14 $23 $30 $29 $27 $26 $25 SCE (CAISO) $26 $25 $23 $23 $23 $25 $19 $5 -$3 -$4 -$3 -$4 -$3 -$3 -$2 -$2 -$1 $4 $19 $25 $25 $24 $25 $25",
+   "publisher": "California ISO, Department of Market Monitoring",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "In July to September 2026 the same two hours averaged USD 32 and USD 74 in Edison's area and USD 34 and USD 66 in Pacific Gas and Electric's.",
+    "url": "https://www.caiso.com/documents/2026-third-quarter-report-on-market-issues-and-performance.pdf",
+    "said": "Table 4.3 Average hourly 15-minute market prices (July-September) ... PG&E (CAISO) $46 $44 $42 $42 $42 $44 $44 $38 $36 $35 $32 $34 $35 $37 $40 $44 $46 $54 $62 $66 $57 $53 $50 $46 SCE (CAISO) $50 $47 $44 $44 $44 $46 $46 $36 $31 $30 $30 $32 $33 $34 $38 $43 $44 $52 $64 $74 $62 $68 $56 $54",
+    "publisher": "California ISO, Department of Market Monitoring"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "Batteries on CAISO's grid earned about USD 35 per kW from energy trading and USD 9 per kW from regulation, a grid service, over the year 2025, CAISO's market monitor reported.",
+   "kind": "record or published count",
+   "parties": "California ISO, Department of Market Monitoring",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/2025-annual-report-on-market-issues-and-performance.pdf",
+   "title": "2025 Annual Report on Market Issues and Performance",
+   "said": "Actual batteries in the CAISO balancing area earned approximately $35/kW-yr in energy revenues and $9/kW-yr for regulation in 2025.",
+   "publisher": "California ISO, Department of Market Monitoring",
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "The monitor's model of a battery bidding into the same markets earned more: about USD 39 per kW for energy and USD 39 for grid services.",
+    "url": "https://www.caiso.com/documents/2025-annual-report-on-market-issues-and-performance.pdf",
+    "said": "DMM’s simulated revenues for hypothetical batteries averaged about $39/kW-yr for energy and $39/kW-yr for ancillary services.",
+    "publisher": "California ISO, Department of Market Monitoring"
+   }
+  },
+  {
+   "gap": "ERCOT's independent market monitor reported that 4.7% of win",
+   "date": "2026-05",
+   "what": "ERCOT's independent market monitor reported that 4.7% of wind generation and about 6% of solar generation in Texas's ERCOT market was curtailed in 2025 because of congestion on the lines. Solar plants were paid USD 21 per MWh on average for what they sold and wind plants USD 19.",
+   "kind": "record or published count",
+   "parties": "Potomac Economics; ERCOT",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+   "title": "2025 State of the Market Report for the ERCOT Electricity Markets",
+   "said": "They also show the total amount of wind and solar curtailment due to congestion ... Roughly 4.7% of wind generation was curtailed in 2025, consistent with the trend over the last five years. ... Roughly 6% of solar generation was curtailed in 2025, similar to 2024 levels. ... the average captured price for solar at $21 per MWh was nearly at parity with wind at $19 per MWh.",
+   "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "Solar generation in ERCOT grew by almost 49% in 2025 and wind generation by 2.9%, so at steady shares the energy lost still grew.",
+    "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+    "said": "Wind generation grew by only 2.9% in 2025 ... solar generation grew by almost 49% in 2025.",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-05",
+   "what": "ERCOT's independent market monitor reported that more than 4% of wind output and nearly 6% of solar output in ERCOT was curtailed in 2024 because of congestion, in a year when solar generation grew by 62%.",
+   "kind": "record or published count",
+   "parties": "Potomac Economics; ERCOT",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2025/06/2024-State-of-the-Market-Report.pdf",
+   "title": "2024 State of the Market Report for the ERCOT Electricity Markets",
+   "said": "Independent Market Monitor for ERCOT May 2025 ... They also show the total amount of wind and solar curtailment due to congestion. Wind generation grew by 3.9% from 2023 to 2024, with more than 4% of output curtailed due to congestion. Solar generation grew more sharply, increasing by 62% with nearly 6% of that output curtailed.",
+   "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+   "state": {
+    "is": "final",
+    "date": "2024-05",
+    "what": "In 2023 the shares were 4.2% of wind, down from 5% in 2022, and close to 3% of solar.",
+    "url": "https://www.potomaceconomics.com/wp-content/uploads/2024/05/2023-State-of-the-Market-Report_Final.pdf",
+    "said": "Independent Market Monitor for ERCOT May 2024 ... The quantity of curtailments implemented to manage congestion decreased slightly from a 5% reduction in wind output in 2022 to a 4.2% reduction in 2023. ... total solar production in 2023 was approximately 33,733 GWh, and close to 3% of that production was curtailed",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)"
+   }
+  },
+  {
+   "gap": "ERCOT's independent market monitor reported that batteries i",
+   "date": "2026-05",
+   "what": "Batteries in Texas's ERCOT market earned almost 37% less per unit of capacity in 2025 than in 2024, ERCOT's independent market monitor reported, though their total net revenue rose by about 8%. Energy trading brought in 57% more, and pay for grid services fell by more than 37% as more batteries competed for it.",
+   "kind": "record or published count",
+   "parties": "Potomac Economics; ERCOT",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+   "title": "2025 State of the Market Report for the ERCOT Electricity Markets",
+   "said": "Annual revenue per unit of ESR capacity declined significantly in 2025, falling by almost 37% from 2024 after normalization for the larger volume of ESR capacity in the market. This decline occurred even though total net ESR revenue increased by about 8% ... Net energy revenue rose by 57% after accounting for charging costs. However, ancillary services revenue fell by more than 37% because the additional ESR capacity increased ancillary services supply and reduced prices.",
+   "publisher": "ERCOT's independent market monitor (Potomac Economics)",
+   "state": {
+    "is": "final",
+    "date": "2026-05",
+    "what": "ERCOT's batteries passed 17 GW by the end of 2025, and their average duration rose from 1.67 to 1.83 hours.",
+    "url": "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf",
+    "said": "Total energy storage capacity exceeded 17 GW, and average duration increased from 1.67 hours to 1.83 hours.",
+    "publisher": "ERCOT's independent market monitor (Potomac Economics)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-05-29",
+   "what": "The Texas Legislature passed Senate Bill 6. It sets terms for connecting electricity users of 75 MW or more in ERCOT, and its new section 39.169 of the Utilities Code sends any plan to put a large new user behind the meter of an existing power plant to the state utility commission.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Texas Legislature",
+   "law": true,
+   "rank": 1,
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm",
+   "title": "S.B. No. 6, enrolled text, 89th Texas Legislature",
+   "said": "The commission shall establish a demand threshold of 75 megawatts unless the commission determines that a lower threshold is necessary ... Sec. 39.169. CO-LOCATION OF LARGE LOAD CUSTOMER WITH EXISTING GENERATION RESOURCE. ... the commission shall approve, deny, or impose reasonable conditions on the proposed net metering arrangement as necessary to maintain system reliability ... the Senate concurred in House amendments on May 29, 2025",
+   "publisher": "Texas Legislature",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-19",
+    "what": "It is law and is being tested in court: Ensign Infrastructure, whose data center is to stand beside the Goodnight wind farm, says the commission's conditions go beyond what section 39.169 allows.",
+    "url": "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF",
+    "said": "In the Order approving that net metering arrangement, the Commission imposed multiple conditions that exceed its statutory authority ... PURA § 39.169 was enacted in 2025 as part of SB 6",
+    "publisher": "Public Utility Commission of Texas (a filing by Ensign Infrastructure)"
+   }
+  },
+  {
+   "gap": "The Public Utility Commission of Texas approved a second AI ",
+   "date": "2026-07-24",
+   "what": "The Public Utility Commission of Texas approved a second AI data center, of 260 MW, behind the meter of the 265.5 MW Goodnight wind farm in Armstrong County, beside one of 265 MW approved in April 2026: together about twice what the plant can make. It ruled under section 39.169 of the Texas Utilities Code, which Senate Bill 6 added in 2025. Each must cut its load within 30 minutes when ERCOT orders it to avoid or ease a grid emergency.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Public Utility Commission of Texas; Crusoe Energy Systems; Ensign Infrastructure; FGE Goodnight I; ERCOT",
+   "law": false,
+   "rank": 1,
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "title": "Order in Docket No. 59220, Application of Crusoe Energy Systems LLC, FGE Goodnight I, LLC and Ensign Infrastructure LLC for Approval of a Net Metering Arrangement",
+   "said": "for approval of a net metering arrangement under PURA1 § 39.169. ... The Commission approves the net metering arrangement, subject to the conditions ... in Armstrong County ... a total of 265.5 megawatts (MW) of generating capacity. ... Crusoe will construct a 265-MW AI data-center complex located next to GOODNIT1 ... within 30 minutes of ERCOT's instruction ... that curtailment of the [Crusoe One Load] ... is necessary to avoid or mitigate ... Order (Apr. 23, 2026). ... Crusoe is developing a second AI data-center, with a 260-MW load, which will be operated by Ensign (Crusoe Two). ... within 30 minutes of ERCOT's instruction to Goodnight's Qualified Scheduling Entity (QSE) that curtailment of the Crusoe Two Load or availability of GOODNIT1's generation capacity is necessary to avoid or mitigate an actual or anticipated transmission emergency",
+   "publisher": "Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-19",
+    "what": "Ensign Infrastructure has asked a district court in Travis County to reverse three of the order's conditions, the emergency cut among them.",
+    "url": "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF",
+    "said": "Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 in PUC Docket No . 59220 ... IN THE DISTRICT COURT OF ... TRAVIS COUNTY, TEXAS ... Conditions 1, 2, and 3 in the Commission' s Order should be reversed on appeal.",
+    "publisher": "Public Utility Commission of Texas (a party's filing)"
+   }
+  },
+  {
+   "gap": "California's battery storage grew from less than 700 MW at t",
+   "date": "2026-12-21",
+   "what": "California's battery storage grew from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, the Governor announced. The announcement puts batteries at homes and businesses at about 5,000 MW. Most of the fleet runs for four hours and moves power such as solar to the time after sunset.",
+   "kind": "record or published count",
+   "parties": "Governor of California",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+   "title": "Governor Newsom delivers California's biggest year ever for clean energy",
+   "said": "growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026, an increase of more than 3,100%. ... Since Governor Newsom took office, they have installed about 5,000 MW of battery storage ... California's fleet is mostly four-hour batteries",
+   "publisher": "Governor of California",
+   "state": {
+    "is": "final",
+    "date": "2026-08-07",
+    "what": "The California Energy Commission's own count, published in August 2026, is 21,112 MW. It holds about 3,000 MW of batteries at homes, businesses and other small sites, which is about the size of the gap between the two totals.",
+    "url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
+    "said": "Of the total 21,112 MW of battery storage serving Californians, nearly 16,000 MW comes from 310 utility-scale battery systems located within California ... Another 3,000 MW comes from more than 300,000 smaller battery systems installed at homes, schools, farms, businesses, and industrial facilities across the state.",
+    "publisher": "California Energy Commission"
+   }
+  },
+  {
+   "gap": "The California Energy Commission reported 21,112 MW of batte",
+   "date": "2026-08-07",
+   "what": "The California Energy Commission reported 21,112 MW of battery storage serving Californians, nearly 16,000 MW of it from 310 utility-scale systems in California and another 2,000 MW from utility-scale batteries in Nevada and Arizona.",
+   "kind": "record or published count",
+   "parties": "California Energy Commission",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
+   "title": "California surpasses 21,000 megawatts of battery resources supporting the state’s electric grid",
+   "said": "For Immediate Release: August 7, 2026 ... Of the total 21,112 MW of battery storage serving Californians, nearly 16,000 MW comes from 310 utility-scale battery systems located within California, and an additional 2,000 MW comes from utility-scale battery facilities located in Nevada and Arizona.",
+   "publisher": "California Energy Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "On its own grid, which serves about 80% of the state's demand, CAISO counted 18,158 MW of batteries in commercial operation in December 2026.",
+    "url": "https://www.caiso.com/documents/key-statistics-nov-2026.pdf",
+    "said": "Resource adequacy net qualifying Installed battery capacity4 capacity (NQC) = 55,632 MW 18,158 MW As of 12/17/26. Does not include current outages. As of 12/1/26; subject to change. ... Includes storage resources that have achieved commercial operation date, and does not include pumped storage. ... Serves ~80% of California demand",
+    "publisher": "California ISO"
+   }
+  },
+  {
+   "gap": "The California Energy Commission reported that California's ",
+   "date": "2026-08-07",
+   "what": "The California Energy Commission reported that California's battery storage capacity is 21,112 MW, an increase of more than 2,500% in seven and a half years.",
+   "kind": "record or published count",
+   "parties": "California Energy Commission",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.energy.ca.gov/news/2026-08/california-surpasses-21000-megawatts-battery-resources-supporting-states",
+   "title": "California surpasses 21,000 megawatts of battery resources supporting the state’s electric grid",
+   "said": "For Immediate Release: August 7, 2026 ... Today, total battery storage capacity is 21,112 MW, an increase of more than 2,500% in just seven and a half years.",
+   "publisher": "California Energy Commission",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-21",
+    "what": "The Governor of California put the battery fleet at more than 23,000 MW by mid-2026.",
+    "url": "https://www.gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows/",
+    "said": "growing from less than 700 MW at the start of 2019 to more than 23,000 MW by mid-2026",
+    "publisher": "Governor of California"
+   }
+  },
+  {
+   "gap": "The U.S. Environmental Protection Agency announced the start",
+   "date": "2026-09-08",
+   "what": "The U.S. Environmental Protection Agency announced the last phase of the battery cleanup at Vistra's Moss Landing site in California, where a battery building burned in January 2025. Its estimate that day, ten days before a second fire there, was that removal and demolition would end in mid-2027.",
+   "kind": "failure, fire or closure",
+   "parties": "U.S. Environmental Protection Agency; Vistra",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.epa.gov/newsreleases/epa-begins-final-phase-post-fire-battery-cleanup-moss-landing",
+   "title": "EPA Begins Final Phase of Post-Fire Battery Cleanup at Moss Landing",
+   "said": "(Sept. 8, 2026) - Today, U.S. Environmental Protection Agency (EPA) is announcing the start of the final phase of battery cleanup at Vistra’s battery energy storage facility in Moss Landing, California, following the January 2025 fire at the facility. ... Based on current projections, EPA anticipates the battery removal process and building demolition will be completed in mid-2027.",
+   "publisher": "U.S. Environmental Protection Agency",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "On 18 September 2026 damaged batteries left in the building caught fire: an estimated 1,300 modules burned, against around 56,000 in January 2025, and no one was hurt. The intact batteries left after it, about 1,200, are out. EPA's reports since the fire give no new end date.",
+    "url": "https://www.epa.gov/ca/moss-landing-vistra-battery-fire-updates",
+    "said": "All intact batteries that remained in the Moss Landing 300 building after the September 18 fire (about 1,200) have been removed ... a portion of the damaged batteries remaining in the fire-impacted Moss Landing 300 building caught on fire. ... No injuries were reported. ... it is estimated that 1,300 battery modules burned, while during the January 2025 fire, around 56,000 battery modules burned.",
+    "publisher": "U.S. Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-17",
+   "what": "LineVision, whose sensors and software show how much power a line can carry at each hour, announced a Series D round of up to USD 37.5 million led by Centaurus Capital and New System Ventures, with National Grid Partners. It names owners of heavily curtailed plants among those it serves.",
+   "kind": "private round or project finance",
+   "parties": "LineVision; Centaurus Capital; New System Ventures; National Grid Partners",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+   "title": "LineVision Secures Capital to Accelerate Global Deployment",
+   "said": "BOSTON, September 17, 2026 - LineVision, Inc. (“LineVision”) today announced its Series D financing round led by new investors with deep energy-sector experience, Centaurus Capital and New System Ventures, with additional participation from National Grid Partners and other existing investors, for a total of up to $37.5 million. ... the asset owner facing outsized curtailment",
+   "publisher": "LineVision",
+   "state": {
+    "is": "final",
+    "date": "2026-09-17",
+    "what": "National Grid says its Western New York control room has the largest use of such line ratings in the United States.",
+    "url": "https://www.linevisioninc.com/news/linevision-secures-capital-to-accelerate-global-deployment",
+    "said": "our Western New York control room has seen the largest operationalization of DLR in the United States",
+    "publisher": "LineVision"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-16",
+   "what": "Jupiter Power, a battery owner based in Austin, announced USD 1.4 billion of financing for ten battery projects in Texas and Michigan. It closed in four deals between April and July 2026: project loans, tax equity bridge loans and a private sale of notes.",
+   "kind": "private round or project finance",
+   "parties": "Jupiter Power",
+   "law": false,
+   "rank": 1,
+   "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+   "title": "Jupiter Power Secures $1.4 Billion in Project Financing for Ten Utility-Scale Battery Energy Storage Projects",
+   "said": "Austin, TX - September 16, 2026 - Jupiter Power LLC (“Jupiter Power”) today announced the closing of $1.4 billion in financing across four separate transactions, supporting ten utility-scale battery energy storage system (BESS) projects in Texas and Michigan ... The transactions include senior secured project debt, tax equity bridge loans, and an investment-grade U.S. private placement ... Closing between April and July 2026",
+   "publisher": "Jupiter Power",
+   "state": {
+    "is": "final",
+    "date": "2026-07",
+    "what": "The largest of the four, USD 536 million from HSBC and SMBC in July 2026, pays for three more batteries in Texas: Tidwell Prairie II, Bee Branch and Barton Branch.",
+    "url": "https://jupiterpower.io/jupiter-power-secures-1-4-billion-in-project-financing-for-ten-utility-scale-battery-energy-storage-projects/",
+    "said": "In July, Jupiter Power closed its single largest project financing to date: a $536 million senior secured facility ... This will finance the construction of three other Texas projects, Tidwell Prairie II, Bee Branch and Barton Branch. HSBC Bank US, N.A. and SMBC served as lenders.",
+    "publisher": "Jupiter Power"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-28",
+   "what": "Jupiter Power, a battery owner based in Austin, closed a USD 500 million revolving loan and letter of credit facility, up from USD 225 million in September 2024.",
+   "kind": "private round or project finance",
+   "parties": "Jupiter Power; Barclays; HSBC; ING; Societe Generale; SMBC",
+   "law": false,
+   "rank": 2,
+   "url": "https://jupiterpower.io/jupiter-power-secures-500-million-in-upsized-corporate-credit-facility-to-accelerate-portfolio-expansion/",
+   "title": "Jupiter Power Secures $500 Million in Upsized Corporate Credit Facility to Accelerate Portfolio Expansion",
+   "said": "Austin, TX - January 28th, 2026 - Jupiter Power LLC (“Jupiter Power”), a leading developer and operator of utility-scale battery energy storage systems (BESS), has closed a $500 million Senior Secured Green Revolving Loan and Letter of Credit Facility (the “Facility”), upsizing the company’s existing $225 million facility originally closed in September 2024.",
+   "publisher": "Jupiter Power",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-16",
+    "what": "Jupiter Power ordered 16 GWh of batteries, to be made in Indiana, from Samsung SDI for delivery over three years from 2029.",
+    "url": "https://jupiterpower.io/samsung-sdi-secures-16-gwh-lfp-battery-order-from-jupiter-power-in-u-s/",
+    "said": "SAMSUNG SDI will supply a total of 16 GWh of LFP batteries over three years starting in 2029 for Jupiter Power’s large-scale ESS projects in the U.S. ... The LFP batteries for Jupiter Power will be produced in Indiana.",
+    "publisher": "Jupiter Power (release of Samsung SDI)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "Voltus bought Athena, the software with which Stem ran batteries at businesses, for a price the two did not state. Athena decides when more than 800 battery sites in North America charge and discharge.",
+   "kind": "acquisition or merger",
+   "parties": "Voltus; Stem",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.voltus.co/press/voltus-to-acquire-stems-athena-platform",
+   "title": "Voltus Acquires Stem's Athena Platform",
+   "said": "November 16, 2026 - Voltus, Inc., a leading distributed energy resource platform, today announced its acquisition of Athena®, the distributed battery optimization and management platform built by Stem, Inc. (NYSE: STEM). ... Athena is the optimization and operations platform of choice for more than 800 BESS sites in North America",
+   "publisher": "Voltus",
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "Stem keeps its managed services customers, and Voltus is offering Athena to new battery projects.",
+    "url": "https://www.voltus.co/press/voltus-to-acquire-stems-athena-platform",
+    "said": "Voltus is deploying Athena to serve new greenfield customers as well as customers with existing battery projects ... maintaining continuity of service for Stem’s existing managed services customers",
+    "publisher": "Voltus"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-05",
+   "what": "The U.S. Department of Energy chose NorthWestern Energy and Smart Wires for a grant to raise the transfer of power between Montana and Wyoming on an existing line, with devices that steer power flow and ratings that follow the weather. The sum was not stated.",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "U.S. Department of Energy; NorthWestern Energy; Smart Wires",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.smartwires.com/2026/10/05/northwestern-energy-and-smart-wires-to-deploy-advanced-transmission-technologies-on-montana-wyoming-transmission-corridor/",
+   "title": "NorthWestern Energy and Smart Wires to Deploy Advanced Transmission Technologies on Montana-Wyoming Transmission Corridor",
+   "said": "BUTTE, Mont. - Oct. 5, 2026 - NorthWestern Energy and Smart Wires are selected for grant funding through the U.S. Department of Energy Office of Electricity’s Speed to Power through Accelerated Reconductoring and Other Key Advanced Transmission Technology Upgrades (SPARK) program for a project that will deploy advanced transmission technologies to increase transfer capability between Montana and Wyoming using existing transmission infrastructure.",
+   "publisher": "Smart Wires",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-05",
+    "what": "The project is selected and not yet built; it needs no new line and no major substation expansion.",
+    "url": "https://www.smartwires.com/2026/10/05/northwestern-energy-and-smart-wires-to-deploy-advanced-transmission-technologies-on-montana-wyoming-transmission-corridor/",
+    "said": "to address transmission constraints and increase the utilization of an existing southeast Montana transmission corridor without requiring new transmission line construction or major substation expansions.",
+    "publisher": "Smart Wires"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-17",
+   "what": "Crusoe, developer of the two data centers beside the Goodnight wind farm in Texas, announced the first closing of a Series F round. It anticipates USD 3.9 billion in all, at a valuation of USD 30.9 billion after the money, and did not state how much has closed.",
+   "kind": "private round or project finance",
+   "parties": "Crusoe; Atreides Management; Mubadala Capital; Valor Equity Partners",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "title": "Crusoe Announces Series F Funding",
+   "said": "September 17, 2026 - Crusoe, the industry's first vertically-integrated AI infrastructure provider, today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation.",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-17",
+    "what": "Atreides Management, Mubadala Capital and Valor Equity Partners lead the round.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "gap": "MN8 Energy, owner of the Pome battery in California, complet",
+   "date": "2026-12-01",
+   "what": "MN8 Energy, owner of the Pome battery in California, completed its merger with Greenbacker Renewable Energy Company, a deal in cash and equity valued at up to approximately USD 375 million.",
+   "kind": "acquisition or merger",
+   "parties": "MN8 Energy; Greenbacker Renewable Energy Company",
+   "law": false,
+   "rank": 2,
+   "url": "https://mn8.com/mn8-energy-closes-greenbacker-acquisition-creating-a-top-tier-american-power-platform/",
+   "title": "MN8 Energy closes Greenbacker acquisition, creating a top-tier American power platform",
+   "said": "December 1st, 2026 - MN8 Energy Holdings LLC (MN8) ... has completed its acquisition of Greenbacker Renewable Energy Company LLC (Greenbacker) in a cash-and-equity transaction valued at up to approximately $375 million.",
+   "publisher": "MN8 Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-12-01",
+    "what": "MN8 paid about USD 84.6 million in cash and gave Greenbacker's holders about 243.3 million of its own units. Part of the cash came from a USD 225 million loan it took on 24 November 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm",
+    "said": "On November 24, 2026, MN8 Energy entered into a Credit Agreement ... which provides for a $225.0 million term loan facility ... will be used to fund a portion of the Merger ... MN8 paid approximately $84.6 million in cash and issued approximately 243.3 million MN8 Common Units as closing consideration.",
+    "publisher": "MN8 Energy Holdings, Form 8-K of 1 December 2026"
+   }
+  },
+  {
+   "gap": "Hydrostor, developer of the Willow Rock compressed air stora",
+   "date": "2026-08-12",
+   "what": "Hydrostor, developer of the Willow Rock compressed air storage project, secured a USD 230 million equity investment: new money from Baker Hughes, Hatch, Realize Capital Partners and others, and a convertible note committed earlier by Canada Growth Fund, Goldman Sachs Alternatives and CPP Investments.",
+   "kind": "private round or project finance",
+   "parties": "Hydrostor; Baker Hughes; Hatch; Realize Capital Partners; Canada Growth Fund; Goldman Sachs Alternatives; CPP Investments",
+   "law": false,
+   "rank": 1,
+   "url": "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/",
+   "title": "Hydrostor Secures $230 Million to Progress Advanced Compressed Air Energy Storage Projects",
+   "said": "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (\"CGF\"), Goldman Sachs Alternatives (\"Goldman Sachs\"), and Canada Pension Plan Investment Board (\"CPP Investments\"). The additional funding comes from a strategic equity round, which includes investments from Baker Hughes; Hatch; Realize Capital Partners, a Social Finance Fund wholesaler; and others. ... Hydrostor's flagship U.S. project, the Willow Rock Energy Storage Center",
+   "publisher": "Hydrostor",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "Work on the site of the 500 MW Willow Rock project has started. Hydrostor puts the cost of a plant of its kind at USD 2 billion and had announced no financial close by 21 December 2026.",
+    "url": "https://hydrostor.ca/from-proven-components-to-bankable-projects/",
+    "said": "12 November, 2026 ... An A-CAES facility is a massive $2 billion project ... the Willow Rock Energy Storage Center, our flagship 500 MW A-CAES facility located in Kern County, California, where we've already started work.",
+    "publisher": "Hydrostor"
+   }
+  },
+  {
+   "gap": "Hydrostor signed a 60 MW agreement with Clean Energy Allianc",
+   "date": "2026-08-06",
+   "what": "Hydrostor signed a 60 MW agreement with Clean Energy Alliance, a community power supplier in San Diego County, for its Willow Rock compressed air project in Kern County, California, which would store excess solar power and give it back when demand is highest.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Hydrostor; Clean Energy Alliance",
+   "law": false,
+   "rank": 2,
+   "url": "https://hydrostor.ca/willowrockenergystoragecenterofftakeagreementcea/",
+   "title": "Hydrostor's Willow Rock Energy Storage Center Signs Offtake Agreement with Southern California Community Choice Aggregator",
+   "said": "the Willow Rock Energy Storage Center has signed a 60 megawatt (MW) offtake agreement with Clean Energy Alliance (CEA), a community choice aggregator based in San Diego County. ... Long-duration energy storage allows us to capture excess solar energy during peak production and discharge it when regional demand is highest",
+   "publisher": "Hydrostor",
+   "state": {
+    "is": "still open",
+    "date": "2026-08-06",
+    "what": "Work on the site began in July 2026.",
+    "url": "https://hydrostor.ca/willowrockenergystoragecenterofftakeagreementcea/",
+    "said": "On-site work has officially begun on the Willow Rock Energy Storage Center as of July 2026.",
+    "publisher": "Hydrostor"
+   }
+  },
+  {
+   "gap": "Soluna Holdings won the right to move power from its Bitcoin",
+   "date": "2026-12-03",
+   "what": "Soluna Holdings won the right to move power from its Bitcoin sites at Dorothy 2 and Kati 1 in Texas to AI projects on the same campuses. Its partner Spring Lane Capital is to receive USD 10 million and minority stakes in three AI projects, targeted at 8.0% in each of two Dorothy 3 buildings and 9.5% in Kati 2.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Soluna Holdings; Spring Lane Capital",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.solunacomputing.com/news/soluna-unlocks-power-for-ai-in-spring-lane-restructuring/",
+   "title": "Soluna Unlocks Power for AI in Spring Lane Restructuring",
+   "said": "Soluna can redeploy power from its D2 and K1 operations to AI projects at the same campuses without further approval from Spring Lane. ... Spring Lane, Soluna's equity partner at both bitcoin sites, will receive $10 million and, once the notice-to-proceed conditions for the applicable project are satisfied, minority stakes in three AI projects: Dorothy 3A, Dorothy 3B and Kati 2. ... in exchange for its Dorothy 2 and Kati 1 interests, targeting 8.0% in each of Dorothy 3A and Dorothy 3B and 9.5% in Kati 2.",
+   "publisher": "Soluna Holdings",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "The Dorothy 3 campus signed its first AI tenant, ChronoScale, on 11 December 2026; a request for a further 50 MW there is under study.",
+    "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+    "said": "ALBANY, NY, December 11, 2026 ... The lease is the first with an AI tenant at Dorothy 3 ... Soluna's request for that additional 50 MW remains under study and advancing.",
+    "publisher": "Soluna Holdings"
+   }
+  }
+ ],
+ "not_found": [
+  "Which lines held back November 2026's wind and solar: CAISO's monthly report splits by cause and not by line, its market performance pages stop at September 2026 (October and November answered 404) and its monitor's fourth-quarter report is not out. The lines of the spring and summer are told from the monitor's reports.",
+  "Whether a line outage raised congestion in autumn 2026: no page of CAISO found that says so. The monitor names transmission outages in Northern California only as a reason for plants held on in April to June 2026.",
+  "What CAISO's Key Statistics total adds to the total of its monthly renewables report (310,250 against 301,100 MWh): neither publication says. In November 2025 the two were the same.",
+  "An in-service date before 2035 for the Path 15 upgrade, or a cost or date for the Windhub-Tesla line as a recommended project.",
+  "ERCOT battery revenue in USD per kW: only in a chart of the market monitor's report whose text does not carry the values. The percentages are told.",
+  "What a buyer pays an owner for a curtailed megawatt-hour, or who bears the loss in a power contract: no operator's or regulator's figure found.",
+  "Hydrostor's financial close for Willow Rock: none in its newsroom, whose latest item is of 12 November 2026.",
+  "How much of Crusoe's Series F has closed.",
+  "A first closing in the other rounds of the list: the releases of Antora, Voltus and LineVision say closing, raised and up to; only Crusoe's says initial closing."
+ ],
+ "press_only": [
+  {
+   "fact": "Base Power raised a USD 1 billion Series D at a USD 13 billion valuation on 3 August 2026, led by Ribbit, Addition, Valor Equity Partners and JPMorganChase's Strategic Investment Group",
+   "url": "https://www.nacleanenergy.com/energy-storage/base-power-announces-1b-series-d-and-launches-base-core-first-of-its-kind-home-battery-built-in-the-united-states"
+  }
+ ],
+ "permission": [
+  "https://www.businesswire.com/news/home/20260803203117/en/ (robots.txt timed out)",
+  "https://www.wsgr.com (robots.txt shuts claudebot out by name)",
+  "https://www.energyimpactpartners.com (robots.txt shuts claudebot out by name)",
+  "https://capitol.texas.gov/BillLookup/ (robots.txt disallows it; the bill's text could be read)"
+ ]
+}

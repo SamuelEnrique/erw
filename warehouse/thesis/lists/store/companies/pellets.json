@@ -199,7 +199,7 @@
     "class": "investment"
    },
    "gaps": [
-    "status: highlandpellets.com gives no readable text, highland-pellets.com does not serve its robots file; OIC's page, the Sustainable Biomass Program's audit and the Arkansas air permit do not say how it is held"
+    "status: the store holds this cell; not one to mend"
    ],
    "leads": [],
    "role": {
@@ -483,22 +483,36 @@
     }
    },
    "owner": {
-    "value": "Chaptre Holdings Limited (75 percent or more of the shares)",
+    "value": "Macquarie Group and the Danish pension group PKA",
     "pages": [
-     "https://find-and-update.company-information.service.gov.uk/company/06574235/persons-with-significant-control"
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2024/december/linklaters-advises-the-creditors-on-a-further-restructuring-of-the-tees-renewable-energy-plant"
     ],
-    "said": "Chaptre Holdings Limited Active ... Ownership of shares – 75% or more",
-    "publisher": "UK Companies House",
-    "read": "2026-12-21",
+    "said": "operated by MGT Teesside, itself controlled by Macquarie Group and Danish pension group PKA.",
+    "publisher": "Linklaters, counsel to the plant's creditors",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_all",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "subsidiary"
+    "value": "New super senior funding under a second restructuring plan, up to GBP 85 million, after GBP 80 million raised under the first plan in 2023",
+    "pages": [
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2024/december/linklaters-advises-the-creditors-on-a-further-restructuring-of-the-tees-renewable-energy-plant"
+    ],
+    "said": "The first restructuring plan advised on by Linklaters in 2023 raised £80m, and this second restructuring plan facilitates the injection of up to £85m of new super senior funding.",
+    "publisher": "Linklaters, counsel to the plant's creditors",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    },
+    "date": "2024-12-09",
+    "kind": "New super senior funding under a second restructuring plan",
+    "amount": "up to GBP 85 million, after GBP 80 million raised under the first plan in 2023",
+    "investors": "",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
@@ -542,7 +556,21 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": []
+   "leads": [],
+   "role": {
+    "value": "Runs the Amer power plant in the Netherlands, which has burned only biomass since the beginning of 2025 and is reserved for the grid operator TenneT from May 2027 to the end of 2028",
+    "pages": [
+     "https://benelux.rwe.com/en/locations-and-projects/amer-power-plant/"
+    ],
+    "said": "the power plant has been running entirely on sustainable biomass since the beginning of 2025. ... From 1 May 2027 to 31 December 2028, the plant will be exclusively available to TenneT for these purposes, with the option to extend.",
+    "publisher": "RWE",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-12"
+   }
   },
   {
    "name": "Sumitomo Corporation",
@@ -612,18 +640,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "European buyer, one of the six customers Enviva expected to take substantially all its pellets in 2023",
+    "value": "Danish power producer whose listed contract with Enviva, 420,000 tonnes a year from 2016, was signed to end in 2026",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1592057/000159205723000004/eva-20221231.htm"
+     "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
     ],
-    "said": "We expect to derive substantially all our revenues from six customers in 2023 ... Our contracts with Drax, Lynemouth Power, MGT, Ørsted, Sumitomo, and Mitsubishi, four of which are located in Europe, represent substantially all of our expected product sales volumes in 2023",
-    "publisher": "Enviva Inc., annual report for 2022, SEC",
-    "read": "2026-12-21",
+    "said": "The following table provides an overview of our off-take contracts ... Ørsted Bioenergy & Thermal Power A/S Europe 2016 2026 420,000",
+    "publisher": "Enviva Partners, LP (SEC filing)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_all",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
     },
-    "as_of": "2023"
+    "as_of": "2018-12-31"
    }
   },
   {
@@ -653,16 +681,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Contracted with Enviva in 2018 to take 180,000 tonnes of wood pellets a year for 15 years from 2022",
+    "value": "Japanese trading house that had signed, by the end of 2018, to take 180,000 tonnes of pellets a year from Enviva from 2022 to 2037, and 450,000 more a year for 15 years from a joint venture of Enviva's sponsor",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1592057/000159205719000003/eva-20181231x10k.htm"
     ],
-    "said": "During the year ended December 31, 2018, we have executed the following new take-or-pay off-take contracts: ... A 15-year, 180,000 MTPY contract with Mitsubishi Corporation commencing in 2022",
+    "said": "The following table provides an overview of our off-take contracts, as well as those of Enviva Holdings, LP and its joint ventures ... Mitsubishi Corporation Japan 2022 2037 180,000 ... Second Hancock JV Mitsubishi Corporation Japan 2022 15 450,000",
     "publisher": "Enviva Partners, LP (SEC filing)",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, pellets_mend",
-     "day": "2026-12-21"
+     "by": "second reader, pellets_v10",
+     "day": "2026-12-22"
     },
     "as_of": "2018-12-31"
    }
@@ -1030,6 +1058,6 @@
   "Fram Renewable Fuels, LLC: status: every page of framfuels.com that opens (about, history, mills, sustainability, address), Albioma's release of 2 July 2026 and the Sustainable Biomass Program's 2026 audit reports of its mills: none says how it is held",
   "Fram Renewable Fuels, LLC: owner: the same pages name no owner",
   "Fram Renewable Fuels, LLC: round: the same pages give no round",
-  "Highland Pellets, LLC: status: highlandpellets.com gives no readable text, highland-pellets.com does not serve its robots file; OIC's page, the Sustainable Biomass Program's audit and the Arkansas air permit do not say how it is held"
+  "Highland Pellets, LLC: status: the store holds this cell; not one to mend"
  ]
 }
