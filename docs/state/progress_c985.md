@@ -52,3 +52,4 @@ Go on from the last line below.
 - 13:33 UTC (s33012 to s33014): Policy (policy-a, policy-b), Map (map-a, map-b) and Companies (firm-a, firm-b), pictures, films and README sections; next the two games, then Home and About as the audit lists them.
 - 14:07 UTC (s33015): the battery game (play-a, play-b) and the EV game (ev-a, ev-b), pictures, films and README sections; Generators B refilmed (the recorder missed the last step; every film's end is now checked against its page); next About, then the audit's other pages.
 - 14:19 UTC (s33016): About, two directions (about-a, about-b), pictures, films and README section; next Power prices, then the audit's other pages in its order.
+- 14:46 UTC (s33017 to s33019): Power prices (prices-a, prices-b), ERCOT peak premium (peak-a, peak-b) and Where power is cheap (cheap-a, cheap-b), pictures, films and README sections; Demand growth, Supply, Severance, Battery awards and Local impact are written and next to be pictured.

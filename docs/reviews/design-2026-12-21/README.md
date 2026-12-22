@@ -349,6 +349,54 @@ What the audit found on today's page: it says how the ERW is built, not what a r
 
 Figures: `site/data/design985/about.json`, by `docs/state/c985/tools/design_about_data.mjs`. The tables are the 678 the live About page's own rule lists (`site/lib/about.ts`) from the catalogue of 22 December; 564 of them are kept over time and drawn in B. A's three answers are the figures of the Curtailment, Datacenters and Companies directions. The names under "Built at Stanford" are those on today's page.
 
+## Power prices, two directions (session 33017)
+
+What the audit found on today's page: from midnight to about 11 am Central every day-ahead price reads "no data", the hubs carry codes, and the license and table notes stand between the reader and the price. The fresh reader asked for one compact table of plain names with the real-time price, the day-ahead price and the local time. Both directions show the newest whole day held, so the page is never empty in the morning, and both put license, tables and sources in one note at the foot.
+
+| | A, "What power costs." | B, "Promised and paid." |
+|---|---|---|
+| First screen | Nine places on one scale, dearest and cheapest named in a sentence | One place: the price agreed the day before, against the price when the hour came |
+| The motion is | A day passing, every 15 minutes, each place's dot sliding along what it has cost so far | The same day arriving quarter hour by quarter hour under the line that was agreed |
+| Pictures | [1280](prices-a_1280.png), [390](prices-a_390.png), [film](prices-a.mp4) | [1280](prices-b_1280.png), [390](prices-b_390.png), [film](prices-b.mp4) |
+| Strong at | The one table the reader asked for, and it moves | Explains day-ahead and real time to somebody who has never met them |
+| Weak at | Each place on its own clock, so 5 p.m. in California is not 5 p.m. in Texas | One place at a time |
+
+**Recommendation: A for Power prices, B for "One hub's prices"** (`/prices/<hub>`): the price and the chart under it are then of the same day.
+
+Figures: `site/data/design985/price.json`, by `docs/state/c985/tools/design_price_data.py`: ERCOT, CAISO and SPP only, whole days of 11, 13 and 16 to 20 December 2026, read from the public live set. New York, New England, PJM and the Midwest are not there and the page says why.
+
+## ERCOT peak premium, two directions (session 33018)
+
+What the audit found on today's page: four download links that answer 403, and no plain sentence at the top. The fresh reader asked for one opening sentence and the premium drawn by year.
+
+| | A, "The evening costs more now." | B, "Every hour of a Texas year." |
+|---|---|---|
+| First screen | The shape of the day, the evening in red against noon, and the premium by year below it | Three whole years, 2015, 2020 and 2025, every hour a coloured cell |
+| The motion is | 2015 to 2026, the evening rising out of a flat day | The three years filling in, day by day, with the count of dearer evenings |
+| Pictures | [1280](peak-a_1280.png), [390](peak-a_390.png), [film](peak-a.mp4) | [1280](peak-b_1280.png), [390](peak-b_390.png), [film](peak-b.mp4) |
+| Strong at | The answer in one sentence and one picture | Shows that it is most days, not a few bad ones |
+| Weak at | Medians hide the worst days | Needs the key; says less about how much |
+
+**Recommendation: A, with B under it.** The two copies of this page (`/prices?tab=ercot` and `/explore/ercot-peak-premium`) should become one.
+
+Figures: the middle quarter-hour price of 4 to 9 p.m. less that of noon to 4, ERCOT's hub average, real time: -0.16 in 2015, 14.52 in 2025, 13.75 in 2026 to 26 August. The evening cost more than midday on 147 of 365 days in 2015, 189 of 366 in 2020 and 333 of 365 in 2025. The page's own block medians are matched.
+
+## Where power is cheap, two directions (session 33019)
+
+What the audit found on today's page: "Held, not shown" is about thirty rows of refusals, longer than the answer. Both directions put it in one line of the note.
+
+| | A, "Where power is cheap." | B, "A hundred hours of power." |
+|---|---|---|
+| First screen | 13 places ranked, cheapest first | The same places, each as a hundred squares: hours below zero, up to $200, over $200 |
+| The motion is | The year's ranking sliding into October's own | The hours counted out, a square at a time |
+| Pictures | [1280](cheap-a_1280.png), [390](cheap-a_390.png), [film](cheap-a.mp4) | [1280](cheap-b_1280.png), [390](cheap-b_390.png), [film](cheap-b.mp4) |
+| Strong at | The answer at once, and that one month can turn it over | Two places with one average are not the same place to be |
+| Weak at | An average hides the hours | Long on a phone |
+
+**Recommendation: A, with B as the second look.**
+
+Figures: year to October 2026, 13 places in ERCOT, CAISO and SPP. The southern Plains is cheapest at 28.95 USD a MWh (8,736 of 8,760 hours held), Austin dearest at 39.01. The two ERCOT averages and four load zones that repeat a hub are left out.
+
 ## What was checked on every page
 
 - Stillness with "reduce motion" asked for, a name and a size for every control, one h1, no text under 12 px, no sideways scroll, at 1280 and 390 px:
