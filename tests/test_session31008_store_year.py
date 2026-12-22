@@ -533,6 +533,7 @@ class WhatTheWritersOfTryFourListed(unittest.TestCase):
         self.assertEqual(said("Output was 827,128 tons in September 2026, 11.7% more than a year before."), ["E1"])
         self.assertEqual(said("Output was 827,128 tons in September 2026, at a cost of USD 555 a ton."), ["S2", "E1"])
         self.assertEqual(said("Output was 827,128 tons in September 2026. New mills opened."), ["S1", "S2", "E1"])
+        self.assertEqual(said("Output was 827,128 tons in September 2026. The 30 percent credit ended on 31 December 2025."), ["S1", "S2", "E1"])
 
     def test_one_week_against_one_is_told_beside_its_quarter(self):
         import run as R

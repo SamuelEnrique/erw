@@ -3458,7 +3458,8 @@ def pages_of_the_fact(trends, series_ids, r, log):
         held = figures(erw[own]["result"])
         whole = {str(round(float(h))) for h in held if re.fullmatch(r"\d+(?:\.\d+)?", h)} | {f"{float(h):.{p}f}" for h in held if re.fullmatch(r"\d+(?:\.\d+)?", h) for p in (1, 2, 3)}
         others = [{f for f in figures(sent) if len(f) >= 3 and f not in held and f not in whole} for sent in sentences(text)]
-        if any(not re.search(r"\d", sent) for sent in sentences(text)):
+        # a sentence with no figure of the series is told from a page (home solar: the credit that ended on 31 December 2025)
+        if any(not o and not any(f in held or f in whole for f in figures(sent) if len(f) >= 3) for o, sent in zip(others, sentences(text))):
             continue
         want = set().union(*others) if others else set()
         keep_ = [i for i in ids if i == own or i not in by_id or want & figures(" ".join(by_id[i]["cited"]))]
@@ -5231,7 +5232,8 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
         x = amount_from_title(r, x, log)      # chain 930 (C95)
         asked_amount, asked_payer = str(x.get("amount") or ""), str(x.get("investors") or "")
         date, investors = tb.capital_checked(r, x, log)
-        investors = no_remark_parts(investors)
+        if not re.match(r"(?:one|two|three|four|five|six|several|\d+|buyers|lenders|an?)\b[^;]*?,? (?:not|none) named\b", investors or "", re.I):      # chain 975: who holds it, as far as its page says
+            investors = no_remark_parts(investors)
         if re.search(r"\d", x.get("amount") or ""):      # session 14500: a source of the run that holds the amount joins the row's sources
             only_confirmed(r, f"{x['amount']} {x['currency']}", ids, log, f"capital {x['company']} amount")
         if tb.amount_in_currency(r, x, lambda *_: None) == "not disclosed":
