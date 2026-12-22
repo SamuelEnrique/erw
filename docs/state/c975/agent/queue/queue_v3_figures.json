@@ -2195,7 +2195,7 @@
   },
   {
    "name": "pace",
-   "figure": "9.0",
+   "figure": "9",
    "what": "GW a week since late June 2026",
    "how": "a/b",
    "in": {
@@ -2389,10 +2389,6 @@
    "why": "these are the tests of a tariff as FERC's public order in EL26-39 states them (S47), read there word by word; no queue total, cost average or price of that operator is shown"
   },
   {
-   "said": "In the last two weeks of October 2026 GridTracker counted 35.8 GW of exits in 204 projects",
-   "why": "35.8 GW and 204 projects are the count of all US queues in S18; that operator's own part, which S18 also gives, is named in words and without its figure"
-  },
-  {
    "said": "The cited pages do not say what a leaver has spent in all, on land, permits and studies",
    "why": "searched every source for sunk, spent, write-off, written off, impairment and forfeit: S43 names sunk costs without a figure, S58 and S21 speak of a deposit or security and not of all that was spent"
   },
@@ -2447,6 +2443,14 @@
   {
    "said": "Lanyard Power and Current Hydro, both in the table of cases in section 3, have no row",
    "why": "opened the FERC order of S4 and searched it for subsidiary, owned by, owns, affiliate and parent: no hit; S26 names Current Hydro LLC and no owner"
+  },
+  {
+   "said": "| 6 June 2026 | Federal court on IRS Notice 2025-42",
+   "why": "searched every source for guidance, notice and beginning of construction after 6 June 2026: S114 alone, which says that the agency may adopt new guidance; an earlier look found no later notice"
+  },
+  {
+   "said": "GridTracker splits part of April and May 2026 by cause; no split",
+   "why": "S34 gives causes for April and May; S43 names likely reasons without a count; no other source splits a half year or a year"
   }
  ]
 }
