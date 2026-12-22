@@ -21,7 +21,8 @@ export default async function OneDemo({ params }: { params: Promise<{ id: string
       <div className="mx-auto max-w-3xl">
         <h1 className="mb-2 text-2xl">{d.title}</h1>
         <DemoVideo demo={d} />
-        <p className="mt-3 text-base">{d.line}</p>
+        <p className="mt-3 text-base" data-demo-finding={d.id}>{d.finding}</p>
+        <p className="mt-2 text-sm text-muted">{d.line}</p>
         <p className="mt-2 text-base"><ToolLink href={d.href}>Open the tool</ToolLink> <Link href="/demos">All three demos</Link></p>
       </div>
     </Brand>

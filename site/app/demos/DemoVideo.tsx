@@ -13,6 +13,7 @@ export function DemoVideo({ demo }: { demo: Demo }) {
   const r = recordedOf(demo.id);
   return (
     <div>
+      <p className="mb-1 text-xs uppercase tracking-wide text-muted">A recording of the page</p>
       <div className="border border-rule" data-demo={demo.id}><Film id={demo.id} title={demo.title} /></div>
       {r ? <p className="mt-1 text-xs text-muted">Recorded from the page on {r.recorded}; its figures are that day&apos;s.</p> : null}
     </div>

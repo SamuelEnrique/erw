@@ -23,7 +23,8 @@ export default function Demos() {
             <section key={d.id} aria-labelledby={`demo-${d.id}`}>
               <DemoVideo demo={d} />
               <h2 id={`demo-${d.id}`} className="mt-3 text-xl"><ToolLink href={d.href} visitor={d.title}>{d.title}</ToolLink></h2>
-              <p className="text-sm">{d.line}</p>
+              <p className="text-sm" data-demo-finding={d.id}>{d.finding}</p>
+              <p className="mt-1 text-sm text-muted">{d.line}</p>
               <p className="mt-1 text-sm"><Link href={`/demos/${d.id}`}>This demo alone</Link></p>
             </section>
           ))}
