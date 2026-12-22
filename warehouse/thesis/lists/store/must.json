@@ -259,10 +259,6 @@
    "event": "Delfin Midstream took a final investment decision"
   },
   {
-   "date": "2025-12",
-   "event": "Energy Transfer suspended development"
-  },
-  {
    "date": "2026-11-30",
    "event": "Cheniere Energy announced a positive final investment decision on the first phase"
   },
@@ -277,6 +273,18 @@
   {
    "date": "2026-10-22",
    "event": "Cheniere signed agreements to sell QatarEnergy"
+  },
+  {
+   "date": "2026-02-28",
+   "event": "The Strait of Hormuz closed to LNG ships"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "NextDecade and TotalEnergies signed a framework"
+  },
+  {
+   "date": "2026-01-26",
+   "event": "The European Union adopted a regulation that bans"
   }
  ],
  "tc": [

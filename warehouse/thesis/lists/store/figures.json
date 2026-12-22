@@ -32,11 +32,11 @@
  "lng": [
   {
    "date": "2026-12-08",
-   "event": "US LNG exports are estimated at 18.7 billion cubic feet"
+   "event": "EIA forecast US LNG exports of 17.7"
   },
   {
-   "date": "2026-09",
-   "event": "The United States exported 17.77 billion cubic feet of LNG a day"
+   "date": "2026-09-30",
+   "event": "Eight US LNG export projects made up the 17.71"
   },
   {
    "date": "2026-09-30",
@@ -47,16 +47,16 @@
    "event": "Gas futures abroad averaged USD 28.51 per million British thermal"
   },
   {
-   "date": "2026-02-28",
-   "event": "The Strait of Hormuz closed to LNG ships"
+   "date": "2026-11-30",
+   "event": "Cheniere counts on a margin of USD 2.50"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "Cheniere had sold about 95%"
   },
   {
    "date": "2026-11-10",
    "event": "Venture Global has sold 99% of its 2026 LNG cargoes"
-  },
-  {
-   "date": "2026-05-15",
-   "event": "Caturus took the final investment decision on Commonwealth LNG"
   }
  ],
  "geo": [

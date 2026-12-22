@@ -1,0 +1,194 @@
+{
+ "by": "second reader, lng_v13",
+ "day": "2026-12-22",
+ "marks": {
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The page does give the USD 500 million of 13 July 2026 led by HPS funds, but it is not the latest: Glenfarne's release of 30 September 2026 (alaska-lng.com newsroom) announces a South Korean investment of over USD 50 billion in its Alaska LNG project, its structure still to be finalised, and this cell counts announced project investments."
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The page does give Danaos's USD 50 million of 20 January 2026, but it is not the latest: the project's own release of 30 September 2026 (alaska-lng.com newsroom) announces a South Korean investment of over USD 50 billion in Alaska LNG, its structure still to be finalised."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.status": {
+   "mark": "not found",
+   "why": "The page nowhere says that Delfin Midstream is private or unlisted; it says only that Delfin LNG is its wholly owned subsidiary, that no change of control has happened since the notice of July 2018, and that MOL's subsidiary bought 3.18%."
+  },
+  "c8.owner": {
+   "mark": "wrong",
+   "why": "The page, of March 2024, says only that a notice filed in July 2018 explained changes that left Delfin controlled and largely owned by the two Talisman funds, not that they own it today; that notice (energy.gov, 10 July 2018) dates the change to 12 June 2018 and gives the funds 25.5% and 20.1% directly (45.6%, about 53.8% with their indirect part), beside Fairwood Peninsula Energy with 30.7% and Frederick Jones with 9.3%, whom the cell leaves out."
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c10.role": {
+   "mark": "right",
+   "why": "Right as of its date; Baker Hughes has owned Chart since 16 July 2026, so 'would offer' describes the time before the closing."
+  },
+  "c11.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "p1": {
+   "mark": "right",
+   "why": ""
+  },
+  "p2": {
+   "mark": "right",
+   "why": ""
+  },
+  "p3": {
+   "mark": "right",
+   "why": ""
+  },
+  "p4": {
+   "mark": "wrong",
+   "why": "The page is of August 2023 and its shares are as stated, but the owners have changed: DOE's letter of 26 January 2026 says that an ADNOC affiliate bought 22.79% of the GIP vehicle on 22 September 2025, an 11.7% stake in Rio Grande LNG, LLC, and the cell leaves ADNOC out."
+  },
+  "p5": {
+   "mark": "right",
+   "why": ""
+  },
+  "p6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "wrong",
+   "why": "The four contracts and volumes are on the page, but it is of February 2026, before the event's date, and cannot show that nothing changed later: Sempra's report for 30 September 2026 says that Sempra Infrastructure signed a 20-year contract with Petrobras in September 2026 for 0.8 million tonnes a year from Phase 2."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

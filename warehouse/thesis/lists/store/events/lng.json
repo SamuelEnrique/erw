@@ -16,7 +16,7 @@
  "events": [
   {
    "date": "2026-12-17",
-   "what": "NextDecade and TotalEnergies signed a framework for 18 million tonnes a year of new LNG capacity at Brownsville, Texas: the sixth train of Rio Grande LNG, and RG2, a new two-train project of 12 million beside it. TotalEnergies would own 25% of each and help NextDecade raise its share of the equity. It buys about USD 121 million of NextDecade's stock, which lifts its stake to about 22.8%. It also signed for about 1.5 million tonnes a year for 20 years, 1.25 million of it priced on Henry Hub gas plus a fixed fee, and is to buy 3 million more from RG2.",
+   "what": "NextDecade and TotalEnergies signed a framework for 18 million tonnes a year of new LNG capacity at Brownsville, Texas: the sixth train of Rio Grande LNG, and RG2, a new two-train project of 12 million beside it. TotalEnergies would own 25% of each and help NextDecade raise its share of the equity. It is to buy about USD 121 million of NextDecade's stock, which would lift its holding to about 22.8%. It also signed for about 1.5 million tonnes a year for 20 years, 1.25 million of it priced on Henry Hub gas plus a fixed fee, and is to buy 3 million more from RG2.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "TotalEnergies; NextDecade Corporation",
@@ -32,7 +32,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v10",
+      "by": "second reader, lng_v13",
       "day": "2026-12-22"
      }
     },
@@ -59,21 +59,21 @@
    "read": "2026-12-22",
    "said": "RG2, a two-train, 12 million tonnes per annum (MTPA) development project ... a joint venture for Train 6, in which TotalEnergies would become a 25% equity partner, to enter into a joint venture for RG2, in which TotalEnergies would become a 25% equity partner, and that TotalEnergies will support NextDecade in securing its equity financing ... signed a 20-year LNG sale and purchase agreement (SPA) on a free-on-board basis for approximately 1.5 MTPA, including 1.25 MTPA at a price indexed to Henry Hub plus a fixed fee ... agreed to enter into a 3 MTPA SPA for RG2 ... TotalEnergies will purchase approximately $121 million of NextDecade common stock, raising its interest in NextDecade to approximately 22.8%. ... development of 18 MTPA of new competitive capacities",
    "checked": {
-    "by": "second reader, lng_v10",
+    "by": "second reader, lng_v13",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-12-17",
-    "what": "Nothing is closed yet. The share purchase is due in the first quarter of 2027, after antitrust review, and the final investment decision on Train 6 is aimed at for the second half of 2027. The RG2 purchase still needs its commercial terms.",
+    "date": "2026-12-18",
+    "what": "TotalEnergies still held 16.7% of NextDecade the day after. The new shares, at USD 5.70 each, await antitrust clearance, and the final investment decision on the sixth train still needs permits, a construction contract and financing.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm"
+     "https://www.sec.gov/Archives/edgar/data/1612720/000110465926139104/xslSCHEDULE_13D_X02/primary_doc.xml"
     ],
-    "said": "subject to finalizing commercial terms and formation of the RG2 joint venture ... Closing is expected in the first quarter of 2027, subject to expiration or termination of the Hart-Scott-Rodino Antitrust Improvements Act of 1976 waiting period and other customary conditions. ... NextDecade is targeting closing of the Train 6 joint venture and achieving a positive FID on Train 6 in the second half of 2027",
-    "publisher": "NextDecade Corporation (release filed with the SEC)",
+    "said": "Percent of class represented by amount in Row (11) 16.7 % ... taking a final investment decision on the Train 6 Project is subject to obtaining necessary permits and approvals, executing an EPC contract in respect of the Train 6 Project, obtaining sufficient commercial support, obtaining adequate financing for the Train 6 Project ... GLNG NA will purchase the 2026 SPA Shares at a purchase price of $5.70 per share. ... is subject to the satisfaction or waiver of certain closing conditions, including expiration or termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976",
+    "publisher": "TotalEnergies SE (Schedule 13D filed with the SEC)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v10",
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     }
    }
@@ -177,8 +177,57 @@
    }
   },
   {
+   "date": "2026-12-14",
+   "what": "QatarEnergy will deliver a third less LNG in 2027 than its contract with Petronet LNG of India provides, because its plants are damaged. Petronet reported it to the stock exchanges and said that the force majeure QatarEnergy declared in March goes on, with the Strait of Hormuz still blocked.",
+   "kind": "other",
+   "rank": 1,
+   "parties": "QatarEnergy; Petronet LNG Limited",
+   "sources": [
+    {
+     "url": "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi",
+     "title": "Petronet LNG, update on force majeure, 14 December 2026",
+     "page_age": "",
+     "passages": [
+      "issuance of Force Majeure notice by its LNG Supplier QatarEnergy ... Due to continuing hostilities in the region and blockage of Strait of Hormuz, the Force Majeure situation is persisting. It is further informed that QatarEnergy has issued Annual Delivery Program for Contract year 2027 by applying 1/3rd cut on Annual Contract Quantity due to damage to their production facilities."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "issuance of Force Majeure notice by its LNG Supplier QatarEnergy ... Due to continuing hostilities in the region and blockage of Strait of Hormuz, the Force Majeure situation is persisting. It is further informed that QatarEnergy has issued Annual Delivery Program for Contract year 2027 by applying 1/3rd cut on Annual Contract Quantity due to damage to their production facilities.",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "No end date is given. Petronet has asked QatarEnergy for the full contracted volumes once ships can pass the Strait of Hormuz normally again.",
+    "pages": [
+     "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi"
+    ],
+    "said": "Petronet has taken-up with QatarEnergy for restoration of full contracted volumes under the Agreement, when the passage through Strait of Hormuz normalizes. ... The material impact of these ongoing events cannot be estimated at this point of time.",
+    "publisher": "Petronet LNG Limited (notice to the Indian stock exchanges)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-12-08",
-   "what": "EIA forecast US LNG exports of 19.2 billion cubic feet a day in 2027, 27% above 2025, with Henry Hub gas at USD 2.91 per million British thermal units against USD 3.42 in 2026, and three new Gulf Coast terminals starting in 2027.",
+   "what": "EIA forecast US LNG exports of 17.7 billion cubic feet a day in 2026 and 19.2 in 2027, against 15.1 in 2025, with three new Gulf Coast plants starting in 2027. It put Henry Hub gas at USD 2.91 per million British thermal units in 2027, against USD 3.42 in 2026.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "US Energy Information Administration; NextDecade; Venture Global; Sempra",
@@ -188,26 +237,26 @@
      "title": "Short-Term Energy Outlook, December 2026",
      "page_age": "",
      "passages": [
-      "Natural gas price at Henry Hub (dollars per million British thermal units) $3.53 $3.42 $2.91 ... forecast U.S. liquefied natural gas (LNG) exports total 19.2 Bcf/d in 2027, up 4.1 Bcf/d (27%) from 2025. Three new Gulf Coast terminals are expected to start in 2027."
+      "Natural gas price at Henry Hub (dollars per million British thermal units) $3.53 $3.42 $2.91 U.S. liquefied natural gas gross exports (billion cubic feet per day) 15.1 17.7 19.2 ... forecast U.S. liquefied natural gas (LNG) exports total 19.2 Bcf/d in 2027, up 4.1 Bcf/d (27%) from 2025. Three new Gulf Coast terminals are expected to start in 2027."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "law": false,
-   "read": "2026-12-21",
-   "said": "Natural gas price at Henry Hub (dollars per million British thermal units) $3.53 $3.42 $2.91 ... forecast U.S. liquefied natural gas (LNG) exports total 19.2 Bcf/d in 2027, up 4.1 Bcf/d (27%) from 2025. Three new Gulf Coast terminals are expected to start in 2027.",
+   "read": "2026-12-22",
+   "said": "Natural gas price at Henry Hub (dollars per million British thermal units) $3.53 $3.42 $2.91 U.S. liquefied natural gas gross exports (billion cubic feet per day) 15.1 17.7 19.2 ... forecast U.S. liquefied natural gas (LNG) exports total 19.2 Bcf/d in 2027, up 4.1 Bcf/d (27%) from 2025. Three new Gulf Coast terminals are expected to start in 2027.",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
@@ -218,10 +267,10 @@
     ],
     "said": "NextDecade expects its first train at Rio Grande LNG to begin producing LNG in the second quarter of 2027. Venture Global expects first production at CP2 LNG around July 2027. Sempra expects the first train at Port Arthur LNG in Texas to begin producing near the end of next year.",
     "publisher": "US Energy Information Administration",
-    "read": "2026-12-21",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     }
    }
   },
@@ -448,6 +497,55 @@
    }
   },
   {
+   "date": "2026-11-30",
+   "what": "Cheniere counts on a margin of USD 2.50 to 3.00 per million British thermal units for the LNG it has not yet sold, and says that this is the level at which long-term contracts are being signed now.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Cheniere Energy, Inc.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm",
+     "title": "Cheniere presentation on the Sabine Pass expansion, 30 November 2026",
+     "page_age": "",
+     "passages": [
+      "CMI open capacity sales at marketing margin of $2.50 - $3.00 / MMBtu, indicative of current contracting levels on a long-term ... basis before lifting margin"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "CMI open capacity sales at marketing margin of $2.50 - $3.00 / MMBtu, indicative of current contracting levels on a long-term ... basis before lifting margin",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-30",
+    "what": "The margin is an assumption behind the company's long-run earnings, set beside a Henry Hub gas price of USD 3.50 to 4.00.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm"
+    ],
+    "said": "Henry Hub range of ... $3.50 - $4.00 / MMBtu, and CMI open capacity sales at marketing margin of $2.50 - $3.00 / MMBtu",
+    "publisher": "Cheniere Energy, Inc. (presentation filed with the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2026-11-24",
    "what": "Sabine Pass Liquefaction closed a USD 3.25 billion senior secured term loan for Train 7, with Sumitomo Mitsui Banking Corporation as agent, MUFG Bank as lead arranger and Société Générale as security trustee.",
    "kind": "private round or project finance",
@@ -556,6 +654,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "what": "The European Parliament and the Council provisionally agreed to put off by 2 years some duties of the EU methane regulation for importers of natural gas, crude oil and coal.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "European Parliament; Council of the European Union; European Commission",
+   "sources": [
+    {
+     "url": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en",
+     "title": "Methane emissions, European Commission",
+     "page_age": "",
+     "passages": [
+      "On 19 November 2026, the European Parliament and the Council reached a provisional agreement on the amendment of the regulation, postponing by 2 years the application of certain requirements for natural gas, crude oil and coal importers and EU operators."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": true,
+   "read": "2026-12-22",
+   "said": "On 19 November 2026, the European Parliament and the Council reached a provisional agreement on the amendment of the regulation, postponing by 2 years the application of certain requirements for natural gas, crude oil and coal importers and EU operators.",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12",
+    "what": "Parliament and Council must still adopt the change formally before it is published and takes effect.",
+    "pages": [
+     "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en"
+    ],
+    "said": "The co-legislators need to formally adopt the agreement before it is published in the EU’s Official Journal and enter into force.",
+    "publisher": "European Commission",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     }
    }
@@ -1566,6 +1713,141 @@
    }
   },
   {
+   "date": "2026-09-30",
+   "what": "Cheniere had sold about 95% of the LNG that its Sabine Pass and Corpus Christi plants are expected to make through the mid-2030s, under long-term contracts with about 15 years left to run on average. Contracts of less than 10 years are not counted.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Cheniere Energy, Inc.; Sabine Pass Liquefaction, LLC; Corpus Christi Liquefaction, LLC",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm",
+     "title": "Cheniere Energy report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "with approximately 15 years of weighted average remaining life as of September 30, 2026, we have contracted approximately 95% of the total anticipated production from the SPL Project and the CCL Project (collectively, the “Liquefaction Projects”) through the mid-2030s, excluding volumes from contracts with terms less than 10 years"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "with approximately 15 years of weighted average remaining life as of September 30, 2026, we have contracted approximately 95% of the total anticipated production from the SPL Project and the CCL Project (collectively, the “Liquefaction Projects”) through the mid-2030s, excluding volumes from contracts with terms less than 10 years",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "When it decided the first phase of the Sabine Pass expansion, Cheniere said that creditworthy buyers had signed for more than 95% of that phase's capacity.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex992.htm"
+    ],
+    "said": "SPL Phase 1 Fully Commercialized with Creditworthy Counterparties ... Creditworthy SPAs ... for >95% of Capacity",
+    "publisher": "Cheniere Energy, Inc. (presentation filed with the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "NextDecade had sold about 25.3 million tonnes a year of the 30 million that the five trains being built at Rio Grande LNG are to make, to 14 buyers, for 19.5 years on average. Of that, 23.75 million is priced on Henry Hub gas and is to bring about USD 3.0 billion a year in fixed fees, before inflation.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "NextDecade Corporation; Rio Grande LNG",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000062/next-20260930.htm",
+     "title": "NextDecade report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "five liquefaction trains with a total expected LNG production capacity of 30 MTPA ... We have entered into long-term LNG SPAs with 14 creditworthy counterparties for aggregate volumes of approximately 25.3 MTPA of LNG from Trains 1 through 5 at the Rio Grande LNG Facility. The SPAs have a weighted average term of 19.5 years. ... Of the approximately 25.3 MTPA of SPAs for Trains 1 through 5, 23.75 MTPA are linked to Henry Hub and have average fixed fees, unadjusted for inflation, totaling approximately $3.0 billion expected to be paid annually."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "five liquefaction trains with a total expected LNG production capacity of 30 MTPA ... We have entered into long-term LNG SPAs with 14 creditworthy counterparties for aggregate volumes of approximately 25.3 MTPA of LNG from Trains 1 through 5 at the Rio Grande LNG Facility. The SPAs have a weighted average term of 19.5 years. ... Of the approximately 25.3 MTPA of SPAs for Trains 1 through 5, 23.75 MTPA are linked to Henry Hub and have average fixed fees, unadjusted for inflation, totaling approximately $3.0 billion expected to be paid annually.",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "TotalEnergies signed for about 1.5 million tonnes a year for 20 years beside the framework for the planned sixth train.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000066/a20261217pressrelease.htm"
+    ],
+    "said": "Concurrently with the Strategic Framework Agreement, TotalEnergies and NextDecade signed a 20-year LNG sale and purchase agreement (SPA) on a free-on-board basis for approximately 1.5 MTPA",
+    "publisher": "NextDecade Corporation (release filed with the SEC)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Port Arthur LNG in Texas has long-term buyers for the whole output it plans to sell at the start, by Sempra's report. A part of Phase 2 is sold to Sempra Infrastructure Partners, its majority owner, which means to sell it on.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Sempra; Sempra Infrastructure Partners, LP; Port Arthur LNG, LLC; Port Arthur LNG Phase II, LLC",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/86521/000103220826000054/sre-20260930.htm",
+     "title": "Sempra report for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "With respect to each project described below that has reached a positive FID, long-term definitive offtake agreements have been secured with third parties for the full initial offtake or generation capacity of the applicable project, other than an SPA with SI Partners for a portion of the offtake from the PA LNG Phase 2 project, which SI Partners intends to resell to third parties"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "With respect to each project described below that has reached a positive FID, long-term definitive offtake agreements have been secured with third parties for the full initial offtake or generation capacity of the applicable project, other than an SPA with SI Partners for a portion of the offtake from the PA LNG Phase 2 project, which SI Partners intends to resell to third parties",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-09-29",
    "what": "Cheniere Marketing signed an agreement to sell Petrobras about 0.8 million tonnes of LNG a year on a free-on-board basis for 22 years.",
    "kind": "agreement with a buyer or a supplier",
@@ -2435,6 +2717,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, lng_v10",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-07-10",
+   "what": "The European Commission approved Baker Hughes's purchase of Chart Industries on conditions. Baker Hughes must sell Chart's IPSMR process for liquefying gas and its small-scale process technology business to a buyer the Commission approves, and must keep its equipment working with other makers' LNG equipment. The duties run for ten years. The Commission found Baker Hughes dominant in LNG compressor trains.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "European Commission; Baker Hughes Company; Chart Industries, Inc.",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1573&language=en",
+     "title": "European Commission release IP/26/1573, 10 July 2026",
+     "page_age": "",
+     "passages": [
+      "The approval is conditional upon full compliance with the commitments offered by Baker Hughes and Chart. ... Baker Hughes holds a dominant position in the market for LNG compressor trains ... to divest Chart's proprietary process technology ... and its small-scale process technology business to a suitable third-party purchaser to be approved by the Commission; and ... to ensure the interoperability of their equipment with third parties' LNG equipment. ... These obligations will run for a ten-year period."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "The approval is conditional upon full compliance with the commitments offered by Baker Hughes and Chart. ... Baker Hughes holds a dominant position in the market for LNG compressor trains ... to divest Chart's proprietary process technology ... and its small-scale process technology business to a suitable third-party purchaser to be approved by the Commission; and ... to ensure the interoperability of their equipment with third parties' LNG equipment. ... These obligations will run for a ten-year period.",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "Baker Hughes closed the purchase on 16 July 2026. The business it must sell is held for sale, and the sale is expected in the first quarter of 2027.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/0001701605/000170160526000035/bkr-20260930.htm"
+    ],
+    "said": "On July 16, 2026, the Company acquired 100% of the equity interests of Chart ... These assets have been classified as held for sale and are included in the table below. The Company expects to complete the sale in the first quarter of 2027.",
+    "publisher": "Baker Hughes Company (Form 10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     }
    }
@@ -3504,7 +3835,7 @@
   },
   {
    "date": "2026-03-18",
-   "what": "An attack on Qatar's Ras Laffan LNG plant damaged two liquefaction trains, 17% of Qatar's export capacity; QatarEnergy put the repairs at up to five years. With LNG through the Strait of Hormuz disrupted as well, the US Energy Information Administration raised its forecast of US exports in 2027 by 0.5 to 18.6 billion cubic feet a day. The price gap between Europe and the US averaged USD 14.89 per million British thermal units in March, 83% more than in February.",
+   "what": "An attack on Qatar's Ras Laffan LNG plant damaged two liquefaction trains, 17% of Qatar's export capacity; QatarEnergy put the repairs at up to five years. The price gap between Europe and the US averaged USD 14.89 per million British thermal units in March, 83% more than in February.",
    "kind": "failure, fire or closure",
    "rank": 1,
    "parties": "QatarEnergy; US Energy Information Administration",
@@ -3514,13 +3845,13 @@
      "title": "Short-Term Energy Outlook, April 2026",
      "page_age": "",
      "passages": [
-      "2027 exports will total 18.6 Bcf/d, up 0.5 Bcf/d from our January forecast ... averaged $14.89 per million British thermal units (MMBtu), according to data from Bloomberg, L.P. That spread was up 83% compared with February. ... An attack on the Ras Laffan LNG export facility in Qatar on March 18 damaged two liquefaction trains, representing 17% of Qatari export capacity. ... As of March 19, QatarEnergy estimates repairs on those trains to take up to five years."
+      "averaged $14.89 per million British thermal units (MMBtu), according to data from Bloomberg, L.P. That spread was up 83% compared with February. ... An attack on the Ras Laffan LNG export facility in Qatar on March 18 damaged two liquefaction trains, representing 17% of Qatari export capacity. ... As of March 19, QatarEnergy estimates repairs on those trains to take up to five years."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v10",
+      "by": "second reader, lng_v13",
       "day": "2026-12-22"
      }
     }
@@ -3530,23 +3861,23 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "2027 exports will total 18.6 Bcf/d, up 0.5 Bcf/d from our January forecast ... averaged $14.89 per million British thermal units (MMBtu), according to data from Bloomberg, L.P. That spread was up 83% compared with February. ... An attack on the Ras Laffan LNG export facility in Qatar on March 18 damaged two liquefaction trains, representing 17% of Qatari export capacity. ... As of March 19, QatarEnergy estimates repairs on those trains to take up to five years.",
+   "said": "averaged $14.89 per million British thermal units (MMBtu), according to data from Bloomberg, L.P. That spread was up 83% compared with February. ... An attack on the Ras Laffan LNG export facility in Qatar on March 18 damaged two liquefaction trains, representing 17% of Qatari export capacity. ... As of March 19, QatarEnergy estimates repairs on those trains to take up to five years.",
    "checked": {
-    "by": "second reader, lng_v10",
+    "by": "second reader, lng_v13",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-11",
-    "what": "In November 2026 LNG exports through the Strait of Hormuz were still well below their level before the war, held back by strikes on tankers.",
+    "date": "2026-12-14",
+    "what": "The damage still cuts supply: QatarEnergy's plan for 2027 gives Petronet LNG of India a third less than its contract.",
     "pages": [
-     "https://www.eia.gov/outlooks/steo/archives/nov26.pdf"
+     "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi"
     ],
-    "said": "Tanker strikes and other logistical disruptions have continued to limit LNG exports through the Strait of Hormuz, which remain well below pre-war levels.",
-    "publisher": "US Energy Information Administration",
+    "said": "QatarEnergy has issued Annual Delivery Program for Contract year 2027 by applying 1/3rd cut on Annual Contract Quantity due to damage to their production facilities.",
+    "publisher": "Petronet LNG Limited (notice to the Indian stock exchanges)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v10",
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     }
    }
@@ -3693,7 +4024,7 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v11",
+      "by": "second reader, lng_v13",
       "day": "2026-12-22"
      }
     }
@@ -3705,21 +4036,21 @@
    "read": "2026-12-22",
    "said": "since the February 28 closure of the Strait of Hormuz ... QatarEnergy declared force majeure on March 4, which has forced Asian buyers who import over 80% of Qatari gas to compete for spot cargoes on global markets to replace lost contract volumes.",
    "checked": {
-    "by": "second reader, lng_v11",
+    "by": "second reader, lng_v13",
     "day": "2026-12-22"
    },
    "state": {
     "is": "still open",
-    "date": "2026-11",
-    "what": "In November 2026 LNG exports through the Strait of Hormuz were still well below their level before the war, held back by strikes on tankers.",
+    "date": "2026-12-14",
+    "what": "The force majeure was still in force, by a notice of its Indian buyer Petronet LNG.",
     "pages": [
-     "https://www.eia.gov/outlooks/steo/archives/nov26.pdf"
+     "https://www.petronetlng.in/documents/d/pertonetlng/dec2026forcemajeuresi"
     ],
-    "said": "Tanker strikes and other logistical disruptions have continued to limit LNG exports through the Strait of Hormuz, which remain well below pre-war levels.",
-    "publisher": "US Energy Information Administration",
+    "said": "issuance of Force Majeure notice by its LNG Supplier QatarEnergy ... Due to continuing hostilities in the region and blockage of Strait of Hormuz, the Force Majeure situation is persisting.",
+    "publisher": "Petronet LNG Limited (notice to the Indian stock exchanges)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v11",
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     }
    }
@@ -3769,6 +4100,55 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, lng_v12",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03-03",
+   "what": "US developers took final investment decisions on four LNG projects in 2025, 7.2 billion cubic feet a day of nominal export capacity in all, by EIA's count: Louisiana LNG, the first phase of CP2, and the second phases of Rio Grande and Port Arthur. They are due to start between 2029 and 2031.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration; Woodside; Venture Global; NextDecade; Sempra",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67264",
+     "title": "U.S. LNG developers sign highest volume of sale and purchase contracts since 2022",
+     "page_age": "",
+     "passages": [
+      "Developers reached FID on four LNG projects in 2025, bringing a combined 7.2 Bcf/d in nominal LNG export capacity under construction, according to our Liquefaction Capacity File. The planned in-service date of these projects ranges from 2029-31: Woodside Louisiana LNG Phase 1 (2029) CP2 Phase 1 (2029) Rio Grande Phase 2 (2030-31) Port Arthur Phase 2 (2031)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Developers reached FID on four LNG projects in 2025, bringing a combined 7.2 Bcf/d in nominal LNG export capacity under construction, according to our Liquefaction Capacity File. The planned in-service date of these projects ranges from 2029-31: Woodside Louisiana LNG Phase 1 (2029) CP2 Phase 1 (2029) Rio Grande Phase 2 (2030-31) Port Arthur Phase 2 (2031)",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02-26",
+    "what": "Cheniere had also decided two smaller units in 2025, Midscale Trains 8 and 9 at Corpus Christi, on 24 June.",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-02/ord5391.pdf"
+    ],
+    "said": "Cheniere Energy announced a positive final investment decision of the Corpus Christi Midscale Trains 8 & 9 Project on June 24, 2025",
+    "publisher": "US Department of Energy (Order 5391)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     }
    }
@@ -4534,6 +4914,55 @@
    }
   },
   {
+   "date": "2025-12-31",
+   "what": "Venture Global had sold the whole nameplate output of its two running plants in Louisiana. At Calcasieu Pass, 8.5 million tonnes a year go to buyers under contracts of 20 years and 1.5 million under shorter ones. At Plaquemines, 13.0 million of the first phase and 6.7 million of the second are sold for 20 years, and 0.3 million for 3 years. What the plants make above nameplate goes to its own trading arm.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Venture Global, Inc.",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000013/vg-20251231.htm",
+     "title": "Venture Global report for 2025",
+     "page_age": "",
+     "passages": [
+      "Contracted, post-COD SPAs-Long-term(1) 8.5 FOB 20 years Contracted, post-COD SPAs-Medium-term 1.5 FOB 3 to 5 years ... in excess of the 10.0 mtpa nameplate capacity of the facility ... Phase 1 Contracted, post-COD SPAs-Long-term(1) 13.0 FOB, DPU 20 years Contracted, post-COD SPAs-Medium-term 0.3 FOB 3 years Phase 2 Contracted, post-COD SPAs-Long-term(1) 6.7 FOB 20 years ... in excess of the 20.0 mtpa (Phase 1 - 13.3 mtpa; Phase 2 - 6.7 mtpa) nameplate capacity of the facility. ... Any LNG produced in excess of nameplate capacity is sold under the respective intercompany excess capacity SPA between VGPL and VG Commodities."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, lng_v13",
+      "day": "2026-12-22"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Contracted, post-COD SPAs-Long-term(1) 8.5 FOB 20 years Contracted, post-COD SPAs-Medium-term 1.5 FOB 3 to 5 years ... in excess of the 10.0 mtpa nameplate capacity of the facility ... Phase 1 Contracted, post-COD SPAs-Long-term(1) 13.0 FOB, DPU 20 years Contracted, post-COD SPAs-Medium-term 0.3 FOB 3 years Phase 2 Contracted, post-COD SPAs-Long-term(1) 6.7 FOB 20 years ... in excess of the 20.0 mtpa (Phase 1 - 13.3 mtpa; Phase 2 - 6.7 mtpa) nameplate capacity of the facility. ... Any LNG produced in excess of nameplate capacity is sold under the respective intercompany excess capacity SPA between VGPL and VG Commodities.",
+   "checked": {
+    "by": "second reader, lng_v13",
+    "day": "2026-12-22"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-09",
+    "what": "At CP2, the plant it is building, new or larger contracts of 20 years added 3.0 million tonnes a year in 2026, which took the volume under contract from 26.0 to 29.0 million.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm"
+    ],
+    "said": "In 2026, the CP2 Project entered into or increased contracted capacity under three 20-year post-COD SPAs for the delivery of a combined 3.0 mtpa from Phase 2, increasing total post-COD capacity contracted from 26.0 mtpa to 29.0 mtpa.",
+    "publisher": "Venture Global, Inc. (Form 10-Q)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    }
+   }
+  },
+  {
    "date": "2025-12-23",
    "what": "The Department of Energy gave notice that ST LNG asks to export about 460 Bcf of gas a year as LNG, from a planned deepwater port off Matagorda, Texas, to nations without a free trade agreement.",
    "kind": "licence or permit",
@@ -4921,6 +5350,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-09-30 Port Arthur LNG in Texas has long-term buyers for: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): XRG's Rio Grande deal told only to its January announcement (lng_try5 a)",
   "missing or stale (a reader's lead): Lake Charles suspension, QatarEnergy agreements and Plaquemines commercial operation missing from timeline (lng_try5 a)",
   "missing or stale (a reader's lead): Texas LNG's RWE and Kiewit contracts missing (lng_try5 a)",

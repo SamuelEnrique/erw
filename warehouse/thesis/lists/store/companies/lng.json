@@ -247,7 +247,7 @@
     "class": "debt"
    },
    "gaps": [
-    "status: the second reader marked what was found wrong: The page, a letter of 1 March 2024, says that two Talisman funds came to control and largely own Delfin in July 2018; it does not say that Delfin Midstream is privately held, and it is too old for today: Delfin's release of 3 June 2026 names MOL, Vitol and Diameter as existing investors."
+    "status: the second reader marked what was found not found: The page nowhere says that Delfin Midstream is private or unlisted; it says only that Delfin LNG is its wholly owned subsidiary, that no change of control has happened since the notice of July 2018, and that MOL's subsidiary bought 3.18%."
    ],
    "leads": [
     {
@@ -515,16 +515,16 @@
     }
    },
    "owner": {
-    "value": "Sempra Infrastructure Partners (50.2%), affiliates of TotalEnergies (16.6%) and Mitsui & Co. (16.6%), and Japan LNG Investment, held by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha (16.6%)",
+    "value": "Sempra Infrastructure Partners (50.2%), and TotalEnergies, Mitsui & Co. and Japan LNG Investment through a company each (16.6% each)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "SI Partners owns 50.2% of Cameron LNG JV. An affiliate of TotalEnergies SE, an affiliate of Mitsui & Co., Ltd., and Japan LNG Investment, LLC (a company jointly owned by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha) each own 16.6% of Cameron LNG JV.",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "Cameron LNG, LLC is wholly owned by Cameron LNG Holdings LLC (“Cameron LNG Holdings”). Cameron LNG Holdings, in turn, is directly owned by Sempra LNG Holdings II, LLC (“Sempra LNG Holdings”) (50.2% interest); and by Global LNG North America Corp.;6 Mitsui & Co. Cameron LNG Investment LLC;7 and Japan LNG Investment, LLC8(each of which holds a 16.6% interest). As is relevant here, Sempra LNG Holdings is wholly owned by Sempra LNG Holdings I, LLC, which in turn is wholly owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -556,18 +556,18 @@
     }
    ],
    "role": {
-    "value": "Runs the Cameron LNG export terminal in Louisiana: three liquefaction trains with a combined nameplate capacity of 13.9 million tonnes a year.",
+    "value": "Runs the Cameron LNG export terminal in Louisiana: three liquefaction trains with a combined nameplate capacity of 13.9 million tonnes a year. All of it is sold for 20 years to affiliates of TotalEnergies, Mitsubishi and Mitsui, who pay for the use of the plant.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
     ],
-    "said": "The three liquefaction trains have a combined nameplate capacity of 13.9 Mtpa of LNG with an export capacity of 12 Mtpa of LNG, or approximately 1.7 Bcf of natural gas per day.",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "The three liquefaction trains have a combined nameplate capacity of 13.9 Mtpa of LNG with an export capacity of 12 Mtpa of LNG, or approximately 1.7 Bcf of natural gas per day. The Cameron LNG Phase 1 facility has 20-year liquefaction and regasification tolling capacity agreements in place with affiliates of TotalEnergies SE, Mitsubishi Corporation and Mitsui & Co., Ltd., which collectively subscribe for the full nameplate capacity",
+    "publisher": "Sempra (Form 10-K)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-02-26"
    }
   },
   {
@@ -1029,18 +1029,18 @@
     }
    ],
    "role": {
-    "value": "Holds 50.2% of Cameron LNG in Louisiana, and 28% of Phase 1 and 50.1% of Phase 2 of Port Arthur LNG in Texas.",
+    "value": "Holds 50.2% of Cameron LNG in Louisiana, 50.1% of Phase 2 of Port Arthur LNG in Texas, and 40% of the company that has 70% of Port Arthur's Phase 1. KKR has controlled it, with 65% of the votes, since 12 November 2026.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "SI Partners owns 50.2% of Cameron LNG JV. ... SI Partners, KKR Denali and an affiliate of ConocoPhillips own a 28%, 42% and 30% interest, respectively, in the PA LNG Phase 1 project ... Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "The Transaction occurred on November 12, 2026. ... KKR Pinnacle owns and controls 65% of voting interests in SI Partners ... Sempra LNG Holdings II, LLC (“Sempra LNG Holdings”) (50.2% interest) ... 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles, and 40% owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners ... 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-11-20"
    }
   },
   {
@@ -1422,7 +1422,7 @@
    },
    "round": null,
    "gaps": [
-    "round: its releases of 2026 on alaska-lng.com, the Department of Energy's dockets and its affiliates' SEC filings tell of no equity raised by the group itself"
+    "round: the second reader marked what was found wrong: The page does give the USD 500 million of 13 July 2026 led by HPS funds, but it is not the latest: Glenfarne's release of 30 September 2026 (alaska-lng.com newsroom) announces a South Korean investment of over USD 50 billion in its Alaska LNG project, its structure still to be finalised, and this cell counts announced project investments."
    ],
    "leads": [],
    "role": {
@@ -2001,16 +2001,16 @@
     }
    },
    "owner": {
-    "value": "KKR Denali, a KKR affiliate (42%), ConocoPhillips (30%) and Sempra Infrastructure Partners (28%)",
+    "value": "KKR-managed vehicles and Sempra Infrastructure Partners through a shared company (70%, which they split 60% and 40%), and ConocoPhillips (30%)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "KKR Denali KKR Denali Holdco LLC, an affiliate of Kohlberg Kravis Roberts & Co. L.P. ... SI Partners, KKR Denali and an affiliate of ConocoPhillips own a 28%, 42% and 30% interest, respectively, in the PA LNG Phase 1 project",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "Port Arthur LNG, LLC is wholly owned by Port Arthur Liquefaction Holdings, LLC, which in turn is 30% owned by ConocoPhillips Port Arthur LNG LLC, a wholly owned indirect subsidiary of ConocoPhillips Company, and 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles, and 40% owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -2021,18 +2021,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Builds Phase 1 of Port Arthur LNG in Texas: two trains with a nameplate capacity of about 13 million tonnes a year, due to run commercially from 2027 and 2028.",
+    "value": "Builds Phase 1 of Port Arthur LNG in Texas: two trains with a nameplate capacity of about 13 million tonnes a year. About 10.5 million is sold: 5 to ConocoPhillips, 2.25 to RWE, 1.4 to INEOS, 1 to Orlen and 0.875 to ENGIE, for 15 or 20 years.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
     ],
-    "said": "The PA LNG Phase 1 project will consist of two liquefaction trains, two LNG storage tanks, a marine berth and associated loading facilities and related infrastructure necessary to provide liquefaction services with a nameplate capacity of approximately 13 Mtpa ... we continue to expect the first and second trains to commence commercial operations at or near the end of 2027 and in 2028, respectively.",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "two liquefaction trains ... a nameplate capacity of approximately 13 Mtpa and an initial offtake capacity of approximately 10.5 Mtpa. The PA LNG Phase 1 project has definitive SPAs for LNG offtake with: ▪an affiliate of ConocoPhillips for a 20-year term for 5 Mtpa of LNG ... ▪RWE Supply & Trading GmbH, a subsidiary of RWE AG, for a 15-year term for 2.25 Mtpa of LNG ▪INEOS Energy Trading Limited, a subsidiary of INEOS Limited, for a 20-year term for approximately 1.4 Mtpa of LNG ▪Polski Koncern Naftowy Orlen S.A. for a 20-year term for approximately 1 Mtpa of LNG ▪ENGIE S.A. for a 15-year term for approximately 0.875 Mtpa of LNG",
+    "publisher": "Sempra (Form 10-K)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-02-26"
    }
   },
   {
@@ -2051,16 +2051,16 @@
     }
    },
    "owner": {
-    "value": "Sempra Infrastructure Partners (50.1%) and Blackstone (49.9%)",
+    "value": "Sempra Infrastructure Partners (50.1%), a company controlled 50.1% by Blackstone and 49.9% by KKR-managed vehicles, Apollo and Goldman Sachs Asset Management (40.0%), and Blackstone Private Credit Fund (9.9%)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "which in turn is 40.0% owned by BX Frontier Member I LLC, which in turn is wholly owned by BX Frontier Member I Holdings LLC, which is 50.1% indirectly controlled by Blackstone Inc. and is 49.9% controlled by KKR-managed vehicles, Apollo Global Management, Inc., and Goldman Sachs Asset Management. Additionally, 9.9% of the shares of Phase II JVCo are held by BX Frontier Member II LLC, which in turn is wholly owned by Blackstone Private Credit Fund, which is indirectly controlled by Blackstone Inc. In addition, 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC ... which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
     "as": "owner"
    },
@@ -2340,18 +2340,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Holds 16.60% of Cameron LNG in Louisiana and, in Rio Grande LNG in Texas, 16.67% of the control of the company behind Trains 1 to 3 (20.31% of its economic interest) and 10.00% of the one behind Train 4.",
+    "value": "Holds 16.7% of NextDecade, the developer of Rio Grande LNG in Texas. A share purchase agreed on 17 December 2026, not yet closed, is to raise that to about 22.8%, and TotalEnergies is to take 25% of the plant's planned sixth train.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm"
+     "https://www.sec.gov/Archives/edgar/data/1612720/000110465926139104/xslSCHEDULE_13D_X02/primary_doc.xml"
     ],
-    "said": "Cameron LNG Holdings LLC 16.60 % ... Rio Grande LNG Intermediate Holdings, LLC (b) 20.31 % ... Rio Grande LNG Train 4 Intermediate Holdings, LLC (d) 10.00 % ... (b)Rio Grande LNG Intermediate Holdings LLC, % of control different from % of interest : 16.67%",
-    "publisher": "TotalEnergies SE (Form 20-F for 2025)",
+    "said": "Percent of class represented by amount in Row (11) 16.7 % ... Train 6 at the Issuer's Rio Grande LNG Facility ... GLNG NA will have a 25% equity interest in Train 6 JVCo ... GLNG NA beneficially owning, immediately after giving effect to such purchase, approximately 22.8% of the Issuer's outstanding shares of Common Stock and voting power ... is subject to the satisfaction or waiver of certain closing conditions",
+    "publisher": "TotalEnergies SE (Schedule 13D filed with the SEC)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v5",
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     },
-    "as_of": "2025-12-31"
+    "as_of": "2026-12-18"
    }
   },
   {
@@ -2404,15 +2404,15 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "LNG company formed and managed by EIG, an energy investor, with interests in LNG projects in the United States, Latin America, Canada and Australia.",
+    "value": "LNG company formed and managed by EIG, an energy investor. It agreed in July 2026 that it can take up to 50% of Delfin's second floating LNG vessel off Louisiana, with the matching share of its LNG, if that vessel gets a final investment decision.",
     "pages": [
-     "https://www.uniindia.com/business-wire-india/midocean-concludes-2026-equity-raise-securing-more-than-4-billion-of-equity-commitments-to-accelerat/199542"
+     "https://www.energy.gov/sites/default/files/2026-10/Delfin%20October%201%202026%20DOE%20Progress%20Report%20%28final%29.pdf"
     ],
-    "said": "MidOcean Energy, a pure play LNG company formed and managed by EIG ... MidOcean has established a platform with interests in LNG projects across the US, Latin America, Canada and Australia",
-    "publisher": "MidOcean Energy (release, Business Wire India)",
+    "said": "On July 15, 2026, DMI and MidOcean Energy (\"MidOcean\"), an LNG company formed and managed by EIG, announced their agreement pursuant to which MidOcean can acquire up to a 50% equity interest in Delfin’s second FLNGV and receive a corresponding share of its LNG production, subject to a positive FID and the satisfaction of customary conditions precedent.",
+    "publisher": "Delfin LNG LLC (report to the US Department of Energy)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v10",
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     },
     "as_of": "2026-10-01"
@@ -2445,18 +2445,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Makes the main liquefaction equipment, gas turbines and compressors, for US LNG plants. It supplied all five trains being built at Rio Grande LNG, about 30 million tonnes a year, and has a contract to maintain gas turbines and compressors there through 2046.",
+    "value": "Makes the compressor trains of LNG plants, a market in which the European Commission found it dominant in July 2026. With Chart Industries, the maker of liquefaction equipment whose purchase the Commission then approved on conditions, it would offer all the key components of a liquefaction plant.",
     "pages": [
-     "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio"
+     "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1573&language=en"
     ],
-    "said": "Extending through 2046, the agreement includes planned maintenance and repairs for four Frame 7 gas turbines and 12 centrifugal compressors. ... Baker Hughes has supplied the primary liquefaction equipment across all five trains currently under construction. Together, the five trains are expected to deliver approximately 30 MTPA of LNG production capacity",
-    "publisher": "Baker Hughes Company",
+    "said": "The approval is conditional upon full compliance with the commitments offered by Baker Hughes and Chart. ... Both companies are active in the global supply of equipment and technology for the liquefaction of natural gas. ... Together, Baker Hughes and Chart would offer all of the key components needed to set up and operate an LNG liquefaction plant. ... the Commission's investigation found that Baker Hughes holds a dominant position in the market for LNG compressor trains",
+    "publisher": "European Commission",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_v10",
+     "by": "second reader, lng_v13",
      "day": "2026-12-22"
     },
-    "as_of": "2026-12-21"
+    "as_of": "2026-07-10"
    }
   },
   {
@@ -2741,6 +2741,44 @@
     },
     "as_of": "2026-12-22"
    }
+  },
+  {
+   "name": "Samsung Heavy Industries",
+   "status": null,
+   "owner": {
+    "value": "Samsung Electronics (15.2% of the shares)",
+    "pages": [
+     "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_Interim_Report.pdf"
+    ],
+    "said": "Details of listed equity securities of financial assets at fair value as of September 30, 2026 and December 31, 2025 are as follows ... Samsung Heavy Industries Co., Ltd. 134,027,281 15.2",
+    "publisher": "Samsung Electronics (interim report, third quarter of 2026)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "status: a listed company: Samsung Electronics' report for the third quarter of 2026 counts it among its listed holdings. A page that can be read with its ticker was not found: the investor files on samsungshi.com cannot be read, its share page is empty, and global.krx.co.kr answers 403",
+    "round: a listed company, so no round applies; see status"
+   ],
+   "leads": [],
+   "role": {
+    "value": "South Korean shipbuilder that builds Delfin's first floating LNG export vessel, a contract of about USD 2.9 billion disclosed on 2 June 2026. It was negotiating contracts with Delfin for the second and third.",
+    "pages": [
+     "https://www.samsungshi.com/En/Notice_news_view.aspx?no=149"
+    ],
+    "said": "officially marked the launch of the construction of Delfin FLNG Unit 1, an approximately USD 2.9 billion (KRW 4.3 trillion) project disclosed by Samsung Heavy Industries on June 2. ... SHI is currently engaged in contract negotiations with Delfin for Units 2 and 3",
+    "publisher": "Samsung Heavy Industries",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    },
+    "as_of": "2026-06-10"
+   }
   }
  ],
  "plants": [
@@ -2870,16 +2908,16 @@
    "plant": "Cameron LNG terminal",
    "counted": "lng_try5, the Companies table",
    "owner": {
-    "value": "Cameron LNG: Sempra Infrastructure Partners (50.2%), affiliates of TotalEnergies (16.6%) and Mitsui & Co. (16.6%), and Japan LNG Investment, held by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha (16.6%)",
+    "value": "Cameron LNG: Sempra Infrastructure Partners (50.2%), and TotalEnergies, Mitsui & Co. and Japan LNG Investment through a company each (16.6% each)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "SI Partners owns 50.2% of Cameron LNG JV. An affiliate of TotalEnergies SE, an affiliate of Mitsui & Co., Ltd., and Japan LNG Investment, LLC (a company jointly owned by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha) each own 16.6% of Cameron LNG JV.",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "Cameron LNG, LLC is wholly owned by Cameron LNG Holdings LLC (“Cameron LNG Holdings”). Cameron LNG Holdings, in turn, is directly owned by Sempra LNG Holdings II, LLC (“Sempra LNG Holdings”) (50.2% interest); and by Global LNG North America Corp.;6 Mitsui & Co. Cameron LNG Investment LLC;7 and Japan LNG Investment, LLC8(each of which holds a 16.6% interest). As is relevant here, Sempra LNG Holdings is wholly owned by Sempra LNG Holdings I, LLC, which in turn is wholly owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
     "role": "owner"
    }
@@ -3050,16 +3088,16 @@
    "plant": "Port Arthur LNG Phase 1",
    "counted": "lng_try4, the Companies table; a reader of lng_try5 named it as missing from that report",
    "owner": {
-    "value": "KKR Denali, a KKR affiliate (42%), ConocoPhillips (30%) and Sempra Infrastructure Partners (28%)",
+    "value": "KKR-managed vehicles and Sempra Infrastructure Partners through a shared company (70%, which they split 60% and 40%), and ConocoPhillips (30%)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "KKR Denali KKR Denali Holdco LLC, an affiliate of Kohlberg Kravis Roberts & Co. L.P. ... SI Partners, KKR Denali and an affiliate of ConocoPhillips own a 28%, 42% and 30% interest, respectively, in the PA LNG Phase 1 project",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "Port Arthur LNG, LLC is wholly owned by Port Arthur Liquefaction Holdings, LLC, which in turn is 30% owned by ConocoPhillips Port Arthur LNG LLC, a wholly owned indirect subsidiary of ConocoPhillips Company, and 70% owned by Sempra Energy PALNG Holdings, LLC, which in turn is 60% owned by KKR Denali HoldCo LLC, which is wholly controlled by KKR-managed vehicles, and 40% owned by Sempra LNG Holding, LP, which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
     "role": "owner"
    }
@@ -3104,25 +3142,63 @@
    "plant": "Port Arthur LNG Phase 2",
    "counted": "chain 975",
    "owner": {
-    "value": "Sempra Infrastructure Partners (50.1%) and Blackstone (49.9%)",
+    "value": "Sempra Infrastructure Partners (50.1%), a company controlled 50.1% by Blackstone and 49.9% by KKR-managed vehicles, Apollo and Goldman Sachs Asset Management (40.0%), and Blackstone Private Credit Fund (9.9%)",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm"
+     "https://www.energy.gov/sites/default/files/2026-11/Sempra%20Statement%20of%20Change%20in%20Control%20%2811.20.2026%29.pdf"
     ],
-    "said": "Since September 2025, SI Partners owns 50.1% and Blackstone owns 49.9% of the PA LNG Phase 2 project",
-    "publisher": "Sempra (SEC filing)",
-    "read": "2026-12-21",
+    "said": "which in turn is 40.0% owned by BX Frontier Member I LLC, which in turn is wholly owned by BX Frontier Member I Holdings LLC, which is 50.1% indirectly controlled by Blackstone Inc. and is 49.9% controlled by KKR-managed vehicles, Apollo Global Management, Inc., and Goldman Sachs Asset Management. Additionally, 9.9% of the shares of Phase II JVCo are held by BX Frontier Member II LLC, which in turn is wholly owned by Blackstone Private Credit Fund, which is indirectly controlled by Blackstone Inc. In addition, 50.1% of the shares of Phase II JVCo are held by Port Arthur Liquefaction Holdings Phase II, LLC ... which in turn is wholly owned by Sempra Global Holdings, LP, which in turn is wholly owned by SI Partners",
+    "publisher": "Sempra Infrastructure (filing with the US Department of Energy)",
+    "read": "2026-12-22",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Rio Grande LNG Train 4",
+   "counted": "chain 975",
+   "owner": {
+    "value": "A vehicle managed by Global Infrastructure Partners (50%), NextDecade (40%) and TotalEnergies (10%)",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf"
+    ],
+    "said": "GIP V Velocity Aggregator T4, L.P. (GIP V Velocity T4), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, and Global LNG North America Corp., a subsidiary of TotalEnergies SE, acquired 50% and 10% membership interests, respectively, in Rio Grande LNG Train 4 Intermediate Holdings, LLC (RGIH 4) which, in turn, indirectly owns 100% of RGLNG4.16 RGLNG4 states that, following consummation of Transaction I, NextDecade LNG remains the owner of a 40% membership interest in RGIH 4",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Rio Grande LNG Train 5",
+   "counted": "chain 975",
+   "owner": {
+    "value": "A vehicle managed by Global Infrastructure Partners (50%) and NextDecade (50%)",
+    "pages": [
+     "https://www.energy.gov/sites/default/files/2026-01/Rio%20Grande%20LNG%202026%20CIC%20Response%20Letter%20-%20FINAL.pdf"
+    ],
+    "said": "GIP V Velocity Aggregator T5, L.P. (GIP V Velocity T5), a limited partnership managed by a controlled affiliate of Global Infrastructure Management, LLC, acquired a 50% membership interest in Rio Grande LNG Train 5 Intermediate Holdings, LLC (RGIH 5), which, in turn, indirectly owns 100% of RGLNG5.27 RGLNG5 further states that NextDecade LNG remains the owner of a 50% membership interest in RGIH 5",
+    "publisher": "US Department of Energy",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, lng_v13",
+     "day": "2026-12-22"
     },
     "role": "owner"
    }
   }
  ],
  "gaps": [
-  "Delfin Midstream Inc.: status: the second reader marked what was found wrong: The page, a letter of 1 March 2024, says that two Talisman funds came to control and largely own Delfin in July 2018; it does not say that Delfin Midstream is privately held, and it is too old for today: Delfin's release of 3 June 2026 names MOL, Vitol and Diameter as existing investors.",
-  "Glenfarne: round: its releases of 2026 on alaska-lng.com, the Department of Energy's dockets and its affiliates' SEC filings tell of no equity raised by the group itself",
+  "Delfin Midstream Inc.: status: the second reader marked what was found not found: The page nowhere says that Delfin Midstream is private or unlisted; it says only that Delfin LNG is its wholly owned subsidiary, that no change of control has happened since the notice of July 2018, and that MOL's subsidiary bought 3.18%.",
+  "Glenfarne: round: the second reader marked what was found wrong: The page does give the USD 500 million of 13 July 2026 led by HPS funds, but it is not the latest: Glenfarne's release of 30 September 2026 (alaska-lng.com newsroom) announces a South Korean investment of over USD 50 billion in its Alaska LNG project, its structure still to be finalised, and this cell counts announced project investments.",
   "Kimmeridge: round: kimmeridge.com, its releases and its SEC filings name no round of the firm itself, only of its funds and companies",
+  "Samsung Heavy Industries: status: a listed company: Samsung Electronics' report for the third quarter of 2026 counts it among its listed holdings. A page that can be read with its ticker was not found: the investor files on samsungshi.com cannot be read, its share page is empty, and global.krx.co.kr answers 403",
+  "Samsung Heavy Industries: round: a listed company, so no round applies; see status",
   "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
  ]
 }
