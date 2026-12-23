@@ -1,0 +1,14 @@
+{
+ "by": "second reader, lng terms",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.role": {"mark": "right", "why": ""},
+  "c1.round": {"mark": "right", "why": ""},
+  "c2.status": {"mark": "right", "why": ""},
+  "c3.role": {"mark": "right", "why": ""},
+  "e1": {"mark": "right", "why": ""},
+  "e1.state": {"mark": "right", "why": ""},
+  "e2": {"mark": "right", "why": ""},
+  "e2.state": {"mark": "right", "why": ""}
+ }
+}
