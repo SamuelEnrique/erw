@@ -150,7 +150,8 @@ export default async function Companies({ searchParams }: { searchParams: Promis
                   <Head sort="operating" label="Operating MW" right />
                   <Head sort="planned" label="Planned MW" right />
                   <Head sort="queue" label="Queue MW" right />
-                  <Head sort="policy" label="Policy actions" right tip={policyHeld ? <Tip id="companies-policy-held" label="Policy actions are held">policy_actions is held for a license (warehouse/metadata/license_status.csv): its rows add nothing here, so every company&apos;s count is 0 until a permission is recorded.</Tip> : undefined} />
+                  {/* session 30061 (the launch audit): while the table is held every cell of this column was 0, so the column is not drawn; the words above the table say why */}
+                  {policyHeld ? null : <Head sort="policy" label="Policy actions" right />}
                   <Head sort="footprint" label="Footprint MW" right />
                 </tr>
               </thead>
@@ -164,7 +165,7 @@ export default async function Companies({ searchParams }: { searchParams: Promis
                     <td className="px-3 py-1.5 text-right">{figureCell(r, "plants_mw", sourceOf("plants_mw: EIA-860M operating generators' nameplate"))}</td>
                     <td className="px-3 py-1.5 text-right">{figureCell(r, "planned_mw", sourceOf("planned_mw: EIA-860M planned generators' nameplate"))}</td>
                     <td className="px-3 py-1.5 text-right">{figureCell(r, "queue_mw", sourceOf("queue_mw: ERCOT queue positions neither withdrawn nor completed"))}</td>
-                    <td className="px-3 py-1.5 text-right">{r.n_policy_actions ? <Key id={r.id} col="n_policy_actions" raw={r.n_policy_actions} source={sourceOf("n_policy_actions: policy_actions rows")}>{count(r.n_policy_actions)}</Key> : <span className="text-muted">0</span>}</td>
+                    {policyHeld ? null : <td className="px-3 py-1.5 text-right">{r.n_policy_actions ? <Key id={r.id} col="n_policy_actions" raw={r.n_policy_actions} source={sourceOf("n_policy_actions: policy_actions rows")}>{count(r.n_policy_actions)}</Key> : <span className="text-muted">0</span>}</td>}
                     <td className="px-3 py-1.5 text-right">{figureCell(r, "footprint_mw", sourceOf("footprint_mw: operating, owned, planned and queue MW summed, a sort key; a jointly owned generator the company also operates counts once, whole in operating MW, its share in owned MW left out of the sum"))}</td>
                   </tr>
                 ))}

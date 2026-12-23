@@ -38,7 +38,7 @@ class PolicyActionsAreHeld(unittest.TestCase):
         page = flat(src("site", "app", "companies", "page.tsx"))
         self.assertIn('const policyHeld = held.includes("policy_actions");', page)
         self.assertIn("The policy actions&apos; agencies are not listed while policy_actions is held for a license.", page)
-        self.assertIn("so every company&apos;s count is 0 until a permission is recorded.", page)
+        self.assertIn('{policyHeld ? null : <Head sort="policy" label="Policy actions" right />}', page)   # session 30061: a column of zeros is not drawn
         self.assertIn('(k === "policy" && policyHeld) ? `${v} (license needed)` : v', page)
         self.assertIn("Policy actions are held too: no listed company has one while they are, so that choice finds none.", page)
         self.assertIn("ERCOT's queue and the NRC's licensees (the policy agencies are held for a license)", src("site", "lib", "pages.ts"))
