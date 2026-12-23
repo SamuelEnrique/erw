@@ -4,7 +4,7 @@ Geography United States | written 23 December 2026 | 157 sources cited | every f
 ## 1. The market on one page
 
 1. **The requirement of 2026 looks covered once credits left from 2025 are counted.** A plant earns a federal credit, a RIN, for renewable fuel. D3 is the class for gas from landfills and manure, and only gas burned in vehicles counts. If 2026 closes as 2025 did, its own D3 RINs end about even with the requirement. On top, EPA's file shows 134.4 million [a] D3 RINs of 2025 separated and unused at the end of November: a rough count, before what companies still owed. After that, about 108 million [a] are left, by the sum here, not EPA's. Spare credits can hold the D3 price down, as EPA says; how far is not known. [S201, S22, S47, S93, S106, S215] (section 5)
-2. **Use on the road, more than output, sets how many credits count, and use stopped gaining in the autumn.** That is EPA's reading too. To the end of September, gas shown as burned in vehicles grew 18.6% [a] on a year before. October and November together brought no more than the same months of 2025, which may only reflect when companies report. Credits still waiting for their gas to be burned have until the end of 2027. [S92, S203, S211, S200, S208, S93] (section 5)
+2. **Use on the road, more than output, sets how many credits count, and use stopped gaining in the autumn.** EPA says so too. To the end of September, gas shown as burned in vehicles grew 18.6% [a] on a year before. October and November together brought no more than the same months of 2025, which may only reflect when companies report. Credits still waiting for their gas to be burned have until the end of 2027. [S92, S203, S211, S200, S208, S93] (section 5)
 3. **The D3 credit has lost most of its lead over the ordinary ethanol credit since 2024, mainly because the other rose.** The lead averaged USD 2.41 [a] in 2024 and USD 0.69 [a] in 2026 so far. Plants are paid the D3 price itself, which has moved little since last year. [T1, S193, S25] (section 4)
 4. **Dairy gas leans on a tax credit that ends with 2029.** Without that credit, 45Z, Clean Energy's dairy plants lost money in the third quarter. Its plant in Texas cost about six times as much as WM's landfill plants for the same gas. With its investment tax credit sold, the rest comes back in about three years with 45Z and in 17 or more [a] without, at full output and another company's margin. In nine months it made half [a] of a year's output, and its own credits so far point to longer. [S37, S40, S39, S119, S57, S123, S72, S63] (section 3)
 5. **Profit moves much faster than the credit price.** A fall of 27% [a] in what Montauk is paid for a RIN would take all that its gas plants earned in the third quarter, after depreciation. By EPA's average the price has since fallen 8% [a]. [S25, T1] (section 3)
@@ -52,7 +52,7 @@ Sources: S25 and S39. Montauk's costs are all those of its RNG segment, Aemetis'
 
 **How much of the landfill margin rests on the RIN.** At 9.0 RINs an MMBtu, ten cents on the RIN is worth USD 0.90 [a]. A fall of USD 0.71 [a], or 27% [a], would take the whole USD 6.40, with no relief from royalties counted. EPA's average for the week of 23 November 2026 was USD 2.28, 8% [a] under its own average for the quarter. That is USD 1.80 [a] an MMBtu, or 28% [a] of the margin [T1, S25]. Montauk has cut its outlook for 2026 revenue over credit prices [S24].
 
-**The gas plants earned, the company's operations did not.** Montauk's RNG plants made USD 9,864 thousand in the quarter, but the company had an operating loss of USD 966 thousand. Its venture GreenWave (section 5) added USD 2,637 thousand and brought a profit before tax of USD 612 thousand [S25].
+**The gas plants earned, the company's operations did not.** Montauk's RNG plants made USD 9,864 thousand in the quarter, but the company had an operating loss of USD 966 thousand. Its venture GreenWave (section 5) added USD 2,637 thousand, for a profit before tax of USD 612 thousand [S25].
 
 **What the dairy credit does.** Aemetis says the government's new emissions model of 8 September 2026 raised the 45Z credit on its dairy gas from about USD 15 to about USD 62 an MMBtu, before the cost of selling it [S38]. It booked USD 20.1 million of credit in the quarter, about USD 11.0 million of it for the first half of the year; the rest is the USD 57.21 in the table [S39].
 
@@ -73,7 +73,7 @@ Sources: S25 and S39. Montauk's costs are all those of its RNG segment, Aemetis'
 | Aemetis [S38] | 2.45 | - | own sales |
 | WM [S45] | 2.32 | 2.56 | own sales, all federal fuel credits |
 
-WM's price fell 9% [a] while Montauk's rose 13% [a]. Montauk says it sells ahead.
+WM's price fell 9% [a] while Montauk's rose 13% [a].
 
 **What a plant costs to build,** by the output or capacity each page gives.
 
@@ -86,7 +86,7 @@ WM's price fell 9% [a] while Montauk's rose 13% [a]. Montauk says it sells ahead
 | Montauk Rumpke, a relocation, due 2029 [S25] | 70 to 90 | 7,500 a day | 26 to 33 |
 | Clean Energy South Fork, Texas, dairy, December 2025 [S119] | 85 | 2.6 million gallons | 262 |
 
-These are costs before any investment tax credit, which WM's plants can earn too [S44]. The dairy plant cost about six times as much as WM's landfill plants for the same gas, and 4 to 10 times [a] as much as Montauk's.
+These costs are before any investment tax credit, which WM's plants can earn too [S44]. The dairy plant cost about six times as much as WM's landfill plants for the same gas, and 4 to 10 times [a] as much as Montauk's.
 
 **South Fork after its own tax credit.** Clean Energy sold the plant's investment tax credit for USD 23.6 million, less USD 1.5 million of costs and, in the higher case, USD 4.0 million passed to an outside holder [S40]. That leaves USD 62.9 to 66.9 million [a], or USD 194 to 206 [a] for each MMBtu a year.
 
@@ -120,7 +120,7 @@ The 45Z credit is earned on fuel sold to 31 December 2029 [S63], three years fro
 | 2025 | 2.51 | 0.89 | 1.62 |
 | 2026, to 29 November | 2.41 | 1.72 | 0.69 |
 
-Source: T1, plain means of EPA's weekly averages, RINs of every year of making together.
+Source: T1, plain means of EPA's weekly averages, RINs of every year together.
 
 From 2024 to 2025 the gap shrank mostly because D3 fell; in 2026 because D6 rose by about nine tenths [a]. EIA's reason for the second is EPA's rule of March 2026, which raised the volumes of biofuel that must be blended [S193]. For 2025, now closed, a refiner could also use a waiver credit, priced by EPA in March 2026 at USD 1.91 [S103]. It met the cellulosic requirement alone, while a D3 RIN also counts toward two wider ones [S93].
 
@@ -197,7 +197,7 @@ Stations fell 20% [a] from their peak of 2016 to 2025, while D3 RINs grew 6.7 ti
 | EIA [T6, T7] | all gas in vehicles | 537 [a] | EIA's Natural Gas Annual, at EIA's heat of delivered gas |
 | The Transport Project, a trade association [S84] | all gas in vehicles; of it RNG, 755 | 806 | total: EIA's respondent system and a survey of its members; RNG: reports to EPA |
 
-EIA's figure for all gas is below EPA's for renewable gas alone, and both cannot be full counts. The requirement is settled in RINs, so section 5 rests on EPA's.
+EIA's figure for all gas is below EPA's for renewable gas alone, and both cannot be full counts. The requirement is settled in RINs, so section 5 uses EPA's.
 
 ### 4.5 California's credit
 
@@ -237,7 +237,7 @@ Sources: S201, S209, S210; S22 for the requirements. "Waiting" means still tied 
 | By the same proportion as 2025's grew after its November file | 1,376.0 | 16 above | 124 above |
 | By the same number of RINs, 328.6 [a] | 1,329.5 | 31 below | 77 above |
 
-**Reading one: about even on its own RINs, covered with those of 2025 by either count.** The year needs 12.8% [a] more than all of 2025 and was 14.2% [a] ahead to the end of November. But 2025, the first year of the new rule, may have settled late, which would make the first line of table 5b too high.
+**Reading one: about even on its own RINs, covered with those of 2025 by either count.** The year needs 12.8% [a] more than all of 2025 and was 14.2% [a] ahead to the end of November. But 2025, the new rule's first year, may have settled late, which would make table 5b's first line too high.
 
 **Table 5c. What is left from earlier years, million D3 RINs**
 
@@ -250,13 +250,13 @@ Sources: S201, S209, S210; S22 for the requirements. "Waiting" means still tied 
 | RINs of 2025 separated and not retired [S201] | 134.4 [a] | D3, same file, before what companies put off from 2025 |
 | Free after what was put off, the sum here | 108 [a] | see below |
 
-The deadline for 2025 was 1 October 2026 [S218]. The 134.4 million stands beside the 72.4 million, since both come before what companies put off, and roughly even so: the two were counted at different points and for slightly different classes. It is not to be set against the 17.3 million.
+The deadline for 2025 was 1 October 2026 [S218]. The 134.4 million stands beside the 72.4 million, both before what companies put off; even that is rough, since the two were counted at different points and for slightly different classes. It is not to be set against the 17.3 million.
 
 **The sum here.** On 31 August EPA freed an estimated 13.38 billion gallons of small refineries' fuel from the requirements of 2025 [S47]. The D3 standard of 2025, 0.71% of such fuel [S93], had been set as if no refinery would be exempt, and EPA wrote that it did "not plan to revise the percentage standards to account for such an exemption" [S215]. So about 95 million [a] D3 RINs were never owed. Take off the 4.7 million [a] by which 2025 fell short of its cut requirement, add the 17.3 million, and about 108 million [a] are free. This assumes fuel sales as EPA projected them and that every separated RIN can be used, and it leaves out exports. The other 27 million [a] of the 134.4 would then cover what companies put off again or met with waiver credits. They put off 55 to 60 million in each of 2023 and 2024 [S93].
 
 EPA carries its 17.3 million forward to 2026 and 2027, assuming no further gain or loss; that was in March, before the exemptions [S106].
 
-**What spare credits mean for the price.** A refiner that holds RINs of 2025 needs to buy fewer of 2026, so spare credits hold the D3 price down. EPA too says that RINs freed by exemptions could lower RIN prices and demand [S47]. How far is not known, nor how much of 2025 is still owed. Two rules limit it: at most 20% of a company's need may be met with the year before's RINs, and RINs of 2025 not used for 2026 expire [S47].
+**What spare credits mean for the price.** A refiner that holds RINs of 2025 needs to buy fewer of 2026, so spare credits hold the D3 price down. At stake is its lead over D6, USD 0.42 [a] in November, since a D3 RIN also serves wider requirements [S93]. EPA says that RINs freed by exemptions could lower RIN prices and demand [S47]. How far is not known, nor how much of 2025 is still owed. Two rules limit it: at most 20% of a company's need may be met with the year before's RINs, and RINs of 2025 not used for 2026 expire [S47].
 
 The percentages of 2026 and 2027 do allow for exemptions, 7.55 billion gallons a year [a], and EPA does not plan to revise them if there are more [S93]. Exemptions as large as those of 2025 would cut the D3 need of 2026 by another 46 million [a].
 
@@ -416,7 +416,7 @@ Amounts are in USD million. Totals count only amounts the cited pages state.
 | 8 September 2026 | Notice 2026-53 and the new emissions model | Dairy and swine manure get rates of their own; a farm's earlier practice can count [S63, S74] | In force; fuel sold by 31 December 2029 |
 | March 2026 | California's automatic tightening | First announcement on 15 May 2027, on 2026 data; a tighter schedule would follow on 1 January [S104] | Open |
 | 1 April 2026 | New Mexico's Clean Transportation Fuel Program | A credit market for low-carbon fuel; biomethane can apply [S91] | First period runs to 31 December 2027 |
-| In force | Oregon's Clean Fuels Program and Washington's Clean Fuel Standard | Credits for low-carbon fuel; Oregon names renewable natural gas, Washington gaseous fuels. Oregon asks for 20% less carbon than 2015 by 2030, Washington 45% less than 2017 by 2038 [S216, S217] | Clean Energy sells credits in all four states [S40] |
+| In force | Oregon's Clean Fuels Program and Washington's Clean Fuel Standard | Credits for low-carbon fuel; Oregon names renewable natural gas, Washington gaseous fuels. Oregon asks for 20% less carbon than 2015 by 2030, Washington 45% less than 2017 by 2038 [S216, S217] | Clean Energy earns credits in all four states [S40] |
 
 ## 9. The last twelve months, in order of weight
 

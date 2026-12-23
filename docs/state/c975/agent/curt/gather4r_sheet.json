@@ -1,0 +1,25 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Rondo Energy: is Private, today",
+   "url": "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy",
+   "said": "June 19, 2024 ... The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB). ... to have H&M as an investor and member of our Strategic Investor Advisory Board"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Rondo Energy: its named investors include Breakthrough Energy Ventures, Energy Impact Partners, SCG, Titan, Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr",
+   "url": "https://www.rondo.com/news-press/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization",
+   "said": "August 16, 2023 ... The financing brings together funding from current Rondo investors Breakthrough Energy Ventures, Energy Impact Partners, SCG, and Titan, industrial leaders including Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, and climate investors SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Rondo Energy: its latest funding round is Strategic investment, not disclosed, 2024-06-19, from H&M Group",
+   "url": "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy",
+   "said": "June 19, 2024 H&M Group invests in Rondo Energy to further strengthen their climate strategy ... The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB)."
+  }
+ ]
+}
