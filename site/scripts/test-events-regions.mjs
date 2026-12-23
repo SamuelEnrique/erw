@@ -234,10 +234,10 @@ try {
   const { html: ix } = await drawPage("../app/events/page.tsx", rowsOf);
   const line = (/<span data-regions-reached="elliott_2022"[\s\S]*?<span data-regions-reached-end="1">/.exec(ix) ?? [""])[0];
   const lf = figs(line);
-  ok(lf["reached|elliott_2022|n"] === "2" && lf["reached|elliott_2022|of"] === "12" && /Carolinas, Tennessee/.test(line) && /Default: 5 percent/.test(line) && /Source: EIA Form EIA-930/.test(line), "index: Elliott's row says 2 of 12 regions, names them, and gives the rule, its default and its source on hover");
+  ok(lf["reached|elliott_2022|n"] === "2" && lf["reached|elliott_2022|of"] === "11" && /Carolinas, Tennessee/.test(line) && /Default: 5 percent/.test(line) && /Source: EIA Form EIA-930/.test(line), "index: Elliott's row says 2 of 11 regions, names them, and gives the rule, its default and its source on hover");
   ok(/href="\/events\/elliott-2022#whole-country"/.test(line), "index: the row links to the section");
-  ok(pageText(line).includes(`(${N - 6} of ${N} hours)`) && /Not counted, the file holding no hour of their demand with its baseline in the window: Northwest\./.test(pageText(line)),
-    "index: a region's percent says on how many hours it rests where fewer than the window's, and a region left out is named");
+  ok(pageText(line).includes(`fewer than nine tenths of the window's hours of their demand: Southwest (${N - 6} of ${N}).`) && /Not counted, the file holding no hour of their demand with its baseline in the window: Northwest\./.test(pageText(line)),
+    "index: a region with fewer than nine tenths of the window's hours is named with its hours and not counted (session 30047), and a region left out is named");
 } finally { delete process.env.ERW_REGIONS_DIR; fs.rmSync(tmp, { recursive: true, force: true }); }
 
 console.log(`${n - failed} of ${n} passed`);

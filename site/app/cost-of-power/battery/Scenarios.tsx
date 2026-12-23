@@ -181,6 +181,8 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
   // "not held times" until then
   const noDebt = total !== null && cover === null;
   const contractWords = contracted ? <span data-headline-contract="1"> with {plain(a.cshare)} percent of its power contracted at USD {plain(a.cprice)} per kW-month,</span> : null;
+  // session 30047 (row C990-49): the figures are a model's run, not a battery's account, and the first sentence says so
+  const ran = x.strat === "foresight" ? "with perfect foresight of prices" : "on a schedule set by the day-ahead prices";
   const money = (perKw: number) => (v.units === "kw" ? <>USD {num(perKw)}<span className="ml-1 font-sans text-sm text-muted">per kW</span></> : <>{usd(perKw * scale)}</>);
   const none = <span className="text-muted">not held</span>;
   const payback = fl ? paybackYear(fl) : null;
@@ -211,11 +213,11 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
         {!l12 ? (
           <>A {size} battery in {gridName}: no twelve consecutive months are held, so there is no last-twelve-months figure.</>
         ) : model ? (
-          <>Over the last twelve months a {size} battery in {gridName} earned USD <V pre={key} s="l12_kw:total" v={kw} /> per kW, <V pre={key} s="l12_share:ancillary" v={share} /> percent
-            of it from ancillary services, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">did not earn its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={keyed} /> times).</span> : <>covered its debt <V pre={key} s="cover" v={cover} keyed={keyed} /> times.</>}</>
+          <>Over the last twelve months a {size} battery in {gridName} would have earned USD <V pre={key} s="l12_kw:total" v={kw} /> per kW {ran}, <V pre={key} s="l12_share:ancillary" v={share} /> percent
+            of it from ancillary services, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">would not have earned its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={keyed} /> times).</span> : <>would have covered its debt <V pre={key} s="cover" v={cover} keyed={keyed} /> times.</>}</>
         ) : (
-          <>Over the last twelve months a {size} battery in {gridName} earned USD <V pre={key} s="l12_kw:total" v={kw} keyed={false} /> per kW at a round-trip efficiency
-            of {plain(a.rte)} percent and at most {cycles}, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">did not earn its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={false} /> times).</span> : <>covered its debt <V pre={key} s="cover" v={cover} keyed={false} /> times.</>}</>
+          <>Over the last twelve months a {size} battery in {gridName} would have earned USD <V pre={key} s="l12_kw:total" v={kw} keyed={false} /> per kW {ran}, at a round-trip efficiency
+            of {plain(a.rte)} percent and at most {cycles}, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">would not have earned its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={false} /> times).</span> : <>would have covered its debt <V pre={key} s="cover" v={cover} keyed={false} /> times.</>}</>
         )}
       </p>
 

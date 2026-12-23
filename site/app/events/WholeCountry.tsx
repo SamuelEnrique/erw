@@ -63,13 +63,15 @@ export function RegionsReached({ event }: { event: string }) {
   } else {
     const rows = summarize(file).filter((r) => !REGIONS_HELD.includes(r.code));
     const hit = reached(rows);
-    const withDemand = rows.filter((r) => r.demand && r.demand.pct !== null);
+    const withDemand = rows.filter((r) => !r.short && r.demand && r.demand.pct !== null);
     // session 8470 (the real files): a region's percent says on how many hours it rests where that is fewer than the
     // window's, and a region left out of the count is named with the reason
     const n = file.hours.n;
     const list = withDemand.map((r) => `${r.name} ${signedPct(r.demand!.pct!)}${r.demand!.hours < n ? ` (${whole(r.demand!.hours)} of ${whole(n)} hours)` : ""}`).join("; ");
     const left = rows.filter((r) => !(r.demand && r.demand.pct !== null));
-    const leftWords = left.length ? ` Not counted, the file holding no hour of their demand with its baseline in the window: ${left.map((r) => r.name).join(", ")}.` : "";
+    const few = rows.filter((r) => r.short && r.demand && r.demand.pct !== null);  // session 30047: too few hours for a percent
+    const leftWords = (left.length ? ` Not counted, the file holding no hour of their demand with its baseline in the window: ${left.map((r) => r.name).join(", ")}.` : "")
+      + (few.length ? ` Not counted, the file holding fewer than nine tenths of the window's hours of their demand: ${few.map((r) => `${r.name} (${whole(r.hoursHeld)} of ${whole(n)})`).join(", ")}.` : "");
     body = (
       <>
         Reached <strong><N k={`reached|${event}|n`}>{String(hit.length)}</N></strong> of <N k={`reached|${event}|of`}>{String(withDemand.length)}</N> regions:{" "}
@@ -174,15 +176,17 @@ export function WholeCountry({ event, path, file, q, first, second, firstWhy }: 
     return s ? ` Its pairs in the table below, read as its imports, average ${signedWhole(s.pairs_mw)} MW against net imports of ${signedWhole(s.imports_mw)} MW over the ${whole(s.hours)} hours where its net imports and every one of its pairs are held: each pair's flow is one side's report (the first region's where held, else the second's), while net imports are the region's own report of its total interchange, so the two need not agree, and the file does not hold the other side's report.` : "";
   };
 
+  // session 30047 (row C990-53): a region holding under nine tenths of the window's hours gets no total, percent or highest hour
+  const few = (r: (typeof rows)[number]) => (r.short && r.hoursHeld > 0 ? `The file holds ${whole(r.hoursHeld)} of the window's ${whole(file.hours.n)} hours of demand for ${r.name}, fewer than nine tenths: too few for a figure of the whole window.` : null);
   const regionRows = rows.map((r) => ({
     key: r.code, highlight: r.code === a || r.code === b,
     cells: [
       <span key="n" data-wc-row={r.code} {...(r.isNew ? { "data-wc-new": "1" } : {})}><Link href={pick(r.code)} title={regionWords(r)}>{r.name}</Link></span>,
-      cell(r.code, r.demand ? <span title={againstTip(`${r.name}, demand`, r.demand)}><N k={`wc|${r.code}|demand_gwh`}>{gwh(r.demand.mwh)}</N></span> : null, `The file holds no hour of demand for ${r.name} with its baseline.`),
-      cell(r.code, r.demand && r.demand.pct !== null ? <span title={againstTip(`${r.name}, demand`, r.demand)}><N k={`wc|${r.code}|demand_pct`}>{signedPct(r.demand.pct)}</N></span> : null, `No baseline is held for ${r.name}'s demand.`),
-      cell(r.code, r.peak ? <N k={`wc|${r.code}|peak_mw`}>{whole(r.peak.mw)}</N> : null, `The file holds no hour of demand for ${r.name}.`),
-      cell(r.code, r.peak ? when(r.code, r.peak.at) : null, `The file holds no hour of demand for ${r.name}.`),
-      cell(r.code, r.peak && r.peak.base_mw !== null ? <N k={`wc|${r.code}|peak_base_mw`}>{whole(r.peak.base_mw)}</N> : null, `The baseline does not hold that hour for ${r.name}.`),
+      cell(r.code, !r.short && r.demand ? <span title={againstTip(`${r.name}, demand`, r.demand)}><N k={`wc|${r.code}|demand_gwh`}>{gwh(r.demand.mwh)}</N></span> : null, few(r) ?? `The file holds no hour of demand for ${r.name} with its baseline.`),
+      cell(r.code, !r.short && r.demand && r.demand.pct !== null ? <span title={againstTip(`${r.name}, demand`, r.demand)}><N k={`wc|${r.code}|demand_pct`}>{signedPct(r.demand.pct)}</N></span> : null, few(r) ?? `No baseline is held for ${r.name}'s demand.`),
+      cell(r.code, !r.short && r.peak ? <N k={`wc|${r.code}|peak_mw`}>{whole(r.peak.mw)}</N> : null, few(r) ?? `The file holds no hour of demand for ${r.name}.`),
+      cell(r.code, !r.short && r.peak ? when(r.code, r.peak.at) : null, few(r) ?? `The file holds no hour of demand for ${r.name}.`),
+      cell(r.code, !r.short && r.peak && r.peak.base_mw !== null ? <N k={`wc|${r.code}|peak_base_mw`}>{whole(r.peak.base_mw)}</N> : null, few(r) ?? `The baseline does not hold that hour for ${r.name}.`),
       cell(r.code, r.imports ? <span title={`${r.name}: net imports averaged ${signedWhole(r.imports.mean_mw)} MW over the window and ${signedWhole(r.imports.base_mean_mw)} MW in the baseline, over the ${whole(r.imports.hours)} hours both hold. Above zero the region imported; below zero it exported.${pairWords(r.code)}`}><N k={`wc|${r.code}|imports_mw`}>{signedWhole(r.imports.mean_mw)}</N></span> : null, `The file holds no net imports for ${r.name} with their baseline.`),
       cell(r.code, r.imports ? <N k={`wc|${r.code}|imports_base_mw`}>{signedWhole(r.imports.base_mean_mw)}</N> : null, `The file holds no net imports for ${r.name} with their baseline.`),
       cell(r.code, <span><N k={`wc|${r.code}|hours`}>{whole(r.hoursHeld)}</N> of {whole(file.hours.n)}</span>, ""),

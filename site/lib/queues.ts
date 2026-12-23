@@ -97,6 +97,14 @@ export function noneWithdrawn(view: View, minShare: number): boolean {
 /** The withdrawn requests of every year of a view (requests with no year entered are in no year, so not here). */
 export const withdrawnOf = (view: View) => Object.values(view.years).reduce((a, r) => a + r.requests_withdrawn, 0);
 
+/** Session 30047 (row C990-52): the operation year a reader's wait is told by: the newest a view holds, when it is the edition's last
+ *  year and rests on 30 dated requests or more. Otherwise null, and the median of every year held is told alone. */
+export const WAIT_ENOUGH = 30;
+export function newestWait(view: View, lastYear: number) {
+  const p = onYears(view).pop();
+  return p && p.year === lastYear && p.on_requests_dated >= WAIT_ENOUGH ? p : null;
+}
+
 /** Session 7545 (the read, row 2): the operation years of a view that hold a median, in order. */
 export const onYears = (view: View) => Object.entries(view.on).map(([y, r]) => ({ year: Number(y), ...r })).sort((a, b) => a.year - b.year);
 
