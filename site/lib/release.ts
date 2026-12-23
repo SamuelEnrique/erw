@@ -119,6 +119,9 @@ export const RELEASE: Record<string, Status> = {
   // session 238: Automated Analysis is Research, at /research; /analysis and the addresses under it are retired and redirect there (next.config.ts); its line stays so that an address typed by hand never reads as a page with no status
   "/analysis": "review",
   "/research": "review",
+  // session 30080: two cards whose figures hold the Texas commission's transmission charge; each has its own line so that it stays shut when /research opens
+  "/research/card/siting_gigawatt": "review",
+  "/research/card/siting_flexible": "review",
   "/ask": "review",
   "/ask/ercot": "review",  // session 92: Ask ERCOT, the reference version
   "/reports": "review",

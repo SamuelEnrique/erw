@@ -234,7 +234,10 @@ class TheHeldFiles(unittest.TestCase):
                 if isinstance(c, dict) and c.get("downloads"):
                     cards[c.get("card_id", f[:-5])] = sorted(v for v in c["downloads"].values() if v)
         cls.battery_downloads = ["/findings/" + x for k, v in cards.items() if WORDS.search(k) for x in v]
-        cls.open_downloads = ["/findings/" + x for k, v in cards.items() if not WORDS.search(k) for x in v]
+        # session 30080: the two cards that hold the Texas commission's transmission charge are shut too, with their files
+        shut = [k for k in cards if k in ("siting_gigawatt", "siting_flexible")]
+        cls.battery_downloads += ["/findings/" + x for k in shut for x in cards[k]]
+        cls.open_downloads = ["/findings/" + x for k, v in cards.items() if not WORDS.search(k) and k not in shut for x in v]
 
     def test_c_the_rule_and_the_matcher(self):
         self.assertIn("export const HELD_FILES = /", self.p)

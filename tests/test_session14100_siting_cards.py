@@ -7,8 +7,9 @@ again by their own generator (site/scripts/siting-card.mjs) on 6 December 2026 f
 zone table (ercot_zone_prices_history) still ends on 29 November 2026 and the last twelve whole months are 2025-11 to
 2026-10. The callouts' energy part was read a second time from that table's rows (LZ_SOUTH 34.86725, LZ_AEN 39.0095...,
 the day-ahead mean of 8,760 hours; HB_HUBAVG 34.5886... from ercot_all_hub_prices_history). This test holds the result:
-the name "Datacenters", no older name, the day they were computed, the page they name open to a reviewer, and the cards
-shown to one (neither matches lib/reviewer.ts NEVER). No network, no model, no build.
+the name "Datacenters", no older name, the day they were computed, and the page they name open to a reviewer. Since session
+30080 the cards are kept from a reviewer and a visitor (both match lib/reviewer.ts NEVER): their figures hold the Texas
+commission's transmission charge. No network, no model, no build.
 
     python -m unittest tests.test_session14100_siting_cards -v
 """
@@ -68,12 +69,13 @@ class TheTwoCards(unittest.TestCase):
         for k in ("saved_least_row", "saved_most_row", "lost_fewest_row", "lost_most_row", "hub_row"):
             self.assertTrue(f["numbers"][k].startswith("ercot:"), k)
 
-    def test_shown_to_a_reviewer(self):
-        # lib/researchhide.ts cardShown: a card is left out when its ids, title or tables match NEVER; these two are not
+    def test_kept_from_a_reviewer(self):
+        # lib/researchhide.ts cardShown: a card is left out when its ids, title or tables match NEVER; these two are, by id (session 30080)
         pat = never()
         for cid in CARDS:
             c = card(cid)
-            for part in (c["id"], c["card_id"], c["title"], " ".join(c["tables"])):
+            self.assertTrue(pat.search(c["card_id"]), cid)
+            for part in (c["title"], " ".join(c["tables"])):
                 self.assertIsNone(pat.search(part), f"{cid}: {part}")
             self.assertIsNone(re.search(r"batter|storage", f"{c['card_id']} {c['title']}", re.I), cid)
         # the page the cards name is open to a reviewer, under the name Datacenters
