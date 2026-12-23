@@ -23,7 +23,8 @@ class TheMonthAndTheSize(unittest.TestCase):
     def test_the_file_and_the_rule(self):
         f = json.loads(src("site", "data", "map.json"))
         self.assertGreater(f["vintages"]["queue"], f["vintage"], "the queue positions are of a later day than the units' month")
-        self.assertGreater(f["vintages"]["datacenter"], f["vintage"])
+        if f["kinds"][3]["rows"]:                       # session 30042: none while datacenter_facilities is held for a license
+            self.assertGreater(f["vintages"]["datacenter"], f["vintage"])
         page = src("site", "app", "map", "ProjectMap.tsx")
         self.assertIn("Math.min(18, Math.max(3, 2 + Math.sqrt(Math.max(mw ?? 0, 0)) * 0.2))", page)
         self.assertIn('symbol: "diamond", symbolSize: 9', page)
@@ -34,7 +35,7 @@ class TheMonthAndTheSize(unittest.TestCase):
         dec = src("site", "app", "map", "Decisions.tsx")
         self.assertIn("nothing since the inventory's month is in its units (the queue positions and the datacenters are of their own, later days, in the source line)", dec)
         page = src("site", "app", "map", "ProjectMap.tsx")
-        self.assertIn('<li className="text-muted">size: MW, above 25 MW (smaller rows and every datacenter at one size)</li>', page)
+        self.assertIn('<li className="text-muted">size: MW, above 25 MW (smaller rows{f.kinds[KIND.datacenter].rows ? " and every datacenter" : ""} at one size)</li>', page)
         note = src("docs", "methods", "energy_projects.md")
         self.assertNotIn("its area grows with its MW", note)
         self.assertIn("finding 5", note)

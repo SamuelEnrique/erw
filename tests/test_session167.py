@@ -93,7 +93,7 @@ class TheFile(unittest.TestCase):
         ids = self.f["id"][queue["start"]:queue["start"] + queue["rows"]]
         self.assertFalse([i for i in ids if i.split("_queue:")[0] in pm.QUEUE_HELD])
         for h in self.f["held"]:
-            self.assertIn(h["grid"], pm.QUEUE_HELD)
+            self.assertIn(h["grid"], set(pm.QUEUE_HELD) | {"datacenter"})               # session 30042: the datacenters' whole table
             if h["grid"] == "miso":
                 self.assertEqual(h["words"], "paused while terms are reviewed")
 

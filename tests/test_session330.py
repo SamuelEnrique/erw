@@ -19,7 +19,9 @@ class TheDownloads(unittest.TestCase):
         page = src("site", "app", "map", "page.tsx")
         self.assertIn("<TableDownloads tables={tab === \"queues\" ? [QUEUE_TABLE] : (mapJson as unknown as MapFile).tables} />", page)   # session 367: the Queues tab offers its own table
         tables = json.loads(src("site", "data", "map.json"))["tables"]
-        self.assertEqual(sorted(tables), sorted(["eia860m_operating_generators", "eia860m_planned_generators", "energy_projects", "datacenter_facilities"]))
+        # session 30042: datacenter_facilities is one of them only while no license holds it whole
+        held = json.loads(src("site", "data", "license_status.json"))["all"]["datacenter_facilities"].get("hold") == "whole"
+        self.assertEqual(sorted(tables), sorted(["eia860m_operating_generators", "eia860m_planned_generators", "energy_projects"] + ([] if held else ["datacenter_facilities"])))
 
     def test_each_storage_tab_offers_its_tables(self):
         page = src("site", "app", "storage", "page.tsx")

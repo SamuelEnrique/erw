@@ -51,7 +51,7 @@ export const MAP_DECISIONS: MapDecision[] = [
     def: "No point: every row. Both ends of the distance are counted in.",
     source: "The great-circle distance (the haversine formula) on a sphere of the Earth's mean radius, 3,958.8 miles; the read of 16 November 2026 (docs/reviews/map-read-2026-11-16.md, row 1)." },
   { key: "us-state", session: "session 167",
-    text: "A datacenter is drawn when the tracker places it in a US state. A facility abroad, or one no story names a state for, is counted in the file and not drawn.",
+    text: "A datacenter is drawn when the tracker's license is settled and it places the facility in a US state; until then the layer is held and says so under the map. A facility abroad, or one no story names a state for, is counted in the file and not drawn.",
     def: "The facilities with a US state.",
     source: "The table datacenter_facilities, its state column (docs/methods/datacenter_facilities.md)." },
   { key: "retired", session: "session 105",
