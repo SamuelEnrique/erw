@@ -2213,11 +2213,23 @@
      "day": "2026-12-22"
     }
    },
-   "owner": null,
+   "owner": {
+    "value": "Blackstone, CDPQ and Invenergy's management, named on 21 June 2023 as the owners of Invenergy Renewables Holdings LLC, the company that the release calls Invenergy",
+    "pages": [
+     "https://invenergy.com/2023/06/21/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners/"
+    ],
+    "said": "CHICAGO (June 21, 2023) ... funds managed by Blackstone Infrastructure Partners (“Blackstone”) have completed an approximately $1 billion equity investment in Invenergy Renewables Holdings LLC (“Invenergy” or “the company”) ... Invenergy’s ownership includes Blackstone, CDPQ and Invenergy management.",
+    "publisher": "Invenergy, 21 June 2023",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4s",
+     "day": "2026-12-23"
+    },
+    "as": "investors"
+   },
    "round": null,
    "gaps": [
-    "owner: the second reader marked what was found wrong: The cell quotes the release of January 2022 correctly and gives its date, but a later one on Invenergy's own site has overtaken it: on 21 June 2023 it said that Blackstone's funds had completed a further investment of about USD 1 billion, almost USD 4 billion in all, and that 'ownership includes Blackstone, CDPQ and Invenergy management'. Blackstone is thus an owner and no longer one that 'agreed to invest'. The holding in both releases is in Invenergy Renewables Holdings LLC, which the cell should say. Cite https://invenergy.com/2023/06/21/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners/",
-    "round: its home page and its release of 7 January 2022: no later round was looked for"
+    "round: not asked again: this fill is for the owners only"
    ],
    "leads": [],
    "role": {
@@ -2392,8 +2404,7 @@
  "gaps": [
   "Grid United: round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
   "GridUnity: status: its about, careers, lab and news pages, all read 22 December 2026: none says who owns it",
-  "Invenergy: owner: the second reader marked what was found wrong: The cell quotes the release of January 2022 correctly and gives its date, but a later one on Invenergy's own site has overtaken it: on 21 June 2023 it said that Blackstone's funds had completed a further investment of about USD 1 billion, almost USD 4 billion in all, and that 'ownership includes Blackstone, CDPQ and Invenergy management'. Blackstone is thus an owner and no longer one that 'agreed to invest'. The holding in both releases is in Invenergy Renewables Holdings LLC, which the cell should say. Cite https://invenergy.com/2023/06/21/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners/",
-  "Invenergy: round: its home page and its release of 7 January 2022: no later round was looked for",
+  "Invenergy: round: not asked again: this fill is for the owners only",
   "GridTracker: status: its about page and Interconnection.fyi, read 22 December 2026: neither says",
   "GridTracker: owner: the same pages: none is named",
   "GridTracker: round: the same pages: none is named",

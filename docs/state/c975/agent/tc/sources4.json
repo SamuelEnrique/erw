@@ -61,11 +61,15 @@
   "said": [
    "(Issued December 17, 2026) ... an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may: (1) request interconnection service at a level below its maximum facility output; (2) use existing procedures in the Tariff to accelerate the study of the interconnection service request if the request has no cost allocation for Network Upgrades and does not require further studies; (3) request provisional interconnection service; and/or (4) request Surplus Interconnection Service. ... the June 2026 Order is hereby modified and sustained",
    "On December 18, 2025, the Commission issued an order in the show cause proceeding in Docket No. EL25-49-000 ... The Commission also directed PJM to revise its Tariff to clarify that an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may ... (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026",
+   "(Issued December 17, 2026) ... Congress on December 9, 2026, passed S. 5848, a bill that makes certain technical changes to the Bipartisan American Affordability and Jobs Act of 2026, which has not yet been presented to the President for signature.",
+   "(Issued December 17, 2026) ... on November 16, 2026, PJM and the transmission owners filed FPA section 205 filings that involve Co-Located Load in Docket Nos. ER27-531- 000 and ER27-520-000, respectively. Those filings will be addressed in a subsequent order(s).",
    "(Issued December 17, 2026) ... (B) In response to the requests for rehearing, the June 2026 Order is hereby modified and sustained, as discussed in the body of this order. (C) The clarification requests of the June 2026 Order are hereby granted in part, as discussed in the body of this order. (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026"
   ],
   "claims": [
    "FERC stood by its rules for power plants that serve a load beside them on PJM's grid. As the order recalls, a developer of a new plant of that kind may ask for connection at less than the plant's full output, may have the study speeded up if the request carries no cost for network upgrades and needs no further studies, may ask for provisional interconnection service, and may ask for surplus interconnection service.",
    "FERC ordered these four ways in December 2025. It has now accepted PJM's third filing to put its orders into the rules, in effect from 16 April 2026.",
+   "Congress passed the bill on 9 December 2026. When FERC issued its order of 17 December 2026, the bill had not yet been presented to the President for signature.",
+   "FERC has yet to rule. In its order of 17 December 2026 it noted that PJM and its transmission owners each made a filing on 16 November 2026 that involves co-located load, and said that it would address them in a later order.",
    "FERC stood by the order on rehearing, granted some requests to make it clearer and accepted PJM's third compliance filing, in effect from 16 April 2026."
   ]
  },
@@ -143,6 +147,18 @@
    "ERCOT's audit found that 344 large loads, 180,072 MW in all, qualify for its Batch Zero study and disqualified 18 loads, 11,237 MW; of the qualified, 208 loads of 72,776 MW are base loads, which may go on to connect, and 136 loads of 107,296 MW must first be studied. The total includes 110 loads that are already running.",
    "The study of the qualified loads runs from April to October 2027 and its report is due on 8 October 2027.",
    "After an audit, ERCOT told the Commission that connections of qualified base loads resume, that the Batch Zero study report is due on 8 October 2027 and that the final transmission plan is due on 6 March 2028."
+  ]
+ },
+ "S198": {
+  "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5848enr/html/BILLS-119s5848enr.htm",
+  "title": "S. 5848, technical changes to the Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+  "publisher": "",
+  "read": "2026-12-23",
+  "said": [
+   "[S. 5848 Enrolled Bill (ENR)] ... To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act ... (g) Transmission Permitting.--Section 216 of the Federal Power Act (16 U.S.C. 824p) (as amended by section 2101 ... (h) FERC Pricing Policy for Transmission Services Provided by Public Utilities and Transmitting Utilities.--Section 2107(a)(2)(E) ... The term `computational load site' does not include-- ... a facility or any equipment that is primarily used to provide-- ... wireline or mobile Internet access ... cable service ... or telecommunications service"
+  ],
+  "claims": [
+   "Congress passed S. 5848, which makes technical changes to the Bipartisan American Affordability and Jobs Act of 2026. Among the sections it amends are 2101, on permits for transmission lines, and 2107, on what data centers pay for transmission service. It keeps sites used mainly for Internet access, cable or telecommunications service out of the Act's term for a data center, \"computational load site\". The text mentions neither the connection of power plants to the grid nor access to grid data."
   ]
  },
  "S7": {
@@ -358,6 +374,20 @@
    "The new process cannot start until FERC approves it. On PJM's planned dates it would open in late November 2027, take applications for its first round until August 2028 and finish that round in 2029. The requests in PJM's second cycle would be withdrawn, and their developers could submit them again under the new process."
   ]
  },
+ "S27": {
+  "url": "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261201-board-response-to-flexibility-providers-letter-re-load-flexibility-and-pjms-show-cause-response.pdf",
+  "title": "PJM's letter to flexibility providers on its show cause response, 1 December 2026",
+  "publisher": "PJM Interconnection (a letter of its chief executive)",
+  "read": "2026-12-23",
+  "said": [
+   "December 1, 2026 ... Large Load Show Cause Order in Docket No. EL26-67 and Co- Located Load Rehearing and Compliance Order in Docket No. EL25-49-002. ... PJM filed its responses to FERC on November 16 in the referenced dockets",
+   "December 1, 2026 ... PJM intends to further address these issues through its Interim Resource Adequacy Services (IRAS) refiling, which is expected to be submitted to FERC in early 2027."
+  ],
+  "claims": [
+   "PJM filed its responses to two FERC orders: the order of the large load show cause case, Docket EL26-67, and the order on co-located load in Docket EL25-49.",
+   "PJM said that it expects to file a revised version of the rejected plan with FERC early in 2027."
+  ]
+ },
  "S16": {
   "url": "https://isonewswire.com/2026/11/13/iso-ne-files-proposal-with-ferc-to-address-large-loads/",
   "title": "ISO-NE files proposal with FERC to address large loads",
@@ -555,18 +585,6 @@
   ],
   "claims": [
    "FERC accepted PJM's definition of a large load and a registry of such loads, but rejected the rest of its interim plan, including curtailment and a duty to bring new capacity."
-  ]
- },
- "S27": {
-  "url": "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261201-board-response-to-flexibility-providers-letter-re-load-flexibility-and-pjms-show-cause-response.pdf",
-  "title": "",
-  "publisher": "PJM Interconnection (a letter of its chief executive)",
-  "read": "2026-12-22",
-  "said": [
-   "December 1, 2026 ... PJM intends to further address these issues through its Interim Resource Adequacy Services (IRAS) refiling, which is expected to be submitted to FERC in early 2027."
-  ],
-  "claims": [
-   "PJM said that it expects to file a revised version of the rejected plan with FERC early in 2027."
   ]
  },
  "S28": {
@@ -1166,6 +1184,18 @@
    "FERC issued six show cause orders, one to each of the electric markets under its jurisdiction; in the one to PJM it said, citing its April order, that it must now take further action.",
    "FERC accepted the Southwest Power Pool's study process for high impact large loads and a new, faster interconnection route for power plants built to serve such a load nearby.",
    "The changes to the tariff are accepted."
+  ]
+ },
+ "S199": {
+  "url": "https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf",
+  "title": "",
+  "publisher": "California ISO, filing with FERC in Docket ER27-532",
+  "read": "2026-12-23",
+  "said": [
+   "November 16, 2026 ... Large Loads Tariff Amendment Response to Order to Show Cause ... The CAISO has committed to examining electrically proximate co-location in an upcoming stakeholder initiative ... The CAISO thus believes its tariff is just and reasonable at this time without provisions allowing an interconnection customer to “co-locate” or otherwise be studied with an electrically proximate large load. ... the CAISO requests that the Commission accept the tariff revisions contained in this filing effective February 16, 2027"
+  ],
+  "claims": [
+   "The California ISO answered on 16 November 2026 with proposed rule changes, which it asks FERC to put into effect from 16 February 2027. It proposed no connection service for a plant that is close to a large load but not at the same site. It believes its rules are just and reasonable without one at this time, and has committed to examine the matter in a later round of talks with those concerned."
   ]
  },
  "S63": {
@@ -2598,6 +2628,18 @@
   "claims": [
    "Invenergy, role: A developer, owner and operator of power plants in North America, with more than 26 GW under operation (as of 2026-12-22)",
    "Invenergy, status: Private"
+  ]
+ },
+ "S200": {
+  "url": "https://invenergy.com/2023/06/21/invenergy-announces-1-billion-follow-on-investment-from-blackstone-infrastructure-partners/",
+  "title": "",
+  "publisher": "Invenergy, 21 June 2023",
+  "read": "2026-12-23",
+  "said": [
+   "CHICAGO (June 21, 2023) ... funds managed by Blackstone Infrastructure Partners (“Blackstone”) have completed an approximately $1 billion equity investment in Invenergy Renewables Holdings LLC (“Invenergy” or “the company”) ... Invenergy’s ownership includes Blackstone, CDPQ and Invenergy management."
+  ],
+  "claims": [
+   "Invenergy, owner: named investors: Blackstone, CDPQ and Invenergy's management, named on 21 June 2023 as the owners of Invenergy Renewables Holdings LLC, the company that the release calls Invenergy"
   ]
  },
  "S188": {

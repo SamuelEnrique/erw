@@ -1,0 +1,30 @@
+{
+ "by": "second reader, diesel 3b",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.round": {
+   "mark": "right",
+   "why": "Sixth Street bought shares; how much of the money was new to Kpler is not said."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": "The page gives the legal form of the parent, Fleet Bidco; the register's overview of 01642534 gives Argus Media itself as an active 'Private limited Company'. The words 'closely held' are on none of the register's pages opened."
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": "The page cited does not name Argus. The link stands on five other pages of the register, each opened today and each showing an active holder of 75% or more: 01642534 (Argus Media) to 10136815, 10201754, 10201437, 10136400 and then 10201446 (Fleet Finco). Cite 01642534 beside it."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": "The ship handed over in October, the Ardmore Endeavour, was an MR; Ardmore's fleet page lists 23 ships today, 17 of them MR."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

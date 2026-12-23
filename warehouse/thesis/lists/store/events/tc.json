@@ -456,6 +456,55 @@
    }
   },
   {
+   "date": "2026-12-09",
+   "what": "Congress passed S. 5848, which makes technical changes to the Bipartisan American Affordability and Jobs Act of 2026. Among the sections it amends are 2101, on permits for transmission lines, and 2107, on what data centers pay for transmission service. It keeps sites used mainly for Internet access, cable or telecommunications service out of the Act's term for a data center, \"computational load site\". The text mentions neither the connection of power plants to the grid nor access to grid data.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "U.S. Congress; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5848enr/html/BILLS-119s5848enr.htm",
+     "title": "S. 5848, technical changes to the Bipartisan American Affordability and Jobs Act of 2026, as enrolled",
+     "page_age": "",
+     "passages": [
+      "[S. 5848 Enrolled Bill (ENR)] ... To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act ... (g) Transmission Permitting.--Section 216 of the Federal Power Act (16 U.S.C. 824p) (as amended by section 2101 ... (h) FERC Pricing Policy for Transmission Services Provided by Public Utilities and Transmitting Utilities.--Section 2107(a)(2)(E) ... The term `computational load site' does not include-- ... a facility or any equipment that is primarily used to provide-- ... wireline or mobile Internet access ... cable service ... or telecommunications service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4s",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "[S. 5848 Enrolled Bill (ENR)] ... To make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act ... (g) Transmission Permitting.--Section 216 of the Federal Power Act (16 U.S.C. 824p) (as amended by section 2101 ... (h) FERC Pricing Policy for Transmission Services Provided by Public Utilities and Transmitting Utilities.--Section 2107(a)(2)(E) ... The term `computational load site' does not include-- ... a facility or any equipment that is primarily used to provide-- ... wireline or mobile Internet access ... cable service ... or telecommunications service",
+   "checked": {
+    "by": "second reader, tc 4s",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "Congress passed the bill on 9 December 2026. When FERC issued its order of 17 December 2026, the bill had not yet been presented to the President for signature.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+    ],
+    "said": "(Issued December 17, 2026) ... Congress on December 9, 2026, passed S. 5848, a bill that makes certain technical changes to the Bipartisan American Affordability and Jobs Act of 2026, which has not yet been presented to the President for signature.",
+    "publisher": "Federal Energy Regulatory Commission, order of 17 December 2026, footnote 17",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4s",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-12-07",
    "what": "ERCOT's Board voted unanimously to recommend PGRR146, a rule that would run its stability assessment every four months instead of every three; a new large generator must be in an assessment before it first connects, and one hoping to connect from January to April would have to qualify by the 1 July before.",
    "kind": "market design or grid operator's rule",
@@ -1212,6 +1261,55 @@
     "checked": {
      "by": "second reader, tc_v13",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "what": "PJM filed its responses to two FERC orders: the order of the large load show cause case, Docket EL26-67, and the order on co-located load in Docket EL25-49.",
+   "kind": "market design or grid operator's rule",
+   "rank": 2,
+   "parties": "PJM Interconnection; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20261201-board-response-to-flexibility-providers-letter-re-load-flexibility-and-pjms-show-cause-response.pdf",
+     "title": "PJM's letter to flexibility providers on its show cause response, 1 December 2026",
+     "page_age": "",
+     "passages": [
+      "December 1, 2026 ... Large Load Show Cause Order in Docket No. EL26-67 and Co- Located Load Rehearing and Compliance Order in Docket No. EL25-49-002. ... PJM filed its responses to FERC on November 16 in the referenced dockets"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4s",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "December 1, 2026 ... Large Load Show Cause Order in Docket No. EL26-67 and Co- Located Load Rehearing and Compliance Order in Docket No. EL25-49-002. ... PJM filed its responses to FERC on November 16 in the referenced dockets",
+   "checked": {
+    "by": "second reader, tc 4s",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "FERC has yet to rule. In its order of 17 December 2026 it noted that PJM and its transmission owners each made a filing on 16 November 2026 that involves co-located load, and said that it would address them in a later order.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+    ],
+    "said": "(Issued December 17, 2026) ... on November 16, 2026, PJM and the transmission owners filed FPA section 205 filings that involve Co-Located Load in Docket Nos. ER27-531- 000 and ER27-520-000, respectively. Those filings will be addressed in a subsequent order(s).",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4s",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3080,7 +3178,7 @@
      "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 4r",
+      "by": "second reader, tc 4s",
       "day": "2026-12-23"
      }
     },
@@ -3107,11 +3205,23 @@
    "read": "2026-12-23",
    "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction",
    "checked": {
-    "by": "second reader, tc 4r",
+    "by": "second reader, tc 4s",
     "day": "2026-12-23"
    },
    "state": {
-    "is": "not known"
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The California ISO answered on 16 November 2026 with proposed rule changes, which it asks FERC to put into effect from 16 February 2027. It proposed no connection service for a plant that is close to a large load but not at the same site. It believes its rules are just and reasonable without one at this time, and has committed to examine the matter in a later round of talks with those concerned.",
+    "pages": [
+     "https://www.caiso.com/documents/nov-16-2026-tariff-amendment-large-loads-er27-532.pdf"
+    ],
+    "said": "November 16, 2026 ... Large Loads Tariff Amendment Response to Order to Show Cause ... The CAISO has committed to examining electrically proximate co-location in an upcoming stakeholder initiative ... The CAISO thus believes its tariff is just and reasonable at this time without provisions allowing an interconnection customer to “co-locate” or otherwise be studied with an electrically proximate large load. ... the CAISO requests that the Commission accept the tariff revisions contained in this filing effective February 16, 2027",
+    "publisher": "California ISO, filing with FERC in Docket ER27-532",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4s",
+     "day": "2026-12-23"
+    }
    }
   },
   {
@@ -6551,7 +6661,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2026-06-18 The Federal Energy Regulatory Commission (FERC) issued six orders: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",
