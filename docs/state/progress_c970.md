@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 46 (the last at 19:40 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 52 (the last at 22:39 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 47 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 53 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -362,3 +362,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 18:41 GitHub's daily run ended (main `f254b0f2fd`); `runs/c970/resume.sh <run id> 45 51 75` waited for it, set the void gates aside, merged main into 46,
   gated it and started the driver. **The next day the same way:** `resume.sh <that day's run id> <last live> <last void gate> <last>`, after the pause.
 - 19:54 The nightly run took the lock at 18:03 and is at its regional tables. The health gate is green on GitHub's run of 23 December.
+- 22:39 Landings 47 to 52 are live, 0 differences each.
+- 22:36 The nightly run's two long forecast steps ended: demand 73 minutes (144 the night before), days ahead 58 (124). It is the first run at normal
+  priority. No step has failed.
+- 22:56 **The drive dipped to 8.8 GB for some minutes and came back to 17.2 GB.** Measured: SearchIndexer.exe wrote 1.6 GB in 15 seconds and 337 GB
+  since it started. Its index is rebuilt as the nightly run and the gates write their files. The setting is Samuel's by hand (the rulings of 17 December).
+  Nothing was deleted. The driver starts nothing under 14 GB.
