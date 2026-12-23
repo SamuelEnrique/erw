@@ -234,3 +234,6 @@ Each can be undone with one commit, or as said.
     waited; now the two cards alone stay shut. Undo: revert session 30080.
 61. **The LNG export report has a page, for your internal view only** (the old laptop's row C985-1): `/thesis/us-lng-export-terminals`. A visitor is told it does not
     exist, and nothing links to it. Whether visitors see it is still yours to say. I changed two lines so that the site builds. Undo: revert landing 72.
+62. **Two things that would have opened by themselves with other pages are shut or blanked.** The licensing record would have opened with Data. One question of
+    the problem set of 15 October printed price figures of ISO-NE, MISO and NYISO, and would have opened with the problem sets; it now reads "license
+    needed" there. EIA's public figures stay. Undo: revert sessions 30082 and 30083.
