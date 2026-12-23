@@ -71,7 +71,7 @@ The prices below fall on different days, so they are not added down the column.
 
 The last line is what was left, against Brent, for the voyage, the trader and any difference in quality. The voyage alone can be more. Trafigura, a trading house, says the shortage of ships took the cost from the US Gulf to China to about USD 30 at its peak, around ten times the level before the war [S10]. At such a rate the gap does not cover the voyage to Asia. Nor did it decide alone who bought: in May it was USD 5.41 [T3], and Japan and South Korea took 1,913 thousand barrels a day [a], their most of any month from April to September [S20]. The exported crude is a mixture of grades, so the table compares averages and not one cargo.
 
-**The gap can also close in days.** Brent at USD 101.36 stood 17.15 [a] above WTI on 8 December, a day after it had stood 11.61 [a] above, and 5.37 [a] above on the 11th [T6].
+**The gap can also close in days.** Brent at USD 101.36 stood 17.15 [a] above WTI on 8 December, and 5.37 [a] above on the 11th [T6].
 
 **A new well has room now, about half of what November's average gave. At the end of 2027 the average one in the Permian has little by EIA's forecast, and a large firm's has more.** Firms gave these break-evens in March: USD 67 on average in the Permian, up from 65 a year before; and, across all regions, 59 for large firms, those that produce 10,000 barrels a day or more, and 68 for small ones [S79]. Set them against WTI at Cushing:
 
@@ -111,7 +111,7 @@ Frontline says each of its very large carriers must earn about USD 24,100 a day 
 | Enbridge, Gulf Coast and other systems, its adjusted earnings before interest, tax and depreciation, CAD million [S164] | 424 | 417 | 1,496 | 1,304 | Down 12.8% [a] |
 | Plains All American, its share of profit in companies it does not control, USD million [S37] | 96 | 85 | 292 | 263 | Long-haul contract rates reset to the market in 2025 |
 
-Each row is the company's own measure, not to be ranked against the others. The surge came in the second quarter, so the nine months hold it; the third quarter's exports were 1.7% [a] below those of a year before [T1]. Energy Transfer lays its trading gain to market conditions, and expects to give back USD 100 million of it as losses on derivatives [S33]; its crude trading serves mainly the US Midcontinent [S100]. Its terminals handled less in the third quarter than a year before, as customers sent less through those on the Gulf Coast [S33]. Gibson's pipelines and tanks earned a record CAD 177 million in the third quarter, 23 million more than a year before, mainly because of its Chauvin assets; the page does not show Gateway by itself [S48].
+Each row is the company's own measure, not to be ranked against the others. The surge came in the second quarter, so the nine months hold it; the third quarter's exports were 1.7% [a] below those of a year before [T1]. Energy Transfer lays its trading gain to market conditions, and expects to give back USD 100 million of it as losses on derivatives [S33]; its crude trading serves mainly the US Midcontinent [S100]. Its terminals handled less in the third quarter than a year before, as customers sent less through those on the Gulf Coast [S33].
 
 Volume rose at some docks. Gateway moved 760 thousand barrels a day so far in 2026 against 670 thousand in 2025 [S36], and Enterprise's marine terminals 974 thousand over nine months against 757 thousand [S42]. Enterprise's Houston Ship Channel terminal comes nearest to showing what a dock keeps: USD 6 million more in the third quarter on 163 thousand barrels a day more [S42], or about USD 0.40 a barrel [a]. That is its extra margin of every kind, not a price for loading.
 
@@ -278,8 +278,6 @@ Is there room at the docks, and are there barrels to send?
 
 ### The offshore ports, as one story
 
-An offshore port fills the largest ships whole, from a buoy or a platform in deep water, without the transfer at sea that most docks need.
-
 **Two were planned off the same county in Texas.** SPOT, of Enterprise Products, held a license from April 2024 [S5]. Texas GulfLink, of Sentinel Midstream, was approved on 14 February 2025 [S54], got its air permit that September [S91], was announced as licensed on 3 February 2026 [S88], and said on 5 May that construction would begin at once [S68].
 
 **On 12 August a federal court vacated GulfLink's approval.** The law allows one port to an application area, and the area must take in the port's pipeline. The Maritime Administration had drawn GulfLink's area without its pipeline. Drawn properly, it would have crossed the pipeline SPOT planned, so a second port had been approved where the law allows one [S54]. The judgment took effect on 30 October [S38].
@@ -313,11 +311,11 @@ An offshore port fills the largest ships whole, from a buoy or a platform in dee
 | April to June 2026, average [a] | 5,356 | 2,384 | 2,972 |
 | September 2026 | 4,098 | 2,178 | 1,920 |
 
-In the second quarter the port exported 192 thousand barrels a day [a] more than a year before, which was 11.8% [a] of the country's rise. Over nine months its exports fell by 0.7% [a] while the country's rose by 13.5% [a]. The last column comes from two counts made in different ways, so it shows a direction. The companies agree with the direction: Enterprise's docks handled more [S42], and Energy Transfer says releases from the reserve and demand for exports lifted its Gulf Coast terminals over nine months [S33].
+In the second quarter the port exported 192 thousand barrels a day [a] more than a year before, which was 11.8% [a] of the country's rise. Over nine months its exports fell by 0.7% [a] while the country's rose by 13.5% [a]. The last column comes from two counts made in different ways, so it shows a direction. Energy Transfer says releases from the reserve and demand for exports lifted its Gulf Coast terminals over nine months [S33].
 
 **The port's autumn is level too.** It exported 2,297 thousand barrels a day in October, 3.1% [a] more than a year before, and 2,145 thousand in November, 3.3% [a] less [S35].
 
-**An offshore port is built for the largest ships, and at Gateway their share of the ships fell while its volume rose.** Very large carriers were 60% of the ships it loaded in 2025 and 47% so far in 2026, and Aframaxes went from 12% to 23%, while the terminal's volume rose 13.4% [a] [S36]. The page does not give the number of ships, so it does not show that fewer of the largest came. At Ingleside 2 of 4 berths can take very large carriers [S65].
+**An offshore port is built for the largest ships, and at Gateway their share of the ships fell while its volume rose.** Very large carriers were 60% of the ships it loaded in 2025 and 47% so far in 2026, and Aframaxes went from 12% to 23%, while the terminal's volume rose 13.4% [a] [S36]. The page does not give the number of ships, so it does not show that fewer of the largest came.
 
 ### Barrels: where the record came from
 
@@ -359,8 +357,6 @@ The rise of 103.2 million barrels [a] is less than half of what is owed. Refilli
 **If EIA is right, the rivals return before the reserve starts to refill.** It has output in the Middle East outside Iran back at its average from before the war by the end of June 2027, and world stocks growing by 3.4 million barrels a day in the first half [S9]. The buyers who turned to US barrels would then have their old supply back.
 
 ## 6. Who is where
-
-"Listed" means the company's shares or units trade on a public exchange.
 
 ### Wells and long pipelines
 
@@ -423,7 +419,7 @@ The rise of 103.2 million barrels [a] is less than half of what is owed. Refilli
 
 Of these private data and tool companies the pages cited show two that took new money in the twelve months: Vortexa, as debt, and Applied Impact Robotics. How much of Kpler's sale was new money is not given.
 
-**Where the young companies earn.** They sell to the owners of tanks and pipelines and to traders. Robots inspect a tank while it stays in use: Marathon Petroleum uses Square Robot's and put money into the company [S129]. Software runs the pumps of a pipeline: ONEOK, which owns pipelines, is an investor in CruxOCM [S131]. Voyager Portal handles the paperwork of voyages and the charges for delay [S115], and Vortexa sells data on cargoes and freight to traders and charterers [S77].
+**Where the young companies earn.** They sell to traders and to the owners of tanks and pipelines, and some customers are also investors. Marathon Petroleum uses Square Robot's robots and put money into the company [S129]; ONEOK, which owns pipelines, is an investor in CruxOCM [S131]. Vortexa sells data on cargoes and freight to traders and charterers [S77].
 
 **Who sells the barrels abroad.** The public counts are by country and not by seller. The pages cited show two sellers: EOG, a producer [S108], and Trafigura, a trading house that ships US crude to Europe and Asia [S10]. What the large oil companies and the other trading houses each export is not given on them.
 
@@ -432,7 +428,7 @@ Of these private data and tool companies the pages cited show two that took new 
 | Kind | Who, and for what | USD | Date | Source |
 |---|---|---|---|---|
 | Purchase, agreed, not closed | Enbridge, Tallgrass's crude business: 75% of Pony Express, 51% of Powder River Gateway, about 8.4 million barrels of tanks | 2.55 billion, cash | 9 September 2026 | [S51] |
-| Purchase, closed | Enbridge, Salt Creek Midstream's Permian gathering lines | agreed at 600 million, about 625 million paid at closing; the filing does not say why they differ | 26 August, closed 9 October 2026 | [S165] [S166] |
+| Purchase, closed | Enbridge, Salt Creek Midstream's Permian gathering lines | agreed at 600 million; about 625 million paid, a difference the filing does not explain | 26 August, closed 9 October 2026 | [S165] [S166] |
 | Purchase, closed | Plains All American, Silver Creek, which gathers crude and pipes it inland in Wyoming | about 585 million | 1 October 2026 | [S37] |
 | Purchase, closed | FTAI Infrastructure's Jefferson unit, USD Group's Port Arthur crude terminal, about 50,000 barrels a day by rail, and half of a unit in Alberta | 255 million, debt included | 16 November 2026 | [S49] [S50] |
 | Ships | Frontline, nine new very large carriers from the seller, affiliates of Hemen | 1,224.0 million | January 2026 | [S23] |
@@ -471,17 +467,14 @@ Of these private data and tool companies the pages cited show two that took new 
 2. **April and May.** US exports passed 5.5 million barrels a day for the first time, then fell to 3,556 thousand in July [S19].
 3. **11 March to 29 October.** The government awarded on loan 172 million barrels from the strategic reserve [S82] [S39].
 4. **October to December.** Brent averaged USD 124 in October, the highest month since the war began [S24], and 96 in November [S9].
-5. **January to September.** Imports from Venezuela went from 200 thousand barrels a day in January to 683 thousand in September [S156].
-6. **12 August to 18 December.** Texas GulfLink lost its approval in court [S54], SPOT gave up its license [S5], and GulfLink's area was opened to rivals [S1].
-7. **23 November.** The Federal Trade Commission asked for more on Enbridge's purchase of Tallgrass's crude lines; the companies now expect it to close in 2027 [S163].
-8. **16 July to 1 October.** Blue Marlin had its final environmental statement [S55] and draft air permits [S47]; for November, section 5.
-9. **February to November.** Private buyers gathered very large carriers, by DHT's account [S160] [S27].
-10. **17 June.** The United States and Iran signed a memorandum to reopen the strait [S59]; it broke down [S10].
+5. **12 August to 18 December.** Texas GulfLink lost its approval in court [S54], SPOT gave up its license [S5], and GulfLink's area was opened to rivals [S1].
+6. **23 November.** The Federal Trade Commission asked for more on Enbridge's purchase of Tallgrass's crude lines; the companies now expect it to close in 2027 [S163].
+7. **February to November.** Private buyers gathered very large carriers, by DHT's account [S160] [S27].
+8. **17 June.** The United States and Iran signed a memorandum to reopen the strait [S59]; it broke down [S10].
 
 ## 10. What is not known
 
 - **How much of the record was the government's oil.** EIA names the causes of the fall in stocks (section 5) and not which barrels sailed.
-- **How fast the 216 million barrels return,** and in what crude. EIA's path brings back less than half by the end of 2027.
 - **Whether the docks can hold the pace of April and May.** No page cited gives the Gulf's capacity as a whole.
 - **What an offshore port could charge.** Its gain is the transfer at sea it saves, which adds loading time, traffic and expense [S54]. A first measure: International Seaways took USD 36.5 million [a] from lightering in 2025 for 333 jobs [a], about USD 110,000 a job [a], nearly all without the smaller ships [S112]. No page cited gives a rate for that transfer, or any terminal's charge.
 - **Who would ship through one.** Neither Blue Marlin's nor Texas GulfLink's customers are given on the pages cited, nor a decision to invest in Blue Marlin.
