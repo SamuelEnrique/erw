@@ -9159,7 +9159,7 @@
      "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng 6b",
+      "by": "second reader, rng 6c",
       "day": "2026-12-23"
      }
     }
@@ -9171,11 +9171,23 @@
    "read": "2026-12-23",
    "said": "From 2015 ... through 2018, the price of these RINs was very closely related to the sum of the D5 RIN price plus the price of the cellulosic waiver credit (CWC). ... The slight discount for D3 RINs (as opposed to the combination of a CWC and a D5 RIN) is also as expected",
    "checked": {
-    "by": "second reader, rng 6b",
+    "by": "second reader, rng 6c",
     "day": "2026-12-23"
    },
    "state": {
-    "is": "not known"
+    "is": "final",
+    "date": "2026-03",
+    "what": "In 2019 the average D3 price fell to near the D5 price, and to the end of 2022 it stayed between the D5 price and that of a D5 RIN and a waiver credit together. No waiver credits were offered for 2023. D3 was about USD 3 from mid-2023 to December 2024, above the two together for part of 2024, then fell back below them, to just under USD 2.50 for most of 2025.",
+    "pages": [
+     "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf"
+    ],
+    "said": "The average D3 RIN price fell to near the D5 RIN price, before slowly increasing relative to the D5 RIN price starting in the second half of 2019 and remaining between the D5 RIN price and the D5 plus CWC price through the end of 2022 ... in June 2023 D3 RIN prices returned to about $3 per RIN ... D3 RINs remained around $3 per RIN until December 2024 ... D3 RIN prices dropped to just under $2.50 per RIN for most of 2025 ... One of the few periods during which D3 RIN prices exceeded the CWC plus D5 RIN prices was in 2024 ... CWCs were not available in 2023 ... Shortly after this proposal cellulosic RIN prices dropped below the price of the CWC + D5 RIN price, consistent with the historic trends",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6c",
+     "day": "2026-12-23"
+    }
    }
   },
   {
@@ -11237,7 +11249,6 @@
  "passes": [],
  "gaps": [
   "2026-11-09 OPAL Fuels' adjusted earnings for the third quarter of: told once, and no later held line says where it stands",
-  "2026-03 EPA tied the price of cellulosic (D3) RINs to: told once, and no later held line says where it stands",
   "2022-12-28 bp completed its purchase of Archaea Energy, a maker: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
