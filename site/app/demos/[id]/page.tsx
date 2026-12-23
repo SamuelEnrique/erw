@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { demoOf } from "@/lib/demos";
+import { untilLive } from "@/lib/release";
 import { DemoVideo } from "../DemoVideo";
 import { ToolLink } from "../ToolLink";
 
@@ -10,7 +11,8 @@ import { ToolLink } from "../ToolLink";
 // 30 November 2026 (the owner's instruction, session 11808), with no link into the tool for them.
 export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
-  return { title: demoOf((await params).id)?.title ?? "Demos", robots: { index: false, follow: false } };
+  const { id } = await params;
+  return untilLive(`/demos/${id}`, { title: demoOf(id)?.title ?? "Demos", robots: { index: false, follow: false } });
 }
 
 export default async function OneDemo({ params }: { params: Promise<{ id: string }> }) {

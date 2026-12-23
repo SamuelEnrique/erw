@@ -1,5 +1,5 @@
 """Session 30064 (row C990-4 of the launch audit): a page's tag asking search engines to stay away ends when its release line
-says live, and not before; no page's tag changes while every line says review. The four demos keep theirs."""
+says live, and not before; no page's tag changes while its line says review. The four demos follow theirs since session 30075."""
 import json
 import os
 import re

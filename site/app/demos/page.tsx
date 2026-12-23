@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { DEMOS } from "@/lib/demos";
+import { untilLive } from "@/lib/release";
 import { DemoVideo } from "./DemoVideo";
 import { ToolLink } from "./ToolLink";
 
@@ -9,7 +10,7 @@ import { ToolLink } from "./ToolLink";
 // its tool for a signed-in reader. Open to visitors since 30 November 2026 (the owner's instruction, session 11808), in no menu,
 // and with no link into a tool for them. No number here: a figure is in the recording, the page's own on the
 // day it was taken (docs/reviews/demos-2026-11-29.md lists each with its table and source).
-export const metadata: Metadata = { title: "Demos", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/demos", { title: "Demos", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 export default function Demos() {
