@@ -240,3 +240,6 @@ Each can be undone with one commit, or as said.
 63. **I built the site with question 9's 38 pages open and followed 704 links as a visitor.** No error text, no missing number; held prices and files stay
     refused. Two faults: twelve pages linked method notes that stay in review, 57 addresses in all, and 59 data files of the problem sets answered "Not
     found". The links are words now; the files open with the problem sets, except one that holds held prices. At a phone's width all 38 pages fit and none throws an error. Undo: revert landing 75.
+64. **GitHub's check of each landing runs the same tests four at a time, with 75 minutes allowed, not 45.** Landing 29 was cancelled at 45 minutes with every
+    test passed and nothing merged; it was run again unchanged. A test that fails beside others runs again alone, and that run counts. It rides with
+    landing 32. Undo: revert session 30087.

@@ -331,3 +331,5 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   to pages in review pass the gate on twelve pages; a question with a held figure offers no file. The other files of the problem sets open on the held branch.
 - 04:03 30085, also landing 75: a law's hover on `/policy` no longer carries a session number. The 38 pages read at 390 px as a visitor: none runs past the
   screen, no script error, the menu opens inside it.
+- 04:15 GitHub cancelled landing 29's checks at the job's 45 minutes (tests passed, 36 min; the site build half done); run again unchanged from 04:13. 30087, in
+  landing 32: the workflow runs the suite with `--batch 40 --jobs 4` and allows 75 minutes. The driver runs again from 29, to 75.
