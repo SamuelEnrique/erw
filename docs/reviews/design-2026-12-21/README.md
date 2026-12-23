@@ -112,7 +112,7 @@ license is not settled (NYISO, ISO-NE, MISO, PJM) is shown; A's map shows those 
 
 ## Thesis Builder
 
-The page has no finished report to show (none has been read against its sources and approved), so none is shown, quoted or drawn here.
+The three directions show no finished report (none had been approved when they were drawn). One now has its own view: see "A finished report" below.
 What each direction shows instead is the tool's own material: real series, and the tool's own rule for picking them.
 
 | | A, the line comes first | B, the sieve | C, every number, traced |
@@ -137,6 +137,39 @@ approved, its own first Fact can take the paragraph's place.
 
 The series each niche is drawn with was picked by hand from the eighty. The sentences are written by the page from the series' own values, and
 the page says they are not from a report.
+
+### A finished report, as its reader opens it (session 33065)
+
+The report Samuel's bar passed, US LNG export terminals (`docs/state/c995/agent/lng_agent4.md`), as a page of ERW: view only, in eight tabs, in
+direction C's frame. The film: [report.mp4](report/report.mp4), twenty seconds. The address, once it is landed: `/thesis/us-lng-export-terminals`, on the internal view alone.
+
+| Tab | Sections | 1280 px | 390 px |
+|---|---|---|---|
+| Overview | 1, 2 | [picture](report/overview_1280.png) | [picture](report/overview_390.png) |
+| Unit economics | 3 | [picture](report/economics_1280.png) | [picture](report/economics_390.png) |
+| Market | 4, 5 | [picture](report/market_1280.png), [a value read](report/hover_1280.png) | [picture](report/market_390.png), [a value read](report/hover_390.png) |
+| Companies | 6 | [picture](report/companies_1280.png) | [picture](report/companies_390.png) |
+| Capital | 7 | [picture](report/capital_1280.png) | [picture](report/capital_390.png) |
+| Policy and events | 8, 9 | [picture](report/policy_1280.png) | [picture](report/policy_390.png) |
+| Open questions | 10, 11 | [picture](report/open_1280.png) | [picture](report/open_390.png) |
+| Sources | 12 | [picture](report/sources_1280.png), [a mark's line](report/source_1280.png) | [picture](report/sources_390.png), [a mark's line](report/source_390.png) |
+
+- **The words are the report's.** The page draws the report's own file, and every tab was compared with it letter for letter at both widths. What the page
+  adds: the tabs' names, the header's four labels, the line on how it was read, and "Back to" on a source's line.
+- **Direction C's idea, on a real report.** Every mark is small and grey. Under the pointer it shows its source; pressed, it opens that line in Sources,
+  and Back returns to the sentence.
+- **Five drawings, from the three series tables of section 4.** Each value shown is a cell of the table under it. The dock's prices are in cardinal, Henry Hub in ink, prices abroad in blue;
+  among the terminals, Cheniere's two are in cardinal and Venture Global's two in blue.
+- **There is no download, copy or print control.** A browser's own print and select still work: a page can leave them out, it cannot take them away.
+- **How it was read**, in the header, is from the two readers' verdicts on this version (`lng_solo9.md`, `lng_solo10.md` on `wip/c995-judgment`). It says that AI agents wrote it and read it.
+
+For Samuel's ruling, on this page:
+
+1. **The line on how it was read.** It names AI agents and their 8 of 10. A VC reads it first, so say if you want it in other words.
+2. **Faults its readers named are still in the report**, since the view changes no word. The largest: section 3 says 1.0 of the 25.25 Mt/y of new sales rests on
+   a plant not yet decided, and one reader counts about 4.5; the front page's USD 1,000 to 1,370 per tonne leaves out CP2 without saying so; and it gives Venture Global's raised guidance and
+   not Cheniere's. A mended file goes into the page with one command (`report_data.mjs`).
+3. **The site's footer** says every number on the site is read from the ERW tables. On this page most are from cited pages. The footer is the whole site's and was left as it is.
 
 ## Research
 
