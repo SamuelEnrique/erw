@@ -36,7 +36,7 @@ Terms a newcomer needs:
 - **Emergency order**: an order of the Secretary of Energy under section 202(c) of the Federal Power Act that a unit stay available to run. They come in steps of about 90 days [S23].
 - **Capacity**: what a plant is paid for being there, by the MW and the day. **Energy** is what it is paid for each MWh it makes.
 - **Reliability contract**: a fixed yearly payment that keeps a plant from closing until new power lines replace it.
-- **Summer capacity**: the output a unit can sustain in summer. This report uses it, from the federal unit list, unless it says otherwise; the maker's rating (**nameplate**), used in the orders, differs a little.
+- **Summer capacity**: the output a unit can sustain in summer. This report uses it unless it says otherwise; the orders use the maker's rating (**nameplate**), which differs a little.
 
 ## 3. What one unit earns and costs
 
@@ -90,13 +90,13 @@ These are not prices for one thing: the third column says what each is.
 | Plant | USD a MW-day | What the figure is |
 |---|---|---|
 | Merom, rest of 2026 to 2030 | 244 to 502 | Capacity sold to buyers; energy is paid on top [S18] |
-| Brandon Shores | 312 | Fixed yearly payment, USD 145 million, under the present reliability contract; fuel, other variable cost and projects come on top, and the extension to 2031 lets the payment rise [S30] |
+| Brandon Shores | 312 | Fixed yearly payment, USD 145 million, under the present reliability contract; variable cost and projects come on top [S30] |
 | Campbell, 23 May 2025 to 30 September 2026 | 434 [a] | Net cost after market revenue, USD 303 million over 1,407 MW [S22, S28] |
 | Schahfer 17 and 18, first quarter of 2026 | 585 [a] | Net cost that the owner asks to recover, USD 38.0 million [S23] |
 | Schahfer 17 and 18, second quarter | 953 [a] | The same, USD 62.6 million [S23]; the units made no net power in it [T6] |
 | Centralia 2, first order | 315 [a] | Fixed cost claimed for 87 days, about USD 19.2 million [a] [S41]; the claim was rejected [S19] |
 
-The contract's fuel and projects are paid on top, so these figures cannot rank a contract against an order.
+So these figures cannot rank a contract against an order.
 
 ### One MWh of fuel, and one kW of plant
 
@@ -153,7 +153,7 @@ What owners say when they buy a coal plant, or keep one:
 | Owner | Plant | Its reason |
 |---|---|---|
 | American Electric Power | Longview, buying | "to support growing energy demand in the region" [S32] |
-| Hallador | Merom, capacity sold to 2040 | Demand "led by data centers and other large users"; the sale "supports data center load" where the buyer sells [S105] |
+| Hallador | Merom, capacity sold to 2040 | Demand "led by data centers and other large users" [S105] |
 | WEC Energy | Oak Creek, kept a year longer | To meet times of high demand until new plants start, from late 2027 [S43] |
 | Santee Cooper | Winyah, end of 2034 or later | Not before there is enough other power for a "growing customer base" [S107] |
 | Arizona Public Service | Four Corners, date open | Could save customers close to USD 1 billion against new resources, and support the grid while they are built [S21] |
@@ -214,7 +214,7 @@ The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a y
 
 Source: T3, months added up. Small rooftop solar is not in it.
 
-Coal made 51 percent of US utility-scale power in 2001 and 16.6 percent in 2025 [a]. The year 2025 was a rise of 12.7 percent on 2024 [a], the lowest year in the table. In January to September 2026 coal power fell 6.7 percent while all power rose, so its part went from 16.6 to 15.1 percent [a]. Rising sales in 2026 did not mean more coal power. The federal outlook has 420 million short tons used in 2026, by all users, 7 percent less than in 2025, and 402 million in 2027 [S10].
+Coal made 51 percent of US utility-scale power in 2001 and 16.6 percent in 2025 [a]. The year 2025 was a rise of 12.7 percent on 2024 [a], the lowest year in the table. In January to September 2026 coal power fell 6.7 percent while all power rose, so its part went from 16.6 to 15.1 percent [a]. The federal outlook has 420 million short tons used in 2026, by all users, 7 percent less than in 2025, and 402 million in 2027 [S10].
 
 ### 4.4 The fuel bill: coal is steady, gas is not
 
@@ -327,13 +327,13 @@ The seven plants, ten units in all, add up to 4,372.9 MW, 2.6 percent of the fle
 
 The orders also say when a held unit may run. Those for Campbell [S15], Sherco [S5], Schahfer [S6], Culley [S103] and, by the Department's list, Craig [S55] tell the grid operator to run it only in the hours needed to meet the emergency and at the least cost to customers; Stanton's tells its owner the same [S101]. Centralia's does not say so in its own words [S9].
 
-At Campbell, Schahfer and Centralia every coal unit on the federal list is under the order [T4], so the plant's output is that of the units held.
+At Campbell, Schahfer and Centralia the order covers every coal unit on the federal list [T4].
 
 - **Campbell** ran at 42 percent of full output, against 67 percent the year before [a]. It made 62 percent less in January to June, 55 percent more in July to September, and 41 percent less in October [a]. Part of both periods is under orders. The pages cited on Campbell do not say how much of its fall is repairs and how much is that it was not called on.
 - **Schahfer** made 312 GWh in January and February 2026. From March to October it drew 17 GWh more than it made [a], which leaves 295.
 - **Centralia** made none.
 
-At the other three the order covers one unit of several. The orders give that unit's own count: 77,260 MWh at Craig 1 [S4] and 71,710 MWh at Culley 2 [S103] from January to September 2026, and 906 GWh at Stanton 1 from 4 June to 1 October [S101]. That is 2.8, 12 and 70 percent of full output [a].
+At the other three it covers one unit of several, with a count of its own: 77,260 MWh at Craig 1 [S4] and 71,710 MWh at Culley 2 [S103] from January to September 2026, and 906 GWh at Stanton 1 from 4 June to 1 October [S101]. That is 2.8, 12 and 70 percent of full output [a].
 
 Campbell cost USD 647 million to keep and run to 30 September 2026 [a]; the regional market met USD 344 million of it, and Consumers expects to seek the rest [S22].
 
@@ -346,7 +346,7 @@ Campbell cost USD 647 million to keep and run to 30 September 2026 [a]; the regi
 
 Source: S22.
 
-NIPSCO set aside USD 141.4 million for Schahfer and had USD 33.5 million of market revenue, 24 percent [a] [S23]. That leaves USD 107.9 million there and USD 410.9 million at the two together; they had asked federal regulators for USD 239.6 million of it [a].
+NIPSCO set aside USD 141.4 million for Schahfer and had USD 33.5 million of market revenue, 24 percent [a] [S23]. That leaves USD 107.9 million there and USD 410.9 million at the two together [a].
 
 ### What the other plants in this report made
 
@@ -525,7 +525,7 @@ What it shows:
 - **Will rising demand need these plants, or only their presence?** Sales rose in 2026 and coal power fell (sections 4.1 and 4.3).
 - **Will the orders be renewed after the winter?** They end between 12 February and 31 March 2027. Challenges to several of the later Campbell orders are still in court [S22].
 - **What becomes of cost run up under an order that was struck down?** The request for the first Campbell order's USD 42 million was still pending in late October, and so was the tariff that would share it out [S22].
-- **Who pays for Centralia?** Its owner asked California's grid operator for half and Bonneville, the federal power agency of the Northwest, for the other half [S41]. FERC rejected that; a new request may follow [S19].
+- **Who pays for Centralia?** Its owner asked California's grid operator for half, and Bonneville, the Northwest's federal power agency, for half [S41]. FERC rejected that; a new request may follow [S19].
 - **What do Colorado's regulators decide on Comanche 2?** Its present leave covers 2026 [S112].
 
 ## 11. What this report leaves out
