@@ -4,7 +4,7 @@ import { Related } from "@/components/Related";
 import { Tip, ToolPage } from "@/components/tool/ToolPage";
 import { TableLicenses } from "@/components/tool/TableLicenses";
 import { GRID_VIEW_TABLES } from "@/lib/gridtables";
-import { licenseNeededTables } from "@/lib/license";
+import { licenseGridTitle, licenseNeededTables } from "@/lib/license";
 import { ToolTabs } from "@/components/tool/Choose";
 // chain 820 (look parts), applied by chain 800 (the Grid's look B, session 13041): the grids as tabs, the regions as one Select, the long grey lines into Folds
 import { Fold, ViewTabs } from "@/components/look";
@@ -28,7 +28,6 @@ import { RegionTool, alikeOf } from "./RegionTool";
 import { InternalOnly } from "@/components/grid/InternalOnly";   // session 12213: a server wrapper, nothing it leaves out reaches the payload
 import { internalRequest } from "@/lib/internalview";   // chain 800, session 13012 (G1): the picker's held grids' names
 import { HELD_GRID, heldWord } from "@/lib/reviewer";
-import { notFound } from "next/navigation";
 
 /** Chain 800, hostile read G4: the tables a reviewer's view draws, a view's list without its battery and storage tables. */
 const NOT_FOR_REVIEWER_TABLE = /batter|storage/;
@@ -103,6 +102,22 @@ function Decisions() {
   );
 }
 
+/** Session 30039 (row C990-27): a held grid's address was a bare "not found", though other pages name the grid. It says what the
+ *  grid is, why no figure of it is drawn, and where the grids are that can be. No figure, no table and no node of it. */
+function HeldGrid({ slug }: { slug: string | null }) {
+  const name = slug ? licenseGridTitle(slug).split(":")[0] : "This grid";
+  return (
+    <Brand>
+      <div className="max-w-3xl" data-held-grid-page={slug ?? "node"}>
+        <h1 className="mb-3 text-3xl">The grid</h1>
+        <p className="mb-3">{name} is not shown here. {slug === "miso" ? "The ERW stopped asking its operator for data while the operator's terms are reviewed." : "Its operator's terms ask for permission before its data is published again, and the ERW does not have it."}</p>
+        <p>These can be read whole: <SiteLink href="/grid?grid=ercot">ERCOT</SiteLink>, <SiteLink href="/grid?grid=caiso">CAISO</SiteLink>, <SiteLink href="/grid?grid=spp">SPP</SiteLink> and{" "}
+          <SiteLink href="/grid?grid=us48">the Lower 48 states</SiteLink>, whose regions come from the US Energy Information Administration.</p>
+      </div>
+    </Brand>
+  );
+}
+
 export default async function GridTool({ searchParams }: { searchParams: Promise<Query> }) {
   const sp = await searchParams;
   const p = gridPick(sp);
@@ -113,7 +128,7 @@ export default async function GridTool({ searchParams }: { searchParams: Promise
   // node, grids, a spelling gridBy reads, "iso-ne" or "pjm."), or a held grid's panel opened by node, is not drawn for
   // any request but the internal view's. The proxy refuses those addresses to a reviewer first (lib/reviewer.ts
   // queryMay); this is the page's own stop behind it, so a held grid's tool never reaches a reviewer's browser.
-  if (!internal && (HELD_GRID.test(grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) notFound();
+  if (!internal && (HELD_GRID.test(grid.slug) || heldWord(one(sp.node) ?? "") || heldWord(p.node ?? ""))) return <HeldGrid slug={HELD_GRID.test(grid.slug) ? grid.slug : null} />;
   // session 8602: one of EIA's thirteen regions in view: the same tool, drawn from the whole country's page files
   const inRegion = regionOf(sp);
   if (inRegion) return <RegionTool sp={sp} index={inRegion.index} region={inRegion.region} view={view} node={one(sp.node) && /^[A-Z0-9]{2,6}$/.test(one(sp.node)!) ? one(sp.node)! : null} />;
