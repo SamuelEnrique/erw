@@ -1,0 +1,38 @@
+{
+ "by": "second reader, curt 4pb",
+ "day": "2026-12-23",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The page gives 17 June 2026 nowhere; it is the date of the filing on the SEC's list of its files. The auditor's report is of 28 May 2026."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The sentence itself does not name the grid; it follows the one on ERCOT and names ERCOT's South and North zones, so the reading is sound. The half is of modeled curtailment, as the claim says."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
