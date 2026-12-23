@@ -104,7 +104,7 @@ class TheCheck(unittest.TestCase):
     def test_a_not_given_needs_its_test(self):
         md = report("The price is not given.")
         self.assertTrue(any("untested" in x for x in self.faults(md)))
-        self.assertEqual(self.faults(md, dict(FIG, answers=[{"said": "The price is not given", "why": "S1's passage read"}])), [])
+        self.assertEqual(self.faults(md, dict(FIG, answers=[{"said": "The price is not given", "why": "S1's page read", "words": ["price of"]}])), [])
 
     def test_a_held_grid_beside_a_figure(self):
         self.assertTrue(any("names PJM beside a figure" in x for x in self.faults(report("PJM took 120 MW [S1]."))))
@@ -347,6 +347,36 @@ class TermsHosts(unittest.TestCase):
                 text = h.read()
             for host in fill.rp.pg.TERMS_HOSTS:
                 self.assertNotIn(host, text, f)
+
+
+
+class AbsentIsSearched(unittest.TestCase):
+    """Session 31033: "no owner says what a unit costs" is searched for in the whole saved page, not in the store's passage of it."""
+
+    def setUp(self):
+        import course_check as cc
+        self.cc, self.sp = cc, cc.search_pages
+        self.src = {"S1": {"url": "https://a.example/prospectus"}, "S2": {"url": "https://b.example/"}, "S3": {"url": "https://c.example/"}}
+        self.sp._TEXT.update({"https://a.example/prospectus": "Costs are projected at about $16.87 per SWU for the plant.", "https://b.example/": "Nothing here.",
+                              "https://c.example/": None})
+        self.addCleanup(self.sp._TEXT.clear)
+
+    def test_the_whole_page_is_searched(self):
+        found, missing = self.sp.hits(self.src, ["per  SWU"])
+        self.assertEqual((list(found), missing), (["S1"], ["S3"]))
+        self.assertEqual(self.sp.hits(self.src, ["per SW"])[0], {})      # whole words
+
+    def test_what_an_entry_owes(self):
+        s = "No owner of a plant says what one SWU will cost to make."
+        self.assertTrue(self.cc.ABSENT.search(s))
+        self.assertIn("not searched for", self.cc.unsearched(s, {"why": "searched"}, self.src)[0])
+        got = self.cc.unsearched(s, {"why": "searched", "words": ["per SWU"]}, self.src)
+        self.assertEqual(len(got), 1)
+        self.assertIn("S1 may give", got[0])
+        self.assertEqual(self.cc.unsearched(s, {"why": "x", "words": ["per SWU"], "seen": {"S1": "a market price"}}, self.src), [])
+
+    def test_the_only_is_not_searched(self):
+        self.assertFalse(self.cc.ABSENT.search(self.cc.NOT_ABSENT.sub("", "It is the only one in the country.")))
 
 
 if __name__ == "__main__":

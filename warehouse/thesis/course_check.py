@@ -10,7 +10,11 @@ report the writer leaves a figures file:
    "sums":    [{"name": "share", "figure": "26", "what": "Russia's part of the enrichment bought in 2025, percent", "how": "100 * a / b",
                 "in": {"a": ["ruus", "2025"], "b": [12710, "S12"], "c": [365, "days in a year"], "d": ["othersum"]}}],
    "counts":  [{"figure": "18", "of": "rows of the table of agreements"}],
-   "answers": [{"said": "the first words of the sentence, copied", "why": "what was searched and what it showed"}]}
+   "answers": [{"said": "the first words of the sentence, copied", "why": "what was searched and what it showed",
+                "words": ["per SWU", "a SWU"], "seen": {"S48": "the market's price, not a cost"}}]}
+
+A sentence that says a thing is absent (nobody says it, no page gives it) is searched for by code: its answers entry names the words, the
+whole saved text of every source is searched (search_pages.py), and each source with a hit must stand in "seen" with what it says instead.
 
 check() gives the faults, as lines a writer can act on: a figure no source, table or sum gives; a sum that does not come out; an input its
 source does not hold; an id cited and not listed; a first-page figure no section carries; a "not given" nobody tested; words that show
@@ -23,13 +27,16 @@ import operator
 import os
 import re
 
+import search_pages
 import tab
 
 DASH = chr(0x2014)
 OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv, ast.Pow: operator.pow}
 HELD_GRID = re.compile(r"\b(PJM|MISO|Midcontinent I(?:SO|ndependent System Operator)|NYISO|New York I(?:SO|ndependent System Operator)|ISO-NE|ISO New England|SPP|Southwest Power Pool)\b")
-ABSENT = re.compile(r"\b(?:not (?:given|stated|found|disclosed|published|reported|known|named)|no (?:page|source|company|figure|price)\b[^.|]{0,60}\b(?:gives?|states?|names?|publish\w*|found)|"
+ABSENT = re.compile(r"\b(?:not (?:given|stated|found|disclosed|published|reported|known|named)|no (?:page|source|company|figure|price|one|owner|buyer|seller|developer|operator|plant|firm)\b[^.|]{0,60}\b(?:says?|gives?|states?|tells?|names?|publish\w*|found)|"
+                    r"nobody|pages? (?:cited|read)(?: here)? (?:gives?|says?|names?) no|"
                     r"none (?:of|is|was|has|gives?|states?)|the only|(?:does|do|did) not (?:say|state|give|name|disclose|publish))\b", re.I)
+NOT_ABSENT = re.compile(r"\bthe only\b", re.I)      # a claim to test, but not one that a search for words can settle
 WORKINGS = re.compile(r"\b(?:the (?:checked )?store|the tool|the brief|the notes|this session|second reader)\b", re.I)
 WITHHELD = re.compile(r"\bno primary page|not used here|\bcould(?: not)? be read\b", re.I)      # once, on the method, at the report's end
 MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
@@ -284,7 +291,8 @@ def check(md, fig, src, values=tab.values, today=None):
     below = {raw for raw, *_ in numbers(rest)}
     faults += [f"first page: {raw} stands in no section below: ...{w}..." for raw, v, w, _ in numbers(front) if raw not in below and not (v <= 12 and "." not in raw)]
     # what a writer must have tested
-    answered = [re.sub(r"\W+", " ", str(a.get("said") or "")).strip().lower() for a in fig.get("answers") or [] if a.get("why")]
+    entries = [(re.sub(r"\W+", " ", str(a.get("said") or "")).strip().lower(), a) for a in fig.get("answers") or [] if a.get("why")]
+    answered = [a for a, _ in entries]
     for s in sentences(body):
         flat, why = re.sub(r"\W+", " ", s).strip().lower(), ""
         if ABSENT.search(s):
@@ -294,7 +302,19 @@ def check(md, fig, src, values=tab.values, today=None):
             why = f"names {g.group(1)} beside a figure"
         if why and not any(a and a[:60] in flat for a in answered):
             faults.append(f"untested: a sentence {why}, and no entry of \"answers\" says how that was tested: {s[:160]!r}")
+        elif ABSENT.search(NOT_ABSENT.sub("", s)) and not s.lstrip().startswith("#"):
+            faults += unsearched(s, next(a for t, a in entries if t and t[:60] in flat), {i: src[i] for i in src if i in cited} or src)
     return faults, look
+
+
+def unsearched(s, entry, src):
+    """What an "answers" entry for an absent thing still owes: words to search for, and a word on each source whose whole page holds them."""
+    words = [w for w in entry.get("words") or [] if len(str(w).strip()) >= 3]
+    if not words:
+        return [f"not searched for: {s[:120]!r}. Give its answers entry \"words\": the phrases a page would use if it did give the thing"]
+    seen = entry.get("seen") or {}
+    found, _ = search_pages.hits(src, [str(w) for w in words], each=2)
+    return [f"{i} may give what {s[:90]!r} says is absent: \"...{got[0]}...\". Mend the sentence, or say in \"seen\" what {i} says instead" for i, got in found.items() if not seen.get(i)]
 
 
 def annex(fig, src, values=tab.values):

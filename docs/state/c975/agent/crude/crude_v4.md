@@ -11,7 +11,7 @@ Geography United States | written 22 December 2026 | 126 sources cited | every f
 
 4. **The largest port took a small part of the surge.** In the second quarter Corpus Christi carried 11.8% [a] of the rise in US exports over a year before [T1] [S35]. The port's count and EIA's are made in different ways, so this is a direction, not a measure (section 5).
 
-5. **Every new offshore port has stumbled or still waits.** A court vacated the approval of Texas GulfLink on 12 August [S54]; its nearest rival, SPOT, gave up its license [S5]; the agency has begun GulfLink's application again and called for competitors [S1]. The Oil & Gas Journal reported in November 2026 that a third port, Blue Marlin, had its license approved; its air permits were still a draft in October [S47]. The docks on land, meanwhile, loaded the record without any of them (section 5).
+5. **Every new offshore port has stumbled or still waits.** A court vacated the approval of Texas GulfLink on 12 August [S54]; its nearest rival, SPOT, gave up its license [S5]; the agency has begun GulfLink's application again and called for competitors [S1]. The Oil & Gas Journal reported in November 2026 that a third port, Blue Marlin, had its license approved; its air permits were still a draft in October [S47]. The docks at work loaded the record without any of them (section 5).
 
 6. **Ships and one trading arm gained more than docks did.** DHT's very large carriers earned 4.3 times [a] as much a day on the spot market in the third quarter as a year before [S27]. Over nine months trading brought Energy Transfer's crude business USD 365 million more, of which it expects to give back 100 million, and terminals 7 million more [S33]. The ships trade worldwide, and no group's figure is for docks alone (section 3).
 
@@ -90,8 +90,8 @@ The break-evens are averages of answers, asked once a year. Wells already drille
 | Very large crude carriers, USD a day | Third quarter 2025 | Third quarter 2026 | Fourth quarter 2026, days booked by the date given |
 |---|---|---|---|
 | DHT Holdings, spot [S27] | 38,700 | 167,100 | 579,900 on 68% of days, 9 November |
-| Frontline, spot [S23] | not in this report | 148,500 | 562,600 on 68% of days, 20 November |
-| International Seaways, spot [S32] | 34,809 | 154,597 | not in this report |
+| Frontline, spot [S23] | not shown | 148,500 | 562,600 on 68% of days, 20 November |
+| International Seaways, spot [S32] | 34,809 | 154,597 | not shown |
 | Teekay Tankers, Suezmaxes, spot [S26] | 33,404 | 106,437 | 272,000 on 63% of days, 11 November |
 
 **Why so much.** Rates had begun to rise before the war: DHT earned USD 69,500 in the fourth quarter of 2025 [S27]. The war then put small ships to work carrying oil out of the Persian Gulf to very large carriers waiting outside [S24], and Trafigura names a shortage of vessels [S10]. Fewer hands also hold the fleet. DHT said in February that private buyers would soon control at least 25% of the very large carriers that trade from voyage to voyage within the sanctions rules [S160], and in November that one unnamed buyer had tightened the market [S27].
@@ -104,13 +104,13 @@ Frontline says each of its very large carriers must earn about USD 24,100 a day 
 
 | Company, and what is measured | Third quarter 2025 | Third quarter 2026 | Nine months 2025 | Nine months 2026 | What moved the nine months |
 |---|---|---|---|---|---|
-| DHT Holdings, spot earnings of a very large carrier, USD a day [S27] | 38,700 | 167,100 | not in this report | not in this report | Third quarter 4.3 times [a] the year before |
+| DHT Holdings, spot earnings of a very large carrier, USD a day [S27] | 38,700 | 167,100 | not shown | not shown | Third quarter 4.3 times [a] the year before |
 | Energy Transfer, crude segment's earnings before interest, tax and depreciation, USD million [S33] | 746 | 871 | 2,220 | 2,574 | Up 354: trading up 365, gathering up 30, terminals up 7 and general costs down 34, as a sum set aside for a lawsuit was adjusted; pipeline transport down 78 and running costs up 6 |
 | Enterprise Products, gross margin of its crude business, USD million [S42] | 371 | 367 | 1,148 | 1,181 | Up 2.9% [a]; its share of Seaway up 28, of which 15 from loading and other fees |
 | Enbridge, Gulf Coast and other systems, before interest, tax and depreciation, CAD million [S30] | 424 | 417 | 1,496 | 1,304 | Down 12.8% [a] |
 | Plains All American, its share of profit in companies it does not control, USD million [S37] | 96 | 85 | 292 | 263 | Long-haul contract rates reset to the market in 2025 |
 
-Each row is the company's own measure, not to be ranked against the others. The surge came in the second quarter, so the nine months hold it; the third quarter's exports were 1.7% [a] below those of a year before [T1]. Energy Transfer expects to give back USD 100 million of its trading gain as losses on derivatives, and its terminals handled less in the third quarter than a year before, as customers sent less through those on the Gulf Coast [S33]. Gibson's pipelines and tanks earned a record CAD 177 million in the third quarter, 23 million more than a year before, mainly because of its Chauvin assets, and it gives no figure for its Gateway dock [S48].
+Each row is the company's own measure, not to be ranked against the others. The surge came in the second quarter, so the nine months hold it; the third quarter's exports were 1.7% [a] below those of a year before [T1]. Energy Transfer expects to give back USD 100 million of its trading gain as losses on derivatives, and its terminals handled less in the third quarter than a year before, as customers sent less through those on the Gulf Coast [S33]. Gibson's pipelines and tanks earned a record CAD 177 million in the third quarter, 23 million more than a year before, mainly because of its Chauvin assets; the page does not show Gateway by itself [S48].
 
 Volume rose at some docks. Gateway moved 760 thousand barrels a day so far in 2026 against 670 thousand in 2025 [S36], and Enterprise's marine terminals 974 thousand over nine months against 757 thousand [S42]. Enterprise's Houston Ship Channel terminal comes nearest to showing what a dock keeps: USD 6 million more in the third quarter on 163 thousand barrels a day more [S42], or about USD 0.40 a barrel [a]. That is its extra margin of every kind, not a price for loading.
 
@@ -228,7 +228,7 @@ China's last month with a cargo is February 2025 [S21], when it put an extra tar
 
 Source: T3, the mean of the daily differences between EIA's two spot prices; it can differ by a few cents from EIA's own months, used in section 3. Before 2010 every fifth year is given, and 1987, when the count begins.
 
-A wide gap makes US crude cheap to a foreign buyer, before freight. The mean of the first eleven months of 2026 is the highest since 2013. Exports followed the first swing of the gap, to a record in May and a low in July. They followed the second only weakly. In October the gap was the widest since November 2012, but tanker rates were setting records too [S26], and by the Census count fewer barrels left than a year before.
+A wide gap makes US crude cheap to a foreign buyer, before freight. The mean of the first eleven months of 2026 is the highest since 2013. Exports followed the first swing of the gap, to a record in May and a low in July. They followed the second only weakly. In October the gap was the widest since November 2012, but in the fourth quarter tanker rates were setting records too [S26], and by the Census count fewer barrels left than a year before.
 
 ### What is in the tanks
 
@@ -277,13 +277,13 @@ Is there room at the docks, and are there barrels to send?
 
 ### The offshore ports, as one story
 
-Most docks cannot fill the largest ships whole. An offshore port would, from a buoy or a platform in deep water.
+An offshore port fills the largest ships whole, from a buoy or a platform in deep water, without the transfer at sea that most docks need.
 
 **Two were planned off the same county in Texas.** SPOT, of Enterprise Products, held a license from April 2024 [S5]. Texas GulfLink, of Sentinel Midstream, was approved on 14 February 2025 [S54], got its air permit that September [S91], was announced as licensed on 3 February 2026 [S88], and said on 5 May that construction would begin at once [S68].
 
 **On 12 August a federal court vacated GulfLink's approval.** The law allows one port to an application area, and the area must take in the port's pipeline. The Maritime Administration had drawn GulfLink's area without its pipeline. Drawn properly, it would have crossed the pipeline SPOT planned, so a second port had been approved where the law allows one [S54]. The judgment took effect on 30 October [S38].
 
-**Then SPOT withdrew and the agency began again.** SPOT told the agency on 30 November that it would not go ahead, and its license ended on 11 December with nothing built [S5]. Enterprise had never decided to invest, and had said it was watching customers' demand [S86]. On 18 December the agency marked out GulfLink's area anew, pipeline included, and called for rivals: notice by 16 February 2027, full applications within 90 days of the call [S1]. The call names no other port, and does not say that the way is clear for GulfLink.
+**Then SPOT withdrew and the agency began again.** SPOT told the agency on 30 November that it would not go ahead, and its license ended on 11 December with nothing built [S5]. Enterprise had held the license without a decision to invest, and said it was watching customers' demand [S86]. On 18 December the agency marked out GulfLink's area anew, pipeline included, and called for rivals: notice by 16 February 2027, full applications within 90 days of the call [S1]. The call names no other port, and does not say that the way is clear for GulfLink.
 
 **What became of the license and the construction is open.** No official or company page cited here tells what the ruling did to either. The Oil & Gas Journal reported in November 2026 that Sentinel was still at work on its tank site on land. The lender went further in: on 20 October, after the ruling, Japan's state bank raised its ceiling for the project from about USD 138 million to 283 million, or about 850 million with private banks [S43] [S146].
 
@@ -300,9 +300,9 @@ Most docks cannot fill the largest ships whole. An offshore port would, from a b
 
 **April and May show room for two months, and no more than that.** The Gulf's docks loaded about 1.7 million barrels a day more in May than in September [a], and 1.5 million more in April [a] [T1]. Both are above all that GulfLink would load. In one week, to 24 April, the country exported 6,438 thousand a day by EIA's weekly count [T5].
 
-**The largest terminal has room on paper.** Ingleside loaded 415.4 million barrels in 2025 [S63], or 1,138 thousand a day [a]. That is 71% [a] of the 1.6 million its owner gave as its capacity in the annual report for that year [S87], and 47% [a] of the 2.4 million it gives since July 2026 [S65]. The report counts two docks bought next door on top of the 1.6 million. Neither figure says how many days a year the berths can be used.
+**The largest terminal has room on paper.** Ingleside loaded 415.4 million barrels in 2025 [S63], or 1,138 thousand a day [a]. That is 71% [a] of the 1.6 million its owner gave as its capacity in the annual report for that year [S87], and 47% [a] of the 2.4 million it gives since July 2026 [S65]. The annual report names two docks bought next door as an addition to the 1.6 million. Neither figure says how many days a year the berths can be used.
 
-**The surge went mostly past the largest port.** Take the port's own count from EIA's count for the country:
+**The surge went mostly past the largest port.** EIA's count for the country, less the port's own count:
 
 | Thousand barrels a day | US exports [T1] | Corpus Christi [S35] | All other ways out [a] |
 |---|---|---|---|
@@ -316,7 +316,7 @@ In the second quarter the port exported 192 thousand barrels a day [a] more than
 
 **The port's autumn is level too.** It exported 2,297 thousand barrels a day in October, 3.1% [a] more than a year before, and 2,145 thousand in November, 3.3% [a] less [S35].
 
-**Fewer of the largest ships came to the one dock that shows its mix.** At Gibson's Gateway very large carriers fell from 60% of the ships loaded in 2025 to 47% so far in 2026, while Aframaxes rose from 12% to 23% [S36]. An offshore port is built for the largest.
+**An offshore port is built for the largest ships, and at Gateway their part has shrunk.** Very large carriers were 60% of the ships it loaded in 2025 and 47% so far in 2026, while Aframaxes went from 12% to 23% [S36]. At Ingleside 2 of 4 berths can take very large carriers [S65].
 
 ### Barrels: where the record came from
 
@@ -335,7 +335,7 @@ Source: T1. Transfers are other liquids counted into crude supply; the balancing
 
 **Venezuela's oil returned, and mostly took the place of other imports.** The United States imported 683 thousand barrels a day from Venezuela in September 2026, against 102 thousand a year before; July's 701 thousand was the most since May 2017 [S156] [S157]. Over nine months that is 94.7 million barrels [a] more, while all imports rose by only 29.1 million [a]. The trade had stopped in 2019 under US sanctions and resumed in 2023 under waivers given to Chevron. The government eased its limits further after the capture of President Maduro in January 2026; EIA names that and strong demand from refineries, many of them built for such heavy sour crude [S157].
 
-**The loan has not all left the tanks.** The reserve fell by 152.3 million barrels [a] between 20 March and 11 December [T4], of the 172 million awarded [S39]. If all of that fall belongs to the loan, about 19.7 million [a] have still to leave, or a little more, since up to 2.4 million [a] of other loans were allowed in October [S143] [S144]. EIA has the reserve 21.7 million [a] below 11 December by the end of March [S15].
+**The loan has not all left the tanks.** The reserve fell by 152.3 million barrels [a] between 20 March and 11 December [T4], of the 172 million awarded [S39]. If all of that fall belongs to the loan, about 19.7 million [a] have still to leave (up to 2.4 million [a] of other loans were allowed in October [S143] [S144]). EIA has the reserve 21.7 million [a] lower by the end of March than on 11 December [S15].
 
 **By EIA's forecast the flow turns in the second half of 2027.** More than 216 million barrels are due back, 25.6% [a] more than were lent [S39]. The department's page gives a start, early in 2027, and no end; EIA has no net refill before July:
 
@@ -421,9 +421,9 @@ The rise of 103.2 million barrels [a] is less than half of what is owed. It is a
 
 Of these private data and tool companies two took outside money in the twelve months, as far as the pages cited show: Vortexa, as debt, and Applied Impact Robotics.
 
-**Where the young companies earn.** They sell to the owners of tanks and pipelines and to traders, and take no share in the barrel. Robots inspect a tank while it stays in use: Marathon Petroleum uses Square Robot's and put money into the company [S129]. Software runs the pumps of a pipeline: ONEOK, which owns pipelines, is an investor in CruxOCM [S131]. Voyager Portal handles the paperwork of voyages and the charges for delay [S115], and Vortexa sells cargo data to traders and charterers [S77].
+**Where the young companies earn.** They sell to the owners of tanks and pipelines and to traders. Robots inspect a tank while it stays in use: Marathon Petroleum uses Square Robot's and put money into the company [S129]. Software runs the pumps of a pipeline: ONEOK, which owns pipelines, is an investor in CruxOCM [S131]. Voyager Portal handles the paperwork of voyages and the charges for delay [S115], and Vortexa sells data on cargoes and freight to traders and charterers [S77].
 
-**Who sells the barrels abroad.** The public counts are by country and not by seller. Of the sellers, the pages cited show EOG, among producers; Trafigura, which took reserve barrels when the market was asked to export more [S10]; and the trading arm of Energy Transfer, which gained most from the market of 2026 [S33]. How much the large oil companies and the other trading houses each export is not given on them.
+**Who sells the barrels abroad.** The public counts are by country and not by seller. The pages cited show two sellers: EOG, a producer [S108], and Trafigura, a trading house that ships US crude to Europe and Asia [S10]. What the large oil companies and the other trading houses each export is not given on them.
 
 ## 7. Capital in the twelve months
 
@@ -442,11 +442,11 @@ Of these private data and tool companies two took outside money in the twelve mo
 | Debt | Oxford Finance, to Vortexa | 50 million | 14 April 2026 | [S77] |
 | Series A | Chrysalix, which led, with Cottonwood Technology Fund and others, in Applied Impact Robotics | 5 million | 1 December 2026 | [S18] |
 
-**Buyers went for barrels mostly upstream of the dock.** The three pipeline purchases come to USD 3,735 million [a], of which 1,185 million [a] had closed by 22 December. The largest waits on the Federal Trade Commission, which asked for more information on 23 November; the companies now expect to close late in the first quarter of 2027 or early in the second [S52]. The fourth terminal deal, FTAI's, adds no export dock: Port Arthur sends its crude on to refiners in Beaumont and Lake Charles [S49].
+**Buyers went for barrels mostly upstream of the dock.** The three pipeline purchases come to USD 3,735 million [a], of which 1,185 million [a] had closed by 22 December. The largest waits on the Federal Trade Commission, which asked for more information on 23 November; the companies now expect to close late in the first quarter of 2027 or early in the second [S52]. FTAI's purchase adds no export dock: the Port Arthur terminal sends its crude on to refiners in Beaumont and Lake Charles [S49].
 
 **Ships drew money at high prices.** Frontline paid USD 136.0 million a new ship [a] in January. DHT's ten come to USD 136.6 million each [a] in December, with its shares at the value used for a filing fee [S141]. By July a ship nine years old sold for nearly the price of a new one: Frontline got USD 135.0 million each [a] for two of 2017. In January it had sold eight older ones, of 2015 and 2016, for USD 103.9 million each [a].
 
-**New export docks drew one loan facility, from Japan.** The bank's ceiling began at USD 104 million in April. The Commerce Secretary put a deepwater crude export terminal under the trade agreement with Japan at USD 2 billion, without its name [S72]. Without a terminal's charge to load a ship, a new dock's return cannot be worked out here.
+**New export docks drew one loan facility, from Japan.** The bank's ceiling began at USD 104 million in April. The Commerce Secretary put a deepwater crude export terminal under the trade agreement with Japan at USD 2 billion, without its name [S72].
 
 ## 8. Policy
 
@@ -470,7 +470,7 @@ Of these private data and tool companies two took outside money in the twelve mo
 4. **October to December.** Brent averaged USD 124 in October, the highest month since the war began [S24] and 96 in November [S9].
 5. **January to September.** Imports from Venezuela went from 200 thousand barrels a day in January to 683 thousand in September [S156].
 6. **12 August to 18 December.** Texas GulfLink lost its approval in court [S54], SPOT gave up its license [S5], and GulfLink's area was opened to rivals [S1].
-7. **23 November.** The Federal Trade Commission asked for more on Enbridge's purchase of Tallgrass's crude lines, which moved its closing into 2027 [S52].
+7. **23 November.** The Federal Trade Commission asked for more on Enbridge's purchase of Tallgrass's crude lines; the companies now expect it to close in 2027 [S52].
 8. **16 July to 1 October.** Blue Marlin had its final environmental statement [S55] and draft air permits [S47]; for November, section 5.
 9. **February to November.** Private buyers gathered very large carriers, by DHT's account [S160] [S27].
 10. **17 June.** The United States and Iran signed a memorandum to reopen the strait [S59]; it broke down [S10].

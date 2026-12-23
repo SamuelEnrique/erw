@@ -4002,36 +4002,6 @@
    }
   },
   {
-   "name": "p1",
-   "figure": "5.0",
-   "what": "USD million: a year's output at a contract price of USD 25 per MWh",
-   "how": "a*b/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     25,
-     "S28"
-    ]
-   }
-  },
-  {
-   "name": "p2",
-   "figure": "7.1",
-   "what": "USD million: a year's output at a contract price of USD 35 per MWh",
-   "how": "a*b/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     35,
-     "S28"
-    ]
-   }
-  },
-  {
    "name": "auc",
    "figure": "10.50",
    "what": "USD per kW: California's auction price",
@@ -4397,36 +4367,6 @@
    }
   },
   {
-   "name": "p3",
-   "figure": "9.1",
-   "what": "USD million: a year's output at a contract price of USD 45 per MWh",
-   "how": "a*b/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     45,
-     "S28"
-    ]
-   }
-  },
-  {
-   "name": "p4",
-   "figure": "16.1",
-   "what": "USD million: a year's output at a contract price of USD 80 per MWh",
-   "how": "a*b/10**6",
-   "in": {
-    "a": [
-     "mwh"
-    ],
-    "b": [
-     80,
-     "S28"
-    ]
-   }
-  },
-  {
    "name": "win12",
    "figure": "12",
    "what": "Months from the end of December 2026 to the end of 2027",
@@ -4572,20 +4512,70 @@
  "counts": [],
  "answers": [
   {
-   "said": "What is not known",
-   "why": "A section title, not a claim."
-  },
-  {
-   "said": "The wait to agreement holds no project of PJM from 2023 on",
-   "why": "Counted by year and grid in the list of durations behind the medians (sheet \"IR to IA - region\" of the Berkeley Lab file of T2) and read in S67: PJM has none in 2023, 2024 and 2025, New York and the Southeast none in 2024 and 2025. The other half, agreement to operation, does hold a few PJM projects, so the sentence is only of the wait to agreement. It gives no price, cost or queue size of any grid."
-  },
-  {
    "said": "HyperQ Tapestry PJM First check of land papers",
    "why": "S17 read whole: the two months and the 24 hours are how long one review of papers took, as Tapestry tells it. They are no price, cost or queue size of PJM. PJM calls the results preliminary in the same page."
   },
   {
-   "said": "How much of the second had begun in the tax sense is not known",
-   "why": "T5 gives EIA's stage of building and no tax date; S146 and S159 give estimates for wind and solar as a whole, made on other bases and not for the list. No passage of the store splits the list's 57.6 GW by the day building began for tax."
+   "said": "Whether the government asked for more time by 4 September 2026 is not known here",
+   "words": [
+    "extension of the appeal",
+    "motion to extend",
+    "notice of appeal",
+    "motions for extension"
+   ],
+   "why": "S156, the law firm's page of that day, says the request was due by the close of business and that no notice of appeal had been filed. No later passage tells of a request; the court's docket is shut to readers and the IRS bulletins to 21 December 2026 hold no new guidance.",
+   "seen": {
+    "S156": "The page is of 4 September itself: it says when the request was due, and that no notice of appeal had been filed. It cannot say what was done by the evening.",
+    "S186": "An appeal in a Texas rate case of Entergy, not this one.",
+    "S163": "Motions in the Midcontinent ISO case of 2025, not this one."
+   }
+  },
+  {
+   "said": "No price was found for the software of GridUnity Pearl Street PowerGEM or ThinkLabs AI",
+   "words": [
+    "per license",
+    "license fee",
+    "subscription price",
+    "annual fee",
+    "price list",
+    "pricing model",
+    "pricing options"
+   ],
+   "why": "The sellers' own pages were read for a price in each search; only PowerWorld prints one.",
+   "seen": {
+    "S116": "Pearl Street's page asks 'What is Interconnect's pricing model?' and answers that it offers options for any budget and to reach out: no figure.",
+    "S63": "The Reliability Pricing Model, PJM's capacity market: no price of software.",
+    "S152": "The newswire's own sales text.",
+    "S175": "PowerWorld's list, which the report gives."
+   }
+  },
+  {
+   "said": "HyperQ Tapestry PJM First check of land papers",
+   "words": [
+    "preliminary"
+   ],
+   "why": "S17 read whole: the two months and the 24 hours are how long one review of papers took, as Tapestry tells it. They are no price, cost or queue size of PJM. PJM calls the results preliminary in the same page.",
+   "seen": {}
+  },
+  {
+   "said": "No outside measure of these gains was found",
+   "words": [
+    "independent evaluation",
+    "independently verified",
+    "third-party study",
+    "independent study"
+   ],
+   "why": "Every page behind the table was read for a measure by someone other than the seller, its investor or its customer.",
+   "seen": {}
+  },
+  {
+   "said": "GridUnity Led by its founder",
+   "words": [
+    "majority owner",
+    "shareholders"
+   ],
+   "why": "GridUnity's home, about, careers and news pages name no listing, parent or shareholder.",
+   "seen": {}
   }
  ]
 }

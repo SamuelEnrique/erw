@@ -1,15 +1,15 @@
 # US coal power plants and the orders that keep them open
-Geography United States | written 22 December 2026 | 116 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 22 December 2026 | 115 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 ## 1. The market on one page
 
 1. **Coal plants have almost stopped closing, and the next dates are loose.** Owners planned to close 8.5 GW in 2025 and closed 2.6 GW [S42]. They planned 6.4 GW for 2026 [S47]; the federal list of units retired from January to October names no coal unit [S48]. Of the capacity that still has a closing date, at least 24 percent is under a federal order, or has a date that was since put off or allowed to slip [a] (section 5).
 
-2. **Owners keep and buy coal plants for rising demand, though coal plants made less power in 2026.** US electricity sales rose 2.4 percent in January to October 2026 [a] [S102]; coal power fell 6.7 percent in January to September [a] [T3]. American Electric Power says that it agreed to buy the Longview plant to support growing demand [S32]. One plant, Merom in Indiana, has sold its capacity for 2030 at twice this year's price [a] [S18]. That is one seller, not the market (section 3).
+2. **Owners keep and buy coal plants for rising demand, though coal plants made less power in 2026.** US electricity sales rose 2.4 percent in January to October 2026 [a] [S102]; coal power fell 6.7 percent in January to September [a] [T3]. American Electric Power says that it agreed to buy the Longview plant to support growing demand [S32]. One plant, Merom in Indiana, has sold capacity for 2030 at twice this year's price [a] [S18]. That is one seller, not the market (section 3).
 
 3. **Federal orders hold a small part of the fleet, but most of what was about to close.** Orders that keep units past a closing or a long shutdown cover seven plants, 2.6 percent of the fleet [a] [T4]. Of the capacity listed to close in November and December 2026, they hold 91 percent [a]. The one listed unit with no order is Comanche 2 in Colorado; KUNC, a Colorado radio station, reported in November 2026 that a proposed settlement would let it run longer.
 
-4. **Kept open does not mean run.** Of six plants held in 2026, four made less power than a year before and two made more [T6]. Where the unit under order has its own count, Craig 1 ran at 2.8 percent of full output, Culley 2 at 12 percent and Stanton 1 at 70 percent, over different months [a]. The orders ask that units be "available to operate" [S5, S9] (section 5).
+4. **Kept open does not mean run.** Of six plants held, four made less power in January to October 2026 than a year before and two made more [T6]. Where the unit under order has its own count, Craig 1 ran at 2.8 percent of full output, Culley 2 at 12 percent and Stanton 1 at 70 percent, over different months [a]. The orders ask that units be "available to operate" [S5, S9] (section 5).
 
 5. **At two owners alone, the orders had cost USD 410.9 million net by 30 September 2026** [a], by the owners' own count [S22, S23]. That is what market revenue did not meet. Regulators have opened a way to share such cost across a region [S45], but had not ruled on the first Campbell request by late October [S22], and turned down Centralia's owner twice, saying that it may file again [S19].
 
@@ -108,7 +108,7 @@ The contract's fuel and projects are paid on top, so the pages do not say which 
 
 At both, coal went from the dearer fuel to the cheaper within a year. At Southern it had turned back by the third quarter of 2026: coal 3.75 cents, gas 3.38 [S61].
 
-Fuel is not the whole of it. In 2025 large investor-owned utilities spent USD 42.12 to make one MWh at a fossil steam plant, USD 30.62 of it on fuel, against USD 28.22 at gas turbines and small plants; capital cost is not in it, and the steam plants take in some that burn oil or gas [S16]. The gap, USD 13.90, was USD 3.84 in 2015 [a] [T9].
+Fuel is not the whole of it. In 2025 large investor-owned utilities spent USD 42.12 to make one MWh at a fossil steam plant, USD 30.62 of it on fuel, against USD 28.22 at gas turbines and small plants; capital cost is not in it, and the steam plants take in some that burn oil or gas [S16].
 
 | One kW | USD a kW | Basis |
 |---|---|---|
@@ -178,7 +178,7 @@ Babcock & Wilcox, a supplier, puts its higher revenue down to need for fossil po
 
 Source: T1, the average of each year's months. October 2026 alone was 167,461.9 MW at 41.6 percent, preliminary [S1].
 
-The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use stepped down after 2018, with no steady fall since. Some of the lost plants changed to gas and still run. From December 2025, 168,269.9 MW [T2], to October 2026 the fleet lost 808.0 MW in ten months [a], on preliminary figures. The pages do not say which units that is. Units that began in 1970 to 1989 are 71 percent of the fleet [a] [T4].
+The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use stepped down after 2018, with no steady fall since. Some of the lost plants changed to gas and still run. From December 2025, 168,269.9 MW [T2], to October 2026 the fleet lost 808.0 MW in ten months [a], on preliminary figures. The pages do not say which units that is.
 
 ### 4.3 Coal power: a rebound in 2025, given back in part in 2026
 
@@ -257,7 +257,7 @@ The advantage of coal in 2026 comes from the winter. In January gas fuel cost US
 
 Source: T5, each unit's summer capacity, issue of August 2026.
 
-The federal count for 2025 is 2.6 GW, the least since 2010 [S42]; the table, a later issue, is a little higher, a difference this report cannot explain. Of the 8.5 GW planned for that year owners put off 4.8 GW and cancelled 1.1 GW, and they cancelled another 1.2 GW planned for 2027 [S42]. A second federal page has a slightly lower plan [S47]. For 2026 the list of retired units, January to October, names no coal unit [S48]. Vistra retired Coleto Creek in Texas as a coal plant in September 2026 and is turning it into a gas plant of up to 600 MW [S29]; the federal unit list of October still shows it as a coal unit of 655 MW [T4].
+The federal count for 2025 is 2.6 GW, the least since 2010 [S42]; the table, a later issue, is a little higher, which this report cannot explain. Of the 8.5 GW planned for that year owners put off 4.8 GW and cancelled 1.1 GW, and they cancelled another 1.2 GW planned for 2027 [S42]. A second federal page has a slightly lower plan [S47]. For 2026 the list of retired units, January to October, names no coal unit [S48]. Vistra retired Coleto Creek in Texas as a coal plant in September 2026 and is turning it into a gas plant of up to 600 MW [S29]; the federal unit list of October still shows it as a coal unit of 655 MW [T4].
 
 ### What is listed to close
 
@@ -316,7 +316,7 @@ Four readings of it:
 
 Source: T4 for MW, T6 for output, which is preliminary for 2026.
 
-The seven plants add up to 4,372.9 MW, 2.6 percent of the fleet's 167,689.9 MW [a]. Of what is listed for November and December 2026, all but Comanche 2, 3,249.5 MW or 91 percent, is under an order [a]. An eighth order is of another kind: the Tennessee Valley Authority itself asked for it, so that both Cumberland units may run at once from 15 December 2026 through 14 March 2027 [S8]. Stanton 1 was about to go into a long cold shutdown, not to retire [S34].
+The seven plants, ten units in all, add up to 4,372.9 MW, 2.6 percent of the fleet's 167,689.9 MW [a]. Of what is listed for November and December 2026, all but Comanche 2, 3,249.5 MW or 91 percent, is under an order [a]. An eighth order is of another kind: the Tennessee Valley Authority itself asked for it, so that both Cumberland units may run at once from 15 December 2026 through 14 March 2027 [S8]. Stanton 1 was about to go into a long cold shutdown, not to retire [S34].
 
 At Campbell, Schahfer and Centralia every coal unit on the federal list is under the order [T4], so the plant's output is that of the units held.
 
@@ -383,7 +383,7 @@ Orlando Utilities Commission owns and runs Stanton 1 [S101].
 | WEC Energy Group | Public (NYSE: WEC) | Oak Creek 7 and 8; a share of Columbia | USD 595.7 million of book value in the two Oak Creek units [S43] |
 | NorthWestern Energy | Subsidiary of Bright Horizon, the former Black Hills, since 13 November 2026 [S67] | Took over the Avista and Puget shares of Colstrip 3 and 4 | USD 0 [S56] |
 
-DTE Electric of Michigan runs Belle River and Monroe [S106], 4,336.0 MW [a] [T4]. Santee Cooper, the South Carolina Public Service Authority, owns Winyah [S107].
+DTE Electric of Michigan runs Belle River and Monroe [S106], 4,336.0 MW [a] [T4]. Santee Cooper of South Carolina owns Winyah [S107].
 
 ### Owners that sell into the market
 
@@ -406,7 +406,7 @@ DTE Electric of Michigan runs Belle River and Monroe [S106], 4,336.0 MW [a] [T4]
 | Navajo Transitional Energy | Owned by the Navajo Nation | The Navajo Mine, mines in Montana and Wyoming, mining operations across the Southwest, and seven percent of Four Corners [S77] |
 | BNSF Railway | Subsidiary, Berkshire Hathaway | USD 2,275 million of coal freight, January to September 2026, against USD 2,245 million, on lower volumes that it puts down first to plant closures [S78] |
 
-Plants staying open have not helped every miner. Peabody's margin on Powder River Basin coal fell to USD 0.77 a ton in the third quarter from USD 2.29: the price rose to USD 13.71 but the cost rose more, to USD 12.94. At its other US thermal mines the margin rose to USD 7.35 from USD 1.87 [S25].
+Plants staying open have not helped every miner. Peabody's margin on Powder River Basin coal fell to USD 0.77 a ton in the third quarter from USD 2.29, as cost rose faster than price. At its other US thermal mines the margin rose to USD 7.35 from USD 1.87 [S25].
 
 ### Service, ash and new technology
 
@@ -435,7 +435,7 @@ Plants staying open have not helped every miner. Peabody's margin on Powder Rive
 
 | Kind | Who | Amount | Date | Source |
 |---|---|---|---|---|
-| Federal awards | 22 jobs, listed below | Up to USD 950 million [a] | 11 February and 4 June 2026 | S37, S39, S52 |
+| Federal awards | 22 jobs, below | Up to USD 950 million [a] | 11 February and 4 June 2026 | S37, S39, S52 |
 | New shares sold to the public | Babcock & Wilcox; not for coal alone | USD 218.2 million, and USD 41.9 million at market prices | 18 May 2026; nine months to September | S80 |
 | New shares sold to the public | Hallador, 3,194,444 at USD 18.00 | About USD 57.5 million, before costs | January 2026 | S18 |
 | Company round | Mantel | USD 18 million | 24 August 2026 | S100 |
@@ -496,7 +496,7 @@ What it shows:
 | 8 December 2026 | Ohio, Senate Bill 151 | A coal plant that agreed in a settlement to shut must run on, if certain conditions are met; earlier settlements and cooperatives' plants included, by the bill's analysis [S12] | Takes effect on 9 March 2027 [S13] |
 | 4 June 2026 | Colorado, act on units held open by federal order | A utility with such a unit must report its cost and output after 150 days, then every 90 [S40] | Law |
 
-In the federal list one Ohio unit has a date, Cardinal 3, December 2028 [T4], which Buckeye Power owns [T11]. The pages do not say that a settlement binds it, or Miami Fort. The EPA repeals cut what a plant must spend to stay; they bring no revenue to a unit that seldom runs.
+In the federal list one Ohio unit has a date, Cardinal 3, December 2028 [T4], which Buckeye Power owns [T11]. The pages do not say that a settlement binds it, or Miami Fort.
 
 ## 9. The last twelve months, in order of weight
 
@@ -550,7 +550,6 @@ Energy Research Warehouse (ERW) tables, each from the US Energy Information Admi
 - T6: eia923_plant_fuel_monthly, each plant's net generation by fuel, a month, January 2025 to October 2026; 2025 final, 2026 from the workbook of 18 December 2026; retrieved 22 December 2026 (2025: 23 October 2026); https://www.eia.gov/electricity/data/eia923/
 - T7: eia_power_plant_fuel_costs, average cost of coal and natural gas delivered to the electric power sector, a month, January 2019 to September 2026; retrieved 25 November 2026; https://www.eia.gov/electricity/data/browser/
 - T8: eia_heat_rates_annual, average heat rates of coal and natural gas plants, a year, 2015 to 2025; retrieved 23 October 2026; https://www.eia.gov/electricity/annual/
-- T9: eia_power_costs_annual, power plant operating expenses of large investor-owned utilities, a year, 2015 to 2025; retrieved 23 October 2026; https://www.eia.gov/electricity/annual/
 - T11: eia860_generator_owners, the owners of jointly owned generating units, 2025; retrieved 23 October 2026; https://www.eia.gov/electricity/data/eia860/
 - T12: eia_retail_sales_monthly, sales of electricity to users by sector, a month, January 2001 to September 2026; retrieved 28 November 2026; https://www.eia.gov/electricity/data/eia861m/
 

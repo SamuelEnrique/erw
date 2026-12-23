@@ -121,7 +121,11 @@ The order of sections is yours, but each must be there.
 Beside the report, JSON, in the form at the top of `warehouse/thesis/course_check.py` (read that text first): `tables` (each series you use: the
 table, the row, by year or month, how), `sums` (each figure worked out: its inputs with the source or the table each comes from, and the formula),
 `counts` (a number over twelve that counts rows of your own), `answers` (each sentence that says "not given", "none" or "the only", and each that names
-one of the five grids beside a number: its first words, and what you searched and found). Then run
+one of the five grids beside a number: its first words, and what you searched and found). A sentence that says a thing is absent (nobody says
+it, no page gives it, not known) also names the `words` a page would use if it did give the thing. The check searches the whole saved text of every
+source for them, and asks for a word in `seen` on each source that holds them. Search first, with
+`python warehouse/thesis/search_pages.py SOURCES WORDS`: the store holds a passage of a page, never the page. "No owner says what a SWU will cost"
+cost a report its score, and the figure stood in a prospectus it cited. The best answer to such a sentence is mostly to give what the page gives. Then run
 
 `python warehouse/thesis/course_check.py REPORT FIGURES SOURCES`
 

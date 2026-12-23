@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 00:02 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 00:05 UTC, 23 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -16,11 +16,11 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Home solar | 6, 6 | 8, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | EV fast charging | 6, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
-| Uranium | 7, 6 | 6.5, 6.5; 7, 7.5; 7.5, 7.5 | Not at your bar. Both readers of version 3 would show it, with no blocking fault. One buyer stands beside the wrong plant, and the overcapacity finding holds need still at 2025. Two sums the press reports are left out under your rule on primary pages (question 5). Version 4, the last, under way |
-| Renewable gas | 7, 7 | 6.5, 6.5; 6.5, 7.5 | Not at your bar. One reader of two would show it. The other stopped at EIA's vehicle gas for 2025: our table, read in October, held 53.1 billion cubic feet and EIA now says 64.8 (table read again since). Missing: EPA's own count of the credits that turned valid in 2026. Version 3 under way |
+| Uranium | 7, 6 | 6.5, 6.5; 7, 7.5; 7.5, 7.5; 6.5, 7.5 | **Not fit: four versions, never 8.** No wrong status or round. The last fell back on one sentence: it says no owner gives the cost of a unit of enrichment, and a prospectus it cites gives USD 30. The check now searches the whole pages for such sentences (it searched passages before). Neither last reader could search the web |
+| Renewable gas | 7, 7 | 6.5, 6.5; 6.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at two conclusions on page one: how many credits of 2025 are left (EPA's own files say), and a dairy plant's payback, which left out its own tax credit. Version 4, the last, under way |
 | Time to connect | 7, 6 | 6.5, 6.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at the law of 3 December: two of its sections, on the queues themselves, are in the text the report cites and not in the report. No wrong round or figure. Version 4, the last, under way |
 | Curtailment | 6, 6 | 6.5, 6.5; 6.5, 6.5; 7, 7.5 | Not at your bar. Both readers of version 3 would show it, with no blocking fault. A solar share for California from Berkeley Lab counts rooftops and does not fit our own; Rune's round is known from the press only (question 5). Version 4, the last, under way |
-| Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5 | Not at your bar. Both readers of version 2 would show it, and neither found a wrong status or round. Missing: that exits have slowed since June, and the federal orders of June on large loads. Version 3 under way |
+| Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at the October exits, which could be made without penalty; the report does not say so. Version 4, the last, under way |
 | Crude exports | 7, 6 | 6, 6.5; 7.5, 7; 7, 6.5 | Not at your bar. One reader of version 3 would show it. No wrong figure or row. Both miss the approval day and the cost of one offshore port, which we have found in the trade press only (question 5). Version 4, the last, under way |
 | US diesel exports (new) | never seen | 7, 6.5 | Not yet. One reader of two would show it. No wrong figure or status; it twice says a page gives no date or cause when the page does, and leaves out that world diesel exports recovered in October. Version 2 under way |
 | US coal plants kept open (new) | never seen | 6.5, 6.5 | Not yet. Both readers stopped at one false total: it counts four federal awards, USD 253 million, where its own cited pages give eleven, USD 576 million by both readers' count. The sale of the Pleasants plant is missing, and so is demand, the reason the plants are wanted. No wrong status. Version 2 under way |
