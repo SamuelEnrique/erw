@@ -1,6 +1,7 @@
 // Energy Research Warehouse (ERW) site, session 9000 (chain 601, part C): the decisions of the congestion page, in the
 // form of the where-and-when view's (app/curtailment/where-when/Decisions.tsx). docs/methods/grid_congestion.md,
 // "Decisions", carries the same reasoning; tests/test_session9000_congestion.py holds the page to its file.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type CongestionDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -51,7 +52,7 @@ export function CongestionDecisions() {
             <Tip id={`decision-congestion-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

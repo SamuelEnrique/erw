@@ -35,12 +35,12 @@ class ThePhonesRule(unittest.TestCase):
     def test_the_three_older_rules_stand(self):
         self.assertIn('  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) {\n    overflow-x: auto;\n  }', self.block)
         self.assertIn('  .brand-a figure:not([data-chart-width]) > svg[role="img"] {\n    min-width: 600px;\n  }', self.block)
-        self.assertIn('  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg) {\n    position: sticky;\n    left: 0;\n  }', self.block)
+        self.assertIn('  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg, .sr-only) {\n    position: sticky;\n    left: 0;\n  }', self.block)
 
     def test_the_same_three_for_the_chart_inside_its_hovers_box(self):
         self.assertIn('  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) {\n    overflow-x: auto;\n  }', self.block)
         self.assertIn('  .brand-a figure:not([data-chart-width]) > [data-bars-hover]:has(> svg[role="img"]) {\n    min-width: 600px;\n  }', self.block)
-        self.assertIn('  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover]) {\n    position: sticky;\n    left: 0;\n  }', self.block)
+        self.assertIn('  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover], .sr-only) {\n    position: sticky;\n    left: 0;\n  }', self.block)
 
     def test_the_file_is_whole(self):
         self.assertEqual(self.css.count("{"), self.css.count("}"))
@@ -56,7 +56,7 @@ class TheChartTheRuleNames(unittest.TestCase):
         self.assertIn("{children}", hover)
         bars = src("site", "components", "tool", "GroupedBars.tsx")
         self.assertIn("<BarsHover id={id} cards={cards} left={L} right={R} width={W}>", bars)
-        self.assertIn('className="w-full" role="img" aria-label={label} data-bars={id}>', bars)
+        self.assertIn('className="w-full" role="img" aria-label={label} data-bars={id} {...(isTime(', bars)
 
     def test_the_frame_is_a_figure_whose_child_is_the_chart(self):
         frame = src("site", "components", "tool", "ToolPage.tsx")

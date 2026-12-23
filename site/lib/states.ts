@@ -32,7 +32,7 @@ export type Serving = Part & { population_table?: string; population_year?: stri
 export type Law = { law_id: string; bill: string; session: string; title: string; status: string; date: string; date_kind: string; effective: string | null; threshold: string | null; requirements: string | null; url: string; read: string | null };
 export type StateFile = { built: string; state: string; name: string; method: string; license: string; tables: string[];
   generation: Generation; retail: Retail; plants: Plants; co2: Co2; gas: Gas; energy: Energy; disposition: Disposition; serving: Serving;
-  large_load_laws: { table: string; source?: string; laws: Law[]; reason?: string };
+  large_load_laws: { table: string; source?: string; laws: Law[]; reason?: string; research_detail?: string };
   severance: { file: string; in_tool: boolean; address?: string; products?: string[]; source?: string; reason?: string } };
 export type IndexRow = { state: string; name: string; file: string; bytes: number; generation_last12_mwh: number | null; largest_source_last12: string | null;
   largest_source_share_pct: number | null; price_all_last12_usd_per_mwh: number | null; capacity_mw: number | null; grids: string[] | null; laws: number };

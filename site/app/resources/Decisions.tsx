@@ -4,6 +4,7 @@
 // and the session that made it. No grey text: what explains a line is in its hover. Words only: no figure of the page
 // reads it. docs/methods/resources.md, "Decisions (session 8603)", carries the same list; tests/test_session8603.py
 // holds the two to one list.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type ResourceDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -62,7 +63,7 @@ export function ResourceDecisions() {
             <Tip id={`decision-resources-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

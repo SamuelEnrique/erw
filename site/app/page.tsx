@@ -10,6 +10,7 @@ import { day, node, price, shown, utc } from "@/lib/format";
 import { DOCS, digestChartDays, digestTitle, render, topItems } from "@/lib/markdown";
 import { dayWords } from "@/lib/digest";
 import { GROUPS, NEWSLETTERS_PAUSED } from "@/lib/pages";
+import { label } from "@/lib/pricecompare";  // session 30037 (row C990-9): a hub as a reader names it
 import { HOURLY, required, rest } from "@/lib/supabase";
 import findings from "@/data/findings/catalogue.json";
 import markets from "@/data/markets.json";
@@ -36,7 +37,7 @@ const n2 = (v: number) => v.toLocaleString("en-US", { minimumFractionDigits: 2, 
 function Figure({ label, value, unit, when, sub }: { label: string; value: ReactNode; unit?: string; when: string; sub?: string }) {
   return (
     <Link href="/board" className="block bg-panel px-3 py-2 no-underline" gate="plain" data-home-figure={label}>
-      <span className="block text-xs text-muted">{label}{sub ? <span className="font-mono"> {sub}</span> : null}</span>
+      <span className="block text-xs text-muted">{label}{sub ? <span data-home-hub="1">, {sub}</span> : null}</span>
       <span className="mt-0.5 block font-serif text-xl tabular-nums text-ink">{value}{unit ? <span className="ml-1 font-sans text-xs text-muted">{unit}</span> : null}</span>
       <span className="block text-xs text-muted">{when}</span>
     </Link>
@@ -58,7 +59,7 @@ async function RightNow() {
           // reads "license needed" with no unit and no interval time, so nothing of the held row is described
           const held = p ? heldBy(`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`) !== null : false;
           return (
-            <Figure key={m.iso} label={m.iso} sub={node(m.main)}
+            <Figure key={m.iso} label={m.iso} sub={label({ entity: m.main, grid: m.iso, node: node(m.main) }).slice(m.iso.length + 2)}
               value={p ? <Num check={`latest_prices|${p.entity}|${p.variable}|${p.ts_utc}`} raw={p.value}>{price(p.value)}</Num> : <NoData reason={latest.ok ? `latest_prices has no row for ${m.main}` : latest.reason} />}
               unit={p && !held ? p.unit : undefined} when={p && !held ? `real time, the interval from ${utc(p.ts_utc)}` : "real time"} />
           );

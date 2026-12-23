@@ -74,7 +74,7 @@ class TermsCount(unittest.TestCase):
     def test_count_says_what(self):
         flat = " ".join(src("site", "app", "terms", "page.tsx").replace("&apos;", "'").split())
         self.assertIn("The {data.length} data sources this site lists from the registry", flat)
-        self.assertIn("the ERW's own derived tables among them; the news outlets are counted below:", flat)
+        self.assertIn("the ERW's own derived tables among them; the news outlets are counted below.", flat)
 
 
 class Measure(unittest.TestCase):

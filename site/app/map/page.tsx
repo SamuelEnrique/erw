@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
@@ -64,7 +65,7 @@ async function ProjectsView() {
   return (
     <>
       <ToolHeader title="The project map"
-        lead={<>Every generating unit in EIA&apos;s monthly inventory, operating and planned (<span data-map-units="1" data-source={sourceOf(f, "units", SOURCE_RULE.file)}>{whole(c.units)}</span> units as of {f.vintage}<Tip id="map-units" label="the unit count">{sourceWords(f, "units", SOURCE_RULE.file)} Every row of the two tables is one unit, whatever its status.</Tip>), the interconnection queue positions that are not withdrawn, and the datacenters the ERW holds, on one map. Choose any grids, technologies, statuses, states, kinds and sizes; click a unit for its card. <Link href={METHOD}>Method</Link>.</>} />
+        lead={<>Every generating unit in EIA&apos;s monthly inventory, operating and planned (<span data-map-units="1" data-source={sourceOf(f, "units", SOURCE_RULE.file)}>{whole(c.units)}</span> units as of {f.vintage}<Tip id="map-units" label="the unit count">{sourceWords(f, "units", SOURCE_RULE.file)} Every row of the two tables is one unit, whatever its status.</Tip>), {c.datacenter ? "the interconnection queue positions that are not withdrawn, and the datacenters the ERW holds," : "and the interconnection queue positions that are not withdrawn,"} on one map. Choose any grids, technologies, statuses, states, kinds and sizes; click a unit for its card. <Link href={METHOD}>Method</Link>.</>} />
       {unplaced.ok ? (
         <p className="mb-3 max-w-3xl text-sm" data-unplaced="queue">
           {heldBy("projects|count|queue|none") ? "Some" : <Num check="projects|count|queue|none" raw={unplaced.data}>{unplaced.data.toLocaleString("en-US")}</Num>} queue positions the ERW holds (withdrawn ones among them) are not on the map: their county words name no county, city or town the Census Bureau lists in their state, or they state no county or no state.{heldBy("projects|count|queue|none") ? " Their count is held (license needed)." : ""} <Link href={`${METHOD}#coordinates`}>How a position is placed</Link>.
@@ -74,7 +75,7 @@ async function ProjectsView() {
       {/* session 7601: the choices that move the tab's figures, each with its default and its source on hover */}
       <MapDecisions />
       <SourceLine tables={f.tables}
-        note={<>U.S. Energy Information Administration, Form EIA-860M, {f.vintage} (public domain), retrieved {f.retrieved.slice(0, 10)}; the ISOs&apos; queues as energy_projects holds them, {f.vintages.queue}; the datacenter tracker, {f.vintages.datacenter}. This page is in review and reads the site&apos;s own copy of the tables, built {f.built.slice(0, 10)}.</>} />
+        note={<>U.S. Energy Information Administration, Form EIA-860M, {f.vintage} (public domain), retrieved {f.retrieved.slice(0, 10)}; the ISOs&apos; queues as energy_projects holds them, {f.vintages.queue}{c.datacenter ? <>; the datacenter tracker, {f.vintages.datacenter}</> : null}.<InReview page="/map" copy="the tables">, built {f.built.slice(0, 10)}</InReview></>} />
     </>
   );
 }

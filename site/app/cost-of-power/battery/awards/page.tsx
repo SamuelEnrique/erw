@@ -8,6 +8,7 @@ import {
   shortMonth, span, summary, whole, years,
   type Month, type Row,
 } from "@/lib/storageawards";
+import { toRight } from "@/lib/timeaxis";
 import { BASIS_ENTITY, BASIS_TABLE, BASIS_VARIABLES, POINT_VARIABLE, RT_ENTITY, RT_TABLE, RT_VARIABLES, basisOf, pointNamed, pointsOf, rtMonthsOf, type PointRow } from "@/lib/storagerealtime";
 import { HOURLY, attempt, rest } from "@/lib/supabase";
 import { CostTabs } from "../../Tabs";
@@ -82,7 +83,7 @@ function MonthBars({ ms }: { ms: Month[] }) {
   const y = (v: number) => top + ((hi - v) / (hi - lo)) * (H - top - bot);
   const bw = (W - L - R) / ms.length;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Day-ahead awards by month, USD per kW, stacked: energy net of charging and ancillary services">
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="1" style={toRight(W, L, R)} aria-label="Day-ahead awards by month, USD per kW, stacked: energy net of charging and ancillary services">
       <defs>
         <pattern id="aw-hatch-e" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill={SHEET} /><rect width="2.2" height="5" fill={ENERGY} /></pattern>
         <pattern id="aw-hatch-a" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill={SHEET} /><rect width="2.2" height="5" fill={ANCILLARY} /></pattern>
@@ -90,10 +91,10 @@ function MonthBars({ ms }: { ms: Month[] }) {
       {ticks.map((t) => (
         <g key={t}>
           <line x1={L} x2={W - R} y1={y(t)} y2={y(t)} stroke={t === 0 ? ANCILLARY : RULE} strokeWidth={t === 0 ? 1 : 0.75} />
-          <text x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill={MUTED}>{t}</text>
+          <text data-scale="1" x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill={MUTED}>{t}</text>
         </g>
       ))}
-      <text x={L - 46} y={14} fontSize="11" fill={MUTED}>USD per kW</text>
+      <text data-corner="1" x={L - 46} y={14} fontSize="11" fill={MUTED}>USD per kW</text>
       {ms.map((r, i) => {
         const e = perKw(r.energy), a = perKw(r.ancillary);
         const x0 = L + i * bw + bw * 0.18, w = bw * 0.64;

@@ -25,7 +25,7 @@ const head = { tables: f.tables, vintage: f.vintage, vintages: f.vintages, built
 // 1 and 2: the tables and the vintage of each kind, on the file as it stands
 check(JSON.stringify(sourceTables(head, "units")) === JSON.stringify(f.tables.filter((t) => t.startsWith("eia860m"))) && sourceTables(head, "units").length === 2, `units: the two EIA tables (${sourceTables(head, "units").join(", ")})`);
 check(JSON.stringify(sourceTables(head, "queue")) === JSON.stringify(["energy_projects"]), "queue: energy_projects");
-check(JSON.stringify(sourceTables(head, "datacenter")) === JSON.stringify(["datacenter_facilities"]), "datacenter: datacenter_facilities");
+check(JSON.stringify(sourceTables(head, "datacenter")) === JSON.stringify(f.kinds[3].rows ? ["datacenter_facilities"] : []), "datacenter: datacenter_facilities while its rows are in the file, no table while they are held");
 check(JSON.stringify(sourceTables(head, "all")) === JSON.stringify(f.tables), `all: the file's ${f.tables.length} tables in its order`);
 check(sourceVintage(head, "units") === f.vintage && /^\d{4}-\d{2}$/.test(f.vintage), `units: EIA's month ${f.vintage}`);
 check(sourceVintage(head, "queue") === f.vintages.queue && /^\d{4}-\d{2}-\d{2}$/.test(f.vintages.queue), `queue: the day ${f.vintages.queue}`);

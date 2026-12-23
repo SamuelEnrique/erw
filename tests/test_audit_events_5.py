@@ -24,7 +24,7 @@ class TheIntensityHasNoHydroUnderIt(unittest.TestCase):
         s = src("site", "app", "events", "caiso-heat-2020", "page.tsx")
         self.assertIn('<span data-hydro-gap="1">{HYDRO_GAP_WORDS}</span>', s)
         for w in ["No carbon intensity of CAISO is drawn for the event's window", "hold no hydro from October 2019 to the morning of 24 August 2020",
-                  "approved by Samuel on 30 November 2026"]:
+                  "since 30 November 2026"]:
             self.assertIn(w, s)
 
     def test_the_note_says_it(self):

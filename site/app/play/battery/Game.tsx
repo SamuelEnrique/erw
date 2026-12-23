@@ -1032,8 +1032,10 @@ export function Game({ levels, top: firstTop, presets: firstPresets, initialMode
                   <span className="text-xs text-muted">{lit ? `Fleet lit: ${hud.vppKwh.toFixed(2)} kWh delivered in the call hour.` : vppDone ? "The fleet call has passed." : "The fleet map lights when your battery answers the call."}</span>
                 </div>
               ) : null}
+              {/* session 30039 (row C990-31): in Normal and Hard the two buttons stood just under the screen of a phone 664 px high
+                  while the clock ran; while a game runs they stay at the foot of a phone's screen */}
               {playing ? (
-                <div className="mt-3 grid grid-cols-2 gap-3">
+                <div className="mt-3 grid grid-cols-2 gap-3 max-sm:sticky max-sm:bottom-0 max-sm:z-10 max-sm:border-t max-sm:border-rule max-sm:bg-[var(--color-surface)] max-sm:pb-2 max-sm:pt-2" data-play-buttons="1">
                   <button type="button" {...hold(1)} aria-pressed={hud.control === 1} disabled={inOutage} className={`touch-none border px-3 ${easy ? "py-8 text-xl" : "py-4 text-base"} ${hud.control === 1 ? "border-ink bg-ink text-white" : ""}`}>{easy ? "Charge" : "Hold to charge (buy)"}</button>
                   <button type="button" {...hold(-1)} aria-pressed={hud.control === -1} disabled={inOutage} className={`touch-none border px-3 ${easy ? "py-8 text-xl" : "py-4 text-base"} ${hud.control === -1 ? "border-accent bg-accent text-white" : ""}`}>{easy ? "Sell" : "Hold to sell (discharge)"}</button>
                   <p className="col-span-2 text-xs text-muted">{inOutage ? <span data-grid-down>{downWords}</span> : <>{/* session 279: no keys on a phone */}<span className="[@media(pointer:coarse)]:hidden">Hold a button down, or the keys: C or the down arrow to charge, S or the up arrow to sell. Let go to wait.</span><span className="hidden [@media(pointer:coarse)]:inline">Hold a button down; let go to wait.</span></>}</p>

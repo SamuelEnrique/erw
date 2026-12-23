@@ -136,6 +136,8 @@ export default async function Companies({ searchParams }: { searchParams: Promis
             {/* session 10228 (companies audit, finding 4): a row is a company as the rows name it, not its group */}
             <Tip id="companies-group" label="A company, not its group">Each row is a company as EIA, ERCOT and the NRC name it: an operating utility, a plant&apos;s operator, a project company. A parent&apos;s figures are not summed and a group&apos;s companies are rows of their own, so a holding company may list no MW while its operating companies list thousands; the footprint ranks those companies, not groups. A parent is named on a company&apos;s page only where a source states it, such as the NRC&apos;s parent field or the reviewed aliases.</Tip>
           </p>
+          {/* session 30033 (row C990-13): the list is ranked by a sum whose rule stood only in one cell's hover */}
+          <p className="mb-3 max-w-3xl text-sm text-muted" data-footprint-rule="1">Footprint MW is the sum of what a company operates, owns, plans and has in the queue. A generator it both owns and operates counts once.</p>
           <div className="overflow-x-auto" role="region" aria-label="Companies" tabIndex={0}>
             <table className="w-full border-collapse text-left text-sm tabular-nums" style={{ minWidth: 760 }}>
               <caption className="sr-only">{`Companies, ${SORTS[q.sort].words}`}</caption>

@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteLink } from "@/components/SiteLink";
@@ -296,7 +297,7 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
           </Fold>
           <DecisionsBlock id="7018-compare" title="Decisions on this page (each with its default and its source on hover)" items={COMPARE_DECISIONS} />
           <SourceLine tables={[TABLE, "iso_hub_prices_history", "ercot_all_hub_prices_history", "iso_dam_hub_prices", "iso_rtm_hub_prices", "isone_dam_zone_prices", "isone_rtm_zone_prices_hourly", "nyiso_dam_zone_prices", "nyiso_rtm_zone_prices", "carbon_intensity_daily"]}
-            note={<>Built {file.built.slice(0, 10)}. This page is in review and reads the site&apos;s own copy of the comparison.</>} />
+            note={<>Built {file.built.slice(0, 10)}.<InReview page="/prices/compare" copy="the comparison" /></>} />
         </div>
       </div>
     </ToolPage>

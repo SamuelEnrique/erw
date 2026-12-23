@@ -3,6 +3,7 @@
 // modelling choice the page makes, each ending with the session that made it and the ruling where one exists. The lines
 // are data (lib/decisions.ts), so the page and its method note can be checked against one list. Words only: no figure
 // of the block is a checked number, and nothing on the page is computed from it.
+import { InternalOnly } from "@/components/Internal";
 import type { Decision } from "@/lib/decisions";
 import { Tip } from "@/components/tool/ToolPage";
 
@@ -15,7 +16,7 @@ export function DecisionsBlock({ id, title, items, open = false }: { id: string;
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={items.length}>
         {items.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text} <span className="text-xs text-muted">({d.session}{d.ruling ? `; ${d.ruling}` : ""})</span>
+            {d.text} <InternalOnly><span className="text-xs text-muted">({d.session}{d.ruling ? `; ${d.ruling}` : ""})</span></InternalOnly>
             {/* session 7402 (chain 303): a choice's default and its source, on hover, tap or focus, where the list gives them */}
             {d.def || d.source ? (
               <Tip id={`decision-${id}-${d.key}`} label="this choice's default and source">

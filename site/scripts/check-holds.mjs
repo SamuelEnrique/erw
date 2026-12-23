@@ -163,6 +163,9 @@ export function judgeKey(key, held, heldGrids) {
   else if (head in KEY_TABLE) table = KEY_TABLE[head];
   else if (head === "digest_chart") table = p[2] ?? "";
   if (table) {
+    // session 30030: as Num.tsx heldBy, EIA's own EIA-930 row of a table held by grid is free of license for every grid
+    // (Samuel's answer 4 of 30 November 2026)
+    if (held.get(table)?.byGrid && body.some((x) => /^eia930:/i.test(x))) return null;
     // Num's grid: the entity among the key's words, or iso=; a series or event-window key without one asks about the
     // table whole (held), as licenseHeldRow(table, undefined) does
     return rowHeld(table, entityGrid, true);

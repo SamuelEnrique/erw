@@ -39,7 +39,7 @@ export function heldWhy(file: EventRegionsFile): string | null {
 
 const N = ({ k, children }: { k: string; children: string }) => <span data-n={k}>{children}</span>;
 // session 8470 (the decisions, part E): the switch from hours to days carries its default and its source on hover
-const BY_DAY_WORDS = "A window of 21 days or less is drawn by hour and a longer one by day. Default: 21 days, this page's own choice (session 8410); no publisher's rule stands behind it.";
+const BY_DAY_WORDS = "A window of 21 days or less is drawn by hour and a longer one by day. Default: 21 days, this page's own choice; no publisher's rule stands behind it.";
 const NOT = ({ why }: { why: string }) => <span className="cursor-help text-muted" title={why} data-not-held="1">not held</span>;
 const Held = ({ why }: { why: string }) => <span className="inline-block min-w-8 cursor-help" title={why} data-license-held="1" aria-label={LICENSE_NEEDED}>&nbsp;</span>;
 const Head = ({ words, why, mark }: { words: string; why: string; mark?: string }) => <span title={why} data-wc-head={mark ?? "1"} className="cursor-help border-b border-dotted border-white">{words}</span>;
@@ -74,7 +74,7 @@ export function RegionsReached({ event }: { event: string }) {
       <>
         Reached <strong><N k={`reached|${event}|n`}>{String(hit.length)}</N></strong> of <N k={`reached|${event}|of`}>{String(withDemand.length)}</N> regions:{" "}
         <Hint words={hit.length ? hit.map((r) => r.name).join(", ") : "none"}
-          why={`A region is counted when its demand over the window (${file.start} to ${file.end}) stood ${REACHED_PCT} percent or more from the baseline, above or below. Default: ${REACHED_PCT} percent, this page's own choice (session 8410); no publisher's threshold stands behind it. Demand over the window against the baseline, percent: ${list}.${leftWords} Source: EIA Form EIA-930, by region.`} />.{" "}
+          why={`A region is counted when its demand over the window (${file.start} to ${file.end}) stood ${REACHED_PCT} percent or more from the baseline, above or below. Default: ${REACHED_PCT} percent, this page's own choice; no publisher's threshold stands behind it. Demand over the window against the baseline, percent: ${list}.${leftWords} Source: EIA Form EIA-930, by region.`} />.{" "}
         {/* session 11000: the line is a span set as a block, which the brand's rule for links in running text (p, li,
             td: app/tokens.css) does not read, so this link was told from its sentence by its color alone (1.47 to 1
             against the words; AccessLint, link-in-text-block, WCAG 1.4.1). It is underlined as those links are. */}

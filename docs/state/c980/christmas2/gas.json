@@ -1,0 +1,145 @@
+{
+ "CAL": {
+  "name": "California",
+  "median": -31.27,
+  "lower": 7,
+  "n": 7,
+  "low": -59.0,
+  "high": -22.2,
+  "route2": -37.1,
+  "n2": 7,
+  "gwh_less": 107.3
+ },
+ "NW": {
+  "name": "Northwest",
+  "median": -17.37,
+  "lower": 6,
+  "n": 6,
+  "low": -20.0,
+  "high": -9.9,
+  "route2": -17.5,
+  "n2": 6,
+  "gwh_less": 40.8
+ },
+ "SW": {
+  "name": "Southwest",
+  "median": -12.22,
+  "lower": 5,
+  "n": 6,
+  "low": -28.1,
+  "high": 8.9,
+  "route2": -15.3,
+  "n2": 6,
+  "gwh_less": 15.2
+ },
+ "TEX": {
+  "name": "Texas",
+  "median": -18.58,
+  "lower": 5,
+  "n": 6,
+  "low": -22.8,
+  "high": 12.0,
+  "route2": -22.3,
+  "n2": 5,
+  "gwh_less": 57.5
+ },
+ "CENT": {
+  "name": "Central",
+  "median": -5.02,
+  "lower": 4,
+  "n": 7,
+  "low": -36.0,
+  "high": 43.2,
+  "route2": -19.5,
+  "n2": 4,
+  "gwh_less": 15.9
+ },
+ "MIDW": {
+  "name": "Midwest",
+  "median": -14.23,
+  "lower": 7,
+  "n": 7,
+  "low": -37.1,
+  "high": -0.2,
+  "route2": -15.6,
+  "n2": 5,
+  "gwh_less": 104.9
+ },
+ "TEN": {
+  "name": "Tennessee",
+  "median": -38.49,
+  "lower": 4,
+  "n": 4,
+  "low": -58.2,
+  "high": -13.7,
+  "route2": -39.3,
+  "n2": 2,
+  "gwh_less": 48.7
+ },
+ "SE": {
+  "name": "Southeast",
+  "median": -25.75,
+  "lower": 4,
+  "n": 4,
+  "low": -29.8,
+  "high": -15.2,
+  "route2": -18.9,
+  "n2": 3,
+  "gwh_less": 76.4
+ },
+ "MIDA": {
+  "name": "Mid-Atlantic",
+  "median": -16.73,
+  "lower": 5,
+  "n": 5,
+  "low": -26.7,
+  "high": -6.0,
+  "route2": -15.2,
+  "n2": 5,
+  "gwh_less": 148.7
+ },
+ "CAR": {
+  "name": "Carolinas",
+  "median": -23.11,
+  "lower": 6,
+  "n": 7,
+  "low": -37.1,
+  "high": 3.0,
+  "route2": -21.6,
+  "n2": 4,
+  "gwh_less": 32.6
+ },
+ "FLA": {
+  "name": "Florida",
+  "median": -11.24,
+  "lower": 4,
+  "n": 5,
+  "low": -15.7,
+  "high": 1.5,
+  "route2": -12.1,
+  "n2": 5,
+  "gwh_less": 37.7
+ },
+ "NY": {
+  "name": "New York",
+  "median": -17.67,
+  "lower": 6,
+  "n": 7,
+  "low": -21.6,
+  "high": 4.2,
+  "route2": -17.6,
+  "n2": 6,
+  "gwh_less": 21.1
+ },
+ "NE": {
+  "name": "New England",
+  "median": -22.09,
+  "lower": 7,
+  "n": 7,
+  "low": -54.2,
+  "high": -2.8,
+  "route2": -22.9,
+  "n2": 6,
+  "gwh_less": 34.2
+ }
+}

@@ -46,7 +46,7 @@ class TheBlock(unittest.TestCase):
     def test_the_page_draws_one_open_block_before_the_source_line(self):
         page = src(*PAGE)
         self.assertEqual(page.count("<DecisionsBlock "), 1)
-        self.assertIn('<DecisionsBlock id="5001" title="Decisions on this page (each with the session that made it, and the ruling where one exists)" items={BATTERY_DECISIONS} open />', page)
+        self.assertIn('<DecisionsBlock id="5001" title="Decisions on this page" items={BATTERY_DECISIONS} open />', page)
         self.assertLess(page.index("</BatteryDecisions>"), page.index("<DecisionsBlock "))
         self.assertLess(page.index("<DecisionsBlock "), page.index("<SourceLine "))
         self.assertIn('import { BATTERY_DECISIONS } from "@/lib/decisions";', page)

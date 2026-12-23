@@ -6,17 +6,34 @@ are subagents of this session. This window lands nothing: each finished part is 
 `docs/state/landing_request_window1.md` on this branch. No npm install and no site build here.
 
 **If this window stops here:** take the worktree `erw-c980` (or make it again from `origin/wip/c980-map-load`) and go on
-with the first part below not marked done. Part A waits for Samuel's pick of a title before any film.
+with the first part below not marked done. **Samuel's Christmas pick comes first**: look for it on
+`docs/reviews/review-2026-12-22-christmas.md` (this branch and main) or in a message; then the 10-second film (motion from the
+first frame), square and 9:16, and a thumbnail. Every part of the brief, A to H, is done; only the film waits.
 
 | Part | State |
 |---|---|
-| A. The Christmas map | stills and review page done; the film waits for Samuel's pick |
+| A. The Christmas map | done; replaced by A2 |
+| A2. Christmas again, four readings | stills and page done (C980-4); the film waits for Samuel's pick of 1, 2 or 3 |
 | B. Large load, rulings Q1 and Q2 | done: Q1 is landing row C980-2; Q2, Duke's terms forbid it, not read |
 | C. The skeptical read of the large-load table | done: 18 rows mended, one added, written under the data lock at 22:13 UTC |
 | D. The 19 parents that name no figure | done: seven have a public figure |
 | E. What "where can a gigawatt go" needs | done: in landing row C980-2 |
+| F. The benchmark, 150 questions, `docs/benchmark/` | done (C980-5): 150 keys, all agreed by a second reader; no model asked |
+| G. The ERW connector, `connector/` | first version done (C980-6): four tools, 16 tests, ten benchmark questions answered |
+| H. Twelve January posts, `docs/reviews/review-2026-12-22-posts.md` | done (C980-7): twelve stills, seven rounds of readers; six are advised, six are reserves |
 
 ## State, newest first
+
+- Session 32007, part H, 22 December: `docs/reviews/review-2026-12-22-posts.md`. Showing readers the finished pictures, not only
+  the titles, found faults the titles hid: two overlapping coal maps, equal percentages in different colors, parts that did not
+  add up. Dropped after reading: CO2 (true for 2024, about 37% by my estimate in 2025), solar homes (undercounts Texas), China's
+  coal. Scripts, titles and the readers' answers: `docs/state/c980/january/`.
+
+- Session 32005, part A2, 22 December: `docs/reviews/review-2026-12-22-christmas.md` with three stills. The finding is the evening:
+  from 5 to 9 pm Christmas uses 9.2% less than an ordinary Sunday at the same temperature, in every year from 2019 to 2025. Gas is second. Flows
+  hold no finding. The research tool refused all four questions. Method and scripts: `docs/state/c980/christmas2/`, run in the
+  order `temps.py`, `readings.py`, `fit.py`, `others.py`, `evening.py`, `tests.py`, `neighbours.py`, `draw.py`; inputs are cuts of public tables in
+  `runs/c980/xmas2/` (not in git).
 
 - Session 32001 to 32004, parts B to E, 21 December: everything is in `docs/state/c980/large_load/` and the page
   `docs/reviews/review-2026-12-21-large-load.md`. The table before the mends and the lists the
@@ -31,3 +48,7 @@ with the first part below not marked done. Part A waits for Samuel's pick of a t
   Neither idea of the brief was plain to the readers; the third map is how much later the morning climb comes on Christmas
   than on a working day of the same temperature. Five draws of three readers. Scripts in `docs/state/c980/christmas/`.
   Found on the way: `eia930_region_hourly` has no demand for CAR, NW, SE and SW, and little for MIDW (landing row C980-1).
+
+**Session 32006, 22 December, 11:27 UTC (parts F and G).** The benchmark's 150 keys were built, read again by three fresh
+readers and, where a word or key changed, by a fourth. The connector answers ten of them over standard input and output.
+Neither has been put before a model (model spend USD 0).

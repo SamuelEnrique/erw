@@ -1,3 +1,4 @@
+import { InternalOnly } from "@/components/Internal";
 import { Fold } from "@/components/tool/ToolPage";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
@@ -37,11 +38,11 @@ export function DealsDecisions() {
       <p className="mb-2 mt-2 max-w-3xl text-xs text-muted" data-tracker-method="1">
         Each is described in <Link href="/data/methods/deal_tracker" className="underline">the tracker&apos;s method note</Link>, view by view.
       </p>
-      <Fold title={`Every choice, with the session that made it (${DECISIONS.length})`}>
+      <Fold title={`Every choice (${DECISIONS.length})`}>
         <ol className="max-w-3xl list-decimal space-y-1.5 pl-5">
           {DECISIONS.map((d) => (
             <li key={d.choice}>
-              {d.choice} <span className="text-xs text-muted">Session {d.session}{d.ruling ? `; ${d.ruling}` : ""}.</span>
+              {d.choice} <InternalOnly><span className="text-xs text-muted">Session {d.session}{d.ruling ? `; ${d.ruling}` : ""}.</span></InternalOnly>
             </li>
           ))}
         </ol>

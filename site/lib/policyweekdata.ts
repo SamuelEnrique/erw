@@ -13,6 +13,7 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
+import { LICENSE_NEEDED, LICENSE_REASON, isLicenseReason } from "./license";
 import { HOURLY, attempt, rest } from "./supabase";
 import {
   actionRow, bodiesOf, chipsOf, dayOf, docketRow, droppedTip, gridsOfAction, inWindow, pausedByKey, pausedTip, pausedWords, sinceDay, tagAction, topicsOf, uniteTags,
@@ -80,7 +81,7 @@ export type WeekData = {
   /** the hover of their count */
   droppedWhy: string;
   /** a read or a file that is not there: what, and the reason for its hover */
-  missing: { what: string; why: string }[];
+  missing: { what: string; why: string; words?: string }[];
   /** session 2400: `read` is every action read from the live set for the window, `since` the window's first day */
   held: Held;
 };
@@ -110,8 +111,12 @@ export async function weekData(now: number): Promise<WeekData> {
     attempt(() => rest<Action>("events", { select: ["event_id", "event_date", "status", "source_url", ...fields.map((k) => `${k}:extra->>${k}`)].join(","), table_name: "eq.policy_actions", event_date: `gte.${since}`, order: "event_date.desc,event_id" }, HOURLY, 10_000)),
     attempt(() => rest<ActionRead>("events", { select: ["action_event_id", "plain_read", "model_id", "recheck", "rechecked_at"].map((k) => `${k}:extra->>${k}`).join(","), table_name: "eq.policy_reads", order: "event_id" }, HOURLY, 10_000)),
   ]);
-  if (!a.ok) missing.push({ what: "the actions of the live set", why: `The table policy_actions could not be read: ${a.reason}` });
-  if (!r.ok) missing.push({ what: "the impact reads", why: `The table policy_reads could not be read: ${r.reason}` });
+  // session 30027: a table held for a license is held; the line said "not held yet", its reason only in the hover
+  const unread = (what: string, table: string, reason: string) => missing.push(isLicenseReason(reason)
+    ? { what, words: LICENSE_NEEDED, why: `The table ${table} is held and not shown: ${reason.slice(LICENSE_REASON.length)}` }
+    : { what, why: `The table ${table} could not be read: ${reason}` });
+  if (!a.ok) unread("the actions of the live set", "policy_actions", a.reason);
+  if (!r.ok) unread("the impact reads", "policy_reads", r.reason);
   const actions = a.ok ? a.data : [];
   const reads = new Map((r.ok ? r.data : []).map((x) => [x.action_event_id, x]));
 
@@ -156,7 +161,7 @@ export type AllTags = {
   chips: Record<string, TagChip[]>;
   ruleVersion: string;
   /** a file that is not there: what, and the reason for its hover */
-  missing: { what: string; why: string }[];
+  missing: { what: string; why: string; words?: string }[];
 };
 /** The tags of every action the first view lists: the one rule file applied to each row as read, united with the tags
  * the warehouse's run gave from the printed text (data/policy/action_tags.json). No request, no model. */

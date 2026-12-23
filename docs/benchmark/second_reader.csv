@@ -1,0 +1,151 @@
+id,first_reading,reading_of_the_changed_question,key,agrees,reader_note
+r01,57.2806,,57.2806,yes,
+r02,118.402,,118.402,yes,
+r03,423.4,,423.4,yes,
+r04,2.36579,2.36579,2.36579,yes,
+r05,1.25934,,1.25934,yes,
+r06,86.1745,,86.1745,yes,
+r07,-0.15,,-0.15,yes,
+r08,-2.074,,-2.074,yes,
+r09,226.344,,226.344,yes,"total motor gasoline, blending components included"
+r10,8.04473,,8.04473,yes,
+r11,263.108,,263.108,yes,
+r12,43.6893,,43.6893,yes,"weeks ending 6, 13, 20, 27 November"
+r13,3.393,,3.393,yes,
+r14,1.622,,1.622,yes,
+r15,-87.6,,-87.6,yes,
+r16,11.56,,11.56,yes,
+r17,3.028,,3.028,yes,mean of the 20 daily prices held
+r18,3.31,,3.31,yes,on 2026-11-19
+r19,89.3795,,89.3795,yes,mean of the 20 daily prices held
+r20,192.592,,192.592,yes,
+r21,99.9495,36.0695,36.0695,yes,
+r22,2026-11-20,,2026-11-20,yes,33082.1 MWh; second-largest day 2026-11-08
+r23,630.241,630.241,630.241,yes,
+r24,155.804,155.804,155.804,yes,day 2026-12-06
+r25,10.2273,,10.2273,yes,1.11928e+06 over 1.0944e+07 curtailed plus output; hours held 721 of 721
+r26,7.72763,7.72763,7.72763,yes,Denominator is the limit summed over all hours (the table has no hourly split); net of hours above the limit it would be 7.69348
+r27,177.729,,177.729,yes,
+r28,1.14284,,1.14284,yes,
+r29,45.9385,,45.9385,yes,
+r30,86.8219,,86.8219,yes,period totals; the mean of the 14 daily ratios is 86.8286
+r31,40.652,,40.652,yes,on 2026-12-07
+r32,1.8655,,1.8655,yes,"two sources: CAISO five-minute data, EIA-930 hourly"
+r33,290.303,290.303,290.303,yes,
+r34,1.33141,1.33141,1.33141,yes,
+r35,New England,New England,New England,yes,California (CAISO) 174.9; ERCOT 325.3; New England 164.9; New York 241.8; PJM 344.6; the Southwest Power Pool 460.6
+r36,323.984,,323.984,yes,UTC month
+r37,-3.75902,,-3.75902,yes,
+r38,23.53,23.53,23.53,yes,
+r39,221,221,221.0,yes,
+r40,276.19,,276.19,yes,
+r41,-3.24846,-3.24846,-3.24846,yes,"Plain time mean, not load-weighted"
+r42,5943.01,5943.01,5943.01,yes,
+r43,1.88639,1.88639,1.88639,yes,
+r44,62.0457,,62.0457,yes,
+r45,36,36,36.0,yes,One of them (29INR0296) has 0 MW; all are active
+r46,15675.2,15675.2,15675.2,yes,
+r47,142.55,142.55,142.55,yes,3 requests; 543 withdrawn rows carry no withdrawn date and cannot be placed
+r48,29.6026,,29.6026,yes,on 2026-12-08; share of demand in the evening peak hour
+r49,2.03467,2.03467,2.03467,yes,day 2026-12-13
+r50,31.341,,31.341,yes,
+j01,11.9755,,11.9755,yes,
+j02,2.72052,,2.72052,yes,"EIA gives ERCOT batteries net of charging each hour since 15 Dec 2025 (known_data_faults), so discharge is the sum of net-positive hours"
+j03,7.67625,,7.67625,yes,"gross discharge, charging not netted off"
+j04,0.731349,,0.731349,yes,"EIA gives ERCOT batteries net of charging each hour since 15 Dec 2025 (known_data_faults), so discharge is the sum of net-positive hours"
+j05,0.769151,,0.769151,yes,
+j06,386.149,385.649,385.649,yes,1255359 MWh x 307.2018
+j07,812.038,804.722,804.722,yes,2335497 MWh x 344.5612
+j08,55.0892,,55.0892,yes,
+j09,30.3481,,30.3481,yes,
+j10,952.028,,952.028,yes,
+j11,3.25361,,3.25361,yes,
+j12,102.217,,102.217,yes,
+j13,180.509,,180.509,yes,
+j14,72.0908,72.0908,72.0908,yes,
+j15,8.62048,8.62048,8.62048,yes,Without the 0.0103 TWh not itemized by fuel: 8.61022
+j16,17.7999,,17.7999,yes,utility-scale solar only
+j17,96.5887,,96.5887,yes,
+j18,70.5329,,70.5329,yes,
+j19,1.61063,,1.61063,yes,
+j20,71.7544,,71.7544,yes,
+j21,4.00136,,4.00136,yes,
+j22,2.63512,,2.63512,yes,
+j23,108.073,,108.073,yes,
+j24,44.6807,,44.6807,yes,
+j25,4.99818,,4.99818,yes,
+j26,58.226,,58.226,yes,
+j27,2.65628,,2.65628,yes,
+j28,4.15946,4.15946,4.15946,yes,
+j29,7.773,7.773,7.773,yes,
+j30,62.8334,62.8334,62.8334,yes,Suspended excluded (with them 66.6792)
+j31,126.096,128.929,128.929,yes,
+j32,36.8688,36.8688,36.8688,yes,
+j33,100.467,100.467,100.467,yes,"11595.6 MW, 744 h"
+j34,98.9638,98.9638,98.9638,yes,"9093.2 MW, 720 h"
+j35,45.7547,45.7547,45.7547,yes,"44706.4 MW, 744 h; capacity is the October 2026 list, 750 MW of it began after March (46.5354 without them; 45.8163 on 743 h for the clock change)"
+j36,21.1765,21.1857,21.1857,yes,"13405.3 MW, 744 h"
+j37,1.44161,1.46166,1.46166,yes,"8 units, 2626 MW; the operating total holds 510 MW in Puerto Rico, without it 1.46582"
+j38,5.31023,5.31023,5.31023,yes,iso NYISO 1097.2 MW incl. a 49.8 MW New Jersey unit on the NYISO grid; by state NY 1054.4 MW gives 5.10309; peak 20662
+j39,6.30938,6.30938,6.30938,yes,1026.6 MW incl. 3.5 MW out of service (OA) and 2 MW in New York state on the ISO-NE grid; OP only 6.28787; peak 16271
+j40,5.67613,5.67613,5.67613,yes,
+j41,19.6427,,19.6427,yes,
+j42,15.0107,,15.0107,yes,
+j43,-0.304008,-0.304008,-0.304008,yes,
+j44,129.981,,129.981,yes,"days held 31, left out 0"
+j45,4.87397,,4.87397,yes,
+j46,7.67769,,7.67769,yes,
+j47,69.4163,,69.4163,yes,
+j48,10.7486,,10.7486,yes,
+j49,30.3117,30.3117,30.3117,yes,
+j50,5.12263,5.12263,5.12263,yes,
+v01,40.7823,,40.7823,yes,
+v02,19.9465,,19.9465,yes,
+v03,15.1127,,15.1127,yes,
+v04,20.6835,,20.6835,yes,
+v05,40.0841,,40.0841,yes,
+v06,22.8409,,22.8409,yes,sum of the four states; the WSC division row gives 22.84085407
+v07,533.26,,533.26,yes,
+v08,188.108,,188.108,yes,
+v09,6.97582,,6.97582,yes,signed; all sectors
+v10,-1.1027,,-1.1027,yes,signed; all sectors
+v11,38.3838,,38.3838,yes,
+v12,27.76,,27.76,yes,
+v13,29.95,,29.95,yes,
+v14,22.2,,22.2,yes,
+v15,19.06,,19.06,yes,
+v16,9.84,,9.84,yes,
+v17,14.98,,14.98,yes,
+v18,7.96,,7.96,yes,
+v19,8.08,,8.08,yes,
+v20,13.74,,13.74,yes,
+v21,11.92,,11.92,yes,
+v22,24.19,,24.19,yes,
+v23,10.13,,10.13,yes,
+v24,138.8,,138.8,yes,
+v25,16.7806,,16.7806,yes,signed
+v26,California,,California,yes,33.28 cents/kWh; next US-CT 30.45; DC left out (not a state)
+v27,1.61395,1.61395,1.61395,yes,
+v28,7.2834,,7.2834,yes,utility scale; small rooftop solar not included
+v29,5.00318,,5.00318,yes,
+v30,21.4804,21.4804,21.4804,yes,
+v31,16.3917,16.3917,16.3917,yes,
+v32,3.45522,3.45522,3.45522,yes,
+v33,5.09298,5.09298,5.09298,yes,
+v34,4.04349,,4.04349,yes,
+v35,7.95103,,7.95103,yes,
+v36,4.56292,,4.56292,yes,
+v37,4.07473,,4.07473,yes,
+v38,4.98156,,4.98156,yes,
+v39,3.70336,,3.70336,yes,
+v40,3.79533,,3.79533,yes,
+v41,3.72907,,3.72907,yes,
+v42,3.75327,,3.75327,yes,
+v43,66.0583,,66.0583,yes,
+v44,53.389,53.389,53.389,yes,
+v45,9.96928,9.96928,9.96928,yes,
+v46,57.619,57.619,57.619,yes,
+v47,96.34,,96.34,yes,
+v48,6.59,,6.59,yes,
+v49,6.39506,,6.39506,yes,
+v50,713.491,,713.491,yes,

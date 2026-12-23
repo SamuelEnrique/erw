@@ -5,22 +5,16 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 9, 11, 12 and 13 (the last at 08:48 UTC, 22 December).
-1. On GitHub: landing 10 (`a423b1ea78`). Gated clean, next to push: landing 14 (`b370412449`). In its gate: landing 15.
-   The steps are scripts (`runs/c970/`): `cycle.sh <gated N>` lands N; `land_after.sh <N> 18` waits, takes the after snapshot
-   and compares; `next_gate.sh <gated N> <next X>` readies X and starts its gate. Each stops at the first thing not clean.
-2. Waiting, in this order, each its own gate (`runs/c970/gate.sh`, from a full checkout: it refuses a sparse one) and
-   landing, each branch holding the ones before it: `wip/c970-land16`, `17`.
-   The local branches `task/c970-land-N` are merged forward; push each to its `wip/` name before its gate. After gate 13,
-   `site/scripts/check-390.mjs` on its own build: the grid pages must read 390/390.
-3. **By 17:00 UTC on 22 December, landings 10, 14, 15 and 16 must be on main**, or these thirteen new tables must be set aside from
-   `warehouse/output` of the main checkout first: `queue_outcomes_annual`, `home_solar_net_metering_annual`,
-   `eia_uranium_supply_annual`, `eia_biofuels_supply_monthly`, and landing 15's eight: `eia_net_metering_monthly`,
-   `eia_small_scale_solar_monthly`, `interconnection_phases_annual`, `caiso_curtailment_causes_monthly`,
-   `census_wood_pellet_exports_monthly`, `us_lng_capacity_annual`, `crude_price_gap_monthly`, `epa_rin_prices_weekly`, and landing 16's `geothermal_additions_annual`. A table the coverage rules do not know stops the nightly run.
-4. After landing 16: pull the main checkout; then the live-set load with the IEA prune (`load.py --prune --dry-run` first: it refuses while this machine's
-   tables are not the ones coverage describes; `runs/c900/sources_diff.py` must show the IEA row as the only extra); then
-   `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
+0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
+0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18, 19, 20 (gated clean at 13:23, 13:52 and 14:22 UTC),
+   then 21 to 37, the launch audit's mends, each stacked on the one before. `wip/c970-land37` holds the commits of all; each is gated
+   in its turn from its own branch (`task/c970-land-21` to `-37` on the data machine; the session numbers are below).
+1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
+   compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
+2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
+   `sources.csv` and `redivis_uploads.csv` (kept in `runs/c970/ep_meta/` on the data machine; the builders write them again).
+3. `python warehouse/metadata/build_status.py --gate` after GitHub's run of 14:00 UTC, 22 December: it should exit 0, by 27 December at the latest.
+4. `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
 5. The oil reserve (Part 1, item 1) on or after 23 December.
 
 ## 21 December
@@ -166,3 +160,72 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   request. A test now refuses any page that asks our own server without the sign-in.
 - Seen, not mended, a design question: on `/policy?view=monitor` the chart by sector leaves out the name of its last bar, since the
   shared chart leaves out a name that has no room; its Table button gives them all.
+- 09:32 Landing 10 live, 10:15 landing 14: 0 differences each. 09:55 gate 16 clean, 10:22 gate 17 clean.
+- 09:36 **Every tool opened with choices that do not exist** (23 addresses, 285 variants: an unknown word, nothing, a wrong
+  number or date): no crash, no error on a page but the one landing 17 mends.
+- 09:38 Every page timed twice on the live site: half answer within 0.4 seconds, nine in ten within 1.2, the slowest 2.0
+  (`/forecast`).
+- 10:28 The site as a visitor sees it, 15 addresses at 1,280 and 390 px: clean. `robots.txt` and the site map answer 404: a
+  question for Samuel on the review page.
+- `eia930_region_hourly` needs no rebuild by hand: the nightly run builds it whole from the saved files.
+- 10:49 landing 15 live, 11:31 landing 16, 12:17 landing 17 (the box for a reader's own plant): 0 differences each.
+- 12:28 This machine's copies brought up to GitHub's: `scripts/sync.py --no-git` restored 55 tables, 0 failed.
+- 12:43 **The IEA prune is done, and the hold on the nightly live-set load since 7 December with it.** `load.py --prune` refuses
+  here, rightly: 35 tables of this machine differ from `coverage.csv` (some older, some newer than GitHub's), and a load would have put
+  older rows over newer ones. So the loader has a narrow option, `--prune-source NAME`: one source, by name, and only when
+  `sources.csv` no longer has it. The one row was read, saved (`runs/c970/iea_row_deleted.json` on this machine) and deleted; Supabase
+  and `sources.csv` now hold the same 792 sources, and the loader ended 0.
+- 12:42 **SPP's queue was missing on `/grid/spp`, and the project map drew the queues of 5 November (session 30026, landing 18).**
+  Found from the loader's list. `energy_projects` was built on 14 December without SPP and ISO-NE, whose pulls had failed that day, and
+  then not again: GitHub's run almost never holds the queues and EIA's list on one day. The page then said the queue was "not in
+  the warehouse yet". And `scripts/sync.py` judged this machine's copy by a plant's own date (to 2039), so the November copy was
+  never replaced. Mended: the run restores what it lacks and sets it aside after reading; a table of things is judged by when it was
+  retrieved; the page's sentence says what is so and links the queue itself. The table was rebuilt from Monday's queues (39,967 rows,
+  34,799 of them live), loaded and sent to the Redivis draft; the live pages show 0 differences. The map takes them in tonight's run.
+  Its lines in `coverage.csv`, `sources.csv` and the upload record go with the landing after the daily run's own push.
+- Rows C975-10 and C975-11 go with C975-6, which is not asked to land yet. `wip/c985-launch` holds three home pages for Samuel's pick
+  and asks for no landing.
+- 12:50 **Every blank of the 194 pages read beside its own stated reason** (`runs/c970/held_scan.mjs`, `blank_scan.mjs`): three said the
+  warehouse lacks what it holds (session 30027, landing 19). The price block of `/grid/isone`, `/grid/nyiso` and `/grid/miso` said "not in
+  the warehouse yet"; it now says "license needed", and MISO's "paused while terms are reviewed". `/policy?view=week` said "not held yet" over
+  two tables held for a license. `/grid/caiso` said it over EIA's generation series, which is held and not drawn on purpose. The other
+  blanks state a real absence.
+- 13:12 **The drive ran short (1.7 GB for a moment, while a site build ran and the page file grew).** Fourteen finished work folders were
+  thinned under ruling 23: each was clean and its last commit is on GitHub, none was in use. Their tracked files are hidden, logs and
+  untracked files stay, and `git sparse-checkout disable` in the folder brings everything back. 29 GB free after. Left alone: three with
+  a changed file, `erw-c940` (its commits are only on this machine since its branch was deleted from GitHub), and every open window's.
+- 13:54 Landing 20: rows C980-4 (the Christmas stills), C980-5 (the benchmark), C980-6 (the read-only connector; its code read line by
+  line: it reads, holds what the site holds, and carries no key) and C980-7 (the January posts), merged as window C980 asked.
+- 14:22 Gate 20 clean. Gate 21 started 14:23.
+- **Written and tested, each on the one before, waiting for its gate: landings 21 to 30**, from the launch audit
+  (`docs/state/landing_request_window1.md`, rows C990). One landing a page or a kind of fault, not one a row:
+  - 21 (session 30029, rows 1 and 45): stacked charts whose layers were added wrongly.
+  - 22 (30030, rows 32, 33, 40): event pages: impossible demand hours left out, held hubs left out, EIA's figures of held grids shown.
+  - 23 (30031, rows 25, 44): one main hub a grid on `/cost-of-power?view=grids`.
+  - 24 (30032, row 5): "in review" is said from the release list, so it stops by itself when a page opens.
+  - 25 (30033, rows 13, 17, 18, 19, 23): small words on five pages.
+  - 26 (30034, rows 24, 36): `/supply` had stood still since November and `/data/faults` since its first build; both rebuilt and on a clock.
+    The cause: `health.py run` answers 0 for a failed step unless told `--strict`, so the step's fallback never ran.
+  - 27 (30035, rows 28, 34, 35, 42, 46): `/grid/caiso/alerts` opens on its finding, not on "a cut of -503.18 MW"; four pages' words.
+  - 28 (30036, rows 3, 14): on a phone a chart of years opens on its newest, with its scale; dates under a chart keep a gap; two charts of
+    `/storage` were drawn at 6 px text on a phone. Seen in pictures at 390 px by laying the new rules over the live pages.
+  - 29 (30037, rows 8, 9, 12): license lines folded on `/board` and `/prices`; hubs named on the home page; the newest day-ahead
+    hour in place of "no data" from midnight to the daily run.
+  - 30 (30038, rows 11, 20, 22): `/policy` opens on the monitor while the scored list is held; `/states` gave a visitor the search log in 27
+    states, not only Texas; the figure second on `/ai-energy`.
+  - 31 (30039, rows 27, 29, 31): the battery game's buttons stood below a phone's screen (666 to 748 px of 664); they stay at its foot now.
+    A held grid's address says why it shows nothing, where it was a bare 404. The 588 sources of `/terms` in one fold.
+  - 32 (30040, rows 37, 41): a company's line is a sentence with its megawatts; its names stand once; the open tools in groups.
+  - 33 (30041, rows 47, 48): `/conditions` opens on California (ERCOT has two strips blank); the queue explorer on 2021 for CAISO,
+    whose list holds 361 positions of that year, 2 of 2022 and 4 of 2023, and it says so.
+  - 34 (30042, row 43): **the project map's file held 278 rows of the datacenter tracker, which is held whole for a license.** They are out,
+    and the builder now asks the license record, so they come back by themselves the day it is cleared.
+  - 35 (30043, row 6): charts that answered only through the browser's own title answer a finger too, by one shared card. Tried on
+    the live pages at 390 px: every one of 166 marks on five pages answered. `/board` has none left.
+  - 36 (30044, row 16): the customer battery page opens on Seattle City Light's published rates, said to be an example, one button to clear.
+    Seattle's and not Austin's: Austin's tariff carries "no unauthorized use", Seattle's page has no such words.
+  - 37 (30045, row 38): which session or ruling made a choice is drawn in the internal view alone.
+- Row 39 (the demos) is built on `wip/c970-demos` and **not** landed: those four pages are open, and a landing may move nothing on an open
+  page. Question 5 of the review page.
+- Eleven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 148, 7534, 8901, 7601,
+  14101, 17030, `test_audit_prices_5`, two of 8410, two of 8430). Each fails on `main` too: pinned figures of older page files. To mend in a landing of their own.

@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Brand } from "@/components/Brand";
@@ -6,6 +7,7 @@ import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, 
 import fileJson from "@/data/queues.json";
 import connectJson from "@/data/siting/connect.json";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
+import { toRight } from "@/lib/timeaxis";
 import { QUEUES_DECISIONS } from "@/lib/decisions";
 import { GRIDS, TABLE, TECHS, choices, href, noneWithdrawn, onYears, outcome, peakActive, queueOf, two, viewOf, whole, withdrawnOf, yearsOf, type Grid, type QueueFile, type Tech, type View } from "@/lib/queues";
 // Session 7545 (chain 304, part C: the read, docs/reviews/queues-read-2026-11-16.md): every grid for the chosen
@@ -68,11 +70,11 @@ function ActiveChart({ view, name }: { view: View; name: string }) {
   const bw = (W - L - R) / ys.length;
   const y = (v: number) => top + ((hi - v) / hi) * (H - top - bot);
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-chart="active" aria-label={`${name}: capacity still active, by the year the request entered the queue, MW`}>
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="1" style={toRight(W, L, R)} data-chart="active" aria-label={`${name}: capacity still active, by the year the request entered the queue, MW`}>
       {Array.from({ length: Math.floor(hi / step) + 1 }, (_, i) => i * step).map((t) => (
         <g key={t}>
           <line x1={L} x2={W - R} y1={y(t)} y2={y(t)} stroke="var(--color-rule)" strokeWidth={t === 0 ? 1.5 : 0.75} />
-          <text x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{t.toLocaleString("en-US")}</text>
+          <text data-scale="1" x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{t.toLocaleString("en-US")}</text>
         </g>
       ))}
       {ys.map((d, i) => {
@@ -86,7 +88,7 @@ function ActiveChart({ view, name }: { view: View; name: string }) {
           </g>
         );
       })}
-      <text x={L} y={11} fontSize="11" fill="var(--color-muted)">MW, by year entered</text>
+      <text data-corner="1" x={L} y={11} fontSize="11" fill="var(--color-muted)">MW, by year entered</text>
     </svg>
   );
 }
@@ -99,12 +101,12 @@ function OutcomeChart({ view, name }: { view: View; name: string }) {
   const y = (v: number) => top + (1 - v) * (H - top - bot);
   const [p0, p1] = file.past;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-chart="outcome" aria-label={`${name}: what became of the requests of each year entered, as shares of that year's requests`}>
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="1" style={toRight(W, L, R)} data-chart="outcome" aria-label={`${name}: what became of the requests of each year entered, as shares of that year's requests`}>
       {(() => { const a = ys.findIndex((d) => d.year === p0), b = ys.findIndex((d) => d.year === p1); return a >= 0 && b >= a ? <rect x={L + a * bw} y={top - 6} width={(b - a + 1) * bw} height={3} fill="var(--color-ink)"><title>{`Past requests: entered ${p0} to ${p1}`}</title></rect> : null; })()}
       {[0, 0.25, 0.5, 0.75, 1].map((t) => (
         <g key={t}>
           <line x1={L} x2={W - R} y1={y(t)} y2={y(t)} stroke="var(--color-rule)" strokeWidth={t === 0 ? 1.5 : 0.75} />
-          <text x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{t * 100}</text>
+          <text data-scale="1" x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{t * 100}</text>
         </g>
       ))}
       {ys.map((d, i) => {
@@ -124,7 +126,7 @@ function OutcomeChart({ view, name }: { view: View; name: string }) {
           </g>
         );
       })}
-      <text x={L} y={8} fontSize="11" fill="var(--color-muted)">percent of the year&apos;s requests</text>
+      <text data-corner="1" x={L} y={8} fontSize="11" fill="var(--color-muted)">percent of the year&apos;s requests</text>
     </svg>
   );
 }
@@ -142,17 +144,17 @@ function YearsChart({ view, name }: { view: View; name: string }) {
   const y = (v: number) => top + ((hi - v) / hi) * (H - top - bot);
   const step = hi > 8 ? 2 : 1;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-chart="years" aria-label={`${name}: median years from request to operation, by the year operation began`}>
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="1" style={toRight(W, L, R)} data-chart="years" aria-label={`${name}: median years from request to operation, by the year operation began`}>
       {Array.from({ length: Math.floor(hi / step) + 1 }, (_, i) => i * step).map((t) => (
         <g key={t}>
           <line x1={L} x2={W - R} y1={y(t)} y2={y(t)} stroke="var(--color-rule)" strokeWidth={t === 0 ? 1.5 : 0.75} />
-          <text x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{t}</text>
+          <text data-scale="1" x={L - 6} y={y(t) + 4} textAnchor="end" fontSize="11" fill="var(--color-muted)">{t}</text>
         </g>
       ))}
       <path d={pts.map((p, i) => `${i && pts[i - 1].year === p.year - 1 ? "L" : "M"}${x(p.year).toFixed(1)},${y(p.on_median_years_to_operation).toFixed(1)}`).join(" ")} fill="none" stroke={COLOR.line} strokeWidth="2" />
       {pts.map((p) => <circle key={p.year} cx={x(p.year)} cy={y(p.on_median_years_to_operation)} r="3" fill={COLOR.line} data-on={p.year}><title>{`Began operating in ${p.year}: median ${two(p.on_median_years_to_operation)} years from request, over ${whole(p.on_requests_dated)} dated requests`}</title></circle>)}
       {Array.from({ length: y1 - y0 + 1 }, (_, i) => y0 + i).filter((yr) => yr % 5 === 0).map((yr) => <text key={yr} x={x(yr)} y={H - 10} textAnchor="middle" fontSize="11" fill="var(--color-muted)">{yr}</text>)}
-      <text x={L} y={11} fontSize="11" fill="var(--color-muted)">years, by year operation began</text>
+      <text data-corner="1" x={L} y={11} fontSize="11" fill="var(--color-muted)">years, by year operation began</text>
     </svg>
   );
 }
@@ -315,7 +317,7 @@ export default async function Queues({ searchParams }: { searchParams: Promise<R
           </Fold>
           <DecisionsBlock id="7018-queues" title="Decisions on this page (each with its default and its source on hover)" items={QUEUES_DECISIONS} />
           <SourceLine tables={[TABLE, "lbnl_interconnection_queue"]}
-            note={<>Data: Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, licensed CC BY 4.0; retrieved {file.input_retrieved.slice(0, 10)}, summarized {file.built.slice(0, 10)}. This page is in review and reads the site&apos;s own copy of the summary.</>} />
+            note={<>Data: Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, licensed CC BY 4.0; retrieved {file.input_retrieved.slice(0, 10)}, summarized {file.built.slice(0, 10)}.<InReview page="/queues" copy="the summary" /></>} />
         </div>
       </div>
     </ToolPage>

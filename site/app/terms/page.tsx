@@ -76,9 +76,12 @@ export default function Terms() {
           (<code className="font-mono">warehouse/metadata/license_verdicts.csv</code>): the site does not show its figures
           until that permission is recorded. The {data.length} data sources this site lists from the registry
           (<code className="font-mono">warehouse/metadata/sources.csv</code>), the ERW&apos;s own derived tables among
-          them; the news outlets are counted below:
+          them; the news outlets are counted below.
         </p>
-        <div className="overflow-x-auto">
+        {/* session 30039 (row C990-29): the whole list stood open between the terms and the privacy part */}
+        <details data-terms-sources={data.length}>
+        <summary className="cursor-pointer text-sm underline decoration-rule underline-offset-2">Every source: its publisher, its report and its license ({data.length})</summary>
+        <div className="mt-2 overflow-x-auto">
           <table className="w-full border-collapse text-sm">
             <thead>
               <tr className="border-b border-rule text-left text-xs text-muted">
@@ -98,6 +101,7 @@ export default function Terms() {
             </tbody>
           </table>
         </div>
+        </details>
         <p className="mt-3 max-w-[68ch] text-sm">
           News: {news.length} outlets. Their titles and summaries are kept only for scoring and linking and are licensed internal: this site shows
           the ERW&apos;s own headlines and reasons, and links to each story at its outlet.
