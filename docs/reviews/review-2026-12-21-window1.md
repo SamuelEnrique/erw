@@ -243,3 +243,7 @@ Each can be undone with one commit, or as said.
 64. **GitHub's check of each landing runs the same tests four at a time, with 75 minutes allowed, not 45.** Landing 29 was cancelled at 45 minutes with every
     test passed and nothing merged; it was run again unchanged. A test that fails beside others runs again alone, and that run counts. It rides with
     landing 32. Undo: revert session 30087.
+65. **The value check may read one kind of hour from the database instead of the hourly network file.** Gate 32 failed on three network figures (21 December,
+    04:00 UTC): the file keeps 48 hours, and it was rebuilt at 05:06:16 on 23 December, between the page's read and the check's. The database's own rows
+    held the page's three figures exactly (49,575, 25,552 and 32,537). Now an hour older than all the file holds is read from its stored row, and the page
+    must equal it; an hour missing inside the file's span still fails. In landing 32 (session 30088). Undone by one revert.

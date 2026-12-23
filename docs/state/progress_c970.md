@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 27 (the last at 02:45 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 29 (the last at 04:50 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 28 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 30 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -333,3 +333,5 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   screen, no script error, the menu opens inside it.
 - 04:15 GitHub cancelled landing 29's checks at the job's 45 minutes (tests passed, 36 min; the site build half done); run again unchanged from 04:13. 30087, in
   landing 32: the workflow runs the suite with `--batch 40 --jobs 4` and allows 75 minutes. The driver runs again from 29, to 75.
+- 05:21 Landing 29 is live, 0 differences. Gate 32 failed at 05:09 on three hours the hourly network file had just dropped, no fault of the branch (decision
+  65); 30088 mends the check, in landing 32, gated again from 05:21. The driver runs again from 30, to 75. No new row on the other windows' branches.
