@@ -171,7 +171,7 @@ ok(ps8470.hours === 1 && near(ps8470.pairs_mw, 50 + 80 - 10) && near(ps8470.impo
 const tenSum = C.pairSum(file, "TEN");
 ok(tenSum && text.includes(`Its pairs in the table below, read as its imports, average ${C.signedWhole(tenSum.pairs_mw)} MW against net imports of ${C.signedWhole(tenSum.imports_mw)} MW over the ${C.whole(tenSum.hours)} hours where its net imports and every one of its pairs are held`)
   && text.includes("so the two need not agree, and the file does not hold the other side's report."), "the net imports hover sets the region's pairs beside its own net imports and says why they need not agree");
-const dayWords ="A window of 21 days or less is drawn by hour and a longer one by day. Default: 21 days, this page's own choice (session 8410); no publisher's rule stands behind it.";
+const dayWords ="A window of 21 days or less is drawn by hour and a longer one by day. Default: 21 days, this page's own choice; no publisher's rule stands behind it.";
 ok(text.includes(`the line breaks there. ${dayWords}`) && pageText(longHtml).includes(`The tables above are from every held hour. ${dayWords}`), "the switch from hours to days gives its default and its source on hover, drawn by hour and by day");
 
 // ---- held, and not built

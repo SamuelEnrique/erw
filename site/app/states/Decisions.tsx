@@ -3,6 +3,7 @@
 // what the page shows, and on hover, tap or focus its default, its source and the session that made it.
 // docs/methods/states_page.md, "Decisions (session 8014)", carries the same list; tests/test_session8014_states.py holds
 // the two to one list.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type StatesDecision = { key: string; text: string; session: string; def: string; source: string };
@@ -61,7 +62,7 @@ export function StatesDecisions() {
             <Tip id={`decision-states-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

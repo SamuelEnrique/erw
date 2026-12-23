@@ -71,7 +71,7 @@ class TheDecisions(unittest.TestCase):
         self.assertEqual(d.count("<DecisionsBlock "), 1)
         self.assertIn('<DecisionsBlock id="7405" title="Decisions on this page (each with its default and its source on hover)" items={DEAL_TRACKER_DECISIONS} />', d)
         self.assertLess(d.index("<DecisionsBlock "), d.index("<Fold title="))
-        self.assertIn("Every choice, with the session that made it (${DECISIONS.length})", d)
+        self.assertIn("Every choice (${DECISIONS.length})", d)
         self.assertGreaterEqual(len(re.findall(r'\{ choice: "', d)), 15)      # session 465's list is as it was
         self.assertIn('<Link href="/data/methods/deal_tracker" className="underline">the tracker&apos;s method note</Link>', d)
         self.assertIn("<DealsDecisions />", src("site", "app", "deals", "page.tsx"))

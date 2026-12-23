@@ -6,17 +6,18 @@
 // draws the shared choices and its own (`events`); the index draws the shared ones. Words only: no figure reads this
 // list, and it is drawn whether or not the table could be read. docs/methods/events.md, section "The decisions on the
 // pages", carries the same list in the same order; site/scripts/test-events-render.mjs holds the two to one list.
+import { InternalOnly } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type EventDecision = { key: string; text: string; session: string; def: string | Record<string, string>; source: string; events?: string[] };
 
 const WINDOW: Record<string, string> = {
   // session 10225 (chain 710, the events audit, finding 7): who chose each window's edges, said where the line was bare
-  uri_2021: "2021-02-07 to 2021-02-24, eighteen days: the week before the storm, the storm and the week after, the ERW's own choice (session 36B).",
+  uri_2021: "2021-02-07 to 2021-02-24, eighteen days: the week before the storm, the storm and the week after, the ERW's own choice.",
   covid_2020: "2020-03-01 to 2020-05-31, ninety-two days.",
-  caiso_heat_2020: "2020-08-10 to 2020-08-24, the ERW's own choice (session 39), around the rotating outages of 14 and 15 August that the Root Cause Analysis names.",
+  caiso_heat_2020: "2020-08-10 to 2020-08-24, the ERW's own choice, around the rotating outages of 14 and 15 August that the Root Cause Analysis names.",
   caiso_heat_2022: "2022-08-31 to 2022-09-09.",
-  elliott_2022: "2022-12-19 to 2022-12-29, the ERW's own choice (session 39), around the days FERC and NERC give for the storm, 21 to 26 December.",
+  elliott_2022: "2022-12-19 to 2022-12-29, the ERW's own choice, around the days FERC and NERC give for the storm, 21 to 26 December.",
   ercot_heat_2023: "2023-08-01 to 2023-09-10.",
   cold_2025: "2025-01-17 to 2025-01-26, chosen from EIA's hourly data: the days of the highest winter hours of September 2024 to August 2025.",
   east_heat_2025: "2025-06-20 to 2025-06-28, chosen from EIA's hourly data: the days of the highest hours of September 2024 to August 2025.",
@@ -110,7 +111,7 @@ export function EventDecisions({ event }: { event?: string }) {
             <Tip id={`decision-events-${event ?? "index"}-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {defaultOf(d, event)}</span>
               <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
-              <span className="block" data-decision-session={d.key}><strong>Made in:</strong> {d.session}.</span>
+              <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
         ))}

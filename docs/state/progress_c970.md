@@ -6,13 +6,11 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## If this window stops here (kept current)
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
-0b. **In order after 16:15 UTC on 22 December:** 18, 19 (both gated clean, 13:23 and 13:52 UTC), 20 (rows C980-4 to C980-7), then
-   21 to 26, one launch audit mend each on `wip/c970-land21` to `wip/c970-land26`, each stacked on the one before.
-1. Landing 18 (session 30026, branch `wip/c970-land18`): gate it if `runs/c970/gate18.log` does not end `gate=0 cv_diff=0 hand=0`, and
-   push it to `task/c970-land-18` after 16:15 UTC, once GitHub's daily run has pushed. The steps are scripts (`runs/c970/`):
-   `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and compares; `next_gate.sh <gated N> <next X>`
-   readies X and starts its gate. Each stops at the first thing not clean.
-   Then landing 19 (session 30027, words on four pages), on top of it.
+0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18, 19, 20 (gated clean at 13:23, 13:52 and 14:22 UTC),
+   then 21 to 37, the launch audit's mends, each stacked on the one before. `wip/c970-land37` holds the commits of all; each is gated
+   in its turn from its own branch (`task/c970-land-21` to `-37` on the data machine; the session numbers are below).
+1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
+   compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
    `sources.csv` and `redivis_uploads.csv` (kept in `runs/c970/ep_meta/` on the data machine; the builders write them again).
 3. `python warehouse/metadata/build_status.py --gate` after GitHub's run of 14:00 UTC, 22 December: it should exit 0, by 27 December at the latest.
@@ -198,3 +196,36 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   a changed file, `erw-c940` (its commits are only on this machine since its branch was deleted from GitHub), and every open window's.
 - 13:54 Landing 20: rows C980-4 (the Christmas stills), C980-5 (the benchmark), C980-6 (the read-only connector; its code read line by
   line: it reads, holds what the site holds, and carries no key) and C980-7 (the January posts), merged as window C980 asked.
+- 14:22 Gate 20 clean. Gate 21 started 14:23.
+- **Written and tested, each on the one before, waiting for its gate: landings 21 to 30**, from the launch audit
+  (`docs/state/landing_request_window1.md`, rows C990). One landing a page or a kind of fault, not one a row:
+  - 21 (session 30029, rows 1 and 45): stacked charts whose layers were added wrongly.
+  - 22 (30030, rows 32, 33, 40): event pages: impossible demand hours left out, held hubs left out, EIA's figures of held grids shown.
+  - 23 (30031, rows 25, 44): one main hub a grid on `/cost-of-power?view=grids`.
+  - 24 (30032, row 5): "in review" is said from the release list, so it stops by itself when a page opens.
+  - 25 (30033, rows 13, 17, 18, 19, 23): small words on five pages.
+  - 26 (30034, rows 24, 36): `/supply` had stood still since November and `/data/faults` since its first build; both rebuilt and on a clock.
+    The cause: `health.py run` answers 0 for a failed step unless told `--strict`, so the step's fallback never ran.
+  - 27 (30035, rows 28, 34, 35, 42, 46): `/grid/caiso/alerts` opens on its finding, not on "a cut of -503.18 MW"; four pages' words.
+  - 28 (30036, rows 3, 14): on a phone a chart of years opens on its newest, with its scale; dates under a chart keep a gap; two charts of
+    `/storage` were drawn at 6 px text on a phone. Seen in pictures at 390 px by laying the new rules over the live pages.
+  - 29 (30037, rows 8, 9, 12): license lines folded on `/board` and `/prices`; hubs named on the home page; the newest day-ahead
+    hour in place of "no data" from midnight to the daily run.
+  - 30 (30038, rows 11, 20, 22): `/policy` opens on the monitor while the scored list is held; `/states` gave a visitor the search log in 27
+    states, not only Texas; the figure second on `/ai-energy`.
+  - 31 (30039, rows 27, 29, 31): the battery game's buttons stood below a phone's screen (666 to 748 px of 664); they stay at its foot now.
+    A held grid's address says why it shows nothing, where it was a bare 404. The 588 sources of `/terms` in one fold.
+  - 32 (30040, rows 37, 41): a company's line is a sentence with its megawatts; its names stand once; the open tools in groups.
+  - 33 (30041, rows 47, 48): `/conditions` opens on California (ERCOT has two strips blank); the queue explorer on 2021 for CAISO,
+    whose list holds 361 positions of that year, 2 of 2022 and 4 of 2023, and it says so.
+  - 34 (30042, row 43): **the project map's file held 278 rows of the datacenter tracker, which is held whole for a license.** They are out,
+    and the builder now asks the license record, so they come back by themselves the day it is cleared.
+  - 35 (30043, row 6): charts that answered only through the browser's own title answer a finger too, by one shared card. Tried on
+    the live pages at 390 px: every one of 166 marks on five pages answered. `/board` has none left.
+  - 36 (30044, row 16): the customer battery page opens on Seattle City Light's published rates, said to be an example, one button to clear.
+    Seattle's and not Austin's: Austin's tariff carries "no unauthorized use", Seattle's page has no such words.
+  - 37 (30045, row 38): which session or ruling made a choice is drawn in the internal view alone.
+- Row 39 (the demos) is built on `wip/c970-demos` and **not** landed: those four pages are open, and a landing may move nothing on an open
+  page. Question 5 of the review page.
+- Eleven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 148, 7534, 8901, 7601,
+  14101, 17030, `test_audit_prices_5`, two of 8410, two of 8430). Each fails on `main` too: pinned figures of older page files. To mend in a landing of their own.

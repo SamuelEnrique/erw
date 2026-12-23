@@ -47,7 +47,7 @@ class TheSharedBlock(unittest.TestCase):
         self.assertIn("<strong>Default:</strong> {d.def}", b)
         self.assertIn("<strong>Source:</strong> {d.source}", b)
         # the line itself is as the five tools' pages draw it
-        self.assertIn('{d.text} <span className="text-xs text-muted">({d.session}{d.ruling ? `; ${d.ruling}` : ""})</span>', b)
+        self.assertIn('{d.text} <InternalOnly><span className="text-xs text-muted">({d.session}{d.ruling ? `; ${d.ruling}` : ""})</span></InternalOnly>', b)
         self.assertIn("def?: string; source?: string", src("site", "lib", "decisions.ts"))
 
     def test_the_five_tools_lists_give_neither_so_their_pages_do_not_change(self):

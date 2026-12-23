@@ -5,7 +5,7 @@
 // Session 12210 (chain 800, hostile read item 10, Samuel's word of 4 December 2026): the page a server renders is now the
 // reviewer's view (components/Reviewer.tsx: useReviewer() is true until /api/reviewer answers otherwise); every caller
 // writes useReviewer() && !internal, so the internal view still replaces it at the first render after hydration.
-import { useSyncExternalStore } from "react";
+import { useSyncExternalStore, type ReactNode } from "react";
 import { VIEW } from "@/lib/release";
 
 const subscribe = () => () => {};
@@ -13,4 +13,10 @@ const read = () => document.cookie.split(";").some((c) => c.trim() === `${VIEW}=
 
 export function useInternal(): boolean {
   return useSyncExternalStore(subscribe, read, () => false);
+}
+
+/** Session 30045 (row C990-38): words for the people who build the site, not for its visitors: which session or ruling made a
+ *  choice. Drawn in the internal view alone; the choice, its default and its source are everybody's. */
+export function InternalOnly({ children }: { children: ReactNode }) {
+  return useInternal() ? <>{children}</> : null;
 }

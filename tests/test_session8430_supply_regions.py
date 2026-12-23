@@ -166,7 +166,7 @@ class TheSource(unittest.TestCase):
     def test_the_large_gap_is_a_default_said_with_its_source(self):
         self.assertIn("export const LARGE_GAP_PCT = 10;", src("site", "lib", "countrytrade.ts"))
         code = src("site", "components", "supply", "Country.tsx")
-        self.assertIn("this page's own choice (session 8430); no publisher's threshold stands behind it", code)
+        self.assertIn("this page's own choice; no publisher's threshold stands behind it", code)
         self.assertIn("That is large by this page's rule", code)
 
     def test_the_method_note_says_what_the_section_shows(self):
