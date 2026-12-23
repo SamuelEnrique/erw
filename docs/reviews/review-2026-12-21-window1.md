@@ -45,6 +45,13 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - These four are the only pages open to visitors, and your rule for a landing is that no open page moves.
 - **My default: yes, one landing before 4 January, after your word,** with those pages' differences listed.
 
+**6. May the Research card on gas say this in its headline?** (The launch audit's row C990-54.)
+
+- It said "In ERCOT the share barely moved". Its own bars run from 33 to 52 percent.
+- It now says "In ERCOT the share rose to 52 percent in 2021, fell to 33 in 2024 and stood at 41 in 2025", worked out from the bars each night.
+- It is a finding, so the words are yours to approve. The page is in review: no visitor reads it before you answer.
+- **My default: yes, keep the new line.** With your no, session 30050 is reverted and the card is held.
+
 ## Part A: the two branches, and what the other two hold
 
 - **Deleted from GitHub on 21 December at 21:40 UTC, on your yes:** `wip/c900-notes` and `wip/c940-large-load`. No other
@@ -138,3 +145,11 @@ Each can be undone with one commit, or as said.
 34. **`/conditions` opens on California and the queue explorer on a year with 50 positions or more.** ERCOT and every year are one choice
     away. Undo: revert session 30041.
 35. **A visitor no longer reads which session or ruling made a choice.** You still do, signed in. Undo: revert session 30045.
+36. **The price years menu opens on the page's own twelve months** (the seller page), so the menu and the headline are one figure. Undo: revert session 30046.
+37. **A queue's headline wait is the newest year with 30 dated agreements or more,** and a region of an event is ranked only when nine tenths of its
+    hours are held. Undo: revert session 30047.
+38. **The nightly run joins its two copies of the price board row by row.** GitHub's later copy, which has no Texas history, used to replace the whole
+    page, so Texas stood still from 24 November. Undo: revert session 30048.
+39. **`/datacenters` opens grid by grid;** the facilities, held for a license, are the second tab, and what is held is said once. Undo: revert session 30049.
+40. **Session and ruling numbers are out of the sources and notes a visitor reads too.** Documents drawn whole (licenses, the standard, method
+    notes, the faults register) keep them. Undo: revert session 30051.

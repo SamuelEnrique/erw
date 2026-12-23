@@ -11,6 +11,7 @@ import { useMemo } from "react";
 import { Blank, Tip } from "@/components/largeload/parts";
 import { Download } from "@/components/largeload/Download";
 import { SiteLink } from "@/components/SiteLink";
+import { publicText } from "@/lib/publicwords";
 import { LAWS_ANCHOR, LAWS_CSV_NAME, LAWS_TABLE, LAW_CSV_COLS, LAW_STATUSES, LAW_STATUS_TIP, LICENSE_NEEDED, NOT_SHOWN, cut, dateWords, lawSearchOf, lawStatusTip, lawsCsv, pythonReader, requirementsOf, rulesHref, stataReader, statusDateWords,
   type HeldLaw, type Law, type LawSearch } from "@/lib/largeloadrules";
 
@@ -78,7 +79,7 @@ export function StateLaws({ file, states, clearStates }: { file: LawsProp; state
                   <td className="py-1 pr-3">{l.state}</td>
                   <td className="py-1 pr-3" style={{ minWidth: "14rem" }}>
                     <a href={l.url} title={`${l.doc}, read ${l.read}`} data-law-doc={l.id}>{l.bill}</a>
-                    <span className="block text-xs">{l.title.length > 120 ? <Tip tip={l.title} plain>{cut(l.title, 118)}</Tip> : l.title}{l.notes ? <> <Tip tip={l.notes} data={{ "llr-notes": "1" }}>notes</Tip></> : null}</span>
+                    <span className="block text-xs">{l.title.length > 120 ? <Tip tip={l.title} plain>{cut(l.title, 118)}</Tip> : l.title}{l.notes ? <> <Tip tip={publicText(l.notes)} data={{ "llr-notes": "1" }}>notes</Tip></> : null}</span>
                   </td>
                   <td className="py-1 pr-3"><Tip tip={lawStatusTip(l)} data={{ "law-status": l.status }}>{l.status}</Tip><span className="block whitespace-nowrap text-xs tabular-nums">{statusDateWords(l.status_date)}</span></td>
                   <td className="whitespace-nowrap py-1 pr-3 tabular-nums">{dateWords(l.effective)}</td>

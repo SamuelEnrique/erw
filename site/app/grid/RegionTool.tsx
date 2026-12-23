@@ -45,7 +45,7 @@ const LEAD: Record<GridView, (r: IndexRegion) => string> = {
 function RegionDecisions({ region }: { region: IndexRegion }) {
   return (
     <details className="mt-10 border-t border-rule pt-3 text-sm" data-decisions="8602">
-      <summary className="cursor-pointer py-1 text-accent">Decisions on this page (the thirteen regions, session 8602)</summary>
+      <summary className="cursor-pointer py-1 text-accent">Decisions on this page (the thirteen regions)</summary>
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm">
         <li>A region is one of the thirteen of EIA&apos;s hourly grid monitor (Form EIA-930), with the balancing authorities EIA places in it. The page draws no region of its own making.</li>
         <li>A region is chosen by its own word in the address (<code className="font-mono">region={region.code.toLowerCase()}</code>), so every address of a grid reads as it did.</li>

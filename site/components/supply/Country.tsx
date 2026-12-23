@@ -444,7 +444,7 @@ export function Country({ q, keep = {}, read = READERS }: { q: { region?: string
         <AutoSubmitSelect name="b" value={b ? b.toLowerCase() : "none"} options={[{ value: "none", label: "None" }, ...options]} label="Region B" />
         <AutoSubmitSelect name="year" value={year} options={[...years].reverse().map((y) => ({ value: y, label: y }))} label="Year" />
         <button type="submit" className="border border-rule bg-white px-3 py-1 text-sm">Show</button>
-        <Hint words="The regions and the year drawn first" why={`Region A is ${REGION_NAME[FIRST_A]} and Region B is ${REGION_NAME[FIRST_B]}: the first two of EIA's thirteen regions in EIA's own order of codes.${first ? ` The year is ${first}: the last calendar year that had ended when the files were built, the newest they can hold whole (the newest year held when they hold no such year).` : ""} Defaults: this page's own choices (session 8430); no publisher's rule stands behind them. The charts run over every month held whatever the year; the year sets the tables.`} />
+        <Hint words="The regions and the year drawn first" why={`Region A is ${REGION_NAME[FIRST_A]} and Region B is ${REGION_NAME[FIRST_B]}: the first two of EIA's thirteen regions in EIA's own order of codes.${first ? ` The year is ${first}: the last calendar year that had ended when the files were built, the newest they can hold whole (the newest year held when they hold no such year).` : ""} Defaults: this page's own choices; no publisher's rule stands behind them. The charts run over every month held whatever the year; the year sets the tables.`} />
       </form>
 
       <h3 className="mb-1 mt-4 font-serif text-base text-accent" id="wc-trade">Net imports by month and by neighbour</h3>

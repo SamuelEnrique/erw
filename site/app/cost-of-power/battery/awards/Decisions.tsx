@@ -7,7 +7,7 @@
 // reads the others. Words only: no figure of the page reads it, and it is drawn whether or not the tables could be
 // read, since it describes the method and no row. docs/methods/battery_awards.md, section 6, carries the same list;
 // site/scripts/test-battery-awards-render.mjs holds the two to one list.
-import { InternalOnly } from "@/components/Internal";
+import { InternalOnly, Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type AwardsDecision = { key: string; text: string; session: string; ruling?: string; def: string; source: string };
@@ -83,10 +83,10 @@ export function AwardsDecisions() {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={AWARDS_DECISIONS.length}>
         {AWARDS_DECISIONS.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-awards-${d.key}`} label="this choice's default and source">
-              <span className="block" data-decision-default={d.key}><strong>Default:</strong> {d.def}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-default={d.key}><strong>Default:</strong> <Said text={d.def} /></span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
               <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}{d.ruling ? `; ${d.ruling}` : ""}.</InternalOnly></span>
             </Tip>
           </li>

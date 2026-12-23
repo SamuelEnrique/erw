@@ -7,6 +7,7 @@
 // writes useReviewer() && !internal, so the internal view still replaces it at the first render after hydration.
 import { useSyncExternalStore, type ReactNode } from "react";
 import { VIEW } from "@/lib/release";
+import { publicSource, publicText } from "@/lib/publicwords";
 
 const subscribe = () => () => {};
 const read = () => document.cookie.split(";").some((c) => c.trim() === `${VIEW}=internal`);
@@ -19,4 +20,10 @@ export function useInternal(): boolean {
  *  choice. Drawn in the internal view alone; the choice, its default and its source are everybody's. */
 export function InternalOnly({ children }: { children: ReactNode }) {
   return useInternal() ? <>{children}</> : null;
+}
+
+/** Session 30051 (row C990-38): the words of a choice, its default or (source) its source: whole in the internal view, and for a
+ *  visitor without the session, chain or ruling that made it (lib/publicwords.ts). */
+export function Said({ text, source = false }: { text: string; source?: boolean }) {
+  return <>{useInternal() ? text : source ? publicSource(text) : publicText(text)}</>;
 }

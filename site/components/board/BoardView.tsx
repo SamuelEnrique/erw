@@ -276,12 +276,12 @@ function GroupTable({ file, group, chosen, pick, open, onOpen, unfolded, fold }:
               {MOVES.map(([k, n]) => <th key={k} className="pr-3 text-right font-normal">{n}</th>)}
               {group.lean ? null : <th className="pr-3 text-right font-normal">7-day avg</th>}
               {group.lean ? null : <th className="pr-3 text-right font-normal">30-day avg</th>}
-              {group.lean ? null : <th className="pr-3 text-right font-normal" title="The mean of the values held in the 365 days ending on the latest, and the latest less it (session 1613)">12-month avg</th>}
+              {group.lean ? null : <th className="pr-3 text-right font-normal" title="The mean of the values held in the 365 days ending on the latest, and the latest less it">12-month avg</th>}
               {group.lean ? null : <th className="pr-3 text-right font-normal">30-day low to high</th>}
-              <th className="pr-3 text-right font-normal" title="The last 90 days of a daily row, a year of a weekly one, three years of a monthly or quarterly one (session 1609)">Trend</th>
+              <th className="pr-3 text-right font-normal" title="The last 90 days of a daily row, a year of a weekly one, three years of a monthly or quarterly one">Trend</th>
               {group.lean ? null : <th className="pr-2 text-right font-normal">One-year range</th>}
               {group.curve ? <th className="pr-2 text-left font-normal">Futures 1 to 4</th> : null}
-              {group.extremes ? <th className="pr-2 text-right font-normal" title="The latest complete day's highest and lowest hour, each with the hour it began in the grid's local time (session 1611); under them the last 7 and 30 days' peak hour and the hours above 100, 250 and 1,000 USD/MWh (h>100/250/1000, session 1612)">Day&apos;s high / low</th> : null}
+              {group.extremes ? <th className="pr-2 text-right font-normal" title="The latest complete day's highest and lowest hour, each with the hour it began in the grid's local time; under them the last 7 and 30 days' peak hour and the hours above 100, 250 and 1,000 USD/MWh (h>100/250/1000)">Day&apos;s high / low</th> : null}
             </tr>
           </thead>
           <tbody>

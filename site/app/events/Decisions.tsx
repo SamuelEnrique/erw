@@ -6,7 +6,7 @@
 // draws the shared choices and its own (`events`); the index draws the shared ones. Words only: no figure reads this
 // list, and it is drawn whether or not the table could be read. docs/methods/events.md, section "The decisions on the
 // pages", carries the same list in the same order; site/scripts/test-events-render.mjs holds the two to one list.
-import { InternalOnly } from "@/components/Internal";
+import { InternalOnly, Said } from "@/components/Internal";
 import { Tip } from "@/components/tool/ToolPage";
 
 export type EventDecision = { key: string; text: string; session: string; def: string | Record<string, string>; source: string; events?: string[] };
@@ -107,10 +107,10 @@ export function EventDecisions({ event }: { event?: string }) {
       <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm" data-decision-count={list.length}>
         {list.map((d) => (
           <li key={d.key} data-decision={d.key}>
-            {d.text}
+            <Said text={d.text} />
             <Tip id={`decision-events-${event ?? "index"}-${d.key}`} label="this choice's default and source">
               <span className="block" data-decision-default={d.key}><strong>Default:</strong> {defaultOf(d, event)}</span>
-              <span className="block" data-decision-source={d.key}><strong>Source:</strong> {d.source}</span>
+              <span className="block" data-decision-source={d.key}><strong>Source:</strong> <Said text={d.source} source /></span>
               <span className="block" data-decision-session={d.key}><InternalOnly><strong>Made in:</strong> {d.session}.</InternalOnly></span>
             </Tip>
           </li>
