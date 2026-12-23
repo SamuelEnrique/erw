@@ -14,7 +14,7 @@ import shutil
 import subprocess
 import unittest
 
-from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+from open_pages import release_line, status_of  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STDIN = "JSON.parse(await new Promise((done) => { let s = ''; process.stdin.on('data', (d) => { s += d; }); process.stdin.on('end', () => done(s)); }))"
@@ -171,7 +171,7 @@ class ThePage(unittest.TestCase):
         self.assertRegex(rel, release_line("/cost-of-power/seller/v2", r"\s*"))          # without it the page would take the live tab's status
         self.assertRegex(rel, release_line("/cost-of-power/seller", r"\s*"))            # session 126: the tab itself went to review on 5 October 2026 (the owner's instruction)
         out = node("const r = await import('./lib/release.ts'); console.log(JSON.stringify([r.statusOf('/cost-of-power/seller/v2'), r.statusOf('/cost-of-power/seller/v2?iso=caiso'), r.statusOf('/cost-of-power/seller')]));")
-        self.assertEqual(out, ["review", "review", "review"])
+        self.assertEqual(out, ["review", "review", status_of("/cost-of-power/seller")])   # version 2 is retired: review whatever the tab is
         page = src("site", "app", "_retired", "seller-v2", "page.tsx")
         for piece in ("ToolPage", "ToolHeader", "InputPanel", "HeadlineRow", "ChartFrame", "ToolSection", "ToolTable", "Fold", "SourceLine"):
             self.assertIn(f"<{piece}", page)

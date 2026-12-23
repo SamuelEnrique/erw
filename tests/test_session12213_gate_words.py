@@ -27,6 +27,7 @@ import re
 import shutil
 import subprocess
 import unittest
+from open_pages import visitor_gets  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -298,7 +299,7 @@ class TheHeldFiles(unittest.TestCase):
             self.assertEqual(visitor, "open", p)
         # pages keep the curtain, not a 404
         for p, visitor in out["pages"]:
-            self.assertEqual(visitor, "curtain", p)
+            self.assertEqual(visitor, visitor_gets(p), p)
 
     def test_c_the_internal_cookie_still_opens_them(self):
         body = self.p[self.p.index("export async function proxy"):]

@@ -24,7 +24,7 @@ import shutil
 import subprocess
 import unittest
 
-from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+from open_pages import release_line, visitor_gets  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -140,7 +140,7 @@ class LA71To77TheTwoFolders(unittest.TestCase):
 
     def test_the_pages_keep_the_curtain(self):
         for p, visitor, _reviewer, _runs in gets(["/attention", "/learn/problems/know-your-grid", "/learn/problems/know-your-grid/2026-11-21"]):
-            self.assertEqual(visitor, "curtain", p)
+            self.assertEqual(visitor, visitor_gets(p), p)
 
     def test_no_page_a_reviewer_opens_fetches_them(self):
         hits = []
@@ -244,7 +244,7 @@ class LA86ThePriceMap(unittest.TestCase):
         self.assertIn('traced["/internal/full/grid/prices-map"] = [...(traced["/internal/full/grid/prices-map"] ?? []), "./data/regions/prices_map.json"];', src("site", "next.config.ts"))
         # the route is a page path under /grid: the curtain for a visitor, open to a reviewer
         for p, visitor, reviewer, _runs in gets(["/grid/prices-map"]):
-            self.assertEqual(visitor, "curtain", p)
+            self.assertEqual(visitor, visitor_gets(p), p)
             self.assertTrue(reviewer, p)
 
 

@@ -17,6 +17,8 @@ import { fileURLToPath } from "node:url";
 const site = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const proxy = await import("../proxy.ts");
 const release = await import("../lib/release.ts");
+// session 30079: what these tests hold is what the proxy does with a page in review, whichever pages are in review today
+for (const p of Object.keys(release.RELEASE)) if (!p.startsWith("/demos")) release.RELEASE[p] = "review";
 
 let n = 0;
 const test = async (name, f) => { await f(); n += 1; console.log(`ok   ${name}`); };
@@ -98,7 +100,7 @@ await test("pagesOf: the page a transport address stands for, in every reading; 
   for (const p of ["/about", "/", "/cost-of-power/months.csv", "/llms.txt", "/about.segments", "/a.b/c"]) assert.deepEqual(proxy.pagesOf(p), [], p);
 });
 
-await test("every page is in review today: a visitor gets the curtain at a page and 404 at its transport addresses", () => {
+await test("a page in review: a visitor gets the curtain at it and 404 at its transport addresses", () => {
   for (const page of REVIEW_PAGES) {
     assert.equal(release.statusOf(page), "review", `${page} is in review (site/lib/release.ts)`);
     assert.equal(proxy.visitorGets(page), "curtain", page);

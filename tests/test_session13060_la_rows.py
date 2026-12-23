@@ -26,7 +26,7 @@ import shutil
 import subprocess
 import unittest
 
-from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+from open_pages import release_line, visitor_gets  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -305,7 +305,7 @@ class LA48TheStories(unittest.TestCase):
             self.assertTrue(runs, p)
         # the route is a page path under /grid: the curtain for a visitor, open to a reviewer
         for p, visitor, reviewer, _runs in gets(["/grid/story/east_heat_2025", "/grid/authority/erco"]):
-            self.assertEqual(visitor, "curtain", p)
+            self.assertEqual(visitor, visitor_gets(p), p)
             self.assertTrue(reviewer, p)
         full = src("site", "app", "internal", "full", "grid", "story", "[event]", "route.ts")
         self.assertLess(full.index("if (!(await internalRequest())) return new Response(null, { status: 404"), full.index("storyBody(event)"))

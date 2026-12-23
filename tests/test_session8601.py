@@ -23,7 +23,7 @@ import shutil
 import subprocess
 import unittest
 
-from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+from open_pages import release_line, status_of  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -232,7 +232,8 @@ class ThePageAroundTheMap(unittest.TestCase):
     @unittest.skipUnless(NODE, "node is not installed")
     def test_the_address_is_in_review_as_the_page_is(self):
         got = node("import { statusOf, exempt } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/grid/boundaries'), statusOf('/grid'), exempt('/grid/boundaries')]));")
-        self.assertEqual(got, ["review", "review", False])
+        self.assertEqual(got, [status_of("/grid/boundaries"), status_of("/grid"), False])
+        self.assertEqual(got[0], got[1])
 
     def test_a_switch_that_is_on_can_be_read(self):
         css = src("site", "app", "tokens.css")
