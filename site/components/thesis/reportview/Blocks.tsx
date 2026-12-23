@@ -26,7 +26,7 @@ const isFigure = (c: string) => /^-?[\d,]+(\.\d+)?$/.test(plain(c));
 /** One of the report's tables. A table of figures scrolls inside its frame on a phone, its first column in place; a table
  * of words becomes a list there, each cell under its column's name. */
 export function ReportTable({ head, rows, name }: { head: string[]; rows: string[][]; name: string }) {
-  const right = head.map((_, c) => { const v = rows.map((r) => r[c]).filter(Boolean); return c > 0 && v.length > 0 && v.filter(isFigure).length >= 0.6 * v.length; });
+  const right = head.map((_, c) => { const v = rows.map((r) => r[c]).filter(Boolean); return c > 0 && v.length > 0 && v.filter(isFigure).length >= 0.75 * v.length; });
   const figures = right.filter(Boolean).length >= 0.5 * (head.length - 1);
   const wide = head.length > 6;
   const three = head.length === 3 && head[1] === "Status";      // the company tables share their columns' widths, so the five read as one
@@ -35,13 +35,13 @@ export function ReportTable({ head, rows, name }: { head: string[]; rows: string
     <div className={figures ? "overflow-x-auto" : ""} {...(figures ? { tabIndex: 0, role: "region", "aria-label": name } : {})}>
       <table className={`w-full border-collapse text-sm ${three ? "sm:table-fixed" : ""} ${figures ? "" : "max-sm:block"}`} style={figures ? { minWidth: wide ? 860 : 620 } : undefined} data-report-table={rows.length}>
         <caption className="sr-only">{name}</caption>
-        <thead className={figures ? "" : "max-sm:sr-only"}><tr>{head.map((h, c) => <th key={c} scope="col" className={`px-3 py-2 first:pl-0 ${right[c] ? "text-right" : "text-left"}`} style={three ? { width: ["25%", "21%", "54%"][c] } : undefined}><Words x={inline(h)} flat /></th>)}</tr></thead>
+        <thead className={figures ? "" : "max-sm:sr-only"}><tr>{head.map((h, c) => <th key={c} scope="col" className={`px-3 py-2 first:pl-0 ${right[c] ? "text-right" : "text-left"}`} style={three ? { width: ["25%", "21%", "54%"][c] } : undefined}><Words x={inline(h)} /></th>)}</tr></thead>
         <tbody className={figures ? "" : "max-sm:block"}>
           {rows.map((r, i) => (
             <tr key={i} className={`border-b border-rule align-top ${figures ? "" : "max-sm:block max-sm:py-2.5"}`}>
               {r.map((c, k) => k === 0
                 ? <th key={k} scope="row" className={`py-2 pr-3 text-left font-medium ${figures ? "" : "max-sm:block max-sm:py-0.5"}`}><Words x={inline(c)} flat={!plain(c)} /></th>
-                : <td key={k} data-head={head[k]} className={`${TD} py-2 ${right[k] ? "text-right font-mono" : ""} ${c ? "" : "max-sm:hidden"}`}><Words x={inline(c)} flat={!plain(c)} /></td>)}
+                : <td key={k} data-head={head[k]} className={`${TD} py-2 ${right[k] ? "text-right font-mono" : ""} ${c || figures ? "" : "max-sm:hidden"}`}><Words x={inline(c)} flat={!plain(c)} /></td>)}
             </tr>
           ))}
         </tbody>

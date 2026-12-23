@@ -41,7 +41,7 @@ const headingOf = (s: Section, i: number): string => {
 
 function SectionView({ s }: { s: Section }) {
   return (
-    <section id={`section-${s.n}`} aria-labelledby={`title-${s.n}`} className="flex flex-col gap-5">
+    <section id={`section-${s.n}`} aria-labelledby={`title-${s.n}`} className="flex flex-col gap-5" style={{ scrollMarginTop: 72 }}>
       <h2 id={`title-${s.n}`} className="m-0 font-serif text-[24px]! font-semibold leading-tight"><span className="mr-3 font-normal text-muted">{s.n}</span>{s.title}</h2>
       {s.blocks.map((b, i) => {
         const under = headingOf(s, i), drawn = b.t === "table" ? drawingsOf(under, b) : [];
@@ -62,7 +62,7 @@ export default async function ReportPage() {
           <h3 className="m-0 mb-2 font-serif text-[20px] font-semibold">{g.title}</h3>
           <ol className="m-0 list-none border-t border-ink p-0">
             {g.lines.map((l) => (
-              <li key={l.id} id={l.id} tabIndex={-1} className="grid grid-cols-[52px_minmax(0,1fr)] gap-x-3 border-b border-rule px-2 py-2.5 text-sm data-lit:bg-paper data-lit:shadow-[inset_3px_0_0_var(--color-accent)]">
+              <li key={l.id} id={l.id} tabIndex={-1} style={{ scrollMarginTop: "33vh" }} className="grid grid-cols-[52px_minmax(0,1fr)] gap-x-3 border-b border-rule px-2 py-2.5 text-sm data-lit:bg-paper data-lit:shadow-[inset_3px_0_0_var(--color-accent)]">
                 <span className="font-mono text-muted">{l.id}</span><span className="max-w-[96ch]"><Words x={l.x} /></span>
               </li>
             ))}
@@ -83,7 +83,7 @@ export default async function ReportPage() {
             <h1 className="m-0">{plain(r.title)}</h1>
             <p className="m-0 max-w-[52ch] text-sm text-muted">{r.rule[0].toUpperCase() + r.rule.slice(1)}</p>
           </div>
-          <dl className="m-0 grid grid-cols-2 gap-x-8 gap-y-5 md:grid-cols-[auto_auto_auto_minmax(0,1fr)] md:gap-x-12">
+          <dl className="m-0 grid grid-cols-[auto_auto] justify-start gap-x-8 gap-y-5 md:justify-normal md:grid-cols-[auto_auto_auto_minmax(0,1fr)] md:gap-x-12">
             <div><dt className="text-xs text-muted">Geography</dt><dd className="m-0 mt-1 font-serif text-[20px] font-semibold">{r.geography}</dd></div>
             <div><dt className="text-xs text-muted">Written</dt><dd className="m-0 mt-1 font-serif text-[20px] font-semibold">{r.written}</dd></div>
             <div><dt className="text-xs text-muted">Sources cited</dt><dd className="m-0 mt-1 font-serif text-[20px] font-semibold"><a href="#sources" className="text-ink!">{r.count}</a></dd></div>

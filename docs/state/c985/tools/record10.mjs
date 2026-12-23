@@ -1,6 +1,7 @@
 // Energy Research Warehouse (ERW), chain 985 (session 33001): a ten-second recording of a design page, with nothing to install.
 //
 //   node docs/state/c985/tools/record10.mjs <name=url[@warm ms]> ... --out <folder> [--w 1280] [--h 800] [--seconds 10]
+//        [--steps <module>: its step(h, i) is awaited before picture i, to point, press and scroll] [--internal: the page is opened in the internal view]
 //
 // 300 pictures of the real page, one a thirtieth of a second of the page's own clock (the clock of motion/demos/record.mjs:
 // held while a picture is taken, moved by exactly 1/30 s before the next), so what moves, moves at its true speed. The
@@ -10,14 +11,17 @@ import http from "node:http";
 import { spawn } from "node:child_process";
 import path from "node:path";
 import os from "node:os";
+import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.resolve(here, "..", "..", "..", "..");
-const { browserPath, sleep } = await import(pathToFileURL(path.join(ROOT, "site", "scripts", "browser.mjs")).href);
+const { browserPath, env, sleep } = await import(pathToFileURL(path.join(ROOT, "site", "scripts", "browser.mjs")).href);
 const CLOCK = /const CLOCK = `([\s\S]*?)`;/.exec(fs.readFileSync(path.join(ROOT, "motion", "demos", "record.mjs"), "utf-8"))[1];
 const args = process.argv.slice(2);
 const flag = (k, d) => { const i = args.indexOf(k); if (i < 0) return d; const v = args[i + 1]; args.splice(i, 2); return v; };
 const out = flag("--out", "."), W = Number(flag("--w", 1280)), H = Number(flag("--h", 800)), FPS = 30, N = Number(flag("--seconds", 10)) * FPS;
+const steps = flag("--steps", null), step = steps ? (await import(pathToFileURL(path.resolve(steps)).href)).step : null;
+const internal = args.includes("--internal") && args.splice(args.indexOf("--internal"), 1).length > 0;
 fs.mkdirSync(out, { recursive: true });
 
 // ---- the browser: as site/scripts/browser.mjs starts it, with its events in reach, for the screencast stream (a picture
@@ -43,7 +47,7 @@ async function withChrome(run) {
     const go = async (url) => { const n = loads; await send("Page.navigate", { url }); for (let i = 0; i < 600 && loads === n; i += 1) await sleep(100); if (loads === n) throw new Error(`${url} did not load in 60 s`); };
     await send("Page.enable"); await send("Network.enable"); await send("Runtime.enable");
     return await run({ send, evaluate, go, seen });
-  } finally { const gone = new Promise((ok) => child.once("exit", ok)); bye(); await Promise.race([gone, sleep(2500)]); child.kill(); child.stderr.destroy(); child.unref(); const t = Date.now(); try { await fs.promises.rm(profile, { recursive: true, force: true }); } catch { /* still held by the browser */ } if (process.env.REC_TIMES) console.log(`closed; the profile took ${Date.now() - t} ms`); }
+  } finally { const gone = new Promise((ok) => child.once("exit", ok)); bye(); await Promise.race([gone, sleep(8000)]); child.kill(); child.stderr.destroy(); child.unref(); const t = Date.now(); try { await fs.promises.rm(profile, { recursive: true, force: true, maxRetries: 20, retryDelay: 500 }); } catch (e) { console.log(`left behind, still held by the browser: ${profile} (${e.code})`); } if (process.env.REC_TIMES) console.log(`closed; the profile took ${Date.now() - t} ms`); }
 }
 
 // ---- the encoder page: fetches the pictures one at a time, answers with the coded frames
@@ -101,18 +105,20 @@ for (const a of args) {
   await withChrome(async (h) => {
     await h.send("Network.setBlockedURLs", { urls: ["*/api/usage*", "*/api/ask*", "*/api/thesis*"] });
     await h.send("Emulation.setDeviceMetricsOverride", { width: W, height: H, deviceScaleFactor: 1, mobile: W < 600 });
+    if (internal) for (const [name, value] of [["erw_internal", createHash("sha256").update(`erw-internal-view:${env("INTERNAL_COSTS_TOKEN")}`).digest("hex")], ["erw_view", "internal"]]) await h.send("Network.setCookie", { name, value, url: "http://localhost:3985" });
     await h.send("Page.addScriptToEvaluateOnNewDocument", { source: CLOCK });
     await h.go(url.startsWith("http") || url.startsWith("file:") ? url : `http://localhost:3985${url}`);
     await h.evaluate("document.fonts.ready.then(() => { const s = document.createElement('style'); s.textContent = 'nextjs-portal{display:none!important} ::-webkit-scrollbar{display:none}'; document.head.appendChild(s); return true; })");
     await sleep(Number(warm ?? 500));
     // the header first draws the visitor's short menu, then the full one: wait for it, or the film's first frame differs from the rest
-    if (url.startsWith("/design/")) for (let i = 0; i < 160 && !(await h.evaluate("(document.querySelector('header')?.innerText ?? '').includes('Economics')")); i += 1) await sleep(50);
+    if (url.startsWith("/")) for (let i = 0; i < 160 && !(await h.evaluate("(document.querySelector('header')?.innerText ?? '').includes('Economics')")); i += 1) await sleep(50);
     await h.evaluate("window.__erwClock.start()");
     await h.send("Page.startScreencast", { format: "jpeg", quality: 92, maxWidth: W, maxHeight: H, everyNthFrame: 1 });
     for (let i = 0; i < 40 && !h.seen.data; i += 1) await sleep(50);
     let still = 0, held = 0;                                        // frames in a row the stream gave nothing for
     for (let i = 0; i < N; i += 1) {
       const n = h.seen.n;
+      if (step) await step(h, i);
       await h.evaluate(`(window.__erwClock.tick(${1000 / FPS}), new Promise((r) => window.__erwClock.real.raf(() => window.__erwClock.real.raf(() => r(1)))))`);
       for (let k = 0; k < 12 && h.seen.n === n; k += 1) await sleep(8);   // nothing changed on the page: the last picture stands
       if (h.seen.n === n) { still += 1; held += 1; } else held = 0;

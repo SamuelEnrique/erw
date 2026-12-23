@@ -6,17 +6,17 @@ import { useState, type KeyboardEvent, type PointerEvent } from "react";
 import { bounds, num, ticksOf, useWidth } from "@/components/svgchart";
 
 export type Drawn = { name: string; color: string; dash?: string; width?: number; kind?: "column" | "line" | "step"; values: (number | null)[]; says: string[] };
-export type SeriesProps = { id: string; title: string; unit: string; x: string[]; ticks: string[]; series: Drawn[]; stacked?: boolean; gapBefore?: number; height?: number; total?: { name: string; says: string[] } };
+export type SeriesProps = { id: string; title: string; unit: string; x: string[]; ticks: string[]; series: Drawn[]; stacked?: boolean; gapBefore?: number; gapName?: string; room?: number; height?: number; total?: { name: string; says: string[] } };
 
-export function SeriesView({ id, title, unit, x, ticks, series, stacked = false, gapBefore, height = 320, total }: SeriesProps) {
+export function SeriesView({ id, title, unit, x, ticks, series, stacked = false, gapBefore, gapName, room, height = 320, total }: SeriesProps) {
   const [box, W] = useWidth<HTMLDivElement>(1088);
   const [at, setAt] = useState<number | null>(null);
   const small = W < 640, n = x.length, L = 44, T = 26, B = 26;
   const names = Math.max(...series.map((s) => s.name.length));
-  const R = small ? 8 : Math.min(250, names * 6.6 + 22);
+  const R = small ? 8 : Math.min(310, (room ?? names) * 6.3 + 22);      // `room`: the letters of the drawing above, so that the two share their years
   const sum = (i: number) => series.reduce((a, s) => a + Math.max(0, s.values[i] ?? 0), 0);
   const b = bounds(stacked ? x.map((_, i) => sum(i)).concat(0) : series.flatMap((s) => s.values.filter((v): v is number => v !== null)).concat(0));
-  const Y = (v: number) => T + (height - T - B) * (1 - (v - b.min) / (b.max - b.min));
+  const Y = (v: number) => T + (height - T - B) * (1 - (v - b.lo) / (b.hi - b.lo));
   const extra = gapBefore === undefined ? 0 : 0.6, slot = (W - L - R) / (n + extra);
   const X = (i: number) => L + slot * (i + 0.5 + (gapBefore !== undefined && i >= gapBefore ? extra : 0));
   const bw = Math.min(56, slot * 0.66);
@@ -26,7 +26,7 @@ export function SeriesView({ id, title, unit, x, ticks, series, stacked = false,
     let i = n - 1; while (i > 0 && s.values[i] === null) i -= 1;
     const under = stacked ? series.slice(0, k).reduce((a, q) => a + (q.values[n - 1] ?? 0), 0) : 0;
     const y = stacked ? Y(under + (s.values[n - 1] ?? 0) / 2) : Y(s.values[i] ?? 0);
-    return { k, y, from: stacked ? X(n - 1) + bw / 2 : X(i) + (s.kind === "column" ? bw / 2 : 4), at: y };
+    return { k, y, from: stacked ? X(n - 1) + bw / 2 : X(i) + (s.kind === "column" ? bw / 2 : s.kind === "step" ? slot / 2 : 4), at: y };
   }).sort((p, q) => p.y - q.y);
   for (let i = 1; i < ends.length; i += 1) ends[i].at = Math.max(ends[i].at, ends[i - 1].at + 16);
   const over = (ends[ends.length - 1]?.at ?? 0) - (height - B); if (over > 0) for (let i = ends.length - 1, y = height - B; i >= 0; i -= 1, y -= 16) ends[i].at = Math.min(ends[i].at, y);
@@ -52,12 +52,18 @@ export function SeriesView({ id, title, unit, x, ticks, series, stacked = false,
   return (
     <figure className="m-0" data-chart-width={W} data-report-chart={id}>
       <figcaption className="mb-2 text-sm font-medium">{title}<span className="font-normal text-muted">, {unit}</span></figcaption>
-      {small ? <ul className="m-0 mb-2 flex list-none flex-wrap gap-x-4 gap-y-1 p-0 text-xs">{listed.map((s) => <li key={s.name} className="flex items-center gap-1.5">{key(s)}{s.name}</li>)}</ul> : null}
+      {small ? (                                              /* on a phone the names above the drawing carry the values, so that no card covers the lines */
+        <div className="mb-2 text-xs" {...(at === null ? {} : { "data-chart-card": "1" })} aria-live="polite">
+          <p className="m-0 min-h-[18px] font-semibold">{at === null ? "" : x[at]}</p>
+          <ul className="m-0 mt-1 grid list-none grid-cols-2 gap-x-6 gap-y-1 p-0">{[...listed.map((s) => ({ s, name: s.name, says: s.says })), ...(total ? [{ s: null, ...total }] : [])].map((r) => <li key={r.name} className="flex min-h-[20px] items-start gap-1.5"><span className="mt-1 w-[18px] shrink-0">{r.s ? key(r.s) : null}</span><span className="min-w-0 flex-1 text-muted">{r.name}</span>{at !== null && r.says[at] ? <span className="shrink-0 text-right font-mono">{r.says[at]}</span> : null}</li>)}</ul>
+        </div>
+      ) : null}
       <div ref={box} className="relative touch-pan-y" tabIndex={0} role="group" aria-label={`${title}, ${unit}. The arrow keys read the values; the table below holds them all.`}
         onKeyDown={keys} onBlur={() => setAt(null)} onPointerMove={(e) => { if (e.pointerType !== "touch") place(e); }} onPointerDown={place} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }}>
         <svg width={W} height={height} viewBox={`0 0 ${W} ${height}`} aria-hidden="true" className="block">
           {ticksOf(b).map((t) => <g key={t}><line x1={L} x2={W - R} y1={Y(t)} y2={Y(t)} stroke={t === 0 ? "var(--color-ink)" : "var(--color-rule)"} /><text x={L - 8} y={Y(t) + 4} textAnchor="end" fontSize="12" fill="var(--color-muted)">{num(t)}</text></g>)}
           {x.map((_, i) => ((i % every === 0 || (i === n - 1 && i % every >= every / 2)) ? <text key={i} x={X(i)} y={height - 6} textAnchor="middle" fontSize="12" fill={i === at ? "var(--color-ink)" : "var(--color-muted)"}>{ticks[i]}</text> : null))}
+          {gapBefore !== undefined && gapName ? <text x={(X(gapBefore) + X(n - 1)) / 2} y={T - 10} textAnchor="middle" fontSize="12" fill="var(--color-muted)">{gapName}</text> : null}
           {at !== null ? <rect x={X(at) - slot / 2} y={T} width={slot} height={height - T - B} fill="var(--color-paper)" /> : null}
           {at !== null && !stacked && series.some((s) => s.kind !== "column") ? <line x1={X(at)} x2={X(at)} y1={T} y2={height - B} stroke="var(--color-muted)" /> : null}
           {series.map((s, k) => {
@@ -65,9 +71,9 @@ export function SeriesView({ id, title, unit, x, ticks, series, stacked = false,
             if (s.kind === "column") return s.values.map((v, i) => (v === null ? null : <rect key={`${k}|${i}`} x={X(i) - bw / 2} y={Y(v)} width={bw} height={Y(0) - Y(v)} fill={s.color} />));
             return <g key={k}><path d={path(s)} fill="none" stroke={s.color} strokeWidth={s.width ?? 2} strokeDasharray={s.dash} strokeLinejoin="round" />{s.values.map((v, i) => (v !== null && s.kind !== "step" && (i === at || (s.values[i - 1] ?? null) === null && (s.values[i + 1] ?? null) === null) ? <circle key={i} cx={X(i)} cy={Y(v)} r="4.5" fill={s.color} stroke="#FFFFFF" strokeWidth="2" /> : null))}</g>;
           })}
-          {small ? null : ends.map((e) => { const s = series[e.k], x0 = W - R + 12; return <g key={e.k}><path d={`M${e.from.toFixed(1)},${e.y.toFixed(1)}L${x0 - 4},${e.at.toFixed(1)}`} stroke="var(--color-rule)" fill="none" /><text x={x0} y={e.at + 4} fontSize="12" fill="var(--color-ink)">{s.name}</text></g>; })}
+          {small || series.length === 1 ? null : ends.map((e) => { const s = series[e.k], x0 = W - R + 12; return <g key={e.k}><path d={`M${e.from.toFixed(1)},${e.y.toFixed(1)}L${x0 - 4},${e.at.toFixed(1)}`} stroke="var(--color-rule)" fill="none" /><text x={x0} y={e.at + 4} fontSize="12" fill="var(--color-ink)">{s.name}</text></g>; })}
         </svg>
-        {at !== null ? (
+        {at !== null && !small ? (
           <div className="pointer-events-none absolute top-2 z-10 border border-rule bg-white px-3 py-2 text-xs shadow-sm" style={{ left, width: Math.min(cardW, W) }} data-chart-card="1" aria-live="polite">
             <p className="m-0 mb-1 font-semibold">{x[at]}</p>
             {[...listed.map((s) => ({ s, name: s.name, say: s.says[at] })), ...(total ? [{ s: null, name: total.name, say: total.says[at] }] : [])].filter((r) => r.say).map((r) => (

@@ -19,7 +19,7 @@ function capacity(t: Table): SeriesProps[] {
       { name: e, color: RED, kind: "column", ...column(t, 1, t.rows) },
       { name: cut(t.head[2])[0], color: INK, kind: "step", ...column(t, 2, t.rows) },
       { name: cut(t.head[3])[0], color: INK, kind: "step", dash: "4 3", ...column(t, 3, t.rows) }] },
-    { id: "s1b", title: s, unit: pct, x, ticks, height: 190, series: [{ name: s, color: RED, kind: "column", ...column(t, 4, t.rows) }] },
+    { id: "s1b", title: s, unit: pct, x, ticks, height: 190, room: cut(t.head[3])[0].length, series: [{ name: s, color: RED, kind: "column", ...column(t, 4, t.rows) }] },
   ];
 }
 /** Series 2: the dock in cardinal, home in ink, abroad in blue; by year and by month, one scale of names and colors. */
@@ -34,7 +34,7 @@ function prices(t: Table): SeriesProps[] {
 function terminals(t: Table): SeriesProps[] {
   const rows = t.rows.filter((r) => /\d{4}$/.test(r[0])), first = rows.findIndex((r) => !/^\d{4}$/.test(r[0]));
   const order: [number, string][] = [[1, RED], [2, "#CC6F6F"], [3, BLUE], [4, "#9DB9D3"], [5, GREYS[0]], [6, GREYS[1]], [7, GREYS[2]]];
-  return [{ id: "s3", title: "Who ships", unit: "Bcf", x: rows.map((r) => r[0]), ticks: rows.map((r) => (/^\d{4}$/.test(r[0]) ? r[0] : r[0].slice(-4))), stacked: true, gapBefore: first, height: 400,
+  return [{ id: "s3", title: "Who ships", unit: "Bcf", x: rows.map((r) => r[0]), ticks: rows.map((r) => (/^\d{4}$/.test(r[0]) ? r[0] : r[0].slice(-4))), stacked: true, gapBefore: first, gapName: rows[first]?.[0].replace(/ \d{4}$/, ""), height: 400,
     series: order.map(([c, color]) => ({ name: plain(t.head[c]), color, ...column(t, c, rows) })), total: { name: plain(t.head[8]), says: rows.map((r) => plain(r[8])) } }];
 }
 const DRAWN: Record<string, (t: Table) => SeriesProps[]> = { "Series 1.": capacity, "Series 2.": prices, "Series 3.": terminals };

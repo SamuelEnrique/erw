@@ -31,9 +31,10 @@ export function Shell({ panels, lines, arithmetic }: { panels: Panel[]; lines: R
     const el = document.getElementById(hash);
     if (source && el) el.setAttribute("data-lit", "1");
     if (!byLink && was !== undefined) { scrollTo({ top: was }); return; }
-    if (source && el) { el.scrollIntoView({ block: "center" }); el.focus({ preventScroll: true }); return; }
-    const top = (el && hash.startsWith("section-") ? el : root.current)?.getBoundingClientRect().top ?? 0;
-    if (hash.startsWith("section-") || top < 0) scrollTo({ top: scrollY + top - (hash.startsWith("section-") ? 64 : 0) });
+    if (source && el) { el.scrollIntoView({ block: "start" }); el.focus({ preventScroll: true }); return; }   // its own margin holds it a third of the way down
+    if (el && hash.startsWith("section-")) { el.scrollIntoView({ block: "start" }); return; }
+    const top = root.current?.getBoundingClientRect().top ?? 0;
+    if (top < 0) scrollTo({ top: scrollY + top });
   }, [hash, source]);
 
   const click = (e: MouseEvent) => {

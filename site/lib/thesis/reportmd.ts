@@ -16,7 +16,7 @@ export type SourceLine = { id: string; x: Inline[]; plain: string };
 export type SourceGroup = { title: string; lines: SourceLine[] };
 export type ReportText = { title: string; geography: string; written: string; count: string; rule: string; sections: Section[]; sources: SourceGroup[] };
 
-const TOKEN = /(\*\*[^*]+\*\*|`[^`]+`|\[(?:a|[ST](?:\d+|\.\.))(?:, (?:a|[ST]\d+))*\]|https?:\/\/[^\s)]+|\b[Ss]ections? \d+(?:(?:, | and )\d+)*)/;
+const TOKEN = /(\*\*[^*]+\*\*|`[^`]+`|\[(?:a|[ST](?:\d+|\.\.))(?:, (?:a|[ST]\d+))*\]|https?:\/\/[^\s)]*[^\s).,;]|\b[Ss]ections? \d+(?:(?:, | and )\d+)*)/;
 
 export function inline(s: string): Inline[] {
   const out: Inline[] = [];
