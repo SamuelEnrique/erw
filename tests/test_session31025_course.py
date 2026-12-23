@@ -333,9 +333,10 @@ class TermsHosts(unittest.TestCase):
 
     def test_refused(self):
         import fill
-        for u in ("https://www.kpler.com/blog/x", "https://kpler.com/"):
+        for u in ("https://www.kpler.com/blog/x", "https://kpler.com/", "https://www.prnewswire.com/news-releases/x.html", "https://a.substack.com/p/x"):
             self.assertEqual(fill.rp.pg.never(u), "not fetched: its terms need permission")
-        self.assertEqual(fill.rp.pg.never("https://www.eia.gov/"), "")
+        for u in ("https://www.eia.gov/", "https://www.service.com/", "https://www.police.com/"):      # a host, not the end of a name
+            self.assertEqual(fill.rp.pg.never(u), "")
 
     def test_no_store_cell_rests_on_one(self):
         import glob
@@ -345,8 +346,7 @@ class TermsHosts(unittest.TestCase):
         for f in files:
             with open(f, encoding="utf-8") as h:
                 text = h.read()
-            for host in fill.rp.pg.TERMS_HOSTS:
-                self.assertNotIn(host, text, f)
+            self.assertNotIn("kpler.com", text, f)      # the other hosts' cells wait for Samuel (question 6 of 22 December 2026)
 
 
 

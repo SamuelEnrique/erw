@@ -1,0 +1,134 @@
+{
+ "by": "second reader, rng 4",
+ "day": "2026-12-23",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The figures are in the file, but it does not say that they were left over 'once companies had met that year's requirement': it counts D3 RINs of 2025 that were separated and not yet retired in EPA's November 2026 data, before any part of the 2025 requirement put off to 2026, and says nothing of who had met it."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "Every figure is on the page, but the page never says Texas: the 10-Q does not place South Fork in any state; the company's release of the same day (clne-ex99d1.htm) says 'South Fork Dairy RNG facility in Dimmit, Texas'."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "Every figure is on the page, but the page never says Texas: the 10-Q does not place South Fork in any state; the company's release of the same day (clne-ex99d1.htm) says 'South Fork Dairy RNG facility in Dimmit, Texas'."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "wrong",
+   "why": "Every figure is on the page, but the page never says Texas: the 10-Q does not place South Fork in any state; the company's release of the same day (clne-ex99d1.htm) says 'South Fork Dairy RNG facility in Dimmit, Texas'."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "wrong",
+   "why": "The page says the opposite of 'None is signed' for two of the three: 'we have a signed non-binding term sheet with the Lender' for the covenant pause and the added debt; what is not signed is the binding amendment, and the shareholder money is still in discussion with the board."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The last clause is not what the page says: it names 'an expected delay from the landfill with respect to our planned wellfield infrastructure', so the wellfield infrastructure is Montauk's plan and the delay the landfill's, and it does not speak of the landfill's own work on the gas wells."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

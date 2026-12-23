@@ -5,6 +5,24 @@ fetched from it. A page a person opens by hand may still be used, and a site's o
 No connection at all: proezaventures.com, sqmlithiumventures.com.
 
 - kpler.com (its terms bar an automated reader and any reuse without written consent)
+- prnewswire.com (its terms bar an automated reader: terms_read.md)
+- substack.com (its terms bar an automated reader: terms_read.md)
+- newsletter.interconnection.fyi (its terms bar an automated reader: terms_read.md)
+- newsletter.mcj.vc (its terms bar an automated reader: terms_read.md)
+- argusmedia.com (its terms bar an automated reader: terms_read.md)
+- energysage.com (its terms bar an automated reader: terms_read.md)
+- sprott.com (its terms bar an automated reader: terms_read.md)
+- asx.com.au (its terms bar an automated reader: terms_read.md)
+- landgate.com (its terms bar an automated reader: terms_read.md)
+- natlawreview.com (its terms bar an automated reader: terms_read.md)
+- coxautoinc.com (its terms bar an automated reader: terms_read.md)
+- sparkcommodities.com (its terms bar an automated reader: terms_read.md)
+- ice.com (its terms bar an automated reader: terms_read.md)
+- latitudemedia.com (its terms bar an automated reader: terms_read.md)
+- crux.com (its terms bar an automated reader: terms_read.md)
+- offshore-mag.com (its terms bar an automated reader: terms_read.md)
+- rtoinsider.com (its terms bar an automated reader: terms_read.md)
+- uraniumdigital.com (its terms bar an automated reader: terms_read.md)
 - businesswire.com
 - globenewswire.com
 - fervoenergy.com

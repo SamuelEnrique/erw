@@ -93,7 +93,11 @@ LICENSED_HOSTS = ("pitchbook.com", "crunchbase.com", "harmonic.ai")
 # Session 31033: publishers whose terms bar an automated reader and any reuse without written consent, though their robots
 # file lets the page open. Kpler's terms of use, read 22 December 2026 (www.kpler.com/company/terms-of-use): no scraping, no
 # access by an AI system or agent, no copying, no commercial use. Listed for Samuel, not fetched.
-TERMS_HOSTS = ("kpler.com",)
+# The others were read on 23 December 2026 (docs/state/c975/terms_read.md gives each one's page and words): their terms bar an
+# automated reader too. A company's release on a wire is mostly on the company's own site as well: that page is the one to read.
+TERMS_HOSTS = ("kpler.com", "prnewswire.com", "substack.com", "newsletter.interconnection.fyi", "newsletter.mcj.vc", "argusmedia.com", "energysage.com",
+               "sprott.com", "asx.com.au", "cdn-api.markitdigital.com", "landgate.com", "natlawreview.com", "coxautoinc.com", "sparkcommodities.com",
+               "ice.com", "latitudemedia.com", "crux.com", "offshore-mag.com", "rtoinsider.com", "uraniumdigital.com")
 # Session 13501: the report mills the search never returns (build.py REPORT_MILLS, the one list) are not asked for a page
 # either. Read from build.py's text, since build.py imports this module.
 REPORT_MILL_HOSTS = ()

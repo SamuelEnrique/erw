@@ -1,0 +1,102 @@
+{
+ "by": "second reader, curt 4p",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": "The page says the partners \"developed\" ACES I and speaks of an effort to reach commercial operations; it does not say that the plant is finished."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "The release says Utah and names the hub ACES Delta; the town of Delta is on the project's own page."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Resolution IPA-2026-015 of 18 May 2026 says the facility \"has not yet reached substantial completion\"; the USD 115,879,000 is in the agency's budget for fiscal year 2026-2027, a year the claim leaves out, and is to be invoiced only to the Hydrogen Purchasers, which the minutes say is LADWP. The project company, ACES I, invoices the agency for its loan payments, not LADWP. No later state was found on the project's or the agency's own pages."
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "Every figure stands on the page, but the monitor calls preliminary only the figures of section 1.2, renewable generation (hydropower down about 450 MW, solar down 170 MW); the 950 MW of section 1.4, the gas output of section 1.3 and the demand figure carry no such note, so \"in figures it calls preliminary\" says more than the page."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The 25 GW is EIA's utility-scale solar generating capacity in CAISO, from its Preliminary Monthly Electric Generator Inventory; it is not all of California and leaves out rooftop solar. The claim says CAISO and large plants, as the page does."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The money figures, the 150 MW and 13 November 2015 stand on the page, but the 99% and 1% split of the tax credits was between the Class A and Class B members of the statements' years, 2025 and 2024, and the same page says all members sold 100% of the farm to Soluna on 1 April 2026, so \"pass to its owners\" was no longer so on 17 June 2026; the page also says Briscoe County, Texas, not West Texas."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The claim does not say of which area's curtailed solar energy West Texas made up half, and in a United States store it reads as the nation's; the page's sentence follows the one on ERCOT and names ERCOT's South and North zones, so the half is of the Texas grid's modeled curtailment."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "wrong",
+   "why": "The page gives USD 0 and USD 3 per MWh for standalone solar projects only, not for U.S. solar plants at large, and gives plants with batteries a separate and much higher net value (USD 32 per MWh with tax credits, by idealized operation); the value side is an estimate of wholesale market value, not what the plants earn."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "The release also says the system will be fully operational later in 2026."
+  },
+  "e9": {
+   "mark": "right",
+   "why": "The page puts the battery at a new location near the POET plant, which it feeds by a steam pipe."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

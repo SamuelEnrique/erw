@@ -3,7 +3,7 @@
  "key": "curt",
  "niche": "Curtailed wind and solar power and where the surplus goes",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/curt_try1.md",
   "docs/state/c930/reports/curt_try2.md",
@@ -1965,16 +1965,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Owns 51% of the joint venture with Soluna for a data center near Silverton, Texas, that is to draw power from the 150 MW Briscoe Wind Farm and the grid; ChronoScale, which it majority-owns, has leased the center for 10 years",
+    "value": "Builds and runs AI data centers. Owns 51% of the joint venture with Soluna for one near Silverton, Texas, that is to draw power from the 150 MW Briscoe Wind Farm and the grid; ChronoScale, which it majority-owns, has leased the center for 10 years",
     "pages": [
      "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
     ],
-    "said": "for the venture's planned 52+ MW critical IT data center near Silverton, Texas. ... ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... buying the 150 MW Briscoe Wind Farm in April ... Ownership: Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease ... Power: The facility is expected to draw power from Briscoe Wind and the grid.",
+    "said": "for the venture's planned 52+ MW critical IT data center near Silverton, Texas. ... ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied ... buying the 150 MW Briscoe Wind Farm in April ... It then partnered with Applied, a builder and operator of AI data centers ... Ownership: Applied holds a 51% interest in the joint venture. ... Lease: 10-year triple-net lease ... Power: The facility is expected to draw power from Briscoe Wind and the grid.",
     "publisher": "Soluna Holdings, its partner in the venture",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_v5",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-11"
    }
@@ -2799,16 +2799,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Develops the hydrogen plant and salt cavern stores at Delta, Utah, that turn renewable power into hydrogen and keep it as fuel for the Intermountain power plant",
+    "value": "Develops ACES I at Delta, Utah, a plant designed to turn electricity, renewable power included, into hydrogen, store it in salt caverns and supply it as fuel for the Intermountain power plant",
     "pages": [
      "https://aces-delta.com/project/"
     ],
-    "said": "ACES I converts renewable energy from the Intermountain Power Agency (IPA) into hydrogen, stores it in a salt formation underground ideally suited for long-duration storage, and supplies it back to IPA's IPP when needed.",
+    "said": "They developed the Advanced Clean Energy Storage I (ACES I) project in Delta, Utah ... ACES I is a first-of-its-kind U.S. project designed to convert electricity, including from renewable sources, into hydrogen, store it in underground salt caverns and supply it to fuel power generation when needed. Reliable American energy for the Intermountain Power Project (IPP)",
     "publisher": "ACES Delta",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 4",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-22"
    }

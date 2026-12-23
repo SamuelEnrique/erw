@@ -3,7 +3,7 @@
  "key": "curt",
  "niche": "Curtailed wind and solar power and where the surplus goes",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/packets/final/curt.md",
   "docs/state/c930/reports/curt_try1.md",
@@ -1008,7 +1008,7 @@
   },
   {
    "date": "2026-11-16",
-   "what": "Soluna Holdings raised USD 170.1 million from January to September 2026 by selling new shares. The money paid for the Briscoe Wind Farm, work on its sites, the shares its partners held in two of them and USD 40.5 million of debt.",
+   "what": "Soluna Holdings raised USD 170.1 million from January to September 2026 by selling new shares: USD 151,204 thousand, net, on the open market (its ATM program) and USD 18,928 thousand, net, to an investor under a standing agreement (SEPA). The money paid for the Briscoe Wind Farm, work on its sites, the shares its partners held in two of them and USD 40.5 million of debt.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "Soluna Holdings; H.C. Wainwright; YA II PN (Yorkville)",
@@ -1018,40 +1018,40 @@
      "title": "Soluna Reports Q3'26 Results",
      "page_age": "",
      "passages": [
-      "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments"
+      "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments ... For the Nine Months Ended September 30, 2026 and 2025 ... (Dollars in thousands) ... Net proceeds from sale of common stock on SEPA 18,928 6,176 ... Net proceeds from sale of common stock on ATM 151,204 22,799"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt 4",
-      "day": "2026-12-22"
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments",
+   "read": "2026-12-23",
+   "said": "The $170.1 million raised year-to-date through the ATM and SEPA funded the Briscoe Wind acquisition, project capex, buyouts of the JV partners at Dorothy 1A and 1B, and $40.5 million of debt repayments ... For the Nine Months Ended September 30, 2026 and 2025 ... (Dollars in thousands) ... Net proceeds from sale of common stock on SEPA 18,928 6,176 ... Net proceeds from sale of common stock on ATM 151,204 22,799",
    "checked": {
-    "by": "second reader, curt 4",
-    "day": "2026-12-22"
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-17",
-    "what": "It may sell up to USD 250 million of shares to one investor under a standing agreement. The share price was USD 0.35 on 4 December 2026.",
+    "what": "An agreement of 24 March 2026 lets it sell up to USD 250 million of shares in all, from time to time, to one investor. The share price was USD 0.35 on 4 December 2026.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/form424b3.htm"
     ],
-    "said": "On December 4, 2026, the last reported sale price of our Common Stock as reported on Nasdaq was $0.35 per share. ... the Company has the right to issue and sell to the Selling Holder, from time to time, and the Selling Holder agreed to purchase from the Company, up to $250 million of the Company’s shares of Common Stock",
+    "said": "On December 4, 2026, the last reported sale price of our Common Stock as reported on Nasdaq was $0.35 per share. ... On March 24, 2026 (the “Effective Date”), we entered into the SEPA with the Selling Holder. Pursuant to the terms of the SEPA, the Company has the right to issue and sell to the Selling Holder, from time to time, and the Selling Holder agreed to purchase from the Company, up to $250 million of the Company’s shares of Common Stock (the “Commitment Amount”).",
     "publisher": "Soluna Holdings",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 4",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2334,10 +2334,10 @@
     ],
     "said": "In comparing the third quarters of 2025 and 2026, net interchange after dynamic transfers (red line) increased in California and the Desert Southwest by approximately 30 MW (1 percent) and 250 MW (29 percent), respectively.",
     "publisher": "California ISO, Department of Market Monitoring",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 3",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2377,16 +2377,16 @@
    "state": {
     "is": "final",
     "date": "2026-10",
-    "what": "It ran from minus USD 34 per MWh to USD 19 by region, and was positive in 13 of 25 areas in 2025.",
+    "what": "The lab has only preliminary data for the cost of plants opened in 2024 and 2025, and says that its findings may shift.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
     ],
-    "said": "Net value ranges from -$34/MWh in NYISO to $19/MWh in SPP. 13 out of 25 BAs have positive net values in 2025.",
+    "said": "LCOE estimates depicted here do not include tax credit benefits. Only preliminary data is available for new solar projects coming online in 2024 and 2025. Findings may shift as more final EIA Capex and project-specific performance data become available.",
     "publisher": "Lawrence Berkeley National Laboratory",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 4",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -4266,6 +4266,55 @@
    }
   },
   {
+   "date": "2026-06-18",
+   "what": "Community power suppliers in California buy part of SunZia's wind power. Ava Community Energy put its share at over 250 MW, and Clean Power Alliance called itself the largest buyer in California.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Pattern Energy; Ava Community Energy; Clean Power Alliance",
+   "sources": [
+    {
+     "url": "https://patternenergy.com/sunzia-comes-online/",
+     "title": "SunZia comes online",
+     "page_age": "",
+     "passages": [
+      "said Howard Chang, CEO of Ava Community Energy. “SunZia adds over 250 MW of wind power to our portfolio ... “As the SunZia’s first major customer and largest energy purchaser in California, Clean Power Alliance is proud"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "said Howard Chang, CEO of Ava Community Energy. “SunZia adds over 250 MW of wind power to our portfolio ... “As the SunZia’s first major customer and largest energy purchaser in California, Clean Power Alliance is proud",
+   "checked": {
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06-18",
+    "what": "The wind farm and its line are generating and delivering power.",
+    "pages": [
+     "https://patternenergy.com/sunzia-comes-online/"
+    ],
+    "said": "The approximately 3,650-megawatt (MW) wind project and 550-mile high-voltage direct current (HVDC) transmission line that comprise SunZia are generating and delivering affordable, American-made energy from New Mexico to Arizona and to customers across the western grid.",
+    "publisher": "Pattern Energy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-06-17",
    "what": "The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -4368,16 +4417,16 @@
     ],
     "said": "Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 ... Wind energy generation revenue 594 - 960 - ... Cost of wind energy generation revenue, exclusive of depreciation 5,020 - 7,273 - ... On April 1, 2026, the Company acquired 100% of the membership interests in Briscoe Wind Farm, LLC",
     "publisher": "Soluna Holdings",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 2",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
   {
    "date": "2026-06-16",
-   "what": "The U.S. Energy Information Administration reported that solar plants in CAISO made more power than natural gas in the first five months of 2026: solar was up 21% from the same months of 2024 and gas down 60%, while imports doubled as cheap power from new plants nearby came to market.",
+   "what": "The U.S. Energy Information Administration reported that solar plants in CAISO made more power than natural gas in the first five months of 2026: solar was up 21% from the same months of 2024 and gas down 60%, while imports doubled as cheap power from new plants nearby came to market. The capacity of large solar plants in CAISO grew 19% from April 2024 to April 2026, to 25 GW.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "U.S. Energy Information Administration; California ISO",
@@ -4387,14 +4436,14 @@
      "title": "Solar generation in CAISO surpassed natural gas in the first five months of 2026",
      "page_age": "",
      "passages": [
-      "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import."
+      "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... From April 2024 to April 2026, utility-scale solar capacity increased 19% to 25 gigawatts (GW) ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v16",
-      "day": "2026-12-22"
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
      }
     },
     {
@@ -4415,13 +4464,13 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import.",
+   "read": "2026-12-23",
+   "said": "In the first five months of 2026, utility-scale solar generation surpassed natural gas generation in CAISO. Solar electricity generation in the California Independent System Operator (CAISO) over the first five months of 2026 increased 21% compared with the same period in 2024, and natural gas generation decreased by 60% ... From April 2024 to April 2026, utility-scale solar capacity increased 19% to 25 gigawatts (GW) ... electricity imports from nearby systems doubled in CAISO. The increase in imports was driven by relatively inexpensive electricity generation coming online and available for import.",
    "checked": {
-    "by": "second reader, curt_v16",
-    "day": "2026-12-22"
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -4432,10 +4481,10 @@
     ],
     "said": "For Immediate Release: August 7, 2026 ... its solar use, which has surpassed natural gas use for the first half of 2026",
     "publisher": "California Energy Commission",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_v16",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -4938,6 +4987,55 @@
     "checked": {
      "by": "second reader, curt_v10",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-05-13",
+   "what": "Hydrostor said that the Canada Growth Fund had earlier made available to it a convertible loan facility of USD 50 million, to pay part of the development costs of its Canadian projects.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Hydrostor; Canada Growth Fund",
+   "sources": [
+    {
+     "url": "https://hydrostor.ca/hydrostor-announces-development-of-advanced-compressed-air-energy-storage-project-in-greater-napanee-ontario/",
+     "title": "Hydrostor Announces Development of Advanced Compressed Air Energy Storage Project in Greater Napanee, Ontario",
+     "page_age": "",
+     "passages": [
+      "13 May, 2026 ... a previously announced investment from the Canada Growth Fund, who have made available a $50 million USD convertible development expenditure loan facility to fund a portion of development costs for Hydrostor’s Canadian projects."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "13 May, 2026 ... a previously announced investment from the Canada Growth Fund, who have made available a $50 million USD convertible development expenditure loan facility to fund a portion of development costs for Hydrostor’s Canadian projects.",
+   "checked": {
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-12",
+    "what": "Hydrostor's USD 230 million of August 2026 includes a convertible note committed earlier by the Canada Growth Fund and two others. The release does not say how large the note is.",
+    "pages": [
+     "https://hydrostor.ca/hydrostor-secures-230-million-to-progress-advanced-compressed-air-energy-storage-projects/"
+    ],
+    "said": "has secured a $230 million USD equity investment, including previously announced funding from a convertible note that had been committed from Canada Growth Fund Inc. (“CGF”), Goldman Sachs Alternatives (“Goldman Sachs”), and Canada Pension Plan Investment Board (“CPP Investments”)",
+    "publisher": "Hydrostor",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -6467,7 +6565,7 @@
    "what": "The ACES project in Delta, Utah, which is to turn renewable power into hydrogen for storage and later use, is nearing completion, its supplier HydrogenPro said: 220 MW of electrolyzers, whose 40 units have all been run at full load, and two salt caverns that hold 150 GWh each.",
    "kind": "construction, first operation or restart step",
    "rank": 1,
-   "parties": "ACES Delta; Chevron New Energies; Mitsubishi Power; HydrogenPro",
+   "parties": "ACES Delta; Chevron New Energies; Mitsubishi Power; HydrogenPro; Intermountain Power Agency",
    "sources": [
     {
      "url": "https://storage.mfn.se/839fffca-e7c5-413d-a297-f95c8cbd7e0d/220-mw-project-nearing-completion-will-secure-renewable-power-supply-to-california.pdf",
@@ -6477,37 +6575,37 @@
       "The 220 MW ACES project in Utah, US, where HydrogenPro is exclusive supplier of electrolyzers, is nearing completion. This project is one of the world’s largest renewable hydrogen projects ... All 40 HydrogenPro electrolyzers have operated at 100% load across all units. ... stored in two huge salt caverns, each with a capacity of 150 gigawatt hours (GWh) of energy for dispatch back to the grid when needed."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt 1",
-      "day": "2026-12-22"
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "The 220 MW ACES project in Utah, US, where HydrogenPro is exclusive supplier of electrolyzers, is nearing completion. This project is one of the world’s largest renewable hydrogen projects ... All 40 HydrogenPro electrolyzers have operated at 100% load across all units. ... stored in two huge salt caverns, each with a capacity of 150 gigawatt hours (GWh) of energy for dispatch back to the grid when needed.",
    "checked": {
-    "by": "second reader, curt 1",
-    "day": "2026-12-22"
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-05-18",
-    "what": "The Intermountain Power Agency's budget for 2026-2027 bills USD 115,879,000 of fixed hydrogen costs to the hydrogen's buyer, the Los Angeles Department of Water and Power.",
+    "what": "On 18 May 2026 the plant had not yet reached substantial completion, which had been expected shortly before March 2025, a resolution of the Intermountain Power Agency says. The agency's budget, not the project, bills USD 115,879,000 of fixed hydrogen costs, to the hydrogen's buyer, the Los Angeles Department of Water and Power (LADWP).",
     "pages": [
      "https://www.utah.gov/pmn/files/1492089.pdf"
     ],
-    "said": "all of the purchasers that are part of the hydrogen project which is LADWP. ... $115,879,000 in Fixed Hydrogen Costs for Conversion and Storage Capacity will be invoiced only to the Hydrogen Purchasers",
+    "said": "all of the purchasers that are part of the hydrogen project which is LADWP. ... $115,879,000 in Fixed Hydrogen Costs for Conversion and Storage Capacity will be invoiced only to the Hydrogen Purchasers ... ACES I was required to commence making quarterly loan payments to the DOE in March 2025, shortly after the time that the ACES Facility was expected to be substantially complete ... Resolution No. IPA-2026-015 May 18, 2026 ... to date, the ACES Facility has not yet reached substantial completion",
     "publisher": "Intermountain Power Agency",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 1",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -6978,7 +7076,7 @@
   },
   {
    "date": "2025-07-15",
-   "what": "South Dakota's utility commission approved a rate of Otter Tail Power made for heat batteries: new thermal storage plants of at least 25 MW whose flexible use of power is tied to, and limited by, the output of a given wind or solar plant.",
+   "what": "South Dakota's utility commission approved a rate of Otter Tail Power made for heat batteries, Thermal Market Energy Pricing: for new thermal storage plants of at least 25 MW. Only the part of a plant's use that can be cut, its non-firm load, is tied to, and limited by, the output of a given wind or solar plant.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "South Dakota Public Utilities Commission; Otter Tail Power",
@@ -6988,26 +7086,26 @@
      "title": "Order Approving Tariff Revisions, Docket EL25-017",
      "page_age": "",
      "passages": [
-      "the customer must be a large (at least 25 MW), low-load factor (less than 50%), new greenfield thermal storage facility with its non-firm load tied to and limited by the output of a specific wind or solar generation ... At its regularly scheduled meeting on July 15, 2025 ... the Commission voted unanimously to approve the revisions, effective August 1, 2025."
+      "Otter Tail's proposed voluntary Thermal Market Energy Pricing (TMEP) tariff ... the customer must be a large (at least 25 MW), low-load factor (less than 50%), new greenfield thermal storage facility with its non-firm load tied to and limited by the output of a specific wind or solar generation ... At its regularly scheduled meeting on July 15, 2025 ... the Commission voted unanimously to approve the revisions, effective August 1, 2025."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt 1",
-      "day": "2026-12-22"
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "the customer must be a large (at least 25 MW), low-load factor (less than 50%), new greenfield thermal storage facility with its non-firm load tied to and limited by the output of a specific wind or solar generation ... At its regularly scheduled meeting on July 15, 2025 ... the Commission voted unanimously to approve the revisions, effective August 1, 2025.",
+   "read": "2026-12-23",
+   "said": "Otter Tail's proposed voluntary Thermal Market Energy Pricing (TMEP) tariff ... the customer must be a large (at least 25 MW), low-load factor (less than 50%), new greenfield thermal storage facility with its non-firm load tied to and limited by the output of a specific wind or solar generation ... At its regularly scheduled meeting on July 15, 2025 ... the Commission voted unanimously to approve the revisions, effective August 1, 2025.",
    "checked": {
-    "by": "second reader, curt 1",
-    "day": "2026-12-22"
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -7018,16 +7116,16 @@
     ],
     "said": "announced the commissioning of Antora's 5 gigawatt-hour, multi-day thermal energy storage system at POET's Big Stone City, South Dakota bioprocessing facility. ... the rate allows the system to selectively and rapidly charge during periods of surplus local energy production",
     "publisher": "Antora Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 1",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
   {
    "date": "2025-07-15",
-   "what": "The heat battery at the POET ethanol plant in Big Stone City, South Dakota, is estimated to draw up to 155,000 kW from the grid. The state's utility commission approved its power supply agreement with Otter Tail Power.",
+   "what": "The heat battery at the POET ethanol plant in Big Stone City, South Dakota, is estimated to draw up to 155,000 kW from the grid. The state's utility commission approved its power supply agreement with Otter Tail Power. It runs 20 years: the firm part of its use is on the ordinary rate for large customers, the non-firm part on the new Thermal Market Energy Pricing. The key terms that depart from the standard are confidential.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 2,
    "parties": "South Dakota Public Utilities Commission; Otter Tail Power; Antora Energy; POET",
@@ -7037,26 +7135,26 @@
      "title": "Order Granting Approval of an Electric Service Agreement with Deviations, Docket EL25-015",
      "page_age": "",
      "passages": [
-      "BSESP will be a large load at a new location with an estimated partially controllable demand of 155,000 kW when operating at full capacity. ... pipe the steam to nearby bio-fuels company, POET Biorefining - Big Stone, LLC (POET) ... At its regularly scheduled meeting on July 15, 2025, the Commission considered this matter. ... voted unanimously to approve the requested electric service agreement"
+      "BSESP will be a large load at a new location with an estimated partially controllable demand of 155,000 kW when operating at full capacity. ... pipe the steam to nearby bio-fuels company, POET Biorefining - Big Stone, LLC (POET) ... with a 20-year term ... the customer would take service of its firm load via the Large General Service Tariff Section 10.04, and its non-firm load via the Company's new Thermal Market Energy Pricing Rider. Key deviations of the proposed ESA have been filed as confidential. ... At its regularly scheduled meeting on July 15, 2025, the Commission considered this matter. ... voted unanimously to approve the requested electric service agreement"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt 1",
-      "day": "2026-12-22"
+      "by": "second reader, curt 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "BSESP will be a large load at a new location with an estimated partially controllable demand of 155,000 kW when operating at full capacity. ... pipe the steam to nearby bio-fuels company, POET Biorefining - Big Stone, LLC (POET) ... At its regularly scheduled meeting on July 15, 2025, the Commission considered this matter. ... voted unanimously to approve the requested electric service agreement",
+   "read": "2026-12-23",
+   "said": "BSESP will be a large load at a new location with an estimated partially controllable demand of 155,000 kW when operating at full capacity. ... pipe the steam to nearby bio-fuels company, POET Biorefining - Big Stone, LLC (POET) ... with a 20-year term ... the customer would take service of its firm load via the Large General Service Tariff Section 10.04, and its non-firm load via the Company's new Thermal Market Energy Pricing Rider. Key deviations of the proposed ESA have been filed as confidential. ... At its regularly scheduled meeting on July 15, 2025, the Commission considered this matter. ... voted unanimously to approve the requested electric service agreement",
    "checked": {
-    "by": "second reader, curt 1",
-    "day": "2026-12-22"
+    "by": "second reader, curt 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
@@ -7067,10 +7165,10 @@
     ],
     "said": "approved, effective August 1, 2025",
     "publisher": "South Dakota Public Utilities Commission",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt 1",
-     "day": "2026-12-22"
+     "by": "second reader, curt 4p",
+     "day": "2026-12-23"
     }
    }
   },
