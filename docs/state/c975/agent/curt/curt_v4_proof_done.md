@@ -27,3 +27,5 @@ The two new rules.
 Seen and not used: Hydrostor's release of August 2026 [S62] says that Willow Rock is to reach financial close "later this year". The passage is not in the store, so the report says only that none is announced.
 
 Cut to make room, none of it named by the proof: the payment to Spring Lane Capital, a refused rehearing on an Oncor line, three lines of section 9 told elsewhere, the bullet on California's lines (now in the table of section 5) and some half sentences. 7,506 words before, about 7,600 now; page one 547 before, 558 now.
+
+Afterwards (23 December): the two PR Newswire pages (S173, S174) left the report; Rondo Energy's row stands on rondo.com (S219, S220).
