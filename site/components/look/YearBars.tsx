@@ -155,7 +155,7 @@ export function YearBars({ id, bars, unit, label, title, highlight, note, source
     <figure data-look="year-bars" className="m-0">
       {title ? <figcaption className="mb-2 text-sm font-medium text-ink">{title}</figcaption> : null}
       <div data-bars-hover="1" className="relative" role="group" tabIndex={0} aria-label={`${label}. Arrow keys read each year.`} onKeyDown={key} onMouseLeave={() => setOn(null)} onBlur={() => setOn(null)}>
-        <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={label}>
+        <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="bare" aria-label={label}>
           <defs>
             <pattern id={hatch} width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
               <rect width="6" height="6" style={{ fill: "var(--color-surface)" }} />

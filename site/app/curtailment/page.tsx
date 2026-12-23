@@ -133,7 +133,7 @@ function DaysAndMonths({ g, monthly, daily, sg }: { g: GridRow; monthly: SeriesR
       <ToolSection title="By month" id="months">
         {months.length >= 2 ? (
           <ChartFrame title={`${g.name}, by month, MWh${sg ? ", and the share of available output" : ""}`} legend={[...parts.map(([, label, color]) => ({ label, color })), ...(sg ? [{ label: "Share of available output, percent", color: "var(--color-ink)" }] : [])]}>
-            <XY id="months" x={months} unit="MWh" unit2="percent" zoom label={`${g.name} by month, ${months[0]} to ${months[months.length - 1]}`}
+            <XY id="months" phoneLast={36} x={months} unit="MWh" unit2="percent" zoom label={`${g.name} by month, ${months[0]} to ${months[months.length - 1]}`}
               series={[...parts.map(([v, label, color]) => ({ name: label, color, stack: "a", values: months.map((m) => byMonth.get(`${v}|${m}`)?.value ?? null) })),
                 ...(sg ? [{ name: "Share of available output", color: "var(--color-ink)", kind: "line" as const, axis: 1 as const, digits: 2, unit: "percent", values: months.map((m) => sg.months[m]?.share_pct ?? null) }] : [])]}
               notes={months.map((m) => (sg && !sg.months[m] ? `Share not held yet: ${shareReason(sg, m)}` : !byMonth.has(`${parts[0]?.[0]}|${m}`) && sg?.months[m] ? `Curtailed over the ${sg.months[m].days_held} days held: ${whole(sg.months[m].curtailed_mwh)} MWh` : null))} />
@@ -183,7 +183,7 @@ function California({ c, period, r }: { c: Choice; period: string; r: Row }) {
 
       <ToolSection title="By reason" id="reason">
         <ChartFrame title="By CAISO's reason, by month, MWh" legend={REASONS.map((x) => ({ label: x.label, color: x.color }))}>
-          <XY id="months-reason" x={months} unit="MWh" zoom dim={dim} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by CAISO's reason, MWh`}
+          <XY id="months-reason" phoneLast={36} x={months} unit="MWh" zoom dim={dim} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by CAISO's reason, MWh`}
             series={REASONS.map((x) => ({ name: x.label, color: x.color, stack: "a", values: months.map((m) => reasonOf(m, x.key)) }))}
             notes={months.map((m) => `${whole(profile.months[m].days_held)} of ${whole(profile.months[m].days_in_month)} days held`)} />
         </ChartFrame>
@@ -392,7 +392,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
             {c.grid === "caiso" ? (
               <Fold title="By month, from the five-minute record">
                 <ChartFrame title={`Wind and solar curtailed, by month since ${profile.first.slice(0, 4)}, MWh`} legend={FUELS.map((f) => ({ label: f.label, color: f.color }))}>
-                  <XY id="months-fuel" x={months} unit="MWh" zoom dim={months.map((m) => !(m === period || m.slice(0, 4) === period))} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by fuel, MWh`}
+                  <XY id="months-fuel" phoneLast={36} x={months} unit="MWh" zoom dim={months.map((m) => !(m === period || m.slice(0, 4) === period))} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by fuel, MWh`}
                     series={FUELS.map((f) => ({ name: f.label, color: f.color, stack: "a", values: months.map((m) => profile.months[m][`curtailed_${f.key}_mwh`] ?? 0) }))}
                     notes={months.map((m) => `${whole(profile.months[m].days_held)} of ${whole(profile.months[m].days_in_month)} days held`)} />
                 </ChartFrame>

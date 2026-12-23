@@ -56,7 +56,7 @@ class TheChartTheRuleNames(unittest.TestCase):
         self.assertIn("{children}", hover)
         bars = src("site", "components", "tool", "GroupedBars.tsx")
         self.assertIn("<BarsHover id={id} cards={cards} left={L} right={R} width={W}>", bars)
-        self.assertIn('className="w-full" role="img" aria-label={label} data-bars={id}>', bars)
+        self.assertIn('className="w-full" role="img" aria-label={label} data-bars={id} {...(isTime(', bars)
 
     def test_the_frame_is_a_figure_whose_child_is_the_chart(self):
         frame = src("site", "components", "tool", "ToolPage.tsx")
