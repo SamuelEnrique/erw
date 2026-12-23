@@ -45,7 +45,13 @@
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
     "said": "although the RFS regulations limit the use of these carryover RINs to 20 percent of the obligated party's RVO ... 2025 carryover RINs must be used for compliance in 2026 or they will expire.",
     "publisher": "Environmental Protection Agency (Federal Register)"
-   }
+   },
+   "computed": [
+    {
+     "figure": "134372940",
+     "how": "133980518+392422"
+    }
+   ]
   },
   {
    "date": "2026-04-01",
@@ -116,7 +122,7 @@
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
    "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
-   "said": "the Company recognized $6.9 million and $7.7 million, respectively, of PTCs related to its consolidated RNG project ... RIN Credits includes $1.4 million and $3.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”). (4) LCFS Credits includes $0.7 million and $1.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated RNG project.",
+   "said": "The IRA introduced Section 45Z of the IRC, offering clean fuel production credits (“PTC”) ... the Company recognized $6.9 million and $7.7 million, respectively, of PTCs related to its consolidated RNG project ... RIN Credits includes $1.4 million and $3.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”). (4) LCFS Credits includes $0.7 million and $1.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated RNG project.",
    "publisher": "Clean Energy Fuels (SEC filing)",
    "state": {
     "is": "final",
@@ -125,11 +131,17 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
     "said": "For the quarterly period ended September 30, 2026",
     "publisher": "Clean Energy Fuels (SEC filing)"
-   }
+   },
+   "computed": [
+    {
+     "figure": "61",
+     "how": "7.7/(3.5+1.5+7.7)*100"
+    }
+   ]
   },
   {
    "date": "2026-11-05",
-   "what": "Clean Energy Fuels' dairy plants still make less than they were built for. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million a year when full: about 55% of nine months' worth (computed). In the third quarter they made 1.4 million, about 68% (computed). South Fork, its own plant in Texas, made 1.3 million in the nine months and 0.6 million in the third quarter.",
+   "what": "Clean Energy Fuels' dairy plants still make less than they were built for. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter they made 1.4 million. South Fork, its own plant in Texas, made 1.3 million in the nine months and 0.6 million in the third quarter.",
    "kind": "record or published count",
    "parties": "Clean Energy Fuels; BP",
    "law": false,
@@ -145,7 +157,13 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
     "said": "Our estimated production may not reflect actual production from the projects, which depends on many variables including, but not limited to: (i) quantity and quality of the manure; (ii) operational up-time of the facility; and (iii) actual productivity of the facility.",
     "publisher": "Clean Energy Fuels (SEC filing)"
-   }
+   },
+   "computed": [
+    {
+     "figure": "41",
+     "how": "3.4/8.2*100"
+    }
+   ]
   },
   {
    "date": "2026-11-05",
@@ -156,7 +174,7 @@
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
    "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
-   "said": "created a 50-50 joint venture (the “bpJV”) ... Revenue $ 1,449 $ 6,225 $ 5,070 $ 15,001 Gross profit(1) (4,342) 14,645 (11,244) 10,471 ... For the three and nine months ended September 30, 2025, the PTCs recorded at the JV were $0.7 million and $0.8 million, respectively. For the three and nine months ended September 30, 2026, the PTCs recorded at the JV were $17.2 million and $18.7 million, respectively.",
+   "said": "The IRA introduced Section 45Z of the IRC, offering clean fuel production credits (“PTC”) ... created a 50-50 joint venture (the “bpJV”) ... Revenue $ 1,449 $ 6,225 $ 5,070 $ 15,001 Gross profit(1) (4,342) 14,645 (11,244) 10,471 ... For the three and nine months ended September 30, 2025, the PTCs recorded at the JV were $0.7 million and $0.8 million, respectively. For the three and nine months ended September 30, 2026, the PTCs recorded at the JV were $17.2 million and $18.7 million, respectively.",
    "publisher": "Clean Energy Fuels (SEC filing)",
    "state": {
     "is": "final",
@@ -165,7 +183,13 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
     "said": "For the three and nine months ended September 30, 2026, the PTCs recorded at the JV were $17.2 million and $18.7 million, respectively.",
     "publisher": "Clean Energy Fuels (SEC filing)"
-   }
+   },
+   "computed": [
+    {
+     "figure": "2.6",
+     "how": "17.2-14645/1000"
+    }
+   ]
   },
   {
    "date": "2026-11-05",
@@ -185,7 +209,17 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123341/clne-ex99d1.htm",
     "said": "Adjusted EBITDA attributable to RNG upstream  $ 10,000 - 12,000",
     "publisher": "Clean Energy Fuels"
-   }
+   },
+   "computed": [
+    {
+     "figure": "16.1",
+     "how": "6.9+9.2"
+    },
+    {
+     "figure": "5.1",
+     "how": "6.9+9.2-10955/1000"
+    }
+   ]
   },
   {
    "date": "2026-11-16",
@@ -256,7 +290,7 @@
    "rank": 2,
    "url": "https://waga-energy.com/wp-content/uploads/WAGA-Rapport-financier-semestriel-2026-DEF.pdf",
    "title": "Waga Energy half-year financial report 2026 (in French)",
-   "said": "Ce crédit d’impôt dépend du volume de biométhane produit et de l’intensité carbone concourant à sa production (« CI Score »). ... Au 1er semestre 2026, le Groupe a constaté un produit de 0,7 millions de dollars US (0,6 millions d’euros), correspondant à l’estimation du PTC généré en 2025 et au 1er semestre 2026 par ses 4 unités en exploitation, net des frais de transfert.",
+   "said": "« Production Tax Credit » (PTC) défini à l’article 45Z de l’Inflation Reduction Act (« IRA »). Ce crédit d’impôt dépend du volume de biométhane produit et de l’intensité carbone concourant à sa production (« CI Score »). ... Au 1er semestre 2026, le Groupe a constaté un produit de 0,7 millions de dollars US (0,6 millions d’euros), correspondant à l’estimation du PTC généré en 2025 et au 1er semestre 2026 par ses 4 unités en exploitation, net des frais de transfert.",
    "publisher": "Waga Energy",
    "state": {
     "is": "still open",
