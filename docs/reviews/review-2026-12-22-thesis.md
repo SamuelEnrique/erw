@@ -2,7 +2,11 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 00:54 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 02:36 UTC, 23 December)
+
+**Where it stands.** By their scores, only LNG's report is at your bar of 8 and 8. Time to connect, curtailment and renewable gas ended at 7.5 and 7.5: both
+last readers would show each, and none found a blocking fault. Uranium and crude ended lower. Queue, diesel and coal are unfinished: the account's weekly usage limit
+stopped the work, and it resets on 25 December at 14:00 in Los Angeles. **Your answers to questions 5 and 6 would now move more reports than another round of writing.**
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -17,7 +21,7 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | EV fast charging | 6, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Uranium | 7, 6 | 6.5, 6.5; 7, 7.5; 7.5, 7.5; 6.5, 7.5 | **Not fit: four versions, never 8.** No wrong status or round. The last fell back on one sentence: it says no owner gives the cost of a unit of enrichment, and a prospectus it cites gives USD 30. The check now searches the whole pages for such sentences (it searched passages before). Neither last reader could search the web |
-| Renewable gas | 7, 7 | 6.5, 6.5; 6.5, 7.5; 7.5, 6.5; 7.5, 7.5 | **Not at your bar: four versions, both last readers would show it, no blocking fault, no wrong figure.** Its counts of credits agree with EPA's own files, which one reader rebuilt. What held it at 7.5: Love's, which bought a large station network, is missing; credits cancelled because the gas was not used on the road are not named; 2027 is never weighed; page one is dense. It cites none of the sites of question 6. A corrected copy is being made |
+| Renewable gas | 7, 7 | 6.5, 6.5; 6.5, 7.5; 7.5, 6.5; 7.5, 7.5 | **Not at your bar: four versions, both last readers would show it, no blocking fault, no wrong figure.** Its counts of credits agree with EPA's own files, which one reader rebuilt. What held it at 7.5: Love's, which bought a large station network, is missing; credits cancelled because the gas was not used on the road are not named; 2027 is never weighed; page one is dense. It cites none of the sites of question 6. A corrected copy waits for the usage limit |
 | Time to connect | 7, 6 | 6.5, 6.5; 7.5, 7.5; 7.5, 6.5; 7.5, 7.5 | **Not at your bar, but the nearest of ours: four versions, both last readers would show it, no blocking fault.** It cites none of the sites of question 6. What held it at 7.5: FERC's dates for one market put off in August, its orders on load beside a plant, and two owners given as unknown that public pages name. These are put right in a copy that no stranger has read since: `docs/state/c975/agent/tc/tc_v4_after.md`. Neither reader's web search lasted the whole reading |
 | Curtailment | 6, 6 | 6.5, 6.5; 6.5, 6.5; 7, 7.5; 7.5, 7.5 | **Not at your bar: four versions, both last readers would show it, no blocking fault.** It cites none of the sites of question 6. What held it at 7.5: two software firms' raises counted though the report says they do not use surplus power; the buyer's side rests on one company; Texas's approval of two lines told without the motions against it; Rune's sum, which only the press gives (question 5). The lines, the raises and two of the smaller points are put right in a copy that no stranger has read since: `docs/state/c975/agent/curt/curt_v4_after.md`. Web searches ran out for both readers |
 | Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at the October exits, which could be made without penalty; the report does not say so. Version 4, the last, is written without GridTracker and is with its proof reader |

@@ -1,0 +1,12 @@
+{
+ "kept": 18,
+ "dropped": [
+  {
+   "id": "e2",
+   "claim": "on 2026-12-21: CAISO's report on its older study groups gives a reason for each withdrawal, and the usual one is a request by the developer. Three exits of 2026 bear another, a deficiency that was not cured: Mount Laguna Wind 2 (400 MW, 19 June), Gnarly Osage (300 MW, 16 July) and Greenwood Energy Storage (250 MW, 12 August), 950 MW together (computed). The first and the last show an executed agreement.",
+   "mark": "wrong",
+   "why": "The three exits, their days, agreements and the sum of 950 MW are right, but the report does not give a reason for each withdrawal: of the 52 exits dated 2026, 46 show a request by the developer, 3 an uncured deficiency and 3 no reason at all (High Winds Storage, Ranegras PVS, Juniper Storage), and many older rows have none. Say that it gives a reason for most of them."
+  }
+ ],
+ "pointers": []
+}
