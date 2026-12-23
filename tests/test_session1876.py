@@ -80,7 +80,7 @@ class TheView(unittest.TestCase):
     def test_rows_4_and_6_the_calendar_reads_the_files_last_date_and_the_hidden_steps(self):
         self.assertIn("calendarOf(rows, today, last)", self.cal)
         self.assertIn("{c.weekFrom} to {c.weekTo}", self.cal)
-        self.assertIn("The file's last week", self.cal)
+        self.assertIn("The last week held", self.cal)
         self.assertIn("None at significance {floor} or more;", self.cal)
         self.assertIn("data-monitor-lift={n}", self.cal)
         self.assertIn("floorHidden(rows, f, today)", self.view)
