@@ -7,7 +7,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
 0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18, 19, 20 (gated clean at 13:23, 13:52 and 14:22 UTC),
-   then 21 to 43, the launch audit's mends, each stacked on the one before. `wip/c970-land43` holds the commits of all; each is gated
+   then 21 to 48, the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land48` holds the commits of all; each is gated
    in its turn from its own branch (`task/c970-land-21` to `-43` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
@@ -234,6 +234,11 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   - 42 (30050, row C990-54): the gas card's headline is worked out from its bars. Question 6 of the review page.
   - 43 (30051, the rest of row C990-38): no session, chain or ruling in a choice's words, default or source for a visitor
     (`site/lib/publicwords.ts`), nor in the policy notes, the stored answers and 24 sentences typed in pages.
+  - 44 (30052): `/queues/places` names the 49 queue owners in words, from Berkeley Lab's own sheet of balancing areas.
+  - 45 (30053) and 46 (30054): small wording faults the launch audit's readers named: "CEA (CEA)", "-0.0%", TBtu, script names in sources.
+  - 47 (30055, rows CA1, C910-F4, F5, F7): what the license record counts (requests, not publishers); the tool list as the tools stand.
+  - 48 (30056, row C910-F3): a facility outside the US keeps the country its story states (16 rows). The US count stays 278. The table
+    takes it up at the first daily run after the landing. Row C910-F2 needs nothing: 0 of 2,271 policy rows are bare today.
 - Row 39 (the demos) is built on `wip/c970-demos` and **not** landed: those four pages are open, and a landing may move nothing on an open
   page. Question 5 of the review page.
 - Eleven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 148, 7534, 8901, 7601,

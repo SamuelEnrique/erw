@@ -2,7 +2,7 @@
 // Session 166 (accuracy): the Status column and filter show the cleaned status (the entities vocabulary: planned,
 // under_construction, operating, withdrawn), never a source's raw field; the totals and the two bars count only rows
 // in a named US state whose status is not withdrawn (cancelled); a row without a US state stays in the table and
-// reads "country not stated" (no source records a country).
+// reads "country not stated" or, outside the US, the country its story states.
 // Session 240: on the brand. The strip is a top block of three numbers (the facilities held, the megawatts stated with
 // what the sum counts by status, and the facilities first reported this week), then what changed this week with what
 // the table does not hold said in words, the two bars, and the list grouped by operator (DatacentersTable).
@@ -89,7 +89,7 @@ export function Body({ rows, today, children }: { rows: Facility[]; today: strin
             value={<Num check="datacenters|count" raw={rows.length}>{count(rows.length)}</Num>}
             note={<span data-counted="1">
               <Num check="datacenters|counted" raw={inTotals.length}>{count(inTotals.length)}</Num> in a named US state and not cancelled. Left out of the sums:{" "}
-              <span title="No source the ERW reads states a country. A row with no US state stated may be outside the US (Firmus's Tasmanian rows are among these) or a US site whose story or operator page names no state. Such rows stay in the table and read &quot;country not stated&quot;.">
+              <span title="A row with no US state stated is outside the US, or a US site whose story or operator page names no state. Such rows stay in the table, with the country where a story states one, else &quot;country not stated&quot;.">
                 <Num check="datacenters|no_us_state" raw={noCountry}>{count(noCountry)}</Num> with no US state stated
               </span>
               , <Num check="datacenters|cancelled" raw={dropped}>{count(dropped)}</Num> cancelled

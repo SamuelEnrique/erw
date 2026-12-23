@@ -153,3 +153,6 @@ Each can be undone with one commit, or as said.
 39. **`/datacenters` opens grid by grid;** the facilities, held for a license, are the second tab, and what is held is said once. Undo: revert session 30049.
 40. **Session and ruling numbers are out of the sources and notes a visitor reads too.** Documents drawn whole (licenses, the standard, method
     notes, the faults register) keep them. Undo: revert session 30051.
+41. **The queue owners' names on `/queues/places` are paired with their codes by the ERW,** by the letters, from Berkeley Lab's sheet of balancing areas,
+    which does not print the pairs itself. The method note says so. Undo: revert session 30052.
+42. **A datacenter outside the US names its country in the tracker's table** (16 rows) and stays out of every US total. Undo: revert session 30056.
