@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 31 (the last at 06:00 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 33 (the last at 07:19 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 32 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 34 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -341,3 +341,5 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   gated again. The driver runs again from 32, to 75.
 - 06:23 GitHub did not pass landing 32 (two modules without the `erw` package's folder, decision 67); mended in landing 33 (30090), which now carries 32. Its
   gate runs from 06:23. `runs/c970/hand33.sh` pushes 33 when it is clean, starts gate 34 and hands over to the driver (33 to 75).
+- 07:19 Landing 33 is live with 32 in it, 0 differences: GitHub's check and merge took 24 minutes where 29's tests alone took 36. Gate 34 ran across the
+  07:06 refresh of the hourly network file and passed; 34 is on GitHub, gate 35 runs.
