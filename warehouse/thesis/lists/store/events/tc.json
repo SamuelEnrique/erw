@@ -162,6 +162,55 @@
    }
   },
   {
+   "date": "2026-12-17",
+   "what": "FERC stood by its rules for power plants that serve a load beside them on PJM's grid. As the order recalls, a developer of a new plant of that kind may ask for connection at less than the plant's full output, may have the study speeded up if the request carries no cost for network upgrades and needs no further studies, may ask for provisional interconnection service, and may ask for surplus interconnection service.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+     "title": "Order on rehearing, clarification, and compliance filing, Docket EL25-49-003",
+     "page_age": "",
+     "passages": [
+      "(Issued December 17, 2026) ... an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may: (1) request interconnection service at a level below its maximum facility output; (2) use existing procedures in the Tariff to accelerate the study of the interconnection service request if the request has no cost allocation for Network Upgrades and does not require further studies; (3) request provisional interconnection service; and/or (4) request Surplus Interconnection Service. ... the June 2026 Order is hereby modified and sustained"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4r",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "(Issued December 17, 2026) ... an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may: (1) request interconnection service at a level below its maximum facility output; (2) use existing procedures in the Tariff to accelerate the study of the interconnection service request if the request has no cost allocation for Network Upgrades and does not require further studies; (3) request provisional interconnection service; and/or (4) request Surplus Interconnection Service. ... the June 2026 Order is hereby modified and sustained",
+   "checked": {
+    "by": "second reader, tc 4r",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-17",
+    "what": "FERC ordered these four ways in December 2025. It has now accepted PJM's third filing to put its orders into the rules, in effect from 16 April 2026.",
+    "pages": [
+     "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf"
+    ],
+    "said": "On December 18, 2025, the Commission issued an order in the show cause proceeding in Docket No. EL25-49-000 ... The Commission also directed PJM to revise its Tariff to clarify that an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may ... (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026",
+    "publisher": "Federal Energy Regulatory Commission",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4r",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-12-16",
    "what": "Enverus, an energy data and software company backed by Blackstone, took in Grid Strategies, a consultancy in transmission planning and interconnection, which becomes part of its power and renewables team.",
    "kind": "acquisition or merger",
@@ -3028,11 +3077,11 @@
       "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v10",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4r",
+      "day": "2026-12-23"
      }
     },
     {
@@ -3053,28 +3102,16 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction",
    "checked": {
-    "by": "second reader, tc_v10",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4r",
+    "day": "2026-12-23"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-12-02",
-    "what": "All six market operators have answered FERC's orders, the Southwest Power Pool last, GridTracker reported on 2 December 2026.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... SPP files its response to FERC's large-load show cause order. SPP was the last of the six grid operators to respond to FERC's June show cause orders.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc_v12",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -6514,6 +6551,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-06-18 The Federal Energy Regulatory Commission (FERC) issued six orders: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

@@ -2730,7 +2730,7 @@
    "name": "ltp",
    "figure": "110,000",
    "what": "Revenue for each job, USD, to the nearest ten thousand",
-   "how": "10000*round(a*1000/b/10000)",
+   "how": "a*1000/b",
    "in": {
     "a": [
      36476,

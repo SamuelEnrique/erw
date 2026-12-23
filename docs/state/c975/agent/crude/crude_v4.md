@@ -69,7 +69,7 @@ The prices below fall on different days, so they are not added down the column.
 | Port price over WTI [a] | 1.90 | 8.05 |
 | Brent over the port price [a] | 15.16 | 13.81 |
 
-The last line is what was left, against Brent, for the voyage, the trader and any difference in quality. The voyage alone can be more. Trafigura, a trading house, says the shortage of ships took the cost from the US Gulf to China to about USD 30 at its peak, around ten times the level before the war [S10]. At such a rate the gap does not cover the voyage to Asia. Nor did it decide alone who bought: in May it was USD 5.41 [T3], and Japan and South Korea took 1,913 thousand barrels a day [a], their most of any month from April to September [S20]. The exported crude is a mixture of grades, so the table compares averages and not one cargo.
+The last line is what was left, against Brent, for the voyage, the trader and any difference in quality. Trafigura, a trading house, says the shortage of ships took the cost from the US Gulf to China to about USD 30 at its peak, around ten times the level before the war [S10]. At such a rate the gap does not cover the voyage to Asia. Nor did it decide alone who bought: in May it was USD 5.41 [T3], and Japan and South Korea took 1,913 thousand barrels a day [a], their most of any month from April to September [S20]. The exported crude is a mixture of grades, so the table compares averages and not one cargo.
 
 **The gap can also close in days.** Brent at USD 101.36 stood 17.15 [a] above WTI on 8 December, and 5.37 [a] above on the 11th [T6].
 
@@ -330,7 +330,7 @@ In the second quarter the port exported 192 thousand barrels a day [a] more than
 
 Source: T1. Transfers are other liquids counted into crude supply; the balancing item is EIA's own. A minus on the stocks line means oil went into tanks. The first four lines add up to the last two.
 
-**The second quarter ran on stocks.** Against the first quarter, exports rose by 118.9 million barrels [a] and refineries took 60.6 million [a] more, while production added 41.7 million [a] and imports fell by 30.4 million [a]. By the weekly count from late March to late June the reserve gave 89.4 million barrels [a] and commercial tanks 53.3 million [a] [T4]. In the third quarter exports fell back below the first and the draw on stocks shrank to 21.4 million barrels. EIA names record exports and high refinery runs as key causes of the fall in commercial stocks [S59], and says supply from the reserve peaked then at more than 1 million barrels a day [S24].
+**The second quarter ran on stocks.** Against the first quarter, exports rose by 118.9 million barrels [a] and refineries took 60.6 million [a] more, while production added 41.7 million [a] and imports fell by 30.4 million [a]. By the weekly count from late March to late June the reserve gave 89.4 million barrels [a] and commercial tanks 53.3 million [a] [T4]. EIA names record exports and high refinery runs as key causes of the fall in commercial stocks [S59], and says supply from the reserve peaked then at more than 1 million barrels a day [S24].
 
 **Venezuela's oil returned, and mostly took the place of other imports.** The United States imported 683 thousand barrels a day from Venezuela in September 2026, against 102 thousand a year before; July's 701 thousand was the most since May 2017 [S156] [S157]. Over nine months that is 94.7 million barrels [a] more, while all imports rose by only 29.1 million [a]. The trade had stopped in 2019 under US sanctions and resumed in 2023 under waivers given to Chevron. The government eased its limits further after the capture of President Maduro in January 2026; EIA names that and strong demand from refineries, many of them built for such heavy sour crude [S157].
 
@@ -350,7 +350,7 @@ The rise of 103.2 million barrels [a] is less than half of what is owed. Refilli
 
 ### How much rival oil is back
 
-**More than in spring, and still less than before the war, by EIA and by Trafigura.** EIA put Middle East crude production shut in at 3.2 million barrels a day in November, up from 1.8 million in October and far below May's 10.9 million; it does not say whether Iran is in it [S9]. Crude and products together through three waterways, Hormuz, Bab el-Mandeb and the Suez route, rose by 19% in the third quarter on the second, though less passed Bab el-Mandeb; small ships took oil out of the Persian Gulf and handed crude to very large carriers [S24]. Trafigura says flows passed their level from before the war on some days, while the average stays below it [S10].
+**More than in spring, and still less than before the war, by EIA and by Trafigura.** EIA put Middle East crude production shut in at 3.2 million barrels a day in November, up from 1.8 million in October and far below May's 10.9 million; it does not say whether Iran is in it [S9]. Crude and products together through three waterways, Hormuz, Bab el-Mandeb and the Suez route, rose by 19% in the third quarter on the second, though less passed Bab el-Mandeb [S24]. Trafigura says flows passed their level from before the war on some days, while the average stays below it [S10].
 
 **Iran's own oil is held back too.** EIA named a US blockade of its exports among the causes of September's price rise [S162]. In December it expected them to stay constrained through its forecast [S9]; it does not say there that the blockade still holds.
 
@@ -468,9 +468,8 @@ Of these private data and tool companies the pages cited show two that took new 
 3. **11 March to 29 October.** The government awarded on loan 172 million barrels from the strategic reserve [S82] [S39].
 4. **October to December.** Brent averaged USD 124 in October, the highest month since the war began [S24], and 96 in November [S9].
 5. **12 August to 18 December.** Texas GulfLink lost its approval in court [S54], SPOT gave up its license [S5], and GulfLink's area was opened to rivals [S1].
-6. **23 November.** The Federal Trade Commission asked for more on Enbridge's purchase of Tallgrass's crude lines; the companies now expect it to close in 2027 [S163].
-7. **February to November.** Private buyers gathered very large carriers, by DHT's account [S160] [S27].
-8. **17 June.** The United States and Iran signed a memorandum to reopen the strait [S59]; it broke down [S10].
+6. **February to November.** Private buyers gathered very large carriers, by DHT's account [S160] [S27].
+7. **17 June.** The United States and Iran signed a memorandum to reopen the strait [S59]; it broke down [S10].
 
 ## 10. What is not known
 

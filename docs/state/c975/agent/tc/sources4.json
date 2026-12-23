@@ -53,6 +53,22 @@
    "FERC denied a like complaint from Lanyard, which plans a large battery, the same day, and noted that it could still mend its application and enter the second cycle."
   ]
  },
+ "S58": {
+  "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+  "title": "Order on rehearing, clarification, and compliance filing, Docket EL25-49-003",
+  "publisher": "Federal Energy Regulatory Commission",
+  "read": "2026-12-23",
+  "said": [
+   "(Issued December 17, 2026) ... an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may: (1) request interconnection service at a level below its maximum facility output; (2) use existing procedures in the Tariff to accelerate the study of the interconnection service request if the request has no cost allocation for Network Upgrades and does not require further studies; (3) request provisional interconnection service; and/or (4) request Surplus Interconnection Service. ... the June 2026 Order is hereby modified and sustained",
+   "On December 18, 2025, the Commission issued an order in the show cause proceeding in Docket No. EL25-49-000 ... The Commission also directed PJM to revise its Tariff to clarify that an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may ... (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026",
+   "(Issued December 17, 2026) ... (B) In response to the requests for rehearing, the June 2026 Order is hereby modified and sustained, as discussed in the body of this order. (C) The clarification requests of the June 2026 Order are hereby granted in part, as discussed in the body of this order. (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026"
+  ],
+  "claims": [
+   "FERC stood by its rules for power plants that serve a load beside them on PJM's grid. As the order recalls, a developer of a new plant of that kind may ask for connection at less than the plant's full output, may have the study speeded up if the request carries no cost for network upgrades and needs no further studies, may ask for provisional interconnection service, and may ask for surplus interconnection service.",
+   "FERC ordered these four ways in December 2025. It has now accepted PJM's third filing to put its orders into the rules, in effect from 16 April 2026.",
+   "FERC stood by the order on rehearing, granted some requests to make it clearer and accepted PJM's third compliance filing, in effect from 16 April 2026."
+  ]
+ },
  "S190": {
   "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
   "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
@@ -210,15 +226,13 @@
  "S62": {
   "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
   "title": "Interconnection.fyi newsletter, 2 December 2026",
-  "publisher": "GridTracker (Interconnection.fyi)",
+  "publisher": "",
   "read": "2026-12-22",
   "said": [
-   "The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue. ... Battery storage (about 463 GW) and gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago.",
-   "Dec 02, 2026 ... SPP files its response to FERC's large-load show cause order. SPP was the last of the six grid operators to respond to FERC's June show cause orders."
+   "The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue. ... Battery storage (about 463 GW) and gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago."
   ],
   "claims": [
-   "GridTracker, the firm behind the data in Berkeley Lab's yearly queue report, counted about 2.00 TW in 8,771 active requests to connect. Batteries held about 463 GW and gas about 421 GW, up roughly 70% in a year. Solar, alone and with storage, was down about 20%.",
-   "All six market operators have answered FERC's orders, the Southwest Power Pool last, GridTracker reported on 2 December 2026."
+   "GridTracker, the firm behind the data in Berkeley Lab's yearly queue report, counted about 2.00 TW in 8,771 active requests to connect. Batteries held about 463 GW and gas about 421 GW, up roughly 70% in a year. Solar, alone and with storage, was down about 20%."
   ]
  },
  "S177": {
@@ -930,12 +944,10 @@
   "publisher": "CLAI Ventures (an investor in the round)",
   "read": "2026-12-22",
   "said": [
-   "Aug 10, 2026 ... Today, we are pleased to announce our investment in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
-   "CLAI Ventures Invests in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them."
+   "Aug 10, 2026 ... Today, we are pleased to announce our investment in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them."
   ],
   "claims": [
-   "Active Impact Investments led the round, with the Cisco Foundation, New Climate Ventures and CLAI Ventures among the other investors.",
-   "Piq Energy, owner: named investors: Active Impact Investments, Cisco Foundation, New Climate Ventures and CLAI Ventures, among others"
+   "Active Impact Investments led the round, with the Cisco Foundation, New Climate Ventures and CLAI Ventures among the other investors."
   ]
  },
  "S48": {
@@ -1105,18 +1117,6 @@
    "FERC ruled on rehearing and on PJM's compliance filing, and set rates and terms for the new transmission services."
   ]
  },
- "S58": {
-  "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
-  "title": "",
-  "publisher": "Federal Energy Regulatory Commission",
-  "read": "2026-12-22",
-  "said": [
-   "(Issued December 17, 2026) ... (B) In response to the requests for rehearing, the June 2026 Order is hereby modified and sustained, as discussed in the body of this order. (C) The clarification requests of the June 2026 Order are hereby granted in part, as discussed in the body of this order. (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026"
-  ],
-  "claims": [
-   "FERC stood by the order on rehearing, granted some requests to make it clearer and accepted PJM's third compliance filing, in effect from 16 April 2026."
-  ]
- },
  "S59": {
   "url": "https://patternenergy.com/sunzia-comes-online/",
   "title": "SunZia comes online",
@@ -1136,7 +1136,7 @@
   "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
   "title": "FERC order in Docket EL26-71-000, with the Chairman's concurrence",
   "publisher": "",
-  "read": "2026-12-22",
+  "read": "2026-12-23",
   "said": [
    "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction"
   ],
@@ -2491,6 +2491,18 @@
   "claims": [
    "Piq Energy, status: Private",
    "Piq Energy, round: seed, USD 5 million, July 2026 (dated 2026-07-08)"
+  ]
+ },
+ "S197": {
+  "url": "https://www.activeimpactinvestments.com/portfolio",
+  "title": "",
+  "publisher": "Active Impact Investments, an investor in Piq Energy",
+  "read": "2026-12-23",
+  "said": [
+   "PIQ ENERGY Grid interconnection analysis for clean energy developers"
+  ],
+  "claims": [
+   "Piq Energy, owner: named investors: Active Impact Investments, which lists it in its portfolio"
   ]
  },
  "S195": {
