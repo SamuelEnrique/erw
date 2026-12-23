@@ -2,7 +2,7 @@
  "id": "gas_sets_price",
  "title": "GAS SETS THE PRICE LESS OFTEN?",
  "kind": "visual",
- "subtitle": "In ERCOT the share barely moved; the sensitivity moves it more than the years do",
+ "subtitle": "In ERCOT the share rose to 52 percent in 2021, fell to 33 in 2024 and stood at 41 in 2025",
  "params": {
   "heat_rate": 7.0,
   "first_year": 2019
