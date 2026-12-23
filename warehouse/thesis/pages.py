@@ -97,7 +97,7 @@ LICENSED_HOSTS = ("pitchbook.com", "crunchbase.com", "harmonic.ai")
 # automated reader too. A company's release on a wire is mostly on the company's own site as well: that page is the one to read.
 TERMS_HOSTS = ("kpler.com", "prnewswire.com", "substack.com", "newsletter.interconnection.fyi", "newsletter.mcj.vc", "argusmedia.com", "energysage.com",
                "sprott.com", "asx.com.au", "cdn-api.markitdigital.com", "landgate.com", "natlawreview.com", "coxautoinc.com", "sparkcommodities.com",
-               "ice.com", "latitudemedia.com", "crux.com", "offshore-mag.com", "rtoinsider.com", "uraniumdigital.com")
+               "ice.com", "latitudemedia.com", "crux.com", "offshore-mag.com", "rtoinsider.com", "uraniumdigital.com", "motion.vc")
 # Session 13501: the report mills the search never returns (build.py REPORT_MILLS, the one list) are not asked for a page
 # either. Read from build.py's text, since build.py imports this module.
 REPORT_MILL_HOSTS = ()

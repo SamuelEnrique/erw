@@ -125,3 +125,5 @@ No connection at all: proezaventures.com, sqmlithiumventures.com.
 - emma.msrb.org
 - finviz.com, webull.com, greenstocknews.com (copies of releases whose own host refuses; Fervo and Longroad of 18 November 2026, TerraWave of 3 December 2026)
 - www.courts.ca.gov, www4.courts.ca.gov: the opinions' PDF files (their robots file answers 403); courts.ca.gov's own opinion pages are read
+- motion.vc (its terms bar robots; one page was opened on 23 December before they were read, and nothing of it is used)
+- sixthstreet.com: its terms ask consent for commercial use of its text; short passages on Kpler's round are quoted, for Samuel (question 6)
