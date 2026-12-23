@@ -7,8 +7,8 @@ export type QpDecision = { key: string; text: string; session: string; def: stri
 
 export const QP_DECISIONS: QpDecision[] = [
   { key: "lbnl-names", session: "session 8014",
-    text: "Each queue owner keeps the name Lawrence Berkeley National Laboratory gives it; nothing is matched to a balancing authority by name.",
-    def: "LBNL's names.", source: "lbnl_interconnection_queue, its column lbnl_entity." },
+    text: "Each queue owner keeps the name Lawrence Berkeley National Laboratory gives it; nothing is matched to a balancing authority by name. The file holds a code; the page draws the name the laboratory's sheet of balancing areas prints for it, paired by the ERW.",
+    def: "LBNL's names.", source: "lbnl_interconnection_queue, its column lbnl_entity; Queued Up, 2026 edition, sheet \"01. Balancing Areas\"." },
   { key: "states-by-people", session: "session 8014",
     text: "A state is listed when some of its people live outside the seven grids, by county; a state no entry of LBNL's West or Southeast names is listed as having no public queue in the compilation.",
     def: "By county population.", source: "eia_county_region and census_county_population, as /states computes them." },
