@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 00:18 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 00:30 UTC, 23 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -10,7 +10,7 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 
 | Niche | The tool, last try | By the course, version by version | Fit to carry ERW's name on 4 January? |
 |---|---|---|---|
-| LNG export terminals | 6.5, 6.5 | 7, 8; 7, 7; 8, 8; 8, 8 (chain 995) | **Yes.** The one to read: `docs/state/c995/agent/lng_agent4.md` on `wip/c995-judgment` |
+| LNG export terminals | 6.5, 6.5 | 7, 8; 7, 7; 8, 8; 8, 8 (chain 995) | **Yes by its scores**, once question 6 is answered: some of its cells stand on PR Newswire and like sites. The one to read: `docs/state/c995/agent/lng_agent4.md` on `wip/c995-judgment` |
 | Wood pellets | 6, 6 | 8, 7; 7, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Renewable diesel | 6, 6 | 8, 7.5; 8, 7; 7.5, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Home solar | 6, 6 | 8, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
@@ -18,7 +18,7 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Uranium | 7, 6 | 6.5, 6.5; 7, 7.5; 7.5, 7.5; 6.5, 7.5 | **Not fit: four versions, never 8.** No wrong status or round. The last fell back on one sentence: it says no owner gives the cost of a unit of enrichment, and a prospectus it cites gives USD 30. The check now searches the whole pages for such sentences (it searched passages before). Neither last reader could search the web |
 | Renewable gas | 7, 7 | 6.5, 6.5; 6.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at two conclusions on page one: how many credits of 2025 are left (EPA's own files say), and a dairy plant's payback, which left out its own tax credit. Version 4, the last, under way |
-| Time to connect | 7, 6 | 6.5, 6.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at the law of 3 December: two of its sections, on the queues themselves, are in the text the report cites and not in the report. No wrong round or figure. Version 4, the last, under way |
+| Time to connect | 7, 6 | 6.5, 6.5; 7.5, 7.5; 7.5, 6.5; 7.5, 7.5 | **Not at your bar, but the nearest of ours: four versions, both last readers would show it, no blocking fault.** It cites none of the sites of question 6. What held it at 7.5: FERC's dates for one market put off in August, its orders on load beside a plant, and two owners given as unknown that public pages name. These are being checked for a corrected copy. Neither reader's web search lasted the whole reading |
 | Curtailment | 6, 6 | 6.5, 6.5; 6.5, 6.5; 7, 7.5 | Not at your bar. Both readers of version 3 would show it, with no blocking fault. A solar share for California from Berkeley Lab counts rooftops and does not fit our own; Rune's round is known from the press only (question 5). Version 4, the last, under way |
 | Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at the October exits, which could be made without penalty; the report does not say so. Version 4, the last, under way |
 | Crude exports | 7, 6 | 6, 6.5; 7.5, 7; 7, 6.5 | Not at your bar. One reader of version 3 would show it. No wrong figure or row. Both miss the approval day and the cost of one offshore port, which we have found in the trade press only (question 5). Version 4, the last, under way |
