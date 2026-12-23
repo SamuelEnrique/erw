@@ -4628,36 +4628,73 @@
  ],
  "answers": [
   {
-   "said": "They carry no figure, because no page",
-   "why": "Looked on 22 December 2026 at the claims agent's case page (docket and sale lists come back empty), the court, the company's and the plant's sites, Xcel's filings to 29 October and the Colorado commission (shut to an automated reader): none gives the sale or the settlement."
+   "said": "They carry no figure, because no page of the court",
+   "why": "Looked on 22 December 2026 at the claims agent's case page (docket and sale lists come back empty), the plant's site and the Colorado commission (both shut to an automated reader), and Xcel's filings to 29 October: none gives the sale or the settlement.",
+   "words": [
+    "sale order",
+    "Sale Hearing",
+    "approved the sale",
+    "Pleasants Power Generation",
+    "Comanche 2 settlement",
+    "Comanche Unit 2 settlement"
+   ],
+   "seen": {}
   },
   {
    "said": "The pages do not say which units that is",
-   "why": "T2 and S1 give capacity for the whole country and no unit; S48 names no coal unit retired in 2026; T4 still lists Coleto Creek as an operating coal unit."
-  },
-  {
-   "said": "The contract's fuel and projects are paid on top, so the pages",
-   "why": "S30 and S68 give the fixed payment and say that variable cost and projects are paid apart, without a sum; S22 and S23 give net cost of the orders without parts."
+   "why": "T2 and S1 give capacity for the whole country and no unit; S48 names no coal unit retired in 2026; T4 still lists Coleto Creek as an operating coal unit.",
+   "words": [
+    "coal units retired",
+    "coal capacity retired",
+    "retired coal"
+   ],
+   "seen": {
+    "S107": "a closed plant site of Santee Cooper, Jefferies, now for batteries"
+   }
   },
   {
    "said": "The pages cited do not say why the market met less",
-   "why": "Opened S22 on 22 December 2026 and read every passage with Campbell or emergency order: it gives the sums of the orders and no cause for the change."
+   "why": "Opened S22 on 22 December 2026 and read every passage with Campbell or emergency order: it gives the sums of the orders and no cause for the change.",
+   "words": [
+    "lower MISO revenues",
+    "decrease in MISO revenues",
+    "higher costs at Campbell"
+   ],
+   "seen": {}
   },
   {
    "said": "The pages cited on Campbell do not say how much of its fall",
-   "why": "Opened S15 and S22 on 22 December 2026 and searched for outage, maintenance and forced near Campbell: S15 gives the output and no cause; S22 has no sentence with Campbell and outage."
+   "why": "Opened S15 and S22 on 22 December 2026 and searched for outage, maintenance and forced near Campbell: S15 gives the output and no cause; S22 has no sentence with Campbell and outage.",
+   "words": [
+    "Campbell outage",
+    "outage at Campbell",
+    "outages at Campbell",
+    "Campbell was offline",
+    "Campbell was not dispatched"
+   ],
+   "seen": {}
   },
   {
    "said": "What the orders cost at Craig, Culley and Stanton",
-   "why": "S54 says that Tri-State is not providing estimates at this time; S33 that a filing for the cost of Culley will be made later; S101 and S4 give no cost."
+   "why": "S54 says that Tri-State is not providing estimates at this time; S33 that a filing for the cost of Culley will be made later; S101 and S4 give no cost.",
+   "words": [
+    "OUC estimates",
+    "costs incurred by OUC",
+    "cost of keeping Craig"
+   ],
+   "seen": {}
   },
   {
    "said": "The pages do not say that a settlement binds it",
-   "why": "Searched S12, S13, S29 and T11 for settlement: the word stands in S12 alone, which names no plant."
-  },
-  {
-   "said": "Two of the three programmes are limits",
-   "why": "'None is shown here as paid out' speaks of this report's own table: S37, S38, S39, S52, S53 and S110 speak of selections and funding, S32 of an award whose money Kentucky's approval waits for."
+   "why": "Searched S12, S13, S29 and T11: S12 speaks of settlements and names no plant.",
+   "words": [
+    "Cardinal Unit 3",
+    "Cardinal 3",
+    "Miami Fort"
+   ],
+   "seen": {
+    "S29": "the end date of coal at Miami Fort and the plan to turn it to gas; no settlement"
+   }
   }
  ]
 }

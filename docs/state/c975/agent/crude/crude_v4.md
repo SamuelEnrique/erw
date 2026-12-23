@@ -5,7 +5,7 @@ Geography United States | written 22 December 2026 | 126 sources cited | every f
 
 1. **A record spring, then an autumn back near last year's level.** War with Iran closed the Strait of Hormuz [S85] and sent buyers to US oil [S57]. Exports peaked at 5,728 thousand barrels a day in May 2026 [S19]. From September to November the weekly count averages 3,949 thousand, against 3,956 thousand a year before [a] [T5]. The firmer monthly counts of September and October, and the first two weeks of December, are below last year (section 4).
 
-2. **The record came with a fall in stocks, and the government's part of it is owed back.** In the second quarter exports were 118.9 million barrels [a] above the first, and US crude stocks fell by 141.9 million [T1]. The Energy Information Administration (EIA) names record exports among the key causes [S59]; no count says which barrels sailed. The strategic reserve lent out 172 million and is to get more than 216 million back [S39] (section 5).
+2. **The record came with a fall in stocks, and the government's part of it is owed back.** In the second quarter exports were 118.9 million barrels [a] above the first, and US crude stocks fell by 141.9 million [T1]. The Energy Information Administration (EIA) names record exports among the key causes [S59]; no count says which barrels sailed. The strategic reserve awarded 172 million on loan and is to get more than 216 million back [S39] (section 5).
 
 3. **Three buyers took more than the whole rise.** From January to September Japan, the Netherlands and South Korea took 189.3 million barrels [a] more than a year before, and all countries together 144.1 million [a] more, because others, India above all, took less [T2]. China took none (section 4).
 
@@ -15,7 +15,7 @@ Geography United States | written 22 December 2026 | 126 sources cited | every f
 
 6. **Ships and one trading arm gained more than docks did.** DHT's very large carriers earned 4.3 times [a] as much a day on the spot market in the third quarter as a year before [S27]. Over nine months trading brought Energy Transfer's crude business USD 365 million more, of which it expects to give back 100 million, and terminals 7 million more [S33]. The ships trade worldwide, and no group's figure is for docks alone (section 3).
 
-7. **2027 is forecast at a lower price, near what a new well needs.** EIA puts the US price at USD 70.94 in the last quarter of 2027 [S14]; oil firms on average expect 79 at the year's end [S4]. A new well in the Permian Basin of West Texas needs 67 on average [S79]. EIA also expects Middle East output outside Iran back at its average from before the war by the end of June [S9] (sections 3 and 5).
+7. **2027 is forecast at a lower price, near what a new well needs.** EIA puts the US price at USD 70.94 in the last quarter of 2027 [S14]; oil firms on average expect 79 at the year's end [S4]. A new well in the Permian Basin of West Texas needs 67 on average; large firms, across all regions, say 59 [S79]. EIA also expects Middle East output outside Iran back at its average from before the war by the end of June [S9] (sections 3 and 5).
 
 [a] marks a figure worked out here from cited figures; beside the name of a row or column it applies to every figure in it. Every such sum is set out at the end.
 
@@ -73,7 +73,7 @@ The last line is what was left, against Brent, for the voyage, the trader and an
 
 **The gap can also close in days.** Brent at USD 101.36 stood 17.15 [a] above WTI on 8 December, a day after it had stood 11.61 [a] above, and 5.37 [a] above on the 11th [T6].
 
-**The well has room now; at the end of 2027 it has little by EIA's forecast and more by the firms' own.** Firms gave these break-evens in March: USD 67 on average in the Permian, up from 65 a year before; and, across all regions, 59 for large firms, those that produce 10,000 barrels a day or more, and 68 for small ones [S79]. Set them against WTI at Cushing:
+**A new well has room now. At the end of 2027 the average one in the Permian has little by EIA's forecast, and a large firm's has more.** Firms gave these break-evens in March: USD 67 on average in the Permian, up from 65 a year before; and, across all regions, 59 for large firms, those that produce 10,000 barrels a day or more, and 68 for small ones [S79]. Set them against WTI at Cushing:
 
 | WTI | USD a barrel | Over the Permian's 67 [a] | Over the large firms' 59 [a] | Over the small firms' 68 [a] |
 |---|---|---|---|---|
@@ -273,7 +273,7 @@ Is there room at the docks, and are there barrels to send?
 | May 2026 | Gulf Coast exports, best month | all docks | 5,604 | counted [T1] |
 | September 2026 | Gulf Coast exports, latest month | all docks | 3,930 | counted [T1] |
 | 2026 | Ingleside: 2.5 million more barrels of tanks; Gray Oak pipeline raised to 1,020 | Enbridge | 2,400 export capacity, as given in July | in service [S63] [S65] |
-| 2030 or later | Third dock at Gateway, for 350 million dollars or more; the page does not say whether US or Canadian | Gibson Energy | not given | a plan, not a decision [S36] |
+| 2030 or later | Third dock at Gateway, for 350 million dollars or more (US or Canadian is left open) | Gibson Energy | not given | a plan, not a decision [S36] |
 
 ### The offshore ports, as one story
 
@@ -467,7 +467,7 @@ Of these private data and tool companies two took outside money in the twelve mo
 1. **28 February to 2 March 2026.** War began in the Middle East and Iran closed the Strait of Hormuz. Brent went from USD 71 on 27 February to 104 on 9 March [S85], and tanker rates from the US Gulf to records [S80].
 2. **April and May.** US exports passed 5.5 million barrels a day for the first time, then fell to 3,556 thousand in July [S19].
 3. **11 March to 29 October.** The government awarded on loan 172 million barrels from the strategic reserve [S82] [S39].
-4. **October to December.** Brent averaged USD 124 in October, the highest month since the war began [S24] and 96 in November [S9].
+4. **October to December.** Brent averaged USD 124 in October, the highest month since the war began [S24], and 96 in November [S9].
 5. **January to September.** Imports from Venezuela went from 200 thousand barrels a day in January to 683 thousand in September [S156].
 6. **12 August to 18 December.** Texas GulfLink lost its approval in court [S54], SPOT gave up its license [S5], and GulfLink's area was opened to rivals [S1].
 7. **23 November.** The Federal Trade Commission asked for more on Enbridge's purchase of Tallgrass's crude lines; the companies now expect it to close in 2027 [S52].

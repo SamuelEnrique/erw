@@ -97,7 +97,7 @@ These are not prices for one thing: the third column says what each is.
 | Schahfer 17 and 18, third quarter | 110 [a] | What is left of the net cost at 30 September, USD 7.3 million [a] [S23] |
 | Centralia 2, first order | 315 [a] | Fixed cost claimed for 87 days, about USD 19.2 million [a] [S41]; the claim was rejected [S19] |
 
-The contract's fuel and projects are paid on top, so the pages do not say which way of keeping a plant costs more. Nor do they split the cost of the orders by kind.
+The contract's fuel and projects are paid on top, so these figures cannot rank a contract against an order.
 
 ### One MWh of fuel, and one kW of plant
 
@@ -475,7 +475,7 @@ The three groups add up to USD 350,000,000, USD 175,000,000 and USD 425,000,000 
 
 What it shows:
 
-- **Federal money is the largest sum shown, and most of it mends.** USD 764.5 million, 80 percent, is for 19 jobs at plants already at work, USD 78 million for a restart and USD 107.5 million for the design of two new plants [a]. Two of the three programmes are limits [S37, S39], and none is shown here as paid out. At Mitchell, Kentucky's approval depends on the federal money arriving [S32].
+- **Federal money is the largest sum shown, and most of it mends.** USD 764.5 million, 80 percent, is for 19 jobs at plants already at work, USD 78 million for a restart and USD 107.5 million for the design of two new plants [a]. The pages speak of selections and awards, two of the three as limits [S37, S39], not of money paid. At Mitchell, Kentucky's approval depends on the federal money arriving [S32].
 - **Where the table shows the whole cost, the federal part is half or less.** Puerto Rico alone needs USD 655,400,000 from others [S38].
 - **The money does not yet build a new plant.** At the federal cost assumption for a coal plant with capture, 1.25 GW would cost USD 6.9 billion to USD 9.7 billion before interest, and before what it costs to build in Alaska [a] [S44].
 - **Share buyers put in more than venture investors.** Hallador and Babcock & Wilcox sold USD 317.6 million of new shares [a]; the one private round, Mantel's, was USD 18 million.

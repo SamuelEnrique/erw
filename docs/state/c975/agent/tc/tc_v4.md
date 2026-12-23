@@ -37,7 +37,7 @@ Terms used below:
 - **Group study** (a cluster or a cycle): requests studied together and not one at a time.
 - **Network upgrade**: work on the shared grid, beyond the plant's own line, that a request makes necessary.
 
-Large loads such as data centers are covered only where their rules or money touch new plants. The queue sizes, prices and costs of PJM, the Midcontinent ISO, the Southwest Power Pool, the New York ISO and ISO New England are left out, because the terms on which those operators publish limit reuse; their plants are inside the national totals.
+Large loads such as data centers are covered only where their rules or money touch new plants. The queue sizes, prices and costs of PJM, the Midcontinent ISO, the Southwest Power Pool, the New York ISO and ISO New England are left out, because the terms on which those operators publish limit reuse; their plants are inside the national totals. Table figures are rounded one by one, so parts can miss their total by 0.1.
 
 ## 3. How long it takes
 
@@ -174,7 +174,7 @@ A signed agreement improves the odds without settling them. Of all capacity that
 | End of June 2026 | GridTracker [S180] | 1,919 | - |
 | 2 December 2026 | GridTracker [S62] | about 2,000 | about 421 |
 
-**The total has moved little in 2026; the mix has.** In the first half of the year 245 GW withdrew and 224 GW of new requests came in, GridTracker says [S180]. Its December count has gas alone up roughly 70% in a year, which puts its own figure a year before at about 248 GW [a], close to Berkeley Lab's [S62]. Its December total is a little low: one operator had just set some requests that are still active to zero size [S62]. The two counts are not made alike.
+**The total has moved little in 2026; the mix has.** In the first half of the year 245 GW withdrew and 224 GW of new requests came in, GridTracker says [S180]. Its December count has gas alone up roughly 70% in a year, which puts its own figure a year before at about 248 GW [a], close to Berkeley Lab's [S62]. Its December total is a little low: one operator had just set some requests that are still active to zero size [S62]. The two firms' counts differ in method and are not one series.
 
 ## 5. Agreed, being built, started
 
@@ -439,7 +439,7 @@ The list is not complete. Status, owner and round are as the companies, investor
 | ThinkLabs AI; Piq Energy | The study | To minutes; for Piq, from months | The companies [S117] [S137] |
 | GridInterConnect, GridUnity; line owners | The whole time in the queue | 30 months to 12 or less | The company, as what it can do [S173] |
 
-**No outside measure of these gains was found.** Each is the word of the seller, its investor or a customer the seller quotes. Those told of real use before an agreement cut steps of at most two months, inside a wait whose US median is 45. Canary Media reported in December 2026 that, by a PJM manager's word, the check of land papers now comes back overnight, but is one step of a study that still takes years, and that Duke Energy has only begun to use Amazon's tool beside live studies.
+**No outside measure of these gains was found.** Each is the word of the seller, its investor or a customer the seller quotes. The four told of real use, the first four rows, cut steps of at most two months, inside a wait whose US median to an agreement is 45. Canary Media reported in December 2026 that, by a PJM manager's word, the check of land papers now comes back overnight, but is one step of a study that still takes years, and that Duke Energy has only begun to use Amazon's tool beside live studies.
 
 **Those who build lines**
 
