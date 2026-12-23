@@ -5948,22 +5948,6 @@
    }
   },
   {
-   "name": "mpcx",
-   "figure": "134",
-   "what": "rise in Marathon's exports of refined products over the year, thousand barrels a day",
-   "how": "a - b",
-   "in": {
-    "a": [
-     531,
-     "S22"
-    ],
-    "b": [
-     397,
-     "S22"
-    ]
-   }
-  },
-  {
    "name": "bio24",
    "figure": "64",
    "what": "use of renewable diesel and biodiesel together, March to September 2026 below 2024, thousand barrels a day",
@@ -6333,38 +6317,6 @@
     ],
     "b": [
      "ccap"
-    ]
-   }
-  },
-  {
-   "name": "q426",
-   "figure": "72.51",
-   "what": "diesel over Brent, fourth quarter of 2026, USD a barrel",
-   "how": "42 * a - b",
-   "in": {
-    "a": [
-     4.23,
-     "S10"
-    ],
-    "b": [
-     105.15,
-     "S10"
-    ]
-   }
-  },
-  {
-   "name": "q425",
-   "figure": "34.23",
-   "what": "diesel over Brent, fourth quarter of 2025, USD a barrel",
-   "how": "42 * a - b",
-   "in": {
-    "a": [
-     2.33,
-     "S10"
-    ],
-    "b": [
-     63.63,
-     "S10"
     ]
    }
   },

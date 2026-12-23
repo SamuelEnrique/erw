@@ -21,7 +21,7 @@ Volumes are in thousand barrels a day (kb/d) unless another unit is named. The t
 
 ## 2. What this report covers
 
-The niche is diesel made in the United States, the world's largest seaborne exporter of it [S2], and sold abroad: the refineries, the pipelines and terminals that bring it to a dock, the ships and traders that move it, and the firms that sell prices and cargo data. The words "distillate" and "diesel" are not the same. EIA's export and stock counts are of distillate fuel oil, which adds heating oil; its article of 17 December counts diesel [S2]. Each figure below says which it is.
+The niche is diesel made in the United States, the world's largest seaborne exporter of it [S2], and sold abroad: the refineries, the pipelines and terminals that bring it to a dock, the ships and traders that move it, and the firms that sell prices and cargo data. The words "distillate" and "diesel" are not the same. EIA's export and stock counts are of distillate fuel oil, which adds heating oil; its article of 17 December counts diesel [S2].
 
 | Step | What is done | Who does it today |
 |---|---|---|
@@ -63,7 +63,7 @@ Valero's guide, with the credit cost added back, should come close to the market
 
 The diesel margin of USD 72.27 is a market guide for one fuel; the USD 37.55 is what the plants kept on all they sold. The adjusted operating income is 5.5 times that of a year before [a]. It is for a barrel of oil put through the plant, not for a barrel of diesel, and before head office costs, interest and income tax. Valero does not give a margin for diesel alone after its costs.
 
-The quarter was a high point. The Gulf Coast price of diesel averaged USD 4.886 a gallon in September, 4.780 in October and 4.023 in November [S45]. On the national prices of EIA's December outlook, which has the last weeks of the year as a forecast, diesel over Brent goes from USD 88.43 a barrel in the third quarter to USD 72.51 in the fourth, against USD 34.23 a year before [a] [S10].
+The quarter was a high point. The Gulf Coast price of diesel averaged USD 4.886 a gallon in September, 4.780 in October and 4.023 in November [S45].
 
 ### 3.2 The credit that an export does not carry
 
@@ -132,7 +132,7 @@ Source: T1.
 
 Through September the United States had not become a much larger maker of distillate. It made less a day in those nine months than in 2018 or 2019. What changed is the part that left: 29.4%, above every full year in the table.
 
-Output has since gone up. By EIA's weekly estimate refiners made 5,527 kb/d in the week ending 27 November, the most since the week ending 4 January 2019, and 5,492 in the week ending 11 December [S94]. EIA's outlook has the whole of 2026 at 5.14 million barrels a day, still under 2018 [S93].
+Output has since gone up. By EIA's weekly estimate refiners made 5,527 kb/d in the week ending 27 November, the most since the week ending 4 January 2019 [S94]. EIA's outlook has the whole of 2026 at 5.14 million barrels a day, still under 2018 [S93].
 
 The strait closed on 2 March [S54], so the fair comparison is from March to September.
 
@@ -148,7 +148,7 @@ Source: T1.
 
 The base year matters. Against 2025, extra output was 34% of the extra exports [a]. Against 2024 it was 64% [a], and home use did not fall at all. What holds on both is the tanks: 34% and 45% of the extra exports [a], of which 76 kb/d is fuel that came out. This is a source that runs out.
 
-The fall in home use since 2025 may not all be lower demand. The use of renewable diesel and biodiesel, which the table keeps on separate lines, rose by 66 kb/d [a], beside the 95, so biofuel may have freed petroleum diesel for the ship. This holds only against 2025: against 2024 the use of the two was 64 lower [a].
+The fall in home use since 2025 may not all be lower demand: the use of renewable diesel and biodiesel, counted on separate lines, rose by 66 kb/d [a]. Against 2024 it was 64 lower [a].
 
 The Gulf Coast carries the trade. In March to September it made 3,027 kb/d and exported 1,375, or 45.4% [a], against 39.1% a year before [a]. What it sent to other US regions fell by 73 [a] [T1].
 
@@ -220,7 +220,7 @@ Source: T2. The count is by the country a cargo is shipped to, which need not be
 
 Latin America remains the base of the trade, with 64.1% of the barrels [a]. Mexico, its largest buyer, took 289 kb/d in 2023 and 211 in March to September 2026; Brazil went from 46 to 125.
 
-The two sides swing from month to month. In April Brazil took 53 and the Netherlands 267; in September they were level, at 188 and 187 [S44]. The count by country ends there.
+The two sides swing from month to month. In April Brazil took 53 and the Netherlands 267; in September they were level, at 188 and 187 [S44].
 
 ### 4.4 Stocks at home
 
@@ -267,7 +267,7 @@ A blank is a month for which EIA's article prints no number. The US row counts h
 
 Why the two are short matters for how fast they return. Refineries in both places run low because they were attacked: Russia's by Ukraine's drones, the Middle East's in the conflict with Iran. Russia has also curbed exports since July to limit shortages at home, and ships are held back in the strait [S2]. Damaged plants have to be repaired before either can ship what it did. The counts stop in November, so any attack since then is not in them.
 
-Set against this is what can change the US side, in the order of its date.
+What can change the US side, by date:
 
 | When | What | kb/d | Whose | Where it stands |
 |---|---|---|---|---|
@@ -280,7 +280,7 @@ Set against this is what can change the US side, in the order of its date.
 
 **Third reading: the new capacity found here would not fill the shortfall if it stays.** Houston, at the national yield of section 4.5, Galveston Bay and the seven upgrades come to about 180 kb/d [a], or 20% of November's shortfall [a]. That is a high count: it takes every barrel of the upgrades as diesel and all 90 at Galveston Bay as new, though a unit of that kind may clean fuel that is made already. The two large ones are due only at the end of 2027. The press also reported in March 2026 a plan for a new refinery at Brownsville, Texas; it is left out of the count, as only the press tells it.
 
-**Fourth reading: EIA expects smaller US exports in 2027 as the world market becomes better balanced.** Its article says the two together [S2]. Its tables show where the 190 kb/d would go: 110 to more home use, which rises from 3.86 to 3.97 million barrels a day [S11], and 50 to lower refinery output, from 5.14 to 5.09 million [S93] [a]. About 30 is left, which a smaller draw on stocks covers [a]. The year is not expected to start easily: EIA expects high margins on distillate to last through March [S12].
+**Fourth reading: EIA expects smaller US exports in 2027 as the world market becomes better balanced.** [S2] Its tables show where the 190 kb/d would go: 110 to more home use, which rises from 3.86 to 3.97 million barrels a day [S11], and 50 to lower refinery output, from 5.14 to 5.09 million [S93] [a]. About 30 is left, which a smaller draw on stocks covers [a]. The year is not expected to start easily: EIA expects high margins on distillate to last through March [S12].
 
 ## 6. Who is where
 
@@ -291,8 +291,8 @@ Results are for the third quarter of 2026 unless a date is given.
 | Company | Status | What it has | Latest |
 |---|---|---|---|
 | Valero Energy | Public (NYSE: VLO) | 14 refineries in the United States, Canada and the United Kingdom | Made 1,162 kb/d of distillates, against 1,201 a year before; net income USD 6.8 billion [S31]. Benicia, California has been shut since April [S29] |
-| Marathon Petroleum | Public (NYSE: MPC) [S23] | Made 1,210 kb/d of distillates, against 1,103 | Exported 531 kb/d of refined products, against 397, a rise of 134 [a] [S22]; a new unit for 90 kb/d of ultra-low sulfur diesel due at the end of 2027 [S23]; sold two inland refineries in December [S6] |
-| ExxonMobil | Public (NYSE: XOM) | Gulf Coast plants, among them Beaumont, Texas | Ran them at 100% of crude oil capacity; second most diesel on record there; distillate output on that coast up about 40% since 2019 [S89] |
+| Marathon Petroleum | Public (NYSE: MPC) [S23] | Made 1,210 kb/d of distillates, against 1,103 | Exported 531 kb/d of refined products, against 397 [S22]; a new unit for 90 kb/d of ultra-low sulfur diesel due at the end of 2027 [S23] |
+| ExxonMobil | Public (NYSE: XOM) | Gulf Coast plants, among them Beaumont, Texas | Ran them at 100% of crude oil capacity; distillate output on that coast up about 40% since 2019 [S89] |
 | Motiva Enterprises | Subsidiary of Saudi Aramco | Port Arthur, Texas, 730 kb/d, the largest refinery in North America | Markets its fuels throughout the Americas [S57] |
 | Citgo Petroleum | Subsidiary of PDV Holding, which belongs to the Venezuelan state oil company [S59] | Three refineries of up to 829 kb/d; the one at Corpus Christi, Texas serves markets abroad as well as at home [S91] | Its parent is being sold by a court (section 7) |
 | Chevron | Public (NYSE: CVX) | US refineries that ran a record 1.09 million barrels a day | US refining and sales earned USD 3,585 million, against USD 638 million [S61] |
@@ -380,7 +380,7 @@ The second and third rows helped to pay the first, so the three are not to be ad
 
 That rival, Gold Reserve, is a mineral exploration company and itself one of the creditors. It asked the court to undo the sale and made a bid it puts at USD 12.1 billion. Of that, USD 1.5 billion is court judgments given up, not cash, and the bid rests on letters that are not commitments to lend [S15]. Elliott, the Special Master, who carries out the sale for the court, and four creditors oppose it [S100]. The sale is also under appeal, argued on 21 October 2026 [S99], and the US Treasury's licence for it is outstanding [S100]. A licence the Treasury gave on 14 September 2026 for other business allows no transfer of Citgo's shares and no change to its boards [S105] [S106].
 
-**What has no price.** TORM's board turned down Hafnia's offers of a merger for shares; Hafnia is handing its 19.8% of TORM to its own shareholders instead [S17] [S18]. CVR's sale to Trafigura mixes common shares with preferred ones [S6].
+**What has no price.** TORM's board turned down Hafnia's offers of a merger for shares; Hafnia is handing its 19.8% of TORM to its own shareholders instead [S17] [S18].
 
 ## 8. Policy
 
@@ -445,7 +445,7 @@ This is a test of the rule, not of history: the bill came in September, and a ba
 - **What attacks have done since November.** EIA's counts of world exports stop there. Whether new attacks on ships and plants have slowed the recovery is the first thing to look up; the International Energy Agency's oil market report comes out each month.
 - **What only the press tells.** That is the president's words on a ban, the plan for a refinery at Brownsville and an earlier round of Voyager Portal. They carry no figure here and no reading rests on them.
 - **The later path of the two House bills.** Their public record could not be opened, so a step after 16 September may be missing.
-- **The rest of the world.** Refineries outside Russia, the Middle East, China and the United States shipped more in October and November; this report has no volume for them.
+- **The rest of the world.** Refineries elsewhere shipped more in October and November [S2]; their volume is missing here.
 - **The tariff on the Colonial pipeline and the fee at a dock.** Without them the cost of bringing a barrel to a ship is incomplete.
 - **New export docks.** No decision in 2026 to build one was found.
 

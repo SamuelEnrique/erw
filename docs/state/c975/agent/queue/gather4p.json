@@ -38,7 +38,7 @@
    "rank": 1,
    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
    "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
-   "said": "Report Run Date: 12/21/2026 ... Reason for ... Withdrawal ... MOUNT LAGUNA WIND 2 1429 4/28/2017 5/1/2017 WITHDRAWN 6/19/2026 C10 Wind Turbine Wind 400 400 Energy Only ... Executed Failure to Cure ... Deficiency ... GNARLY OSAGE 2157 4/1/2021 4/15/2021 WITHDRAWN 7/16/2026 C14 Storage Batter 304.3999 300 Energy Only ... Failure to Cure ... Deficiency ... GREENWOOD ENERGY 2121 4/6/2021 4/15/2021 WITHDRAWN 8/12/2026 C14 Storage Batter 252 250 Full Capacity ... Executed Failure to Cure STORAGE ... Deficiency ... JOVE SOLAR 2023 4/5/2021 4/15/2021 WITHDRAWN 7/16/2026 ... IC Request",
+   "said": "Report Run Date: 12/21/2026 ... Reason for ... Withdrawal ... MOUNT LAGUNA WIND 2 1429 4/28/2017 5/1/2017 WITHDRAWN 6/19/2026 C10 Wind Turbine Wind 400 400 Energy Only ... Executed Failure to Cure ... Deficiency ... JOVE SOLAR 2023 4/5/2021 4/15/2021 WITHDRAWN 7/16/2026 ... IC Request ... GREENWOOD ENERGY 2121 4/6/2021 4/15/2021 WITHDRAWN 8/12/2026 C14 Storage Batter 252 250 Full Capacity ... Executed Failure to Cure STORAGE ... Deficiency ... GNARLY OSAGE 2157 4/1/2021 4/15/2021 WITHDRAWN 7/16/2026 C14 Storage Batter 304.3999 300 Energy Only ... Failure to Cure ... Deficiency",
    "publisher": "California ISO",
    "state": {
     "is": "final",
@@ -92,7 +92,7 @@
    "rank": 1,
    "url": "https://ag.ny.gov/sites/default/files/court-filings/new-york-et-al-v-u.s-department-of-the-interior-et-al-complaint-2026.pdf",
    "title": "State of New York et al. v. U.S. Department of the Interior et al., complaint, District of Maine",
-   "said": "As of September 22, 2026, Federal Defendants have, in violation of law, committed to pay more than $4 billion in taxpayer money from the Judgment Fund to cancel offshore wind leases ... for a payment of $928 million ... reimburse the companies $765 million and $120 million, respectively ... to cancel four leases held by Invenergy affiliates in the New York Bight, Gulf of Maine, and Central Coast of California in exchange for paying the developers $765 million ... Duke Energy’s former lease in the Carolina Long Bay, and in early August 2026, RWE U.S. Offshore announced that Interior would pay it $1.22 billion to cancel three leases ... Together, the canceled Invenergy, TotalEnergies, Bluepoint Wind, and RWE wind projects in the New York Bight could have added approximately 11.1 gigawatts of generating capacity",
+   "said": "for a payment of $928 million ... reimburse the companies $765 million and $120 million, respectively ... to cancel four leases held by Invenergy affiliates in the New York Bight, Gulf of Maine, and Central Coast of California in exchange for paying the developers $765 million ... As of September 22, 2026, Federal Defendants have, in violation of law, committed to pay more than $4 billion in taxpayer money from the Judgment Fund to cancel offshore wind leases ... Duke Energy’s former lease in the Carolina Long Bay, and in early August 2026, RWE U.S. Offshore announced that Interior would pay it $1.22 billion to cancel three leases ... Together, the canceled Invenergy, TotalEnergies, Bluepoint Wind, and RWE wind projects in the New York Bight could have added approximately 11.1 gigawatts of generating capacity",
    "publisher": "State of New York and seven other states (their complaint)",
    "state": {
     "is": "followed",
@@ -155,7 +155,7 @@
    "rank": 2,
    "url": "https://www.ta.com/news/powergem-secures-strategic-growth-investment-from-general-atlantic-and-announces-acquisition-of-telos-energy/",
    "title": "PowerGEM Secures Strategic Growth Investment from General Atlantic and Announces Acquisition of Telos Energy",
-   "said": "Date May 14, 2026 PowerGEM Secures Strategic Growth Investment from General Atlantic and Announces Acquisition of Telos Energy ... The company serves all U.S. power system operators ... PowerGEM's capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis. ... its recent acquisition of Telos Energy (Telos), an engineering consulting company that specializes in complex power system analysis, integrated resource planning, and market forecasting.",
+   "said": "Date May 14, 2026 PowerGEM Secures Strategic Growth Investment from General Atlantic and Announces Acquisition of Telos Energy ... its recent acquisition of Telos Energy (Telos), an engineering consulting company that specializes in complex power system analysis, integrated resource planning, and market forecasting. ... The company serves all U.S. power system operators ... PowerGEM's capabilities span transmission planning and operations, resource adequacy, market simulation, demand forecasting and interconnection analysis.",
    "publisher": "TA Associates (PowerGEM's release)",
    "state": {
     "is": "followed",
@@ -203,7 +203,7 @@
    "rank": 1,
    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
    "title": "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities",
-   "said": "across 5 BAs (PAC, BPA, ... Recent interconnection costs in our BA sample are higher than in ISOs ... Costs in the non-ISO regions are higher across all recent ... projects and for each request status ... Network upgrade costs explain most of the differences ... even costs for withdrawn projects are higher in non-ISO BAs.",
+   "said": "across 5 BAs (PAC, BPA, ... Duke Progress /Carolinas / Florida) ... Recent interconnection costs in our BA sample are higher than in ISOs ... from five ISOs ... Costs in the non-ISO regions are higher across all recent ... projects and for each request status ... Network upgrade costs explain most of the differences ... even costs for withdrawn projects are higher in non-ISO BAs.",
    "publisher": "Lawrence Berkeley National Laboratory",
    "state": {
     "is": "final",
@@ -224,7 +224,7 @@
    "rank": 1,
    "url": "https://www.caiso.com/documents/summary-of-cluster-15-intake-scoring-results.pdf",
    "title": "Summary of Cluster 15 Intake Scoring Results",
-   "said": "Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80% ... reduced to more manageable levels in two phases: the decision to re-submit interconnection requests under the new reformed process (including Order No. 2023 requirements) and the scoring and ranking of projects",
+   "said": "reduced to more manageable levels in two phases: the decision to re-submit interconnection requests under the new reformed process (including Order No. 2023 requirements) and the scoring and ranking of projects ... Initial Interconnection Requests (2023 window) 541 347 Resubmissions (2025 window) 255 118 ... Projects proceeding to validation 177 96 ... Projects proceeding to studies (includes project withdrawals 145 68 prior to the start of studies) ... reduction OVERALL 73% 80%",
    "publisher": "California Independent System Operator",
    "state": {
     "is": "followed",
