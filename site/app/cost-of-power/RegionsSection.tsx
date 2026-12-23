@@ -174,11 +174,17 @@ function TableCell({ table, row, ci, place, of }: { table: TableFile; row: Table
 }
 
 function PlacesTable({ q, c, table, index }: { q: Q; c: Choice; table: TableFile; index: IndexFile }) {
-  const rows = rowsShown(table, c), cols = colsDrawn(table, c);
+  const rows = rowsShown(table, c), chosen = colsDrawn(table, c);
+  // session 30049 (row C990-50): a column held for every place drawn is said once under the table, not in every cell. The CSV keeps it,
+  // and a reader who chose the columns gets the ones chosen
+  const allHeld = (col: TableFile["columns"][number]) => rows.length > 0 && rows.every((r) => !!readCell(table, r, colIndex(table, col.key)).held?.includes(LICENSE_NEEDED));
+  const blank = c.cols.join() === defaultCols(table.columns).join() ? chosen.filter((col) => col.key !== c.sort && allHeld(col)) : [];
+  const cols = chosen.filter((col) => !blank.includes(col));
   const sectionTitle = (id: string) => index.sections.find((s) => s.id === id)?.title ?? id;
   const placeOf = (id: string) => index.places.find((p) => p.id === id);
   const aboutOf = new Map(cols.map((col) => [col.key, colAbout(table, colIndex(table, col.key))]));
   return (
+    <>
     <div className="overflow-x-auto" role="region" aria-label={`${REGIONS_TITLE}: every place`} tabIndex={0} data-sr-table={`${rows.length}|${cols.length}`}>
       <table className="w-full border-collapse text-left text-sm tabular-nums">
         <caption className="sr-only">Every place side by side, a row a place and a column a count, each as its publisher printed it</caption>
@@ -225,6 +231,8 @@ function PlacesTable({ q, c, table, index }: { q: Q; c: Choice; table: TableFile
         </tbody>
       </table>
     </div>
+    {blank.length ? <p className="mt-2 max-w-3xl text-sm" data-sr-cols-held={blank.map((col) => col.key).join(",")}>Not drawn, {LICENSE_NEEDED} for every place shown: {blank.map((col) => `${sectionTitle(col.section)} (${col.label.toLowerCase()})`).join("; ")}.</p> : null}
+    </>
   );
 }
 

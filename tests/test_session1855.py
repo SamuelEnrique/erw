@@ -24,7 +24,7 @@ class TheHoldSaidOnce(unittest.TestCase):
     def test_the_page_draws_the_held_paragraph_for_a_license_reason(self):
         p = src("site", "app", "datacenters", "page.tsx")
         self.assertIn('import { FacilitiesHeld } from "./Held";', p)
-        self.assertIn('{isLicenseReason(res.reason) ? <FacilitiesHeld /> : <NoData what="datacenters" reason={res.reason} />}', p)
+        self.assertIn('{isLicenseReason(res.reason) ? <FacilitiesHeld /> : null}', p)
 
     def test_the_paragraph_says_how_many_since_when_and_why(self):
         h = src("site", "app", "datacenters", "Held.tsx")
