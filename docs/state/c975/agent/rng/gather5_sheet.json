@@ -1,0 +1,161 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "U.S. Energy (U.S. Gain): what it does in the niche: Supplies, takes and markets RNG and handles its compliance: over 55 projects and over 140 transport distribution points, by its own undated page, which does not say who owns those points. (as of 2026-12-21)",
+   "url": "https://www.us-energy.com/alternative-energy/renewable-natural-gas/",
+   "said": "Renewable natural gas (RNG) supply, offtake, and marketing from U.S. Energy. 55+ projects, 140+ transportation distribution points, in-house compliance."
+  },
+  {
+   "id": "c1.status",
+   "claim": "U.S. Energy (U.S. Gain): is Subsidiary, today",
+   "url": "https://www.us-energy.com/who-we-are/",
+   "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "U.S. Energy (U.S. Gain): is owned by U.S. Venture, Inc.",
+   "url": "https://www.us-energy.com/who-we-are/",
+   "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Love's Alternative Energy (Trillium until April 2025): what it does in the niche: Runs a network of compressed natural gas stations: 107 locations in the US and Canada, by its owner's count of April 2025, after it bought 44 from U.S. Energy. All its US stations are supplied with 100% RNG. (as of 2025-04-28)",
+   "url": "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy",
+   "said": "its recent acquisition of 44 public and private CNG stations from U.S. Energy. This brings the CNG dispensing network to 107 locations nationwide and in Canada. All of the U.S. CNG station are supplied with 100% renewable natural gas (RNG)."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Love's Alternative Energy (Trillium until April 2025): is Subsidiary, today",
+   "url": "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy",
+   "said": "Love's, today announced a member of its family of companies, Trillium Energy Solutions, a top provider of alternative fueling solutions, will be rebranded as Love's Alternative Energy."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Love's Alternative Energy (Trillium until April 2025): is owned by Love's, a family-owned operator of travel stops",
+   "url": "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy",
+   "said": "a member of its family of companies, Trillium Energy Solutions ... will be rebranded as Love's Alternative Energy ... the family-owned and -operated business headquartered in Oklahoma City ... The company's core business is travel stops and convenience stores"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-30: Some cellulosic (D3) RINs are separated because the fuel is exported. EPA's file of November 2026 counts 9,513,212 of these among the RINs of 2025, 9,699,614 among those of 2026 so far and 6,378,270 among those of 2024.",
+   "url": "https://www.epa.gov/system/files/other-files/2026-12/separatetransaction-nov2026.csv",
+   "said": "2024 | 3 | Cellulosic Biofuel | 50 | Export of Renewable Fuel as per 40 CFR 80.1429(b)(3) | 6378270 ... 2025 | 3 | Cellulosic Biofuel | 50 | Export of Renewable Fuel as per 40 CFR 80.1429(b)(3) | 9513212 ... 2026 | 3 | Cellulosic Biofuel | 50 | Export of Renewable Fuel as per 40 CFR 80.1429(b)(3) | 9699614"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Some cellulosic (D3) RINs are separated because the fuel is exported. EPA's file of November 2026 counts 9,513,212 of these among the RINs of 2025, 9,699,614 among those of 2026 so far and 6,378,270 among those of 2024.\" is still open as of 2026-11-30: EPA's page on available RINs shows that exporters, too, retire RINs to demonstrate annual compliance, under a compliance level of their own.",
+   "url": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/available-rins",
+   "said": "Exporter - Exporter of renewable fuel. This category groups together any company that retired any amount of RINs during a compliance year using the “demonstrate annual compliance” retirement with a compliance level of “aggregated exporter” in EMTS."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-04-28: Love's said that it had recently bought 44 public and private compressed natural gas stations from U.S. Energy, which brought its network to 107 locations in the US and Canada. All its US stations are supplied with 100% RNG. It renamed the unit, Trillium until then, Love's Alternative Energy. The release gives no price.",
+   "url": "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy",
+   "said": "Houston, April 28, 2025 ... Trillium Energy Solutions, a top provider of alternative fueling solutions, will be rebranded as Love's Alternative Energy. ... its recent acquisition of 44 public and private CNG stations from U.S. Energy. This brings the CNG dispensing network to 107 locations nationwide and in Canada. All of the U.S. CNG station are supplied with 100% renewable natural gas (RNG)."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Love's said that it had recently bought 44 public and private compressed natural gas stations from U.S. Energy, which brought its network to 107 locations in the US and Canada. All its US stations are supplied with 100% RNG. It renamed the unit, Trillium until then, Love's Alternative Energy. The release gives no price.\" is done, and nothing later changed it: The purchase was told as done.",
+   "url": "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy",
+   "said": "its recent acquisition of 44 public and private CNG stations from U.S. Energy."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-16: Montauk Renewables' senior loan requires minimum liquidity of USD 10,000 thousand at the end of each quarter, as the loan agreement defines it. On 30 September 2026 the company held cash and cash equivalents of USD 12,449 thousand and had a net working capital deficit of USD 23,774 thousand. The report does not say how the agreement defines liquidity.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "As of September 30, 2026, the Company had a net working capital deficit of $23,774, which included cash and cash equivalents of $12,449. ... The Company is also required to maintain minimum liquidity of $10,000 as of the end of each fiscal quarter, as defined in the underlying agreement."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Montauk Renewables' senior loan requires minimum liquidity of USD 10,000 thousand at the end of each quarter, as the loan agreement defines it. On 30 September 2026 the company held cash and cash equivalents of USD 12,449 thousand and had a net working capital deficit of USD 23,774 thousand. The report does not say how the agreement defines liquidity.\" is still open as of 2026-11-16: Montauk met its covenants on 30 September 2026 and expects to be in default as of 31 December 2026 without relief from its lender.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "We are in compliance with the financial covenants under our New Senior Credit Facility as of September 30, 2026. ... If we are unsuccessful in obtaining relief from the Lender under our New Senior Credit Facility, we expect to be in default of the covenants thereunder as of December 31, 2026."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-16: Montauk Renewables' report for the third quarter says that its conditions at first raised substantial doubt whether it can carry on as a going concern, and that management's plans alleviate that doubt. The plans rest on a term sheet with its lender that does not bind and on shareholder financing still under discussion with its board.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "these conditions and events, considered in the aggregate, initially raised substantial doubt about the Company's ability to continue as a going concern. Based on the continued engagement with the Lender and the executed non-binding term sheet for an amendment to our New Senior Credit Facility, and based on discussions with our Board on potential additional shareholder financing ... management concluded that these plans alleviate the substantial doubt regarding the Company's ability to continue as a going concern for the one-year period following the date these financial statements are issued."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Montauk Renewables' report for the third quarter says that its conditions at first raised substantial doubt whether it can carry on as a going concern, and that management's plans alleviate that doubt. The plans rest on a term sheet with its lender that does not bind and on shareholder financing still under discussion with its board.\" is still open as of 2026-11-16: The report says there is no assurance that Montauk will obtain the amendment or raise the capital.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "said": "there can be no assurance that the Company will successfully obtain an amendment to our New Senior Credit Facility to waive financial covenant requirements and borrow additional debt, raise additional capital through other funding sources"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-15: Kevin Van Asdalan told Montauk Renewables that he would resign as its Chief Financial Officer, and was to serve until 9 December 2026. The company says that his departure is not due to a conflict or disagreement with it, its board or its auditors.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462120/d84351d8k.htm",
+   "said": "On November 15, 2026, Mr. Kevin Van Asdalan informed Montauk Renewables, Inc. (the “Company”) of his intention to resign from the position of Chief Financial Officer (“CFO”). Mr. Van Asdalan’s departure is not due to a conflict or disagreement with the Company, its Board of Directors or its external auditors. Mr. Van Asdalan will continue to serve as CFO until December 9, 2026"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Kevin Van Asdalan told Montauk Renewables that he would resign as its Chief Financial Officer, and was to serve until 9 December 2026. The company says that his departure is not due to a conflict or disagreement with it, its board or its auditors.\" was followed on 2026-12-02: The board appointed Erik R. Watson, its Chief Accounting Officer, as Chief Financial Officer from 9 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526487067/d194616d8k.htm",
+   "said": "On December 2, 2026, the Board of Directors of Montauk Renewables, Inc. (the “Corporation”) appointed Erik R. Watson, currently Chief Accounting Officer of the Corporation, to be the Corporation’s Chief Financial Officer, effective December 9, 2026."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-16: Clean Energy Fuels waived the remaining conditions on Amazon's warrant of 2021, so that Amazon may now buy up to 58,767,714 Clean Energy shares. It expects a large one-time charge without cash cost in the fourth quarter, and no more quarterly charges for the warrant after that.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/tm2631999d1_8k.htm",
+   "said": "the Company waived all remaining Vesting Events (as defined in the Warrant), and, as a result, all 58,767,714 Warrant Shares became fully vested as of the date of the Waiver. ... The Waiver is expected to result in a substantial one-time non-cash charge for the Company in the quarter ending December 31, 2026. The Company expects this Waiver will eliminate future quarterly non-cash charges for the Warrant"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Clean Energy Fuels waived the remaining conditions on Amazon's warrant of 2021, so that Amazon may now buy up to 58,767,714 Clean Energy shares. It expects a large one-time charge without cash cost in the fourth quarter, and no more quarterly charges for the warrant after that.\" is done, and nothing later changed it: The waiver took effect on 16 December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/tm2631999d1_8k.htm",
+   "said": "all 58,767,714 Warrant Shares became fully vested as of the date of the Waiver."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-05: Amazon's warrant lets it buy Clean Energy Fuels shares at USD 13.49 each until 16 April 2031, once they have vested. Most had vested before Clean Energy waived its conditions: of 58,767,714 shares (computed: the first grant and the addition of June 2021), 17,631,099 were still unvested on 30 September 2026, so 41,136,615 had vested (computed). Clean Energy charged USD 30.3 million for the warrant against its revenue in the first nine months of 2026, without cash cost.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "said": "53,141,755 shares (the “Warrant Shares”) of the Company’s common stock at an exercise price of $13.49 per share. ... increased by an aggregate of 5,625,959 shares ... that have vested expires on April 16, 2031. Non-cash stock-based sales incentive contra-revenue charges ... Outstanding and unvested as of September 30, 2026 17,631,099 ... The Company recognized Amazon Warrant Charges of $10.6 million and $30.3 million for the three and nine months ended September 30, 2026, respectively.",
+   "computed": [
+    {
+     "figure": "58767714",
+     "how": "53141755+5625959"
+    },
+    {
+     "figure": "41136615",
+     "how": "53141755+5625959-17631099"
+    }
+   ]
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Amazon's warrant lets it buy Clean Energy Fuels shares at USD 13.49 each until 16 April 2031, once they have vested. Most had vested before Clean Energy waived its conditions: of 58,767,714 shares (computed: the first grant and the addition of June 2021), 17,631,099 were still unvested on 30 September 2026, so 41,136,615 had vested (computed). Clean Energy charged USD 30.3 million for the warrant against its revenue in the first nine months of 2026, without cash cost.\" was followed on 2026-12-16: Clean Energy Fuels waived all the conditions that remained, and the whole warrant became vested.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/tm2631999d1_8k.htm",
+   "said": "the Company waived all remaining Vesting Events (as defined in the Warrant), and, as a result, all 58,767,714 Warrant Shares became fully vested as of the date of the Waiver."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-05-18: OPAL Fuels raised the yearly dividend on its older preferred units, the Series A-1 units, from 8% to 12%, to match its newer ones. They are held by Hillman RNG Investments, an affiliate of Fortistar. At most 2% may be paid in more units and the rest must be paid in cash. USD 30,000 thousand of these units were outstanding on 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "said": "“Hillman” refers to Hillman RNG Investments, LLC, a Delaware limited liability company and an affiliate of Fortistar. ... on May 18, 2026, OPAL Fuels amended and restated the terms of its Series A-1 Preferred Units to generally conform them to the terms of its Series A Preferred Units. The amendment increased the annual dividend rate from 8% to 12%, with only up to 2% payable in kind and the remainder payable in cash ... Balance, September 30, 2026 300,000 $ 30,000 1,548,000 $ 157,095 $ 187,095 ... The Series A-1 preferred units held by Hillman RNG Investments LLC (Hillman)"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"OPAL Fuels raised the yearly dividend on its older preferred units, the Series A-1 units, from 8% to 12%, to match its newer ones. They are held by Hillman RNG Investments, an affiliate of Fortistar. At most 2% may be paid in more units and the rest must be paid in cash. USD 30,000 thousand of these units were outstanding on 30 September 2026.\" is done, and nothing later changed it: The new terms are in force.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026072348/wdq-20260930.htm",
+   "said": "The Series A-1 preferred units are entitled to receive dividends at a rate of 12% per annum."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-04-01: EPA offers no cellulosic waiver credits for 2026 and 2027, unless it later cuts the cellulosic volume of those years by its waiver power. It set both years' volumes without that power, and makes the credits available only when it uses it. Where they are offered, EPA says, they generally limit or cap the price of a cellulosic RIN.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+   "said": "In this rule we are establishing the 2026 and 2027 cellulosic biofuel volume requirements without utilizing the cellulosic waiver authority. We interpret CAA section 211(o)(7)(D)(ii) such that CWCs are only made available in years in which we use the cellulosic waiver authority to reduce the cellulosic biofuel volume. Because of this, CWCs would not be available as a compliance mechanism for obligated parties in these years absent a future action to exercise the cellulosic waiver authority. ... When CWCs are made available, they generally limit or cap the price of cellulosic RINs."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"EPA offers no cellulosic waiver credits for 2026 and 2027, unless it later cuts the cellulosic volume of those years by its waiver power. It set both years' volumes without that power, and makes the credits available only when it uses it. Where they are offered, EPA says, they generally limit or cap the price of a cellulosic RIN.\" is done, and nothing later changed it: EPA's page of waiver credit prices, last updated on 27 March 2026, ends with 2025 and lists no price for 2026.",
+   "url": "https://www.epa.gov/renewable-fuel-standard/cellulosic-waiver-credits-under-renewable-fuel-standard-program",
+   "said": "They must be used to meet the cellulosic biofuel standard for the year that they are offered. ... 2025 $1.91 ... Last updated on March 27, 2026"
+  }
+ ]
+}
