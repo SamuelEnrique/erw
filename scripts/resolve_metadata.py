@@ -28,6 +28,12 @@ the other:
   site/data/datacenter/index.json, site/data/datacenter/*_YYYY.json   the stamp of index.json (the folder's other files
                                                                    have builders of their own and are left)
 
+Session 30091 (chain 970): any other page file under site/data that both sides changed is main's, its whole folder with it (or the
+file alone where it stands in site/data itself, or in datacenter/, whose files have builders of their own). On 23 December 2026 the
+landings of the night had rebuilt 37 of the run's 912 files with newer builders, and all 912 stayed here. The folder's files are
+never half one build and half another, each folder kept is named, and the next run builds it again with main's code. Only while a
+rebase is stopped, where HEAD is main.
+
 Lines outside a conflict hunk are kept as they are. Run in the checkout while a rebase is stopped. Exit 0 when every
 unmerged file was one of these and is resolved and staged; 1 when any other file is unmerged (nothing is staged then:
 the caller aborts the rebase as before); 2 on an error.
@@ -58,6 +64,7 @@ BUILDS = [("site/data/board.json", ["site/data/board.json", "site/public/board"]
           ("site/data/datacenter/index.json", ["site/data/datacenter/index.json", ":(glob)site/data/datacenter/*_[0-9][0-9][0-9][0-9].json"],
            re.compile(r"^site/data/datacenter/(index|[a-z]+_\d{4})\.json$"))]
 BOARD = "site/data/board.json"
+PAGES = "site/data/"
 TABLE_LINE = re.compile(r"^\| `([^`]+)` \|")
 
 
@@ -187,6 +194,21 @@ def resolve_build(stamp_file, paths):
         join_board(side, "HEAD" if side == ref else ref)
 
 
+def page_set(path):
+    """The files kept or left together with one page file: its folder under site/data, or the file alone."""
+    rest = path[len(PAGES):].split("/")
+    return path if len(rest) == 1 or rest[0] == "datacenter" else PAGES + rest[0]
+
+
+def keep_mains(files):
+    """Main's version of each page set the night's commit and main both changed (session 30091); HEAD is main in a rebase."""
+    for s in sorted({page_set(f) for f in files}):
+        r = git("restore", "--source=HEAD", "--staged", "--worktree", "--", s)
+        if r.returncode != 0:
+            raise ValueError(f"{s}: git restore from main: {r.stderr.strip()[-200:]}")
+        print(f"kept from main, the next run builds it again: {s}")
+
+
 def join_board(later, earlier):
     """The rows of the earlier board that are no worse than the later build's, by page_keep.py's own rule (choose()), with their files.
     The later build is in the worktree when this runs. A board without rows is left as it is."""
@@ -237,13 +259,16 @@ def main():
         return 0
     builds = [(b[0], b[1]) for b in BUILDS if any(b[2].match(f) for f in unmerged)]
     paged = {f for f in unmerged if any(b[2].match(f) for b in BUILDS)}
-    other = [f for f in unmerged if f not in KNOWN and f not in paged]
+    rebasing = git("rev-parse", "-q", "--verify", "REBASE_HEAD").returncode == 0
+    mains = {f for f in unmerged if rebasing and f.startswith(PAGES) and f not in paged}
+    other = [f for f in unmerged if f not in KNOWN and f not in paged and f not in mains]
     if other:
         print("unmerged files that are not generated metadata, left for the caller:", " ".join(other))
         return 1
     for stamp_file, paths in builds:
         resolve_build(stamp_file, paths)
-    names, unmerged = unmerged, [f for f in unmerged if f not in paged]
+    keep_mains(mains)
+    names, unmerged = unmerged, [f for f in unmerged if f not in paged and f not in mains]
     o, t = last_runs(2), last_runs(3)
     for f in unmerged:
         if f in CSV_KINDS:
