@@ -2985,65 +2985,6 @@
    }
   },
   {
-   "name": "held25",
-   "figure": "3,239.5",
-   "what": "summer capacity of the five plants whose first order came in 2025, MW",
-   "how": "a+b+c+d+e",
-   "in": {
-    "a": [
-     "mw_campbell",
-     "all"
-    ],
-    "b": [
-     "mw_schahfer",
-     "all"
-    ],
-    "c": [
-     "mw_culley",
-     "all"
-    ],
-    "d": [
-     "mw_craig1",
-     "all"
-    ],
-    "e": [
-     "mw_centralia",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "held25_pc",
-   "figure": "67",
-   "what": "the same, percent of the 4.8 GW of 2025 closures put off",
-   "how": "100*a/(b*1000)",
-   "in": {
-    "a": [
-     "held25"
-    ],
-    "b": [
-     4.8,
-     "S42"
-    ]
-   }
-  },
-  {
-   "name": "done25",
-   "figure": "31",
-   "what": "coal capacity closed in 2025, percent of what owners had planned",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     2.6,
-     "S42"
-    ],
-    "b": [
-     8.5,
-     "S42"
-    ]
-   }
-  },
-  {
    "name": "left26",
    "figure": "3,249.5",
    "what": "units listed to retire in 2026 that are under an order, MW",
@@ -3055,22 +2996,6 @@
     ],
     "b": [
      "mw_comanche2",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "gone26",
-   "figure": "2.8",
-   "what": "coal closures planned for 2026 in February that are no longer on the 2026 list, GW",
-   "how": "a-b/1000",
-   "in": {
-    "a": [
-     6.4,
-     "S47"
-    ],
-    "b": [
-     "due2026",
      "all"
     ]
    }
@@ -3472,22 +3397,6 @@
    }
   },
   {
-   "name": "cul_max",
-   "figure": "657",
-   "what": "the most that Culley Unit 2 could make in January to October at its summer capacity, GWh",
-   "how": "a*b/1000",
-   "in": {
-    "a": [
-     "mw_culley",
-     "all"
-    ],
-    "b": [
-     7296,
-     "hours of January to October"
-    ]
-   }
-  },
-  {
    "name": "left26_pc",
    "figure": "91",
    "what": "units listed to retire in 2026 that are under an order, percent of all listed for 2026",
@@ -3764,26 +3673,6 @@
    }
   },
   {
-   "name": "mer_buyp",
-   "figure": "67",
-   "what": "cost of purchased power for each MWh bought in, January to September 2026, USD",
-   "how": "p*b/a",
-   "in": {
-    "p": [
-     9.46,
-     "S18"
-    ],
-    "b": [
-     3656,
-     "S18"
-    ],
-    "a": [
-     513,
-     "S18"
-    ]
-   }
-  },
-  {
    "name": "mer_gdrop",
    "figure": "15",
    "what": "fall of the MWh Merom made, January to September 2026 against 2025, percent",
@@ -3844,38 +3733,6 @@
     "b": [
      "xgtotal",
      2015
-    ]
-   }
-  },
-  {
-   "name": "gap22",
-   "figure": "0.58",
-   "what": "the same, 2022",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "xstotal",
-     2022
-    ],
-    "b": [
-     "xgtotal",
-     2022
-    ]
-   }
-  },
-  {
-   "name": "gap24",
-   "figure": "18.38",
-   "what": "the same, 2024",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "xstotal",
-     2024
-    ],
-    "b": [
-     "xgtotal",
-     2024
     ]
    }
   },
@@ -4482,7 +4339,7 @@
   },
   {
    "name": "ghe_kw",
-   "figure": "GHE",
+   "figure": "386",
    "what": "cost of Ghent Unit 2's pollution control, USD a kW of summer capacity",
    "how": "a/(b*1000)",
    "in": {
@@ -4597,30 +4454,6 @@
    }
   },
   {
-   "name": "fed4",
-   "figure": "29",
-   "what": "federal part of the whole cost of the four jobs of June 2026, percent",
-   "how": "100*350000000/(a+b+c+d)",
-   "in": {
-    "a": [
-     819900000,
-     "S38"
-    ],
-    "b": [
-     156000000,
-     "S38"
-    ],
-    "c": [
-     190375155,
-     "S38"
-    ],
-    "d": [
-     39962500,
-     "S38"
-    ]
-   }
-  },
-  {
    "name": "undated_pc",
    "figure": "77",
    "what": "coal capacity with no date, percent of the fleet",
@@ -4728,22 +4561,6 @@
     "b": [
      "sal",
      2019
-    ]
-   }
-  },
-  {
-   "name": "salc_19",
-   "figure": "10.5",
-   "what": "rise of commercial sales from 2019 to 2025, percent",
-   "how": "100*(b-a)/a",
-   "in": {
-    "a": [
-     "salc",
-     2019
-    ],
-    "b": [
-     "salc",
-     2025
     ]
    }
   },
@@ -4980,26 +4797,6 @@
    }
   },
   {
-   "name": "vis_mw",
-   "figure": "2,864.0",
-   "what": "Vistra's Baldwin, Kincaid and Newton, MW",
-   "how": "a+b+c",
-   "in": {
-    "a": [
-     "mw_baldwin",
-     "all"
-    ],
-    "b": [
-     "mw_kincaid",
-     "all"
-    ],
-    "c": [
-     "mw_newton",
-     "all"
-    ]
-   }
-  },
-  {
    "name": "fed_new",
    "figure": "107.5",
    "what": "federal money for the design of the two new plants, USD million",
@@ -5178,9 +4975,49 @@
      "S80"
     ]
    }
+  },
+  {
+   "name": "dte_mw",
+   "figure": "4,336.0",
+   "what": "DTE Electric's Belle River and Monroe, MW",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "mw_belle",
+     "all"
+    ],
+    "b": [
+     "mw_monroe34",
+     "all"
+    ],
+    "c": [
+     "mw_monroe12",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "june",
+   "figure": "775",
+   "what": "limits of the two programmes of 4 June 2026, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     350,
+     "S37"
+    ],
+    "b": [
+     425,
+     "S39"
+    ]
+   }
   }
  ],
  "counts": [
+  {
+   "figure": "16",
+   "of": "jobs named in June 2026: four of S38 and twelve of S110"
+  },
   {
    "figure": "22",
    "of": "jobs of the table of federal awards: four of S38, six of S53, twelve of S110"
@@ -5191,6 +5028,10 @@
   }
  ],
  "answers": [
+  {
+   "said": "They carry no figure, because no page",
+   "why": "Looked on 22 December 2026 at the claims agent's case page (docket and sale lists come back empty), the court, the company's and the plant's sites, Xcel's filings to 29 October and the Colorado commission (shut to an automated reader): none gives the sale or the settlement."
+  },
   {
    "said": "The pages do not say which units that is",
    "why": "T2 and S1 give capacity for the whole country and no unit; S48 names no coal unit retired in 2026; T4 still lists Coleto Creek as an operating coal unit."
@@ -5216,7 +5057,7 @@
    "why": "Searched S12, S13, S29 and T11 for settlement: the word stands in S12 alone, which names no plant."
   },
   {
-   "said": "Federal money is the largest source",
+   "said": "Two of the three programmes are limits",
    "why": "'None is shown here as paid out' speaks of this report's own table: S37, S38, S39, S52, S53 and S110 speak of selections and funding, S32 of an award whose money Kentucky's approval waits for."
   }
  ]
