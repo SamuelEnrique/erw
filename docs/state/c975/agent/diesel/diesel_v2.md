@@ -61,7 +61,7 @@ Valero is the refiner that publishes the parts most fully. The table is for its 
 
 Valero's guide, with the credit cost added back, should come close to the market price EIA publishes for the same coast. In 2025 the two agree to within cents. In 2026 EIA's price is USD 3.32 a barrel higher [a].
 
-A diesel margin of USD 72.27 leaves only USD 37.55 because the first is a market guide for one fuel; the second is what the plants kept on all they sold. The operating income is 5.5 times that of a year before [a]. It is for a barrel of oil put through the plant, not for a barrel of diesel, and before head office costs, interest and income tax. Valero does not give a margin for diesel alone after its costs.
+The diesel margin of USD 72.27 is a market guide for one fuel; the USD 37.55 is what the plants kept on all they sold. The operating income is 5.5 times that of a year before [a]. It is for a barrel of oil put through the plant, not for a barrel of diesel, and before head office costs, interest and income tax. Valero does not give a margin for diesel alone after its costs.
 
 The quarter was a high point. The Gulf Coast price of diesel averaged USD 4.886 a gallon in September, 4.780 in October and 4.023 in November [S45]. On the national prices of EIA's December outlook, which has the last weeks of the year as a forecast, diesel over Brent goes from USD 88.43 a barrel in the third quarter to USD 72.51 in the fourth, against USD 34.23 a year before [a] [S10].
 
@@ -71,11 +71,11 @@ The refiners' trade body states the rule in one line: only gasoline and diesel s
 
 The biomass diesel credit averaged USD 2.10 each in the quarter, against USD 1.06 a year before, and the ethanol credit USD 2.09 each against USD 0.98 [T6].
 
-So at an equal price, a refiner would keep about USD 14 more on the barrel it ships out than on the one it sells at home. The condition matters. The table above suggests that the home price already carries the credit: Valero's guide comes close to EIA's price only when the cost is added back. If the buyer abroad pays that much less than the buyer at home, the refiner gains nothing by exporting.
+So at an equal price, a refiner would keep about USD 14 more on the barrel it ships out than on the one it sells at home. But the table above suggests that the home price already carries the credit: Valero's guide comes close to EIA's price only when the cost is added back. If the buyer abroad pays that much less than the buyer at home, the refiner gains nothing by exporting.
 
 ### 3.3 On the water
 
-A barrel sold abroad has to pay for the ship. The rates of tankers that carry refined fuels rose after the strait closed in March [S54], and this autumn they rose again. Four listed owners report what a ship earns a day.
+The rates of tankers that carry refined fuels rose after the strait closed in March [S54], and this autumn they rose again. Four listed owners report what a ship earns a day.
 
 | Owner, ships counted | Third quarter 2026, USD a day | Fourth quarter so far, USD a day | Times [a] | Days fixed, and by when |
 |---|---|---|---|---|
@@ -84,9 +84,7 @@ A barrel sold abroad has to pay for the ship. The rates of tankers that carry re
 | Hafnia, whole fleet [S78] | 32,708 | 55,148 | 1.7 | 74%, 13 November |
 | TORM, whole fleet [S103] | 40,102 | 78,419 | 2.0 | 53%, 28 October |
 
-These are averages for the days already fixed, not for the whole quarter, and they cover all fuels and routes, not diesel to Europe alone. They show that hiring a ship became much dearer, whoever pays for it. They do not show what a barrel costs to ship, because that also takes the length of the voyage, its fuel and the size of the cargo.
-
-Shipowners gained. A medium tanker cost Scorpio USD 8,383 a day to run in the third quarter [S27].
+These are averages for the days already fixed, not for the whole quarter, and they cover all fuels and routes, not diesel to Europe alone. Hiring a ship became much dearer. What a barrel costs to ship also turns on the length of the voyage, its fuel and the size of the cargo, so it is not worked out here. Running a medium tanker cost Scorpio USD 8,383 a day in the third quarter [S27].
 
 ### 3.4 The other refiners, and the forecast
 
@@ -364,7 +362,7 @@ The second and third rows helped to pay the first, so the three are not to be ad
 | Seven upgrades | 3,250 | Counts output, not crude oil capacity; awards and private money together |
 | Western Gateway | 21,739 | A pipeline, not a refinery; a system of 1,300 miles, of which 887 are to be newly built; the sum is the project's value with the lines that exist [S47] [S48] |
 
-**Citgo: two bids for one company, and a year between them.** A federal court in Delaware is selling Citgo's parent to pay creditors who hold court judgments. It chose the bid of Amber Energy, the vehicle of the investment manager Elliott, made in August 2025 [S15] [S99], and signed the order on 29 November 2025 [S102]. The headline price is USD 5.9 billion, or USD 8 billion with what Elliott would pay the holders of a Venezuelan bond [S15]. The year's margins came after that. Citgo now expects to earn USD 7.2 to 7.5 billion in 2026 before interest, tax, depreciation and amortization, and to hold USD 6.7 to 7.0 billion of cash at its end [S58]. That is more cash than the headline price, so a price for each barrel a day would say little.
+**Citgo: two bids for one company, and a year between them.** A federal court in Delaware is selling Citgo's parent to pay creditors who hold court judgments. It chose the bid of Amber Energy, which the investment manager Elliott backs, made in August 2025 [S15] [S99], and signed the order on 29 November 2025 [S102]. The headline price is USD 5.9 billion, or USD 8 billion with what Elliott would pay the holders of a Venezuelan bond [S15]. The year's margins came after that. Citgo now expects to earn USD 7.2 to 7.5 billion in 2026 before interest, tax, depreciation and amortization, and to hold USD 6.7 to 7.0 billion of cash at its end [S58]. That is more cash than the headline price, so a price for each barrel a day would say little.
 
 Gold Reserve makes that point in its motion against the sale. It is a mineral exploration company domiciled in Bermuda, and itself one of those creditors [S15]. It puts its own bid at USD 12.1 billion, 1.5 times the USD 8 billion [a]. Of that, USD 1.5 billion is court judgments given up, not cash, and the USD 3 billion held for the bondholders, if needed [S15], would be paid from Citgo's own cash [S100]. The bid rests on letters from two financial institutions that are not commitments to lend [S15]. Elliott, the Special Master, who carries out the sale for the court, and four creditors oppose the motion. By Gold Reserve's own count, the creditors who back it or do not oppose it hold 83.5% of the judgments in the court's order of payment [S100]. The order is also under appeal. The appeals court for the Third Circuit heard argument on 21 October 2026 [S99], and on 21 December the appeal was pending and the US Treasury's licence for the sale outstanding [S100]. The bond is secured on the shares of Citgo, and the Treasury has put off to 22 January 2027 the day from which its holders may act [S9].
 
@@ -397,7 +395,7 @@ Gold Reserve makes that point in its motion against the sale. It is a mineral ex
 
 This is a test of the rule, not of history: the bill came in September, and a ban would itself have moved the price. The price has fallen on every Monday since 26 October, but not yet to the lower line.
 
-**For and against a ban.** For it stands the pump price, which gives one bill its name and its test. Reuters, on the site BOE Report, reported on 22 September 2026 that the president backed the idea of a ban. India's public broadcaster reported on 3 October 2026 that he had ruled one out after Europe agreed to supply more diesel, and had said that none was ever planned. In between, the refiners' and producers' trade bodies wrote to him that a ban would force refineries to run less, and that Secretaries Wright and Burgum think so too [S39]. The American Petroleum Institute gives the reason: the Gulf Coast makes more diesel than its region uses [S40]. The coast made 3,027 kb/d in March to September and used 812 [T1].
+**For and against a ban.** For it stands the pump price, which gives one bill its name and its test. Reuters, on the site BOE Report, reported on 22 September 2026 that the president backed the idea of a ban. India's public broadcaster reported on 3 October 2026 that he had ruled one out after Europe agreed to supply more diesel, and said his administration had never planned one. In between, the refiners' and producers' trade bodies wrote to him that a ban would force refineries to run less, and that Secretaries Wright and Burgum think so too [S39]. The American Petroleum Institute gives the reason: the Gulf Coast makes more diesel than its region uses [S40]. The coast made 3,027 kb/d in March to September and used 812 [T1].
 
 ## 9. The last twelve months, in order of weight
 

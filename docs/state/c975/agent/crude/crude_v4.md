@@ -94,7 +94,7 @@ The break-evens are averages of answers, asked once a year. Wells already drille
 | International Seaways, spot [S32] | 34,809 | 154,597 | not shown |
 | Teekay Tankers, Suezmaxes, spot [S26] | 33,404 | 106,437 | 272,000 on 63% of days, 11 November |
 
-**Why so much.** Rates had begun to rise before the war: DHT earned USD 69,500 in the fourth quarter of 2025 [S27]. The war then put small ships to work carrying oil out of the Persian Gulf to very large carriers waiting outside [S24], and Trafigura names a shortage of vessels [S10]. Fewer hands also hold the fleet. DHT said in February that private buyers would soon control at least 25% of the very large carriers that trade from voyage to voyage within the sanctions rules [S160], and in November that one unnamed buyer had tightened the market [S27].
+**Why so much.** Rates had begun to rise before the war: DHT earned USD 69,500 in the fourth quarter of 2025 [S27]. The war then put small ships to work carrying oil out of the Persian Gulf and handing it to very large carriers at sea [S24], and Trafigura names a shortage of vessels [S10]. Fewer hands also hold the fleet. DHT said in February that private buyers would soon control at least 25% of the very large carriers that trade from voyage to voyage within the sanctions rules [S160], and in November that one unnamed buyer had tightened the market [S27].
 
 Frontline says each of its very large carriers must earn about USD 24,100 a day over the next twelve months to cover running costs, loans and interest [S23]. The spot market of the third quarter paid 6.2 times [a] that.
 
