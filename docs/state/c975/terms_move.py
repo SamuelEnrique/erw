@@ -113,7 +113,7 @@ def make(key):
 def drop(key):
     comp, year = fl.store_companies(key), fl.store_events(key)
     gone = load(D + "dropped.json", [])
-    note = lambda **x: gone.append(dict(niche=key, day=rp.today(), **x))      # noqa: E731
+    note = lambda **x: gone.append({k: v for k, v in dict(x, niche=key, day=rp.today()).items() if k != "value"})      # noqa: E731  (the site's own words and figures are not kept)
     for c in list(comp["companies"]):
         hit = False
         for k in ("role", "status", "owner", "round"):
