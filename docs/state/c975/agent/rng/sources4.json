@@ -105,14 +105,16 @@
   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/tm2631999d1_8k.htm",
   "title": "Clean Energy Fuels Form 8-K, 16 December 2026",
   "publisher": "Clean Energy Fuels (SEC filing)",
-  "read": "2026-12-21",
+  "read": "2026-12-23",
   "said": [
    "On December 16, 2026 ... acquire up to 58,767,714 shares ... the Company waived all remaining Vesting Events (as defined in the Warrant), and, as a result, all 58,767,714 Warrant Shares became fully vested ... The Waiver is expected to result in a substantial one-time non-cash charge for the Company in the quarter ending December 31, 2026.",
-   "all 58,767,714 Warrant Shares became fully vested as of the date of the Waiver"
+   "all 58,767,714 Warrant Shares became fully vested as of the date of the Waiver",
+   "the Company waived all remaining Vesting Events (as defined in the Warrant), and, as a result, all 58,767,714 Warrant Shares became fully vested"
   ],
   "claims": [
    "Clean Energy Fuels waived the remaining conditions on Amazon's warrant of 2021, so that Amazon may now buy up to 58,767,714 Clean Energy shares; it expects a large one-time charge without cash cost in the fourth quarter.",
-   "The waiver took effect on 16 December 2026."
+   "The waiver took effect on 16 December 2026.",
+   "Clean Energy Fuels waived all the conditions that remained, and the whole warrant became vested."
   ]
  },
  "S2": {
@@ -477,7 +479,6 @@
    "(Friday, October 16, 2026) ... reallocate an additional 770 million RINs as a result of this significant increase in the actual 2025 exempted RVO as compared to the projected 2025 exempted RVO. ... (i.e., the volume beyond the 990 million RINs originally projected for 2025) ... The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... the additional 770 million RINs would be reallocated equally between the 2026 and 2027 compliance years. Under the 2027 reallocation approach, the additional 770 million RINs would be reallocated only to the 2027 compliance year ... Cellulosic biofuel................ 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%",
    "the current compliance reporting deadline is March 31, 2027. As a result of this proposed rule, and per the RFS regulations, the 2026 compliance reporting deadline will be extended ... could have additional time for compliance (e.g., until June 1, 2027)",
    "The EPA did not establish SRE reallocation volumes for cellulosic biofuel ... projected 7.55 billion gallons of exempted fuel volume in 2025 ... On August 31, 2026, the EPA issued decisions on 34 SRE petitions for the 2025 compliance year ... full (100 percent) exemptions to 18 petitions, granted partial (50 percent) exemptions to 11 petitions ... a 2025 exempted fuel volume of 13.38 billion gallons, which, using the previously established percentage standards for 2025, equaled an actual 2025 exempted RVO of 1.76 billion RINs. ... used estimated gasoline and diesel production volumes from 2025 SRE petitions ... they directly increase the supply of RINs available for other obligated parties to use for compliance. ... roll these RINs forward to the 2026 compliance year and beyond.",
-   "On August 31, 2026, the EPA issued decisions on 34 SRE petitions for the 2025 compliance year ... The 2025 SREs resulted in a 2025 exempted fuel volume of 13.38 billion gallons",
    "(Friday, October 16, 2026) ... in response to an unanticipated event--the significantly higher-than- projected volume of 2025 SREs ... The EPA used the same values from the Set 2 Rule for the variables in these formulas other than the SRE reallocation volume (SRERV) to calculate the co-proposed revised percentage standards for 2026 and 2027 ... Existing RFS standards Equal reallocation 2027 reallocation ... Cellulosic biofuel................ 0.79% 0.84% 0.79% 0.84% 0.79% 0.84%"
   ],
   "claims": [
@@ -485,7 +486,6 @@
    "EPA's proposal to add 770 million RINs to the requirements of 2026 and 2027, equally or all in 2027, was published in the Federal Register on 16 October 2026. They are the part of the 2025 volume exempted for small refineries that is beyond the 990 million RINs EPA had projected. Nothing is added for cellulosic biofuel, whose standard stays at 0.79% for 2026 and 0.84% for 2027 under both options.",
    "The proposal of 16 October 2026 names the day it replaces, 31 March 2027, and gives 1 June 2027 as an example of the new one.",
    "EPA decided 34 small refinery petitions for the 2025 compliance year, with 18 full and 11 half exemptions. They free 13.38 billion gallons of fuel from the 2025 requirements, where EPA had projected 7.55 billion, and 1.76 billion RINs of all kinds. The figures rest on volumes estimated from the petitions. EPA wrote that this directly increases the supply of RINs other refiners can use, and that those RINs can be rolled forward to 2026 and beyond. It set no added volume for cellulosic biofuel, the D3 kind, to make up for exemptions.",
-   "EPA decided the 2025 petitions on 31 August 2026 and exempted 13.38 billion gallons of fuel.",
    "EPA proposed revised percentages for 2026 and 2027 after the exemptions of 2025 came out larger than it had projected. The proposal changes only the volumes added back for exemptions and keeps the other values; the cellulosic percentages stay at 0.79% for 2026 and 0.84% for 2027. It is still a proposal."
   ]
  },
@@ -621,6 +621,8 @@
    "there can be no assurance that we will be successful or that any needed financing will be available in the future at terms acceptable to us or at all.",
    "Significant factors contributing to the temporary development delays at the projects above include, but are not limited to: ... Bowerman RNG Facility: continued lack of approval from state regulatory agencies for our proposed gas interconnection and a proposal from the landfill host to change the location of the RNG facility ... Tulsa RNG Facility: our reconsideration of current interconnection location ... Rumpke RNG Relocation Project: a request by the landfill to change the design of the facility to include the ability to add compression and vehicle filling capacity and an expected delay from the landfill with respect to our planned wellfield infrastructure",
    "we may owe contractual penalties or damages to third parties for reducing or changing the timeline for capital expenditures.",
+   "We make royalty payments to our fuel supply site partners on the commodities we produce and the associated Environmental Attributes. These royalty payments are typically structured as a percentage of revenue subject to a cap, with fixed minimum payments when Environmental Attribute prices fall below a defined threshold.",
+   "Our fuel supply agreements are typically structured as 20-year contracts",
    "In October 2026, the Company experienced difficulty in meeting certain engineering review and operational requirements in placing our Turkey, North Carolina facility in service, which has impacted our ability to draw down additional debt under our New Senior Credit Facility. As a result, ... the Company is engaged in active discussions with the Lender of the New Senior Credit Facility and executed a non-binding term sheet to renegotiate the terms",
    "CY RNG production volumes (MMBtu) 1,542 1,445 97 6.7 % ... Less: Current period RNG production volumes not dispensed (461 ) (331 ) (130 ) (39.3 %) ... RINs are generated in the month that the gas is dispensed to generate RINs, which occurs the month after the gas is produced.",
    "RNG Inventory (volumes not dispensed for RINs) (4) 461 331 130 39.3 %",
@@ -629,6 +631,7 @@
    "On June 1, 2026, the Coalition for Renewable Natural Gas (RNG Coalition) filed a lawsuit in the U.S. Court of Appeals for the D.C. Circuit ... The RNG Coalition also has a legal challenge pending against a final rule issued by EPA in mid-2025",
    "The D.C. Circuit Court of Appeals has consolidated legal challenges of the RFS \"Set 2\" rule, including those filed by the Center for Biological Diversity, Sierra Club, Small Refineries of America, the Coalition for Renewable Natural Gas, Biogas Works for America LLC and Biogas Works Coalition, and several refining companies. On May 29, 2026, the American Fuel & Petrochemical Manufacturers (AFPM) filed a lawsuit",
    "The D.C. Circuit Court of Appeals has consolidated legal challenges of the RFS \"Set 2\" rule, including those filed by the Center for Biological Diversity, Sierra Club, Small Refineries of America, the Coalition for Renewable Natural Gas, Biogas Works for America LLC and Biogas Works Coalition, and several refining companies.",
+   "On June 1, 2026, the Coalition for Renewable Natural Gas (RNG Coalition) filed a lawsuit in the U.S. Court of Appeals for the D.C. Circuit challenging the EPA’s decision to partially waive the 2025 cellulosic renewable volume obligation (RVO).",
    "As of September 30, 2026, the Company was in compliance with all applicable financial covenants under the New Senior Credit Facility. ... the Company is in active negotiations with the Lender of our New Senior Credit Facility and executed a non-binding term sheet for an amendment to borrow additional debt ... of which $155,000 is outstanding as of September 30, 2026.",
    "would be in default if, for any fiscal quarter (x) the average monthly D3 RIN price is less than $1.00 per RIN and (y) the consolidated average quarterly trailing EBITDA over the previous four quarters is less than $10,000, as defined in the underlying agreement. The Company is also required to maintain minimum liquidity of $10,000 as of the end of each fiscal quarter ... A final $131,750 payment is due March 2031. The interest rate of the New Senior Credit Facility is 10.25%. ... The interest rate as of December 31, 2025 was 6.44%.",
    "executed a non-binding term sheet for an amendment to borrow additional debt and forbear and standstill certain debt covenant requirements for a period of twelve months",
@@ -654,6 +657,8 @@
    "Montauk warns that it may not succeed.",
    "Montauk Renewables says its next three landfill RNG projects are delayed, and why. Bowerman still lacks state approval for its gas connection, and the landfill's owner wants the plant elsewhere. At Tulsa Montauk is rethinking where to connect. At Rumpke the landfill asked for a new design that can also compress gas and fill vehicles; Montauk also expects the landfill to delay the wellfield equipment that Montauk plans there.",
    "Montauk is also holding back spending, and may owe others for that.",
+   "Royalties soften a fall in the credit price for Montauk Renewables, within limits. What it pays the landfills and farms that supply its gas is typically a percentage of revenue. That share has a cap, and fixed minimum payments apply when the price of the credits falls below a set threshold.",
+   "The agreements typically run for 20 years.",
    "Montauk Renewables' plant in Turkey, North Carolina, ran into difficulty with engineering reviews and operating requirements in October 2026, which hurt its ability to draw more of its loan. That is what sent it back to its lender.",
    "A growing part of Montauk Renewables' gas had not yet reached a vehicle when the quarter ended. Of the 1,542 thousand MMBtu (million British thermal units) of RNG it made in the third quarter of 2026, 461 thousand, or 29.9%, had not been dispensed by the quarter's end, against 331 thousand of 1,445 thousand, or 22.9%, a year before (computed). Part of this is the usual lag of a month between making and burning.",
    "The index averaged USD 2.47 in the third quarter of 2026.",
@@ -661,6 +666,7 @@
    "Both suits were still before the court when Montauk Renewables filed its report for the third quarter of 2026.",
    "The D.C. Circuit has joined the challenges to the rule into one case, among them suits by small refiners, refining companies, environmental groups and the RNG industry's own coalition.",
    "The rule is challenged from both sides in the D.C. Circuit: by refiners, and by the RNG industry's own coalition. The court has joined the cases into one.",
+   "The RNG Coalition is challenging the cut in the D.C. Circuit, in a suit filed on 1 June 2026. Montauk Renewables still lists the suit in its report of November 2026.",
    "Montauk met its covenants at 30 September 2026. It is negotiating an amendment with the lender, on the basis of a non-binding term sheet, to borrow more and put off certain covenant tests.",
    "Montauk Renewables' new loan costs a fixed 10.25% a year, against 6.44% on the bank loan it replaced. It has a term of its own on the credit price: Montauk is in default if in a quarter the average monthly D3 RIN price is below USD 1.00 while its average quarterly EBITDA over the last four quarters is below USD 10 million. Montauk must also keep at least USD 10 million of money at hand, and a last payment of USD 131,750 thousand falls due in March 2031.",
    "Montauk is asking the lender to put off tests of the loan's terms for twelve months and to lend more, on a term sheet that does not bind the lender.",
@@ -672,16 +678,16 @@
   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526102364/mntk-20251231.htm",
   "title": "Montauk Renewables Form 10-K for 2025",
   "publisher": "Montauk Renewables (SEC filing)",
-  "read": "2026-12-22",
+  "read": "2026-12-23",
   "said": [
    "Current RIN generation ( x 11.6935) (2) 42,970 48,177 (5,207 ) (10.8 %) Less: Counterparty share (RINs) (5,470 ) (4,824 ) (646 ) 13.4 %",
    "The average D3 RIN index price for the fourth quarter of 2025 and January 2026 through February 28, 2026 was approximately $2.39 and $2.41, respectively. ... Average pricing realized on RIN sales during 2025 was $2.33 as compared to $3.28 in 2024, a decrease of 29.0%. This compares to the average D3 RIN index price for 2025 of $2.34 being approximately 25.0% lower than the average D3 RIN index price in 2024 of $3.12.",
-   "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC) (\"HASI\") ... These proceeds were used to repay all outstanding debt"
+   "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC) (\"HASI\") ... These proceeds were used to repay all outstanding debt ... The maturity date of the Credit Facility is March 9, 2031. On March 9, 2026, the Company borrowed $155,000 under the Credit Facility, and the proceeds were used to repay $146,000 of outstanding principal indebtedness and terminate all commitments under the Second Amended and Restated Credit Agreement"
   ],
   "claims": [
    "For whole years, by the annual report, the share was 5,470 thousand of 42,970 thousand, or 12.7%, in 2025 and 4,824 thousand of 48,177 thousand, or 10.0%, in 2024 (computed).",
    "The D3 RIN index price averaged USD 2.34 in 2025, down from USD 3.12 in 2024, by Montauk Renewables' annual report; it averaged USD 2.39 in the fourth quarter of 2025. Montauk's own RINs sold at an average of USD 2.33 in 2025, against USD 3.28 in 2024.",
-   "Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with a company of HASI, of which it had drawn USD 155.0 million by 11 March 2026, and used the proceeds to repay all its outstanding debt."
+   "Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with a company of HASI and drew USD 155.0 million of it on 9 March 2026. The money repaid USD 146,000 thousand of principal, all its outstanding debt, and ended its former credit agreement."
   ]
  },
  "S26": {
@@ -962,12 +968,14 @@
    "a $4.0 million distribution to non-controlling interest resulting from the ITC sale",
    "The IRA introduced Section 45Z of the IRC, offering clean fuel production credits (“PTC”) ... the Company recognized $6.9 million and $7.7 million, respectively, of PTCs related to its consolidated RNG project ... RIN Credits includes $1.4 million and $3.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”). (4) LCFS Credits includes $0.7 million and $1.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated RNG project.",
    "For the quarterly period ended September 30, 2026",
-   "created a 50-50 joint venture ... Production volume, GGEs (in millions) ... bpJV ... Number of projects - 5 5 5 6 5 6 Production volume - 1.0 1.5 0.3 1.4 1.0 3.4 ... South Fork ... Number of projects - - 1 - 1 - 1 Production volume - - 0.4 - 0.6 - 1.3 ... The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually.",
+   "created a 50-50 joint venture ... Production volume, GGEs (in millions) ... bpJV ... Number of projects - 5 5 5 6 5 6 Production volume - 1.0 1.5 0.3 1.4 1.0 3.4 ... South Fork ... Number of projects - - 1 - 1 - 1 Production volume - - 0.4 - 0.6 - 1.3 ... Five of six projects under the bpJV were in operation during 2025. The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually.",
    "Our estimated production may not reflect actual production from the projects, which depends on many variables including, but not limited to: (i) quantity and quality of the manure; (ii) operational up-time of the facility; and (iii) actual productivity of the facility.",
+   "Amazon warrant shares ​ ​ 58,767,714 ... Outstanding and unvested as of September 30, 2026 17,631,099 ... 3,526,224 shares of the Amazon Warrant vested in the nine months ended September 30, 2026 based on fuel purchases made by Amazon and its affiliates, and the monthly facility use fees.",
    "On June 11, 2025, Ash Grove Dairy LLP (“AGD”) filed for voluntary Chapter 11 bankruptcy protection ... The bpJV owns and operates an anaerobic digester facility producing RNG at the Ash Grove Dairy farm in Lake Benton, MN. ... On February 12, 2026, the bankruptcy court granted AGD’s motion to assume and perform under the ProjectCo contracts on amended terms. The bankruptcy court approved AGD’s Third Amended Disclosure Statement by order entered October 26, 2026.",
    "The proposed plan remains unconfirmed, with a confirmation hearing scheduled for December 10, 2026.",
    "completed the sale of $26.0 million of ITCs and $0.8 million of 2025 Section 45Z PTCs for gross consideration of $24.3 million. The bpJV and TotalEnergies JV also sold an aggregate of $4.0 million of 2025 Section 45Z PTCs in the same transaction for gross consideration of $3.6 million.",
    "In the first quarter of 2026, we announced that the East Valley RNG facility in Jerome, Idaho had begun producing and injecting negative carbon-intensity RNG into the interstate pipeline for use as transportation fuel.",
+   "Production volume, GGEs (in millions) ... South Fork ... Number of projects - - 1 - 1 - 1 Production volume - - 0.4 - 0.6 - 1.3",
    "On May 8, 2024, the Company entered into a joint development agreement (the “Maas JDA”) with Maas Energy Works, LLC (“Maas”) ... Maas will manage and oversee the development, construction, operations and maintenance of such approved projects. ... The Company contemplates investing up to $132.0 million of equity capital in production projects in connection with the Maas JDA.",
    "develop and own dairy ADG RNG production facilities ... As of September 30, 2026, we deliver RNG to the transportation market through over 570 fueling stations we own, operate or supply in 43 states and the District of Columbia in the U.S., including over 200 stations in California.",
    "created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Five of six projects under the bpJV were in operation during 2025. The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually. ... In the first quarter of 2026, we announced that the East Valley RNG facility in Jerome, Idaho had begun producing and injecting negative carbon-intensity RNG into the interstate pipeline for use as transportation fuel. ... The project is financed through the bpJV.",
@@ -985,14 +993,17 @@
    "Over nine months the venture booked USD 18.7 million of the credit, nearly all of it in the third quarter.",
    "Clean Energy Fuels sold the investment tax credit of its South Fork dairy RNG plant for USD 23.6 million, at a cost of USD 1.5 million for the sale. It also passed USD 4.0 million on to an outside holder in the South Fork entity. The credit can be taken back until October 2030, and the company is insured against that.",
    "The company ties the USD 4.0 million to the sale of the credit.",
-   "In its first nine months of 2026 the South Fork dairy RNG plant brought Clean Energy Fuels USD 3.5 million from RINs, USD 1.5 million from California credits and USD 7.7 million from the Section 45Z tax credit. The tax credit was thus about 61% of the three together (computed). Of the USD 7.7 million, USD 6.9 million was booked in the third quarter.",
+   "In its first nine months of 2026 the South Fork dairy RNG plant brought Clean Energy Fuels USD 3.5 million from RINs, USD 1.5 million from California credits and USD 7.7 million from the Section 45Z tax credit. The tax credit was thus about 61% of the three together (computed). In the third quarter alone the three were USD 1.4 million, USD 0.7 million and USD 6.9 million.",
    "It is the latest quarter the company has reported.",
-   "Clean Energy Fuels' dairy plants still make less than they were built for. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter they made 1.4 million. South Fork, the plant in its own books, made 1.3 million in the nine months and 0.6 million in the third quarter.",
+   "Clean Energy Fuels' dairy plants still make less than they were built for, though output is rising. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter alone they made 1.4 million, about 17% of a year's worth in one quarter (computed). Five of the six ran during 2025. South Fork, the plant in its own books, made 1.3 million in the nine months and 0.6 million in the third quarter.",
    "The company names manure, running time and the yield of each plant as what decides output.",
+   "Most of Amazon's warrant had already vested before Clean Energy Fuels waived its conditions. Of the 58,767,714 shares, 17,631,099 were still unvested on 30 September 2026, so 41,136,615 had vested (computed). In the first nine months of 2026, 3,526,224 vested on the fuel that Amazon and its affiliates bought and the monthly fees they paid for stations.",
    "A dairy that feeds one of the plants of Clean Energy Fuels and bp is bankrupt. Ash Grove Dairy of Lake Benton, Minnesota filed for Chapter 11 on 11 June 2025. The court let it keep the digester's contracts on changed terms on 12 February 2026, and on 26 October 2026 approved the papers that explain its plan to creditors.",
    "The plan was not confirmed; a hearing on it was set for 10 December 2026.",
    "Buyers paid less than face value: USD 24.3 million for USD 26.0 million of investment credits and USD 0.8 million of 45Z credits, and USD 3.6 million for USD 4.0 million of 45Z credits of its joint ventures with bp and TotalEnergies.",
    "One of the four, East Valley in Jerome, Idaho, has since begun producing.",
+   "The report for the third quarter of 2026 names an arrangement for 199 million GGE through December 2030.",
+   "The plant made 1.3 million GGE in the first nine months of 2026 and 0.6 million in the third quarter, in figures the report rounds to one decimal.",
    "It is the earlier money, not the latest: Clean Energy Fuels signed a joint development agreement with Maas and contemplates up to USD 132.0 million of equity in dairy RNG projects that Maas manages.",
    "Clean Energy Fuels Corp., role: Sells RNG as vehicle fuel through over 570 stations it owns, operates or supplies in 43 states and the District of Columbia, and develops and owns dairy RNG plants. (as of 2026-09-30)",
    "CE bp Renew Co, LLC, role: The 50-50 joint venture of Clean Energy and bp that develops, owns and runs RNG plants fed by digester gas. All six of its plants are now running: the sixth, East Valley in Jerome, Idaho, has begun producing. Together they are estimated to make up to 8.2 million gallons equivalent a year. (as of 2026-09-30)",
@@ -1004,13 +1015,14 @@
   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
   "title": "Clean Energy Fuels Form 10-K, 2025",
   "publisher": "Clean Energy Fuels (SEC filing)",
-  "read": "2026-12-22",
+  "read": "2026-12-23",
   "said": [
    "Generally, vehicles that use our fuels cost more initially than diesel-powered vehicles because the components needed for a vehicle to use our fuels add to the vehicle’s base cost. Operators then seek to recover the additional base cost over time through a lower cost to use our fuels.",
    "Fleets can receive up to $50,000 for a Freightliner or Peterbilt truck equipped with an X15N engine. ... In 2025, customers did not contract any trucks under the California Fleet Fund, however we expect 50 trucks to be ordered under the California Fleet Fund in 2026. ... February 24, 2026",
    "we expect 50 trucks to be ordered under the California Fleet Fund in 2026",
    "one million BTUs (“MMBTU”) equals eight GGEs ... Total for Projects in Operation ​ 7 ​ 7.9 ... Total for Projects in Construction ​ 4 ​ 6.6 ... As of December 31, 2025, we have invested $365.6 million in the development of ADG RNG production facilities, which includes $283.9 million contributed to our joint ventures.",
    "to 237.4 million GGEs in 2025. ... We believe that during 2025 we provided 50% and 32% of the RNG used for transportation fuel in California and the U.S., respectively.",
+   "as of December 31, 2025, we had a fixed supply arrangement with UPS for the supply and sale of 170.0 million GGEs of RNG through March 2026.",
    "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc.",
    "we entered into an agreement (“bp JV Agreement”) with bp that created a 50-50 joint venture (the “bpJV”) to develop, own and operate new ADG RNG production facilities in the U.S. ... our 50-50 joint venture with BP (the “bpJV”) ... Limited Liability Company Agreement of CE Renewco, LLC between Clean Energy and BP Products North America Inc.",
    "In 2024, Cummins Inc., a global engine manufacturer, introduced the X15N, a 15-liter natural gas engine designed for the heavy-duty truck market. ... The X15N engine is the first 15-liter natural gas engine to come to market, in the United States and Canada ... The X15N engine has power ratings up to 500hp, torque up to 1850 lb-ft, and a 700+ mile range and is designed to suit the needs of long-haul applications. ... increase the take-up of RNG as a fueling solution in the long-haul transportation space."
@@ -1022,6 +1034,7 @@
    "Clean Energy Fuels had put USD 365.6 million into dairy RNG plants by the end of 2025, USD 283.9 million of it through joint ventures. Seven plants were running, able to make 7.9 million gallons equivalent (GGE) a year, and four were being built, for 6.6 million more. The money is its own share only. The company counts eight gallons to one MMBtu (million British thermal units).",
    "Clean Energy Fuels believes it supplied 32% of the RNG used as transport fuel in the United States in 2025, and 50% of that used in California. It sold 237.4 million gallons equivalent (GGE). The shares are its own estimate.",
    "It is the share for the whole of 2025.",
+   "At the end of 2025 UPS already had a fixed arrangement with Clean Energy Fuels, for 170.0 million gallons equivalent (GGE) of RNG through March 2026.",
    "CE bp Renew Co, LLC, status: Private",
    "CE bp Renew Co, LLC, owner: Clean Energy (50%) and bp (50%): a 50-50 joint venture, whose agreement Clean Energy files as that of CE Renewco, LLC",
    "Cummins Inc., role: Makes the X15N, a natural gas engine for heavy-duty trucks introduced in 2024 and the first of 15 liters sold in the United States and Canada. It gives up to 500 horsepower and is designed for long hauls, where trucks can run on RNG. (as of 2025-12-31)"
@@ -1780,7 +1793,7 @@
   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
   "title": "Ameresco Form 10-Q, third quarter 2026",
   "publisher": "Ameresco (SEC filing)",
-  "read": "2026-12-22",
+  "read": "2026-12-23",
   "said": [
    "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt and approximately $5.4 million was used to pay fees, and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture.",
    "On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million",
@@ -1971,7 +1984,7 @@
    "It is the count for 2025 in the final rule.",
    "EPA wrote in its final rule for 2026 and 2027 that cellulosic RINs from compressed or liquefied renewable gas can be separated, and so used to meet the requirement, only if the gas is used as transportation fuel. It therefore set its volumes by how much gas vehicles use.",
    "The rule was published on 1 April 2026.",
-   "EPA cut the 2025 percentage standard for cellulosic biofuel, the D3 kind, from 0.81% to 0.71%, with the volume cut from 1.38 to 1.21 billion RINs. It changed only that volume in the sum and kept every other value of its 2023 rule. EPA put the cellulosic RINs that exempted small refineries need not retire for 2023 to 2025 at 140 million in all, counted before the 2025 petitions were decided.",
+   "EPA cut the 2025 percentage standard for cellulosic biofuel, the D3 kind, from 0.81% to 0.71%, with the volume cut from 1.38 to 1.21 billion RINs, or 170 million (computed). It changed only that volume in the sum and kept every other value of its 2023 rule. EPA put the cellulosic RINs that exempted small refineries need not retire for 2023 to 2025 at 140 million in all, counted before the 2025 petitions were decided.",
    "EPA's percentage standards for 2026 and 2027 do allow for exempted small refineries. They take out the average of 2022 to 2024, 4.35 billion gallons of gasoline and 3.20 billion gallons of diesel, as the exempt fuel of each year. EPA does not plan to revise the percentages if the exemptions turn out otherwise.",
    "A D3 RIN made for RNG has a deadline: it must be separated by 31 December of the year after the one it was made in, or it expires. It can be separated only once papers show that the gas was used as transportation fuel. EPA's example is a RIN made on 1 January 2025, which can be separated until 31 December 2026. By the same rule a RIN of 2026 can be separated until 31 December 2027 (computed).",
    "The deadline stands in the text of the regulation.",
@@ -2185,6 +2198,8 @@
    "subtracting out the 2024 compliance deficits, which have to be satisfied at the time of compliance with the 2025 standards ... Table 1.8.1-4: Effective 2024 Carryover RINs ... Cellulosic biofuel D3+D7 72,428,101 55,110,052 17,318,049 ... Represents the effective number of 2024 carryover RINs that are available for compliance with the 2025 standards after accounting for deficits carried forward from 2024 into 2025.",
    "we are unable to provide a quantitative analysis of the number of carryover RINs that may be available for compliance with the 2026 and 2027 standards",
    "Table 2.1-2: 45Z Carbon Intensity and Tax Credit Estimates Used in This Analysis Emissions Rate Pathway (kgCO2e/mmBtu) Credit ($/gal) ... Landfill Gas CNG 26 $0.47 Dairy Manure CNG -155 $4.11 ... The 45Z credit estimates in this table are for the purposes of this analysis alone",
+   "D3 RINs remained around $3 per RIN until December 2024, when EPA proposed reductions to the cellulosic biofuel volume requirement for 2024. This reduction not only reduced demand for D3 RINs, but also triggered the availability of cellulosic waiver credits for the 2024 compliance year. In response to this proposal, and the eventual finalization of the proposed reduction in June 2025, D3 RIN prices dropped to just under $2.50 per RIN for most of 2025. ... A CWC satisfies an obligated party’s cellulosic biofuel obligation.",
+   "the CWC price effectively sets a maximum price for cellulosic RINs (CWC plus the D5 RIN price) when these credits are available",
    "increasing from approximately 33 million RINs in 2014 to over 1 billion RINs in 2025 ... with around 93% of all cellulosic RINs generated under the RFS program in 2025 attributed to renewable CNG/LNG. ... relatively smaller volumes of cellulosic ethanol produced from corn kernel fiber"
   ],
   "claims": [
@@ -2195,6 +2210,8 @@
    "Companies carried 72,428,101 cellulosic RINs of 2024 forward, D3 and D7 counted together. EPA took off 55,110,052 that companies still owed for 2024 and had to make good with the 2025 requirement. That left 17,318,049 to use for 2025. The first figure is before what was put off, the last after it.",
    "EPA wrote that it could not say how many will be left over for 2026 and 2027.",
    "EPA put the Section 45Z tax credit at USD 4.11 a gallon for dairy manure gas and USD 0.47 for landfill gas, both as compressed fuel, in the analysis beside its final fuel rule. The gap is the carbon score: minus 155 for dairy against 26 for landfill. EPA says the figures serve its own analysis alone and that a producer's real credit will differ.",
+   "EPA ties the last large fall of the D3 price to a cut in the requirement. D3 RINs stayed around USD 3 until December 2024, when EPA proposed to lower the cellulosic requirement of 2024. The cut lowered demand and also brought back waiver credits for 2024, which a refiner can use in place of a D3 RIN for the cellulosic part. The price then dropped to just under USD 2.50 for most of 2025.",
+   "EPA adds that waiver credits, when they are on offer, in effect cap the D3 price at the price of the credit and a D5 RIN together.",
    "About 93% of the cellulosic (D3) RINs generated in 2025 came from RNG and other renewable natural gas used in vehicles, by EPA's count. Ethanol made from the fiber of corn kernels supplied relatively small volumes beside it. All D3 RINs rose from about 33 million in 2014 to more than one billion in 2025."
   ]
  },
@@ -2383,15 +2400,13 @@
  "S119": {
   "url": "https://www.cleanenergyfuels.com/press-room/clean-energy-begins-injecting-rng-into-the-pipeline-at-one-of-the-countrys-largest-rng-projects-south-fork-dairy",
   "title": "Clean Energy begins injecting RNG into the pipeline at South Fork Dairy",
-  "publisher": "Clean Energy Fuels",
-  "read": "2026-12-22",
+  "publisher": "",
+  "read": "2026-12-23",
   "said": [
-   "December 1, 2025 ... South Fork is home to a herd of 16,000 dairy cows and has the capability to produce approximately 2.6 million gallons of low-carbon RNG annually. ... Financed entirely by Clean Energy, the project broke ground in July 2024 and totaled $85 million.",
-   "The facility is now producing pipeline-quality RNG and has begun injecting into the interstate natural gas pipeline."
+   "South Fork is home to a herd of 16,000 dairy cows and has the capability to produce approximately 2.6 million gallons of low-carbon RNG annually. ... Financed entirely by Clean Energy, the project broke ground in July 2024 and totaled $85 million."
   ],
   "claims": [
-   "Clean Energy Fuels completed the South Fork Dairy RNG plant in Dimmitt, Texas, for USD 85 million, all its own money. The herd of 16,000 cows can give about 2.6 million gallons of RNG a year, so the plant cost about USD 33 for each gallon a year (computed), or about USD 5,312 a cow (computed). It broke ground in July 2024.",
-   "The plant was producing and putting gas into the pipeline."
+   "Clean Energy Fuels completed the South Fork Dairy RNG plant in Dimmitt, Texas, for USD 85 million, all its own money. The herd of 16,000 cows can give about 2.6 million gallons of RNG a year, so the plant cost about USD 33 for each gallon a year (computed), or about USD 5,312 a cow (computed). It broke ground in July 2024."
   ]
  },
  "S208": {

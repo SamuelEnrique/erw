@@ -1,0 +1,102 @@
+{
+ "by": "second reader, rng 4p",
+ "day": "2026-12-23",
+ "marks": {
+  "e1": {
+   "mark": "wrong",
+   "why": "The first sentence says flatly that EPA says exemptions have pushed the D3 price down before; the page says only that the low price from 2019 'is likely due to an over-supply of D3 RINs caused by EPA granting a relatively large number of SREs' for 2017 and 2018. The rest of the cell is on the page."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "wrong",
+   "why": "The first sentence says RINs of 2025 that expire can still help in 2027; the page says the opposite kind of RIN helps: 2025 RINs that are used for up to 20 percent of a 2026 obligation free 2026 RINs to carry into 2027, while those not used for 2026 simply expire."
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The page is weaker: EPA 'expects that there may be impacts' on renewable fuel production and use in 2026 and, more acutely, in 2027, and that this 'could result in decreased demand'; it does not say it expects them to weigh on it."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The report does not agree with itself on the clause that a part of the other USD 166.2 million went in at closing: its liquidity section says so, but Note 2 says 'the remaining $166,200 will be contributed to the Joint Venture over a period of time', and the USD 294.4 million it shows as contributed in nine months is the USD 233.8 million less USD 5.4 million of fees plus the USD 66.0 million of August, which leaves nothing for closing."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
