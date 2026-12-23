@@ -8,12 +8,12 @@ Geography United States | written 23 December 2026 | 157 sources cited | every f
 3. **The D3 credit has lost most of its lead over the ordinary ethanol credit since 2024, mainly because the other rose.** The lead averaged USD 2.41 [a] in 2024 and USD 0.69 [a] in 2026 so far. Plants are paid the D3 price itself, which has moved little since last year. [T1, S193, S25] (section 4)
 4. **Dairy gas leans on a tax credit that ends with 2029.** Without that credit, 45Z, Clean Energy's dairy plants lost money in the third quarter. Its plant in Texas cost about six times as much as WM's landfill plants for the same gas. With its investment tax credit sold, the rest comes back in about three years with 45Z and in 17 or more [a] without, at full output and another company's margin. In nine months it made half [a] of a year's output, and its own credits so far point to longer. [S37, S40, S39, S119, S57, S123, S72, S63] (section 3)
 5. **Profit moves much faster than the credit price.** A fall of 27% [a] in what Montauk is paid for a RIN would take all that its gas plants earned in the third quarter, after depreciation. By EPA's average the price has since fallen 8% [a]. [S25, T1] (section 3)
-6. **The year's largest deals mostly moved existing plants and older debt, and paid for little new building.** Of what three large financings paid at closing, up to 96% [a] repaid older money or went to a seller. The largest deal of all is a sale: DTE Vantage, whose business is wider than gas from waste. bp has put Archaea, its US biogas business, up for sale too. [S82, S99, S100, S41, S166, S102] (sections 6 and 7)
+6. **The year's largest deals mostly moved existing plants and older debt, and paid for little new building.** Of what three large financings paid at closing, up to 96% [a] repaid older money or went to a seller. The largest deal is a sale: DTE Vantage, whose business is wider than gas from waste. bp has put Archaea, its US biogas business, up for sale too. [S82, S99, S100, S41, S166, S102] (sections 6 and 7)
 7. **Two producers face a test on 31 December.** Montauk expects to break its loan's terms that day without relief, which so far stands only in a term sheet that does not bind the lender. Aemetis Biogas must buy back preferred units by then or turn them into a loan. [S25, S39] (section 7)
 
 ## 2. What this report covers
 
-Renewable natural gas (RNG) is methane from landfills, manure or food waste, cleaned until it can enter a gas pipeline. This report follows it into US trucks and buses, where it earns federal and state credits. Power from biogas, gas sold to other users, and Europe are out of scope.
+Renewable natural gas (RNG) is methane from landfills, manure or food waste, cleaned until it can enter a gas pipeline. This report follows it into US trucks and buses, where it earns federal and state credits. Power from biogas, gas sold to others, and Europe are out of scope.
 
 | Step | What happens | Who does it today |
 |---|---|---|
@@ -98,7 +98,7 @@ These costs are before any investment tax credit, which WM's plants can earn too
 
 Sources: the table above, S25, S39, S40, S123; margins before depreciation. South Fork's credits so far: RINs USD 3.5 million, California USD 1.5 million, 45Z USD 7.7 million [S40].
 
-The 45Z credit is earned on fuel sold to 31 December 2029 [S63], three years from now. So it covers South Fork's cost only at full output and at a margin like Aemetis'. On the plant's own three credits so far it does not, even before running costs. These sums show scale, not a return.
+The 45Z credit is earned on fuel sold to 31 December 2029 [S63], three years from now. So it covers South Fork's cost only at full output and at a margin like Aemetis'. On the plant's own credits so far it does not, even before running costs. These sums show scale, not a return.
 
 ## 4. The series that decide the argument
 
@@ -274,7 +274,7 @@ Sources: T2 for RINs made, in millions, by month of making; S200, S203, S204, S2
 
 EPA too calls use, not production, the constraint, and expects production to exceed it in 2026 and 2027 [S92]. RINs cancelled because the gas did not go into vehicles came to 80.8 million of 2025, and 69.5 million of 2026 so far [S19].
 
-**What the plants could make is not a surplus for vehicles.** The 659 plants counted in December 2025 can make 226 million MMBtu a year, whoever buys the gas [S118]; the RNG RINs of 2025 stand for 46% [a] of it. Some of the rest is plants running below design (section 3) or opened during the year [S97], some gas sold outside transport; no page cited here splits it.
+**What the plants could make is not a surplus for vehicles.** The 659 plants of December 2025 can make 226 million MMBtu a year, whoever buys the gas [S118]; the RNG RINs of 2025 stand for 46% [a] of it. Some of the rest is plants running below design (section 3) or opened during the year [S97], some gas sold outside transport; no page cited here splits it.
 
 **Reading three: the trucks named so far are few beside the growth.** By Clean Energy's count a heavy truck burns about 9,756 gallons [a] a year [S40]. The step from 2025's separations to 2026's requirement is 154.7 million RINs [a], or 106 million GGE [a] if all of it is gas: the yearly fuel of about 10,900 such trucks [a], or fewer, since a gallon of diesel holds more energy. By the end of November EPA's count had grown by 78 million GGE [a]. Against that, Penske has four trucks with the new 15-liter engine on trial [S14] and Sagepoint runs 120 [S69]. The largest commitment cited is UPS's, 199 million GGE through December 2030 [S40]; how much of it is new use is not told.
 

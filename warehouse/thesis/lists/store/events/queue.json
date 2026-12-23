@@ -3,7 +3,7 @@
  "key": "queue",
  "niche": "Projects that leave the interconnection queue",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/queue_try1.md",
   "docs/state/c930/reports/queue_try2.md",
@@ -11,6 +11,55 @@
   "docs/state/c950/event_faults_c945.json"
  ],
  "events": [
+  {
+   "date": "2026-12-21",
+   "what": "California's grid operator, CAISO, lists the projects that left its older study groups by name. The largest exit of 2026 was Jove Solar, a 2,000 MW solar and battery project in La Paz County, Arizona, withdrawn on 16 July 2026 at the developer's request, more than five years after it applied. Other large ones were Ranegras PVS (700 MW, 7 April), Yuha Desert Battery (600 MW, 28 May) and Descendant Ranch 1 (500 MW, 27 May), which had a signed agreement. The report leaves out Cluster 15 and later groups.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "California Independent System Operator (CAISO); Jove Solar; Ranegras PVS; Yuha Desert Battery; Descendant Ranch 1",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+     "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+     "page_age": "",
+     "passages": [
+      "Report Run Date: 12/21/2026 The California ISO Controlled Grid Generation Queue for All ... DESCENDANT RANCH 1 1496 4/11/2018 4/16/2018 WITHDRAWN 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500 Energy Only ... Executed IC Request ... JOVE SOLAR 2023 4/5/2021 4/15/2021 WITHDRAWN 7/16/2026 C14 Photovoltaic Stora Solar Batte 2042.40 2090.20 2000 Energy Only Off-Peak LA PAZ AZ ... IC Request ... RANEGRAS PVS 2025 4/7/2021 4/15/2021 WITHDRAWN 4/7/2026 C14 Storage Photo Batter Solar 718.81 718.81 700 Full Capacity ... YUHA DESERT BATTERY 2176 4/2/2021 4/15/2021 WITHDRAWN 5/28/2026 C14 Storage Batter 633.10 600 Energy Only"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Report Run Date: 12/21/2026 The California ISO Controlled Grid Generation Queue for All ... DESCENDANT RANCH 1 1496 4/11/2018 4/16/2018 WITHDRAWN 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500 Energy Only ... Executed IC Request ... JOVE SOLAR 2023 4/5/2021 4/15/2021 WITHDRAWN 7/16/2026 C14 Photovoltaic Stora Solar Batte 2042.40 2090.20 2000 Energy Only Off-Peak LA PAZ AZ ... IC Request ... RANEGRAS PVS 2025 4/7/2021 4/15/2021 WITHDRAWN 4/7/2026 C14 Storage Photo Batter Solar 718.81 718.81 700 Full Capacity ... YUHA DESERT BATTERY 2176 4/2/2021 4/15/2021 WITHDRAWN 5/28/2026 C14 Storage Batter 633.10 600 Energy Only",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The exits go on: the last one the report shows is dated 14 December 2026.",
+    "pages": [
+     "https://www.caiso.com/documents/publicqueuereport.pdf"
+    ],
+    "said": "Report Run Date: 12/21/2026 The California ISO Controlled Grid Generation Queue for All: Active ... WITHDRAWN 12/14/2026",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
   {
    "date": "2026-12-18",
    "what": "ERCOT told large loads in Batch Zero that it must have any withdrawal or cut by 5 p.m. on 29 January 2027 and will not extend the date. A load that asks later stays in the study as submitted, and can leave only after the study has allotted capacity, when part of its security is at risk. ERCOT also resumed approvals to switch on data centers, which it had paused after the governor's letter of 3 August 2026, for base loads that passed its check.",
@@ -215,18 +264,18 @@
    "parties": "Enverus; Grid Strategies",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+     "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
      "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
      "page_age": "",
      "passages": [
-      "AUSTIN, Texas, Dec. 16, 2026 /PRNewswire/ -- Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus, the Energy Performance Company."
+      "AUSTIN, Texas (Dec. 16, 2026) ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus, the Energy Performance Company. ... Enverus is a leading energy AI and technology company"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 1",
-      "day": "2026-12-22"
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -235,24 +284,24 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "AUSTIN, Texas, Dec. 16, 2026 /PRNewswire/ -- Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus, the Energy Performance Company.",
+   "said": "AUSTIN, Texas (Dec. 16, 2026) ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus, the Energy Performance Company. ... Enverus is a leading energy AI and technology company",
    "checked": {
-    "by": "second reader, queue 1",
-    "day": "2026-12-22"
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-12-16",
     "what": "Grid Strategies is now part of the Power & Renewables team of Enverus.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
     ],
     "said": "Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
-    "publisher": "Enverus",
+    "publisher": "Grid Strategies",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 1",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -645,6 +694,55 @@
     "checked": {
      "by": "second reader, queue 1",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12",
+   "what": "From July to December 2026 15 projects left CAISO's older study groups, for 4,810 MW (computed), by the days of withdrawal in its queue report (the report was run on 21 December). The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Independent System Operator (CAISO)",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+     "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+     "page_age": "",
+     "passages": [
+      "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 7/17/2026 C10 Photovoltaic Stora Solar Batte 200 200 200 ... 9/16/2026 C11 Storage Batter 124.30 120 ... 10/6/2026 C12 Storage Batter 354.88 350 ... 8/25/2026 C12 Storage Photo Batter Solar 360 360 360 ... 7/13/2026 C13 Storage Photo Batter Solar 84.8117 84.9957 80 ... 7/29/2026 C13 Storage Batter 256.8750 250 ... 7/13/2026 C14 Storage Batter 75.60 75 ... 11/9/2026 C14 Storage Batter 102.6720 100 ... 7/1/2026 C14 Storage Batter 79.5871 75 ... 7/16/2026 C14 Photovoltaic Stora Solar Batte 2042.40 2090.20 2000 ... 12/8/2026 C14 Photovoltaic Stora Solar Batte 153.50 153.50 150 ... 9/17/2026 C14 Storage Batter 300 300 ... 12/14/2026 C14 Storage Batter 213.5957 200 ... 8/12/2026 C14 Storage Batter 252 250 ... 7/16/2026 C14 Storage Batter 304.3999 300"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 7/17/2026 C10 Photovoltaic Stora Solar Batte 200 200 200 ... 9/16/2026 C11 Storage Batter 124.30 120 ... 10/6/2026 C12 Storage Batter 354.88 350 ... 8/25/2026 C12 Storage Photo Batter Solar 360 360 360 ... 7/13/2026 C13 Storage Photo Batter Solar 84.8117 84.9957 80 ... 7/29/2026 C13 Storage Batter 256.8750 250 ... 7/13/2026 C14 Storage Batter 75.60 75 ... 11/9/2026 C14 Storage Batter 102.6720 100 ... 7/1/2026 C14 Storage Batter 79.5871 75 ... 7/16/2026 C14 Photovoltaic Stora Solar Batte 2042.40 2090.20 2000 ... 12/8/2026 C14 Photovoltaic Stora Solar Batte 153.50 153.50 150 ... 9/17/2026 C14 Storage Batter 300 300 ... 12/14/2026 C14 Storage Batter 213.5957 200 ... 8/12/2026 C14 Storage Batter 252 250 ... 7/16/2026 C14 Storage Batter 304.3999 300",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "pages": [
+     "https://www.caiso.com/documents/publicqueuereport.pdf"
+    ],
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 7/17/2026 C10 Photovoltaic Stora Solar Batte 200 200 200",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1286,6 +1384,55 @@
    }
   },
   {
+   "date": "2026-09-30",
+   "what": "AES wrote off USD 128 million before tax in the first nine months of 2026 on US renewable projects that it judged no longer viable, after USD 132 million in the same months of 2025. When it gives a project up, it writes off all it has spent on developing it. The report does not say how many of these projects were waiting in an interconnection queue, or what part of the sum was queue deposits.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "AES",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm",
+     "title": "AES Corporation, quarterly report to 30 September 2026 (Form 10-Q)",
+     "page_age": "",
+     "passages": [
+      "AES Clean Energy Development has a pipeline of U.S. renewables projects that are in various stages of development and construction. In some cases, if development efforts are not successful, the Company may abandon a particular project, writing off all the intangible assets and capitalized development costs incurred. ... The Company recognized $128 million and $132 million of pre-tax asset impairment expense related to the write-off of projects that were determined to be no longer viable during the nine months ended September 30, 2026 and 2025, respectively."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "AES Clean Energy Development has a pipeline of U.S. renewables projects that are in various stages of development and construction. In some cases, if development efforts are not successful, the Company may abandon a particular project, writing off all the intangible assets and capitalized development costs incurred. ... The Company recognized $128 million and $132 million of pre-tax asset impairment expense related to the write-off of projects that were determined to be no longer viable during the nine months ended September 30, 2026 and 2025, respectively.",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "USD 90 million of it fell in the third quarter of 2026, mostly after a review of budgets and of projects still in development.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm"
+    ],
+    "said": "The $90 million of pre-tax impairment expense recorded during the three months ended September 30, 2026 was primarily related to a review of project budgets and the strategic evaluation of certain development-stage assets, resulting in the write-down of projects that no longer meet our investment criteria.",
+    "publisher": "The AES Corporation (SEC filing)",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-09-28",
    "what": "PJM began the first study phase of Cycle 1, the first cycle of its reformed interconnection process. Developers withdrew a group of requests in the days before, just ahead of the last day to leave without penalty, GridTracker reported. Gas made up the largest share of what left.",
    "kind": "market design or grid operator's rule",
@@ -1493,6 +1640,55 @@
     "checked": {
      "by": "second reader, queue 3p",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09-21",
+   "what": "The Midcontinent grid operator, MISO, asked FERC to change its rules so as to speed up what it calls its legacy queue. It filed the plan, the Legacy Queue Acceleration Proposal, on 21 September 2026 and asked that it take effect on 19 October.",
+   "kind": "market design or grid operator's rule",
+   "rank": 1,
+   "parties": "Midcontinent Independent System Operator (MISO); FERC",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19661.pdf",
+     "title": "Combined Notice of Filings #1, Federal Register, 25 September 2026",
+     "page_age": "",
+     "passages": [
+      "Docket Numbers: ER26-3813-000. ... Applicants: Midcontinent ... Independent System Operator, Inc. ... Tariff Amendment: 2026-09-21_Att X ... Legacy Queue ... Acceleration Proposal to be effective 10/ ... 19/2026. ... Filed Date: 9/21/26. ... Accession Number: 20260921-5258."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Docket Numbers: ER26-3813-000. ... Applicants: Midcontinent ... Independent System Operator, Inc. ... Tariff Amendment: 2026-09-21_Att X ... Legacy Queue ... Acceleration Proposal to be effective 10/ ... 19/2026. ... Filed Date: 9/21/26. ... Accession Number: 20260921-5258.",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-05",
+    "what": "Comments on the filing were due by 5 October 2026. FERC's answer was not found on any page that could be opened.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19661.pdf"
+    ],
+    "said": "Docket Numbers: ER26-3813-000. ... Filed Date: 9/21/26. ... Accession Number: 20260921-5258. ... Comment Date: 5 p.m. ET 10/5/26.",
+    "publisher": "Federal Energy Regulatory Commission, in the Federal Register",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1738,6 +1934,300 @@
     "checked": {
      "by": "second reader, queue_v10",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "BPA counted the exits in its North 1 area, in central Washington, after the first phase of its group study: 14 requests withdrew, and 21 remain, for 6,850 MW.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-NO1_P1-R1.pdf",
+     "title": "2025 Transition Cluster Study, North 1, Phase 1, Revision 1",
+     "page_age": "",
+     "passages": [
+      "September 2026 ... Withdrawals: G0639, G0732, G0744, G0760, G0761, G0817, G0819, G0820, G0914, G0915, G0954, G1010, G1043, G1047 ... It includes 21 total IRs seeking a total combined 6,850 MW of Interconnection Service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 2026 ... Withdrawals: G0639, G0732, G0744, G0760, G0761, G0817, G0819, G0820, G0914, G0915, G0954, G1010, G1043, G1047 ... It includes 21 total IRs seeking a total combined 6,850 MW of Interconnection Service",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Lower Columbia 1 area, in northern Oregon, after the first phase of its group study: 9 requests withdrew, and 15 remain, for 4,877 MW.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-LC1_P1-R1.pdf",
+     "title": "2025 Transition Cluster Study, Lower Columbia 1, Phase 1, Revision 1",
+     "page_age": "",
+     "passages": [
+      "September 2026 ... Withdrawals: G0699, G0728, G0795, G0797, G0838, G0839, G0946, G0989, G1041 ... It includes 15 total IRs seeking a total combined 4,877 MW of Interconnection Service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 2026 ... Withdrawals: G0699, G0728, G0795, G0797, G0838, G0839, G0946, G0989, G1041 ... It includes 15 total IRs seeking a total combined 4,877 MW of Interconnection Service",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Tri-Cities/Umatilla 1 area, in southeastern Washington and northern Oregon, after the first phase of its group study: 8 requests withdrew, and 15 remain, for 6,736 MW.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-TU1_P1-R1.pdf",
+     "title": "2025 Transition Cluster Study, Tri-Cities/Umatilla 1, Phase 1, Revision 1",
+     "page_age": "",
+     "passages": [
+      "September 2026 ... withdrawals of the following requests: G0778, G0834, G0854, G0855, G0872, G0965, G1012, and G1013. ... It includes 15 total IRs seeking a combined total of 6,736 MW of Interconnection Service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 2026 ... withdrawals of the following requests: G0778, G0834, G0854, G0855, G0872, G0965, G1012, and G1013. ... It includes 15 total IRs seeking a combined total of 6,736 MW of Interconnection Service",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Lower Columbia 2 area, in the Columbia Gorge, in Oregon and Washington, after the first phase of its group study: 4 requests withdrew, and 14 remain, for 4,123 MW.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-LC2_P1-R1.pdf",
+     "title": "2025 Transition Cluster Study, Lower Columbia 2, Phase 1, Revision 1",
+     "page_age": "",
+     "passages": [
+      "September 2026 ... withdrawals of the following requests: G0792, G0796, G0947 and G0948. ... It includes 14 total IRs seeking a total combined 4,123 MW of Interconnection Service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 2026 ... withdrawals of the following requests: G0792, G0796, G0947 and G0948. ... It includes 14 total IRs seeking a total combined 4,123 MW of Interconnection Service",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "BPA counted the exits in its Western Washington area, in Mason, Thurston and Cowlitz counties, after the first phase of its group study: 3 requests withdrew, and 4 remain, for 850 MW.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-WE1_P1-R1.pdf",
+     "title": "2025 Transition Cluster Study, Western Washington, Phase 1, Revision 1",
+     "page_age": "",
+     "passages": [
+      "September 2026 ... withdrawals of the following requests: G0973, G0921 and G0992. ... It includes 4 total IRs seeking combined 850 MW total Interconnection Service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 2026 ... withdrawals of the following requests: G0973, G0921 and G0992. ... It includes 4 total IRs seeking combined 850 MW total Interconnection Service",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-09",
+   "what": "BPA counted the exits in its South Oregon 1 area, in Crook and Lake counties, after the first phase of its group study: 17 requests withdrew, and 3 remain, for 980 MW.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-SO1_P1-R2.pdf",
+     "title": "2025 Transition Cluster Study, South Oregon 1, Phase 1, Revision 2",
+     "page_age": "",
+     "passages": [
+      "September 2026 PREPARED BY BPA Transmission Planning ... withdrawals of the following requests: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, and G1055. ... SO1 includes 3 total IRs seeking combined 980 MW total generation Interconnection Service"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "September 2026 PREPARED BY BPA Transmission Planning ... withdrawals of the following requests: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, and G1055. ... SO1 includes 3 total IRs seeking combined 980 MW total generation Interconnection Service",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2494,8 +2984,8 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v12",
-      "day": "2026-12-22"
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -2506,22 +2996,22 @@
    "read": "2026-12-22",
    "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement Author: Date: Jul 8, 2026",
    "checked": {
-    "by": "second reader, queue_v12",
-    "day": "2026-12-22"
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-08-10",
-    "what": "Active Impact Investments led the round, with Cisco Foundation, New Climate Ventures and CLAI Ventures among the others, CLAI Ventures said.",
+    "is": "final",
+    "date": "2026-07-08",
+    "what": "The company says that the round was oversubscribed. It does not name the investors there.",
     "pages": [
-     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
+     "https://www.piqenergy.com/article/piq-energy-raises"
     ],
-    "said": "The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
-    "publisher": "CLAI Ventures, an investor in Piq Energy",
+    "said": "Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck",
+    "publisher": "Piq Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3257,6 +3747,55 @@
    }
   },
   {
+   "date": "2026-06",
+   "what": "In June 2026 7 projects left CAISO's older study groups, for 1,865 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Independent System Operator (CAISO)",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+     "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+     "page_age": "",
+     "passages": [
+      "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 6/19/2026 C10 Wind Turbine Wind 400 400 ... 6/8/2026 C14 Storage Batter 400 400 ... 6/1/2026 C14 Storage Batter 120.62 100 ... 6/1/2026 C14 Storage Batter 365.12 300 ... 6/26/2026 C14 Storage Batter 100.90 65 ... 6/1/2026 C14 Storage Batter 312.96 300 ... 6/1/2026 C14 Storage Batter 312.96 300"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 6/19/2026 C10 Wind Turbine Wind 400 400 ... 6/8/2026 C14 Storage Batter 400 400 ... 6/1/2026 C14 Storage Batter 120.62 100 ... 6/1/2026 C14 Storage Batter 365.12 300 ... 6/26/2026 C14 Storage Batter 100.90 65 ... 6/1/2026 C14 Storage Batter 312.96 300 ... 6/1/2026 C14 Storage Batter 312.96 300",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "pages": [
+     "https://www.caiso.com/documents/publicqueuereport.pdf"
+    ],
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 6/19/2026 C10 Wind Turbine Wind 400 400",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-05-21",
    "what": "FERC denied the complaint of Gaston Green Acres Solar (23 MW) and Bethel NC Hwy 11 Solar (70 MW), two companies of the SunEnergy1 group, who sought to leave PJM's interconnection queue without penalty after a restudy raised their grid upgrade costs. Gaston's rose 75.3%, from USD 9,145,122 to USD 16,030,381, and Bethel's 57.7%, from USD 24,649,633 to USD 38,874,396. That is about USD 697 per kW for Gaston and USD 555 per kW for Bethel (computed). PJM said that the rise came from the exit of other projects. FERC said that the two chose to stay, knowing the risks.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -3502,25 +4041,25 @@
    }
   },
   {
-   "date": "2026-04-27",
-   "what": "The Interior Department agreed with two offshore wind developers to end their federal leases, on the model of its earlier deal with TotalEnergies. Global Infrastructure Partners, part of BlackRock, is to be repaid its bid for the Bluepoint Wind lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
-   "parties": "US Department of the Interior; Global Infrastructure Partners; Bluepoint Wind; Golden State Wind",
+   "date": "2026-05",
+   "what": "In May 2026 12 projects left CAISO's older study groups, for 3,070 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Independent System Operator (CAISO)",
    "sources": [
     {
-     "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
-     "title": "Interior Announces Two Historic Agreements to Promote Affordable, Reliable Energy",
+     "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+     "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
      "page_age": "",
      "passages": [
-      "two additional separate agreements to promote U.S. energy security and affordability following the model of its recent deal with TotalEnergies. ... Global Infrastructure Partners, a part of BlackRock, has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse the company’s bid payment in the amount invested in the LNG project. ... Morro Bay Wind Energy Area, California ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast."
+      "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500 ... 5/13/2026 C12 Storage Batter 200 200 ... 5/21/2026 C13 Storage Batter 52 50 ... 5/14/2026 C14 Storage Batter 256.29 250 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 410 411.3018 400 ... 5/28/2026 C14 Storage Batter 30.80 30 ... 5/26/2026 C14 Storage Photo Batter Solar 430.1920 430.1920 300 ... 5/27/2026 C14 Storage Batter 200 200 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 223.33 110.87 220 ... 5/28/2026 C14 Storage Batter 71.30 70 ... 5/28/2026 C14 Storage Batter 633.10 600 ... 5/14/2026 C14 Storage Batter 256 250"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 3p",
-      "day": "2026-12-22"
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -3529,10 +4068,59 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "two additional separate agreements to promote U.S. energy security and affordability following the model of its recent deal with TotalEnergies. ... Global Infrastructure Partners, a part of BlackRock, has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse the company’s bid payment in the amount invested in the LNG project. ... Morro Bay Wind Energy Area, California ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast.",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500 ... 5/13/2026 C12 Storage Batter 200 200 ... 5/21/2026 C13 Storage Batter 52 50 ... 5/14/2026 C14 Storage Batter 256.29 250 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 410 411.3018 400 ... 5/28/2026 C14 Storage Batter 30.80 30 ... 5/26/2026 C14 Storage Photo Batter Solar 430.1920 430.1920 300 ... 5/27/2026 C14 Storage Batter 200 200 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 223.33 110.87 220 ... 5/28/2026 C14 Storage Batter 71.30 70 ... 5/28/2026 C14 Storage Batter 633.10 600 ... 5/14/2026 C14 Storage Batter 256 250",
    "checked": {
-    "by": "second reader, queue 3p",
-    "day": "2026-12-22"
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "pages": [
+     "https://www.caiso.com/documents/publicqueuereport.pdf"
+    ],
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-04-27",
+   "what": "The Interior Department agreed with two offshore wind developers to end their federal leases, on the model of its earlier deal with TotalEnergies. Bluepoint Wind belongs half to Global Infrastructure Partners, part of BlackRock, and half to Ocean Winds. Global Infrastructure Partners is to be repaid the bid for its lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, is also half owned by Ocean Winds. It can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "US Department of the Interior; Global Infrastructure Partners; Ocean Winds; Bluepoint Wind; Golden State Wind",
+   "sources": [
+    {
+     "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+     "title": "Interior Announces Two Historic Agreements to Promote Affordable, Reliable Energy",
+     "page_age": "",
+     "passages": [
+      "following the model of its recent deal with TotalEnergies. ... Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind. ... has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse ... California ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "following the model of its recent deal with TotalEnergies. ... Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind. ... has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse ... California ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast.",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -3545,8 +4133,8 @@
     "publisher": "State of New York and seven other states (their complaint)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 3p",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3709,6 +4297,55 @@
     "checked": {
      "by": "second reader, queue 2",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-04",
+   "what": "In April 2026 9 projects left CAISO's older study groups, for 2,625 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Independent System Operator (CAISO)",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+     "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+     "page_age": "",
+     "passages": [
+      "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 4/7/2026 C14 Storage Batter 203.6990 200 ... 4/7/2026 C14 Storage Batter 151.7416 150 ... 4/20/2026 C14 Storage Batter 100.90 100 ... 4/20/2026 C14 Storage Batter 201.80 200 ... 4/7/2026 C14 Storage Photo Batter Solar 718.81 718.81 700 ... 4/27/2026 C14 Storage Batter 408.12 400 ... 4/23/2026 C14 Storage Batter 410.76 400 ... 4/7/2026 C14 Storage Batter 213.5487 200 ... 4/7/2026 C14 Photovoltaic Stora Solar Batte 286.13 286.13 275"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 4/7/2026 C14 Storage Batter 203.6990 200 ... 4/7/2026 C14 Storage Batter 151.7416 150 ... 4/20/2026 C14 Storage Batter 100.90 100 ... 4/20/2026 C14 Storage Batter 201.80 200 ... 4/7/2026 C14 Storage Photo Batter Solar 718.81 718.81 700 ... 4/27/2026 C14 Storage Batter 408.12 400 ... 4/23/2026 C14 Storage Batter 410.76 400 ... 4/7/2026 C14 Storage Batter 213.5487 200 ... 4/7/2026 C14 Photovoltaic Stora Solar Batte 286.13 286.13 275",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "pages": [
+     "https://www.caiso.com/documents/publicqueuereport.pdf"
+    ],
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 4/7/2026 C14 Storage Batter 203.6990 200",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -4007,6 +4644,55 @@
    }
   },
   {
+   "date": "2026-03",
+   "what": "From January to March 2026 9 projects left CAISO's older study groups, for 1,509 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "California Independent System Operator (CAISO)",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+     "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+     "page_age": "",
+     "passages": [
+      "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 3/9/2026 C08 Wind Turbine Wind 206 200 ... 2/9/2026 C13 Storage Batter 675 220 ... 1/7/2026 C13 Storage Batter 407 400 ... 2/13/2026 C14 Storage Batter 50.50 49.20 ... 1/14/2026 C14 Storage Batter 213.55 200 ... 3/24/2026 C14 Photovoltaic Stora Solar Batte 131.43 65.47 130 ... 3/4/2026 C14 Photovoltaic Stora Solar Batte 163.2680 163.2680 160 ... 2/13/2026 C14 Storage Batter 51.40 50 ... 2/4/2026 C14 Storage Batter 102.04 100"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 3/9/2026 C08 Wind Turbine Wind 206 200 ... 2/9/2026 C13 Storage Batter 675 220 ... 1/7/2026 C13 Storage Batter 407 400 ... 2/13/2026 C14 Storage Batter 50.50 49.20 ... 1/14/2026 C14 Storage Batter 213.55 200 ... 3/24/2026 C14 Photovoltaic Stora Solar Batte 131.43 65.47 130 ... 3/4/2026 C14 Photovoltaic Stora Solar Batte 163.2680 163.2680 160 ... 2/13/2026 C14 Storage Batter 51.40 50 ... 2/4/2026 C14 Storage Batter 102.04 100",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "pages": [
+     "https://www.caiso.com/documents/publicqueuereport.pdf"
+    ],
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 3/9/2026 C08 Wind Turbine Wind 206 200",
+    "publisher": "California ISO",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-02-09",
    "what": "The Bonneville Power Administration (BPA), a federal power agency and grid operator in the Pacific Northwest, presented the first results of its Transition Cluster, a study of interconnection requests as one group. The group held 167 requests for 60,499 MW in 11 areas. Western Oregon had 29 of them, for 6,460 MW, and an area called South Oregon 2 had 8, for 2,700 MW.",
    "kind": "record or published count",
@@ -4052,6 +4738,55 @@
     "checked": {
      "by": "second reader, queue 1",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-02-09",
+   "what": "Two of the 11 areas in the first group study of the Bonneville Power Administration (BPA), Western Oregon and South Oregon 2, began 2026 with 37 requests for 9,160 MW together (computed). The whole group had 167 requests.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf",
+     "title": "Transition Cluster, Phase One Review Meeting, 9 February 2026",
+     "page_age": "",
+     "passages": [
+      "Customer Review Period Meeting February 9, 2026 ... GRAND TOTAL 167 60,499 -41,567 59 ... South2 8 2,700 -1,700 2 ... WestOR 29 6,460 -4,040 10 ... 11 Cluster Areas"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "Customer Review Period Meeting February 9, 2026 ... GRAND TOTAL 167 60,499 -41,567 59 ... South2 8 2,700 -1,700 2 ... WestOR 29 6,460 -4,040 10 ... 11 Cluster Areas",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "Every request in both areas has withdrawn.",
+    "pages": [
+     "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process"
+    ],
+    "said": "167 Transition Requests were evaluated in the Phase One Cluster Study ... (SO2) South Oregon 2 [All Requests Withdrawn] ... (WE2) Western OR [All Requests Withdrawn] ... Current Status (Last Updated: 12/02/26)",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -4448,6 +5183,55 @@
    }
   },
   {
+   "date": "2025-12",
+   "what": "Five requests of 1,300 MW each (G1051 to G1055) stood in the first group study of the Bonneville Power Administration (BPA), its list of December 2025 shows. The list gives queue numbers and not the developers' names.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Bonneville Power Administration (BPA)",
+   "sources": [
+    {
+     "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-1-Cost-Estimate.pdf",
+     "title": "Interconnection Customer's share of the Phase One Cluster Study of the Transition Cluster",
+     "page_age": "",
+     "passages": [
+      "share of the Phase One Cluster Study of the Transition Cluster (revised December 2025) ... G1051 1300 $68,214.71 G1052 1300 $68,214.71 G1053 1300 $68,214.71 G1054 1300 $68,214.71 G1055 1300 $68,214.71"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "share of the Phase One Cluster Study of the Transition Cluster (revised December 2025) ... G1051 1300 $68,214.71 G1052 1300 $68,214.71 G1053 1300 $68,214.71 G1054 1300 $68,214.71 G1055 1300 $68,214.71",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "All five have withdrawn, BPA wrote in September 2026. They were in the South Oregon 1 area, where 17 requests left and three remain.",
+    "pages": [
+     "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-SO1_P1-R2.pdf"
+    ],
+    "said": "September 2026 PREPARED BY BPA Transmission Planning ... withdrawals of the following requests: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, and G1055. ... SO1 includes 3 total IRs seeking combined 980 MW total generation",
+    "publisher": "Bonneville Power Administration",
+    "read": "2026-12-22",
+    "checked": {
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2025-10-01",
    "what": "BPA's charge for leaving its interconnection queue took effect with its transmission rates of 1 October 2025, which FERC had approved on an interim basis. A project that leaves during its facilities study pays 10% of its share of the estimated grid upgrades, and one that leaves after signing a funded agreement, or is never built, pays 20%. The charge is capped at USD 5 million for the present transition group. Nothing is owed if the exit does not materially change the cost or timing of another request, or if the project's own upgrade cost rose by more than 40% from one cluster study report to the next, counted between the last two before it leaves, or by more than 100% from the last cluster report to the facilities study. BPA may also waive the charge for good cause.",
    "kind": "market design or grid operator's rule",
@@ -4514,8 +5298,8 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -4526,22 +5310,22 @@
    "read": "2026-12-22",
    "said": "NEW YORK, NY, AUGUST 6, 2025 ... private equity funds affiliated with Blackstone (\"Blackstone\") have entered into a definitive agreement to acquire Enverus, a premier data analytics energy intelligence platform, from Hellman & Friedman and Genstar Capital.",
    "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-12-16",
     "what": "Enverus's chief executive spoke in December 2026 of the last year with the backing of Blackstone. No notice of the closing was found.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
     ],
-    "said": "specifically in the last year with the backing of Blackstone",
-    "publisher": "Enverus",
+    "said": "(Dec. 16, 2026) ... said Manuj Nikhanj, CEO of Enverus. ... specifically in the last year with the backing of Blackstone",
+    "publisher": "Grid Strategies",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
+     "by": "second reader, queue 4",
+     "day": "2026-12-23"
     }
    }
   },
@@ -4592,6 +5376,43 @@
      "by": "second reader, queue 2b",
      "day": "2026-12-22"
     }
+   }
+  },
+  {
+   "date": "2024-05-09",
+   "what": "ThinkLabs AI came out of General Electric (GE). Its own news page carries reports of May and June 2024 that call it a spinout of GE and a spinoff of GE Vernova, and that give it USD 5 million of seed money and a strategic relationship with GE Vernova.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "ThinkLabs AI; GE Vernova",
+   "sources": [
+    {
+     "url": "https://thinklabs.ai/news?58806ce6_page=3",
+     "title": "ThinkLabs AI, news",
+     "page_age": "",
+     "passages": [
+      "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-22",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-22",
+   "law": false,
+   "read": "2026-12-22",
+   "said": "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova.",
+   "checked": {
+    "by": "second reader, queue 4",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "not known"
    }
   }
  ],
@@ -4668,6 +5489,7 @@
  ],
  "passes": [],
  "gaps": [
+  "2024-05-09 ThinkLabs AI came out of General Electric (GE). Its: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

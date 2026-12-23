@@ -1,0 +1,294 @@
+{
+ "by": "second reader, queue 4",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": "Note: the lease is given up; the page says nothing of an interconnection queue."
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": "Note: the site is undated and its last news is of June 2024. The Interior Department's release of April 2026 confirms Ocean Winds' half; it does not name Reventus."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": "Note: the page says nothing of an interconnection queue."
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "Note: the release says joins and does not say acquired or give terms, but its chief executive's words speak of acquisitions."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": "Note: the page of August 2025 is an agreement. The words of Enverus's chief executive of 16 December 2026, the last year with the backing of Blackstone, agree with it; no closing notice was found."
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": "Note: the page of August 2025 is an agreement. The words of Enverus's chief executive of 16 December 2026, the last year with the backing of Blackstone, agree with it; no closing notice was found."
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": "Note: the page is of May 2025. The company's own news page, read today, lists nothing on a sale or a new owner."
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.round": {
+   "mark": "right",
+   "why": "Note: the page is of May 2025. The company's own news page, read today, lists no later round."
+  },
+  "c8.role": {
+   "mark": "right",
+   "why": "Note: the company also calls itself a grid code consulting firm; the software comes with its engineers' work."
+  },
+  "c8.status": {
+   "mark": "right",
+   "why": "Note: the page is of September 2025. The company's own pages, read today, say nothing of a sale or a new owner."
+  },
+  "c8.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c8.round": {
+   "mark": "right",
+   "why": "Note: the page is of September 2025. The company's own pages, read today, name no later round."
+  },
+  "c9.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c9.owner": {
+   "mark": "wrong",
+   "why": "Active Impact Investments is right, but the last clause is not: Piq's own news page (piqenergy.com/article), which opens, names a second investor under 10 August 2026, CLAI Ventures invests in PIQ Energy. Add it and drop the clause that no other holder is named."
+  },
+  "c9.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": "Note: in the notice the filing is described as a section 205(d) rate filing. The words Tariff Amendment in the quoted passage belong to other dockets in the next column; the claim does not use them."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "Note: the day asked for, 19 October 2026, is past. FERC's pages refused the reader, so whether it has answered is not known; the cell says so."
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The facts are right but the day is not: what followed is the Series A, and the company's own news page (thinklabs.ai/news?58806ce6_page=2) dates it 31 March 2026. 22 December 2026 is only the day the About page was read, and that page gives no date."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": "Note: read again. Of the 52 exits dated 2026 the next largest is 700 MW. That Cluster 15 is left out is seen from its absence; the report does not say it in words."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "Note: counted again. All five numbers are in the report's list of 17 withdrawals."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "Note: counted again from the numbers in both versions of the report: 34 at first, 14 gone, 21 left. The sum closes because G1039 moved here from the Tri-Cities/Umatilla 1 area. The report's text prints G0920 once where its cover has G0820; the cover is right."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "Note: counted again: 24 at first, 9 gone, 15 left."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": "Note: counted again: 24 at first, 8 gone, 15 left. The one missing, G1039, did not withdraw: it is in the North 1 area's report now."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "Note: counted again: 18 at first, 4 gone, 14 left."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": "Note: counted again: 7 at first, 3 gone, 4 left."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": "Note: counted again from the whole report: 9 projects, 1,509.2 MW. The five periods together hold all 52 exits dated 2026, for 13,879.2 MW."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "Note: counted again from the whole report: 9 projects, 2,625 MW. The five periods together hold all 52 exits dated 2026, for 13,879.2 MW."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": "Note: counted again from the whole report: 12 projects, 3,070 MW. The five periods together hold all 52 exits dated 2026, for 13,879.2 MW."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": "Note: counted again from the whole report: 7 projects, 1,865 MW. The five periods together hold all 52 exits dated 2026, for 13,879.2 MW."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": "Note: counted again from the whole report: 15 projects, 4,810 MW. The five periods together hold all 52 exits dated 2026, for 13,879.2 MW."
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": "Note: the area reports list the same 29 and 8 requests by number."
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": "Note: with the six areas of e7 to e11 and e18 (55 exits) these 37 make 92 different requests, all of them in the list of 167. The three one-request areas have no later report, so 92 is a least number."
+  },
+  "e18": {
+   "mark": "right",
+   "why": "Note: counted again: 20 at first, 17 gone, 3 left."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": "Note: what the software does is on the company's home page, not in this announcement."
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

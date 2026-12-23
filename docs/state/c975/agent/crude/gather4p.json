@@ -1,0 +1,391 @@
+{
+ "key": "crude",
+ "niche": "US crude oil exports",
+ "geography": "United States",
+ "by": "editor, crude 4p",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "Kpler",
+   "role": {
+    "value": "Sells data and analysis on physical trade, energy included, and tracks ships; it bought the vessel tracker MarineTraffic in 2023.",
+    "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "said": "Kpler, a leading provider of global physical trade intelligence data and analytics ... developing new solutions for customers across energy, trading, insurance, maritime, logistics, the public sector, and beyond. ... including MarineTraffic, the globally recognised vessel tracking platform acquired in 2023.",
+    "publisher": "Sixth Street (release)",
+    "as_of": "2026-11-20"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
+    "said": "management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company",
+    "publisher": "Sixth Street (release)"
+   },
+   "owner": {
+    "value": "Its founders and management, who keep the majority, with Sixth Street and Insight Partners",
+    "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
+    "said": "it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company. ... François Cazor and Jean Maynier, Kpler founders",
+    "publisher": "Sixth Street (release)",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-11-20",
+    "kind": "Purchase of shares by a new investor",
+    "amount": "over USD 1.5bn",
+    "investors": "Sixth Street",
+    "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company.",
+    "publisher": "Sixth Street (release)"
+   }
+  },
+  {
+   "name": "Enbridge",
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526450714/enb-20260930.htm",
+    "said": "Common Shares ENB New York Stock Exchange",
+    "publisher": "Enbridge (10-Q)",
+    "ticker": "NYSE: ENB"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {
+    "role": "the store holds this cell already, on a page that stays open"
+   }
+  },
+  {
+   "name": "S&P Global",
+   "role": {
+    "value": "Through Platts, is one of a handful of firms that assess the Dated Brent price. Since 2023 most assessments of Brent take in WTI priced at Midland, a US crude.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67544",
+    "said": "Slow declines in production of these crude oil grades led most Brent price assessments to devise methods to incorporate West Texas Intermediate (WTI), priced at Midland in the United States, into the basket of Brent crude oil grades in 2023. ... A handful of firms produce price assessments of the Dated Brent price, including S&P Platts, Argus, and Reuters.",
+    "publisher": "EIA",
+    "as_of": "2026-04-24"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {
+    "status": "the store holds this cell already, on a page that stays open"
+   }
+  },
+  {
+   "name": "Argus Media",
+   "role": {
+    "value": "Reports the index prices of crude at Midland and Houston, which Enterprise Products, an exporter of crude, uses in its own accounts of prices.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm",
+    "said": "Midland and Houston crude oil prices are based on commercial index prices as reported by Argus.",
+    "publisher": "Enterprise Products Partners (10-Q)",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/01642534",
+    "said": "Company status Active Company type Private limited Company",
+    "publisher": "Companies House (United Kingdom)"
+   },
+   "owner": {
+    "value": "Adrian Binks, who since February 2024 holds 75% or more of Fleet Finco Limited. By the same register Fleet Finco stands at the head of the companies that hold Argus Media Limited: Fleet Midco, Fleet Midco I, Fleet Midco II and Fleet Bidco, each held by 75% or more by the one before it",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/10201446/persons-with-significant-control",
+    "said": "Mr Mark Adrian Binks ... Notified on 21 February 2024 ... Ownership of shares – 75% or more",
+    "publisher": "Companies House (United Kingdom)",
+    "as": "owner",
+    "chain": [
+     "https://find-and-update.company-information.service.gov.uk/company/01642534/persons-with-significant-control",
+     "https://find-and-update.company-information.service.gov.uk/company/10136815/persons-with-significant-control",
+     "https://find-and-update.company-information.service.gov.uk/company/10201754/persons-with-significant-control",
+     "https://find-and-update.company-information.service.gov.uk/company/10201437/persons-with-significant-control",
+     "https://find-and-update.company-information.service.gov.uk/company/10136400/persons-with-significant-control",
+     "https://find-and-update.company-information.service.gov.uk/company/10201446/persons-with-significant-control"
+    ]
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   }
+  },
+  {
+   "name": "Energy Transfer",
+   "role": {
+    "value": "Owns the Nederland terminal in Texas, with over 30 million barrels of storage, three ship docks and three barge berths that can load crude for other countries, and a Houston terminal with five deep-water docks on the Ship Channel that can load Suezmax tankers. Its buying and selling of crude serves markets mainly in the US Midcontinent.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+    "said": "to service crude oil markets principally in the Midcontinent United States ... The terminal currently has a total storage capacity of over 30 MMBbls ... The Nederland Terminal can deliver crude oil and other petroleum products via pipeline, barge and ship. The terminal has three ship docks and three barge berths that are capable of delivering crude oils for international transport. ... The Houston Terminal consists of storage tanks located on the Houston Ship Channel ... This facility has five deep-water ship docks on the Houston Ship Channel capable of loading and unloading Suezmax cargo vessels",
+    "publisher": "Energy Transfer (10-K)",
+    "as_of": "2025-12-31"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {
+    "status": "the store holds this cell already, on a page that stays open"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-06-03",
+   "what": "Sixth Street agreed to put over USD 1 billion into Kpler, which sells data on physical trade and tracks ships, for a minority of the company. Its management keeps the majority, Insight Partners stays and Five Arrows sells out.",
+   "kind": "private round or project finance",
+   "parties": "Kpler; Sixth Street; Insight Partners; Five Arrows",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
+   "title": "Kpler Announces Strategic Growth Equity Investment from Sixth Street",
+   "said": "June 3, 2026 ... it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company.",
+   "publisher": "Sixth Street (release)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "The investment was completed: Sixth Street acquired over USD 1.5 billion of shares in the company, and Five Arrows is out.",
+    "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "said": "November 20, 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. ... Five Arrows has exited its investment.",
+    "publisher": "Sixth Street (release)"
+   }
+  },
+  {
+   "gap": "The Federal Trade Commission asked Enbridge for more information in its review",
+   "date": "2026-11-23",
+   "what": "The Federal Trade Commission asked Enbridge for more information in its review of Enbridge's purchase of the crude oil business of Tallgrass Energy.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Trade Commission; Enbridge; Tallgrass Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133818/tm2630833d4_ex99-1.htm",
+   "title": "Enbridge release on its dividend and guidance for 2027 (8-K, exhibit 99.1)",
+   "said": "On November 23, the U.S. Federal Trade Commission (FTC) issued a request to Enbridge for additional information in connection with FTC’s review of Enbridge’s proposed acquisition of Tallgrass Energy LP’s (Tallgrass) crude oil business.",
+   "publisher": "Enbridge (8-K)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The purchase waits on the commission's clearance. The companies now expect to close late in the first quarter of 2027 or early in the second.",
+    "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133818/tm2630833d4_ex99-1.htm",
+    "said": "Enbridge and Tallgrass now expect the proposed transaction to close in late Q1/27 or early Q2/27, subject to clearance from the FTC under the Hart-Scott-Rodino Antitrust Improvements Act of 1976 and other customary closing conditions.",
+    "publisher": "Enbridge (8-K)"
+   }
+  },
+  {
+   "gap": "Enbridge agreed to buy the crude oil business of Tallgrass Energy, whose Pony",
+   "date": "2026-09-09",
+   "what": "Enbridge agreed to buy the crude oil business of Tallgrass Energy, whose Pony Express pipeline runs from the Rockies to Cushing, for $2.55 billion.",
+   "kind": "acquisition or merger",
+   "parties": "Enbridge, Tallgrass Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926106344/tm2624881d6_ex99-1.htm",
+   "title": "Enbridge to Acquire Tallgrass' Crude Transportation Business",
+   "said": "it has entered into a definitive agreement with wholly-owned subsidiaries of Tallgrass Energy, LP (“Tallgrass”) to acquire its crude oil business which includes ... 75% of Pony Express Pipeline (Pony Express), a 1,050-mile, ~460 kbpd crude system connecting Rockies production to Cushing, OK ... Under the agreement, Enbridge will acquire the business for cash consideration of U.S.$2.55 billion",
+   "publisher": "Enbridge (8-K)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-02",
+    "what": "The Federal Trade Commission asked for more information on 23 November, and the companies now expect to close late in the first quarter of 2027 or early in the second.",
+    "url": "https://www.sec.gov/Archives/edgar/data/895728/000110465926133818/tm2630833d4_ex99-1.htm",
+    "said": "On November 23, the U.S. Federal Trade Commission (FTC) issued a request to Enbridge for additional information in connection with FTC’s review of Enbridge’s proposed acquisition of Tallgrass Energy LP’s (Tallgrass) crude oil business. ... Enbridge and Tallgrass now expect the proposed transaction to close in late Q1/27 or early Q2/27",
+    "publisher": "Enbridge (8-K)"
+   }
+  },
+  {
+   "gap": "Enbridge agreed to buy Salt Creek Midstream's crude gathering business in the Permian",
+   "date": "2026-08-26",
+   "what": "Enbridge agreed to buy Salt Creek Midstream's crude gathering business in the Permian for $600 million.",
+   "kind": "acquisition or merger",
+   "parties": "Enbridge, Salt Creek Midstream",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.enbridge.com/media-center/news/details?id=123886&lang=en",
+   "title": "Enbridge to Extend Permian Export Value Chain with Acquisition of Salt Creek Midstream's Crude Gathering Business",
+   "said": "definitive agreement to acquire Salt Creek Midstream's crude oil gathering business, comprising 100% of the Orla and Wink North systems and a 50% interest in the Delaware Crossing (DCX) system for cash consideration of US$600 million",
+   "publisher": "Enbridge",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-09",
+    "what": "Enbridge closed the purchase on 9 October. It paid about USD 625 million in cash.",
+    "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526450714/enb-20260930.htm",
+    "said": "On October 9, 2026, through a wholly-owned subsidiary, we acquired from Salt Creek Midstream (Salt Creek) all of the membership interests of FS Crude Holdings, LLC (FS Crude) for total cash consideration of approximately $892 million (US$625 million)",
+    "publisher": "Enbridge (10-Q)"
+   }
+  },
+  {
+   "gap": "Enbridge's Gulf Coast pipelines and terminals, which include Gray Oak, Cactus II and the",
+   "date": "2026-11-06",
+   "what": "Enbridge's Gulf Coast pipelines and terminals, which include Gray Oak, Cactus II and the Ingleside export terminal, earned CAD 1,304 million before interest, tax and depreciation in the first nine months of 2026, against 1,496 million a year before. The group also holds pipelines elsewhere, and its figure is not split.",
+   "kind": "record or published count",
+   "parties": "Enbridge",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526450711/enb-ex99_1.htm",
+   "title": "Enbridge results for the third quarter of 2026 (8-K, exhibit 99.1)",
+   "said": "(unaudited; millions of Canadian dollars) ... Gulf Coast & Other Systems3 417 424 1,304 1,496 Adjusted EBITDA4 ... 3 Consists of Gray Oak Pipeline, Cactus II Pipeline, Enbridge Ingleside Energy Center, Southern Lights, Bakken System, and others.",
+   "publisher": "Enbridge (8-K)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-06",
+    "what": "In the third quarter alone it was CAD 417 million, against 424 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/895728/000119312526450711/enb-ex99_1.htm",
+    "said": "(unaudited; millions of Canadian dollars) ... Gulf Coast & Other Systems3 417 424 1,304 1,496",
+    "publisher": "Enbridge (8-K)"
+   }
+  },
+  {
+   "gap": "WTI Midland, a US crude, began to count in Dated Brent, the price that",
+   "date": "2026-04-24",
+   "what": "The Energy Information Administration set out how a US crude came into the price of Brent: as the North Sea grades ran down, most assessments of Brent took WTI priced at Midland into the basket in 2023.",
+   "kind": "other",
+   "parties": "Energy Information Administration; S&P Platts; Argus; Reuters",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67544",
+   "title": "Brent crude oil spot prices surge past futures price in April",
+   "said": "Slow declines in production of these crude oil grades led most Brent price assessments to devise methods to incorporate West Texas Intermediate (WTI), priced at Midland in the United States, into the basket of Brent crude oil grades in 2023.",
+   "publisher": "EIA",
+   "state": {
+    "is": "final",
+    "date": "2026-04-24",
+    "what": "Dated Brent is the spot price of a cargo loaded at one of a handful of North Sea terminals, or of a WTI cargo delivered at Rotterdam, on a given date.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=67544",
+    "said": "Dated Brent typically refers to the Brent crude oil spot market and reflects trading and pricing for a given cargo of crude oil as it is loaded from a handful of North Sea terminals (or a WTI cargo delivered on a CIF basis at Rotterdam) on a specific date.",
+    "publisher": "EIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-09",
+   "what": "DHT Holdings said that in the third quarter it had let two very large crude carriers for three years each: one built in 2015 at USD 75,000 a day and one built in 2016 at USD 100,000 a day.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "DHT Holdings",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+   "title": "DHT Holdings, Inc. Third Quarter 2026 Results",
+   "said": "In the third quarter, the Company entered into 3-year time charter agreements for the VLCCs DHT Jaguar, built in 2015, and DHT Panther, built in 2016. The vessels were fixed at rates of $75,000 per day and $100,000 per day, respectively, under contracts concluded with global energy companies.",
+   "publisher": "DHT Holdings (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-09",
+    "what": "Both hires have begun, one in September and one in October 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+    "said": "The charter for DHT Jaguar commenced in September 2026, while the charter for DHT Panther commenced in October 2026.",
+    "publisher": "DHT Holdings (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11",
+   "what": "DHT Holdings ordered one more very large crude carrier from Hanwha Ocean, for delivery in April 2029. It already had one on order for delivery in August 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "DHT Holdings; Hanwha Ocean",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1331284/000114036126042813/ef20080524_ex99-1.htm",
+   "title": "DHT Holdings, Inc. Third Quarter 2026 Results",
+   "said": "In November 2026, the Company entered into an agreement with Hanwha Ocean Co., Ltd. for the construction of a VLCC. The vessel is scheduled for delivery in April 2029 and will be a sister vessel to the two VLCCs delivered to the Company in the first quarter of 2026, as well as the VLCC newbuilding scheduled for delivery in August 2028.",
+   "publisher": "DHT Holdings (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-08",
+    "what": "DHT then bought ten companies, each with a contract for one more very large crude carrier.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/ex99-1.htm",
+    "said": "it has completed the acquisition of ten companies, each being party to a contract for the construction of a VLCC, from Quantum Crude Tankers (“QCT”), an affiliate of Eastern Pacific Shipping (“EPS”).",
+    "publisher": "DHT Holdings (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-26",
+   "what": "International Seaways reported revenue of USD 36,476 thousand from lightering, the transfer of cargo between ships, in 2025. It did 329 jobs in which it gave support only and four in which it also gave the smaller ship.",
+   "kind": "record or published count",
+   "parties": "International Seaways",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926020113/insw-20251231x10k.htm",
+   "title": "International Seaways, 10-K for 2025",
+   "said": "Voyage charter revenues from lightering services ​ ​ 36,476 ... In full-service STS lightering, we provide the lightering vessel, usually an Aframax tanker, in addition to the personnel and equipment to facilitate the transferring of cargo. ... with 329 service support only lighterings and four full-service lighterings being performed during 2025",
+   "publisher": "International Seaways (10-K)",
+   "state": {
+    "is": "final",
+    "date": "2026-02-26",
+    "what": "That was fewer than in 2024, when it did 459 with support only and six with the ship; the business earned USD 7.8 million before depreciation and general costs, against 23.3 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926020113/insw-20251231x10k.htm",
+    "said": "operating income for the Crude Tankers Lightering business was $7.8 million for 2025 compared to $23.3 million for 2024. The decrease reflects decreased activity levels year-over-year, with 329 service support only lighterings and four full-service lighterings being performed during 2025 compared to the 459 service support only lighterings and six full-service lightering that were performed during 2024.",
+    "publisher": "International Seaways (10-K)"
+   }
+  },
+  {
+   "gap": "A federal appeals court vacated the decision by which the government had approved",
+   "date": "2026-08-12",
+   "what": "A federal appeals court vacated the decision by which the government had approved the Texas GulfLink crude export port in 2025, and sent the application back. The law allows only one deepwater port to an application area, and the area, which must take in the port's pipeline, would have crossed the planned pipeline of another port, SPOT. The court wrote that filling the largest ships from smaller ones at sea adds loading time, traffic and expense, so that oil companies prefer a deepwater port.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Court of Appeals for the Fifth Circuit; Maritime Administration; Texas GulfLink; SPOT",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-60202-CV0.pdf",
+   "title": "Citizens for Clean Air and Clean Water in Brazoria County v. US Department of Transportation, No. 25-60202",
+   "said": "Because reverse lightering increases loading time, vessel traffic, and expenses, oil companies prefer to load VLCCs from a deepwater port. ... In 2025, the Secretary approved Intervenor Texas GulfLink, LLC’s application to construct a deepwater port ... The DWPA requires an application area to include a proposed deepwater port’s pipelines. ... Texas GulfLink’s application area, properly drawn, would have intersected with SPOT’s planned pipeline; thus, MARAD’s ROD approving Texas GulfLink’s application violated the DWPA’s requirement that only one deepwater port be approved per application area. Accordingly, we GRANT the petition for review, VACATE the ROD, and REMAND for further proceedings.",
+   "publisher": "US Court of Appeals for the Fifth Circuit",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "what": "The Maritime Administration marked out the application area of Texas GulfLink again, now with its offshore pipeline, and called for any rival applications, to be announced to it by 16 February 2027."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-29",
+   "what": "Texas GulfLink received its federal license, by the project's own page, which still said so in December 2026. The page says that most very large carriers are now loaded at sea by up to four smaller tankers.",
+   "kind": "licence or permit",
+   "parties": "Texas GulfLink; Maritime Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.texasgulflink.com/home/project-overview/",
+   "title": "Project Overview",
+   "said": "Currently, most VLCCs are loaded by a process called “reverse lightering” in which up to four smaller tankers ferry crude oil to VLCCs anchored offshore ... Texas GulfLink applied with the Maritime Administration (“MARAD”) for a license to construct, own, operate, and decommission the crude oil export terminal on May 30, 2019 and received its license on January 29, 2026.",
+   "publisher": "Texas GulfLink",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-18",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25796.htm",
+    "publisher": "Maritime Administration (Federal Register, 91 FR 83951)",
+    "said": "a notice of intent to file an application not later than February 16, 2027. ... The designated application area did not include the entirety of the proposed deepwater port's offshore pipeline ... a methodology that the U.S. Court of Appeals for the Fifth Circuit found was in error ... MARAD is designating the application area for Texas GulfLink's application to include its offshore pipeline",
+    "what": "After an appeals court had struck down the approval behind the license, the Maritime Administration marked out the port's application area again and called for rival applications, to be announced to it by 16 February 2027."
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.prnewswire.com/",
+   "why": "its terms bar an automated reader or need consent (docs/state/c975/terms_read.md): not asked"
+  },
+  {
+   "url": "https://www.argusmedia.com/",
+   "why": "its terms bar an automated reader or need consent (docs/state/c975/terms_read.md): not asked"
+  },
+  {
+   "url": "https://www.ice.com/",
+   "why": "its terms bar an automated reader or need consent (docs/state/c975/terms_read.md): not asked"
+  },
+  {
+   "url": "https://www.kpler.com/",
+   "why": "its terms bar an automated reader or need consent (docs/state/c975/terms_read.md): not asked"
+  }
+ ]
+}

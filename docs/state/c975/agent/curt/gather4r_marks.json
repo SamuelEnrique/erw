@@ -1,0 +1,18 @@
+{
+ "by": "second reader, curt 4r",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.status": {
+   "mark": "wrong",
+   "why": "The page is of 19 June 2024 and never says that Rondo is private; it says only that H&M Group is making an investment in it, which cannot show the status today, two and a half years later. No listing or sale was seen among the press releases in Rondo's newsroom, and its home page (https://www.rondo.com/), read on 23 December 2026, speaks of \"Rondo's Investors\" and no listing, so the claim may well be so, but by inference and not from this page."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": "All ten names stand on the page, which is of August 2023; H&M Group, an investor since June 2024, is not among them, and the claim says \"include\"."
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": "The page gives no sum and calls it an investment, made through H&M Group Ventures; the titles of all the press releases in Rondo's own newsroom, two pages, show no later funding round of the company."
+  }
+ }
+}

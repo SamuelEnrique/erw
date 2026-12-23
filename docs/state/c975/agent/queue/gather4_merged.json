@@ -1,0 +1,18 @@
+{
+ "kept": 70,
+ "dropped": [
+  {
+   "id": "c9.owner",
+   "claim": "Piq Energy: its named investors include Active Impact Investments, which lists it among its holdings; the other holders are not named on a page of theirs that could be read",
+   "mark": "wrong",
+   "why": "Active Impact Investments is right, but the last clause is not: Piq's own news page (piqenergy.com/article), which opens, names a second investor under 10 August 2026, CLAI Ventures invests in PIQ Energy. Add it and drop the clause that no other holder is named."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"ThinkLabs AI came out of General Electric (GE). Its own news page carries reports of May and June 2024 that call it a spinout of GE and a spinoff of GE Vernova, and that give it USD 5 million of seed money and a strategic relationship with GE Vernova.\" was followed on 2026-12-22: The company now names Energy Impact Partners as leader of its USD 28 million Series A, with NVIDIA's venture arm and Edison International. Its founder and chief executive was a general manager at GE Vernova.",
+   "mark": "wrong",
+   "why": "The facts are right but the day is not: what followed is the Series A, and the company's own news page (thinklabs.ai/news?58806ce6_page=2) dates it 31 March 2026. 22 December 2026 is only the day the About page was read, and that page gives no date."
+  }
+ ],
+ "pointers": []
+}
