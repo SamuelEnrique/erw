@@ -14,6 +14,7 @@ import {
 } from "@/lib/industry";
 import raw from "@/data/industry.json";
 import { IndustryDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8012 (chain 505, part B1): "Energy use by industry", Samuel's idea of September: energy consumption by
 // industry, kept current. The page reads data/industry.json (the data machine's file: warehouse/derived/industry_page.py,
@@ -24,7 +25,7 @@ import { IndustryDecisions } from "./Decisions";
 // stand side by side. Every figure says its source on hover. Facts and no view: no figure of the ERW's own, nothing
 // filled; a cell EIA prints no figure for is drawn as "not held" with EIA's four codes on hover. In review (a path with no line in
 // lib/release.ts is in review); in no menu (chain 505).
-export const metadata: Metadata = { title: "Energy use by industry", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/industry", { title: "Energy use by industry", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const F = readIndustry(raw) as IndustryFile;

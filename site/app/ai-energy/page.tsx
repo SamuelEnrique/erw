@@ -7,6 +7,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { ORDERS, figure, measures, ofMeasure, ordered, publishers, readAiFile, type AiFile, type Order } from "@/lib/aienergy";
 import raw from "@/data/ai_energy.json";
 import { AiEnergyDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8012 (chain 505, part B2): "Energy per AI query, as published". Every figure a model maker, a cloud operator
 // or a peer-reviewed paper printed for the energy of a query, a token, a training run or a fleet, as its publisher
@@ -17,7 +18,7 @@ import { AiEnergyDecisions } from "./Decisions";
 // unit converted, no ranking of companies. In review (no line in lib/release.ts); in no menu (chain 505).
 /** Session 30038 (row C990-22): a power of ten with its exponent raised; "1.0×10−4" was printed flat. The digits stay the publication's. */
 const raised = (t: string) => { const m = /^(.*×10)([−-]?\d+)$/.exec(t); return m ? <>{m[1]}<sup>{m[2]}</sup></> : t; };
-export const metadata: Metadata = { title: "Energy per AI query, as published", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/ai-energy", { title: "Energy per AI query, as published", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const F = readAiFile(raw) as AiFile;

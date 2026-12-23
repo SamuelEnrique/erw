@@ -15,6 +15,7 @@ import { CostTabs } from "../../Tabs";
 import { AwardsDecisions } from "./Decisions";
 import { OFFERS_METHOD, OffersSection } from "./Offers";
 import { RT_METHOD, RealTimeSection } from "./RealTime";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 115: what Texas's storage resources were awarded day-ahead, in the battery page's layout. It reads
 // ercot_storage_dam_awards_monthly (warehouse/derived, from ERCOT's 60-Day DAM Disclosure Reports, the file
@@ -29,7 +30,7 @@ import { RT_METHOD, RealTimeSection } from "./RealTime";
 // Session 120: the real-time side (./RealTime.tsx), from ercot_storage_rt_monthly and ercot_storage_node_basis: what
 // the fleet did in real time beside its day-ahead awards, real time valued at the hub average's price and said to be.
 // It states first what it still leaves out. When its tables cannot be read it says so and every section above is as it was.
-export const metadata: Metadata = { title: "What Texas's batteries were awarded day-ahead", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/cost-of-power/battery/awards", { title: "What Texas's batteries were awarded day-ahead", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const METHOD = "/data/methods/ercot_storage_dam_awards";

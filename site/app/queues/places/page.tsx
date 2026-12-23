@@ -8,13 +8,14 @@ import { ChartFrame, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } 
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import raw from "@/data/queue_places.json";
 import { QueuePlacesDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8014 (chain 581, part F2): the interconnection queues outside the seven grids, by place. Reads
 // data/queue_places.json (warehouse/derived/queue_places.py, method docs/methods/queue_places.md): LBNL's compilation of
 // the public queues of the West and the Southeast, each under LBNL's name of its owner, and every state with people
 // outside the seven grids, a state no entry names listed as such. Two owners side by side. /queues does not change.
 // In review, in no menu.
-export const metadata: Metadata = { title: "Queues outside the seven grids", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/queues/places", { title: "Queues outside the seven grids", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Owner = { owner: string; region: string; entries: number; by_status: Record<string, { entries: number; mw: number | null }>;

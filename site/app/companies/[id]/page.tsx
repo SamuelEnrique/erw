@@ -13,6 +13,7 @@ import { ChartFrame, HeadlineNumber, InputPanel, SourceLine, Tip, ToolHeader, To
 import { GroupedBars } from "@/components/tool/GroupedBars";
 import { ROLE_WORDS, TABLE_WORDS, basisOf, count, leadRows, linksOf, liveSeries, mw, plural, ruleWords, seenLast, shareTitle, showDeals, vintageWords, yearGroups, type Company, type CompanyIndex, type Link as Row } from "@/lib/companydb";
 import { company, companyIndex } from "@/lib/companydata";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 export const dynamic = "force-dynamic";
 const SHOWN = 50;   // rows a table shows on the page, folded (session 3308: the page ran to 14,000 px open); every public row is in the download
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   let name = "Company";
   try { name = company(id)?.name ?? name; } catch { /* the page says so */ }
-  return { title: name, robots: { index: false, follow: false } };
+  return untilLive("/companies", { title: name, robots: { index: false, follow: false } });
 }
 
 function K({ c, col, raw, source, children }: { c: Company; col: string; raw: number | string; source: string; children: React.ReactNode }) {

@@ -11,8 +11,9 @@ import { SiteLink as Link } from "@/components/SiteLink";
 import { InputPanel, SourceLine, Tip, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
 import { KIND_ORDER, PAGE_SIZE, SORTS, filterRows, hrefOf, idTag, indexRows, mw, count, pageOf, plural, queryOf, sharedNames, stateLabel, statesCell, vintageWords, type CompanyIndex, type IndexRow, type Query, type Sort } from "@/lib/companydb";
 import { companyIndex } from "@/lib/companydata";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
-export const metadata: Metadata = { title: "Companies", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/companies", { title: "Companies", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const HAS_WORDS: Record<string, string> = {
