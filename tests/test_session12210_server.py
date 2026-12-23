@@ -65,10 +65,11 @@ class TheServersView(unittest.TestCase):
         self.assertIn('if (!j || typeof j.reviewer !== "boolean") return;', rv)
         self.assertNotIn("() => false", rv)
         nav = src("site", "components", "Nav.tsx")
-        self.assertIn("const reviewer = useReviewer() && !internal;", nav)
+        self.assertIn("const narrow = useReviewer() && !internal;", nav)
+        self.assertIn("const reviewer = siteOpen() ? known : narrow;", nav)  # session 30077: the visitor's menu once the site is open
         # session 14000 (look B): the reviewer's menu is lib/reviewer.ts REVIEWER_NAV, the mockup's six plain links
         self.assertIn("{reviewer ? REVIEWER_NAV.map((n) => (", nav)
-        self.assertIn(")) : MENUS.map((g, gi) => {", nav)
+        self.assertIn(")) : menus.map((g, gi) => {", nav)
         self.assertIn('<span hidden={reviewer} className="nav-aside', nav)
 
     def test_r1_menu_the_reviewers_menu_names_no_closed_tool(self):

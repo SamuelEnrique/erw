@@ -85,12 +85,12 @@ class TheGroupsAndTheChart(unittest.TestCase):
         p = src("site", "app", "page.tsx")
         self.assertIn('const HOME_GROUPS = ["Economics", "Grid", "Infrastructure", "Analysis", "Games"];', p)
         for g in ("Economics", "Grid", "Infrastructure", "Analysis", "Games"):
-            self.assertTrue(re.search(rf'^  {g}: "[^"]{{40,}}",$', p, re.M), g)     # one line each, written for the page
+            self.assertTrue(re.search(rf'^  {g}: {{ lead: "[^"]{{10,}}", of: "/', p, re.M), g)     # one line each, written for the page (session 30077: in parts, a page each)
         for key in ("{`bs|${BS.inputsKey(bx)}|l12_kw:total`}", '"series|eia930_all_demand|eia930:ERCO|demand_mw|newest"', '"storage|mw|operating"',
                     '"findings|count"', '"storage|iso_mw|ERCOT|operating"'):
             self.assertIn(f"<Num check={key}", p)
         self.assertIn('<NoData reason="the table was read and holds no row for this figure" />', p)
-        self.assertIn("<Link href={g.pages[0].href}", p)     # the group's first page; the sub-tools are the menu's
+        self.assertIn("<Link href={[...g.pages, ...(g.sub?.pages ?? [])][0].href}", p)     # the group's first page; the sub-tools are the menu's
         pages = src("site", "lib", "pages.ts")
         for g in ("Economics", "Grid", "Infrastructure", "Analysis", "Games"):
             self.assertIn(f'label: "{g}",', pages)

@@ -23,6 +23,7 @@ Samuel's yes of 22 December 2026 (session 30076): a visitor may download a publi
 
 ## What a visitor sees
 
+- **Once the site is open** (session 30077, Samuel's yes of 22 December 2026): from the day the first page beyond the demos is `live`, the menu and the home page's text name open pages only, and a page returns to both as its line opens (`named`, `namedMenus` and `namedLine` in `site/lib/openpages.ts`). A link inside another page follows the next line, as before.
 - **The menu and every in-page link.** A link to a page in review is drawn as greyed text with a small "in review" label. It is not a link: it cannot be clicked or reached by keyboard. A dropdown whose items are all in review still opens and shows them. Every link of the site passes through one component (`site/components/SiteLink.tsx`); links inside rendered markdown (the methods pages, the digest on the home page) are handled in `site/lib/markdown.ts`.
 - **A direct address** to a page in review answers a short page at the same address: the tool's name, "This tool is in review and will open when it is approved", and links to the live tools. It is marked noindex (a robots meta tag and an `X-Robots-Tag` header) and carries none of the tool's numbers. `site/proxy.ts` does this before the page is rendered; the page is `site/app/in-review/page.tsx`.
 
