@@ -3695,6 +3695,15 @@
    "how": "sum",
    "column": "capacity_mw",
    "times": 0.001
+  },
+  {
+   "name": "ao_ntx",
+   "t": "T2",
+   "table": "interconnection_phases_annual",
+   "entity": "queue:us:all",
+   "variable": "agreement_to_operation_projects_ercot",
+   "by": "year",
+   "how": "value"
   }
  ],
  "sums": [
@@ -4257,21 +4266,6 @@
    }
   },
   {
-   "name": "c3g",
-   "figure": "7",
-   "what": "The same against the cost of the plant at Maidsville",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     150,
-     "S89"
-    ],
-    "b": [
-     "maids"
-    ]
-   }
-  },
-  {
    "name": "valtx",
    "figure": "4.6",
    "what": "USD million: a year's output of the 100 MW plant at the Texas value of 2025",
@@ -4465,34 +4459,6 @@
    }
   },
   {
-   "name": "lbl51",
-   "figure": "5.1",
-   "what": "Berkeley Lab's median wait of 2025, in years",
-   "how": "a/12",
-   "in": {
-    "a": [
-     "us_med",
-     "2025"
-    ]
-   }
-  },
-  {
-   "name": "gas24",
-   "figure": "248",
-   "what": "GW of gas a year before in GridTracker's count, from its rise of roughly 70%",
-   "how": "100*a/(100+b)",
-   "in": {
-    "a": [
-     421,
-     "S62"
-    ],
-    "b": [
-     70,
-     "S62"
-    ]
-   }
-  },
-  {
    "name": "g0745",
    "figure": "1,070",
    "what": "USD per kW: the estimate for the 100 MW request in Adams County",
@@ -4505,6 +4471,53 @@
     "b": [
      100,
      "S101"
+    ]
+   }
+  },
+  {
+   "name": "lakw",
+   "figure": "2,444",
+   "what": "USD per kW: Entergy Louisiana's seven gas units",
+   "how": "a*10**9/(b*1000)",
+   "in": {
+    "a": [
+     12.9,
+     "S186"
+    ],
+    "b": [
+     5278,
+     "S186"
+    ]
+   }
+  },
+  {
+   "name": "aoout_n",
+   "figure": "76",
+   "what": "Projects outside Texas behind the median from agreement to operation in 2025",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "ao_n",
+     "2025"
+    ],
+    "b": [
+     "ao_ntx",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "c3g",
+   "figure": "6",
+   "what": "The same against the cost of Entergy Louisiana's seven units",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     150,
+     "S89"
+    ],
+    "b": [
+     "lakw"
     ]
    }
   }
@@ -4555,17 +4568,6 @@
     "preliminary"
    ],
    "why": "S17 read whole: the two months and the 24 hours are how long one review of papers took, as Tapestry tells it. They are no price, cost or queue size of PJM. PJM calls the results preliminary in the same page.",
-   "seen": {}
-  },
-  {
-   "said": "No outside measure of these gains was found",
-   "words": [
-    "independent evaluation",
-    "independently verified",
-    "third-party study",
-    "independent study"
-   ],
-   "why": "Every page behind the table was read for a measure by someone other than the seller, its investor or its customer.",
    "seen": {}
   },
   {

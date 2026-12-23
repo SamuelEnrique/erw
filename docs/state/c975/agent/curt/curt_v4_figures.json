@@ -3495,22 +3495,6 @@
    }
   },
   {
-   "name": "sol24",
-   "figure": "5.9",
-   "what": "CAISO's solar cut as a share of solar output plus cut, 2024, percent",
-   "how": "100*a/(a+b)",
-   "in": {
-    "a": [
-     "sy",
-     "2024"
-    ],
-    "b": [
-     "sgy",
-     "2024"
-    ]
-   }
-  },
-  {
    "name": "ckl",
    "figure": "1,652",
    "what": "four hours of battery at that cost, USD per kW",
@@ -3744,38 +3728,6 @@
    }
   },
   {
-   "name": "mhw",
-   "figure": "17",
-   "what": "hours of November 2026 not held, wind",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "hrm",
-     "2026-11"
-    ],
-    "b": [
-     "hrw",
-     "2026-11"
-    ]
-   }
-  },
-  {
-   "name": "mhs",
-   "figure": "18",
-   "what": "hours of November 2026 not held, solar",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "hrm",
-     "2026-11"
-    ],
-    "b": [
-     "hrs",
-     "2026-11"
-    ]
-   }
-  },
-  {
    "name": "shs25",
    "figure": "102.5",
    "what": "Soluna's shares outstanding at the end of 2025, million",
@@ -3828,31 +3780,18 @@
   },
   {
    "said": "What is not known",
-   "why": "A heading of the report, not a claim about a page; each item under it was read against the sources it names.",
+   "why": "A heading; the open items under it were searched for in the whole saved pages: payment for curtailed output beyond Briscoe's contract, a split of California's rise by cause, plants named as cut.",
    "words": [
-    "a heading, not a claim"
-   ],
-   "seen": {}
-  },
-  {
-   "said": "ChronoScale | Public",
-   "why": "S5's words: expected to use the facility to serve a U.S. hyperscaler, which it does not name.",
-   "words": [
-    "hyperscaler"
+    "paid for curtailment",
+    "compensated for curtailment",
+    "curtailment payment",
+    "increase in curtailment"
    ],
    "seen": {}
   },
   {
    "said": "Rondo Energy | Private",
    "why": "'Only' is S172's own: powered exclusively by an on-site array. 'None found' is of the twelve months: S173 is dated June 2024, and no later round is held."
-  },
-  {
-   "said": "No figure here covers those grids",
-   "why": "A statement on this report's own scope: its text was searched for the five other grid operators and holds no figure of theirs.",
-   "words": [
-    "no figure of another grid"
-   ],
-   "seen": {}
   },
   {
    "said": "no financial close announced",
@@ -3862,15 +3801,15 @@
    "said": "Neither Antora nor the state's orders give",
    "why": "S37, S73, S97, S98, S144 and S145 were searched for a rate or a price of heat or power: none.",
    "words": [
+    "competitively priced",
     "per MMBtu",
-    "per MWh",
-    "$/MWh",
-    "cents per kilowatt",
-    "per kilowatt-hour",
-    "per kWh",
-    "competitively priced"
+    "price of heat",
+    "heat price"
    ],
-   "seen": {}
+   "seen": {
+    "S37": "calls the heat competitively priced; no figure",
+    "S97": "calls the heat competitively priced; no figure"
+   }
   },
   {
    "said": "Neither CAISO nor its market monitor divides the rise",
@@ -3887,27 +3826,23 @@
    "seen": {}
   },
   {
-   "said": "CAISO's reports for the month do not say why",
-   "why": "S14 and S27 hold November 2026; neither names a cause, and the daily reports behind T1 give the label local. The monitor's reports S20 and S21 end in September.",
-   "words": [
-    "curtailment in November",
-    "November curtailment",
-    "curtailments in November"
-   ],
-   "seen": {}
-  },
-  {
    "said": "The pages of Rune, Crusoe and Antora do not say",
    "why": "S206 and S207 (Rune), S47, S74 and S76 (Crusoe), S37, S73, S97, S98, S144 and S145 (Antora) were searched for a price of power: none.",
    "words": [
-    "power price",
-    "price of power",
-    "price we pay",
-    "pays for power",
-    "cost of power",
-    "energy price"
+    "competitively priced",
+    "cents per kWh",
+    "per kilowatt-hour",
+    "power purchase price"
    ],
-   "seen": {}
+   "seen": {
+    "S37": "calls the heat sold to Pratt Energy competitively priced; no figure",
+    "S97": "calls the heat sold to POET competitively priced; no figure",
+    "S39": "a household delivery charge, not a price these three pay",
+    "S59": "the cost of new lines to customers",
+    "S209": "IREN's rivals, no price",
+    "S191": "wind power bought by Ava, no price",
+    "S105": "offers of batteries in the market, no price of these three"
+   }
   },
   {
    "said": "Rune, which puts computers at solar plants, gives no sum",
@@ -3937,7 +3872,10 @@
    "words": [
     "Las Majadas"
    ],
-   "seen": {}
+   "seen": {
+    "S23": "a loss compensation cost of 2025 tied to the wind farm; no price of power",
+    "S53": "names the wind farm that powers the campus; no price"
+   }
   },
   {
    "said": "ERCOT files no such label",

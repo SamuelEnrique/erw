@@ -243,54 +243,6 @@
  ],
  "sums": [
   {
-   "name": "tenm",
-   "figure": "1,268.7",
-   "what": "D3 RINs made in January to October 2026, million",
-   "how": "a+b+c+d+e+f+g+h+i+j",
-   "in": {
-    "a": [
-     "gm",
-     "2026-01"
-    ],
-    "b": [
-     "gm",
-     "2026-02"
-    ],
-    "c": [
-     "gm",
-     "2026-03"
-    ],
-    "d": [
-     "gm",
-     "2026-04"
-    ],
-    "e": [
-     "gm",
-     "2026-05"
-    ],
-    "f": [
-     "gm",
-     "2026-06"
-    ],
-    "g": [
-     "gm",
-     "2026-07"
-    ],
-    "h": [
-     "gm",
-     "2026-08"
-    ],
-    "i": [
-     "gm",
-     "2026-09"
-    ],
-    "j": [
-     "gm",
-     "2026-10"
-    ]
-   }
-  },
-  {
    "name": "rng25",
    "figure": "1,207.3",
    "what": "D3 RINs of 2025 from renewable natural gas in all its forms, million",
@@ -591,21 +543,6 @@
    "figure": "38",
    "what": "California's part of the RINs from renewable natural gas in 2024, percent",
    "how": "100*a/b",
-   "in": {
-    "a": [
-     370.6,
-     "S106"
-    ],
-    "b": [
-     "rng24"
-    ]
-   }
-  },
-  {
-   "name": "outca",
-   "figure": "603",
-   "what": "RINs from renewable natural gas in 2024 outside California, million",
-   "how": "b-a",
    "in": {
     "a": [
      370.6,
@@ -1470,37 +1407,6 @@
    }
   },
   {
-   "name": "opalint",
-   "figure": "36.1",
-   "what": "OPAL, a year's interest on the term loan at the effective rate, USD million",
-   "how": "a*b/100",
-   "in": {
-    "a": [
-     396.716,
-     "S33"
-    ],
-    "b": [
-     9.1,
-     "S33"
-    ]
-   }
-  },
-  {
-   "name": "opalmm",
-   "figure": "7.13",
-   "what": "the same for each MMBtu at the nine months' rate of output, USD",
-   "how": "a/(b/9*12)",
-   "in": {
-    "a": [
-     "opalint"
-    ],
-    "b": [
-     3.8,
-     "S33"
-    ]
-   }
-  },
-  {
    "name": "disc1",
    "figure": "91",
    "what": "Clean Energy, price of its credits of USD 26.8 million, percent of face",
@@ -1623,33 +1529,6 @@
    }
   },
   {
-   "name": "neoeq",
-   "figure": "1,333",
-   "what": "Neogenyx, all the equity at HASI's price, USD million",
-   "how": "a/0.3",
-   "in": {
-    "a": [
-     400.0,
-     "S82"
-    ]
-   }
-  },
-  {
-   "name": "neodebt",
-   "figure": "467",
-   "what": "enterprise value less that equity, USD million",
-   "how": "1000*a-b",
-   "in": {
-    "a": [
-     1.8,
-     "S86"
-    ],
-    "b": [
-     "neoeq"
-    ]
-   }
-  },
-  {
    "name": "lcbank",
    "figure": "20",
    "what": "fall of California's bank of credits in the year to June 2026, percent",
@@ -1740,22 +1619,6 @@
     "b": [
      226,
      "S118"
-    ]
-   }
-  },
-  {
-   "name": "face",
-   "figure": "26.8",
-   "what": "face value of the credits Clean Energy itself sold, USD million",
-   "how": "a+b",
-   "in": {
-    "a": [
-     26.0,
-     "S40"
-    ],
-    "b": [
-     0.8,
-     "S40"
     ]
    }
   },
@@ -1908,22 +1771,6 @@
     ],
     "b": [
      "rinper"
-    ]
-   }
-  },
-  {
-   "name": "mho",
-   "figure": "5.08",
-   "what": "Montauk, head office and other operating loss for each MMBtu of RNG made, USD",
-   "how": "a/b",
-   "in": {
-    "a": [
-     7838,
-     "S25"
-    ],
-    "b": [
-     1542,
-     "S25"
     ]
    }
   },
@@ -2751,30 +2598,6 @@
    }
   },
   {
-   "name": "eiaout",
-   "figure": "361",
-   "what": "natural gas EIA counts in vehicles outside California in 2024, million ethanol-equivalent gallons",
-   "how": "(a-b)*h/1000*r",
-   "in": {
-    "a": [
-     "vf",
-     "2024"
-    ],
-    "b": [
-     "vca",
-     "2024"
-    ],
-    "h": [
-     "hc",
-     "2024"
-    ],
-    "r": [
-     11.6935,
-     "S25"
-    ]
-   }
-  },
-  {
    "name": "step",
    "figure": "154.7",
    "what": "RINs from what 2025 came to up to the requirement of 2026, million",
@@ -2839,22 +2662,6 @@
    }
   },
   {
-   "name": "gwless",
-   "figure": "2,025",
-   "what": "Montauk, loss before tax of the third quarter without GreenWave, USD thousand",
-   "how": "a-b",
-   "in": {
-    "a": [
-     2637,
-     "S25"
-    ],
-    "b": [
-     612,
-     "S25"
-    ]
-   }
-  },
-  {
    "name": "outsh",
    "figure": "11.4",
    "what": "outlets' share of Montauk's RINs, nine months of 2026, percent",
@@ -2899,26 +2706,6 @@
     "b": [
      74958,
      "S33"
-    ]
-   }
-  },
-  {
-   "name": "commit",
-   "figure": "780",
-   "what": "committed in the three largest financings with a stated use, USD million",
-   "how": "a+b+c",
-   "in": {
-    "a": [
-     400.0,
-     "S82"
-    ],
-    "b": [
-     200.0,
-     "S99"
-    ],
-    "c": [
-     180,
-     "S100"
     ]
    }
   },
@@ -3022,22 +2809,6 @@
     ],
     "a": [
      "sepall25"
-    ]
-   }
-  },
-  {
-   "name": "l2g",
-   "figure": "94",
-   "what": "Land2Gas, net proceeds over the face of its credits, percent",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     21550,
-     "S33"
-    ],
-    "b": [
-     22926,
-     "S33"
     ]
    }
   },
@@ -3177,26 +2948,6 @@
     ],
     "b": [
      "rumlo"
-    ]
-   }
-  },
-  {
-   "name": "oldonly",
-   "figure": "313",
-   "what": "paid at closing to lenders and an earlier investor alone, USD million",
-   "how": "a+b+c",
-   "in": {
-    "a": [
-     155.0,
-     "S99"
-    ],
-    "b": [
-     100,
-     "S100"
-    ],
-    "c": [
-     57.9,
-     "S82"
     ]
    }
   },
@@ -3593,6 +3344,22 @@
      "S40"
     ]
    }
+  },
+  {
+   "name": "d6up",
+   "figure": "93",
+   "what": "rise of the D6 price, mean of 2026 on mean of 2025, percent (about nine tenths)",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "d6y",
+     "2026"
+    ],
+    "b": [
+     "d6y",
+     "2025"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -3602,16 +3369,52 @@
    "why": "The same search."
   },
   {
-   "said": "What is not known",
-   "why": "A heading. Each item under it was searched for in the passages of all the sources."
-  },
-  {
-   "said": "Amounts are in USD million No sum means that the page cited gives none",
-   "why": "The pages of S12, S23, S58, S61, S62, S68, S80, S85, S89, S98, S114 and S115 were searched whole for a dollar amount of the deal: the only amounts on them are other matters (assets under management, earlier loans, Divert's valuation)."
-  },
-  {
    "said": "The largest commitment cited is UPS s",
    "why": "The passages of S40, S8, S23, S68, S69 and S108 were searched for sums of GGE: UPS's 199 million is the largest; none says how much of it replaces other fuel."
+  },
+  {
+   "said": "Spare credits can hold the D3 price down",
+   "why": "EPA says the direction and gives no size: its analysis of March 2026 and its proposal of October were searched whole.",
+   "words": [
+    "RIN price sensitivity",
+    "effect of carryover RINs on RIN prices",
+    "for each additional carryover RIN"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "How far is not known nor how much of 2025",
+   "why": "The two rules, the analysis and the page of deadlines were searched for a count of what companies put off from 2025.",
+   "words": [
+    "2025 deficit",
+    "2025 compliance deficit",
+    "deficits into 2026",
+    "deficits carried into 2026",
+    "owe for 2025"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "Its reports do not say what burns the gas",
+   "why": "Every passage of Montauk's four reports on GreenWave was read, and the reports searched for marine, vessel, locomotive, aviation, off-road: none.",
+   "words": [
+    "expanded transportation fuel uses"
+   ],
+   "seen": {
+    "S25": "describes the venture by \"expanded transportation fuel uses\" and names no use",
+    "S99": "describes the venture by \"expanded transportation fuel uses\" and names no use",
+    "S67": "describes the venture by \"expanded transportation fuel uses\" and names no use",
+    "S83": "describes the venture by \"expanded transportation fuel uses\" and names no use"
+   }
+  },
+  {
+   "said": "31 August and 16 October 2026 Small refinery",
+   "why": "\"none of it cellulosic\" is what the proposal says of the 770 million, not an absence.",
+   "words": [
+    "cellulosic share of the reallocation",
+    "reallocate cellulosic"
+   ],
+   "seen": {}
   }
  ]
 }
