@@ -5,13 +5,13 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 26 (the last at 02:08 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 27 (the last at 02:45 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 27 to 63,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land63` holds the
+0b. **In order: 28 to 69,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land69` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
-   gated from its own branch (`task/c970-land-27` to `-63` on the data machine; the session numbers are below).
+   gated from its own branch (`task/c970-land-28` to `-69` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -310,3 +310,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 02:42 **Samuel's rulings of 22 December arrived** (`docs/reviews/rulings-2026-12-22.md`). To land after 63, one each: 64 the record; 65 the reuse
   line under a finding; 66 `robots.txt`, the site map and the search tag; 67 downloads for visitors; 68 shut pages out of the menu and Home; 69
   California's CO2 rate. The opening of Batteries and Generators, with row C990-2, is built and gated before 4 January and lands on the day.
+- 03:13 **Landings 64 to 69 are built and tested, not landed.** 69 is California's CO2 rate (session 30078): the hours from 12 December 2023 to
+  15 December 2025 are computed from CAISO's own gas; outside them every row for California is the same as before (compared row by row). The tables
+  change with GitHub's first daily run after the landing, so for part of a day the pages' sentence is ahead of the figures; every page that shows it is
+  in review. After that run: read `/grid` (emissions), the mix records and the compare page, and the count of rows marked
+  `erw:carbon_intensity_caiso`.

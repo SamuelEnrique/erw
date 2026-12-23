@@ -12,7 +12,7 @@ import { shown, utc } from "@/lib/format";
 import { attempt } from "@/lib/supabase";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 import { CaisoBreakNote } from "@/components/CaisoBreakNote";  // session 73
-import { CAISO_JOIN, caisoJoinDay } from "@/lib/caisoJoin";  // chain 800, hostile read G6
+import { CAISO_JOIN, caisoJoinDay, caisoRebuiltWords } from "@/lib/caisoJoin";  // chain 800, hostile read G6
 
 /** Chain 800, hostile read G6, Samuel's word of 4 December 2026: the first whole month of California's intensity of
  *  generation from the join (its own month is not written, warehouse/derived/caiso_join.py), from the one constant. */
@@ -223,7 +223,7 @@ export async function EmissionsParts({ focus = null, grid }: { focus?: string | 
         ) : (
           <NoData what="the monthly intensity" reason={monthly.ok ? `${TM} returned no rows` : monthly.reason} />
         )}
-        <Cite tables={[TM]} note={`Derived from eia930_all_emissions over the Demand and Net generation columns of the same EIA workbooks, from 2018-07, when EIA's CO2 estimates start; California's intensity of generation from ${joinFirstMonth} over CAISO's own supply, imports excluded`} />
+        <Cite tables={[TM]} note={`Derived from eia930_all_emissions over the Demand and Net generation columns of the same EIA workbooks, from 2018-07, when EIA's CO2 estimates start; California's intensity of generation from ${joinFirstMonth} over CAISO's own supply, imports excluded. ${caisoRebuiltWords()}`} />
       </Section>
     </>
   );

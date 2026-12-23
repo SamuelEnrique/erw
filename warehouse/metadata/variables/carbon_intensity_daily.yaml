@@ -155,15 +155,13 @@ columns:
   missing_cells: 0
 variables:
 - name: intensity_demand
-  label: 'kg of CO2 per MWh of demand: EIA''s CO2 emissions consumed (generated plus imported less exported) over EIA''s demand,
-    the day''s CO2 over the day''s MWh'
+  label: 'kg of CO2 per MWh of demand: EIA''s CO2 emissions consumed (generated plus imported less exported) over EIA''s demand, the day''s CO2 over the day''s MWh; California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW''s own computation from CAISO''s own gas, not a figure EIA printed'
   unit: kgCO2/MWh
   rows: 23668
   first: '2018-07-02T00:00:00Z'
   last: '2026-11-12T00:00:00Z'
 - name: intensity_generation
-  label: 'kg of CO2 per MWh generated: EIA''s CO2 emissions generated over EIA''s net generation, the day''s CO2 over the
-    day''s MWh (California from 2025-12-16T08:00Z over CAISO''s own net generation)'
+  label: 'kg of CO2 per MWh generated: EIA''s CO2 emissions generated over EIA''s net generation, the day''s CO2 over the day''s MWh (California from 2023-12-12T08:00Z over CAISO''s own net generation); California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW''s own computation from CAISO''s own gas, not a figure EIA printed'
   unit: kgCO2/MWh
   rows: 23657
   first: '2018-07-02T00:00:00Z'

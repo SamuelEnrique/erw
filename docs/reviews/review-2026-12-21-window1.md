@@ -188,3 +188,17 @@ Each can be undone with one commit, or as said.
     checks, stops at the first thing not clean, and starts none after 13:10 UTC, so none can finish inside the closed hours.
 52. **Fourteen older tests that fail on this machine are left as they are.** They compare a page with a copy kept on the day it was built, and
     the data has moved since. The gate does not run them. None of them shows a fault on a page.
+53. **Downloads, the short menu and Home's shorter text switch by themselves with the first page you open beyond the demos.** One switch
+    (`siteOpen` in `site/lib/openpages.ts`), so the day needs no second step. Until then nothing changes for a visitor. Undo: revert sessions
+    30075 to 30077.
+54. **The four open demos lose the tag that kept them out of search engines** (this replaces item 31, after your fourth answer). Every page in
+    review keeps it. A search engine that lists a page cannot be made to forget it at once. Undo: revert session 30075.
+55. **The reuse line is left off a card that names no publisher, and off a card that rests on a grid we may not show.** It would have been
+    empty in the first case and untrue in the second. Undo: revert session 30074.
+56. **`attention_story_links` is among the 52 live tables a visitor may download:** headlines of news stories with their links. It is recorded as public;
+    say so if you want it held. Undo: its line in the license record.
+57. **California's CO2 rate is rebuilt from the publishers' own numbers,** CAISO's gas at EIA's CO2 per MWh, for the generation and the use of power
+    alike. CAISO's file lacks nine days of those two years. They are left blank, so 13 of the 24 months of 2024 and 2025 have no whole-month
+    figure (7 before); all but two or three of those have one over the hours held. The load tool's figure for a year now counts such months. Undo: revert session 30078.
+58. **EIA's own California rows are not corrected:** its CO2 in tons and its gas generation stay as EIA prints them, and Research says they read too high
+    in those days.
