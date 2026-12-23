@@ -877,11 +877,11 @@
    "in": {
     "a": [
      1304,
-     "S30"
+     "S164"
     ],
     "b": [
      1496,
-     "S30"
+     "S164"
     ]
    }
   },
@@ -1271,7 +1271,7 @@
   },
   {
    "name": "pipe3",
-   "figure": "3,735",
+   "figure": "3,760",
    "what": "The three pipeline purchases, USD million",
    "how": "a*1000+b+c",
    "in": {
@@ -1280,8 +1280,8 @@
      "S51"
     ],
     "b": [
-     600,
-     "S53"
+     625,
+     "S166"
     ],
     "c": [
      585,
@@ -1291,13 +1291,13 @@
   },
   {
    "name": "pipe2",
-   "figure": "1,185",
+   "figure": "1,210",
    "what": "The two of them that closed, USD million",
    "how": "b+c",
    "in": {
     "b": [
-     600,
-     "S53"
+     625,
+     "S166"
     ],
     "c": [
      585,
@@ -2617,6 +2617,149 @@
      "S35"
     ]
    }
+  },
+  {
+   "name": "Pdec",
+   "figure": "10.73",
+   "what": "WTI on 15 December 2026 over the price a new Permian well needs, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "wtd",
+     "2026-12-15"
+    ],
+    "b": [
+     67,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "Ldec",
+   "figure": "18.73",
+   "what": "WTI on 15 December 2026 over the large firms' break-even, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "wtd",
+     "2026-12-15"
+    ],
+    "b": [
+     59,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "Sdec",
+   "figure": "9.73",
+   "what": "WTI on 15 December 2026 over the small firms' break-even, USD a barrel",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "wtd",
+     "2026-12-15"
+    ],
+    "b": [
+     68,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "jk5",
+   "figure": "1,913",
+   "what": "Japan and South Korea together, May 2026, thousand barrels a day",
+   "how": "a+b",
+   "in": {
+    "a": [
+     1084,
+     "S20"
+    ],
+    "b": [
+     829,
+     "S20"
+    ]
+   }
+  },
+  {
+   "name": "gwv",
+   "figure": "13.4",
+   "what": "Rise in Gateway's volume, 2026 so far over 2025, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     760,
+     "S36"
+    ],
+    "b": [
+     670,
+     "S36"
+    ]
+   }
+  },
+  {
+   "name": "ltr",
+   "figure": "36.5",
+   "what": "International Seaways' revenue from lightering services, 2025, USD million",
+   "how": "a/1000",
+   "in": {
+    "a": [
+     36476,
+     "S112"
+    ]
+   }
+  },
+  {
+   "name": "ltj",
+   "figure": "333",
+   "what": "Its lightering jobs in 2025, support only and full service",
+   "how": "a+b",
+   "in": {
+    "a": [
+     329,
+     "S112"
+    ],
+    "b": [
+     4,
+     "S112"
+    ]
+   }
+  },
+  {
+   "name": "ltp",
+   "figure": "110,000",
+   "what": "Revenue for each job, USD, to the nearest ten thousand",
+   "how": "10000*round(a*1000/b/10000)",
+   "in": {
+    "a": [
+     36476,
+     "S112"
+    ],
+    "b": [
+     "ltj"
+    ]
+   }
+  },
+  {
+   "name": "dho",
+   "figure": "12",
+   "what": "Very large carriers DHT has on order",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     10,
+     "ten contracts, S11"
+    ],
+    "b": [
+     1,
+     "one due August 2028, S27"
+    ],
+    "c": [
+     1,
+     "one due April 2029, S27"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -2737,21 +2880,6 @@
    }
   },
   {
-   "said": "No page cited gives the price of that transfer",
-   "why": "Every passage searched for lightering: S26 and S112 name the business and no price. Searched for loading fee, per barrel, /bbl and cents: S34 is a pipeline tariff, S92 the port authority's charge; no terminal gives its own.",
-   "words": [
-    "loading fee per barrel",
-    "loading rate per barrel",
-    "terminaling fee per barrel",
-    "terminaling rate",
-    "per barrel loaded",
-    "terminal fee per barrel",
-    "cost of lightering",
-    "lightering rate",
-    "lightering fee"
-   ]
-  },
-  {
    "said": "No official or company page cited here tells what the ruling did",
    "why": "S1, S5, S38, S43, S54, S68, S88, S89, S91, S103, S134 and S146 searched for license, revoke, suspend and construction: those after 12 August are S1, S5, S38 and S43, and none speaks of GulfLink's license or of its construction.",
    "words": [
@@ -2783,6 +2911,72 @@
     "S9": "Iran is left out where it speaks of the return to the average of before the conflict, not where it gives the 3.2 million",
     "S100": "a list of business risks"
    }
+  },
+  {
+   "said": "No page cited gives a rate for that transfer",
+   "why": "Every page searched for a rate or a fee for lightering and for loading at a terminal: none. S112 gives a year's revenue and the number of jobs, from which the measure is worked out.",
+   "words": [
+    "loading fee per barrel",
+    "loading rate per barrel",
+    "terminaling fee per barrel",
+    "terminaling rate",
+    "per barrel loaded",
+    "terminal fee per barrel",
+    "cost of lightering",
+    "lightering rate",
+    "lightering fee"
+   ]
+  },
+  {
+   "said": "The page does not give the number of ships",
+   "why": "S36, Gibson's whole presentation searched: shares of the vessel count, and no count.",
+   "words": [
+    "ships loaded",
+    "vessels loaded",
+    "number of vessels loaded",
+    "number of ships loaded"
+   ]
+  },
+  {
+   "said": "In December it expected them to stay constrained",
+   "why": "S9, EIA's outlook of 8 December, searched for blockade: the word is not on the page.",
+   "words": [
+    "blockade"
+   ],
+   "seen": {
+    "S162": "EIA in October, on the price rise of 9 September: cited for it",
+    "S63": "the closing of the Strait of Hormuz, in May",
+    "S112": "a US blockade of Venezuela's oil, in the report for 2025"
+   }
+  },
+  {
+   "said": "How much of Kpler's sale was new money",
+   "why": "S62 and S167, both of Sixth Street's releases searched: shares acquired, an investor that left and one that stayed, and no split between new and old shares.",
+   "words": [
+    "new money",
+    "newly issued shares",
+    "primary proceeds",
+    "secondary sale"
+   ]
+  },
+  {
+   "said": "India intends to buy USD 500 billion",
+   "why": "S154, the White House's page searched for crude and barrels: energy is named, no crude figure.",
+   "words": [
+    "barrels of crude to India",
+    "crude oil to India",
+    "India will purchase crude",
+    "Indian purchases of crude"
+   ]
+  },
+  {
+   "said": "| Purchase, closed | Enbridge, Salt Creek",
+   "why": "S166, the whole 10-Q searched for Salt Creek: the sum paid, and no word on the 600 million agreed.",
+   "words": [
+    "Salt Creek purchase price adjustment",
+    "working capital adjustment for Salt Creek",
+    "increase in the Salt Creek purchase price"
+   ]
   }
  ]
 }
