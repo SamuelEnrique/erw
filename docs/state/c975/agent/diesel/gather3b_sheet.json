@@ -1,0 +1,43 @@
+{
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Kpler: its latest funding round is Purchase of shares (closed), over USD 1.5 billion, 2026-11-20, from Sixth Street",
+   "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+   "said": "November 20, 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Argus Media: is Private, today",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/01642534/persons-with-significant-control",
+   "said": "ARGUS MEDIA LIMITED ... Fleet Bidco Limited ... A Private Company Limited By Shares ... Ownership of shares - 75% or more"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Argus Media: is owned by Controlled, by the UK company register, by Mark Adrian Binks, who holds 75% or more of the shares of Fleet Finco, the holding company; the other holders are not stated",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/10201446/persons-with-significant-control",
+   "said": "FLEET FINCO LIMITED ... Mr Mark Adrian Binks ... Notified on 21 February 2024 ... Ownership of shares - 75% or more ... Ownership of voting rights - 75% or more"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Ardmore Shipping: what it does in the niche: Had 24 tankers on 30 September 2026: 18 MR, a medium size that carries fuels, and six that carry fuels or chemicals. It handed one it had sold to the buyer in October. The MR ships earned USD 27,031 a day on the spot market in the third quarter of 2026 and USD 36,772 over nine months, against USD 23,422 a year before; the 45% of fourth quarter days fixed by 3 November were at about USD 57,600. (as of 2026-11-03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm",
+   "said": "the Company agreed to the opportunistic sale of the Ardmore Endeavour (2013-built, STX, no scrubber) for $34.3 million. The vessel was delivered to the buyer in October 2026. ... As of September 30, 2026, the Company had 24 vessels in operation consisting of 18 owned Eco-Design MR tankers ranging in size from 49,400 deadweight tonnes (“dwt”) to 50,200 dwt and six owned Eco-Design IMO 2 product/chemical tankers ... Spot MR Tankers $27,031 $57,600 45% ... Spot TCE per day(2) 27,031 25,538 36,772 23,422"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-02: US exports of distillate fuel oil were above the year before in the first two months of 2026: by a little in January, at 1,232 thousand barrels a day against 1,209 thousand, and by far more in February, at 1,141 thousand against 885 thousand.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+   "said": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day) ... 2025 1,209 885 1,107 1,132 1,322 1,408 1,376 1,344 1,221 1,215 1,265 1,477 2026 1,232 1,141 1,341"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"US exports of distillate fuel oil were above the year before in the first two months of 2026: by a little in January, at 1,232 thousand barrels a day against 1,209 thousand, and by far more in February, at 1,141 thousand against 885 thousand.\" was followed on 2026-09: In September, the latest month counted, they were 1,529 thousand barrels a day, against 1,221 thousand a year before.",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+   "said": "2025 1,209 885 1,107 1,132 1,322 1,408 1,376 1,344 1,221 1,215 1,265 1,477 2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529"
+  }
+ ]
+}

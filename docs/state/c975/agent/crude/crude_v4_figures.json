@@ -1386,22 +1386,6 @@
    }
   },
   {
-   "name": "g7",
-   "figure": "11.61",
-   "what": "Brent over WTI, 7 December 2026, USD a barrel",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "brd",
-     "2026-12-07"
-    ],
-    "b": [
-     "wtd",
-     "2026-12-07"
-    ]
-   }
-  },
-  {
    "name": "g8",
    "figure": "17.15",
    "what": "Brent over WTI, 8 December 2026, USD a barrel",
