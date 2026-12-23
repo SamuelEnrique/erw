@@ -3790,10 +3790,6 @@
    "seen": {}
   },
   {
-   "said": "Rondo Energy | Private",
-   "why": "'Only' is S172's own: powered exclusively by an on-site array. 'None found' is of the twelve months: S173 is dated June 2024, and no later round is held."
-  },
-  {
    "said": "no financial close announced",
    "why": "S62, S63 and S66 were searched for a financial close of Willow Rock: none; the store says so to 21 December 2026."
   },
@@ -3889,6 +3885,19 @@
    ],
    "seen": {
     "S37": "the round and its investors, with no sum"
+   }
+  },
+  {
+   "said": "Rondo Energy | Held by",
+   "why": "'Only' is S172's own: powered exclusively by an on-site array. S220 gives no sum. 'None since' is of Rondo's own newsroom: its 18 releases were opened on 23 December 2026, and none after June 2024 tells of a round.",
+   "words": [
+    "invests in Rondo",
+    "investment in Rondo",
+    "Rondo raises",
+    "Rondo has raised"
+   ],
+   "seen": {
+    "S220": "the investment of June 2024 itself, with no sum"
    }
   }
  ]

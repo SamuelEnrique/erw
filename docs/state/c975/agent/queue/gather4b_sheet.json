@@ -1,0 +1,37 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Piq Energy: its named investors include Its named investors include Active Impact Investments, which lists it among its holdings",
+   "url": "https://www.activeimpactinvestments.com/portfolio",
+   "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2024-05-09: ThinkLabs AI came out of General Electric (GE). Its own news page carries reports of May and June 2024 that call it a spinout of GE and a spinoff of GE Vernova, and that give it USD 5 million of seed money and a strategic relationship with GE Vernova.",
+   "url": "https://thinklabs.ai/news?58806ce6_page=3",
+   "said": "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"ThinkLabs AI came out of General Electric (GE). Its own news page carries reports of May and June 2024 that call it a spinout of GE and a spinoff of GE Vernova, and that give it USD 5 million of seed money and a strategic relationship with GE Vernova.\" was followed on 2026-03-31: It closed a USD 28 million Series A led by Energy Impact Partners, its news page reports under 31 March 2026.",
+   "url": "https://thinklabs.ai/news?58806ce6_page=2",
+   "said": "March 31, 2026 Nvidia-backed ThinkLabs AI raises $28 million to tackle a growing power grid crunch ThinkLabs AI, a startup building artificial intelligence models that simulate the behavior of the electric grid, announced today that it has closed a $28 million Series A financing round led by Energy Impact Partners (EIP)"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-10: CLAI Ventures invested in Piq Energy, whose software runs the grid studies needed to connect new projects, the company says on its news page. It gives no sum there.",
+   "url": "https://www.piqenergy.com/article",
+   "said": "Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"CLAI Ventures invested in Piq Energy, whose software runs the grid studies needed to connect new projects, the company says on its news page. It gives no sum there.\" is done, and nothing later changed it: The investment is made.",
+   "url": "https://www.piqenergy.com/article",
+   "said": "Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures"
+  }
+ ]
+}

@@ -307,7 +307,7 @@ Status, owner and money are as the companies or their investors and advisers giv
 | Rune | Private; Spark, Union Square Ventures, Lowercarbon, Activate, Vestas Ventures and others [S207] | Computers wired straight to large solar plants, on what it calls stranded solar; more than 80 MW of contracted power [S206]. SiliconANGLE reported in September 2026 that a unit is at a solar plant in Texas | No sum on the company's own pages; the same article reported a round led by Spark Capital |
 | Lancium | Private; funds managed by Blackstone [S193] | Announced: a 1 GW campus with Crusoe in Childress, Texas, grid-connected, with its own solar and batteries [S76] | Investment by NVIDIA, August 2026, no sum in its release [S193] |
 | Antora Energy | Private; G2 Venture Partners, Eclipse and others [S73] | 5 GWh of heat storage running at POET's ethanol plant in South Dakota [S98], under a long-term heat agreement [S97]; 5.8 GWh announced in Kansas, heat sold to the ethanol maker Pratt Energy from 2027 [S37] | USD 550 million Series C led by G2 and Eclipse, July 2026 [S73] |
-| Rondo Energy | Private; Breakthrough Energy Ventures and others [S173] [S174] | A 100 MWh brick heat store in California, charged only by solar on the site [S172] | None found since June 2024 [S173] |
+| Rondo Energy | Held by the investors it names: Breakthrough Energy Ventures, Energy Impact Partners, SCG and others, in its financing of 16 August 2023 [S219] | A 100 MWh brick heat store in California, charged only by solar on the site [S172] | H&M Group's investment, 19 June 2024, no sum on the page [S220]; Rondo's newsroom shows none since |
 | ACES Delta | Private; a joint venture of Chevron and Mitsubishi Power [S217] | A plant at Delta, Utah, to make hydrogen from renewable power and keep it in salt caverns as fuel for the Intermountain power plant [S216]; not yet substantially complete in May 2026 [S132] | A joint venture; no round applies |
 
 **Texas behind the meter.** By 11 December 2026 the state had approved five plans to put a large user behind an existing plant's meter [S197]. Three, of 705 MW [a], are at wind or solar plants, which are rated at 469.5 MW [a] today:
@@ -526,8 +526,6 @@ Pages:
 - S165. Intersect: about the company. https://www.intersect.com/about
 - S166. Intersect: release with Google on Gray and Roberts Counties, Texas, 4 June 2026. https://www.intersect.com/news/google-and-intersect-deepen-texas-roots-with-new-data-center-and-energy-investments-in-gray-and-roberts-counties
 - S172. Rondo Energy: release on its 100 MWh industrial heat battery. https://www.rondo.com/news-press/rondo-powers-up-worlds-largest-industrial-heat-battery
-- S173. Rondo Energy: release on H&M Group's investment, 19 June 2024. https://www.prnewswire.com/news-releases/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy-302176925.html
-- S174. Rondo Energy: release on its USD 60 million financing. https://www.prnewswire.com/news-releases/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization-301901797.html
 - S182. Soluna Holdings: list of its data centers. https://www.solunacomputing.com/data-centers/
 - S183. Applied Digital: Form 8-K of 14 December 2026. https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm
 - S187. Heimdall Power: release on the trial at Pacific Gas and Electric. https://www.heimdallpower.com/news/pg-e-powers-ahead-on-breakthrough-grid-innovation-with-heimdall-power
@@ -556,3 +554,5 @@ Pages:
 - S215. Potomac Economics, ERCOT's independent market monitor: 2022 State of the Market Report for the ERCOT Electricity Markets. https://www.potomaceconomics.com/wp-content/uploads/2023/05/2022-State-of-the-Market-Report_Final_060623.pdf
 - S216. ACES Delta: page on the project. https://aces-delta.com/project/
 - S217. ACES Delta: newsroom. https://aces-delta.com/newsroom/
+- S219. Rondo Energy: release on its USD 60 million financing, 16 August 2023. https://www.rondo.com/news-press/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization
+- S220. Rondo Energy: release on H&M Group's investment, 19 June 2024. https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy
