@@ -327,5 +327,27 @@ class RefusedStatus(unittest.TestCase):
             self.assertEqual([x for x in fl.cl.validate(comp) if "does not fit" in x], [])
 
 
+
+class TermsHosts(unittest.TestCase):
+    """Session 31033: a publisher whose terms bar automated reading and reuse is neither asked for a page nor cited by a cell."""
+
+    def test_refused(self):
+        import fill
+        for u in ("https://www.kpler.com/blog/x", "https://kpler.com/"):
+            self.assertEqual(fill.rp.pg.never(u), "not fetched: its terms need permission")
+        self.assertEqual(fill.rp.pg.never("https://www.eia.gov/"), "")
+
+    def test_no_store_cell_rests_on_one(self):
+        import glob
+        import fill
+        files = glob.glob(os.path.join(fill.STORE, "*", "*.json"))
+        self.assertGreater(len(files), 10)
+        for f in files:
+            with open(f, encoding="utf-8") as h:
+                text = h.read()
+            for host in fill.rp.pg.TERMS_HOSTS:
+                self.assertNotIn(host, text, f)
+
+
 if __name__ == "__main__":
     unittest.main()

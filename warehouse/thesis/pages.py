@@ -90,6 +90,10 @@ NEVER_HOSTS = ("misoenergy.org",)                    # the floor: refused here e
 # your own license"): their sites are not asked for a page either. Added at the end of session 147, after four
 # crunchbase.com addresses had been asked for once each that evening (each answered 403; nothing was received).
 LICENSED_HOSTS = ("pitchbook.com", "crunchbase.com", "harmonic.ai")
+# Session 31033: publishers whose terms bar an automated reader and any reuse without written consent, though their robots
+# file lets the page open. Kpler's terms of use, read 22 December 2026 (www.kpler.com/company/terms-of-use): no scraping, no
+# access by an AI system or agent, no copying, no commercial use. Listed for Samuel, not fetched.
+TERMS_HOSTS = ("kpler.com",)
 # Session 13501: the report mills the search never returns (build.py REPORT_MILLS, the one list) are not asked for a page
 # either. Read from build.py's text, since build.py imports this module.
 REPORT_MILL_HOSTS = ()
@@ -215,6 +219,8 @@ def never(url, paused=None):
     for h in (paused if paused is not None else paused_hosts()):
         if host == h or host.endswith("." + h):
             return "not fetched: paused"
+    if any(host == h or host.endswith("." + h) for h in TERMS_HOSTS):
+        return "not fetched: its terms need permission"
     if any(host == h or host.endswith("." + h) for h in LICENSED_HOSTS):
         return "not fetched: licensed source needed"
     if any(host == h or host.endswith("." + h) for h in REPORT_MILL_HOSTS):     # session 13501

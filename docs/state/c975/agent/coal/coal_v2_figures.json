@@ -2902,22 +2902,6 @@
    }
   },
   {
-   "name": "fuel_receipts",
-   "figure": "6.2",
-   "what": "fall of coal delivered, October 2026 against October 2025, percent",
-   "how": "100*(a-b)/a",
-   "in": {
-    "a": [
-     34901,
-     "S2"
-    ],
-    "b": [
-     32732,
-     "S2"
-    ]
-   }
-  },
-  {
    "name": "fuel_price",
    "figure": "6.8",
    "what": "rise of the delivered price a ton, October 2026 against October 2025, percent",
@@ -2997,22 +2981,6 @@
     "b": [
      "mw_comanche2",
      "all"
-    ]
-   }
-  },
-  {
-   "name": "days_orders",
-   "figure": "47",
-   "what": "days from the first to the last end date of the orders in force, 12 February to 31 March 2027",
-   "how": "a+b",
-   "in": {
-    "a": [
-     16,
-     "days from 12 to 28 February 2027"
-    ],
-    "b": [
-     31,
-     "days of March 2027"
     ]
    }
   },
@@ -5053,7 +5021,7 @@
    "why": "S54 says that Tri-State is not providing estimates at this time; S33 that a filing for the cost of Culley will be made later; S101 and S4 give no cost."
   },
   {
-   "said": "Miami Fort, also in Ohio, is to stop burning coal",
+   "said": "The pages do not say that a settlement binds it",
    "why": "Searched S12, S13, S29 and T11 for settlement: the word stands in S12 alone, which names no plant."
   },
   {

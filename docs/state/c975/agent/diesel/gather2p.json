@@ -4,23 +4,7 @@
  "geography": "United States",
  "by": "editor, diesel 2p",
  "day": "2026-12-22",
- "companies": [
-  {
-   "name": "Kpler",
-   "owner": {
-    "value": "Its management, who hold the majority, with Sixth Street and Insight Partners; Five Arrows, an earlier investor, was to leave when Sixth Street came in",
-    "as": "investors",
-    "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
-    "said": "announced it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company.",
-    "publisher": "Sixth Street"
-   },
-   "not_found": {
-    "role": "not written here: the store's cell stands",
-    "status": "not written here: the store's cell stands",
-    "round": "not written here: the store's cell stands"
-   }
-  }
- ],
+ "companies": [],
  "plants": [],
  "events": [
   {

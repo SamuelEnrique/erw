@@ -4,6 +4,7 @@ Named by the fillers and second readers. Each refused an automated reader by its
 fetched from it. A page a person opens by hand may still be used, and a site's owner may be asked.
 No connection at all: proezaventures.com, sqmlithiumventures.com.
 
+- kpler.com (its terms bar an automated reader and any reuse without written consent)
 - businesswire.com
 - globenewswire.com
 - fervoenergy.com
