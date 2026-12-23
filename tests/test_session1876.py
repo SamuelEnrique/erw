@@ -124,7 +124,7 @@ class TheView(unittest.TestCase):
 
     def test_row_26_the_part_month_is_labelled(self):
         self.assertIn("x={monthLabels(bm.months, last)}", self.charts)
-        self.assertIn("<MonitorCharts rows={rows} last={last} />", self.view)
+        self.assertIn("<MonitorCharts rows={rows} last={last} states={f.states} />", self.view)
 
     def test_row_28_no_sum_and_the_largest_keyed(self):
         self.assertNotIn("figureSums", self.charts + self.lib)

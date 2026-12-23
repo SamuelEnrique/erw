@@ -5,6 +5,7 @@
 // site's CategoryChart (SVG, a hover card, a Chart | Table toggle); every count and sum is lib/policymonitor.ts's,
 // which adds the file's fields and computes nothing else.
 import { CategoryChart, type CatSeries } from "@/components/svgchart";
+import { stateName } from "@/lib/impact";
 import { byBodyMonth, figureKey, figureMonths, figureText, monthLabels, sectorWords, sigBySector, type MonitorRow } from "@/lib/policymonitor";
 // Session 1876 (policy faults rows 3, 26, 28): the sectors as words; the last month labelled with the day the file runs
 // to when it is a part month; the figures by month as each unit's largest, with its record, document and key (no sum:
@@ -13,23 +14,33 @@ import { byBodyMonth, figureKey, figureMonths, figureText, monthLabels, sectorWo
 const COLORS = ["series-1", "series-2", "series-3", "series-4", "series-5", "series-6", "series-7", "series-8"];
 const tip = "cursor-help border-b border-dotted border-muted";
 
-export function MonitorCharts({ rows, last = "" }: { rows: MonitorRow[]; last?: string }) {
+// Session 30035 (row C990-34): with a state chosen, the charts stay national and only a hover said so. The words stand over
+// each of the three now, and name what was chosen.
+function EveryState({ chosen }: { chosen: string[] }) {
+  if (!chosen.length) return null;
+  return <p className="mb-1 text-sm font-semibold" data-every-state="1">Every state, not {chosen.map((k) => stateName(k.toLowerCase())).join(", ")} alone</p>;
+}
+
+export function MonitorCharts({ rows, last = "", states = [] }: { rows: MonitorRow[]; last?: string; states?: string[] }) {
   const bm = byBodyMonth(rows);
   const ss = sigBySector(rows);
   const figs = figureMonths(rows);
   return (
     <div className="mt-6 grid grid-cols-[minmax(0,1fr)] gap-6" data-monitor-charts="1">
       <div data-chart="policy-body-month">
+        <EveryState chosen={states} />
         <CategoryChart id="policy-body-month" x={monthLabels(bm.months, last)} unit="records" height={280}
           label="Records by the month of their newest document, by body (every record of the monitor's file)"
           series={bm.series.map((s, i): CatSeries => ({ name: s.name, color: COLORS[i % COLORS.length], values: s.values, kind: "bar", stack: "body", digits: 0 }))} />
       </div>
       <div data-chart="policy-sig-sector">
+        <EveryState chosen={states} />
         <CategoryChart id="policy-sig-sector" x={ss.sectors.map(sectorWords)} unit="records" height={280}
           label="Records by the scorer's sector, by band of significance (the news rubric, a model's score)"
           series={ss.series.map((s, i): CatSeries => ({ name: s.name, color: COLORS[i], values: s.values, kind: "bar", stack: "sig", digits: 0 }))} />
       </div>
       <div data-chart="policy-figures">
+        <EveryState chosen={states} />
         <h3 className="mb-1 text-sm">The figures stated, by month: <span className={`text-xs text-muted ${tip}`} title="Each record's own figure, read from a title or a document's opening paragraph only, in its unit, by the month of the record's newest document. Figures are not added: one month's USD holds a terminal's cost estimate and a penalty.">the largest of each unit</span></h3>
         <div className="overflow-x-auto">
         <table className="text-xs">

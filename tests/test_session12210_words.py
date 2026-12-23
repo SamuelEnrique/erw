@@ -128,7 +128,7 @@ class P1TheReviewerCookie(unittest.TestCase):
         self.assertEqual(re.search(r'export const REVIEWER_COOKIE = "(\w+)";', rev).group(1), "erw_reviewer")
         self.assertIn('import { EXPIRES, LABELS, REVIEWER_COOKIE } from "@/lib/reviewer";', p)
         self.assertIn("{REVIEWER_COOKIE}", p)
-        self.assertIn("lasts until {REVIEWER_END}", p)
+        self.assertIn("Every reviewer link ended on {REVIEWER_END}", p)
         self.assertIn('new Date(EXPIRES).toLocaleDateString("en-GB"', p)
         self.assertNotIn("Two cookies exist", p)
         self.assertIn("Three cookies exist.", p)

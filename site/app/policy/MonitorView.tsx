@@ -13,6 +13,7 @@ import {
 } from "@/lib/policymonitor";
 import { MonitorCalendar } from "./MonitorCalendar";
 import { MonitorCharts } from "./MonitorCharts";
+import { stateName } from "@/lib/impact";
 // chain 302 (session 7201): the states' laws on large loads, under the records, following the State filter
 import { StateLaws, type LawsProp } from "./StateLaws";
 
@@ -103,6 +104,7 @@ export function MonitorView({ rows, built, held, opened, today, laws }: { rows: 
           title="Every body, instrument, status, sector, grid and state, any date, significance 5 or more. A record not scored (the newest documents, and the grid operators' and FERC's large-load orders, which are never scored) is below every floor: it is shown only with Significance set to All.">Reset the filters</button>
       </aside>
       <section aria-label="Records" className="min-w-0">
+        {f.states.length ? <h2 className="mb-2 text-xl" data-monitor-state={f.states.join(" ")}>{f.states.map((k) => stateName(k.toLowerCase())).join(", ")}</h2> : null}
         {/* session 3061: the calendar of the records the filters leave; session 1876 (rows 4 and 6): the file's last
             document date, and the month ahead's steps the significance floor hides, with a click that lifts it */}
         <MonitorCalendar rows={filterRows(rows, { ...f, from: "", to: "" })} today={today} last={last} built={built}
@@ -170,7 +172,7 @@ export function MonitorView({ rows, built, held, opened, today, laws }: { rows: 
             Next {Math.min(MONITOR_PAGE, shown.length - limit)} <span className="tabular-nums" data-monitor-drawn={limit}>({limit} of {shown.length} drawn)</span>
           </button>
         ) : null}
-        <MonitorCharts rows={rows} last={last} />
+        <MonitorCharts rows={rows} last={last} states={f.states} />
         {laws ? <StateLaws file={laws} states={f.states} clearStates={() => put({ ...f, states: [] })} /> : null}
       </section>
     </div>

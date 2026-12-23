@@ -144,6 +144,14 @@ export default async function FlexAlertScorecard() {
   const ranked = [...days].sort((a, b) => (val(b, "reduction_mw")?.value ?? 0) - (val(a, "reduction_mw")?.value ?? 0));
   const pooledMw = P("pooled_reduction_mw")?.value ?? 0;
   const bias = P("oos_bias_mw");
+  // the models' estimates run to both sides of zero, and the interval of the one with the smallest error on held-out hot days includes zero
+  const est = VARIANTS.map((v) => ({ id: v.id, r: P(`variant_${v.id}_pooled_reduction_mw`), lo: P(`variant_${v.id}_pooled_reduction_mw_lo`), hi: P(`variant_${v.id}_pooled_reduction_mw_hi`), rmse: P(`variant_${v.id}_oos_rmse_mw`) }));
+  const unsettled = (() => {
+    if (est.length !== 5 || est.some((e) => !e.r || !e.lo || !e.hi || !e.rmse)) return null;
+    const by = est.map((e) => e.r!), best = est.reduce((a, e) => (e.rmse!.value < a.rmse!.value ? e : a));
+    const low = by.reduce((a, r) => (r.value < a.value ? r : a)), high = by.reduce((a, r) => (r.value > a.value ? r : a));
+    return best.id === "chosen" && low.value < 0 && high.value > 0 && best.lo!.value < 0 && best.hi!.value > 0 ? { low, high } : null;
+  })();
   const valued = days.filter((d) => val(d, "value_usd"));
   const yrs = [...years.entries()].sort((a, b) => a[0].localeCompare(b[0]));
   const checkPts = heldout.filter((h) => h.err && h.temp).map((h) => ({ t: h.temp!.value, e: h.err!.value }));
@@ -173,8 +181,17 @@ export default async function FlexAlertScorecard() {
         {/* chain 800, session 13095 (the laptop's audit rows LA60, LA64): the two lines of the answer held to the 68-character
             measure (the max-w-3xl was on the div, where the rule of tokens.css does not reach); the models' note in ink */}
         <div className="mb-3 max-w-3xl border-l-2 border-accent pl-3">
+          {/* session 30035 (row C990-46): the finding first. The page opened on "the estimated cut in demand was -503.18 MW",
+              a rise in demand under the word cut, and said four paragraphs down that the answer depends on the model */}
+          {unsettled ? (
+            <p className="mb-2 max-w-3xl text-lg" data-alerts-finding="1">
+              Over <V r={P("pooled_days")} table={MODEL} /> alert days, this page cannot say that California&apos;s Flex Alerts lowered demand. Its five
+              models put the average change anywhere from a rise (<V r={unsettled.low} table={MODEL} /> MW, below zero) to a cut
+              of <V r={unsettled.high} table={MODEL} /> MW, and the model that did best on the hot days it did not see cannot tell its own answer from zero.
+            </p>
+          ) : null}
           <p className="mb-2 max-w-3xl text-lg">
-            Over <V r={P("pooled_days")} table={MODEL} /> alert days and <V r={P("pooled_hours")} table={MODEL} /> alert hours, the estimated cut in
+            In that best model, over <V r={P("pooled_hours")} table={MODEL} /> alert hours, the estimated cut in
             demand was <V r={P("pooled_reduction_mw")} table={MODEL} /> MW on average{" "}
             <span className="text-sm">(90 percent interval <Interval lo={P("pooled_reduction_mw_lo")} hi={P("pooled_reduction_mw_hi")} table={MODEL} /> MW;
             a positive number is a cut)</span>: demand served ran {pooledMw >= 0 ? "below" : "above"} what the weather and the calendar predicted.

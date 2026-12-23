@@ -17,7 +17,14 @@ const LIVE_ONLY: Record<string, string> = {
 // in review (lib/release.ts) a visitor sees each table name as plain text, with no "in review" label.
 // Session 13070 (chain 800, laptop audit LA8): `tip`, when given, puts a method sentence in a hover tip after the source
 // line (components/tool/ToolPage.tsx Tip), in place of grey words printed after it; no page without it changes.
-export async function Cite({ tables, note, tip }: { tables: string[]; note?: string; tip?: { id: string; label: string; words: ReactNode } }) {
+/** Session 30035 (row C990-42): a table of several grids names every grid's report ("ercot:NP4-190-CD;spp:DA-LMP-SL"); a
+ *  page of one grid passes its prefix and names that grid's own. A list with none of the grid's reports is left whole. */
+const reportsOf = (reports: string, grid?: string) => {
+  const mine = grid ? reports.split(";").filter((x) => x.trim().startsWith(`${grid}:`)) : [];
+  return mine.length ? mine.join(";") : reports;
+};
+
+export async function Cite({ tables, note, tip, grid }: { tables: string[]; note?: string; tip?: { id: string; label: string; words: ReactNode }; grid?: string }) {
   const cat = await attempt(catalogue);
   const byName = new Map(cat.ok ? cat.data.map((r) => [r.table_name, r]) : []);
   const uniq = Array.from(new Set(tables));
@@ -47,7 +54,7 @@ export async function Cite({ tables, note, tip }: { tables: string[]; note?: str
                 {r?.source_report ? (
                   <>
                     {" "}
-                    (source report <code className="font-mono">{r.source_report}</code>)
+                    (source report <code className="font-mono">{reportsOf(r.source_report, grid)}</code>)
                   </>
                 ) : null}
               </>

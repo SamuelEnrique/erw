@@ -98,10 +98,10 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
       <p className="text-sm">
         <Link href="/prices">Prices</Link> / {m.iso}
       </p>
-      <h1 className="mb-1 font-mono text-2xl">{node(entity)}</h1>
+      {/* session 30035 (row C990-42): the page is headed by the hub's plain name; the operator's code, which stood there, follows */}
+      <h1 className="mb-1 text-2xl" data-hub-name={entity}>{name}</h1>
       <p className="mb-5 text-sm text-muted">
-        {/* session 7539 (the read, row 6): the hub as a reader names it, beside the operator's code */}
-        <span data-hub-name={entity}>{name}</span>, entity <code className="font-mono">{entity}</code>, last 30 days. Times in UTC.
+        The operator&apos;s code: <code className="font-mono">{node(entity)}</code>; entity <code className="font-mono">{entity}</code>, last 30 days. Times in UTC.
       </p>
 
       {lp ? (
@@ -111,6 +111,7 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
             {price(lp.value)}
           </Num>
           {heldGrid ? null : <>{" "}{lp.unit}, starting {utc(lp.ts_utc)} <span className="text-xs text-muted" title={lp.variable}>({variableWords(lp.variable)})</span></>}
+          {heldGrid ? null : <span className="block text-xs text-muted" data-chart-lag="1">The chart and table below are filled once a day, to the end of the last full day.</span>}
         </p>
       ) : null}
 
@@ -123,7 +124,7 @@ export default async function EntityPrices({ params, searchParams }: PageProps<"
       {!m.rt ? <NoData what="real time" reason={`this page draws no ${m.iso} real-time series: site/data/markets.json names no real-time table for ${m.iso}, so only the latest interval (above, from latest_prices) is shown`} /> : null}
       {rt && !rt.ok ? <NoData what="real time" reason={rt.reason} /> : null}
       {!da.ok ? <NoData what="day-ahead" reason={da.reason} /> : null}
-      <Cite tables={[...(m.rt ? [m.rt.table] : []), m.da.table]} note="Real time is the accent line, day-ahead the stepped grey line" />
+      <Cite tables={[...(m.rt ? [m.rt.table] : []), m.da.table]} note="Real time is the accent line, day-ahead the stepped grey line" grid={entity.split(":")[0]} />
 
       <div className="mt-6 overflow-x-auto">
         <table className="border-collapse text-sm">

@@ -122,8 +122,8 @@ ok(K.splitPeak([{ ts_utc: "2040-01-03T18:00:00Z", value: 0 }], "ERCOT") === null
 ok(ht.some((t) => t.startsWith("Hours ending 7 to 22 local (06:00 to 22:00), Monday to Friday, NERC's six holidays left out")), "on-peak: the row says its block on hover");
 
 // row 6: the hub's name and the legend in words
-ok(hw.includes("ERCOT, Hub Average , entity ercot:HB_HUBAVG") && hw.includes("Day-ahead, hourly settlement point price") && hw.includes("Real time, 15-minute settlement point price") && !/\((spp_rtm|spp_dam)\)/.test(hw),
-  "row 6: the hub by name under its code, and the chart's legend in words");
+ok(hw.includes("ERCOT, Hub Average") && hw.includes("The operator's code: HB_HUBAVG ; entity ercot:HB_HUBAVG") && hw.includes("Day-ahead, hourly settlement point price") && hw.includes("Real time, 15-minute settlement point price") && !/\((spp_rtm|spp_dam)\)/.test(hw),
+  "row 6 (and C990-42): the hub by name, its code after it, and the chart's legend in words");
 
 // row 7: SPP's real time is not said to be absent; since Samuel's ruling of 30 November 2026 its table is named and drawn
 const spp = words((await draw(rowsOf, NOW, "spp:SPPNORTH_HUB")).html);
