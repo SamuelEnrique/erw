@@ -45,6 +45,7 @@ import { fileURLToPath } from "node:url";
 import { unlockPost } from "./browser.mjs";   // session 301: the internal view by the form's door, no token in an address
 import * as ED from "./event-dates.mjs";   // session 369: the date of every event-page figure (todo 008)
 import * as RUN from "./check-values-run.mjs";   // session 430: the pages in batches, each under its own timeout
+import { netHour } from "./net-hour.mjs";   // session 30088: an hour the 48-hour network file has just dropped
 import { floorVerdict, heldMarks, noIssueToday } from "./held-marks.mjs";   // session 2702 (rulings item 19): a held figure counts toward the floor
 
 const REQUEST_MS = Number(process.env.CHECK_VALUES_REQUEST_S ?? 60) * 1000;
@@ -354,7 +355,9 @@ async function truth(check) {
   if (p[0] === "netsnap") {
     const res = await fetch(`${origin}/storage/v1/object/public/erw-public/network/grid_network.json`, { cache: "no-store" });
     if (!res.ok) throw new Error(`network snapshot in Storage: HTTP ${res.status}`);
-    return (await res.json()).nodes.find((n) => n.id === p[1])?.demand_recent?.[p[3]];
+    const recent = (await res.json()).nodes.find((n) => n.id === p[1])?.demand_recent;
+    return netHour(recent, p[3], async (hour) => (await q("series", { select: "value", table_name: "eq.eia930_all_demand",
+      entity: `eq.eia930:${p[1]}`, variable: `eq.${p[2]}`, ts_utc: `eq.${hour}` }))[0]?.value);
   }
   // session 55: problem set E's network answers, net|ties|<BA>|<hour>, net|maxflow|<BA>|<hour>, net|topexport|<hour>:
   // recomputed by lib/network.ts on the snapshot that holds the hour, the hourly one in Storage first, else the committed
