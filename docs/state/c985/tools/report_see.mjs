@@ -11,6 +11,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.resolve(here, "..", "..", "..", "..");
 const { withBrowser, env, sleep } = await import(pathToFileURL(path.join(ROOT, "site", "scripts", "browser.mjs")).href);
 const flag = (k, d) => { const i = process.argv.indexOf(k); return i < 0 ? d : process.argv[i + 1]; };
+const ax = flag("--ax", null);   // the path of @accesslint/core's dist/index.iife.js, to audit every tab with it
 const out = flag("--out", null), only = flag("--only", null)?.split(","), widths = flag("--w", "1280,390").split(",").map(Number);
 const BASE = "http://localhost:3985", PAGE = "/thesis/us-lng-export-terminals";
 const TABS = { overview: [1, 2], economics: [3], market: [4, 5], companies: [6], capital: [7], policy: [8, 9], open: [10, 11], sources: [12] };
@@ -35,6 +36,7 @@ const code = await withBrowser(async (h) => {
     await h.go(BASE + PAGE); await sleep(1200);
     for (let i = 0; i < 200 && !(await h.evaluate("(document.querySelector('header')?.innerText ?? '').includes('Economics')")); i += 1) await sleep(50);
     await h.evaluate("(document.fonts.ready.then(() => { const s = document.createElement('style'); s.textContent = 'nextjs-portal{display:none!important}'; document.head.appendChild(s); return 1; }))");
+    if (ax) await h.evaluate(`(window.__ax = ${JSON.stringify(fs.readFileSync(ax, "utf-8"))}, 1)`);
     const tap = async (x, y) => { if (phone) { await h.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] }); await h.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); } else { await h.send("Input.dispatchMouseEvent", { type: "mouseMoved", x, y }); } };
     const press = async (sel) => { const p = await h.evaluate(`(() => { const e = document.querySelector(${JSON.stringify(sel)}); e.scrollIntoView({ block: 'center', inline: 'center' }); const b = e.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2]; })()`); await sleep(150);
       if (phone) await tap(...p); else for (const type of ["mouseMoved", "mousePressed", "mouseReleased"]) await h.send("Input.dispatchMouseEvent", { type, x: p[0], y: p[1], button: type === "mouseMoved" ? "none" : "left", clickCount: 1 }); await sleep(500); };
@@ -59,6 +61,7 @@ const code = await withBrowser(async (h) => {
       say(r.shown, `${w} ${key}: open`); if (!r.shown) continue;
       for (const n of of) { const got = bare(r.secs[n] + (n === 12 ? r.lists : "")), w0 = want(n); let i = 0; while (i < w0.length && w0[i] === got[i]) i += 1; say(got === w0, `${w} ${key}: section ${n} word for word (${w0.length} letters)${got === w0 ? "" : ` differs at ${i}: want "${w0.slice(i - 20, i + 40)}" got "${got.slice(i - 20, i + 40)}"`}`); }
       say(!r.orphans.length && !r.small.length && !r.noname.length && !r.side && !r.wide && !r.cells.length && r.h1 === 1, `${w} ${key}: ${r.marks} marks, all with a line; ${[...r.orphans, ...r.small.map((s) => "small: " + s), ...r.noname, ...(r.side ? ["sideways scroll"] : []), ...(r.wide ? [r.wide + " wide tables"] : []), ...r.cells.map((c) => "cell overflows: " + c)].join(" | ") || "nothing to mend"}`);
+      if (ax) { const v = await h.evaluate(`(() => { ${"window.AccessLint || (0, eval)(window.__ax + ';window.AccessLint = AccessLint')"}; const r = window.AccessLint.runAudit(document); return (r.violations ?? r).map((q) => q.ruleId + ': ' + q.selector + ' ' + q.message).slice(0, 8); })()`); say(!v.length, `${w} ${key}: AccessLint ${v.length ? v.join(" | ") : "finds nothing"}`); }
       if (out) { await h.evaluate("scrollTo(0, 0)"); await sleep(250); const d = (await h.send("Page.captureScreenshot", { format: "png", clip: { x: 0, y: 0, width: w, height: Math.min(r.height, 16000), scale: 1 }, captureBeyondViewport: true })).data; fs.writeFileSync(path.join(out, `${key}_${w}.png`), Buffer.from(d, "base64")); }
       if (key === "market") for (const id of await h.evaluate("[...document.querySelectorAll('[data-report-chart]')].map((f) => f.dataset.reportChart)")) {
         const at = await h.evaluate(`(() => { const e = document.querySelector('[data-report-chart="${id}"] [tabindex] > svg'); e.scrollIntoView({ block: 'center' }); const b = e.getBoundingClientRect(); return [b.x + b.width * 0.55, b.y + b.height / 2]; })()`);

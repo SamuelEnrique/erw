@@ -4,7 +4,7 @@
 import { Fragment } from "react";
 import { inline, numberOf, plain, type Block, type Inline } from "@/lib/thesis/reportmd";
 
-const MARK = "border-0 px-px font-sans text-xs font-normal text-muted! no-underline! hover:text-accent! hover:underline!";
+const MARK = "border-0 px-px font-sans text-xs font-normal text-muted! underline! decoration-rule! decoration-1! underline-offset-2! hover:text-accent!";
 const INLINE_LINK = "border-0 text-ink! underline! decoration-rule! decoration-1! underline-offset-2! hover:text-accent!";
 
 export function Words({ x, flat = false }: { x: Inline[]; flat?: boolean }) {
