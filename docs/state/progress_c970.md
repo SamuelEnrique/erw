@@ -300,10 +300,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## 23 December
 
 - 02:12 Landings 23 to 26 live (23:07, 00:20, 01:24, 02:08), 0 differences each. `/supply` moves again after 26: weeks to 11 December.
-- 02:30 **Row C975-16** (session 30072, landing 62): EIA prints the closing of seven coal units (4,102.8 MW) as a year with no month, and the year
+- 02:17 **Row C975-16** (session 30072, landing 62): EIA prints the closing of seven coal units (4,102.8 MW) as a year with no month, and the year
   was lost. The connector keeps it in a new column, and the states page, the authorities' facts and Research now count it. The row's
   own branch still sent the browser's name EIA has refused since 19 December (mended in 30001), so only its additions were taken. The column
   arrives with EIA's next issue; the codebook's line for it is to be written then.
-- 02:40 30073, landing 63: `/supply` promised the CFTC's report for Christmas Day. A standing day on a holiday now says "a holiday, may move".
+- 02:28 30073, landing 63: `/supply` promised the CFTC's report for Christmas Day. A standing day on a holiday now says "a holiday, may move".
   The same holds for 1 January. No new day is worked out: the CFTC names it.
 - Row C975-15 takes in C975-14 and goes with C975-6, which is not asked to land yet.
