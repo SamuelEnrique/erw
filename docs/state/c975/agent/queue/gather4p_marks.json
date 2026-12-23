@@ -1,0 +1,86 @@
+{
+ "by": "second reader, queue 4p",
+ "day": "2026-12-23",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The three exits, their days, agreements and the sum of 950 MW are right, but the report does not give a reason for each withdrawal: of the 52 exits dated 2026, 46 show a request by the developer, 3 an uncured deficiency and 3 no reason at all (High Winds Storage, Ranegras PVS, Juniper Storage), and many older rows have none. Say that it gives a reason for most of them."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "Note: counted again: exactly four exits of 2026 show a terminated agreement, all four at the developer's request, 530 MW together."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Note: the order adds a condition to the one chance, that the grid operator made reasonable efforts to name the faults in time. It also names the fast track for new supply as another way back for Oklo."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "Note: read again in the complaint. USD 765 million is for the four Invenergy leases; the three in this suit (one in the New York Bight, two in the Gulf of Maine) come to USD 653,086,275. The sum for RWE is for three leases and is RWE's own announcement, as the states report it."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "Note: the release opens with paying, but further down says that the government committed to paying the sum; agreed to pay would be safer than was paid. The sum is for this one lease; the USD 1.22 billion in the event is for three."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "Note: the rules also name cases with no penalty after studies begin: when the exit has no material effect on others in the group, or when the project's upgrade costs rose by more than 25% in a restudy or 100% in the facilities study. The claim does not say so."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "Note: the count of upgrades is the grid operator's, taken up by FERC in its findings."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "Note: the answer says it in the same words, that the forfeited deposits of the whole group fall short and the remaining developers will have to bear the rest. The state is of June 2026; no order on rehearing was found at the addresses tried, so what holds today is not known."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "Note: the report calls it the 2025 window in its table, but its text dates the window from 1 October to 2 December 2024."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

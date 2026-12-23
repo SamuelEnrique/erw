@@ -63,7 +63,7 @@ Valero's guide, with the credit cost added back, should come close to the market
 
 The diesel margin of USD 72.27 is a market guide for one fuel; the USD 37.55 is what the plants kept on all they sold. The adjusted operating income is 5.5 times that of a year before [a]. It is for a barrel of oil put through the plant, not for a barrel of diesel, and before head office costs, interest and income tax. Valero does not give a margin for diesel alone after its costs.
 
-The quarter was a high point. The Gulf Coast price of diesel averaged USD 4.886 a gallon in September, 4.780 in October and 4.023 in November [S45].
+The Gulf Coast price of diesel averaged USD 4.886 a gallon in September, 4.780 in October and 4.023 in November [S45].
 
 ### 3.2 The credit that an export does not carry
 
