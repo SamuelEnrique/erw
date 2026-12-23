@@ -4050,6 +4050,55 @@
    }
   },
   {
+   "date": "2026-10-16",
+   "what": "RINs of 2025 that companies use for 2026 free RINs of 2026 for 2027. EPA explains that using RINs of 2025 for up to 20 percent of what a company owes for 2026 increases the number of 2026 RINs that can be carried over for use in 2027. RINs of 2025 that are not used for 2026 expire.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+     "title": "Federal Register, proposed rule of 16 October 2026 on the 2025 exemptions",
+     "page_age": "",
+     "passages": [
+      "For example, 2025 carryover RINs must be used for compliance in 2026 or they will expire. However, the use of 2025 RINs to meet up to 20 percent of an obligated party's 2026 RVO increases the number of 2026 RINs that can then be carried over for use in 2027."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 4pb",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "For example, 2025 carryover RINs must be used for compliance in 2026 or they will expire. However, the use of 2025 RINs to meet up to 20 percent of an obligated party's 2026 RVO increases the number of 2026 RINs that can then be carried over for use in 2027.",
+   "checked": {
+    "by": "second reader, rng 4pb",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-16",
+    "what": "EPA expects that there may be impacts from the larger number of carried RINs on the making and use of renewable fuel in 2026 and, more acutely, in 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm"
+    ],
+    "said": "The EPA expects that there may be impacts from the increased number of carryover RINs as a result of the additional 2025 exempted RVO on renewable fuel production and use in 2026 and, more acutely, in 2027.",
+    "publisher": "Environmental Protection Agency (Federal Register)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 4pb",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-10-14",
    "what": "Refiners and importers had to show by 1 October 2026 that they had met the requirement for 2025. For 2026 EPA's page no longer gives a day: the reports are due at the next quarterly deadline after the revised 2026 standards take effect. The deadline for 2027 in turn hangs on the standards for 2028.",
    "kind": "law, tax guidance or tariff",
@@ -6531,7 +6580,7 @@
   },
   {
    "date": "2026-05-12",
-   "what": "HASI (HA Sustainable Infrastructure Capital) took 30% of Neogenyx Fuels, the joint venture that now holds Ameresco's biogas business, for a commitment of USD 400.0 million: USD 233.8 million was paid to Ameresco at closing, and the other USD 166.2 million goes into the venture over time to fund it. Ameresco keeps 70%.",
+   "what": "HASI (HA Sustainable Infrastructure Capital) took 30% of Neogenyx Fuels, the joint venture that now holds Ameresco's biogas business, for a commitment of USD 400.0 million. USD 233.8 million was paid to Ameresco at closing, of which USD 57.9 million repaid project debt. The other USD 166.2 million goes into the venture over time. Ameresco says those funds are used for strategic opportunities, working capital and paying down debt. Ameresco keeps 70%.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "HASI (HA Sustainable Infrastructure Capital); Ameresco; Neogenyx Fuels",
@@ -6541,26 +6590,26 @@
      "title": "Ameresco Form 10-Q, third quarter 2026",
      "page_age": "",
      "passages": [
-      "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt and approximately $5.4 million was used to pay fees, and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture."
+      "the remaining $166,200 will be contributed to the Joint Venture over a period of time to fund the Joint Venture. ... we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. ... Neogenyx Fuels LLC, which closed on May 12, 2026, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt ... the remaining $166.2 million ... to fund the joint venture, which funds are being used for strategic opportunities, working capital, and deleveraging throughout the year."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, rng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, rng 4pb",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
-   "said": "At closing on May 12, 2026, we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. Of this amount, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt and approximately $5.4 million was used to pay fees, and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing and the remainder thereof will be contributed over a period of time to fund the joint venture.",
+   "read": "2026-12-23",
+   "said": "the remaining $166,200 will be contributed to the Joint Venture over a period of time to fund the Joint Venture. ... we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. ... Neogenyx Fuels LLC, which closed on May 12, 2026, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt ... the remaining $166.2 million ... to fund the joint venture, which funds are being used for strategic opportunities, working capital, and deleveraging throughout the year.",
    "checked": {
-    "by": "second reader, rng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, rng 4pb",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -6573,7 +6622,7 @@
     "publisher": "Ameresco (SEC filing)",
     "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng 4p",
+     "by": "second reader, rng 4pb",
      "day": "2026-12-23"
     }
    }
@@ -8632,6 +8681,55 @@
     "read": "2026-12-23",
     "checked": {
      "by": "second reader, rng 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "EPA says that exemptions for small refineries are the likely reason the D3 price fell in 2019. From that year the price stood well below that of a cellulosic waiver credit and a D5 RIN together, and the average fell to near the D5 price. EPA wrote that this was likely due to an oversupply of D3 RINs, caused by its granting a relatively large number of exemptions for 2017 and 2018. The price rose slowly against D5 from the second half of 2019. D5 is the advanced class.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+     "title": "Regulatory Impact Analysis, RFS standards for 2026 and 2027",
+     "page_age": "",
+     "passages": [
+      "Starting in 2019, the D3 RIN price was significantly lower than the CWC plus D5 RIN price. This is likely due to an over-supply of D3 RINs caused by EPA granting a relatively large number of SREs for the 2017 and 2018 compliance years, lowering the effective RFS standards. The average D3 RIN price fell to near the D5 RIN price, before slowly increasing relative to the D5 RIN price starting in the second half of 2019"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 4pb",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "Starting in 2019, the D3 RIN price was significantly lower than the CWC plus D5 RIN price. This is likely due to an over-supply of D3 RINs caused by EPA granting a relatively large number of SREs for the 2017 and 2018 compliance years, lowering the effective RFS standards. The average D3 RIN price fell to near the D5 RIN price, before slowly increasing relative to the D5 RIN price starting in the second half of 2019",
+   "checked": {
+    "by": "second reader, rng 4pb",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-03",
+    "what": "The price stayed between the D5 price and the price of a D5 RIN and a waiver credit together to the end of 2022.",
+    "pages": [
+     "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf"
+    ],
+    "said": "remaining between the D5 RIN price and the D5 plus CWC price through the end of 2022",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 4pb",
      "day": "2026-12-23"
     }
    }

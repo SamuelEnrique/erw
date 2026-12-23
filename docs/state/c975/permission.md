@@ -127,3 +127,5 @@ No connection at all: proezaventures.com, sqmlithiumventures.com.
 - www.courts.ca.gov, www4.courts.ca.gov: the opinions' PDF files (their robots file answers 403); courts.ca.gov's own opinion pages are read
 - motion.vc (its terms bar robots; one page was opened on 23 December before they were read, and nothing of it is used)
 - sixthstreet.com: its terms ask consent for commercial use of its text; short passages on Kpler's round are quoted, for Samuel (question 6)
+- eib.org: reuse of its pages needs the bank's consent; its release of 26 June 2024 on Rondo Energy is not used
+- ifc.org, disclosures.ifc.org: the World Bank Group's terms allow non-commercial use only; its page on Rondo Energy is not used

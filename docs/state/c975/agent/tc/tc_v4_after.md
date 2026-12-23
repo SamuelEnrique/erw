@@ -1,7 +1,5 @@
 # Time to connect new power plants to the grid: 2,061 GW waiting at the end of 2025, 98 GW under way
-A corrected copy of version 4, made after its two readers; no stranger has read it since.
-
-Geography United States | written 22 December 2026 | 134 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 22 December 2026 | 134 sources cited | A corrected copy of version 4, made after its two readers; no stranger has read it since. | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 ## 1. The market on one page
 
@@ -72,9 +70,9 @@ Large loads such as data centers are covered only where their rules or money tou
 
 Months. Source: Berkeley Lab and GridTracker, Queued Up data file through 2025 [T1].
 
-What it shows. The US median was 61 months in 2025 against 34 in 2010, 27 months more [a]. A quarter of the plants that started in 2025 had taken more than 86 months, the longest in the series, although the median eased.
+What it shows. The US median was 61 months in 2025 against 34 in 2010, 27 months more [a]. A quarter of the plants that started in 2025 had taken more than 86 months, the longest in the series.
 
-What it does not show. It counts only plants that finished and whose date is known, 73% of those in operation [S67]. The California ISO's median never rests on more than 22 projects. Berkeley Lab still says that the wait is increasing [S67].
+What it does not show. It counts only plants that finished and whose date is known, 73% of those in operation [S67]. The California ISO's median never rests on more than 22 projects. The small fall from 2024 comes with a changed mix of grids, and Berkeley Lab still says that the wait is increasing [S67].
 
 ### The two halves: before and after the agreement
 
@@ -146,9 +144,7 @@ Limits. The wait to agreement holds no project of PJM from 2023 on, nor of New Y
 
 Status at the end of 2025, by capacity. The rest, 5.9% at most, is on hold. Source: counted by the ERW from Berkeley Lab's data file [T3].
 
-What it shows. The share that got built was highest for a small year of requests, 30.4% of the 84 GW of 2013, and lowest, among the settled years, for a large one: 6.8% of the 254 GW of 2008.
-
-What it does not show. Since 2017 close to a fifth or more of each year's requests is still active, so the low shares are partly a matter of time. The 540 GW of 2025 is below Berkeley Lab's 600, which adds an estimate of about 50 GW for storage in hybrid plants [S67].
+Since 2017 close to a fifth or more of each year's requests is still active, so the low shares are partly a matter of time. The 540 GW of 2025 is below Berkeley Lab's 600, which adds an estimate of about 50 GW for storage in hybrid plants [S67].
 
 Berkeley Lab's account of 2025: about 600 GW came in, more than 750 GW withdrew, 53 GW began operating, and the capacity still seeking a connection fell 10%, to 2,061 GW [S67]. Gas alone grew, by 86% to 253 GW; solar, wind and storage shrank. Several regions signed a record capacity of new agreements, and the California ISO, ERCOT, the Southwest Power Pool and the Midcontinent ISO processed more agreements than in any year before [S67]. Among the likely causes of the smaller queue it gives higher deposits and stricter entry, but also closed doors: the California ISO, ISO New England and the New York ISO took no new requests, the Midcontinent ISO capped its queue, and PJM had paused its review [S67].
 
@@ -190,7 +186,7 @@ A signed agreement improves the odds without settling them. Of all capacity that
 
 Nameplate capacity, the most a plant is built to give, in the federal list of operating plants, October 2026 edition. "In all" holds wind, storage and other fuels too. Plants that have since closed are not in it, so the early years are too low. Source: U.S. Energy Information Administration (EIA) [T4].
 
-EIA put the additions of 2025 at 53 GW in February 2026 [S84]; the 57.8 GW here is nameplate capacity in a later edition.
+EIA put the additions of 2025 at 53 GW in February 2026 [S84], before this edition.
 
 ### What is planned
 
@@ -216,7 +212,7 @@ Source: EIA's list of planned generators, October 2026 edition, nameplate capaci
 | Wind | 220 | 76 | 33% | 22.5 | 13.4 | 6.3 |
 | All, with others | 2,061 | 549 | 26% | 288.5 | 98.4 | 57.8 |
 
-GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests only, 536 of the 2,061 GW. The 549 GW is its wider count of all that has an agreement and does not yet operate. The rest: EIA [T4] [T5]. A plant can be on one list and not on the other.
+GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests only, 536 of the 2,061 GW. The 549 GW is its wider count of all that has an agreement and does not yet operate. The rest: EIA [T4] [T5].
 
 **The stock with an agreement is large against any building pace yet seen.** The 549 GW is 9.5 years of what started in 2025 [a]. If 41% withdrew, as had the agreements of 2000 to 2022 by the end of 2025, 324 GW would be left, or 5.6 years [a]. This is arithmetic, not a forecast: those agreements had other rules, 15% of their capacity was still active, and the 549 GW holds drafts too.
 
@@ -234,13 +230,13 @@ GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests o
 
 A start by the end of 2025 also escapes the law's bar on material assistance from a "prohibited foreign entity"; the IRS guidance on it is interim [S170].
 
-Much solar was begun in time. The Solar Energy Industries Association counted in December, after the deadline, about 240 GW of utility-scale solar and over 10 GW of smaller commercial and community plants secured by an early start, and called connection delays a key risk to watch [S146]. Its count is in direct current, so it does not compare with the GW elsewhere here.
+The Solar Energy Industries Association counted in December, after the deadline, about 240 GW of utility-scale solar secured by an early start, and called connection delays a key risk to watch [S146]. Its count is in direct current, so it does not compare with the GW elsewhere here.
 
 The test itself changed four weeks before the deadline. IRS Notice 2025-42 [S53] had let most of these projects show a start only by physical work; before it, spending 5% of the cost was also enough [S156]. On 6 June 2026 the federal district court in Washington struck the notice down in full [S154]. The government's 60 days to appeal ended on 5 August without one. A request for more time was due by 4 September (section 12). The IRS may still write new guidance [S156].
 
 **More gas is planned than had an agreement**: 69.8 GW on the October list [T5], against 45 GW ten months before [S67]. One site is nearly half of the difference, Fermi America's data center campus in Texas: 11.7 GW, of which 0.3 GW is being built [T5], to run on a private grid. Its lease with TensorWave, signed in August 2026 [S152], had been terminated by 12 November. Another customer, whose identity Fermi keeps confidential, agreed to prepay USD 200 million toward a first 600 MW and had signed no lease by that day [S153]; on 23 November Fermi said the money due had been paid [S178].
 
-**Turbines have a queue of their own.** GE Vernova, one of the makers, had 122 GW of gas power equipment under contract at the end of September 2026, 64 GW ordered and 58 GW of reserved places, and shipped 5 GW in the quarter [S165]. On 3 December its chief executive expected 15 to 20 GW of new gas contracts in the fourth quarter, against the at least 13 GW named in October [S179]. These are for the whole company, not for the United States.
+**Turbines have a queue of their own.** GE Vernova, one of the makers, had 122 GW of gas power equipment under contract at the end of September 2026, 64 GW ordered and 58 GW of reserved places, and shipped 5 GW in the quarter [S165]. On 3 December its chief executive expected 15 to 20 GW of new gas contracts in the fourth quarter [S179]. These are for the whole company, not for the United States.
 
 The largest planners on the list, by the name they file under:
 
@@ -303,7 +299,7 @@ The table joins a national build cost and value of output with a connection bill
 
 | Line | USD million | From |
 |---|---|---|
-| Cost to build | 169 [a] | USD 1.69 per watt, or 1,690 per kW [a], Berkeley Lab's figure for plants of 2025 [S28]; the 1,865 above is EIA's for plants of 2024 |
+| Cost to build | 169 [a] | USD 1.69 per watt, or 1,690 per kW [a], Berkeley Lab's figure for plants of 2025 [S28]; the 1,865 above is EIA's for plants of 2024 [S52] |
 | Connection, studies complete | 21.6 [a] | USD 216 per kW [S89] |
 | Connection, all recent requests | 50.9 [a] | USD 509 per kW [S89] |
 | A year's output at the national wholesale value of 2025 | 8.3 [a] | USD 41 per MWh, energy and capacity [S28] |
@@ -311,7 +307,7 @@ The table joins a national build cost and value of output with a connection bill
 
 The plant is taken to run at 23% of its capacity, Berkeley Lab's average, or 201,480 MWh a year [a].
 
-- Set against the national value of output, the lower connection bill equals 2.6 years of it and the higher one 6.2 [a], though the bill is not a national one.
+- Set against the national value of output, the lower connection bill equals 2.6 years of it and the higher one 6.2 [a].
 - A year of waiting puts off about USD 8.3 million of output at the national value, and USD 4.6 million in Texas. It is put off, not lost, unless the wait carries the plant past its tax date: the credits take USD 20 per MWh [a] off the cost of new solar power, from USD 61 to 41 [S28].
 - The margin that has to bear the delay is thin. After tax credits, the output of plants that came online in 2024 was worth USD 3 per MWh more than it cost on average [S28].
 
@@ -324,7 +320,7 @@ The plant is taken to run at 23% of its capacity, Berkeley Lab's average, or 201
 
 Even the auction price is 0.6% of what a solar plant costs to build [a].
 
-Paperwork takes part of the time. Several regional operators report that more than 80% of applications need corrections before study, the Department of Energy says. It also speaks of delays of 9 to 12 months that can occur before studies begin, and does not lay them to those corrections alone [S145].
+Several regional operators report that more than 80% of applications need corrections before study, the Department of Energy says. Its programme also aims to cut delays of 9 to 12 months that can occur before studies begin [S145].
 
 ### What the tools cost
 
@@ -341,8 +337,8 @@ PowerWorld's is a general planning program, not one made for the queue. No price
 
 | Date | Measure | What it does | Where it stands |
 |---|---|---|---|
-| 17 December 2026 | FERC, plants that serve a load beside them on PJM's grid | A new one may ask for a connection below its full output; for a faster study, if it needs no network upgrades and no further studies; for provisional service; and for surplus interconnection service | Ordered in December 2025; PJM's rules accepted, in effect from 16 April 2026. FERC will rule later on the filings of 16 November that involve such loads [S58] |
-| 7 December 2026 | ERCOT, the stability assessment a large plant needs before it connects | Every four months instead of three: three chances a year in place of four; some members feared delay | Recommended by the Board, to take effect on 1 September 2027; before the Texas commission [S7] |
+| 17 December 2026 | FERC, plants that serve a load beside them on PJM's grid | A new one may ask for a connection below its full output; for a faster study, if it needs no network upgrades and no further studies; for provisional service; and for surplus interconnection service | Ordered in December 2025; PJM's rules accepted, in effect from 16 April 2026. FERC will rule later on filings of 16 November on such loads [S58] |
+| 7 December 2026 | ERCOT, the stability assessment a large plant needs before it connects | Three chances a year in place of four | Recommended by the Board, to take effect on 1 September 2027; before the Texas commission [S7] |
 | 3 December 2026 | Bipartisan American Affordability and Jobs Act, section 2106 [S11] | FERC must have regional grid organizations join connection studies and line planning, with a fixed fee per MW for each location and penalties for late withdrawal | Law. FERC has 18 months, the organizations two years to file; a present process may be found good enough [S10] |
 | 3 December 2026 | Same Act, section 2110 | FERC must start a rule that has public utility transmission providers share and use, as appropriate, computing tools, artificial intelligence and automation included, to speed connection studies | Law. The start is due within a year; after that FERC must start and finish such a rule at least once every four years [S10] |
 | 3 December 2026 | Same Act, section 2111 | Grid data asked for a study must be given within 15 days, unless FERC sets another time; civil penalties for a breach | Law. A first rule or order, and a specification of the data that would let studies run fully by software, are due within a year [S10] |
@@ -359,7 +355,7 @@ PowerWorld's is a general planning program, not one made for the queue. No price
 
 **The main direction is to study plants, lines and sometimes loads together, and to tell the developer the price early. Beside it run fast tracks for chosen plants**, which gas dominates, Berkeley Lab says [S67]. The Southwest Power Pool already joins plants and lines. For the others FERC's order is due by 3 June 2028, after the tax date of 31 December 2027.
 
-**The Act sets dates for study software, not orders to buy it.** By 3 December 2027 FERC must have started its rule on automation, issued a first rule or order on study data and, with the Department of Energy, published the data specification. They touch what PowerGEM, Pearl Street, ThinkLabs AI and Piq Energy sell for studies, GridUnity and Tapestry for the handling of requests, and GridStrong for the testing of models. A provider may name a person or a tool to ask for the data in its place. FERC's rules do not bind the Texas grid operator [S67]. The Act names no product, and "as appropriate" leaves the choice open [S10]. S. 5848, which Congress passed on 9 December, makes technical changes to other sections of the Act than those told here [S198]. On 17 December it had not yet been presented to the President [S58].
+**The Act sets dates for study software, not orders to buy it.** By 3 December 2027 FERC must have started its rule on automation, issued a first rule or order on study data and, with the Department of Energy, published the data specification. They touch what PowerGEM, Pearl Street, ThinkLabs AI and Piq Energy sell for studies, GridUnity and Tapestry for the handling of requests, and GridStrong for the testing of models. FERC's rules do not bind the Texas grid operator [S67]. The Act names no product, and "as appropriate" leaves the choice open [S10]. S. 5848, which Congress passed on 9 December, makes technical changes to other sections of the Act than those told here [S198]. On 17 December it had not yet been presented to the President [S58].
 
 ## 9. Who is where
 
@@ -417,7 +413,7 @@ The list is not complete. Status, owner and round are as the companies, investor
 | ThinkLabs AI; Piq Energy | The study | To minutes; for Piq, from months | The companies [S117] [S137] |
 | GridInterConnect, GridUnity; line owners | The whole time in the queue | 30 months to 12 or less | The company, as what it can do [S173] |
 
-**Almost every gain is told by the seller, its investor or a customer.** Berkeley Lab reports one: a pilot of SUGAR at the Midcontinent ISO shortened the study, with very high accuracy [S67]. The Lab gives the size of the cut, which is left out here like that operator's other figures, and does not say who measured it. The first four rows of the table tell of real use. They cut steps of at most two months, inside a median wait of 45 to an agreement. Canary Media reported in December 2026 that, by a PJM manager's word, the check of land papers now comes back overnight, but is one step of a study that still takes years.
+**Almost every gain is told by the seller, its investor or a customer.** Berkeley Lab reports one: a pilot of SUGAR at the Midcontinent ISO shortened the study, with very high accuracy [S67]. The Lab gives the size of the cut, without word of who measured it; it is left out here, like that operator's other figures. The first four rows of the table tell of real use. They cut steps of at most two months, inside a US median wait of 45 to an agreement. Canary Media reported in December 2026 that, by a PJM manager's word, the check of land papers now comes back overnight, but is one step of a study that still takes years.
 
 **Those who build lines**
 
@@ -455,9 +451,9 @@ The list is not complete. Status, owner and round are as the companies, investor
 | Federal grants, intended | 31 projects, beside USD 3.35 billion from the recipients | USD 1.9 billion | 24 September 2026 | [S29] |
 | Line plan approved | California ISO, 38 projects, more than half of them for load growth | USD 6.7 billion, estimated | 19 May 2026 | [S68] |
 
-- **Of USD 629 million [a] raised in six rounds on the load side, USD 389 million [a] went to three neighbours of this market**, Voltus, VEIR and Verse. Against the USD 240 million [a] that is left stand USD 70.5 million at most [a] for study software and line sensors, Gridsight's USD 26 million, GridUnity's own spending of USD 100 million, and three rounds in no total: Neara's Australian dollars, Heimdall Power's kroner, and PowerGEM, whose release gives no sum. Money raised to build plants is not counted, and no total here measures the market.
-- **The engineers are being bought.** Of seven purchases, four are of consultancies or engineering firms: Grid Strategies, Telos Energy, Aneden Consulting and Estudios Electricos. Investment firms back the buyers of all four.
-- **Most of the federal money for lines is not yet firm.** Of up to USD 7.96 billion [a] in loans and grants, 41% [a] is the signed AEP Texas loan. That loan names eight eligible projects out of nearly 100 [S51]. AEP Texas ties the work to growth, with letters of agreement for up to 41 GW of new load, and says that it will also connect new plants [S48]. The Wyoming commitment has conditions to meet, and the grants were to be awarded by January 2027 [S30].
+- **Of USD 629 million [a] raised in six rounds on the load side, USD 389 million [a] went to three neighbours of this market**, Voltus, VEIR and Verse. Against the USD 240 million [a] that is left stand USD 70.5 million at most [a] for study software and line sensors, Gridsight's USD 26 million, GridUnity's own spending of USD 100 million, and three rounds in no total: Neara's Australian dollars, Heimdall Power's kroner, and PowerGEM, whose release gives no sum.
+- **The engineers are being bought.** Of seven purchases, four are of consultancies or engineering firms: Grid Strategies, Telos Energy, Aneden Consulting and Estudios Electricos.
+- **Most of the federal money for lines is not yet firm.** Of up to USD 7.96 billion [a] in loans and grants, 41% [a] is the signed AEP Texas loan. It names eight eligible projects out of nearly 100 [S51]. AEP Texas ties the work to growth, with letters of agreement for up to 41 GW of new load, and says that it will also connect new plants [S48]. The Wyoming commitment has conditions to meet, and the grants were to be awarded by January 2027 [S30].
 
 ## 11. The last twelve months, in order of weight
 
@@ -465,7 +461,7 @@ The list is not complete. Status, owner and round are as the companies, investor
 2. The construction deadline for wind and solar credits passed on 4 July, four weeks after a court struck down the notice on how to meet it [S154].
 3. For 2025 Berkeley Lab counted a smaller queue, longer waits to agreement, a jump in gas and a record capacity of new agreements in several regions [S67].
 4. An appeals court upheld the national connection rule on 31 July [S45].
-5. FERC and the markets reworked the rules for plants and large loads: six orders on 18 June [S60], the California ISO's and PJM's filings on 16 November [S199] [S27], PJM's yearly study of both among them [S14], and FERC's order of 17 December on plants beside a load [S58].
+5. Rules for plants and large loads drew together: FERC's six orders of 18 June [S60], the California ISO's and PJM's filings of 16 November [S199] [S27] [S14], and FERC's order of 17 December on plants beside a load [S58].
 6. In Texas, new agreements left the plant its line company's cost above an allowance from 1 January [S171], real costs began to be published in March [S183], and gas requests about doubled in a year [S8].
 7. Louisiana approved Entergy's seven gas units that go with a data center on 16 December [S176]; Fermi America's lease ended, and another customer, with no lease yet, paid in advance [S153] [S178].
 8. Federal money was signed or promised for lines and awarded for software: the AEP Texas loan [S51], 31 grid projects [S29] and four awards [S145].
