@@ -22,12 +22,6 @@
 | A, policy | Ninth Circuit row stops in March | Stays: no later step found; the December order stands beside it |
 | B, 5.1 | Whole plants' prices side by side | Partly: Keystone, Colstrip, Warrior Run in one table; Pleasants has no primary sum, Longview's filing no price |
 
-**Cut to make room:** the series of steam against gas turbines (its 2025 figures stay in section 3), Duke's fuel row, Wagner's MW-day row, Kincaid's output row, coal stocks.
+**After the proof reader (23 December):** the report was mended on all 20 entries; what changed, and what was cut for it, is in `coal_v2_proof_done.md`, which overrides the rows above where they differ (EIA's 8.0 GW is now given, Duke's fuel row is back, the whole cost of all 22 jobs is in the table, Mitchell stands at both sums).
 
-**Added by my own reading:** the twelve Defense Production Act jobs; output of the held units themselves (Craig 1 at 2.8 percent, Culley 2 at 12, Stanton 1 at 70); sales up while coal power fell; Hallador's USD 170 million target beside USD 19.8 million in nine months; the challenges to the carbon repeal and the ash water delay; Kingston's and Cumberland's missing permits; the Culley cost appeal.
-
-**Unsure of, for the proof reader**
-- Words, not figures, taken from cited pages beyond the store's copied passages: WEC's reasons [S43], Arizona's "record levels" [S21], Babcock's reason [S80], AEP's gas plant near Rockport [S32], Vistra's caveat [S29]. Opened again today or read by a reader.
-- The Department's page puts the whole Mitchell job at USD 158.6 million, AEP's filing at 191 million; the report gives AEP's, called the owner's. The store lacks the whole cost of 17 of the 22 jobs, though the pages give them: a cell worth gathering.
-- The USD 75 million of the export terminal is on S110's page and not in its copied passage.
-- Ghent 2 is now USD 386 a kW over 485 MW of summer capacity (355 on 527 MW gross before: the store no longer holds 527).
+**Still unsure of:** AEP's gas plant near Rockport [S32] and Vistra's caveat on its dates [S29] are words of cited pages beyond the store's copied passages. The Department's page and AEP's filing give two whole costs for Mitchell, USD 158.6 and 191 million. The sale of Pleasants and the settlement on Comanche 2 rest on the press alone. No later step in the Ninth Circuit case was found.

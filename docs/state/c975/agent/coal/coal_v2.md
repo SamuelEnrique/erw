@@ -3,7 +3,7 @@ Geography United States | written 23 December 2026 | 109 sources cited | every f
 
 ## 1. The market on one page
 
-1. **Most of the coal capacity due to close in 2025 and 2026 has not closed.** Owners planned to close 8.5 GW in 2025 and closed 2.6 GW; the federal count names five plants kept by federal order [S42]. They planned 6.4 GW for 2026 [S47]. The federal list of units retired to October names no coal unit [S48], though Vistra's Coleto Creek in Texas stopped burning coal in September, to turn to gas [S29]. At least 24 percent of the capacity that still has a closing date is loose: under an order, put off or allowed to slip [a] (section 5).
+1. **Most of the coal capacity due to close in 2025 and 2026 has not closed.** Owners planned to close 8.5 GW in 2025 and closed 2.6 GW; the federal count names five plants kept by federal order [S42]. They planned 6.4 GW for 2026 [S47]. The federal list of units retired to October names no coal unit [S48], though Vistra's Coleto Creek stopped burning coal in September, to turn to gas [S29]. At least 24 percent of the capacity that still has a closing date is loose: under an order, put off or allowed to slip [a] (section 5).
 
 2. **Some owners say that they keep or buy coal plants for rising demand; the plants made less power in 2026.** American Electric Power says that it agreed to buy the Longview plant to support growing demand [S32]. US electricity sales rose 2.4 percent in January to October [a] [S102], but coal power fell 6.7 percent in January to September [a] [T3], both on preliminary figures. Other owners name cost or peaks, and two gave up shares of the Colstrip plant for USD 0 [S56] (section 4.1). One seller, Merom in Indiana, has sold capacity for 2030 at twice this year's price [a] [S18].
 
@@ -11,7 +11,7 @@ Geography United States | written 23 December 2026 | 109 sources cited | every f
 
 4. **Kept open does not mean run.** The orders for six of the seven plants say to run them only in the hours needed to meet the emergency, at the least cost to customers (section 5). Where the unit has its own count for 2026, Craig 1 ran at 2.8 percent of full output, Culley 2 at 12 percent and Stanton 1, under order only since June, at 70 percent, over different months [a].
 
-5. **At two owners alone, the orders had cost USD 410.9 million net by 30 September 2026** [a], by the owners' own count [S22, S23]. Market revenue did not meet that part. Regulators have agreed that such cost may be shared across a region [S45], but rejected the first tariff to do it in March 2026, and a second was still pending in late October [S22].
+5. **At two owners alone, the orders had cost USD 410.9 million net by 30 September 2026** [a], by the owners' own count [S22, S23]. That is what market revenue left unpaid. Regulators have agreed that such cost may be shared across a region [S45], but rejected the first tariff to do it in March 2026, and a second was still pending in late October [S22].
 
 6. **A court struck down the first order, and the orders go on.** The federal appeals court in Washington threw out the first Campbell order on 11 September 2026 [S28] and refused to rehear the case on 4 December [S9]. The Department of Energy has signed eight orders on coal plants since 13 November: seven for the plants of item 3 and one, at the owner's request, for Cumberland [S8]. All run out between 12 February and 31 March 2027 (section 5).
 
@@ -30,8 +30,6 @@ US power plants that burn coal, the orders and contracts that keep some open pas
 | Order or pay to stay open | Emergency orders, and contracts for reliability | Department of Energy; Federal Energy Regulatory Commission (FERC) |
 | Repair and clean up | Pollution control, inspection, operation, coal ash | Babcock & Wilcox, NAES, Gecko Robotics, Charah, NorthStar, Eco Material, PHNX |
 | Build new, with capture | Planned plants and carbon capture | Terra Energy Center, TerraSpark, Mantel, ION |
-
-Terms a newcomer needs:
 
 - **Emergency order**: an order of the Secretary of Energy under section 202(c) of the Federal Power Act that a unit stay available to run. They come in steps of about 90 days [S23].
 - **Capacity**: what a plant is paid for being there, by the MW and the day. **Energy** is what it is paid for each MWh it makes.
@@ -477,8 +475,6 @@ Peabody's margin on Powder River Basin coal fell to USD 0.77 a ton in the third 
 | | Columbia | 19,000,000 | 48,500,000 |
 
 The federal parts of the three groups add up to USD 350,000,000, USD 175,000,000 and USD 425,000,000, and all 22 jobs to USD 3,011.5 million [a]. A coal export terminal's USD 75 million is not counted.
-
-What it shows:
 
 - **Most of the federal money goes to plants already at work.** USD 764.5 million, 80 percent, is for 19 such jobs, USD 78 million for a restart and USD 107.5 million for the design of two new plants [a]. The largest of the Defense Production Act jobs, at Spurlock and Cooper, is to let coal plants burn gas as well [S110]. The pages speak of selections and awards, two of the three as limits [S37, S39], not of money paid.
 - **The federal part is about a third of the whole, and half or less in every job.** It is 32 percent [a]. The rest, USD 2,061.5 million [a], is for the owners to find.
