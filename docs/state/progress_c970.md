@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 29 (the last at 04:50 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 31 (the last at 06:00 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 30 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 32 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -335,3 +335,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   landing 32: the workflow runs the suite with `--batch 40 --jobs 4` and allows 75 minutes. The driver runs again from 29, to 75.
 - 05:21 Landing 29 is live, 0 differences. Gate 32 failed at 05:09 on three hours the hourly network file had just dropped, no fault of the branch (decision
   65); 30088 mends the check, in landing 32, gated again from 05:21. The driver runs again from 30, to 75. No new row on the other windows' branches.
+- 06:00 Landings 30 and 31 are live, 0 differences each; 31 brings the Christmas film to main. Gate 32 passed whole on its second run; it is on GitHub, the
+  first there with the tests four at a time.
+- 06:14 Gate 33 failed on one hour the hourly network file had just gained, no fault of the branch (decision 66); 30089 mends the check, in landing 33,
+  gated again. The driver runs again from 32, to 75.

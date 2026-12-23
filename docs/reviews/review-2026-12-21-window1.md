@@ -247,3 +247,6 @@ Each can be undone with one commit, or as said.
     04:00 UTC): the file keeps 48 hours, and it was rebuilt at 05:06:16 on 23 December, between the page's read and the check's. The database's own rows
     held the page's three figures exactly (49,575, 25,552 and 32,537). Now an hour older than all the file holds is read from its stored row, and the page
     must equal it; an hour missing inside the file's span still fails. In landing 32 (session 30088). Undone by one revert.
+66. **The value check waits 65 seconds and reads the hourly network file once more when a page holds an hour newer than its copy.** Gate 33 failed on one
+    figure (PJM, 95,019, 23 December 04:00 UTC): the store's cache keeps a copy for 60 seconds, and the file was replaced at 06:06:20, as the page was
+    read. The file itself held 95,019. The page must still equal the file. In landing 33 (session 30089). Undone by one revert.
