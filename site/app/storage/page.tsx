@@ -11,7 +11,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { STORAGE_DECISIONS } from "@/lib/decisions";
 import { daysAgo, series, storageUnits, type SeriesRow, type StorageUnit } from "@/lib/data";
-import { count, day, shown } from "@/lib/format";
+import { amount, count, day, shown } from "@/lib/format";
 import { DISCHARGED_TITLE, inventory, notHeld } from "@/lib/storagefleet"; // session 7542: the read of 16 November 2026
 import { attempt } from "@/lib/supabase";
 import { one, tabOf } from "@/lib/tabs";
@@ -72,7 +72,7 @@ function Tier({ tier }: { tier: "derived" | "source" }) {
 }
 
 const mw = (units: StorageUnit[]) => units.reduce((a, u) => a + (u.capacity_mw ?? 0), 0);
-const mwText = shown; // the checker writes a whole number without decimals, else 2
+const mwText = amount; // session 30057: whole from 100 MW up (lib/format.ts)
 
 /** A sum of storage_capacity MW, with the check key check-values.mjs recomputes. */
 function MW({ units, check }: { units: StorageUnit[]; check: string }) {

@@ -6,7 +6,7 @@ import { Num, heldBy } from "@/components/Num";
 import { SourceLine, ToolHeader, ToolPage, ToolSection } from "@/components/tool/ToolPage";
 import * as BS from "@/lib/batterystack";
 import { MARKETS, latestPrices, newest, storageUnits } from "@/lib/data";
-import { day, node, price, shown, utc } from "@/lib/format";
+import { amount, day, node, price, shown, utc } from "@/lib/format";
 import { DOCS, digestChartDays, digestTitle, render, topItems } from "@/lib/markdown";
 import { dayWords } from "@/lib/digest";
 import { GROUPS, NEWSLETTERS_PAUSED } from "@/lib/pages";
@@ -131,11 +131,11 @@ async function groupNumbers() {
   if (fleet.ok) {
     const mw = (rows: typeof fleet.data) => Math.round(rows.reduce((a, u) => a + (u.capacity_mw ?? 0), 0) * 10) / 10;
     const op = fleet.data.filter((u) => u.status === "operating");
-    out.Infrastructure = { value: <Num check="storage|mw|operating" raw={mw(op)}>{shown(mw(op))}</Num>, unit: "MW",
+    out.Infrastructure = { value: <Num check="storage|mw|operating" raw={mw(op)}>{amount(mw(op))}</Num>, unit: "MW",
       // session 10236 (audit finding 5): "operating" holds EIA's standby and out-of-service units (codes SB, OA, OS)
       note: "Batteries EIA lists as operating in the US, a few standby and out-of-service units among them, nameplate power, from its monthly generator inventory.", table: "storage_capacity" };
     const tx = op.filter((u) => u.iso === "ERCOT");
-    out.Games = { value: <Num check="storage|iso_mw|ERCOT|operating" raw={mw(tx)}>{shown(mw(tx))}</Num>, unit: "MW",
+    out.Games = { value: <Num check="storage|iso_mw|ERCOT|operating" raw={mw(tx)}>{amount(mw(tx))}</Num>, unit: "MW",
       note: "Batteries EIA lists as operating in ERCOT, standby and out-of-service units among them, the real fleet the battery game sets beside your own.", table: "storage_capacity" };
   }
   // Analysis: the findings in the library (site/data/findings/catalogue.json, checked by the value checker from the file)
