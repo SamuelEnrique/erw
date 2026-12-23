@@ -4,6 +4,7 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every 
 import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
+import { publicText } from "@/lib/publicwords";  // session 30058: an import-free module (test 408)
 import { sourceLicense } from "./sourceLicense";
 import { registryListed } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set); session 13516 (LB35): the one rule with /data
 import { fullView } from "@/lib/fullview";   // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
@@ -29,7 +30,8 @@ export default function Terms() {
   // chain 805, session 13512 (laptop audit LB7, LB10): nor a battery, storage or shoulder-hours source, nor the seller's
   // (lib/toolheld.ts heldRegistryRow); session 13516 (LB35): nor the ERW's own model usage, by the one rule /data reads
   // (lib/toolheld.ts registryListed), so that the two pages count the same rows
-  const data = DOCS.sources.filter(registryListed).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
+  const data = DOCS.sources.filter(registryListed).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source))
+    .map((s) => ({ ...s, report: publicText(s.report) }));  // session 30058: no session number in a report's words
   // session 12410 (window 3's hostile read P3): the license printed is the publisher's verdict where it asks for permission
   const verdicts = DOCS.license_verdicts ?? [];
   // chain 800, session 13012 (Samuel's word of 5 December 2026, P8: no repository link in a reviewer's view): the page is
