@@ -1,0 +1,12 @@
+{
+ "kept": 17,
+ "dropped": [
+  {
+   "id": "e2.state",
+   "claim": "the event \"EPA tied the price of cellulosic (D3) RINs to that of advanced (D5) RINs: from 2015 through 2018 a D3 RIN cost close to a D5 RIN and a cellulosic waiver credit together, with a slight discount.\" is done, and nothing later changed it: In 2019 the average D3 price fell to near the D5 price, and to the end of 2022 it stayed between the D5 price and that of a D5 RIN and a waiver credit together.",
+   "mark": "wrong",
+   "why": "The sentence on 2019 to 2022 is EPA's, but it is not the latest the page gives and 'nothing later changed it' does not hold: the same paragraph says that from 2019 the D3 price was significantly lower than a waiver credit plus a D5 RIN, that no waiver credits were offered for 2023, that D3 RINs stayed around $3 from mid 2023 to December 2024 (above the waiver credit plus D5 price in part of 2024), and that they fell to just under $2.50 for most of 2025."
+  }
+ ],
+ "pointers": []
+}

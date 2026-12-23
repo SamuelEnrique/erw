@@ -1329,10 +1329,10 @@
     ],
     "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock.",
     "publisher": "Vanguard Renewables",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -1342,16 +1342,30 @@
     ],
     "said": "Vanguard Renewables is a portfolio company of Global Infrastructure Partners (GIP), a part of BlackRock.",
     "publisher": "Vanguard Renewables",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
    "round": {
-    "applies": false,
-    "why": "owned by funds"
+    "value": "Minority investment, not disclosed",
+    "pages": [
+     "https://www.ingka.com/newsroom/turning-meatball-scraps-into-renewable-gas-ikea-u-s-and-vanguard-renewables-tackle-food-waste/"
+    ],
+    "said": "September 18, 2025 ... Ingka Investments, the investment arm of Ingka Group, the largest IKEA retailer, has made a minority investment in Vanguard Renewables, a leader in transforming unavoidable food waste into renewable natural gas",
+    "publisher": "Ingka Group",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
+    },
+    "date": "2025-09-18",
+    "kind": "Minority investment",
+    "amount": "not disclosed",
+    "investors": "Ingka Investments, the investment arm of Ingka Group, the largest IKEA retailer",
+    "class": "investment"
    },
    "gaps": [],
    "leads": [],
@@ -1362,10 +1376,10 @@
     ],
     "said": "Vanguard Renewables has acquired Generate Upcycle’s North American operations, merging two industry leaders to create the leading food waste-to-renewable natural gas platform.",
     "publisher": "Vanguard Renewables",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     },
     "as_of": "2026-09-21"
    }

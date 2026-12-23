@@ -210,6 +210,55 @@
    }
   },
   {
+   "date": "2026-12-22",
+   "what": "The White House's Office of Information and Regulatory Affairs listed the rules it had under review. Four of them were the IRS's, on digital assets, business interest and health plans, and none on the clean fuel production credit. The list does not show rules whose review has ended.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Office of Information and Regulatory Affairs; Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
+     "title": "Executive Order Submissions Under Review, 22 December 2026",
+     "page_age": "",
+     "passages": [
+      "Executive Order Submissions Under Review December 22, 2026 ... AGENCY: TREAS-IRS RIN: 1545-BQ82 Status: Pending Review TITLE:CARF: U.S. Broker Digital Transaction Reporting ... TITLE:Limitation on Deduction for Business Interest Expense ... TITLE:Revision of the Business Interest Limitation Regulations under IRC 163(j) ... TITLE:CHOICE Arrangements and the Affordable Care Act"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 6",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "Executive Order Submissions Under Review December 22, 2026 ... AGENCY: TREAS-IRS RIN: 1545-BQ82 Status: Pending Review TITLE:CARF: U.S. Broker Digital Transaction Reporting ... TITLE:Limitation on Deduction for Business Interest Expense ... TITLE:Revision of the Business Interest Limitation Regulations under IRC 163(j) ... TITLE:CHOICE Arrangements and the Affordable Care Act",
+   "checked": {
+    "by": "second reader, rng 6",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-22",
+    "what": "The list of 22 December is the one that stood on 23 December.",
+    "pages": [
+     "https://www.reginfo.gov/public/do/eoReviewSearch"
+    ],
+    "said": "Office of Information and Regulatory Affairs (OIRA) Executive Order Submissions Under Review December 22, 2026",
+    "publisher": "Office of Information and Regulatory Affairs",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-12-18",
    "what": "EPA finalized softer rules for the engines of heavy trucks from model year 2027. Warranties stay short, the longer useful life waits until model year 2031, and penalties are set for the diesel engines of heavy trucks that do not conform. EPA says nearly 90% of the cut in nitrogen oxides stays and that a new diesel vehicle may cost up to USD 6,000 less.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -304,6 +353,55 @@
     "checked": {
      "by": "second reader, rng 2",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Clean Energy Fuels' chief financial officer bought 10,000 of its shares at USD 1.16 each. One buyer's price, not a market close.",
+   "kind": "other",
+   "rank": 3,
+   "parties": "Clean Energy Fuels",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1368265/000215685926000006/xslF345X06/form4-12182026_051226.xml",
+     "title": "Clean Energy Fuels Form 4, 18 December 2026",
+     "page_age": "",
+     "passages": [
+      "Common Stock 12/18/2026 P 10,000 A $1.16 364061 D"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 6",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "Common Stock 12/18/2026 P 10,000 A $1.16 364061 D",
+   "checked": {
+    "by": "second reader, rng 6",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-18",
+    "what": "The purchase was made on 18 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1368265/000215685926000006/xslF345X06/form4-12182026_051226.xml"
+    ],
+    "said": "Common Stock 12/18/2026 P 10,000 A $1.16 364061 D",
+    "publisher": "Clean Energy Fuels (SEC filing)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     }
    }
   },
@@ -7917,6 +8015,55 @@
    }
   },
   {
+   "date": "2026-03-27",
+   "what": "EPA's advanced requirement, inside which the cellulosic one is counted, is 11.10 billion RINs for 2026 and 11.32 billion for 2027, with the volumes added for exempted small refineries. The cellulosic requirement is 1.36 and 1.43 billion.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+     "title": "Final Renewable Fuel Standards for 2026 and 2027",
+     "page_age": "",
+     "passages": [
+      "Volume Requirement SRE Reallocation Volume Total Applicable Volume 2025 2026 2027 2026 2027 2026 2027 Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 Biomass-based diesel n/a 8.86 8.95 0.21 0.25 9.07 9.20 Advanced biofuel n/a 10.82 10.98 0.28 0.34 11.10 11.32"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 6",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "Volume Requirement SRE Reallocation Volume Total Applicable Volume 2025 2026 2027 2026 2027 2026 2027 Cellulosic biofuel 1.21 1.36 1.43 0 0 1.36 1.43 Biomass-based diesel n/a 8.86 8.95 0.21 0.25 9.07 9.20 Advanced biofuel n/a 10.82 10.98 0.28 0.34 11.10 11.32",
+   "checked": {
+    "by": "second reader, rng 6",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-16",
+    "what": "EPA proposed to revise the standards for further exemptions of 2025. It does not reopen the volumes that it expects to be produced and used in 2026 and 2027.",
+    "pages": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm"
+    ],
+    "said": "In the Set 2 Rule, the EPA determined the appropriate renewable fuel volume requirements (i.e., the volume of renewable fuel expected to be produced and used in 2026 and 2027) informed by consideration of the statutory factors. This action does not modify or reopen those volumes",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-03-16",
    "what": "A D3 RIN was worth USD 2.39 on 31 December 2025, by OPAL Fuels' fourth-quarter report; OPAL sold its RINs at an average of USD 2.40 over the quarter.",
    "kind": "record or published count",
@@ -8946,6 +9093,92 @@
    }
   },
   {
+   "date": "2026-03",
+   "what": "EPA says that a cellulosic (D3) RIN can meet three of a refiner's yearly obligations: cellulosic, advanced and total. A cellulosic waiver credit meets the first alone. So EPA holds that a D3 RIN is worth about as much to a refiner as a waiver credit and an advanced (D5) RIN together.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+     "title": "Regulatory Impact Analysis, RFS standards for 2026 and 2027, chapter 1.7.2",
+     "page_age": "",
+     "passages": [
+      "a CWC does not satisfy an obligated party’s advanced biofuel and total renewable fuel obligations, unlike a cellulosic RIN, which can be used to meet all three obligations. A cellulosic RIN has similar compliance value as a CWC (which can only be used to satisfy the cellulosic biofuel obligation) and an advanced RIN (which can be used to satisfy the advanced biofuel and total renewable fuel obligations)."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 6",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "a CWC does not satisfy an obligated party’s advanced biofuel and total renewable fuel obligations, unlike a cellulosic RIN, which can be used to meet all three obligations. A cellulosic RIN has similar compliance value as a CWC (which can only be used to satisfy the cellulosic biofuel obligation) and an advanced RIN (which can be used to satisfy the advanced biofuel and total renewable fuel obligations).",
+   "checked": {
+    "by": "second reader, rng 6",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-12-23",
+    "what": "EPA's page on the programme says that its four standards are nested, and that cellulosic RINs can be used to meet the advanced standard.",
+    "pages": [
+     "https://www.epa.gov/renewable-fuel-standard/overview-renewable-fuel-standard-program"
+    ],
+    "said": "The RFS program’s four renewable fuel standards are nested within each other. For example, advanced biofuel RINs (e.g., biodiesel or sugarcane ethanol) can be used to meet both the advanced biofuel and total renewable fuel standards, and cellulosic biofuel and biomass-based diesel RINs can both be used to meet the advanced biofuel standard.",
+    "publisher": "Environmental Protection Agency",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "EPA tied the price of cellulosic (D3) RINs to that of advanced (D5) RINs: from 2015 through 2018 a D3 RIN cost close to a D5 RIN and a cellulosic waiver credit together, with a slight discount.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Environmental Protection Agency",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+     "title": "Regulatory Impact Analysis, RFS standards for 2026 and 2027, chapter 1.7.2",
+     "page_age": "",
+     "passages": [
+      "From 2015 ... through 2018, the price of these RINs was very closely related to the sum of the D5 RIN price plus the price of the cellulosic waiver credit (CWC). ... The slight discount for D3 RINs (as opposed to the combination of a CWC and a D5 RIN) is also as expected"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 6b",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "From 2015 ... through 2018, the price of these RINs was very closely related to the sum of the D5 RIN price plus the price of the cellulosic waiver credit (CWC). ... The slight discount for D3 RINs (as opposed to the combination of a CWC and a D5 RIN) is also as expected",
+   "checked": {
+    "by": "second reader, rng 6b",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "not known"
+   }
+  },
+  {
    "date": "2026-02-24",
    "what": "Power Sustainable Infrastructure Credit announced that it had closed a USD 85 million senior secured financing for Sagepoint Energy, to expand its landfill RNG plants and raise their output.",
    "kind": "private round or project finance",
@@ -9138,6 +9371,55 @@
     "checked": {
      "by": "second reader, rng_v2",
      "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-01-28",
+   "what": "The California Air Resources Board asked for comments toward a rule on methane from livestock. Its Board had directed a plan for one: work on the rule to begin in 2025, the Board to consider it by 2028, and it could apply from 2030.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "California Air Resources Board",
+   "sources": [
+    {
+     "url": "https://ww2.arb.ca.gov/sites/default/files/2026-03/sb1383_informationsolicitation_3_4_2026.pdf",
+     "title": "Information Solicitation to Inform Implementation of the Dairy and Livestock Provisions of SB 1383",
+     "page_age": "",
+     "passages": [
+      "The Resolution directs the Executive Officer to prepare a plan for initiating, developing, proposing, and implementing a livestock methane regulation under Health and Safety Code section 39730.7 (from SB 1383), including a timeline for rule development to begin in 2025 and Board consideration by 2028 to allow for potential regulatory implementation starting in 2030. ... Information Solicitation to Inform Implementation of the Dairy and Livestock Provisions of SB 1383 January 28, 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 6",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "The Resolution directs the Executive Officer to prepare a plan for initiating, developing, proposing, and implementing a livestock methane regulation under Health and Safety Code section 39730.7 (from SB 1383), including a timeline for rule development to begin in 2025 and Board consideration by 2028 to allow for potential regulatory implementation starting in 2030. ... Information Solicitation to Inform Implementation of the Dairy and Livestock Provisions of SB 1383 January 28, 2026",
+   "checked": {
+    "by": "second reader, rng 6",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-05-29",
+    "what": "Comments were due by 29 May 2026. The paper asks questions and proposes no rule.",
+    "pages": [
+     "https://ww2.arb.ca.gov/sites/default/files/2026-03/sb1383_informationsolicitation_3_4_2026.pdf"
+    ],
+    "said": "To inform a plan to develop a livestock methane regulation under Health and Safety Code section 39730.7 to achieve the methane emissions reductions directed by SB 1383, this solicitation seeks stakeholder input on the questions below. ... comments due no later than March 30 May 29, 2026.",
+    "publisher": "California Air Resources Board",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
     }
    }
   },
@@ -10171,6 +10453,55 @@
    }
   },
   {
+   "date": "2025-07-01",
+   "what": "California's amended Low Carbon Fuel Standard says what happens to dairy projects that break ground after 2029 if the state comes to require cuts in manure methane: they keep their credits for those cuts to the end of the crediting period then running, and may not ask for another.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "California Air Resources Board",
+   "sources": [
+    {
+     "url": "https://ww2.arb.ca.gov/sites/default/files/2025-07/atta1_finalcomparison_070125.pdf",
+     "title": "Low Carbon Fuel Standard, the amended sections as approved, section 95488.9(f)(3)(B)",
+     "page_age": "",
+     "passages": [
+      "for pathways associated with projects that break ground after December 31, 2029, in the event that any law, regulation, or legally binding mandate requiring either greenhouse gas emission reductions from manure methane emissions from livestock and dairy projects or diversion of organic material from landfill disposal, comes into effect in California during a project's crediting period, then the project is only eligible to continue to receive LCFS credits for those greenhouse gas emission reductions for the remainder of the project's current crediting period. The project may not request any subsequent crediting periods."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, rng 6",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "for pathways associated with projects that break ground after December 31, 2029, in the event that any law, regulation, or legally binding mandate requiring either greenhouse gas emission reductions from manure methane emissions from livestock and dairy projects or diversion of organic material from landfill disposal, comes into effect in California during a project's crediting period, then the project is only eligible to continue to receive LCFS credits for those greenhouse gas emission reductions for the remainder of the project's current crediting period. The project may not request any subsequent crediting periods.",
+   "checked": {
+    "by": "second reader, rng 6",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2025-07-01",
+    "what": "CARB's final statement of reasons says that credits for renewable gas in compressed gas vehicles end after 2040 for projects that break ground after 2029.",
+    "pages": [
+     "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2024/lcfs2024/fsor.pdf"
+    ],
+    "said": "phasing out pathways for crediting biomethane used in compressed natural gas (CNG) vehicles after December 31, 2040 for projects that break ground after December 31, 2029",
+    "publisher": "California Air Resources Board",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 6",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2025-06-30",
    "what": "By EPA's file of June 2025, 341,789,051 cellulosic (D3) RINs of 2025 had been separated as \"Used as Transportation Fuel\".",
    "kind": "record or published count",
@@ -10906,6 +11237,7 @@
  "passes": [],
  "gaps": [
   "2026-11-09 OPAL Fuels' adjusted earnings for the third quarter of: told once, and no later held line says where it stands",
+  "2026-03 EPA tied the price of cellulosic (D3) RINs to: told once, and no later held line says where it stands",
   "2022-12-28 bp completed its purchase of Archaea Energy, a maker: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
