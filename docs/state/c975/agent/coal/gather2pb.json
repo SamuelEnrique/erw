@@ -1,0 +1,91 @@
+{
+ "key": "coal",
+ "niche": "US coal power plants and the orders that keep them open",
+ "geography": "United States",
+ "day": "2026-12-23",
+ "by": "gatherer, coal 2pb",
+ "companies": [
+  {
+   "name": "Vistra",
+   "role": {
+    "value": "Power producer that lists four coal plants in Illinois and Ohio with expected coal retirement dates, 3,928 MW in all: Baldwin, Kincaid and Newton in 2027 and Miami Fort by early 2028. It means to turn Miami Fort to gas and is studying the same for the other three. It also owns the Martin Lake and Oak Grove coal plants, which are not among the coal units it has committed to close by 1 January 2032.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+    "publisher": "Vistra",
+    "as_of": "2026-09-30",
+    "said": "Miami Fort North Bend, OH PJM Coal 1,020 By early 2028 East Newton Newton, IL MISO Coal 615 By the end of 2027 (a) East Total 3,928 ... The Company also intends to repower Miami Fort as a gas-fueled facility upon its retirement as a coal-fueled facility. We are currently evaluating the feasibility of repowering the other coal-fueled facilities with expected retirement dates in 2027 to gas-fueled facilities. ... Units permanently retiring by January 1, 2032 were exempt from the rule. Given our previously announced coal unit retirement commitments, our Martin Lake and Oak Grove plants were the only coal units subject to the 2024 Rule."
+   },
+   "not_found": {
+    "status": "held already in the store and not refused",
+    "owner": "held already in the store and not refused",
+    "round": "held already in the store and not refused"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-10-05",
+   "kind": "loan, guarantee, award or programme",
+   "parties": "Department of Energy; East Kentucky Power Cooperative",
+   "law": false,
+   "rank": 2,
+   "what": "The Department of Energy's list of Defense Production Act jobs, in its version of 5 October 2026, gives East Kentucky Power USD 90,600,000 to let its Spurlock and Cooper coal plants burn gas beside coal: up to fifty percent gas at Spurlock and up to one hundred percent at Cooper. The whole job is put at USD 362,400,000.",
+   "url": "https://www.energy.gov/hgeo/defense-production-act-title-iii-project-selections-coal-fleet-projects-and-west-gateway",
+   "title": "Defense Production Act Title III Project Selections: Coal Fleet Projects and West Gateway Terminal",
+   "publisher": "US Department of Energy",
+   "said": "EKPC Coal Recommissioning and Modernization Project ... The project will support retrofitting existing Babcock & Wilcox and Alstom/GE designed plant equipment with dual-fuel co-firing capabilities ... flexible co-firing with up to fifty percent natural gas by heat input at Spurlock Station and up to one hundred percent at Cooper Station. ... Federal Funding: $90,600,000 Non-Federal Funding: $271,800,000 Total value: $362,400,000 ... This was last updated October 5, 2026.",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-05",
+    "what": "The job was still ahead on that day: the plants are to use gas and coal once they enter dual-fuel operation.",
+    "url": "https://www.energy.gov/hgeo/defense-production-act-title-iii-project-selections-coal-fleet-projects-and-west-gateway",
+    "publisher": "US Department of Energy",
+    "said": "Upon entering dual-fuel operations, the facilities will utilize domestically sourced natural gas and coal ... This was last updated October 5, 2026."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-25",
+   "kind": "record or published count",
+   "parties": "Xcel Energy",
+   "law": false,
+   "rank": 2,
+   "what": "Xcel's annual report for 2025, signed on 25 February 2026, lists the approved closing years of its later coal units: A.S. King in 2028, both units of Tolk in 2028, and Sherco Unit 3 and Comanche Unit 3 in 2030.",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000009/xel-20251231.htm",
+   "title": "Xcel Energy, Form 10-K for 2025",
+   "publisher": "Xcel Energy",
+   "said": "Approved early coal plant retirements: ... 2028 NSP-Minnesota A.S. King 511 2028 SPS Tolk 1 532 2028 SPS Tolk 2 535 2030 NSP-Minnesota Sherco 3 517 (b) 2030 PSCo Comanche 3 500 (b) ... XCEL ENERGY INC. Feb. 25, 2026",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The report for the third quarter of 2026 still counts these units among the plant to be retired.",
+    "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000181/xel-20260930.htm",
+    "publisher": "Xcel Energy",
+    "said": "Plant to be retired (a) ... Amounts include Sherco Units 1 & 3 and A.S. King for NSP-Minnesota; Comanche Unit 3, Craig Unit 2, Hayden Units 1 and 2 for PSCo; and Tolk Unit 1 and 2 for SPS."
+   }
+  },
+  {
+   "gap": "The Department of Energy said that Craig Unit 1 in Colorado, a",
+   "date": "2026-12-18",
+   "what": "The Department of Energy ordered Craig Unit 1 in Colorado to stay available from 26 December 2026 through 24 March 2027. The order tells the grid operator to run it only in the hours needed to meet the emergency, at the least cost to customers.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Department of Energy; Tri-State Generation and Transmission Association",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.energy.gov/ceser/2026-doe-202c-orders",
+   "title": "US Department of Energy, 2026 orders under section 202(c)",
+   "said": "On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-58 ... to take all measures necessary to ensure that Unit 1 at the Craig Station in Craig, Colorado is available to operate. For the duration of this order, SPP is directed to take every step to employ economic dispatch of Craig Station Unit 1 only during hours necessary to meet the emergency and to minimize costs to ratepayers. This order is in effect beginning on December 26, 2026 through March 24, 2027.",
+   "publisher": "US Department of Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-19",
+    "what": "The Department said that the unit, of more than 446 MW, generated 77,260 MWh from January through September 2026, under its earlier orders.",
+    "url": "https://www.energy.gov/node/4861987",
+    "publisher": "US Department of Energy",
+    "said": "December 19, 2026 ... Craig Unit 1 was originally scheduled to shut down at the end of 2025 and has a nameplate capacity of more than 446 megawatts (MW). From January through September 2026, during the period covered by previous orders, Craig Unit 1 generated 77,260 megawatt-hours (MWh) of electricity"
+   }
+  }
+ ],
+ "permission": []
+}
