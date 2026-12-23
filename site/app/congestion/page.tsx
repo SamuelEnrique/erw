@@ -9,6 +9,7 @@ import { LineChart, type Line } from "@/components/LineChart";
 import { ChartFrame, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import { ALL, MONTHS, maxAbs, monthT, yearOf, type Congestion, type Constraint, type Place } from "@/lib/congestion";
+import { constraintWords } from "@/lib/constraintwords";  // session 30059: what the element is, in the operator's own names
 import raw from "@/data/conditions/congestion.json";
 import { CongestionDecisions } from "./Decisions";
 
@@ -133,7 +134,8 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
     const s = `${src.constraints}. ${F.sign_rule}`;
     const at = (f: string) => pfKey(PF, ["constraints", op, "constraints", k, ...(year === ALL ? [] : ["by_year", year]), f] as Segment[]);
     return { key: k, highlight: k === ck, cells: [
-      <a key="n" className="break-all underline" href={`/congestion?op=${op}&year=${year}&c=${encodeURIComponent(k)}#when`} data-rank={i + 1}>{i + 1}. {constraintLabel(c)}</a>,
+      <span key="n"><a className="break-all underline" href={`/congestion?op=${op}&year=${year}&c=${encodeURIComponent(k)}#when`} data-rank={i + 1}>{i + 1}. {constraintLabel(c)}</a>
+        {constraintWords(c.name, c.monitored) ? <span className="block text-xs text-muted" data-constraint-words="1">{constraintWords(c.name, c.monitored)}</span> : null}</span>,
       <Fig key="h" v={y?.hours} src={`Hours it bound in the day-ahead market, ${yearWords}. ${s}`} k={`h-${i}`} check={at("hours")} fmt={whole} />,
       <Fig key="m" v={y?.abs_mean} src={`Mean size of its shadow price over the hours it bound. ${s}`} k={`m-${i}`} check={at("abs_mean")} fmt={usd} />,
       <Fig key="x" v={y?.abs_max} src={`Highest size of its shadow price. ${s}`} k={`x-${i}`} check={at("abs_max")} fmt={usd} />,
@@ -207,7 +209,7 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
       <ToolSection title="When a constraint binds" id="when">
         {C ? (
           <>
-            <p className="mb-1 text-sm" data-constraint={ck}><span className="font-medium break-all">{constraintLabel(C)}</span>{C.monitored ? <>: monitored element {C.monitored}</> : null}{C.type ? <>, type {C.type}</> : null}{C.nerc_id ? <>, NERC flowgate {C.nerc_id}</> : null}. Bound {whole(C.hours)} hours from {localDay(C.first, op)} to {localDay(C.last, op)} <span data-local-days="1">(days on the operator&apos;s clock)</span>. {" "}
+            <p className="mb-1 text-sm" data-constraint={ck}><span className="font-medium break-all">{constraintLabel(C)}</span>{constraintWords(C.name, C.monitored) ? <>: {constraintWords(C.name, C.monitored)}</> : C.monitored ? <>: monitored element {C.monitored}</> : null}{C.type ? <>, type {C.type}</> : null}{C.nerc_id ? <>, NERC flowgate {C.nerc_id}</> : null}. Bound {whole(C.hours)} hours from {localDay(C.first, op)} to {localDay(C.last, op)} <span data-local-days="1">(days on the operator&apos;s clock)</span>. {" "}
               <Hint words="(source)" why={`${src.constraints}. ${F.sign_rule}`} /></p>
             <Heat cells={C.hod_month} k="c" label={`${constraintLabel(C)}: hours bound, by month and hour of the day, every year held`} src={() => `Hours it bound in that hour of the day in that month, every year held summed. ${src.constraints}.`} fmt={whole} note={<>Hours of the day in {O.time}. {HOUR_WORDS}</>} />
             <ChartFrame title="Hours bound, by month" tip={<Hint words=" (source)" why={`${src.constraints}. A month with no point is a month it did not bind in the day-ahead market.`} />}>
