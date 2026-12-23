@@ -4,3 +4,7 @@ LOOK AT
 - a constant: sum 'dhtv': 10, ships; ten companies with one contract each, S11
 - a constant: sum 'old8': 8, ships; eight in the agreement, S149
 - a constant: sum 'old2': 2, ships; two in the agreement, S23
+- a constant: sum 'ltj': 4, full-service jobs; four in words, S112
+- a constant: sum 'dho': 10, ten contracts, S11
+- a constant: sum 'dho': 1, one due August 2028, S27
+- a constant: sum 'dho': 1, one due April 2029, S27

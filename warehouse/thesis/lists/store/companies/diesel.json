@@ -1024,19 +1024,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Its MR tankers, a medium size of fuel carrier, earned USD 27,031 a day on the spot market in the third quarter of 2026. The 45% of fourth quarter days fixed by 3 November were at about USD 57,600.",
+    "value": "Had 24 tankers on 30 September 2026: 18 MR, a medium size that carries fuels, and six that carry fuels or chemicals. It handed one it had sold to the buyer in October. The MR ships earned USD 27,031 a day on the spot market in the third quarter of 2026 and USD 36,772 over nine months, against USD 23,422 a year before; the 45% of fourth quarter days fixed by 3 November were at about USD 57,600.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm"
     ],
-    "said": "MR tankers earned an average spot TCE rate of $27,031 per day for the three months ended September 30, 2026. ... Based on approximately 45% of total revenue days currently fixed for the fourth quarter of 2026, the average spot TCE rate is approximately $57,600 per day for MR tankers",
+    "said": "the Company agreed to the opportunistic sale of the Ardmore Endeavour (2013-built, STX, no scrubber) for $34.3 million. The vessel was delivered to the buyer in October 2026. ... As of September 30, 2026, the Company had 24 vessels in operation consisting of 18 owned Eco-Design MR tankers ranging in size from 49,400 deadweight tonnes (“dwt”) to 50,200 dwt and six owned Eco-Design IMO 2 product/chemical tankers ... Spot MR Tankers $27,031 $57,600 45% ... Spot TCE per day(2) 27,031 25,538 36,772 23,422",
     "publisher": "Ardmore Shipping",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, diesel 1",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
     },
-    "as_of": "2026-11-03",
-    "part": "Product tankers"
+    "as_of": "2026-11-03"
    }
   },
   {
@@ -1115,41 +1114,27 @@
     "publisher": "Companies House",
     "read": "2026-12-23",
     "checked": {
-     "by": "second reader, diesel 3",
+     "by": "second reader, diesel 3b",
      "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Its employee shareholders and General Atlantic",
+    "value": "Controlled, by the UK company register, by Mark Adrian Binks, who holds 75% or more of the shares of Fleet Finco, the holding company; the other holders are not stated",
     "pages": [
-     "https://www.argusmedia.com/en/about-argus"
+     "https://find-and-update.company-information.service.gov.uk/company/10201446/persons-with-significant-control"
     ],
-    "said": "Argus remains a privately held UK-registered company owned by employee shareholders and global growth equity firm General Atlantic.",
-    "publisher": "Argus Media",
-    "read": "2026-12-22",
+    "said": "FLEET FINCO LIMITED ... Mr Mark Adrian Binks ... Notified on 21 February 2024 ... Ownership of shares - 75% or more ... Ownership of voting rights - 75% or more",
+    "publisher": "Companies House",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, diesel 1",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
    "round": {
-    "value": "Purchase of shares from an existing holder (agreement signed), not disclosed",
-    "pages": [
-     "https://www.argusmedia.com/en/about-argus/media-centre/press-releases/argus-announces-strategic-agreement-to-support-next-phase-of-growth"
-    ],
-    "said": "London, 22 January 2024 ... with General Atlantic and Argus itself acquiring shares from current minority shareholder, Hg.",
-    "publisher": "Argus Media",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, diesel 1",
-     "day": "2026-12-22"
-    },
-    "date": "2024-01-22",
-    "kind": "Purchase of shares from an existing holder (agreement signed)",
-    "amount": "not disclosed",
-    "investors": "General Atlantic and Argus itself",
-    "class": "investment"
+    "applies": false,
+    "why": "closely held"
    },
    "gaps": [],
    "leads": [],
@@ -1411,10 +1396,25 @@
     },
     "as": "investors"
    },
-   "round": null,
-   "gaps": [
-    "round: the second reader marked what was found wrong: The cited page of 20 November 2026 says Sixth Street 'has acquired over $1.5bn worth of shares in the company'; it does not say the stake is a minority. That word stands only in the announcement of 3 June, made when the sum was 'over $1 billion' (management 'will remain majority owners'). Write 'Purchase of shares (closed)', or cite the June page for the minority. Neither page says how much of the money was new to Kpler."
-   ],
+   "round": {
+    "value": "Purchase of shares (closed), over USD 1.5 billion",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "November 20, 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team.",
+    "publisher": "Sixth Street",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
+    },
+    "date": "2026-11-20",
+    "kind": "Purchase of shares (closed)",
+    "amount": "over USD 1.5 billion",
+    "investors": "Sixth Street",
+    "class": "investment"
+   },
+   "gaps": [],
    "leads": [],
    "role": {
     "value": "Sells data on physical trade in more than 40 markets, energy and shipping among them, from tracking cargoes and ships; it also runs MarineTraffic, a ship tracking platform.",
@@ -1660,7 +1660,6 @@
   "Vitol: round: Needs the status Private, which no page read bears out. No primary page read says that the Vitol group is private, unlisted or owned by its employees. Looked at vitol.com (home, about, our people, careers, contact, ethics, media, 2016, 2024 and 2025 reviews, Noble Resources and Saras releases), its ESG report for 2025 (speaks only of an 'employee ownership model'), its UK statement for 2020 (calls only its UK service company private), the US Justice Department's 2020 case (names only the holding company) and two SEC ownership filings.",
   "Amber Energy: status: amberenergy.com does not say it is private or unlisted",
   "Amber Energy: owner: its own pages say only \"a group of strategic U.S. energy investors\"",
-  "Amber Energy: round: its own pages name no round of money",
-  "Kpler: round: the second reader marked what was found wrong: The cited page of 20 November 2026 says Sixth Street 'has acquired over $1.5bn worth of shares in the company'; it does not say the stake is a minority. That word stands only in the announcement of 3 June, made when the sum was 'over $1 billion' (management 'will remain majority owners'). Write 'Purchase of shares (closed)', or cite the June page for the minority. Neither page says how much of the money was new to Kpler."
+  "Amber Energy: round: its own pages name no round of money"
  ]
 }

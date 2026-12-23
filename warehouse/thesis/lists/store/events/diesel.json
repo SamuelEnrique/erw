@@ -2719,6 +2719,55 @@
    }
   },
   {
+   "date": "2026-02",
+   "what": "US exports of distillate fuel oil were above the year before in the first two months of 2026: by a little in January, at 1,232 thousand barrels a day against 1,209 thousand, and by far more in February, at 1,141 thousand against 885 thousand.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "US Energy Information Administration",
+   "sources": [
+    {
+     "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+     "title": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day)",
+     "page_age": "",
+     "passages": [
+      "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day) ... 2025 1,209 885 1,107 1,132 1,322 1,408 1,376 1,344 1,221 1,215 1,265 1,477 2026 1,232 1,141 1,341"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 3b",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day) ... 2025 1,209 885 1,107 1,132 1,322 1,408 1,376 1,344 1,221 1,215 1,265 1,477 2026 1,232 1,141 1,341",
+   "checked": {
+    "by": "second reader, diesel 3b",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "In September, the latest month counted, they were 1,529 thousand barrels a day, against 1,221 thousand a year before.",
+    "pages": [
+     "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M"
+    ],
+    "said": "2025 1,209 885 1,107 1,132 1,322 1,408 1,376 1,344 1,221 1,215 1,265 1,477 2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529",
+    "publisher": "US Energy Information Administration",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3b",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-01-21",
    "what": "The European Union's ban on fuels that other countries refine from Russian crude oil took effect.",
    "kind": "law, tax guidance or tariff",
