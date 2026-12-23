@@ -43,5 +43,5 @@
 
 ## Only the press
 
-- FERC's approval of MISO's plan: Utility Dive, in a reader's search extract, has it in force from 19 October 2026. Before the list was changed today I had opened three pages of rtoinsider.com, one a stub on the same approval, dated 23 November. Nothing of it is in the fill. The two dates leave open whether the order came before or after the exits of 20 October.
+- FERC's approval of MISO's plan: Utility Dive, in a reader's search extract, has it in force from 19 October 2026. Before the list was changed today I had opened four pages of rtoinsider.com, one a stub on the same approval, dated 23 November. Nothing of it is in the fill. The two dates leave open whether the order came before or after the exits of 20 October.
 - GE Vernova as a returning investor in ThinkLabs AI (MarketScreener, VentureBeat, in a reader's extract).
