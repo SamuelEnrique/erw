@@ -3,7 +3,7 @@
  "key": "lng",
  "niche": "US LNG export terminals",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/packets/final/lng.md",
   "docs/state/c930/reports/lng_try1.md",
@@ -3375,41 +3375,30 @@
    "parties": "Caturus LLC; Kimmeridge; Mubadala Energy; CPP Investments",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html",
-     "title": "Caturus announces final investment decision for 9.5 Mtpa Commonwealth LNG export facility",
+     "url": "https://www.caturus.com/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la/",
+     "title": "Caturus Announces Final Investment Decision for 9.5 Mtpa Commonwealth LNG Export Facility in Cameron, LA",
      "page_age": "",
      "passages": [
-      "$13 billion project realizes Caturus' ambitions ... HOUSTON, May 15, 2026 /PRNewswire/ ... successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana."
+      "$13 billion project realizes Caturus' ambitions ... May 15, 2026 ... successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng terms",
+      "day": "2026-12-23"
      }
-    },
-    {
-     "url": "https://www.prnewswire.com/news-releases/commonwealth-lng-final-investment-decision-attracts-global-syndicate-of-leading-banks-302795906.html",
-     "title": "Commonwealth LNG Final Investment Decision Attracts Global Syndicate of Leading Banks",
-     "page_age": "",
-     "passages": [
-      "The lending group includes: Abu Dhabi Commercial Bank PJSC; Banco Bilbao Vizcaya Argentaria, S.A., New York Branch; Banco Santander, S.A., New York Branch; Bank of America, N.A.; Bank of China Limited, New York Branch; Barclays Bank PLC; Canadian Imperial Bank of Commerce, New York Branch; Citibank,"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/lng.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "company release"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
-   "said": "$13 billion project realizes Caturus' ambitions ... HOUSTON, May 15, 2026 /PRNewswire/ ... successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana.",
+   "read": "2026-12-23",
+   "said": "$13 billion project realizes Caturus' ambitions ... May 15, 2026 ... successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana.",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
@@ -3420,10 +3409,10 @@
     ],
     "said": "Base project construction is progressing safely and on schedule with operations targeted for 2030, with approximately 8.5 Mtpa of its 9.5 Mtpa capacity subscribed under long-term sale and purchase agreements.",
     "publisher": "Caturus LLC",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -4933,44 +4922,44 @@
    "parties": "Danaos Corporation; Glenfarne Alaska Partners LLC; Glenfarne Group, LLC",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html",
-     "title": "Danaos Corporation announces strategic partnership with Glenfarne Group to advance the Alaska LNG project",
+     "url": "https://www.sec.gov/Archives/edgar/data/1369241/000110465926005042/tm263663d1_ex99-1.htm",
+     "title": "Danaos Corporation announces strategic partnership with Glenfarne Group to advance the Alaska LNG project (Form 6-K, exhibit 99.1)",
      "page_age": "",
      "passages": [
-      "ATHENS, Greece, Jan. 20, 2026 /PRNewswire/ ... Danaos Corporation will make a $50 million development capital equity investment in Glenfarne Alaska Partners LLC while it will also be the preferred tonnage provider to construct and operate at least six LNG carriers"
+      "January 20, 2026 ... Danaos Corporation will make a $50 million development capital equity investment in Glenfarne Alaska Partners LLC while it will also be the preferred tonnage provider to construct and operate at least six LNG carriers"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, lng_v2",
-      "day": "2026-12-21"
+      "by": "second reader, lng terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
-   "said": "ATHENS, Greece, Jan. 20, 2026 /PRNewswire/ ... Danaos Corporation will make a $50 million development capital equity investment in Glenfarne Alaska Partners LLC while it will also be the preferred tonnage provider to construct and operate at least six LNG carriers",
+   "read": "2026-12-23",
+   "said": "January 20, 2026 ... Danaos Corporation will make a $50 million development capital equity investment in Glenfarne Alaska Partners LLC while it will also be the preferred tonnage provider to construct and operate at least six LNG carriers",
    "checked": {
-    "by": "second reader, lng_v2",
-    "day": "2026-12-21"
+    "by": "second reader, lng terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-09-30",
     "what": "Danaos has counted its share of Glenfarne Alaska Partners' expenses in its accounts of the nine months to 30 September 2026.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/danaos-corporation-reports-third-quarter-and-nine-months-results-for-the-period-ended-september-30-2026-302948556.html"
+     "https://www.sec.gov/Archives/edgar/data/1369241/000110465926131377/tm2629921d1_ex99-1.htm"
     ],
     "said": "For the nine months ended September 30, 2026, loss on equity investments comprised ... relating to our share of expenses of Glenfarne Alaska Partners LLC, in connection with the development of the Alaska LNG project.",
-    "publisher": "Danaos Corporation (via PR Newswire)",
-    "read": "2026-12-21",
+    "publisher": "Danaos Corporation, with the SEC",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng terms",
+     "day": "2026-12-23"
     }
    }
   },

@@ -139,7 +139,7 @@ def drop(key):
     save(os.path.join(fl.STORE, "companies", key + ".json"), comp)
     save(os.path.join(fl.STORE, "events", key + ".json"), year)
     save(D + "dropped.json", gone)
-    print(f"{key}: dropped {sum(x['niche'] == key for x in gone)}; left on a barred site", sum(barred(u) for u in re.findall(r'"(https?://[^"]+)"', json.dumps([comp, year]))))
+    print(f"{key}: dropped {sum(x['niche'] == key for x in gone)}; left on a barred site", sum(barred(u) for u in re.findall(r'"(https?://[^"]+)"', json.dumps([comp, {k: v for k, v in year.items() if k != "left_out"}]))))
 
 
 MAP, SAID, LEFT = load(D + "map.json", {}), load(D + "said.json", {}), []

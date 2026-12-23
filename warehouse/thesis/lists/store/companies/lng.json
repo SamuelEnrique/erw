@@ -3,7 +3,7 @@
  "key": "lng",
  "niche": "US LNG export terminals",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/lng_try1.md",
   "docs/state/c930/reports/lng_try2.md",
@@ -143,14 +143,14 @@
    "round": {
     "value": "equity financing at the final investment decision on Commonwealth LNG, beside USD 9.75 billion of project financing, USD 1.2 billion from CPP Investments; the sums from the other holders are not said",
     "pages": [
-     "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html"
+     "https://www.caturus.com/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la/"
     ],
     "said": "successful closing of $9.75 billion in project financing ... Mubadala Energy, which already holds a 24.1% stake in the Caturus platform that includes Commonwealth LNG and Caturus' upstream operations, is also an equity participant in the project's financing. ... Canada Pension Plan Investment Board (CPP Investments) will contribute $1.2 billion in financing to increase its total stake in the Caturus platform",
-    "publisher": "Caturus LLC (via PR Newswire)",
-    "read": "2026-12-21",
+    "publisher": "Caturus",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng terms",
+     "day": "2026-12-23"
     },
     "date": "2026-05-15",
     "kind": "equity financing at the final investment decision on Commonwealth LNG, beside USD 9.75 billion of project financing",
@@ -199,14 +199,14 @@
    "role": {
     "value": "Builds the 9.5 million tonnes a year Commonwealth LNG export terminal in Cameron Parish, Louisiana, a USD 13 billion project with USD 9.75 billion of project financing, due to operate in 2030, and produces natural gas.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html"
+     "https://www.caturus.com/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la/"
     ],
     "said": "$13 billion project realizes Caturus' ambitions to build the nation's leading independent integrated natural gas and LNG company ... successful closing of $9.75 billion in project financing for construction of the 9.5 million tonnes per annum (Mtpa) liquefied natural gas (LNG) export facility in Cameron Parish, Louisiana. ... when operations commence in 2030.",
-    "publisher": "Caturus LLC (via PR Newswire)",
-    "read": "2026-12-21",
+    "publisher": "Caturus",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, lng_v2",
-     "day": "2026-12-21"
+     "by": "second reader, lng terms",
+     "day": "2026-12-23"
     },
     "as_of": "2026-05-15"
    }
@@ -1406,14 +1406,14 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.prnewswire.com/news-releases/danaos-corporation-announces-strategic-partnership-with-glenfarne-group-to-advance-the-alaska-lng-project-302665871.html"
+     "https://www.sec.gov/Archives/edgar/data/1369241/000110465926005042/tm263663d1_ex99-1.htm"
     ],
     "said": "Glenfarne Group is a privately held global developer, owner, and operator of energy infrastructure assets",
-    "publisher": "Danaos Corporation (PR Newswire)",
-    "read": "2026-12-21",
+    "publisher": "Danaos Corporation, with the SEC",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng terms",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -1822,19 +1822,7 @@
   },
   {
    "name": "Kimmeridge",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/time-for-action-kimmeridge-releases-letter-to-the-future-board-of-devon-energy-302755651.html"
-    ],
-    "said": "NEW YORK, April 28, 2026 /PRNewswire/ -- Kimmeridge, a private investment firm focused on the energy sector",
-    "publisher": "Kimmeridge (its release of 28 April 2026)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_s2",
-     "day": "2026-12-22"
-    }
-   },
+   "status": null,
    "owner": {
     "value": "Run by a board of managers, each a managing member of the firm: Benjamin Dell, Henry Makansi, Neil McMahon, Noam Lockshin, Alexander Inkster, Neda Jafar and Emily Mills; how its ownership is divided is not published",
     "pages": [
@@ -1851,7 +1839,8 @@
    },
    "round": null,
    "gaps": [
-    "round: kimmeridge.com and its SEC filings name no round of the firm; they name its managing members and do not say whether anyone else holds a share, so closely held is not shown; the SEC's adviser register, which lists owners, refuses the reader"
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
    ],
    "leads": [],
    "role": {
@@ -1907,14 +1896,14 @@
    "role": {
     "value": "Holds 24.1% of Caturus, the builder of Commonwealth LNG in Louisiana.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la-302773264.html"
+     "https://www.caturus.com/caturus-announces-final-investment-decision-for-9-5-mtpa-commonwealth-lng-export-facility-in-cameron-la/"
     ],
     "said": "Mubadala Energy, which already holds a 24.1% stake in the Caturus platform that includes Commonwealth LNG and Caturus' upstream operations, is also an equity participant in the project's financing.",
-    "publisher": "Caturus LLC (PR Newswire)",
-    "read": "2026-12-21",
+    "publisher": "Caturus",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, lng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, lng terms",
+     "day": "2026-12-23"
     },
     "as_of": "2026-05-15"
    }
@@ -2577,52 +2566,14 @@
   },
   {
    "name": "Bridger Photonics, Inc.",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html"
-    ],
-    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
-    "publisher": "Bridger Photonics (via PR Newswire)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_v10",
-     "day": "2026-12-22"
-    }
-   },
-   "owner": {
-    "value": "Beaverhead Partners, a Montana group made up of Madison Valley Partners, Carica Sustainable Investments and Next Frontier Capital, with a minority of the shares",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html"
-    ],
-    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
-    "publisher": "Bridger Photonics (via PR Newswire)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_v10",
-     "day": "2026-12-22"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Minority share investment, USD 55 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/montana-based-group-invests-55m-in-home-grown-high-tech-methane-detection-company-bridger-photonics-inc-301616594.html"
-    ],
-    "said": "Bridger Photonics, Inc. (Bridger) announced today that Montana-based syndicate, Beaverhead Partners LLC, has invested $55 million in the company to support its rapid growth. The syndicate is composed of Bozeman-based Madison Valley Partners, sustainability and climate action focused Carica Sustainable Investments, and Bozeman-based Next Frontier Capital. ... This minority-share investment in Bridger represents the largest investment of its type for each of the investors.",
-    "publisher": "Bridger Photonics (via PR Newswire)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_v10",
-     "day": "2026-12-22"
-    },
-    "date": "2022-09-01",
-    "kind": "Minority share investment",
-    "amount": "USD 55 million",
-    "investors": "Beaverhead Partners (Madison Valley Partners, Carica Sustainable Investments and Next Frontier Capital)",
-    "class": "investment"
-   },
-   "gaps": [],
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Finds and measures methane leaks at LNG export plants from the air, with a laser sensor carried by a drone. Cheniere and Chevron are among its customers.",
@@ -2701,70 +2652,6 @@
      "day": "2026-12-22"
     },
     "as_of": "2025-03-13"
-   }
-  },
-  {
-   "name": "Spark Commodities",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.sparkcommodities.com/company/"
-    ],
-    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
-    "publisher": "Spark Commodities",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_v10",
-     "day": "2026-12-22"
-    }
-   },
-   "owner": {
-    "value": "Kpler Ventures (part of Kpler), EEX (part of Deutsche Boerse Group) and Intercontinental Exchange (ICE)",
-    "pages": [
-     "https://www.sparkcommodities.com/company/"
-    ],
-    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
-    "publisher": "Spark Commodities",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_v10",
-     "day": "2026-12-22"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "New shareholder, not disclosed",
-    "pages": [
-     "https://www.sparkcommodities.com/company/"
-    ],
-    "said": "Spark launched in early 2019 with the backing of Kpler Ventures, part of Kpler, the world’s leading provider of shipping tracking and commodity data intelligence, and EEX (formerly Powernext), part of Deutsche Boerse Group, a globally recognised exchange. In November 2021, The Intercontinental Exchange (ICE), the market leader in gas and LNG markets, joined as a shareholder",
-    "publisher": "Spark Commodities",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_v10",
-     "day": "2026-12-22"
-    },
-    "date": "2021-11",
-    "kind": "New shareholder",
-    "amount": "not disclosed",
-    "investors": "Intercontinental Exchange (ICE)",
-    "class": "investment"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Publishes the daily price of hiring an LNG ship. Its Atlantic price is for a round trip between Sabine Pass in Louisiana and the Gate terminal, and LNG freight futures on the ICE exchange settle against it.",
-    "pages": [
-     "https://www.sparkcommodities.com/lng-freight/"
-    ],
-    "said": "Spark30S is the Atlantic LNG spot freight rate: the round-trip hire rate, in US dollars per day, for a 174,000 m³ two-stroke LNG carrier on a 30-day round trip between Sabine Pass and Gate, with vessel delivery 15 to 45 days after the assessment date. ICE Spark30S Atlantic LNG Freight Futures are cash settled against it.",
-    "publisher": "Spark Commodities",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, lng_v10",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-12-22"
    }
   },
   {
@@ -3219,7 +3106,11 @@
   }
  ],
  "gaps": [
-  "Kimmeridge: round: kimmeridge.com and its SEC filings name no round of the firm; they name its managing members and do not say whether anyone else holds a share, so closely held is not shown; the SEC's adviser register, which lists owners, refuses the reader",
+  "Kimmeridge: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Kimmeridge: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Bridger Photonics, Inc.: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Bridger Photonics, Inc.: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Bridger Photonics, Inc.: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
   "Samsung Heavy Industries: status: samsungshi.com's stock pages give no text and its news pages 150 to 160 do not say that it is listed; Korea Exchange's company site and the regulator's filing viewer shut readers out by robots file; the US Department of Justice's case page does not say it; Samsung Electronics' interim report counts it among listed equity securities but names no exchange or ticker",
   "Samsung Heavy Industries: round: follows from the status, which is not filled",
   "plant Rio Grande LNG terminal: who owns it was not found on a primary page"
