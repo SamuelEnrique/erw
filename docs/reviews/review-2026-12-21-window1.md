@@ -4,7 +4,10 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 
 ## What waits for you
 
-**1. Rows of the large-load table are already public. Leave them?**
+**Answered on 22 December: 1 yes, 2 yes, 3 yes (the pages say the figure is ERW's own computation), 4 yes, before 4 January.** Recorded in
+[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5, 6 and 7 are still open.**
+
+**1. Answered: yes. Rows of the large-load table are already public. Leave them?**
 
 - 592 files on GitHub carry rows of the table of utilities' filings, which was marked internal. 583 are chain 940's
   reading sheets, 6 chain 925's, 3 are in `docs/state/c940/`. They came with the landing of 18 December.
@@ -12,13 +15,13 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - The check missed them because it never compared this folder of tables. It does now.
 - **My default: yes, leave them.** Taking them out would not take them out of the history.
 
-**2. May a reader quote a finding and reprint its chart, with credit?**
+**2. Answered: yes. May a reader quote a finding and reprint its chart, with credit?**
 
 - Row AF7 asks for one line under each finding saying so. The terms page says nothing on it today, so the line would set terms.
 - It would read: "You may quote this and reprint the chart. Credit: Energy Research Warehouse, from" and the publisher's name.
 - **My default: no line until you say yes.** With your yes it is one landing.
 
-**3. Rebuild California's CO2 rate for 12 December 2023 to 15 December 2025?** (Part 1, item 5: the cause is found.)
+**3. Answered: yes. Rebuild California's CO2 rate for 12 December 2023 to 15 December 2025?** (Part 1, item 5: the cause is found.)
 
 - EIA's hourly figures counted geothermal and biomass plants, and the charging of batteries, as natural gas. So they counted
   CO2 for power that burned no gas: about 7.8 million tons too much in 2024 and 9.8 million in 2025.
@@ -27,7 +30,7 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - Against: the new figure would be CAISO's gas times EIA's factor, so it is ours, not one EIA printed. The pages must say so.
 - **My default: yes, after your word.** Nothing is rebuilt until then. The pages it shows on are in review, not open to visitors.
 
-**4. Add a `robots.txt` and a site map for the opening on 4 January?**
+**4. Answered: yes. Add a `robots.txt` and a site map for the opening on 4 January?**
 
 - Both addresses answer "not found" today. `docs/security.md` says a `robots.txt` comes with the first live page; four demo
   pages have been open since 30 November.

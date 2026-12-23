@@ -307,3 +307,6 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 02:28 30073, landing 63: `/supply` promised the CFTC's report for Christmas Day. A standing day on a holiday now says "a holiday, may move".
   The same holds for 1 January. No new day is worked out: the CFTC names it.
 - Row C975-15 takes in C975-14 and goes with C975-6, which is not asked to land yet.
+- 02:42 **Samuel's rulings of 22 December arrived** (`docs/reviews/rulings-2026-12-22.md`). To land after 63, one each: 64 the record; 65 the reuse
+  line under a finding; 66 `robots.txt`, the site map and the search tag; 67 downloads for visitors; 68 shut pages out of the menu and Home; 69
+  California's CO2 rate. The opening of Batteries and Generators, with row C990-2, is built and gated before 4 January and lands on the day.
