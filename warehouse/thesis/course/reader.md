@@ -76,6 +76,9 @@ source one a careful investor would not trust?
   stale for that reason alone; say so only if the report hides it.
 - Name any scratch file after your own report and letter ("KEY_a_"), outside the repository's tracked folders. Never use rm with a wildcard. No commit, no push.
 
+Some publishers' terms bar an automated reader (Kpler, PR Newswire, Substack, Argus and others: `TERMS_HOSTS` in `warehouse/thesis/pages.py`), and the page
+reader refuses them: do not go round it, and quote no figure of theirs. A report that leaves their data out must still name the firm and say so.
+
 Your verdict is published with the repository: write no figure of PJM, MISO, NYISO, ISO-NE or SPP in it, not even inside a quotation; name the page and what it counts.
 
 Never start Python on an empty here-document (`python - <<E` with nothing in it): it does not end, and holds a processor. Put a script

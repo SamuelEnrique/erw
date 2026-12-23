@@ -113,6 +113,8 @@ The order of sections is yours, but each must be there.
   them side by side. Do the division: Berkeley Lab's 3.8 percent beside our 4.2 percent cost a report both its readers' trust.
 - A table named in the references whose figures the report calls unknown: use it, or say why not.
 - A battery called anything but a battery. The rule is on titles and on trends: in the text, name the thing.
+- A firm whose data the report may not use, left out without its name. Its terms close its figures, not the fact that it exists or that somebody bought into it: its
+  row and its round stand on the investor's own page, and the last section names it. "Of these companies one alone was paid" hid the largest round of the niche.
 - "Has restarted", "has closed" on the strength of a headline: the word is the one in the page's text.
 - What is counted "in California" or "in the country" when the page counts a region, a balancing area or a sample that is wider or narrower.
 
