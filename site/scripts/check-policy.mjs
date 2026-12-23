@@ -46,7 +46,7 @@ const rowsIn = (html) => [...html.matchAll(/<tr[^>]*data-week-row="([^"]+)"[^>]*
 
 // ---- before: what /policy showed is all still there, in its own view ------------------------------------------------
 {
-  const p = await get("/policy");
+  const p = await get("/policy?view=all");  // session 30038: /policy alone opens the monitor while the list is held
   const t = face(p.html);
   check(p.status === 200 && !p.html.includes('data-in-review="1"') && p.html.includes('data-policy="all"') && !p.html.includes('data-week="1"'), "/policy opens in the internal view, as the page it was (the view of every action)");
   // Session 164: the method paragraph is off the face (each sentence the hover of the words it explains), so the lead is

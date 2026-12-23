@@ -15,6 +15,8 @@ import { AiEnergyDecisions } from "./Decisions";
 // ai_energy_published, whose rows a session read from each publication's saved copy; method
 // docs/methods/ai_energy_published.md). No figure of the ERW's own: nothing averaged or summed across publishers, no
 // unit converted, no ranking of companies. In review (no line in lib/release.ts); in no menu (chain 505).
+/** Session 30038 (row C990-22): a power of ten with its exponent raised; "1.0×10−4" was printed flat. The digits stay the publication's. */
+const raised = (t: string) => { const m = /^(.*×10)([−-]?\d+)$/.exec(t); return m ? <>{m[1]}<sup>{m[2]}</sup></> : t; };
 export const metadata: Metadata = { title: "Energy per AI query, as published", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
 
@@ -66,13 +68,13 @@ export default async function AiEnergyPage({ searchParams }: { searchParams: Pro
           words
           minWidth={1100}
           caption="Every figure read, as printed: the energy of AI work, and of whole fleets that run AI among everything else"
-          head={["Publisher", "Publication", "What it measures", "Of what", "Figure", "The publication's words"]}
+          head={["Publisher", "Figure", "Publication", "What it measures", "Of what", "The publication's words"]}
           rows={rows.map((r) => ({ key: r.event_id, cells: [
             <span key="p" data-ai-row={r.event_id}>{r.parties}<span className="block text-xs text-muted">{r.x_publisher_kind}</span></span>,
+            <span key="v" className="cursor-help whitespace-nowrap tabular-nums" data-fig={`v-${r.event_id}`} title={`Basis: ${r.x_basis}. Source: ${r.x_title} (${r.source_url}), page ${r.x_page}, as saved on ${r.x_retrieved_at.slice(0, 10)} (sha256 ${r.x_sha256.slice(0, 12)}).`}>{raised(figure(r.x_value, r.x_printed))} {r.x_unit}</span>,
             <span key="t"><a href={r.source_url} rel="noopener noreferrer">{r.x_title}</a><span className="block text-xs text-muted">{dateWords(r.event_date)}{r.x_authors ? `; ${r.x_authors}` : ""}</span></span>,
             <span key="m" className="cursor-help" title={`Period: ${r.x_period}. Peer-reviewed: ${r.x_peer_reviewed}.`}>{r.x_measures}</span>,
             r.x_subject,
-            <span key="v" className="cursor-help whitespace-nowrap tabular-nums" data-fig={`v-${r.event_id}`} title={`Basis: ${r.x_basis}. Source: ${r.x_title} (${r.source_url}), page ${r.x_page}, as saved on ${r.x_retrieved_at.slice(0, 10)} (sha256 ${r.x_sha256.slice(0, 12)}).`}>{figure(r.x_value, r.x_printed)} {r.x_unit}</span>,
             <span key="w" className="cursor-help" title={`Page ${r.x_page} of the publication, as saved; the ERW cut these words from its saved copy.`}>&ldquo;{r.x_printed}&rdquo;<span className="text-xs text-muted"> (p. {r.x_page})</span></span>,
           ] }))}
         />
