@@ -1,0 +1,6692 @@
+{
+ "tables": [
+  {
+   "name": "out2015",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2015",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2015",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2015",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "out2016",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "imp2016",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "use2016",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "exp2016",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "out2017",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2017",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2017",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2017",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "out2018",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2018",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2018",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2018",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "out2019",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2019",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2019",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2019",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "out2020",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "imp2020",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "use2020",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "exp2020",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "out2021",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2021",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2021",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2021",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "out2022",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2022",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2022",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2022",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "out2023",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2023",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2023",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2023",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "out2024",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "imp2024",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "use2024",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "exp2024",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "out2025",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "imp2025",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "use2025",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "exp2025",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "outn25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "impn25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "usen25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "expn25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "outn26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "impn26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "usen26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "expn26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "outm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "impm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "usem25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "expm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "goutm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPP31",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gexpm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXP31",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gusem25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPP31",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gmovm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDINRP31",
+   "variable": "net_receipts",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "eexpm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXP11",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "rdm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDO_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "bdm25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDB_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "outm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "impm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "usem26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "expm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "goutm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPP31",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gexpm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXP31",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gusem26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPP31",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gmovm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDINRP31",
+   "variable": "net_receipts",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "eexpm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXP11",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "rdm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDO_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "bdm26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDB_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "outm24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "impm24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "usem24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "expm24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "outm17",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIRPUS1",
+   "variable": "refinery_net_production",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-03-01",
+   "to": "2017-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "impm17",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIIMUS1",
+   "variable": "imports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-03-01",
+   "to": "2017-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "usem17",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIUPUS1",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-03-01",
+   "to": "2017-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "expm17",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-03-01",
+   "to": "2017-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "nld2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2015",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2015-01-01",
+   "to": "2015-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nld2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "gbr2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "eur2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "mex2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "bra2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "chl2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "ecu2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "per2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "lat2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "alld2016",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2016-01-01",
+   "to": "2016-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "nld2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2017",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2017-01-01",
+   "to": "2017-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nld2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2018",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2018-01-01",
+   "to": "2018-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nld2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2019",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2019-01-01",
+   "to": "2019-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nld2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "gbr2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "eur2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "mex2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "bra2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "chl2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "ecu2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "per2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "lat2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "alld2020",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2020-01-01",
+   "to": "2020-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "nld2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2021",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2021-01-01",
+   "to": "2021-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nld2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2022",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2022-01-01",
+   "to": "2022-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nld2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2023",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2023-01-01",
+   "to": "2023-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nld2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "gbr2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "eur2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "mex2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "bra2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "chl2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "ecu2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "per2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "lat2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "alld2024",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-01-01",
+   "to": "2024-12-31",
+   "times": 0.00273224043715847
+  },
+  {
+   "name": "nld2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "gbr2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "eur2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "mex2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "bra2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "chl2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "ecu2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "per2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "lat2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "alld2025",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-12-31",
+   "times": 0.0027397260273972603
+  },
+  {
+   "name": "nldn26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "gbrn26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "eurn26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "mexn26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "bran26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "chln26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "ecun26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "pern26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "latn26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "alldn26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-09-30",
+   "times": 0.003663003663003663
+  },
+  {
+   "name": "nldm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gbrm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "eurm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "mexm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "bram25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "chlm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "ecum25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "perm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "latm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "alldm25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-03-01",
+   "to": "2025-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "nldm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gbrm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "eurm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "mexm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "bram26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "chlm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "ecum26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "perm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "latm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "alldm26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "nldm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gbrm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NUK:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "eurm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0",
+    "eia_petroleum_exports:NUS-NUK:EPD0",
+    "eia_petroleum_exports:NUS-NFR:EPD0",
+    "eia_petroleum_exports:NUS-NSP:EPD0",
+    "eia_petroleum_exports:NUS-NBE:EPD0",
+    "eia_petroleum_exports:NUS-NPO:EPD0",
+    "eia_petroleum_exports:NUS-NGM:EPD0",
+    "eia_petroleum_exports:NUS-NIT:EPD0",
+    "eia_petroleum_exports:NUS-NGI:EPD0",
+    "eia_petroleum_exports:NUS-NEI:EPD0",
+    "eia_petroleum_exports:NUS-NGR:EPD0",
+    "eia_petroleum_exports:NUS-NPL:EPD0",
+    "eia_petroleum_exports:NUS-NDA:EPD0",
+    "eia_petroleum_exports:NUS-NNO:EPD0",
+    "eia_petroleum_exports:NUS-NSW:EPD0",
+    "eia_petroleum_exports:NUS-NFI:EPD0",
+    "eia_petroleum_exports:NUS-NLH:EPD0",
+    "eia_petroleum_exports:NUS-NLG:EPD0",
+    "eia_petroleum_exports:NUS-NEN:EPD0",
+    "eia_petroleum_exports:NUS-NMT:EPD0",
+    "eia_petroleum_exports:NUS-NCY:EPD0",
+    "eia_petroleum_exports:NUS-NRO:EPD0",
+    "eia_petroleum_exports:NUS-NIC:EPD0",
+    "eia_petroleum_exports:NUS-NAU:EPD0",
+    "eia_petroleum_exports:NUS-NCZ:EPD0",
+    "eia_petroleum_exports:NUS-NHU:EPD0",
+    "eia_petroleum_exports:NUS-NSK:EPD0",
+    "eia_petroleum_exports:NUS-NSI:EPD0",
+    "eia_petroleum_exports:NUS-NSZ:EPD0",
+    "eia_petroleum_exports:NUS-NMJ:EPD0",
+    "eia_petroleum_exports:NUS-NMK:EPD0",
+    "eia_petroleum_exports:NUS-NUR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "mexm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "bram24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NBR:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "chlm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NCI:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "ecum24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NEC:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "perm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NPE:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "latm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NMX:EPD0",
+    "eia_petroleum_exports:NUS-NBR:EPD0",
+    "eia_petroleum_exports:NUS-NCI:EPD0",
+    "eia_petroleum_exports:NUS-NPE:EPD0",
+    "eia_petroleum_exports:NUS-NEC:EPD0",
+    "eia_petroleum_exports:NUS-NPM:EPD0",
+    "eia_petroleum_exports:NUS-NGT:EPD0",
+    "eia_petroleum_exports:NUS-NAR:EPD0",
+    "eia_petroleum_exports:NUS-NCO:EPD0",
+    "eia_petroleum_exports:NUS-NHO:EPD0",
+    "eia_petroleum_exports:NUS-NCS:EPD0",
+    "eia_petroleum_exports:NUS-NES:EPD0",
+    "eia_petroleum_exports:NUS-NNU:EPD0",
+    "eia_petroleum_exports:NUS-NDR:EPD0",
+    "eia_petroleum_exports:NUS-NJM:EPD0",
+    "eia_petroleum_exports:NUS-NTD:EPD0",
+    "eia_petroleum_exports:NUS-NBF:EPD0",
+    "eia_petroleum_exports:NUS-NHA:EPD0",
+    "eia_petroleum_exports:NUS-NGY:EPD0",
+    "eia_petroleum_exports:NUS-NNS:EPD0",
+    "eia_petroleum_exports:NUS-NUY:EPD0",
+    "eia_petroleum_exports:NUS-NPA:EPD0",
+    "eia_petroleum_exports:NUS-NBL:EPD0",
+    "eia_petroleum_exports:NUS-NVE:EPD0",
+    "eia_petroleum_exports:NUS-NCU:EPD0",
+    "eia_petroleum_exports:NUS-NAA:EPD0",
+    "eia_petroleum_exports:NUS-NAC:EPD0",
+    "eia_petroleum_exports:NUS-NBB:EPD0",
+    "eia_petroleum_exports:NUS-NBH:EPD0",
+    "eia_petroleum_exports:NUS-NCJ:EPD0",
+    "eia_petroleum_exports:NUS-NST:EPD0",
+    "eia_petroleum_exports:NUS-NVC:EPD0",
+    "eia_petroleum_exports:NUS-NGJ:EPD0",
+    "eia_petroleum_exports:NUS-NDO:EPD0",
+    "eia_petroleum_exports:NUS-NSC:EPD0",
+    "eia_petroleum_exports:NUS-NTK:EPD0",
+    "eia_petroleum_exports:NUS-NAV:EPD0",
+    "eia_petroleum_exports:NUS-NMH:EPD0",
+    "eia_petroleum_exports:NUS-NGP:EPD0",
+    "eia_petroleum_exports:NUS-NMB:EPD0",
+    "eia_petroleum_exports:NUS-NVI:EPD0",
+    "eia_petroleum_exports:NUS-NVQ:EPD0",
+    "eia_petroleum_exports:NUS-NNN:EPD0",
+    "eia_petroleum_exports:NUS-NUC:EPD0",
+    "eia_petroleum_exports:NUS-NBD:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "alldm24",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": "eia_petroleum_exports:NUS-Z00:EPD0",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "wxmean",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WDIEXUS2",
+   "variable": "flow",
+   "by": "year",
+   "how": "mean",
+   "from": "2011-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "wxmax",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WDIEXUS2",
+   "variable": "flow",
+   "by": "year",
+   "how": "max",
+   "from": "2011-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "wxday",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WDIEXUS2",
+   "variable": "flow",
+   "by": "day",
+   "how": "value",
+   "from": "2025-10-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "gumean",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:W_NA_YUP_R30_PER",
+   "variable": "utilization",
+   "by": "year",
+   "how": "mean",
+   "from": "2011-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "gumax",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:W_NA_YUP_R30_PER",
+   "variable": "utilization",
+   "by": "year",
+   "how": "max",
+   "from": "2011-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "guday",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:W_NA_YUP_R30_PER",
+   "variable": "utilization",
+   "by": "day",
+   "how": "value",
+   "from": "2025-10-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "wxmon",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WDIEXUS2",
+   "variable": "flow",
+   "by": "month",
+   "how": "mean",
+   "from": "2025-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "wxd25",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WDIEXUS2",
+   "variable": "flow",
+   "by": "all",
+   "how": "mean",
+   "from": "2025-12-01",
+   "to": "2025-12-12"
+  },
+  {
+   "name": "gufirst",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:W_NA_YUP_R30_PER",
+   "variable": "utilization",
+   "by": "all",
+   "how": "max",
+   "from": "2010-06-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "cr25",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WCRRIUS2",
+   "variable": "crude_input",
+   "by": "all",
+   "how": "mean",
+   "from": "2025-03-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "cr26",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WCRRIUS2",
+   "variable": "crude_input",
+   "by": "all",
+   "how": "mean",
+   "from": "2026-03-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "lo1982",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "min",
+   "from": "1982-01-01",
+   "to": "1989-12-31"
+  },
+  {
+   "name": "hi1982",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "max",
+   "from": "1982-01-01",
+   "to": "1989-12-31"
+  },
+  {
+   "name": "av1982",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "mean",
+   "from": "1982-01-01",
+   "to": "1989-12-31"
+  },
+  {
+   "name": "lo1990",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "min",
+   "from": "1990-01-01",
+   "to": "1999-12-31"
+  },
+  {
+   "name": "hi1990",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "max",
+   "from": "1990-01-01",
+   "to": "1999-12-31"
+  },
+  {
+   "name": "av1990",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "mean",
+   "from": "1990-01-01",
+   "to": "1999-12-31"
+  },
+  {
+   "name": "lo2000",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "min",
+   "from": "2000-01-01",
+   "to": "2009-12-31"
+  },
+  {
+   "name": "hi2000",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "max",
+   "from": "2000-01-01",
+   "to": "2009-12-31"
+  },
+  {
+   "name": "av2000",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "mean",
+   "from": "2000-01-01",
+   "to": "2009-12-31"
+  },
+  {
+   "name": "lo2010",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "min",
+   "from": "2010-01-01",
+   "to": "2019-12-31"
+  },
+  {
+   "name": "hi2010",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "max",
+   "from": "2010-01-01",
+   "to": "2019-12-31"
+  },
+  {
+   "name": "av2010",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "mean",
+   "from": "2010-01-01",
+   "to": "2019-12-31"
+  },
+  {
+   "name": "lo2020",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "min",
+   "from": "2020-01-01",
+   "to": "2024-12-31"
+  },
+  {
+   "name": "hi2020",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "max",
+   "from": "2020-01-01",
+   "to": "2024-12-31"
+  },
+  {
+   "name": "av2020",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "mean",
+   "from": "2020-01-01",
+   "to": "2024-12-31"
+  },
+  {
+   "name": "lo2025",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "min",
+   "from": "2025-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "hi2025",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "max",
+   "from": "2025-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "av2025",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "mean",
+   "from": "2025-01-01",
+   "to": "2025-12-31"
+  },
+  {
+   "name": "lo2026",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "min",
+   "from": "2026-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "hi2026",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "max",
+   "from": "2026-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "av2026",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "all",
+   "how": "mean",
+   "from": "2026-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "stday",
+   "t": "T3",
+   "table": "eia_petroleum_stocks_weekly",
+   "entity": "eia:WDISTUS1",
+   "variable": "stocks",
+   "by": "day",
+   "how": "value",
+   "from": "2025-12-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "eastst",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDISTP11",
+   "variable": "ending_stocks",
+   "by": "month",
+   "how": "value",
+   "from": "2025-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "gulfst",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDISTP31",
+   "variable": "ending_stocks",
+   "by": "month",
+   "how": "value",
+   "from": "2025-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "usst",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDISTUS1",
+   "variable": "ending_stocks",
+   "by": "month",
+   "how": "value",
+   "from": "2025-01-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "eastlow",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDISTP11",
+   "variable": "ending_stocks",
+   "by": "all",
+   "how": "min",
+   "from": "2015-01-01",
+   "to": "2026-07-31"
+  },
+  {
+   "name": "rday",
+   "t": "T5",
+   "table": "eia_retail_fuel_prices",
+   "entity": "eia:EMD_EPD2D_PTE_NUS_DPG",
+   "variable": "retail_price",
+   "by": "day",
+   "how": "value",
+   "from": "2026-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "ryr",
+   "t": "T5",
+   "table": "eia_retail_fuel_prices",
+   "entity": "eia:EMD_EPD2D_PTE_NUS_DPG",
+   "variable": "retail_price",
+   "by": "year",
+   "how": "mean",
+   "from": "1994-01-01",
+   "to": "2026-12-31"
+  },
+  {
+   "name": "rlow",
+   "t": "T5",
+   "table": "eia_retail_fuel_prices",
+   "entity": "eia:EMD_EPD2D_PTE_NUS_DPG",
+   "variable": "retail_price",
+   "by": "all",
+   "how": "min",
+   "from": "2026-03-16",
+   "to": "2026-12-21"
+  },
+  {
+   "name": "d4q25",
+   "t": "T6",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d4",
+   "variable": "price_weekly_avg",
+   "by": "all",
+   "how": "mean",
+   "from": "2025-07-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "d6q25",
+   "t": "T6",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d6",
+   "variable": "price_weekly_avg",
+   "by": "all",
+   "how": "mean",
+   "from": "2025-07-01",
+   "to": "2025-09-30"
+  },
+  {
+   "name": "d4q26",
+   "t": "T6",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d4",
+   "variable": "price_weekly_avg",
+   "by": "all",
+   "how": "mean",
+   "from": "2026-07-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "d6q26",
+   "t": "T6",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d6",
+   "variable": "price_weekly_avg",
+   "by": "all",
+   "how": "mean",
+   "from": "2026-07-01",
+   "to": "2026-09-30"
+  },
+  {
+   "name": "rdm24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDO_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "bdm24",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:M_EPOORDB_VPP_NUS_MBBL",
+   "variable": "product_supplied",
+   "by": "all",
+   "how": "sum",
+   "from": "2024-03-01",
+   "to": "2024-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "zaf",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NSF:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "aus",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NAS:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "tgo",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NTO:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "expjf25",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-02-28",
+   "times": 0.01694915254237288
+  },
+  {
+   "name": "nljf25",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-01-01",
+   "to": "2025-02-28",
+   "times": 0.01694915254237288
+  },
+  {
+   "name": "expjf26",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MDIEXUS1",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-02-28",
+   "times": 0.01694915254237288
+  },
+  {
+   "name": "nljf26",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-01-01",
+   "to": "2026-02-28",
+   "times": 0.01694915254237288
+  },
+  {
+   "name": "nldec",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NNL:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2025-12-01",
+   "to": "2025-12-31",
+   "times": 0.03225806451612903
+  },
+  {
+   "name": "ggas",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MGFEXP31",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "gjet",
+   "t": "T1",
+   "table": "eia_petroleum_snd_monthly",
+   "entity": "eia_petroleum_snd:MKJEXP31",
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "wxmn",
+   "t": "T4",
+   "table": "eia_petroleum_supply_weekly",
+   "entity": "eia:WDIEXUS2",
+   "variable": "flow",
+   "by": "all",
+   "how": "mean",
+   "from": "2026-03-01",
+   "to": "2026-11-30"
+  }
+ ],
+ "sums": [
+  {
+   "name": "sh2015",
+   "figure": "23.6",
+   "what": "exports as a share of refinery output of distillate, 2015, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2015",
+     "all"
+    ],
+    "b": [
+     "out2015",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2016",
+   "figure": "24.4",
+   "what": "exports as a share of refinery output of distillate, 2016, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2016",
+     "all"
+    ],
+    "b": [
+     "out2016",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2017",
+   "figure": "27.5",
+   "what": "exports as a share of refinery output of distillate, 2017, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2017",
+     "all"
+    ],
+    "b": [
+     "out2017",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2018",
+   "figure": "24.9",
+   "what": "exports as a share of refinery output of distillate, 2018, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2018",
+     "all"
+    ],
+    "b": [
+     "out2018",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2019",
+   "figure": "25.4",
+   "what": "exports as a share of refinery output of distillate, 2019, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2019",
+     "all"
+    ],
+    "b": [
+     "out2019",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2020",
+   "figure": "25.0",
+   "what": "exports as a share of refinery output of distillate, 2020, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2020",
+     "all"
+    ],
+    "b": [
+     "out2020",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2021",
+   "figure": "22.9",
+   "what": "exports as a share of refinery output of distillate, 2021, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2021",
+     "all"
+    ],
+    "b": [
+     "out2021",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2022",
+   "figure": "24.0",
+   "what": "exports as a share of refinery output of distillate, 2022, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2022",
+     "all"
+    ],
+    "b": [
+     "out2022",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2023",
+   "figure": "22.8",
+   "what": "exports as a share of refinery output of distillate, 2023, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2023",
+     "all"
+    ],
+    "b": [
+     "out2023",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2024",
+   "figure": "26.2",
+   "what": "exports as a share of refinery output of distillate, 2024, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2024",
+     "all"
+    ],
+    "b": [
+     "out2024",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "sh2025",
+   "figure": "25.0",
+   "what": "exports as a share of refinery output of distillate, 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "exp2025",
+     "all"
+    ],
+    "b": [
+     "out2025",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "shn26",
+   "figure": "29.4",
+   "what": "exports as a share of refinery output of distillate, January to September 2026, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "expn26",
+     "all"
+    ],
+    "b": [
+     "outn26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dexp",
+   "figure": "303",
+   "what": "rise in exports, March to September 2026 over 2025, thousand barrels a day",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "expm26",
+     "all"
+    ],
+    "b": [
+     "expm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dout",
+   "figure": "103",
+   "what": "rise in refinery output, same months",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "outm26",
+     "all"
+    ],
+    "b": [
+     "outm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dimp",
+   "figure": "2",
+   "what": "rise in imports, same months",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "impm26",
+     "all"
+    ],
+    "b": [
+     "impm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "duse",
+   "figure": "95",
+   "what": "fall in home use, same months",
+   "how": "b - a",
+   "in": {
+    "a": [
+     "usem26",
+     "all"
+    ],
+    "b": [
+     "usem25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "st25",
+   "figure": "27",
+   "what": "stocks built, March to September 2025, thousand barrels a day",
+   "how": "a + b - c - d",
+   "in": {
+    "a": [
+     "outm25",
+     "all"
+    ],
+    "b": [
+     "impm25",
+     "all"
+    ],
+    "c": [
+     "expm25",
+     "all"
+    ],
+    "d": [
+     "usem25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "st26",
+   "figure": "76",
+   "what": "stocks drawn, March to September 2026, thousand barrels a day",
+   "how": "c + d - a - b",
+   "in": {
+    "a": [
+     "outm26",
+     "all"
+    ],
+    "b": [
+     "impm26",
+     "all"
+    ],
+    "c": [
+     "expm26",
+     "all"
+    ],
+    "d": [
+     "usem26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dst",
+   "figure": "103",
+   "what": "swing from building stocks to drawing them, thousand barrels a day",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "st25"
+    ],
+    "b": [
+     "st26"
+    ]
+   }
+  },
+  {
+   "name": "st24",
+   "figure": "31",
+   "what": "stocks built, March to September 2024, thousand barrels a day",
+   "how": "a + b - c - d",
+   "in": {
+    "a": [
+     "outm24",
+     "all"
+    ],
+    "b": [
+     "impm24",
+     "all"
+    ],
+    "c": [
+     "expm24",
+     "all"
+    ],
+    "d": [
+     "usem24",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "d24exp",
+   "figure": "238",
+   "what": "rise in exports, March to September 2026 over 2024",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "expm26",
+     "all"
+    ],
+    "b": [
+     "expm24",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "d24out",
+   "figure": "152",
+   "what": "rise in refinery output, March to September 2026 over 2024",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "outm26",
+     "all"
+    ],
+    "b": [
+     "outm24",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "d24use",
+   "figure": "25",
+   "what": "rise in home use, March to September 2026 over 2024",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "usem26",
+     "all"
+    ],
+    "b": [
+     "usem24",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "d24st",
+   "figure": "107",
+   "what": "swing from building stocks to drawing them, 2026 against 2024",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "st24"
+    ],
+    "b": [
+     "st26"
+    ]
+   }
+  },
+  {
+   "name": "stsh",
+   "figure": "34",
+   "what": "that swing as a share of the extra exports over 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "dst"
+    ],
+    "b": [
+     "dexp"
+    ]
+   }
+  },
+  {
+   "name": "stsh24",
+   "figure": "45",
+   "what": "the swing as a share of the extra exports over 2024, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "d24st"
+    ],
+    "b": [
+     "d24exp"
+    ]
+   }
+  },
+  {
+   "name": "shout",
+   "figure": "34",
+   "what": "extra output as a share of the extra exports, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "dout"
+    ],
+    "b": [
+     "dexp"
+    ]
+   }
+  },
+  {
+   "name": "drd",
+   "figure": "37",
+   "what": "rise in the use of renewable diesel, same months",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "rdm26",
+     "all"
+    ],
+    "b": [
+     "rdm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dbd",
+   "figure": "29",
+   "what": "rise in the use of biodiesel, same months",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "bdm26",
+     "all"
+    ],
+    "b": [
+     "bdm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dbio",
+   "figure": "66",
+   "what": "rise in the use of both biofuels",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "drd"
+    ],
+    "b": [
+     "dbd"
+    ]
+   }
+  },
+  {
+   "name": "gs25",
+   "figure": "39.1",
+   "what": "Gulf Coast exports as a share of its output, March to September 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "gexpm25",
+     "all"
+    ],
+    "b": [
+     "goutm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "gs26",
+   "figure": "45.4",
+   "what": "Gulf Coast exports as a share of its output, March to September 2026, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "gexpm26",
+     "all"
+    ],
+    "b": [
+     "goutm26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "gmovcut",
+   "figure": "73",
+   "what": "fall in what the Gulf Coast sent to other US regions, same months",
+   "how": "b - a",
+   "in": {
+    "a": [
+     "gmovm25",
+     "all"
+    ],
+    "b": [
+     "gmovm26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "y25",
+   "figure": "30.4",
+   "what": "distillate made from each barrel of crude oil run, March to September 2025, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "outm25",
+     "all"
+    ],
+    "b": [
+     "cr25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "y26",
+   "figure": "30.5",
+   "what": "distillate made from each barrel of crude oil run, March to September 2026, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "outm26",
+     "all"
+    ],
+    "b": [
+     "cr26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dcr",
+   "figure": "1.8",
+   "what": "rise in crude oil run, March to September 2026 over 2025, percent",
+   "how": "100 * (a / b - 1)",
+   "in": {
+    "a": [
+     "cr26",
+     "all"
+    ],
+    "b": [
+     "cr25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "novfall",
+   "figure": "7",
+   "what": "weekly exports in November 2026 against November 2025, percent lower",
+   "how": "100 * (1 - a / b)",
+   "in": {
+    "a": [
+     "wxmon",
+     "2026-11"
+    ],
+    "b": [
+     "wxmon",
+     "2025-11"
+    ]
+   }
+  },
+  {
+   "name": "julnov",
+   "figure": "412",
+   "what": "fall in weekly exports from July to November 2026, thousand barrels a day",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "wxmon",
+     "2026-07"
+    ],
+    "b": [
+     "wxmon",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "name": "deur",
+   "figure": "110",
+   "what": "rise in exports to Europe, March to September 2026 over 2025",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "eurm26",
+     "all"
+    ],
+    "b": [
+     "eurm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dlat",
+   "figure": "99",
+   "what": "rise in exports to Latin America and the Caribbean, March to September 2026 over 2025",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "latm26",
+     "all"
+    ],
+    "b": [
+     "latm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "oth25",
+   "figure": "76",
+   "what": "exports to all other places, March to September 2025",
+   "how": "a - b - c",
+   "in": {
+    "a": [
+     "alldm25",
+     "all"
+    ],
+    "b": [
+     "eurm25",
+     "all"
+    ],
+    "c": [
+     "latm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "oth26",
+   "figure": "170",
+   "what": "exports to all other places, March to September 2026",
+   "how": "a - b - c",
+   "in": {
+    "a": [
+     "alldm26",
+     "all"
+    ],
+    "b": [
+     "eurm26",
+     "all"
+    ],
+    "c": [
+     "latm26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "doth",
+   "figure": "94",
+   "what": "rise in exports to all other places",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "oth26"
+    ],
+    "b": [
+     "oth25"
+    ]
+   }
+  },
+  {
+   "name": "ls26",
+   "figure": "64.1",
+   "what": "Latin America's share of exports, March to September 2026, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "latm26",
+     "all"
+    ],
+    "b": [
+     "alldm26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "refill",
+   "figure": "14,081",
+   "what": "stocks added from 30 October to 11 December 2026, thousand barrels",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "stday",
+     "2026-12-11"
+    ],
+    "b": [
+     "stday",
+     "2026-10-30"
+    ]
+   }
+  },
+  {
+   "name": "refday",
+   "figure": "335",
+   "what": "the same a day, over 42 days, thousand barrels",
+   "how": "a / 42",
+   "in": {
+    "a": [
+     "refill"
+    ]
+   }
+  },
+  {
+   "name": "under",
+   "figure": "4.4",
+   "what": "stocks on 11 December 2026 below 12 December 2025, percent",
+   "how": "100 * (1 - a / b)",
+   "in": {
+    "a": [
+     "stday",
+     "2026-12-11"
+    ],
+    "b": [
+     "stday",
+     "2025-12-12"
+    ]
+   }
+  },
+  {
+   "name": "fallst",
+   "figure": "33,662",
+   "what": "fall in stocks from 23 January to 30 October 2026, thousand barrels",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "stday",
+     "2026-01-23"
+    ],
+    "b": [
+     "stday",
+     "2026-10-30"
+    ]
+   }
+  },
+  {
+   "name": "p26",
+   "figure": "163.88",
+   "what": "a barrel of diesel by Valero's Gulf Coast guide after the credit cost, third quarter 2026, USD",
+   "how": "a + b",
+   "in": {
+    "a": [
+     91.61,
+     "S31"
+    ],
+    "b": [
+     72.27,
+     "S31"
+    ]
+   }
+  },
+  {
+   "name": "p25",
+   "figure": "89.19",
+   "what": "the same, third quarter 2025, USD",
+   "how": "a + b",
+   "in": {
+    "a": [
+     68.14,
+     "S31"
+    ],
+    "b": [
+     21.05,
+     "S31"
+    ]
+   }
+  },
+  {
+   "name": "g26",
+   "figure": "178.22",
+   "what": "the same before the credit cost, third quarter 2026, USD",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "p26"
+    ],
+    "b": [
+     14.34,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "g25",
+   "figure": "95.57",
+   "what": "the same before the credit cost, third quarter 2025, USD",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "p25"
+    ],
+    "b": [
+     6.38,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "e26",
+   "figure": "181.54",
+   "what": "EIA's Gulf Coast price, mean of July to September 2026, USD a barrel",
+   "how": "42 * (a + b + c) / 3",
+   "in": {
+    "a": [
+     3.873,
+     "S45"
+    ],
+    "b": [
+     4.208,
+     "S45"
+    ],
+    "c": [
+     4.886,
+     "S45"
+    ]
+   }
+  },
+  {
+   "name": "e25",
+   "figure": "95.68",
+   "what": "EIA's Gulf Coast price, mean of July to September 2025, USD a barrel",
+   "how": "42 * (a + b + c) / 3",
+   "in": {
+    "a": [
+     2.359,
+     "S45"
+    ],
+    "b": [
+     2.2,
+     "S45"
+    ],
+    "c": [
+     2.275,
+     "S45"
+    ]
+   }
+  },
+  {
+   "name": "egap",
+   "figure": "3.32",
+   "what": "EIA's price over Valero's guide, third quarter 2026, USD a barrel",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "e26"
+    ],
+    "b": [
+     "g26"
+    ]
+   }
+  },
+  {
+   "name": "x5",
+   "figure": "5.5",
+   "what": "Valero's Gulf Coast operating income a barrel, times the year before",
+   "how": "a / b",
+   "in": {
+    "a": [
+     30.38,
+     "S31"
+    ],
+    "b": [
+     5.55,
+     "S31"
+    ]
+   }
+  },
+  {
+   "name": "crg",
+   "figure": "0.34",
+   "what": "the credit cost in USD a gallon, third quarter 2026",
+   "how": "a / 42",
+   "in": {
+    "a": [
+     14.34,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "drin",
+   "figure": "7.96",
+   "what": "rise in the credit cost a barrel over the year, USD",
+   "how": "a - b",
+   "in": {
+    "a": [
+     14.34,
+     "S29"
+    ],
+    "b": [
+     6.38,
+     "S29"
+    ]
+   }
+  },
+  {
+   "name": "s2025",
+   "figure": "28.40",
+   "what": "EIA's wholesale price of diesel over Brent crude, 2025, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     2.32,
+     "S10"
+    ],
+    "b": [
+     69.04,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "s2026",
+   "figure": "63.58",
+   "what": "EIA's wholesale price of diesel over Brent crude, 2026, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     3.81,
+     "S10"
+    ],
+    "b": [
+     96.44,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "s2027",
+   "figure": "49.82",
+   "what": "EIA's wholesale price of diesel over Brent crude, 2027, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     3.21,
+     "S10"
+    ],
+    "b": [
+     85.0,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "sback",
+   "figure": "39",
+   "what": "part of the year's gain that EIA's forecast gives back in 2027, percent",
+   "how": "100 * (b - c) / (b - a)",
+   "in": {
+    "a": [
+     "s2025"
+    ],
+    "b": [
+     "s2026"
+    ],
+    "c": [
+     "s2027"
+    ]
+   }
+  },
+  {
+   "name": "rus25",
+   "figure": "900",
+   "what": "Russian seaborne diesel exports in 2025, 900,000 barrels a day written in thousands",
+   "how": "a / 1000",
+   "in": {
+    "a": [
+     900000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "grus",
+   "figure": "490",
+   "what": "Russian seaborne diesel in November 2026 below its 2025 average, thousand barrels a day",
+   "how": "(a - b) / 1000",
+   "in": {
+    "a": [
+     900000,
+     "S2"
+    ],
+    "b": [
+     410000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "ghor",
+   "figure": "390",
+   "what": "diesel through the Strait of Hormuz in November 2026 below its 2025 average",
+   "how": "(a - b) / 1000",
+   "in": {
+    "a": [
+     840000,
+     "S2"
+    ],
+    "b": [
+     450000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "gap",
+   "figure": "880",
+   "what": "the two together, thousand barrels a day",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "grus"
+    ],
+    "b": [
+     "ghor"
+    ]
+   }
+  },
+  {
+   "name": "hou",
+   "figure": "50",
+   "what": "distillate from 165,000 barrels a day of crude oil at the national yield, thousand barrels a day",
+   "how": "a * b / 100 / 1000",
+   "in": {
+    "a": [
+     165000,
+     "S25"
+    ],
+    "b": [
+     "y26"
+    ]
+   }
+  },
+  {
+   "name": "steo",
+   "figure": "190",
+   "what": "fall in net exports of distillate that EIA forecasts for 2027, thousand barrels a day",
+   "how": "1000 * (a - b)",
+   "in": {
+    "a": [
+     1.31,
+     "S11"
+    ],
+    "b": [
+     1.12,
+     "S11"
+    ]
+   }
+  },
+  {
+   "name": "chou",
+   "figure": "1,942",
+   "what": "Valero's price for each barrel a day it plans to restart at Houston first, USD",
+   "how": "a / b",
+   "in": {
+    "a": [
+     320500000.0,
+     "S25"
+    ],
+    "b": [
+     165000,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "cdpa",
+   "figure": "3,250",
+   "what": "the seven upgrades' cost for each barrel a day of output, USD",
+   "how": "(a + b) / c",
+   "in": {
+    "a": [
+     26000000.0,
+     "S1"
+    ],
+    "b": [
+     104000000.0,
+     "S1"
+    ],
+    "c": [
+     40000,
+     "S1"
+    ]
+   }
+  },
+  {
+   "name": "mpcx",
+   "figure": "134",
+   "what": "rise in Marathon's exports of refined products over the year, thousand barrels a day",
+   "how": "a - b",
+   "in": {
+    "a": [
+     531,
+     "S22"
+    ],
+    "b": [
+     397,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "bio24",
+   "figure": "64",
+   "what": "use of renewable diesel and biodiesel together, March to September 2026 below 2024, thousand barrels a day",
+   "how": "a + b - c - d",
+   "in": {
+    "a": [
+     "rdm24",
+     "all"
+    ],
+    "b": [
+     "bdm24",
+     "all"
+    ],
+    "c": [
+     "rdm26",
+     "all"
+    ],
+    "d": [
+     "bdm26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "q25",
+   "figure": "30.96",
+   "what": "EIA's wholesale price of diesel over Brent crude, third quarter 2025, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     2.38,
+     "S10"
+    ],
+    "b": [
+     69.0,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "q26",
+   "figure": "88.43",
+   "what": "the same, third quarter 2026",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     4.39,
+     "S10"
+    ],
+    "b": [
+     95.95,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "q27",
+   "figure": "52.63",
+   "what": "the same, third quarter 2027, forecast",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     3.23,
+     "S10"
+    ],
+    "b": [
+     83.03,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "qback",
+   "figure": "62",
+   "what": "part of the third quarter's gain that the forecast gives back a year later, percent",
+   "how": "100 * (b - c) / (b - a)",
+   "in": {
+    "a": [
+     "q25"
+    ],
+    "b": [
+     "q26"
+    ],
+    "c": [
+     "q27"
+    ]
+   }
+  },
+  {
+   "name": "hav",
+   "figure": "620",
+   "what": "diesel through the Strait of Hormuz, March to November 2026 below the same months of 2025, thousand barrels a day",
+   "how": "a / 1000",
+   "in": {
+    "a": [
+     620000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "rav",
+   "figure": "430",
+   "what": "Russian seaborne diesel, March to November 2026 below its 2025 average, thousand barrels a day",
+   "how": "(a - b) / 1000",
+   "in": {
+    "a": [
+     900000,
+     "S2"
+    ],
+    "b": [
+     470000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "gapav",
+   "figure": "1,050",
+   "what": "the two together, March to November 2026, thousand barrels a day",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "hav"
+    ],
+    "b": [
+     "rav"
+    ]
+   }
+  },
+  {
+   "name": "gapavx",
+   "figure": "4.0",
+   "what": "that shortfall, times the rise in US diesel exports in the same months",
+   "how": "a / (b / 1000)",
+   "in": {
+    "a": [
+     "gapav"
+    ],
+    "b": [
+     260000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "gapavsh",
+   "figure": "25",
+   "what": "the rise in US diesel exports as a share of that shortfall, percent",
+   "how": "100 * a / 1000 / b",
+   "in": {
+    "a": [
+     260000,
+     "S2"
+    ],
+    "b": [
+     "gapav"
+    ]
+   }
+  },
+  {
+   "name": "china",
+   "figure": "150",
+   "what": "China in November 2026 above its 2025 average, at most, thousand barrels a day",
+   "how": "(a - b) / 1000",
+   "in": {
+    "a": [
+     300000,
+     "S2"
+    ],
+    "b": [
+     150000,
+     "S2"
+    ]
+   }
+  },
+  {
+   "name": "usnov",
+   "figure": "21",
+   "what": "US distillate exports in November 2026 above the average week of 2025, thousand barrels a day",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "wxmon",
+     "2026-11"
+    ],
+    "b": [
+     "wxmean",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "newall",
+   "figure": "180",
+   "what": "Houston, the seven upgrades and the unit at Galveston Bay together, at most, thousand barrels a day",
+   "how": "a + b / 1000 + c",
+   "in": {
+    "a": [
+     "hou"
+    ],
+    "b": [
+     40000,
+     "S1"
+    ],
+    "c": [
+     90,
+     "S23"
+    ]
+   }
+  },
+  {
+   "name": "newallsh",
+   "figure": "20",
+   "what": "the same as a share of the November shortfall, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "newall"
+    ],
+    "b": [
+     "gap"
+    ]
+   }
+  },
+  {
+   "name": "fuse",
+   "figure": "110",
+   "what": "rise in US use of distillate that EIA forecasts for 2027, thousand barrels a day",
+   "how": "1000 * (a - b)",
+   "in": {
+    "a": [
+     3.97,
+     "S11"
+    ],
+    "b": [
+     3.86,
+     "S11"
+    ]
+   }
+  },
+  {
+   "name": "fout",
+   "figure": "50",
+   "what": "fall in refinery output of distillate that EIA forecasts for 2027, thousand barrels a day",
+   "how": "1000 * (a - b)",
+   "in": {
+    "a": [
+     5.14,
+     "S93"
+    ],
+    "b": [
+     5.09,
+     "S93"
+    ]
+   }
+  },
+  {
+   "name": "fst",
+   "figure": "30",
+   "what": "smaller draw on stocks in 2027 than in 2026 in the same forecast, thousand barrels a day",
+   "how": "1000 * ((a - b) - (b - c)) / 365",
+   "in": {
+    "a": [
+     128.2,
+     "S11"
+    ],
+    "b": [
+     115.5,
+     "S11"
+    ],
+    "c": [
+     113.9,
+     "S11"
+    ]
+   }
+  },
+  {
+   "name": "cdebt",
+   "figure": "2,800",
+   "what": "debt CVR Energy raised, USD million",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     1250,
+     "S6"
+    ],
+    "b": [
+     1000,
+     "S6"
+    ],
+    "c": [
+     550,
+     "S6"
+    ]
+   }
+  },
+  {
+   "name": "ceq",
+   "figure": "1,300",
+   "what": "shares CVR Energy sold, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     500,
+     "S6"
+    ],
+    "b": [
+     800,
+     "S6"
+    ]
+   }
+  },
+  {
+   "name": "call",
+   "figure": "4,100",
+   "what": "debt and shares together, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     "cdebt"
+    ],
+    "b": [
+     "ceq"
+    ]
+   }
+  },
+  {
+   "name": "cdsh",
+   "figure": "68",
+   "what": "debt as a share of what CVR Energy raised, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "cdebt"
+    ],
+    "b": [
+     "call"
+    ]
+   }
+  },
+  {
+   "name": "ccap",
+   "figure": "177",
+   "what": "crude oil capacity of St. Paul Park and Mandan, thousand barrels a day",
+   "how": "(a + b) / 1000",
+   "in": {
+    "a": [
+     105000,
+     "S104"
+    ],
+    "b": [
+     72000,
+     "S104"
+    ]
+   }
+  },
+  {
+   "name": "ccvr",
+   "figure": "23,729",
+   "what": "the base price of the two plants for each barrel a day of that capacity, USD",
+   "how": "a * 1000000 / (b * 1000)",
+   "in": {
+    "a": [
+     4200,
+     "S6"
+    ],
+    "b": [
+     "ccap"
+    ]
+   }
+  },
+  {
+   "name": "q426",
+   "figure": "72.51",
+   "what": "diesel over Brent, fourth quarter of 2026, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     4.23,
+     "S10"
+    ],
+    "b": [
+     105.15,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "q425",
+   "figure": "34.23",
+   "what": "diesel over Brent, fourth quarter of 2025, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     2.33,
+     "S10"
+    ],
+    "b": [
+     63.63,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "novyr",
+   "figure": "99",
+   "what": "US distillate exports, November 2026 below November 2025, thousand barrels a day",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "wxmon",
+     "2025-11"
+    ],
+    "b": [
+     "wxmon",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "name": "djf",
+   "figure": "133",
+   "what": "rise in exports, January and February 2026 over 2025, thousand barrels a day",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "expjf26",
+     "all"
+    ],
+    "b": [
+     "expjf25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dnljf",
+   "figure": "129",
+   "what": "rise in exports to the Netherlands, the same months",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "nljf26",
+     "all"
+    ],
+    "b": [
+     "nljf25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "dnl",
+   "figure": "113",
+   "what": "rise in exports to the Netherlands, March to September 2026 over 2025",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "nldm26",
+     "all"
+    ],
+    "b": [
+     "nldm25",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "nld",
+   "figure": "195",
+   "what": "exports to the Netherlands in December 2025, thousand barrels a day",
+   "how": "a",
+   "in": {
+    "a": [
+     "nldec",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "shout24",
+   "figure": "64",
+   "what": "extra output as a share of the extra exports over 2024, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "d24out"
+    ],
+    "b": [
+     "d24exp"
+    ]
+   }
+  },
+  {
+   "name": "glike",
+   "figure": "2,464",
+   "what": "gasoline, jet fuel and distillate exported from the Gulf Coast, March to September 2026, thousand barrels a day",
+   "how": "a + b + c",
+   "in": {
+    "a": [
+     "ggas",
+     "all"
+    ],
+    "b": [
+     "gjet",
+     "all"
+    ],
+    "c": [
+     "gexpm26",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "wglike",
+   "figure": "9",
+   "what": "Western Gateway's capacity as a share of those three fuels, percent",
+   "how": "100 * a / 1000 / b",
+   "in": {
+    "a": [
+     230000,
+     "S47"
+    ],
+    "b": [
+     "glike"
+    ]
+   }
+  },
+  {
+   "name": "rsl",
+   "figure": "3.4",
+   "what": "Scorpio's large tankers, fourth quarter so far over the first nine months of 2026",
+   "how": "a / b",
+   "in": {
+    "a": [
+     176000,
+     "S28"
+    ],
+    "b": [
+     52390,
+     "S27"
+    ]
+   }
+  },
+  {
+   "name": "rsm",
+   "figure": "1.5",
+   "what": "Scorpio's medium tankers, the same",
+   "how": "a / b",
+   "in": {
+    "a": [
+     58000,
+     "S28"
+    ],
+    "b": [
+     37877,
+     "S27"
+    ]
+   }
+  },
+  {
+   "name": "ras",
+   "figure": "1.6",
+   "what": "Ardmore's medium tankers, the same",
+   "how": "a / b",
+   "in": {
+    "a": [
+     57600,
+     "S79"
+    ],
+    "b": [
+     36772,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "rha",
+   "figure": "1.5",
+   "what": "Hafnia's whole fleet, the same",
+   "how": "a / b",
+   "in": {
+    "a": [
+     55148,
+     "S78"
+    ],
+    "b": [
+     36298,
+     "S78"
+    ]
+   }
+  },
+  {
+   "name": "rto",
+   "figure": "1.8",
+   "what": "TORM's whole fleet, the same",
+   "how": "a / b",
+   "in": {
+    "a": [
+     78419,
+     "S103"
+    ],
+    "b": [
+     44803,
+     "S103"
+    ]
+   }
+  }
+ ],
+ "counts": [],
+ "answers": [
+  {
+   "said": "A blank is a month for which EIA s article prints no number",
+   "why": "S2 read whole on 22 December 2026: it prints Russia for September and November, the strait for March and November, China for August, September and (as below 300,000) October and November."
+  },
+  {
+   "said": "Valero does not give a margin for diesel alone after its costs",
+   "why": "S25, S26, S29 and S31, whole pages: the margin a barrel is over all products; diesel stands only as a market guide over Brent and as a gain in total.",
+   "words": [
+    "margin per barrel of diesel",
+    "diesel margin per barrel",
+    "diesel operating income per barrel"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "For both it turns on repairs",
+   "why": "S2, whole page: exemptions passed in October; no term or end is told.",
+   "words": [
+    "exemptions expire",
+    "exemptions end",
+    "exemptions run",
+    "exemptions until"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "What will Houston make and at what cost",
+   "why": "S25 and S26, whole pages: price, date and a crude oil rate; no cost of the restart and no diesel yield.",
+   "words": [
+    "restart cost",
+    "cost to restart",
+    "cost of the restart",
+    "restart capital"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "From 2 October 2026 over four months",
+   "why": "S36, whole page, and every other cited page: no volume of diesel in the release.",
+   "words": [
+    "barrels of diesel",
+    "diesel barrels"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "The releases do not say how much of it was new money for the firm",
+   "why": "S82 and S107 read whole: a growth investment, then shares acquired; no split between new and old shares.",
+   "words": [
+    "new shares",
+    "newly issued",
+    "primary proceeds",
+    "primary and secondary",
+    "secondary shares"
+   ],
+   "seen": {
+    "S73": "Trafigura's report, on another company's listing in Oslo",
+    "S98": "Phillips 66, on guarantees newly issued"
+   }
+  },
+  {
+   "said": "Purchase of shares Sixth Street in Kpler",
+   "why": "the same search",
+   "words": [
+    "new shares",
+    "newly issued",
+    "primary proceeds",
+    "primary and secondary",
+    "secondary shares"
+   ],
+   "seen": {
+    "S73": "Trafigura's report, on another company's listing in Oslo",
+    "S98": "Phillips 66, on guarantees newly issued"
+   }
+  },
+  {
+   "said": "The prices of diesel abroad are sold by firms whose terms close them",
+   "why": "Every cited page searched for a price of diesel in Europe: none holds one; Rotterdam is named only as the site of a refinery.",
+   "words": [
+    "diesel price in Europe",
+    "European diesel price",
+    "Northwest Europe diesel",
+    "diesel arbitrage"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "New export docks",
+   "why": "Every cited page searched; S56 names an LPG dock that stands already.",
+   "words": [
+    "new export dock",
+    "new marine terminal",
+    "new dock"
+   ],
+   "seen": {}
+  }
+ ]
+}
