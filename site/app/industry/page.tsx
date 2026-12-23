@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Brand } from "@/components/Brand";
@@ -276,7 +277,7 @@ export default async function IndustryPage({ searchParams }: { searchParams: Pro
 
       <IndustryDecisions />
       <TableDownloads tables={TABLES} />
-      <SourceLine tables={TABLES} note={<>Method: <a href="/data/methods/industry_page">the page&apos;s method note</a>. EIA&apos;s figures as published; the page sums only a year&apos;s twelve months and computes the shares and changes it names.</>} />
+      <SourceLine tables={TABLES} note={<>Method: <SiteLink href="/data/methods/industry_page">the page&apos;s method note</SiteLink>. EIA&apos;s figures as published; the page sums only a year&apos;s twelve months and computes the shares and changes it names.</>} />
       </div>
     </ToolPage>
     </Brand>

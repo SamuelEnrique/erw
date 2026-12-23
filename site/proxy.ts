@@ -102,14 +102,17 @@ export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:
 /** Session 30081 (row C990-2, Samuel's yes of 22 December 2026): a tool's own files open with its page. Each folder below is one
  * page's; its files answer while that page's line in lib/release.ts says live, and 404 as before while it is in review. An address
  * with ".." in it is never opened this way. */
-const PAGE_OF_FILES: [RegExp, string][] = [
-  [/^\/+seller\//i, "/cost-of-power/seller"], [/^\/+battery\//i, "/cost-of-power/battery"], [/^\/+board\/s\//i, "/board"]];
+const PAGE_OF_FILES: [RegExp, string[]][] = [
+  [/^\/+seller\//i, ["/cost-of-power/seller"]], [/^\/+battery\//i, ["/cost-of-power/battery"]], [/^\/+board\/s\//i, ["/board"]],
+  // session 30086: the problem sets' question files, some of which carry the two tools' figures, so all three pages must be open. One
+  // file, of the edition of 15 October 2026, holds ISO-NE's, MISO's and NYISO's prices and never opens
+  [/^\/+problems\/(?!.*2026-10-15\/+prices-and-your-bill-b2)/i, ["/learn/problems", "/cost-of-power/seller", "/cost-of-power/battery"]]];
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
   const p = plain.split(/[?#]/)[0];
-  const page = p.includes("..") ? undefined : PAGE_OF_FILES.find(([folder]) => folder.test(p))?.[1];
-  if (page && statusOf(page) === "live") return false;
+  const pages = p.includes("..") ? undefined : PAGE_OF_FILES.find(([folder]) => folder.test(p))?.[1];
+  if (pages && pages.every((x) => statusOf(x) === "live")) return false;
   return CLOSED_FILES.test(p) || HELD_FILES.test(p);
 }
 

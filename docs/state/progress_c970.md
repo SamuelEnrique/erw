@@ -8,10 +8,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 0. Live, each with 0 differences in 29 pages: landings 1 to 27 (the last at 02:45 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 28 to 71,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land71` holds the
+0b. **In order: 28 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
-   gated from its own branch (`task/c970-land-28` to `-71` on the data machine; the session numbers are below).
+   gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -323,3 +323,16 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 03:35 30081, **the opening of Batteries and Generators, on `wip/c970-opening`: HELD, it lands only on Samuel's word on the day.** Two lines in
   `site/lib/release.ts`, two in `tests/open_pages.py`, and row C990-2: a tool's files open with its page and shut with it. It is built on landing
   71. The day before, merge main into it and gate it.
+- 03:39 Landing 72: row C985-1, one finished report as a page for the internal view (`wip/c985-report` merged; two lines changed for the type check).
+- The opening of Batteries and Generators (session 30081, row C990-2) is on `wip/c970-opening`, built on landing 71. **HELD: it lands only on Samuel's
+  word on the day.** The day before: merge main into it, gate it. Question 9 asks which other pages open with them.
+- 03:43 30082 and 30083, landing 73: `/data/licenses` has its own line, and a held grid's figure frozen in a dated problem set is drawn "license needed".
+  Both were found by listing every address that opens when the 38 pages of question 9 do.
+- 03:44 Row C980-10, the Christmas film for 24 December: its page and files ride with landing 31, since Samuel chooses A or B before that day; its row is in
+  landing 74.
+- 03:58 30084, landing 75, from the rehearsal of opening day (landing 72, the held opening and question 9's 38 pages, built and served here, 704 addresses): links
+  to pages in review pass the gate on twelve pages; a question with a held figure offers no file. The other files of the problem sets open on the held branch.
+- 04:03 30085, also landing 75: a law's hover on `/policy` no longer carries a session number. The 38 pages read at 390 px as a visitor: none runs past the
+  screen, no script error, the menu opens inside it.
+- 04:04 30086, on `wip/c970-opening` only: landing 75 merged in, and the problem sets' question files open once Problem sets, Batteries and Generators are all
+  open; the one file with held prices never opens.
