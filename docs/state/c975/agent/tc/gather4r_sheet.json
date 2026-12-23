@@ -1,0 +1,43 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.owner",
+   "claim": "Invenergy: its named investors include CDPQ and Invenergy's management, the majority owners of Invenergy Renewables in January 2022, when funds managed by Blackstone Infrastructure Partners agreed to invest about USD 3 billion",
+   "url": "https://invenergy.com/2022/01/07/invenergy-announces-approximately-3-billion-investment-from-blackstone-infrastructure-partners-to-accelerate-renewable-development-activities/",
+   "said": "JANUARY 7, 2022 ... funds managed by Blackstone Infrastructure Partners have entered into a definitive agreement with Caisse de dépôt et placement du Québec (CDPQ) and Invenergy for an approximately $3 billion equity investment in Invenergy Renewables Holdings LLC ... CDPQ and Invenergy management remain majority owners of the company and Invenergy will continue as managing member."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Piq Energy: its named investors include Active Impact Investments, which lists it in its portfolio",
+   "url": "https://www.activeimpactinvestments.com/portfolio",
+   "said": "PIQ ENERGY Grid interconnection analysis for clean energy developers"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-06-18: The Federal Energy Regulatory Commission (FERC) issued six orders, one to each electric market under its authority, on how large loads are connected and served. The order to the California ISO finds, as a first view, that its rules appear unjust and unreasonable, and gave it and its transmission owners 60 days to defend them or propose changes. One fault it names touches new power plants: the rules offer no connection service suited to a plant that serves a large load close to it. FERC says that without one, plants that are ready to build may face unnecessary delays.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-06/EL26-71-000.pdf",
+   "said": "(Issued June 18, 2026) ... we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... We preliminarily find that CAISO's Tariff appears to be unjust and unreasonable because it does not contain provisions allowing an interconnection customer to seek the generator interconnection service(s) that reflects the operational dynamics of serving either: (1) an electrically proximate large load ... new shovel-ready generating ... may face unnecessary delays in reaching commercial operation ... the show cause orders the Commission issues today to each of the six electric markets subject to its jurisdiction"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Federal Energy Regulatory Commission (FERC) issued six orders, one to each electric market under its authority, on how large loads are connected and served. The order to the California ISO finds, as a first view, that its rules appear unjust and unreasonable, and gave it and its transmission owners 60 days to defend them or propose changes. One fault it names touches new power plants: the rules offer no connection service suited to a plant that serves a large load close to it. FERC says that without one, plants that are ready to build may face unnecessary delays.\" was followed on 2026-08-14: FERC put off the dates for PJM on 14 August 2026: responses to its order were due on 16 November and answers to them on 16 December. If PJM or its transmission owners filed rule changes of their own by 16 November, their duty to respond would be suspended and the case would stay on hold until FERC says otherwise.",
+   "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260921-el26-67-001.pdf",
+   "said": "On August 14, 2026, the Commission granted motions for abeyance filed by PJM and certain transmission owners, such that responses to the Show Cause Order will be due on November 16, 2026, and answers to responses will be due on December 16, 2026. ... on or before November 16, 2026, then the obligation of the respondent(s) who have made such an FPA section 205 filing to file a response to the Show Cause Order will be suspended, and the show cause proceeding will continue to be held in abeyance pending further Commission directive"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-17: FERC stood by its rules for power plants that serve a load beside them on PJM's grid. As the order recalls, a developer of a new plant of that kind may ask for connection at less than the plant's full output, may have the study speeded up if the request carries no cost for network upgrades and needs no further studies, may ask for provisional interconnection service, and may ask for surplus interconnection service.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+   "said": "(Issued December 17, 2026) ... an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may: (1) request interconnection service at a level below its maximum facility output; (2) use existing procedures in the Tariff to accelerate the study of the interconnection service request if the request has no cost allocation for Network Upgrades and does not require further studies; (3) request provisional interconnection service; and/or (4) request Surplus Interconnection Service. ... the June 2026 Order is hereby modified and sustained"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"FERC stood by its rules for power plants that serve a load beside them on PJM's grid. As the order recalls, a developer of a new plant of that kind may ask for connection at less than the plant's full output, may have the study speeded up if the request carries no cost for network upgrades and needs no further studies, may ask for provisional interconnection service, and may ask for surplus interconnection service.\" is done, and nothing later changed it: FERC ordered these four ways in December 2025. It has now accepted PJM's third filing to put its orders into the rules, in effect from 16 April 2026.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+   "said": "On December 18, 2025, the Commission issued an order in the show cause proceeding in Docket No. EL25-49-000 ... The Commission also directed PJM to revise its Tariff to clarify that an Interconnection Customer seeking to serve a Co-Located Load with a newly interconnecting generator may ... (D) PJM's Third Compliance Filing is hereby accepted, effective April 16, 2026"
+  }
+ ]
+}

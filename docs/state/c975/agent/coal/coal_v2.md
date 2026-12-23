@@ -7,11 +7,11 @@ Geography United States | written 23 December 2026 | 109 sources cited | every f
 
 2. **Some owners say that they keep or buy coal plants for rising demand; the plants made less power in 2026.** American Electric Power says that it agreed to buy the Longview plant to support growing demand [S32]. US electricity sales rose 2.4 percent in January to October [a] [S102], but coal power fell 6.7 percent in January to September [a] [T3], both on preliminary figures. Other owners name cost or peaks, and two gave up shares of the Colstrip plant for USD 0 [S56] (section 4.1). One seller, Merom in Indiana, has sold capacity for 2030 at twice this year's price [a] [S18].
 
-3. **Federal orders hold a small part of the fleet, but about half of what was to close in 2026.** Orders that keep units past a closing or a long shutdown cover seven plants, 2.6 percent of the fleet [a] [T4]. They hold 51 percent of the 6.4 GW planned for 2026 [a] [S47]; owners themselves put off Cumberland 2 [T4] and Oak Creek [S43]. One unit still listed for December is under no order, Comanche 2 in Colorado; KUNC, a Colorado radio station, reported in November 2026 that a proposed settlement would let it run through 2027.
+3. **Federal orders hold a small part of the fleet, but about half of what was to close in 2026.** Orders that keep units past a closing or a long shutdown cover seven plants, 2.6 percent of the fleet [a] [T4]. They hold 51 percent of the 6.4 GW planned for 2026 [a] [S47]; owners themselves put off Cumberland 2 [T4] and Oak Creek [S43]. One unit still listed for December is under no order, Comanche 2 in Colorado; KUNC, a radio station there, reported in November 2026 that a proposed settlement would let it run through 2027.
 
 4. **Kept open does not mean run.** The orders for six of the seven plants say to run them only in the hours needed to meet the emergency, at the least cost to customers (section 5). Where the unit has its own count for 2026, Craig 1 ran at 2.8 percent of full output, Culley 2 at 12 percent and Stanton 1, under order only since June, at 70 percent, over different months [a].
 
-5. **At two owners alone, the orders had cost USD 410.9 million net by 30 September 2026** [a], by the owners' own count [S22, S23]. That is what market revenue did not meet. Regulators have agreed that such cost may be shared across a region [S45], but rejected the first tariff to do it in March 2026, and a second was still pending in late October [S22].
+5. **At two owners alone, the orders had cost USD 410.9 million net by 30 September 2026** [a], by the owners' own count [S22, S23]. Market revenue did not meet that part. Regulators have agreed that such cost may be shared across a region [S45], but rejected the first tariff to do it in March 2026, and a second was still pending in late October [S22].
 
 6. **A court struck down the first order, and the orders go on.** The federal appeals court in Washington threw out the first Campbell order on 11 September 2026 [S28] and refused to rehear the case on 4 December [S9]. The Department of Energy has signed eight orders on coal plants since 13 November: seven for the plants of item 3 and one, at the owner's request, for Cumberland [S8]. All run out between 12 February and 31 March 2027 (section 5).
 
@@ -96,7 +96,7 @@ These are not prices for one thing: the third column says what each is.
 | Schahfer 17 and 18, second quarter | 953 [a] | The same, USD 62.6 million [S23]; the units made no net power in it [T6] |
 | Centralia 2, first order | 315 [a] | Fixed cost claimed for 87 days, about USD 19.2 million [a] [S41]; the claim was rejected [S19] |
 
-So these figures cannot rank a contract against an order.
+What is paid on top differs, so these figures cannot rank a contract against an order.
 
 ### One MWh of fuel, and one kW of plant
 
@@ -122,7 +122,7 @@ Fuel is not the whole of it. In 2025 large investor-owned utilities spent USD 42
 | Mitchell 2, cooling tower | 245 [a] | USD 191 million over 780 MW, the owner's figures [S32] |
 | Colstrip 3 and 4, two owners' shares | 0 | Taken over for USD 0; the new owner bears the operating cost [S56] |
 
-A new coal plant with capture is assumed to cost 5.3 to 7.5 times as much a kW as a large gas plant without it, and 2.8 times as much as a gas plant when both capture 95 percent [a]. The agency assumes that no coal plant without capture can be built, because of the emission standards of December 2025 [S44]; EPA has since repealed most of its 2024 carbon limits [S26].
+A new coal plant with capture is assumed to cost 5.3 to 7.5 times as much a kW as a large gas plant without it, and 2.8 times as much as a gas plant when both capture 95 percent [a]. The agency assumes that none without capture can be built, under the emission standards of December 2025 [S44]; EPA has since repealed most of its 2024 carbon limits [S26].
 
 ## 4. Four series that decide the argument
 
@@ -178,7 +178,7 @@ The first two and Santee Cooper name growing demand; the others name peaks, cost
 
 Source: T1, the average of each year's months. October 2026 alone was 167,461.9 MW at 41.6 percent, preliminary [S1].
 
-The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use stepped down after 2018, with no steady fall since. Some of the lost plants changed to gas and still run.
+The fleet lost 41 percent of its capacity in ten years, on average 11,623 MW a year [a]. Its rate of use stepped down after 2018, with no steady fall since.
 
 ### 4.3 Coal power: a rebound in 2025, given back in part in 2026
 
@@ -526,7 +526,7 @@ What it shows:
 - **Will the orders be renewed after the winter?** They end between 12 February and 31 March 2027. Challenges to several of the later Campbell orders are still in court [S22].
 - **What becomes of cost run up under an order that was struck down?** The request for the first Campbell order's USD 42 million was still pending in late October, and so was the tariff that would share it out [S22].
 - **Who pays for Centralia?** Its owner asked California's grid operator for half, and Bonneville, the Northwest's federal power agency, for half [S41]. FERC rejected that; a new request may follow [S19].
-- **What do Colorado's regulators decide on Comanche 2?** Its present leave covers 2026 [S112].
+- **What do Colorado's regulators decide on Comanche 2**, whose present leave covers 2026 [S112]?
 
 ## 11. What this report leaves out
 

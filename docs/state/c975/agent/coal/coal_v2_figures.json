@@ -1276,18 +1276,6 @@
    "times": 0.001
   },
   {
-   "name": "g_keystone",
-   "t": "T6",
-   "table": "eia923_plant_fuel_monthly",
-   "entity": [
-    "eia923m:3136:ST:BIT:"
-   ],
-   "variable": "net_generation",
-   "by": "year",
-   "how": "sum",
-   "times": 0.001
-  },
-  {
    "name": "g_pleasants",
    "t": "T6",
    "table": "eia923_plant_fuel_monthly",
@@ -1591,42 +1579,6 @@
     "eia923m:56671:ST:LIG:",
     "eia923m:56671:ST:RC:",
     "eia923m:56671:ST:WC:"
-   ],
-   "variable": "net_generation",
-   "by": "year",
-   "how": "sum",
-   "times": 0.001,
-   "from": "2026-01-01",
-   "to": "2026-10-31"
-  },
-  {
-   "name": "o25_keystone",
-   "t": "T6",
-   "table": "eia923_plant_fuel_monthly",
-   "entity": [
-    "eia923m:3136:ST:BIT:",
-    "eia923m:3136:ST:SUB:",
-    "eia923m:3136:ST:LIG:",
-    "eia923m:3136:ST:RC:",
-    "eia923m:3136:ST:WC:"
-   ],
-   "variable": "net_generation",
-   "by": "year",
-   "how": "sum",
-   "times": 0.001,
-   "from": "2025-01-01",
-   "to": "2025-10-31"
-  },
-  {
-   "name": "o26_keystone",
-   "t": "T6",
-   "table": "eia923_plant_fuel_monthly",
-   "entity": [
-    "eia923m:3136:ST:BIT:",
-    "eia923m:3136:ST:SUB:",
-    "eia923m:3136:ST:LIG:",
-    "eia923m:3136:ST:RC:",
-    "eia923m:3136:ST:WC:"
    ],
    "variable": "net_generation",
    "by": "year",
@@ -2821,22 +2773,6 @@
    }
   },
   {
-   "name": "cf_keystone",
-   "figure": "31",
-   "what": "Keystone's coal-fired output of 2025, percent of full summer output",
-   "how": "100*a*1000/(b*8760)",
-   "in": {
-    "a": [
-     "g_keystone",
-     2025
-    ],
-    "b": [
-     "mw_keystone",
-     "all"
-    ]
-   }
-  },
-  {
    "name": "cf_pleasants",
    "figure": "3.3",
    "what": "Pleasants's coal-fired output of 2025, percent of full summer output",
@@ -3175,30 +3111,6 @@
     ],
     "b": [
      "nip_net"
-    ]
-   }
-  },
-  {
-   "name": "asked_two",
-   "figure": "239.6",
-   "what": "net cost the two had asked federal regulators for, USD million",
-   "how": "a+b+c+d",
-   "in": {
-    "a": [
-     42,
-     "S22"
-    ],
-    "b": [
-     97,
-     "S22"
-    ],
-    "c": [
-     38.0,
-     "S23"
-    ],
-    "d": [
-     62.6,
-     "S23"
     ]
    }
   },
