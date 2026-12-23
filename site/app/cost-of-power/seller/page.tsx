@@ -221,7 +221,7 @@ export default async function Seller({ searchParams }: { searchParams: Promise<R
               <SellerForm key={`${key}|${hub.id}|${bmw}|${dur}|${strat}`} x={{ iso, hub: hub.id, asset: x.asset, mw: x.mw, mwh: x.mwh, hr: x.hr, vom: x.vom, bmw, dur, strat }} grids={M.grids} hybrid={M.hybrid} defaults={M.defaults} />
               {clamped.length ? <p className="mt-2 text-xs leading-snug" role="status" data-clamped={clamped.length}>{clamped.join(" ")}</p> : null}
               {/* session 352: the price years the scenarios are priced on (price_years_by_window, at the main hub) */}
-              {M.pyOffered ? <PriceYearsNav ws={M.pyWs} read={M.pyRead} value={M.win?.id ?? "last_12"} unit={peaker ? "USD per kW a year, margin" : "USD per kW a year"} path="/cost-of-power/seller" />
+              {M.pyOffered ? <PriceYearsNav ws={M.pyShown} read={M.pyRead} value={M.win?.id ?? "last_12"} unit={peaker ? "USD per kW a year, margin" : "USD per kW a year"} path="/cost-of-power/seller" />
                 : <p className="mt-3 text-xs leading-snug text-muted" data-price-years-choice="0">Price years: the table holds this case at the main hub only, for solar and wind, a 4-hour battery and the peaker at its default heat rate and variable O&amp;M.</p>}
               {/* session 353: the settlement point at a node (node_basis_summary), and the contract's shape */}
               {M.nodeOffered ? (

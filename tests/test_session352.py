@@ -53,7 +53,7 @@ class TheLibrary(unittest.TestCase):
         self.assertEqual((out["bw"]["high"]["id"], out["bw"]["low"]["id"]), ("year_2021", "year_2024"))   # a year held in part is neither
         self.assertIsNone(out["dflt"])                    # the default is the page's own last twelve months, not a row
         self.assertEqual(out["y21"], 3430.56)
-        self.assertIn("2026, 9 months held (their sum, not a full year)", out["words"])
+        self.assertIn("2026, 9 months held, January to September (their sum, not a full year)", out["words"])
 
 
 class TheDefaultsHold(unittest.TestCase):
