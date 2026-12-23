@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import { ownerName } from "@/lib/queueowners";
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
@@ -95,7 +96,7 @@ export default async function QueuePlaces({ searchParams }: { searchParams: Prom
 
       <QueuePlacesDecisions />
       <TableDownloads tables={F.tables} />
-      <SourceLine tables={F.tables} note={<>Method: <a href="/data/methods/queue_places">the page&apos;s method note</a>. LBNL&apos;s entries counted and summed by owner and state; nothing estimated.</>} />
+      <SourceLine tables={F.tables} note={<>Method: <SiteLink href="/data/methods/queue_places">the page&apos;s method note</SiteLink>. LBNL&apos;s entries counted and summed by owner and state; nothing estimated.</>} />
       </div>
     </ToolPage>
     </Brand>

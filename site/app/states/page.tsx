@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Brand } from "@/components/Brand";
@@ -425,7 +426,7 @@ export default async function StatesPage({ searchParams }: { searchParams: Promi
 
       <StatesDecisions />
       <TableDownloads tables={tables} />
-      <SourceLine tables={tables} note={<>Method: <a href="/data/methods/states_page">the page&apos;s method note</a>. EIA&apos;s and the Census Bureau&apos;s figures as published; the page sums months into years and twelve-month windows and computes only the shares and the revenue it names.</>} />
+      <SourceLine tables={tables} note={<>Method: <SiteLink href="/data/methods/states_page">the page&apos;s method note</SiteLink>. EIA&apos;s and the Census Bureau&apos;s figures as published; the page sums months into years and twelve-month windows and computes only the shares and the revenue it names.</>} />
       </div>
     </ToolPage>
     </Brand>

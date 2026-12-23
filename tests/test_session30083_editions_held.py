@@ -2,6 +2,7 @@
 before the hold and its question b2 carried ISO-NE's, MISO's and NYISO's price figures; its page would open with /learn/problems."""
 import json
 import os
+import re
 import shutil
 import subprocess
 import unittest
@@ -29,6 +30,21 @@ class Editions(unittest.TestCase):
             self.assertEqual(c["drawn"], c["raw"] - c["rawHeld"], d)
             self.assertEqual(c["words"], c["rawHeld"], d)
             self.assertGreater(c["eia"], 0, d)                    # EIA's public figures of PJM stay
+
+    def test_the_file_of_such_a_question_is_not_offered(self):
+        """Session 30084: the file's rows hold the same figures; every other question keeps its file."""
+        js = ("const e = await import('./lib/problemEditions.ts'); console.log(JSON.stringify(Object.fromEntries(e.editions().map((d) => [d, e.edition(d).sets.flatMap((s) => "
+              "s.questions.filter((q) => !q.csv).map((q) => s.slug + '-' + q.id))]))));")
+        r = subprocess.run(["node", "--no-warnings", "--import", "./scripts/alias-register.mjs", "--input-type=module", "-e", js], cwd=SITE, capture_output=True, text=True,
+                           encoding="utf-8", timeout=60)
+        self.assertEqual(r.returncode, 0, r.stderr[-800:])
+        out = json.loads(r.stdout.strip().splitlines()[-1])
+        self.assertEqual({d: v for d, v in out.items() if v}, {"2026-10-15": ["prices-and-your-bill-b2"]})
+        for d in out:                                             # and no other file holds a held grid's own rows
+            for f in os.listdir(os.path.join(SITE, "public", "problems", d)):
+                rows = [ln for ln in open(os.path.join(SITE, "public", "problems", d, f), encoding="utf-8") if not ln.startswith("#")]
+                if any(re.search(r",(?:isone|miso|nyiso|pjm):", ln, re.I) for ln in rows):
+                    self.assertEqual((d, f), ("2026-10-15", "prices-and-your-bill-b2.csv"))
 
 
 if __name__ == "__main__":

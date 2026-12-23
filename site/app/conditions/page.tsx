@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
@@ -306,7 +307,7 @@ export default async function ConditionsPage({ searchParams }: { searchParams: P
 
       <ConditionsDecisions />
       <TableDownloads tables={TABLES} missing={DOWNLOAD_WORDS} />
-      <SourceLine tables={TABLES} note={<>Method: <a href="/data/methods/grid_conditions">the page&apos;s method note</a>. EIA&apos;s demand and forecast, the operators&apos; outages, constraints, adders and notices as published; the page takes the day&apos;s peak, mean, highest and count, and nothing else.</>} />
+      <SourceLine tables={TABLES} note={<>Method: <SiteLink href="/data/methods/grid_conditions">the page&apos;s method note</SiteLink>. EIA&apos;s demand and forecast, the operators&apos; outages, constraints, adders and notices as published; the page takes the day&apos;s peak, mean, highest and count, and nothing else.</>} />
       </div>
     </ToolPage>
     </Brand>

@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import { Brand } from "@/components/Brand";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
@@ -114,7 +115,7 @@ export default async function StoragePlaces({ searchParams }: { searchParams: Pr
 
       <PlacesDecisions />
       <TableDownloads tables={F.tables} />
-      <SourceLine tables={F.tables} note={<>Method: <a href="/data/methods/storage_places">the page&apos;s method note</a>. EIA-860M&apos;s figures summed by place; nothing estimated.</>} />
+      <SourceLine tables={F.tables} note={<>Method: <SiteLink href="/data/methods/storage_places">the page&apos;s method note</SiteLink>. EIA-860M&apos;s figures summed by place; nothing estimated.</>} />
       </div>
     </ToolPage>
     </Brand>

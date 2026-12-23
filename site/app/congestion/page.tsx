@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Brand } from "@/components/Brand";
@@ -284,7 +285,7 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
 
       <CongestionDecisions />
       <TableDownloads tables={F.tables} missing={DOWNLOAD_WORDS} />
-      <SourceLine tables={F.tables} note={<>Method: <a href="/data/methods/grid_congestion">the page&apos;s method note</a>. The operators&apos; constraints, shadow prices and price parts as published; the page counts hours, sums and averages them, and computes only the shares it names.</>} />
+      <SourceLine tables={F.tables} note={<>Method: <SiteLink href="/data/methods/grid_congestion">the page&apos;s method note</SiteLink>. The operators&apos; constraints, shadow prices and price parts as published; the page counts hours, sums and averages them, and computes only the shares it names.</>} />
       </div>
     </ToolPage>
     </Brand>

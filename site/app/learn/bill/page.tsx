@@ -124,7 +124,7 @@ export default async function LearnBill() {
       <Section title="Ten terms" aside={<Chip />}>
         <dl className="grid gap-x-6 gap-y-2 text-sm md:grid-cols-2">
           {GLOSSARY.map(([t, d, s]) => (
-            <div key={t}><dt className="font-semibold">{t}</dt><dd>{d} <span className="text-xs text-muted">({s.startsWith("ERW, ") ? <a href="/data/methods/cost_of_power">{s}</a> : s})</span></dd></div>
+            <div key={t}><dt className="font-semibold">{t}</dt><dd>{d} <span className="text-xs text-muted">({s.startsWith("ERW, ") ? <Link href="/data/methods/cost_of_power">{s}</Link> : s})</span></dd></div>
           ))}
         </dl>
       </Section>

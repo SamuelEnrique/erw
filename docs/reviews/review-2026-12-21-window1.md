@@ -237,3 +237,6 @@ Each can be undone with one commit, or as said.
 62. **Two things that would have opened by themselves with other pages are shut or blanked.** The licensing record would have opened with Data. One question of
     the problem set of 15 October printed price figures of ISO-NE, MISO and NYISO, and would have opened with the problem sets; it now reads "license
     needed" there. EIA's public figures stay. Undo: revert sessions 30082 and 30083.
+63. **I built the site with question 9's 38 pages open and followed 704 links as a visitor.** No error text, no missing number; held prices and files stay
+    refused. Two faults: twelve pages linked method notes that stay in review, 57 addresses in all, and 59 data files of the problem sets answered "Not
+    found". The links are words now; the files open with the problem sets, except one that holds held prices. Undo: revert landing 75.

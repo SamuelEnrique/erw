@@ -82,7 +82,7 @@ class TheRule(unittest.TestCase):
         # /terms: reportHref is repoHref for a reviewer, and a report without a page is printed as its words
         terms = src("site", "app", "terms", "page.tsx")
         self.assertIn("const reportHref = (u: string | null | undefined) => (u ? (full ? u : repoHref(u)) : null);", terms)
-        self.assertIn("(reportHref(s.report_url) ? <a href={reportHref(s.report_url)!}>{s.report}</a> : s.report)", terms)
+        self.assertIn("(reportHref(s.report_url) ? <Link gate="plain" prefetch={false} href={reportHref(s.report_url)!}>{s.report}</Link> : s.report)", terms)
         # the regions section: a source without a page is its label
         regions = src("site", "app", "cost-of-power", "RegionsSection.tsx")
         self.assertIn("? repoHref(u) : null);", regions)

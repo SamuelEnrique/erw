@@ -1,3 +1,4 @@
+import { SiteLink } from "@/components/SiteLink";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Brand } from "@/components/Brand";
@@ -198,7 +199,7 @@ export default async function WhereWhenPage({ searchParams }: { searchParams: Pr
 
       <WhereWhenDecisions />
       <TableDownloads tables={tables} />
-      <SourceLine tables={tables} note={<>Method: <a href="/data/methods/where_when">the view&apos;s method note</a>. The operators&apos; figures and the hub and zone prices as published; the view counts hours, sums months and years, and computes only the shares it names.</>} />
+      <SourceLine tables={tables} note={<>Method: <SiteLink href="/data/methods/where_when">the view&apos;s method note</SiteLink>. The operators&apos; figures and the hub and zone prices as published; the view counts hours, sums months and years, and computes only the shares it names.</>} />
       </div>
     </ToolPage>
     </Brand>
