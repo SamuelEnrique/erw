@@ -1,0 +1,33 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "editor, curt 4t",
+ "day": "2026-12-23",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-11-05",
+   "what": "The approval of two of Oncor's 765-kilovolt lines for the Permian Basin in West Texas is not settled: Oncor told investors in its quarterly report that it is subject to motions for rehearing, which have been filed, and to appeals. In October the Public Utility Commission of Texas had given itself until 6 December 2026 to act on the motions, the longest the law allows.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Oncor; Public Utility Commission of Texas",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1193311/000119331126000026/c311-20260930x10q.htm",
+   "title": "Oncor Electric Delivery, Form 10-Q for the quarter ended September 30, 2026",
+   "said": "In August 2026, the PUCT approved two PBRP 765-kV transmission line CCN applications filed by Oncor (PUCT Docket Nos. 59029 and 59315). The PUCT order in those dockets is subject to motions for rehearing, which have been filed, and appeals. In October, the PUCT ... extended its deadline to act on the motions for rehearing to December 6, 2026, the maximum extent allowed by law. ... Date: November 5, 2026",
+   "publisher": "Oncor Electric Delivery",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "Great Southern Ranch, French Land & Cattle and Dr. Frank V. Terrell asked a district court in Travis County on 11 December 2026 to review the approval of one of the two, the line from Dinosaur to Longshore. By their petition, the commission said in a memorandum of 12 November that it had voted not to put the motions for rehearing on an agenda, and theirs was overruled by operation of law on 6 December, which opened the way to court.",
+    "url": "https://interchange.puc.texas.gov/Documents/59315_5875_1709062.PDF",
+    "said": "1. On December 11, 2026, Plaintiffs filed Plaintiffs' Original Petition for Judicial Review (the \"Petition\") in a District Court of Travis County, Texas ... Great Southern Ranch, Inc. (\"GSR\"), Dr. Frank V. Terrell (\"Terrell\"), and French Land & Cattle Ltd ... Dinosaur Switch-Longshore Switch 765-kV Transmission Line Project ... On November 12, 2026, the Commission issued a memorandum (Item No. 5865) stating that the Commission voted not to add the motions for rehearing, including the Motion, to any open meeting agenda. ... a decision is final and appealable on the date the last timely motion for rehearing is overruled, by order or by operation of law. ... The 100th day after August 28,2026, is Sunday, December 6,2026. ... This Original Petition is timely because it is filed within 30 days after December 6, 2026.",
+    "publisher": "Great Southern Ranch, Frank V. Terrell and French Land & Cattle, filed with the Public Utility Commission of Texas"
+   }
+  }
+ ],
+ "permission": []
+}
