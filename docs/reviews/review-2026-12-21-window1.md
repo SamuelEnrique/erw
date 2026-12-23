@@ -262,3 +262,7 @@ Each can be undone with one commit, or as said.
     both changed stays main's, named in the record, and the next run builds it again; the rest goes through, after the suite as before. Undo: one revert.
 69. **The nightly task was registered again at normal disk and memory priority** (5, was 7), its start 17:00 UTC and its 20 hours as before. It is a setting
     of this machine. Undo: `scripts/register_data_machine_daily.ps1 -At 09:00` from a checkout before landing 61.
+70. **The value check accepts a network figure from the version of the hourly file its run began with, as well as the version now.** Gate 46 failed on 1 MW: a
+    page keeps the file for up to an hour, and it was rebuilt at 13:07 UTC on 23 December, during the check, with an hour EIA had revised. A figure that is in
+    neither version still fails, and the check's line names the version it matched. Tried against the live site with a revision made up for the test: the
+    old check failed 27 figures of 67, the new one none. In landing 46 (session 30093). Undone by one revert.

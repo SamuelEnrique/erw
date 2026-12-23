@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 43 (the last at 12:21 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 45 (the last at 13:10 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 44 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 46 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -356,3 +356,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   rest 405 (sync 63, queue statistics 49, scanner 48). `run.py` fits seven years of days again each night for 64 places, one after another: 50 s a
   place alone, about 130 that night. **To do after the run of 23 December, the first at normal priority:** time it again; if the forecasts still pass 2
   hours, run the places of `run.py` and `ahead.py` in three processes (420 MB each); the figures must be the same to the byte.
+- 13:10 Landing 45 is live, 0 differences; the driver ended as the window closed. The main checkout stands at `a2294e33cd`, landing 45, for the run of 17:00.
+- 13:13 Gate 46 failed on 1 MW of one tie, the hourly network file again; 30093 (decision 70) mends the whole kind, in landing 46, gated again now.
+  **Next:** after GitHub's second push (about 18:50 UTC) every gate made before it is void: move `gate46.log` and `push46.out` aside, merge main up the
+  stack (`carry.sh 47 75` after 46), gate 46, start the driver at `drive.sh 45 46 75`.
