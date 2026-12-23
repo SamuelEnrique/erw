@@ -248,6 +248,34 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
     return { source: v > 0 ? l.a : l.b, target: v > 0 ? l.b : l.a, mw: Math.abs(v), a: l.a, b: l.b };
   }), [view]);
 
+  // session 30060 (the launch audit's line on the network: "No dot is named"): the seven ISOs' names stand above their
+  // spheres at one size on the screen, 13 px at any zoom, a white edge round each letter; a name is drawn once and kept
+  const nameSprite = (text: string, r: number, dim: boolean) => {
+    const THREE = three.current, px = 13, k = 3, pad = 4;   // k: drawn three times larger, so it is sharp on a phone's screen
+    const c = document.createElement("canvas"), x = c.getContext("2d");
+    if (!x) return null;
+    const font = `600 ${px * k}px ${window.getComputedStyle(document.body).fontFamily}`;
+    x.font = font;
+    c.width = Math.ceil(x.measureText(text).width) + 2 * pad * k; c.height = (px + 2 * pad) * k;
+    x.font = font; x.textAlign = "center"; x.textBaseline = "middle"; x.lineJoin = "round";
+    x.strokeStyle = PAL.ground; x.lineWidth = 4 * k; x.strokeText(text, c.width / 2, c.height / 2);
+    x.fillStyle = PAL.ink; x.fillText(text, c.width / 2, c.height / 2);
+    const map = new THREE.CanvasTexture(c);
+    map.colorSpace = THREE.SRGBColorSpace; map.premultiplyAlpha = true;   // no grey fringe at the letters' white edge
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map, sizeAttenuation: false, depthTest: false, transparent: true, premultipliedAlpha: true, opacity: dim ? 0.35 : 1 }));
+    // the height of the frame in the units of a sprite that keeps its size: twice the tangent of half the camera's angle
+    const cam = graph.current?.camera() as { fov?: number } | undefined;
+    const unit = (2 * Math.tan(((cam?.fov ?? 50) * Math.PI) / 360)) / Math.max(1, box.current?.clientHeight ?? 600);
+    s.scale.set((c.width / k) * unit, (c.height / k) * unit, 1);
+    const under = text === "NYISO";   // between ISO-NE and PJM: under its sphere, or a phone draws the three names over one another
+    s.center.set(0.5, under ? 1 : 0);
+    s.position.set(0, under ? -r : r, 0);
+    s.renderOrder = 10;
+    s.raycast = () => {};   // a click on a name goes to what is under it
+    s.userData.gridName = text;
+    return s;
+  };
+
   // the node's own object: the same sphere 3d-force-graph draws (radius cube root of the value times 4), with its own
   // opacity so the rest can be dimmed without changing a color, and the battery ring when the switch is on
   const nodeObject = useCallback((n: NetNode) => {
@@ -257,6 +285,9 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
     const dim = pick !== null && pick.id !== n.id && !view.links.some((l) => (l.a === pick.id && l.b === n.id) || (l.b === pick.id && l.a === n.id));
     const mat = new THREE.MeshLambertMaterial({ color: colorOf(view.intensity(n.id, hour), lo, hi), transparent: true, opacity: dim ? 0.22 : 0.95 });
     g.add(new THREE.Mesh(new THREE.SphereGeometry(r, 16, 12), mat));
+    const label = GRAVITY_GRIDS.find((x) => x.id === n.id)?.label;   // the names the gravity shape draws, the same for every reader
+    const name = label ? nameSprite(label, r, dim) : null;
+    if (name) g.add(name);
     const mw = batteriesOn ? view.battery(n.id, hour) : null;
     if (batteriesOn && mw !== null && batteryMax[n.id]) {
       const f = Math.max(0.02, Math.min(1, 0.5 + 0.5 * (mw / batteryMax[n.id])));  // full: discharging at its most; empty: charging
