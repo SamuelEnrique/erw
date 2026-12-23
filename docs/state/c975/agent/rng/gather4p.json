@@ -1,0 +1,302 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "by": "editor, rng 4p",
+ "day": "2026-12-23",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "EPA says exemptions for small refineries have pushed the D3 price down before. From 2019 the price stood well below that of a cellulosic waiver credit and a D5 RIN together, and the average fell to near the D5 price. EPA calls the likely cause an oversupply of D3 RINs, after it had exempted a relatively large number of small refineries for 2017 and 2018. The price rose slowly against D5 from the second half of 2019. D5 is the advanced class.",
+   "kind": "record or published count",
+   "parties": "Environmental Protection Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "title": "Regulatory Impact Analysis, RFS standards for 2026 and 2027",
+   "said": "Starting in 2019, the D3 RIN price was significantly lower than the CWC plus D5 RIN price. This is likely due to an over-supply of D3 RINs caused by EPA granting a relatively large number of SREs for the 2017 and 2018 compliance years, lowering the effective RFS standards. The average D3 RIN price fell to near the D5 RIN price, before slowly increasing relative to the D5 RIN price starting in the second half of 2019",
+   "publisher": "Environmental Protection Agency",
+   "state": {
+    "is": "final",
+    "date": "2026-03",
+    "what": "The price stayed between the D5 price and the price of a D5 RIN and a waiver credit together to the end of 2022.",
+    "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+    "said": "remaining between the D5 RIN price and the D5 plus CWC price through the end of 2022",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "EPA ties the last large fall of the D3 price to a cut in the requirement. D3 RINs stayed around USD 3 until December 2024, when EPA proposed to lower the cellulosic requirement of 2024. The cut lowered demand and also brought back waiver credits for 2024, which a refiner can use in place of a D3 RIN for the cellulosic part. The price then dropped to just under USD 2.50 for most of 2025.",
+   "kind": "record or published count",
+   "parties": "Environmental Protection Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+   "title": "Regulatory Impact Analysis, RFS standards for 2026 and 2027",
+   "said": "D3 RINs remained around $3 per RIN until December 2024, when EPA proposed reductions to the cellulosic biofuel volume requirement for 2024. This reduction not only reduced demand for D3 RINs, but also triggered the availability of cellulosic waiver credits for the 2024 compliance year. In response to this proposal, and the eventual finalization of the proposed reduction in June 2025, D3 RIN prices dropped to just under $2.50 per RIN for most of 2025. ... A CWC satisfies an obligated party’s cellulosic biofuel obligation.",
+   "publisher": "Environmental Protection Agency",
+   "state": {
+    "is": "final",
+    "date": "2026-03",
+    "what": "EPA adds that waiver credits, when they are on offer, in effect cap the D3 price at the price of the credit and a D5 RIN together.",
+    "url": "https://www.epa.gov/system/files/documents/2026-03/420r26011.pdf",
+    "said": "the CWC price effectively sets a maximum price for cellulosic RINs (CWC plus the D5 RIN price) when these credits are available",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-16",
+   "what": "RINs of 2025 that expire can still help refiners in 2027. EPA explains that a company which uses RINs of 2025 for up to 20 percent of what it owes for 2026 frees RINs of 2026 to carry into 2027. The carried RINs of 2025 themselves expire if they are not used for 2026.",
+   "kind": "record or published count",
+   "parties": "Environmental Protection Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+   "title": "Federal Register, proposed rule of 16 October 2026 on the 2025 exemptions",
+   "said": "For example, 2025 carryover RINs must be used for compliance in 2026 or they will expire. However, the use of 2025 RINs to meet up to 20 percent of an obligated party's 2026 RVO increases the number of 2026 RINs that can then be carried over for use in 2027.",
+   "publisher": "Environmental Protection Agency (Federal Register)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-16",
+    "what": "EPA expects the larger number of carried RINs to weigh on the making and use of renewable fuel in 2026 and, more acutely, in 2027. Its answer is still a proposal.",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-16/html/2026-21155.htm",
+    "said": "there may be impacts from the increased number of carryover RINs as a result of the additional 2025 exempted RVO on renewable fuel production and use in 2026 and, more acutely, in 2027",
+    "publisher": "Environmental Protection Agency (Federal Register)"
+   }
+  },
+  {
+   "gap": "EPA cut the 2025 percentage standard for cellulosic biofuel, the D3 kind,",
+   "date": "2026-04-01",
+   "what": "EPA cut the 2025 percentage standard for cellulosic biofuel, the D3 kind, from 0.81% to 0.71%, with the volume cut from 1.38 to 1.21 billion RINs, or 170 million (computed). It changed only that volume in the sum and kept every other value of its 2023 rule. EPA put the cellulosic RINs that exempted small refineries need not retire for 2023 to 2025 at 140 million in all, counted before the 2025 petitions were decided.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Environmental Protection Agency",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-01/html/2026-06275.htm",
+   "title": "Federal Register, final rule: standards for 2026 and 2027",
+   "said": "whereas the 2023-2025 cellulosic biofuel exempted RVOs total 140 million RINs ... partially waive the 2025 cellulosic biofuel volume requirement from 1.38 billion RINs to 1.21 billion RINs. ... Using the same values from the Set 1 Rule for the variables in this formula other than RFVCB (the cellulosic biofuel volume),\\271\\ we have calculated the revised cellulosic biofuel percentage standard for 2025 to be 0.71 percent, down from 0.81 percent.",
+   "publisher": "Environmental Protection Agency (Federal Register)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "The RNG Coalition is challenging the cut in the D.C. Circuit, in a suit filed on 1 June 2026. Montauk Renewables still lists the suit in its report of November 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "On June 1, 2026, the Coalition for Renewable Natural Gas (RNG Coalition) filed a lawsuit in the U.S. Court of Appeals for the D.C. Circuit challenging the EPA’s decision to partially waive the 2025 cellulosic renewable volume obligation (RVO).",
+    "publisher": "Montauk Renewables (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "170",
+     "how": "(1.38-1.21)*1000"
+    }
+   ]
+  },
+  {
+   "gap": "HASI (HA Sustainable Infrastructure Capital) took 30% of Neogenyx Fuels, the joint venture",
+   "date": "2026-05-12",
+   "what": "HASI (HA Sustainable Infrastructure Capital) took 30% of Neogenyx Fuels, the joint venture that now holds Ameresco's biogas business, for a commitment of USD 400.0 million. USD 233.8 million was paid to Ameresco at closing, of which USD 57.9 million repaid project debt. Of the other USD 166.2 million, a part went into the venture at closing and the rest follows over time; the report gives no sum for that part. The money is for strategic opportunities, working capital and paying down debt. Ameresco keeps 70%.",
+   "kind": "private round or project finance",
+   "parties": "HASI (HA Sustainable Infrastructure Capital); Ameresco; Neogenyx Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+   "title": "Ameresco Form 10-Q, third quarter 2026",
+   "said": "we contributed our existing biogas operations and related assets and liabilities in exchange for a 70% equity interest, while HASI acquired a 30% interest through a $400.0 million cash commitment. ... Neogenyx Fuels LLC, which closed on May 12, 2026, (i) $233.8 million was paid to Ameresco at closing, of which $57.9 million, was used to pay existing project-level debt and approximately $5.4 million was used to pay fees, and (ii) a portion of the remaining $166.2 million was contributed to the joint venture at closing. The remainder thereof will be contributed over a period of time to fund the joint venture, which funds are being used for strategic opportunities, working capital, and deleveraging throughout the year.",
+   "publisher": "Ameresco (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-25",
+    "what": "HASI contributed a further USD 66.0 million to the venture.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026072337/amrc-20260930.htm",
+    "said": "On August 25, 2026, HASI contributed additional capital in the amount of $66.0 million",
+    "publisher": "Ameresco (SEC filing)"
+   }
+  },
+  {
+   "gap": "Montauk Renewables entered a five-year senior credit facility of up to USD",
+   "date": "2026-03-09",
+   "what": "Montauk Renewables entered a five-year senior credit facility of up to USD 200.0 million with a company of HASI and drew USD 155.0 million of it on 9 March 2026. The money repaid USD 146,000 thousand of principal, all its outstanding debt, and ended its former credit agreement.",
+   "kind": "private round or project finance",
+   "parties": "Montauk Renewables; HASI",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526102364/mntk-20251231.htm",
+   "title": "Montauk Renewables Form 10-K for 2025",
+   "said": "On March 9, 2026, we established a new senior credit facility that consists of up to $200.0 million in senior indebtedness, of which $155.0 million is outstanding as of March 11, 2026. ... CCH1 MEH Lender LLC (a wholly owned subsidiary of Hannon Armstong Capital LLC) (\"HASI\") ... These proceeds were used to repay all outstanding debt ... The maturity date of the Credit Facility is March 9, 2031. On March 9, 2026, the Company borrowed $155,000 under the Credit Facility, and the proceeds were used to repay $146,000 of outstanding principal indebtedness and terminate all commitments under the Second Amended and Restated Credit Agreement",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-16",
+    "what": "Montauk met its covenants at 30 September 2026. It is negotiating an amendment with the lender, on the basis of a non-binding term sheet, to borrow more and put off certain covenant tests.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "As of September 30, 2026, the Company was in compliance with all applicable financial covenants under the New Senior Credit Facility. ... the Company is in active negotiations with the Lender of our New Senior Credit Facility and executed a non-binding term sheet for an amendment to borrow additional debt ... of which $155,000 is outstanding as of September 30, 2026.",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-05",
+   "what": "Most of Amazon's warrant had already vested before Clean Energy Fuels waived its conditions. Of the 58,767,714 shares, 17,631,099 were still unvested on 30 September 2026, so 41,136,615 had vested (computed). In the first nine months of 2026, 3,526,224 vested on the fuel that Amazon and its affiliates bought and the monthly fees they paid for stations.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels; Amazon",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
+   "said": "Amazon warrant shares ​ ​ 58,767,714 ... Outstanding and unvested as of September 30, 2026 17,631,099 ... 3,526,224 shares of the Amazon Warrant vested in the nine months ended September 30, 2026 based on fuel purchases made by Amazon and its affiliates, and the monthly facility use fees.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "Clean Energy Fuels waived all the conditions that remained, and the whole warrant became vested.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926137871/tm2631999d1_8k.htm",
+    "said": "the Company waived all remaining Vesting Events (as defined in the Warrant), and, as a result, all 58,767,714 Warrant Shares became fully vested",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "41136615",
+     "how": "58767714-17631099"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2025-12-31",
+   "what": "At the end of 2025 UPS already had a fixed arrangement with Clean Energy Fuels, for 170.0 million gallons equivalent (GGE) of RNG through March 2026.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Clean Energy Fuels; UPS",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926019215/clne-20251231x10k.htm",
+   "title": "Clean Energy Fuels Form 10-K for 2025",
+   "said": "as of December 31, 2025, we had a fixed supply arrangement with UPS for the supply and sale of 170.0 million GGEs of RNG through March 2026.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "The report for the third quarter of 2026 names an arrangement for 199 million GGE through December 2030.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "we have a fixed supply arrangement with UPS for the supply and sale of 199 million GGEs of RNG through December 2030",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   }
+  },
+  {
+   "gap": "In its first nine months of 2026 the South Fork dairy RNG",
+   "date": "2026-11-05",
+   "what": "In its first nine months of 2026 the South Fork dairy RNG plant brought Clean Energy Fuels USD 3.5 million from RINs, USD 1.5 million from California credits and USD 7.7 million from the Section 45Z tax credit. The tax credit was thus about 61% of the three together (computed). In the third quarter alone the three were USD 1.4 million, USD 0.7 million and USD 6.9 million.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
+   "said": "The IRA introduced Section 45Z of the IRC, offering clean fuel production credits (“PTC”) ... the Company recognized $6.9 million and $7.7 million, respectively, of PTCs related to its consolidated RNG project ... RIN Credits includes $1.4 million and $3.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated ADG RNG project (“South Fork” or “the Company’s consolidated RNG project”). (4) LCFS Credits includes $0.7 million and $1.5 million for the three and nine months ended September 30, 2026, related to the Company’s consolidated RNG project.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "It is the latest quarter the company has reported.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "For the quarterly period ended September 30, 2026",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "61",
+     "how": "100*7.7/(3.5+1.5+7.7)"
+    }
+   ]
+  },
+  {
+   "gap": "Clean Energy Fuels' dairy plants still make less than they were built",
+   "date": "2026-11-05",
+   "what": "Clean Energy Fuels' dairy plants still make less than they were built for, though output is rising. The six plants it owns with bp made 3.4 million gallons equivalent (GGE) of RNG in the first nine months of 2026, against up to 8.2 million in a full year: about 41% of a year's worth in three quarters of a year (computed). In the third quarter alone they made 1.4 million, about 17% of a year's worth in one quarter (computed). Five of the six ran during 2025. South Fork, the plant in its own books, made 1.3 million in the nine months and 0.6 million in the third quarter.",
+   "kind": "record or published count",
+   "parties": "Clean Energy Fuels; BP",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+   "title": "Clean Energy Fuels Form 10-Q, third quarter 2026",
+   "said": "created a 50-50 joint venture ... Production volume, GGEs (in millions) ... bpJV ... Number of projects - 5 5 5 6 5 6 Production volume - 1.0 1.5 0.3 1.4 1.0 3.4 ... South Fork ... Number of projects - - 1 - 1 - 1 Production volume - - 0.4 - 0.6 - 1.3 ... Five of six projects under the bpJV were in operation during 2025. The six projects under the bp JV are estimated to produce up to 8.2 million GGEs of RNG annually.",
+   "publisher": "Clean Energy Fuels (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-05",
+    "what": "The company names manure, running time and the yield of each plant as what decides output.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "Our estimated production may not reflect actual production from the projects, which depends on many variables including, but not limited to: (i) quantity and quality of the manure; (ii) operational up-time of the facility; and (iii) actual productivity of the facility.",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "41",
+     "how": "100*3.4/8.2"
+    },
+    {
+     "figure": "17",
+     "how": "100*1.4/8.2"
+    }
+   ]
+  },
+  {
+   "gap": "Clean Energy Fuels completed the South Fork Dairy RNG plant in Dimmitt,",
+   "date": "2025-12-01",
+   "what": "Clean Energy Fuels completed the South Fork Dairy RNG plant in Dimmitt, Texas, for USD 85 million, all its own money. The herd of 16,000 cows can give about 2.6 million gallons of RNG a year, so the plant cost about USD 33 for each gallon a year (computed), or about USD 5,312 a cow (computed). It broke ground in July 2024.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Clean Energy Fuels",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.cleanenergyfuels.com/press-room/clean-energy-begins-injecting-rng-into-the-pipeline-at-one-of-the-countrys-largest-rng-projects-south-fork-dairy",
+   "title": "Clean Energy begins injecting RNG into the pipeline at South Fork Dairy",
+   "said": "South Fork is home to a herd of 16,000 dairy cows and has the capability to produce approximately 2.6 million gallons of low-carbon RNG annually. ... Financed entirely by Clean Energy, the project broke ground in July 2024 and totaled $85 million.",
+   "publisher": "Clean Energy Fuels",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "The plant made 1.3 million GGE in the first nine months of 2026 and 0.6 million in the third quarter, in figures the report rounds to one decimal.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368265/000110465926123377/clne-20260930x10q.htm",
+    "said": "Production volume, GGEs (in millions) ... South Fork ... Number of projects - - 1 - 1 - 1 Production volume - - 0.4 - 0.6 - 1.3",
+    "publisher": "Clean Energy Fuels (SEC filing)"
+   },
+   "computed": [
+    {
+     "figure": "33",
+     "how": "85/2.6"
+    },
+    {
+     "figure": "5312",
+     "how": "85*1000000/16000"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-11-16",
+   "what": "Royalties soften a fall in the credit price for Montauk Renewables, within limits. What it pays the landfills and farms that supply its gas is typically a percentage of revenue. That share has a cap, and fixed minimum payments apply when the price of the credits falls below a set threshold.",
+   "kind": "record or published count",
+   "parties": "Montauk Renewables",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+   "title": "Montauk Renewables, Form 10-Q for the quarter ended 30 September 2026",
+   "said": "We make royalty payments to our fuel supply site partners on the commodities we produce and the associated Environmental Attributes. These royalty payments are typically structured as a percentage of revenue subject to a cap, with fixed minimum payments when Environmental Attribute prices fall below a defined threshold.",
+   "publisher": "Montauk Renewables (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-11-16",
+    "what": "The agreements typically run for 20 years.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462160/mntk-20260930.htm",
+    "said": "Our fuel supply agreements are typically structured as 20-year contracts",
+    "publisher": "Montauk Renewables (SEC filing)"
+   }
+  }
+ ],
+ "permission": []
+}
