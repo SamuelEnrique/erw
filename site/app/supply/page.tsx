@@ -9,7 +9,7 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { SUPPLY_DECISIONS } from "@/lib/decisions";
 import fileJson from "@/data/supply.json";
-import { HEADLINE, PLACEHOLDER, burnWeekWords, joinWords, choiceOf, dateWords, easternNow, fmt, holdRows, latestTitle, nextRelease, hrefOf, pct, reading, releaseWords, rowsOf, shortDate, signed, surprises, toggled, unitTitle, withPlaceWords, withUnitWords, burnPair, type BurnPair, type Choice, type Group, type Row, type SupplyFile } from "@/lib/supply";
+import { HEADLINE, PLACEHOLDER, burnWeekWords, joinWords, choiceOf, dateWords, easternNow, fmt, holdRows, latestTitle, nextRelease, onHoliday, hrefOf, pct, reading, releaseWords, rowsOf, shortDate, signed, surprises, toggled, unitTitle, withPlaceWords, withUnitWords, burnPair, type BurnPair, type Choice, type Group, type Row, type SupplyFile } from "@/lib/supply";
 import { licenseGridTitle, licenseHeldGrids } from "@/lib/license";
 import { GRID_CHOICES, gridHref } from "@/lib/gridtool";
 
@@ -256,11 +256,11 @@ export default async function Supply({ searchParams }: { searchParams: Promise<R
         <section aria-label="Release calendar" className="min-w-0" data-calendar="1">
           <h2 className="mb-1 text-xs uppercase tracking-wide text-muted">Next releases</h2>
           <ul className="text-xs">
-            {file.calendar.reports.map((r) => { const n = nextRelease(r, eastern);
+            {file.calendar.reports.map((r) => { const n = nextRelease(r, eastern); const off = onHoliday(n);
               return (
-                <li key={r.id} className="flex justify-between gap-2 border-b border-rule/60 py-0.5" title={`${r.publisher}, ${r.name}: ${r.rule}; ${r.covers}. ${n.moved ? `This one is ${n.moved}. ` : ""}Read from ${r.read}.`}>
+                <li key={r.id} className="flex justify-between gap-2 border-b border-rule/60 py-0.5" title={`${r.publisher}, ${r.name}: ${r.rule}; ${r.covers}. ${n.moved ? `This one is ${n.moved}. ` : ""}${off ? `That day is ${off}: ${r.publisher} can move the release, and its own schedule names the day. ` : ""}Read from ${r.read}.`}>
                   <span>{r.publisher} {r.name}</span>
-                  <span className="whitespace-nowrap tabular-nums" data-release={r.id}>{releaseWords(n.next)}{n.moved ? <span className="ml-1 text-accent">moved</span> : null}</span>
+                  <span className="whitespace-nowrap tabular-nums" data-release={r.id}>{releaseWords(n.next)}{n.moved ? <span className="ml-1 text-accent">moved</span> : null}{off ? <span className="ml-1 text-accent">a holiday, may move</span> : null}</span>
                 </li>
               ); })}
           </ul>
