@@ -1,6 +1,6 @@
 # Queue, look 4: the note beside gather4.json
 
-58 cells: 14 events (4 are rewrites) and 9 companies. All pages read by read_page.py; no web search. Nothing here comes from a publisher on the barred list.
+72 cells: 21 events (4 are rewrites) and 9 companies. All pages read by read_page.py; no web search. Nothing here comes from a publisher on the barred list.
 
 ## The verdicts' faults, and whose each is
 
@@ -21,14 +21,16 @@
 
 ## What my own reading found that no reader named
 
-- BPA's own reports replace GridTracker for the Northwest. Of 167 requests in its group study, 92 had left by September 2026 and 75 stay [a]: 14 + 9 + 8 + 4 + 3 + 17 in six areas, and 29 + 8 in the two that emptied. The six hold 24,416 MW [a]; three areas have one request each.
-- CAISO's queue report (run 21 December 2026, older groups only) lists 52 withdrawals dated 2026, 13.9 GW, 15 of them with signed agreements, 4.4 GW; and 256 active projects, 73.3 GW. These are my counts of its rows, so the store cannot hold them; the second half may give them as [a]. The check is runs/course_work/queue_look4/cq.py.
+- BPA's own reports replace GridTracker for the Northwest. Of 167 requests in its group study at least 92 had left by September 2026 [a]: 14 + 9 + 8 + 4 + 3 + 17 in six area reports, and 29 + 8 in the two areas that emptied. Those six keep 72 requests for 24,416 MW [a]. Three areas had one request each; the one in Southeast Idaho is not on BPA's cost list for the second phase, so it may have left too: write "at least 92".
+  Check: the area counts of February and of September add to the same 167, though North 1 and Tri-Cities/Umatilla 1 each differ by one, as if one request had changed area.
+- CAISO's queue report (run 21 December 2026, older groups only) dates 52 withdrawals in 2026, 13,879 MW: five store events by period, 9 + 9 + 12 + 7 + 15 projects and 1,509 + 2,625 + 3,070 + 1,865 + 4,810 MW, each with every row's day and MW in its passage. The report's totals are [a] of the five. The ERW's own table caiso_interconnection_queue, read from CAISO's spreadsheet and not its PDF, gives the same 52 and 13,879.2 MW. Another 39 withdrawn rows have no date; all entered the queue by 2007.
+  Not in the store, since no passage can hold the rows: 15 of the 52 had signed agreements, for 4,395 MW; 256 projects are active, for 73,350 MW. Give them only as [a] from the table.
 - The lab has CAISO at 432 active requests and 191.3 GW at the end of 2025, on another measure of size; do not set its GW beside CAISO's.
 
 ## How the report stands without GridTracker, finding by finding
 
 - Page one 1: stands on the lab (756 against 53 GW). The slower outflow of 2026 FALLS: nothing else counts the country in 2026.
-- Page one 2: stands on CAISO. The fall from 190 to 105 GW goes; CAISO's 52 named exits and its quarterly counts take its place.
+- Page one 2: stands on CAISO. The fall from 190 to 105 GW goes; CAISO's 52 dated exits and its quarterly counts take its place.
 - Page one 3, 4, 5 and 7: stand whole (lab, BPA, the law, FERC, ERCOT).
 - Page one 6: the fall of 58% to 6.9 GW FALLS; the six lease agreements stand (Interior, the companies, the complaints).
 - Section 3: the lab's causes, CAISO's sieve and the stage of exit stand. The late October wave, the May wave and Los Angeles fall. BPA's part stands on BPA. The 11 ERCOT exits with signed agreements fall; CAISO's 15 can take their place. The medians of 21 and 35 months fall. Surplus requests (17 of 72) fall.
@@ -36,9 +38,10 @@
 - Sections 9 to 11: "all six have answered" on large loads falls to CAISO's own answer; the exits led by gas before PJM's September date fall.
 - In all: five of seven findings stand whole or nearly so; one loses its second half (1) and one its lead (6). Twelve pages and about 20 store events or states are GridTracker's.
 
-## The other barred pages
+## The other barred pages, and ERCOT
 
 - Replaced: Enverus and Grid Strategies (Grid Strategies' own site), Pearl Street (its own site; the date of purchase is lost), Nira and GridStrong (Energize Capital's site), Piq Energy (its own site and Active Impact's; Cisco Foundation, New Climate Ventures, CLAI Ventures and the USD 10 million of deposits avoided are lost).
+- ERCOT's monthly queue report: its download address is closed by ERCOT's robots file, so not read, and the ERW's table of it holds no cancelled project. No count of ERCOT's exits can be given.
 - Not replaced: LandGate, all three cells and the purchase; no page of Wood Mackenzie or Veritas Capital that opens names it. Enverus's own site cannot be asked (robots file 403).
 
 ## Only the press

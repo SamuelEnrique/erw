@@ -1,0 +1,24 @@
+{
+ "kept": 44,
+ "dropped": [
+  {
+   "id": "c3.role",
+   "claim": "Vistra: what it does in the niche: Power producer that lists four coal plants in Illinois and Ohio with expected coal retirement dates, 3,928 MW in all: Baldwin, Kincaid and Newton in 2027 and Miami Fort by early 2028. It means to turn Miami Fort to gas and is studying the same for the other three. It also owns the Martin Lake and Oak Grove coal plants in Texas, which are not among the coal units it has committed to close by 1 January 2032. (as of 2026-09-30)",
+   "mark": "wrong",
+   "why": "The page bears out everything but one place: it names Oak Grove once, only as a coal plant that was subject to the 2024 rule, and does not say that it is in Texas."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-06-04: East Kentucky Power's award of USD 90,600,000 of Defense Production Act money is to let its Spurlock and Cooper coal plants burn gas beside coal: up to fifty percent gas at Spurlock and up to one hundred percent at Cooper. The whole job is put at USD 362,400,000.",
+   "mark": "wrong",
+   "why": "The page gives the award, the shares of gas and the whole cost, but no day of 4 June 2026: its only date is its last update, 5 October 2026; the day stands on https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-coal-capacity-13-plants-and, which does not name this job's terms."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2025-12-31: Xcel's annual report for 2025 lists the approved closing years of its later coal units: A.S. King in 2028, both units of Tolk in 2028, and Sherco Unit 3 and Comanche Unit 3 in 2030.",
+   "mark": "wrong",
+   "why": "The years are on the page, but the report was signed on 25 February 2026, so it did not list them on 31 December 2025, which is only the end of the year it covers."
+  }
+ ],
+ "pointers": []
+}

@@ -3798,6 +3798,18 @@
      "S54"
     ]
    }
+  },
+  {
+   "name": "p40",
+   "figure": "18.2",
+   "what": "CAISO's plan for 2040, wind and solar cut, million MWh",
+   "how": "a/1000",
+   "in": {
+    "a": [
+     18177,
+     "S59"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -3816,11 +3828,19 @@
   },
   {
    "said": "What is not known",
-   "why": "A heading of the report, not a claim about a page; each item under it was read against the sources it names."
+   "why": "A heading of the report, not a claim about a page; each item under it was read against the sources it names.",
+   "words": [
+    "a heading, not a claim"
+   ],
+   "seen": {}
   },
   {
    "said": "ChronoScale | Public",
-   "why": "S5's words: expected to use the facility to serve a U.S. hyperscaler, which it does not name."
+   "why": "S5's words: expected to use the facility to serve a U.S. hyperscaler, which it does not name.",
+   "words": [
+    "hyperscaler"
+   ],
+   "seen": {}
   },
   {
    "said": "Rondo Energy | Private",
@@ -3828,35 +3848,76 @@
   },
   {
    "said": "No figure here covers those grids",
-   "why": "A statement on this report's own scope: its text was searched for the five other grid operators and holds no figure of theirs."
+   "why": "A statement on this report's own scope: its text was searched for the five other grid operators and holds no figure of theirs.",
+   "words": [
+    "no figure of another grid"
+   ],
+   "seen": {}
   },
   {
    "said": "no financial close announced",
    "why": "S62, S63 and S66 were searched for a financial close of Willow Rock: none; the store says so to 21 December 2026."
   },
   {
-   "said": "None is counted here for Briscoe",
-   "why": "The credit is left out for Briscoe, whose operating date S88 gives; S5, S17, S23, S54, S88 and S114 name no tax credit for the wind farm. That the older credit lasts a limited number of years is general law; no figure is taken from it."
-  },
-  {
    "said": "Neither Antora nor the state's orders give",
-   "why": "S37, S73, S97, S98, S144 and S145 were searched for a rate or a price of heat or power: none."
+   "why": "S37, S73, S97, S98, S144 and S145 were searched for a rate or a price of heat or power: none.",
+   "words": [
+    "per MMBtu",
+    "per MWh",
+    "$/MWh",
+    "cents per kilowatt",
+    "per kilowatt-hour",
+    "per kWh",
+    "competitively priced"
+   ],
+   "seen": {}
   },
   {
    "said": "Neither CAISO nor its market monitor divides the rise",
-   "why": "S14, S20, S21, S27, S28 and S31 were read for a split of the rise by cause: none has one. EIA's article S89 has none either."
+   "why": "S14, S20, S21, S27, S28 and S31 were read for a split of the rise by cause: none has one. EIA's article S89 has none either.",
+   "words": [
+    "increase in curtailment",
+    "curtailment increased",
+    "increased curtailment",
+    "curtailments increased",
+    "higher curtailment",
+    "more curtailment",
+    "curtailment rose"
+   ],
+   "seen": {}
   },
   {
    "said": "CAISO's reports for the month do not say why",
-   "why": "S14 and S27 hold November 2026; neither names a cause, and the daily reports behind T1 give the label local. The monitor's reports S20 and S21 end in September."
+   "why": "S14 and S27 hold November 2026; neither names a cause, and the daily reports behind T1 give the label local. The monitor's reports S20 and S21 end in September.",
+   "words": [
+    "curtailment in November",
+    "November curtailment",
+    "curtailments in November"
+   ],
+   "seen": {}
   },
   {
    "said": "The pages of Rune, Crusoe and Antora do not say",
-   "why": "S206 and S207 (Rune), S47, S74 and S76 (Crusoe), S37, S73, S97, S98, S144 and S145 (Antora) were searched for a price of power: none."
+   "why": "S206 and S207 (Rune), S47, S74 and S76 (Crusoe), S37, S73, S97, S98, S144 and S145 (Antora) were searched for a price of power: none.",
+   "words": [
+    "power price",
+    "price of power",
+    "price we pay",
+    "pays for power",
+    "cost of power",
+    "energy price"
+   ],
+   "seen": {}
   },
   {
    "said": "Rune, which puts computers at solar plants, gives no sum",
-   "why": "S206 and S207 are the company's pages; neither names a round or a sum, opened again on 22 December 2026."
+   "why": "S206 and S207 are the company's pages; neither names a round or a sum, opened again on 22 December 2026.",
+   "words": [
+    "Rune raised",
+    "Rune raises",
+    "Rune Series A"
+   ],
+   "seen": {}
   },
   {
    "said": "Of the owners in section 6.1 only Clearway gives",
@@ -3872,11 +3933,25 @@
   },
   {
    "said": "What its Kati 1 site pays at another wind farm",
-   "why": "S23, S53, S54 and S182 were searched for a price at Kati or Las Majadas: none; S53 and S182 opened again on 22 December 2026."
+   "why": "S23, S53, S54 and S182 were searched for a price at Kati or Las Majadas: none; S53 and S182 opened again on 22 December 2026.",
+   "words": [
+    "Las Majadas"
+   ],
+   "seen": {}
   },
   {
-   "said": "Texas has no such label",
-   "why": "S105's shares are of cuts due to full lines only, and T7's estimate has no cause; no page splits the Texas cut into full lines and a surplus of the whole grid."
+   "said": "ERCOT files no such label",
+   "why": "S105's shares are of cuts due to full lines only, and T7's estimate has no cause; S105, S150, S151, S213 and S215 were searched for a split of the Texas cut into full lines and a surplus of the whole grid: none."
+  },
+  {
+   "said": "Equity in a project, no sum",
+   "why": "S37's whole page was searched for million: no sum of the project's equity.",
+   "words": [
+    "Copenhagen Infrastructure Partners"
+   ],
+   "seen": {
+    "S37": "the round and its investors, with no sum"
+   }
   }
  ]
 }

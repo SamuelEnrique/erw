@@ -1960,37 +1960,6 @@
    }
   },
   {
-   "name": "yrsd2",
-   "figure": "17",
-   "what": "years of Aemetis' margin before depreciation and tax credit that cover the first",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "sfmlo"
-    ],
-    "b": [
-     "acash"
-    ]
-   }
-  },
-  {
-   "name": "yrsdc2",
-   "figure": "2.8",
-   "what": "years of that margin and the quarter's own tax credit that cover the first",
-   "how": "a/(b+c)",
-   "in": {
-    "a": [
-     "sfmlo"
-    ],
-    "b": [
-     "acash"
-    ],
-    "c": [
-     "acred"
-    ]
-   }
-  },
-  {
    "name": "dzup",
    "figure": "88.8",
    "what": "rise of diesel from 12 January to 21 September 2026, percent",
@@ -3089,60 +3058,6 @@
    }
   },
   {
-   "name": "d3left",
-   "figure": "108",
-   "what": "D3 RINs free after what was put off, million: never owed because of exemptions, less the shortfall of 2025, plus what EPA counts as left of 2024 after deferrals",
-   "how": "a-b+c/1000000",
-   "in": {
-    "a": [
-     "d3free"
-    ],
-    "b": [
-     "short25"
-    ],
-    "c": [
-     17318049,
-     "S106"
-    ]
-   }
-  },
-  {
-   "name": "propleft",
-   "figure": "124",
-   "what": "2026 against its requirement, the same proportion, with what is free of earlier years, million",
-   "how": "p-1000*r+l",
-   "in": {
-    "p": [
-     "prop"
-    ],
-    "r": [
-     1.36,
-     "S22"
-    ],
-    "l": [
-     "d3left"
-    ]
-   }
-  },
-  {
-   "name": "sameleft",
-   "figure": "77",
-   "what": "the same, by the same number of RINs, million",
-   "how": "p-1000*r+l",
-   "in": {
-    "p": [
-     "same"
-    ],
-    "r": [
-     1.36,
-     "S22"
-    ],
-    "l": [
-     "d3left"
-    ]
-   }
-  },
-  {
    "name": "ex26proj",
    "figure": "7.55",
    "what": "fuel EPA assumes exempt in each of 2026 and 2027, billion gallons",
@@ -3322,6 +3237,24 @@
    }
   },
   {
+   "name": "d3left",
+   "figure": "108",
+   "what": "D3 RINs free after what was put off, million: never owed because of exemptions, less the shortfall of 2025, plus what EPA counts as left of 2024 after deferrals",
+   "how": "a-b+c/1000000",
+   "in": {
+    "a": [
+     "d3free"
+    ],
+    "b": [
+     "short25"
+    ],
+    "c": [
+     17318049,
+     "S106"
+    ]
+   }
+  },
+  {
    "name": "deferred",
    "figure": "27",
    "what": "what that leaves for new deferrals and waiver credits, million",
@@ -3331,6 +3264,42 @@
      "usable25"
     ],
     "b": [
+     "d3left"
+    ]
+   }
+  },
+  {
+   "name": "propleft",
+   "figure": "124",
+   "what": "2026 against its requirement, the same proportion, with what is free of earlier years, million",
+   "how": "p-1000*r+l",
+   "in": {
+    "p": [
+     "prop"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "l": [
+     "d3left"
+    ]
+   }
+  },
+  {
+   "name": "sameleft",
+   "figure": "77",
+   "what": "the same, by the same number of RINs, million",
+   "how": "p-1000*r+l",
+   "in": {
+    "p": [
+     "same"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "l": [
      "d3left"
     ]
    }
@@ -3478,6 +3447,20 @@
    }
   },
   {
+   "name": "yrsd2",
+   "figure": "17",
+   "what": "years of Aemetis' margin before depreciation and tax credit that cover the first",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sfmlo"
+    ],
+    "b": [
+     "acash"
+    ]
+   }
+  },
+  {
    "name": "yrsd3",
    "figure": "18",
    "what": "the same for the second",
@@ -3488,6 +3471,23 @@
     ],
     "b": [
      "acash"
+    ]
+   }
+  },
+  {
+   "name": "yrsdc2",
+   "figure": "2.8",
+   "what": "years of that margin and the quarter's own tax credit that cover the first",
+   "how": "a/(b+c)",
+   "in": {
+    "a": [
+     "sfmlo"
+    ],
+    "b": [
+     "acash"
+    ],
+    "c": [
+     "acred"
     ]
    }
   },

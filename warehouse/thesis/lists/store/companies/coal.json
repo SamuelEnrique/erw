@@ -3,7 +3,7 @@
  "key": "coal",
  "niche": "US coal power plants and the orders that keep them open",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "primary pages, each named in its cell"
  ],
@@ -495,10 +495,10 @@
     ],
     "said": "Common stock, par value $0.01 per share VST New York Stock Exchange",
     "publisher": "Vistra",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     },
     "ticker": "NYSE: VST"
    },
@@ -755,10 +755,10 @@
     ],
     "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent",
     "publisher": "Omnis Pleasants, LLC, first day presentation",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 3",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -768,10 +768,10 @@
     ],
     "said": "Illustrative Corporate Organization Chart ... Quantum Pleasants, LLC Element H Data, LLC (\"Quantum\") Owns 100% ... Omnis Pleasants, LLC ... loans to the Debtor's parent",
     "publisher": "Omnis Pleasants, LLC, first day presentation",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 3",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -782,19 +782,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Company behind the 1,278 MW Pleasants coal plant in West Virginia, which employs nearly 140 people; it filed for Chapter 11 protection in July 2026.",
+    "value": "Company behind the two-unit, 1,278 MW Pleasants coal plant in West Virginia, which employs 136 people; it filed for Chapter 11 protection in July 2026.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html"
+     "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf"
     ],
-    "said": "has filed a voluntary petition for relief under Chapter 11 of the U.S. Bankruptcy Code in the District of Delaware. ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant that provides critical generation capacity to the regional market, supports grid reliability and employs a dedicated workforce of nearly 140 West Virginians.",
-    "publisher": "Omnis Pleasants, LLC",
-    "read": "2026-12-22",
+    "said": "In re Omnis Pleasants, LLC ... First Day Hearing July 29, 2026 ... Two-unit, 1,278 megawatt power stations ... Employs 136 people ... employers in Pleasants County ... Petition Date July 26, 2026 ... chapter 11",
+    "publisher": "Omnis Pleasants, LLC, first day presentation",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 3",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     },
-    "as_of": "2026-07-27",
-    "part": "Independent coal plant owners"
+    "as_of": "2026-07-29"
    }
   },
   {
@@ -1560,27 +1559,27 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://newsletter.mcj.vc/p/mantel"
+     "https://mantelcapture.com/newsroom/"
     ],
-    "said": "we’re proud to back Cameron Halliday, Danielle Colson, Sean Robertson, and the entire Mantel team in their Series A",
-    "publisher": "Override Ventures (formerly MCJ)",
-    "read": "2026-12-22",
+    "said": "08/24/2026 GlobeNewswire: Mantel Raises Strategic Investment from Constellation Technology Ventures and Azimut ... 09/05/2024 Reuters: Mantel announces Series A fundraise with Shell Ventures and Eni Next!",
+    "publisher": "Mantel",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Shell Ventures, Eni Next, Engine Ventures, New Climate Ventures, Override Ventures (formerly MCJ)",
+    "value": "Shell Ventures, Eni Next, Constellation Technology Ventures, Azimut",
     "pages": [
-     "https://newsletter.mcj.vc/p/mantel"
+     "https://mantelcapture.com/newsroom/"
     ],
-    "said": "Override Ventures (formerly MCJ) backs early-stage founders ... we’re proud to back Cameron Halliday, Danielle Colson, Sean Robertson, and the entire Mantel team in their Series A, co-led by Shell Ventures and Eni Next with participation from Engine Ventures, New Climate Ventures, and others.",
-    "publisher": "Override Ventures (formerly MCJ)",
-    "read": "2026-12-22",
+    "said": "08/24/2026 GlobeNewswire: Mantel Raises Strategic Investment from Constellation Technology Ventures and Azimut ... 09/05/2024 Reuters: Mantel announces Series A fundraise with Shell Ventures and Eni Next!",
+    "publisher": "Mantel",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
@@ -1591,10 +1590,10 @@
     ],
     "said": "08/24/2026 GlobeNewswire: Mantel Raises Strategic Investment from Constellation Technology Ventures and Azimut 08/24/2026 Axios: Mantel raises $18M for carbon capture",
     "publisher": "Mantel",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     },
     "date": "2026-08-24",
     "kind": "Strategic investment",
@@ -1611,10 +1610,10 @@
     ],
     "said": "a proposed greenfield 1,600 MW (target gross) next-generation coal-fired power plant ... Developed by TerraSpark ... These systems will feed flue gas to a high-temperature molten-salt carbon capture system developed by Mantel.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     },
     "as_of": "2026-10-05"
    }

@@ -279,7 +279,7 @@
    "rank": 1,
    "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19661.pdf",
    "title": "Combined Notice of Filings #1, Federal Register, 25 September 2026",
-   "said": "Docket Numbers: ER26–3813–000. ... Applicants: Midcontinent ... Independent System Operator, Inc. ... Tariff Amendment: 2026–09–21_Att X-Legacy Queue ... Acceleration Proposal to be effective 10/ ... 19/2026. ... Filed Date: 9/21/26. ... Accession Number: 20260921–5258.",
+   "said": "Docket Numbers: ER26–3813–000. ... Applicants: Midcontinent ... Independent System Operator, Inc. ... Tariff Amendment: 2026–09–21_Att X—Legacy Queue ... Acceleration Proposal to be effective 10/ ... 19/2026. ... Filed Date: 9/21/26. ... Accession Number: 20260921–5258.",
    "publisher": "Federal Energy Regulatory Commission, in the Federal Register",
    "state": {
     "is": "still open",
@@ -490,6 +490,193 @@
    "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-WE1_P1-R1.pdf",
    "title": "2025 Transition Cluster Study, Western Washington, Phase 1, Revision 1",
    "said": "September 2026 ... withdrawals of the following requests: G0973, G0921 and G0992. ... It includes 4 total IRs seeking combined 850 MW total Interconnection Service",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The transition group is now in the second phase of its study.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "Current Status (Last Updated: 12/02/26) The Transition Cluster Study is currently in Phase Two.",
+    "publisher": "Bonneville Power Administration"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03",
+   "what": "From January to March 2026 9 projects left CAISO's older study groups, for 1,509 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 3/9/2026 C08 Wind Turbine Wind 206 200 ... 2/9/2026 C13 Storage Batter 675 220 ... 1/7/2026 C13 Storage Batter 407 400 ... 2/13/2026 C14 Storage Batter 50.50 49.20 ... 1/14/2026 C14 Storage Batter 213.55 200 ... 3/24/2026 C14 Photovoltaic Stora Solar Batte 131.43 65.47 130 ... 3/4/2026 C14 Photovoltaic Stora Solar Batte 163.2680 163.2680 160 ... 2/13/2026 C14 Storage Batter 51.40 50 ... 2/4/2026 C14 Storage Batter 102.04 100",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 3/9/2026 C08 Wind Turbine Wind 206 200",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "1,509",
+     "how": "200 + 220 + 400 + 49.20 + 200 + 130 + 160 + 50 + 100"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-04",
+   "what": "In April 2026 9 projects left CAISO's older study groups, for 2,625 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 4/7/2026 C14 Storage Batter 203.6990 200 ... 4/7/2026 C14 Storage Batter 151.7416 150 ... 4/20/2026 C14 Storage Batter 100.90 100 ... 4/20/2026 C14 Storage Batter 201.80 200 ... 4/7/2026 C14 Storage Photo Batter Solar 718.81 718.81 700 ... 4/27/2026 C14 Storage Batter 408.12 400 ... 4/23/2026 C14 Storage Batter 410.76 400 ... 4/7/2026 C14 Storage Batter 213.5487 200 ... 4/7/2026 C14 Photovoltaic Stora Solar Batte 286.13 286.13 275",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 4/7/2026 C14 Storage Batter 203.6990 200",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "2,625",
+     "how": "200 + 150 + 100 + 200 + 700 + 400 + 400 + 200 + 275"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-05",
+   "what": "In May 2026 12 projects left CAISO's older study groups, for 3,070 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500 ... 5/13/2026 C12 Storage Batter 200 200 ... 5/21/2026 C13 Storage Batter 52 50 ... 5/14/2026 C14 Storage Batter 256.29 250 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 410 411.3018 400 ... 5/28/2026 C14 Storage Batter 30.80 30 ... 5/26/2026 C14 Storage Photo Batter Solar 430.1920 430.1920 300 ... 5/27/2026 C14 Storage Batter 200 200 ... 5/28/2026 C14 Photovoltaic Stora Solar Batte 223.33 110.87 220 ... 5/28/2026 C14 Storage Batter 71.30 70 ... 5/28/2026 C14 Storage Batter 633.10 600 ... 5/14/2026 C14 Storage Batter 256 250",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 5/27/2026 C11 Storage Photo Batter Solar 510 513.50 500",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "3,070",
+     "how": "500 + 200 + 50 + 250 + 400 + 30 + 300 + 200 + 220 + 70 + 600 + 250"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "In June 2026 7 projects left CAISO's older study groups, for 1,865 MW (computed), by the days of withdrawal in its queue report. The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 6/19/2026 C10 Wind Turbine Wind 400 400 ... 6/8/2026 C14 Storage Batter 400 400 ... 6/1/2026 C14 Storage Batter 120.62 100 ... 6/1/2026 C14 Storage Batter 365.12 300 ... 6/26/2026 C14 Storage Batter 100.90 65 ... 6/1/2026 C14 Storage Batter 312.96 300 ... 6/1/2026 C14 Storage Batter 312.96 300",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 6/19/2026 C10 Wind Turbine Wind 400 400",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "1,865",
+     "how": "400 + 400 + 100 + 300 + 65 + 300 + 300"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-12",
+   "what": "From July to December 2026 15 projects left CAISO's older study groups, for 4,810 MW (computed), by the days of withdrawal in its queue report (the report was run on 21 December). The sum adds the last MW figure of each row, the project's total to the grid. Cluster 15 and later groups are not in it.",
+   "kind": "record or published count",
+   "parties": "California Independent System Operator (CAISO)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+   "title": "The California ISO Controlled Grid Generation Queue, report of 21 December 2026",
+   "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... 7/17/2026 C10 Photovoltaic Stora Solar Batte 200 200 200 ... 9/16/2026 C11 Storage Batter 124.30 120 ... 10/6/2026 C12 Storage Batter 354.88 350 ... 8/25/2026 C12 Storage Photo Batter Solar 360 360 360 ... 7/13/2026 C13 Storage Photo Batter Solar 84.8117 84.9957 80 ... 7/29/2026 C13 Storage Batter 256.8750 250 ... 7/13/2026 C14 Storage Batter 75.60 75 ... 11/9/2026 C14 Storage Batter 102.6720 100 ... 7/1/2026 C14 Storage Batter 79.5871 75 ... 7/16/2026 C14 Photovoltaic Stora Solar Batte 2042.40 2090.20 2000 ... 12/8/2026 C14 Photovoltaic Stora Solar Batte 153.50 153.50 150 ... 9/17/2026 C14 Storage Batter 300 300 ... 12/14/2026 C14 Storage Batter 213.5957 200 ... 8/12/2026 C14 Storage Batter 252 250 ... 7/16/2026 C14 Storage Batter 304.3999 300",
+   "publisher": "California ISO",
+   "state": {
+    "is": "final",
+    "date": "2026-12-21",
+    "what": "The report of 21 December 2026 lists them all as withdrawn.",
+    "url": "https://www.caiso.com/documents/publicqueuereport.pdf",
+    "said": "Report Run Date: 12/21/2026 ... Generation Queue for All: Withdrawn ... WITHDRAWN 7/17/2026 C10 Photovoltaic Stora Solar Batte 200 200 200",
+    "publisher": "California ISO"
+   },
+   "computed": [
+    {
+     "figure": "4,810",
+     "how": "200 + 120 + 350 + 360 + 80 + 250 + 75 + 100 + 75 + 2000 + 150 + 300 + 200 + 250 + 300"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-02-09",
+   "what": "Two of the 11 areas in the first group study of the Bonneville Power Administration (BPA), Western Oregon and South Oregon 2, began 2026 with 37 requests for 9,160 MW together (computed). The whole group had 167 requests.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection/Transition-Cluster-Phase-One-Review-Meeting-2926v6.pdf",
+   "title": "Transition Cluster, Phase One Review Meeting, 9 February 2026",
+   "said": "Customer Review Period Meeting February 9, 2026 ... GRAND TOTAL 167 60,499 -41,567 59 ... South2 8 2,700 -1,700 2 ... WestOR 29 6,460 -4,040 10 ... 11 Cluster Areas",
+   "publisher": "Bonneville Power Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "Every request in both areas has withdrawn.",
+    "url": "https://www.bpa.gov/energy-and-services/transmission/interconnection/large-generator-interconnection/transition-process",
+    "said": "167 Transition Requests were evaluated in the Phase One Cluster Study ... (SO2) South Oregon 2 [All Requests Withdrawn] ... (WE2) Western OR [All Requests Withdrawn] ... Current Status (Last Updated: 12/02/26)",
+    "publisher": "Bonneville Power Administration"
+   },
+   "computed": [
+    {
+     "figure": "37",
+     "how": "29 + 8"
+    },
+    {
+     "figure": "9,160",
+     "how": "6,460 + 2,700"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-09",
+   "what": "BPA counted the exits in its South Oregon 1 area, in Crook and Lake counties, after the first phase of its group study: 17 requests withdrew, and 3 remain, for 980 MW.",
+   "kind": "record or published count",
+   "parties": "Bonneville Power Administration (BPA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.bpa.gov/-/media/Aep/transmission/interconnection-reports/25TCS_CA-SO1_P1-R2.pdf",
+   "title": "2025 Transition Cluster Study, South Oregon 1, Phase 1, Revision 2",
+   "said": "September 2026 PREPARED BY BPA Transmission Planning ... withdrawals of the following requests: G0673, G0694, G0695, G0702, G0758, G0841, G0861, G0887, G0888, G0900, G0901, G1050, G1051, G1052, G1053, G1054, and G1055. ... SO1 includes 3 total IRs seeking combined 980 MW total generation Interconnection Service",
    "publisher": "Bonneville Power Administration",
    "state": {
     "is": "followed",

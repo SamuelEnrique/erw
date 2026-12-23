@@ -3,7 +3,7 @@
  "key": "coal",
  "niche": "US coal power plants and the orders that keep them open",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "primary pages, each named in its line"
  ],
@@ -219,43 +219,43 @@
       "Craig Unit 1 was originally scheduled to shut down at the end of 2025 and has a nameplate capacity of more than 446 megawatts (MW). From January through September 2026, during the period covered by previous orders, Craig Unit 1 generated 77,260 megawatt-hours (MWh) of electricity"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 1",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "Craig Unit 1 was originally scheduled to shut down at the end of 2025 and has a nameplate capacity of more than 446 megawatts (MW). From January through September 2026, during the period covered by previous orders, Craig Unit 1 generated 77,260 megawatt-hours (MWh) of electricity",
    "checked": {
-    "by": "second reader, coal 1",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
-    "date": "2026-12-19",
-    "what": "A new order directs Tri-State to keep the unit available.",
+    "date": "2026-12-18",
+    "what": "A new order runs from 26 December 2026 through 24 March 2027. It tells the grid operator to run the unit only in the hours needed to meet the emergency, at the least cost to customers.",
     "pages": [
-     "https://www.energy.gov/node/4861987"
+     "https://www.energy.gov/ceser/2026-doe-202c-orders"
     ],
-    "said": "issued an emergency order to keep a coal-fired electric generating unit in Colorado operating ... The order directs Tri-State Generation and Transmission Association (Tri-State)",
+    "said": "On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-58 ... to take all measures necessary to ensure that Unit 1 at the Craig Station in Craig, Colorado is available to operate. For the duration of this order, SPP is directed to take every step to employ economic dispatch of Craig Station Unit 1 only during hours necessary to meet the emergency and to minimize costs to ratepayers. This order is in effect beginning on December 26, 2026 through March 24, 2027.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
   {
    "date": "2026-12-18",
-   "what": "The Department of Energy ordered Unit 1 of the Sherco coal plant in Minnesota, 765 MW and due to retire on 31 December 2026, to stay available.",
+   "what": "The Department of Energy ordered Unit 1 of the Sherco coal plant in Minnesota, 765 MW and due to retire on 31 December 2026, to stay available. The order tells the grid operator to run it only in the hours needed to meet the emergency, at the least cost to customers.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Northern States Power-Minnesota (Xcel Energy), MISO",
@@ -265,26 +265,26 @@
      "title": "DOE Order No. 202-26-59, Sherco Unit 1",
      "page_age": "",
      "passages": [
-      "Sherco consists of two coal-fired generating units, Unit 1 (765 megawatts (MW)) ... its planned retirement date is December 31, 2026 ... NSP and MISO shall take all measures necessary to ensure that Sherco Unit 1 is available to operate. ... this 18th Day of December, 2026"
+      "Sherco consists of two coal-fired generating units, Unit 1 (765 megawatts (MW)) ... its planned retirement date is December 31, 2026 ... NSP and MISO shall take all measures necessary to ensure that Sherco Unit 1 is available to operate. For the duration of this Order, MISO is directed to take every step to employ economic dispatch of Sherco Unit 1 only during the hours necessary to meet the emergency and to minimize costs to ratepayers. ... this 18th Day of December, 2026"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": true,
-   "read": "2026-12-22",
-   "said": "Sherco consists of two coal-fired generating units, Unit 1 (765 megawatts (MW)) ... its planned retirement date is December 31, 2026 ... NSP and MISO shall take all measures necessary to ensure that Sherco Unit 1 is available to operate. ... this 18th Day of December, 2026",
+   "read": "2026-12-23",
+   "said": "Sherco consists of two coal-fired generating units, Unit 1 (765 megawatts (MW)) ... its planned retirement date is December 31, 2026 ... NSP and MISO shall take all measures necessary to ensure that Sherco Unit 1 is available to operate. For the duration of this Order, MISO is directed to take every step to employ economic dispatch of Sherco Unit 1 only during the hours necessary to meet the emergency and to minimize costs to ratepayers. ... this 18th Day of December, 2026",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -295,16 +295,16 @@
     ],
     "said": "This Order shall be effective from December 31, 2026, through March 31, 2027 ... this 18th Day of December, 2026",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
   {
    "date": "2026-12-18",
-   "what": "The Department of Energy ordered Schahfer Units 17 and 18 in Indiana to stay available again although neither unit was running: one was in a planned maintenance outage and the other in a forced outage.",
+   "what": "The Department of Energy ordered Schahfer Units 17 and 18 in Indiana to stay available again although neither unit was running: one was in a planned maintenance outage and the other in a forced outage. The order tells the grid operator to run them only in the hours needed to meet the emergency, at the least cost to customers.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Department of Energy; NIPSCO",
@@ -314,26 +314,26 @@
      "title": "DOE Order No. 202-26-56",
      "page_age": "",
      "passages": [
-      "Currently, Units 17 and 18 are in a Planned Maintenance Outage and Forced Outage, respectively. ... will continue doing so once Units 17 and 18 resume operations as planned in the near future."
+      "Currently, Units 17 and 18 are in a Planned Maintenance Outage and Forced Outage, respectively. ... will continue doing so once Units 17 and 18 resume operations as planned in the near future. ... MISO is directed to take every step to employ economic dispatch of Schahfer Units 17 and 18 only during the hours necessary to meet the emergency and to minimize cost to ratepayers."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 1",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "Currently, Units 17 and 18 are in a Planned Maintenance Outage and Forced Outage, respectively. ... will continue doing so once Units 17 and 18 resume operations as planned in the near future.",
+   "read": "2026-12-23",
+   "said": "Currently, Units 17 and 18 are in a Planned Maintenance Outage and Forced Outage, respectively. ... will continue doing so once Units 17 and 18 resume operations as planned in the near future. ... MISO is directed to take every step to employ economic dispatch of Schahfer Units 17 and 18 only during the hours necessary to meet the emergency and to minimize cost to ratepayers.",
    "checked": {
-    "by": "second reader, coal 1",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -344,16 +344,16 @@
     ],
     "said": "These orders are in effect beginning on December 19, 2026, through March 18, 2027.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
   {
    "date": "2026-12-18",
-   "what": "The Department of Energy ordered Culley Unit 2 in Indiana, 103.7 MW, to stay available again. It said the unit made 71,710 MWh from January through September 2026.",
+   "what": "The Department of Energy ordered Culley Unit 2 in Indiana, 103.7 MW, to stay available again. It said the unit made 71,710 MWh from January through September 2026. The order tells the grid operator to run it only in the hours needed to meet the emergency, at the least cost to customers.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 2,
    "parties": "Department of Energy; CenterPoint Energy",
@@ -363,26 +363,26 @@
      "title": "DOE Order No. 202-26-57",
      "page_age": "",
      "passages": [
-      "Unit 2 (103.7 megawatts (MW)) ... the total net generation for Culley Unit 2 was 71,710 MWh from January 2026 to September 2026."
+      "Unit 2 (103.7 megawatts (MW)) ... the total net generation for Culley Unit 2 was 71,710 MWh from January 2026 to September 2026. ... MISO is directed to take every step to employ economic dispatch of Culley Unit 2 only during the hours necessary to meet the emergency and to minimize cost to ratepayers."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": true,
-   "read": "2026-12-22",
-   "said": "Unit 2 (103.7 megawatts (MW)) ... the total net generation for Culley Unit 2 was 71,710 MWh from January 2026 to September 2026.",
+   "read": "2026-12-23",
+   "said": "Unit 2 (103.7 megawatts (MW)) ... the total net generation for Culley Unit 2 was 71,710 MWh from January 2026 to September 2026. ... MISO is directed to take every step to employ economic dispatch of Culley Unit 2 only during the hours necessary to meet the emergency and to minimize cost to ratepayers.",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -393,10 +393,10 @@
     ],
     "said": "On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-57 ... ensure that Unit 2 at the F.B. Culley Generating Station in Warrick County, Indiana is available to operate ... This order is in effect beginning on December 19, 2026, through March 18, 2027.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -696,7 +696,7 @@
   },
   {
    "date": "2026-11-30",
-   "what": "The Department of Energy ordered Stanton Unit 1 in Florida to stay available for a third time. It said the unit made 906 GWh between 4 June and 1 October 2026, under the first two orders.",
+   "what": "The Department of Energy ordered Stanton Unit 1 in Florida to stay available for a third time. It said the unit made 906 GWh between 4 June and 1 October 2026, under the first two orders. The order tells its owner, Orlando's utility, to run it only in the hours needed to meet the emergency, at the least cost to customers.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 2,
    "parties": "Department of Energy; Orlando Utilities Commission",
@@ -706,26 +706,26 @@
      "title": "DOE Order No. 202-26-53",
      "page_age": "",
      "passages": [
-      "DOE Order Nos. 202-26-26 and 202-26-42 continue, both in the near and long term. Stanton Unit 1 generated 906 GWh of electricity between June 4, 2026, and October 1, 2026"
+      "DOE Order Nos. 202-26-26 and 202-26-42 continue, both in the near and long term. Stanton Unit 1 generated 906 GWh of electricity between June 4, 2026, and October 1, 2026 ... OUC is directed to dispatch Stanton Unit 1 only during the hours necessary to meet the emergency and to minimize costs to ratepayers."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": true,
-   "read": "2026-12-22",
-   "said": "DOE Order Nos. 202-26-26 and 202-26-42 continue, both in the near and long term. Stanton Unit 1 generated 906 GWh of electricity between June 4, 2026, and October 1, 2026",
+   "read": "2026-12-23",
+   "said": "DOE Order Nos. 202-26-26 and 202-26-42 continue, both in the near and long term. Stanton Unit 1 generated 906 GWh of electricity between June 4, 2026, and October 1, 2026 ... OUC is directed to dispatch Stanton Unit 1 only during the hours necessary to meet the emergency and to minimize costs to ratepayers.",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -736,10 +736,10 @@
     ],
     "said": "This Order shall be effective from December 1, 2026, through February 28, 2027",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -794,7 +794,7 @@
   },
   {
    "date": "2026-11-13",
-   "what": "The Department of Energy ordered the 1,420 MW Campbell plant in Michigan to stay available from 15 November 2026 through 12 February 2027. It said the plant generated 2,441,255 MWh from January through July 2026.",
+   "what": "The Department of Energy ordered the 1,420 MW Campbell plant in Michigan to stay available from 15 November 2026 through 12 February 2027. It said the plant generated 2,441,255 MWh from January through July 2026. The order tells the grid operator to run it only in the hours needed to meet the emergency, at the least cost to customers.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
    "rank": 1,
    "parties": "Department of Energy; Consumers Energy",
@@ -804,26 +804,26 @@
      "title": "DOE Order No. 202-26-51",
      "page_age": "",
      "passages": [
-      "The J.H. Campbell Generating Plant (Campbell Plant) is a 1,420 MW coal-fired generation facility ... the total net generation for the Campbell Plant was 2,441,255 MWh from January through July ... This Order shall be effective on November 15, 2026, through February 12, 2027"
+      "The J.H. Campbell Generating Plant (Campbell Plant) is a 1,420 MW coal-fired generation facility ... the total net generation for the Campbell Plant was 2,441,255 MWh from January through July ... MISO is directed to take every step to employ economic dispatch of the Campbell Plant only during the hours necessary to meet the emergency and to minimize costs to ratepayers. ... This Order shall be effective on November 15, 2026, through February 12, 2027"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 1",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "The J.H. Campbell Generating Plant (Campbell Plant) is a 1,420 MW coal-fired generation facility ... the total net generation for the Campbell Plant was 2,441,255 MWh from January through July ... This Order shall be effective on November 15, 2026, through February 12, 2027",
+   "read": "2026-12-23",
+   "said": "The J.H. Campbell Generating Plant (Campbell Plant) is a 1,420 MW coal-fired generation facility ... the total net generation for the Campbell Plant was 2,441,255 MWh from January through July ... MISO is directed to take every step to employ economic dispatch of the Campbell Plant only during the hours necessary to meet the emergency and to minimize costs to ratepayers. ... This Order shall be effective on November 15, 2026, through February 12, 2027",
    "checked": {
-    "by": "second reader, coal 1",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -834,10 +834,10 @@
     ],
     "said": "This Order shall be effective on November 15, 2026, through February 12, 2027",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1052,37 +1052,37 @@
       "FARMINGTON, N.M., Oct. 1, 2026 - Navajo Transitional Energy Company, LLC (NTEC) welcomed the decision by Arizona Public Service to extend the operation of the ... of the Four Corners Power Plant (FCPP) beyond 2031."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "FARMINGTON, N.M., Oct. 1, 2026 - Navajo Transitional Energy Company, LLC (NTEC) welcomed the decision by Arizona Public Service to extend the operation of the ... of the Four Corners Power Plant (FCPP) beyond 2031.",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-11-02",
-    "what": "Arizona Public Service filed a resource plan which finds that running Four Corners beyond 2031 could save customers close to USD 1 billion; it will choose a closing date between 2031 and 2038, the last year its lease allows.",
+    "what": "Arizona Public Service filed a resource plan which finds that running Four Corners beyond 2031 could save customers close to USD 1 billion against replacing it with new resources, and says that the plant can support the grid while new generation, fuel and transmission is built. It will choose a closing date between 2031 and 2038, the last year its lease allows.",
     "pages": [
      "https://newsroom.aps.com/aps-2026-integrated-resource-plan-focused-on-reliability-affordability/"
     ],
-    "said": "02 November 2026 ... Arizona Public Service (APS) has filed its 2026 Integrated Resource Plan (IRP) with the Arizona Corporation Commission ... continued operation of Four Corners Power Plant beyond 2031 could save customers close to $1 billion compared with replacing the plant with new resources. ... operates under a lease that requires retirement no later than 2038. The company will continue to evaluate the appropriate time to cease operations between 2031 and 2038",
+    "said": "02 November 2026 ... Arizona Public Service (APS) has filed its 2026 Integrated Resource Plan (IRP) with the Arizona Corporation Commission ... continued operation of Four Corners Power Plant beyond 2031 could save customers close to $1 billion compared with replacing the plant with new resources. As an existing, around-the-clock generator, Four Corners can continue supporting the grid while new generation, fuel and transmission infrastructure is developed. The plant is on the Navajo Nation in New Mexico and operates under a lease that requires retirement no later than 2038. The company will continue to evaluate the appropriate time to cease operations between 2031 and 2038",
     "publisher": "Arizona Public Service",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1479,6 +1479,55 @@
    }
   },
   {
+   "date": "2026-09-15",
+   "what": "Hallador signed a secured loan of up to USD 600.0 million with funds managed or advised by Kennedy Lewis Investment Management and other lenders, to build a 460 MW gas plant in Sullivan County, Indiana. USD 550.0 million of it was paid out in September 2026.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "Hallador Energy; Kennedy Lewis Investment Management",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm",
+     "title": "Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "On September 15, 2026 ... Kennedy Lewis Investment Management LLC (\"KLIM\"), acting for certain managed or advised funds and accounts, and the other lenders ... senior secured term loan facility (the “KLIM Facility”) to finance the development and construction of a 460 MW natural gas-fired peaking generation facility in Sullivan County, Indiana ... The KLIM Facility provides for term loans in an aggregate principal amount of up to $600.0 million, consisting of a $550.0 million initial term loan, which was funded in September 2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "On September 15, 2026 ... Kennedy Lewis Investment Management LLC (\"KLIM\"), acting for certain managed or advised funds and accounts, and the other lenders ... senior secured term loan facility (the “KLIM Facility”) to finance the development and construction of a 460 MW natural gas-fired peaking generation facility in Sullivan County, Indiana ... The KLIM Facility provides for term loans in an aggregate principal amount of up to $600.0 million, consisting of a $550.0 million initial term loan, which was funded in September 2026",
+   "checked": {
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The loan is secured on the Merom coal plant and certain of Hallador's mining assets, with the gas plant itself. Its interest rate was 11.9 percent on 30 September 2026, and it falls due on 15 September 2029.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/788965/000162828026072347/hnrg-20260930.htm"
+    ],
+    "said": "The KLIM Facility matures on September 15, 2029 ... The obligations are secured by a first-priority perfected security interest in substantially all real and personal property of the Company, Turtle Creek and the subsidiary guarantors, including ... the Turtle Creek Project, the Merom Station, and certain mining assets of Sunrise Coal ... As of September 30, 2026, the interest rate on borrowings under the KLIM Facility was 11.9%",
+    "publisher": "Hallador Energy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-09-14",
    "what": "EPA repealed most of the 2024 carbon limits on power plants, which it projects will save USD 310 billion.",
    "kind": "law, tax guidance or tariff",
@@ -1787,52 +1836,37 @@
       "On July 26, 2026 (the \"Petition Date\"), Omnis Pleasants, LLC filed a voluntary petition for relief under Chapter 11 of the United States Bankruptcy Code. The Debtor's bankruptcy case is administered under Case No. 26-11169 before the Honorable Karen B. Owens in the United States Bankruptcy Court for the District of Delaware"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2b",
-      "day": "2026-12-22"
-     }
-    },
-    {
-     "url": "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html",
-     "title": "Omnis Pleasants, LLC Initiates Voluntary Chapter 11 Proceeding to Facilitate Stakeholder Negotiations and Sale Process",
-     "page_age": "",
-     "passages": [
-      "has filed a voluntary petition for relief under Chapter 11 of the U.S. Bankruptcy Code in the District of Delaware. Pleasants is taking this action to facilitate restructuring negotiations between stakeholders and to support a sale process. ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, coal 1",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": true,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "On July 26, 2026 (the \"Petition Date\"), Omnis Pleasants, LLC filed a voluntary petition for relief under Chapter 11 of the United States Bankruptcy Code. The Debtor's bankruptcy case is administered under Case No. 26-11169 before the Honorable Karen B. Owens in the United States Bankruptcy Court for the District of Delaware",
    "checked": {
-    "by": "second reader, coal 2b",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
-    "date": "2026-07-27",
-    "what": "The company said that it filed to support a sale process, which it expects to end with an independent third party buying the Pleasants Power Station, its 1,278 MW coal plant.",
+    "date": "2026-07-29",
+    "what": "At its first hearing the company told the court that it would run a sale process for its two-unit, 1,278 MW coal plant, look for a first bidder, hold an auction if need be, and seek approval to sell the plant as a going concern.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/omnis-pleasants-llc-initiates-voluntary-chapter-11-proceeding-to-facilitate-stakeholder-negotiations-and-sale-process-302834955.html"
+     "https://cases.stretto.com/f/AXBAd7I5wfCPag5DAUI1ONTzzbOtI_ik_-rudmnOimeXh4kWx5RwmuZ7YeEnc78TiDITgUKfRV6OKY08ZeMZAgYDaZ1GQsxXIYg-ri4neDn5NsDUGgeVHg.pdf"
     ],
-    "said": "BELMONT, W.Va., July 27, 2026 ... to support a sale process. ... continue our sale process, which Pleasants expects will culminate in an independent third party purchasing the Pleasants Power Station ... The Pleasants Power Station is a 1,278 megawatt coal fired power plant",
-    "publisher": "Omnis Pleasants",
-    "read": "2026-12-22",
+    "said": "First Day Hearing July 29, 2026 ... Two-unit, 1,278 megawatt power stations ... Continue engaging with potential strategic purchasers to identify a stalking horse bidder Run a comprehensive and transparent marketing ... Conduct an auction (if necessary) and seek approval of a going concern sale ... set the foundation for a value-maximizing sale process.",
+    "publisher": "Omnis Pleasants, LLC, first day presentation",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2b",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2047,11 +2081,11 @@
       "On Thursday, June 4, 2026 ... Four projects will receive up to $350 million through the Energy Department’s “Restoring Reliability: Coal Recommissioning and Modernization” initiative ... Projects assessing the commissioning of two new coal-powered plants-including a new 1.25 GW coal plant in Anchorage, Alaska and a 1.6 GW coal plant at the West Virginia Energy Campus. Projects to recommission the 205-megawatt (MW) AES Warrior Run Generating Plant in Cumberland, Maryland that was shuttered in 2024 and plans for retrofitting and modernizing AES Puerto Rico, an existing 510 MW coal-fired plant in Guayama, Puerto Rico."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     },
     {
@@ -2072,27 +2106,27 @@
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "On Thursday, June 4, 2026 ... Four projects will receive up to $350 million through the Energy Department’s “Restoring Reliability: Coal Recommissioning and Modernization” initiative ... Projects assessing the commissioning of two new coal-powered plants-including a new 1.25 GW coal plant in Anchorage, Alaska and a 1.6 GW coal plant at the West Virginia Energy Campus. Projects to recommission the 205-megawatt (MW) AES Warrior Run Generating Plant in Cumberland, Maryland that was shuttered in 2024 and plans for retrofitting and modernizing AES Puerto Rico, an existing 510 MW coal-fired plant in Guayama, Puerto Rico.",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-10-05",
-    "what": "Federal money by job: USD 164,500,000 of a USD 819,900,000 renewal of the AES plant in Puerto Rico; USD 78,000,000 of the USD 156,000,000 restart of Warrior Run, about USD 761 a kW (computed); USD 89,000,000 of USD 190,375,155 for engineering and design of the Alaska plant; and USD 18,500,000 of USD 39,962,500 for the study and first design of the TerraSpark plant in West Virginia. The four add up to USD 350,000,000 (computed).",
+    "what": "Federal money by job, and whole cost: USD 164,500,000 of a USD 819,900,000 renewal of the AES plant in Puerto Rico; USD 78,000,000 of the USD 156,000,000 restart of Warrior Run; USD 89,000,000 of USD 190,375,155 for engineering and design of the Alaska plant, which is planned to capture more than 90 percent of its carbon; and USD 18,500,000 of USD 39,962,500 for the study and first design of the TerraSpark plant in West Virginia. The federal sums add up to USD 350,000,000 and the whole costs to USD 1,206,237,655 (computed).",
     "pages": [
      "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal-0"
     ],
-    "said": "AES Puerto Rico Plant Modernization ... DOE Funding: $164,500,000 Non-DOE Funding: $655,400,000 Total Value: $819,900,000 AES Warrior Run Generating Plant Recommissioning Project ... The Facility is a 205 MW gross/180 MW net coal facility ... DOE Funding: $78,000,000 Non-DOE Funding: $78,000,000 Total Value: $156,000,000 ... Terra Energy Center Corporation ... focusing on engineering and design ... DOE Funding: $89,000,000 Non-DOE Funding: $101,375,155 Total Value: $190,375,155 ... TerraSpark ... Phase 1 (FEED Study) and Phase 2 (Initial Design) ... DOE Funding: $18,500,000 Non-DOE Funding: $21,462,500 Total Value: $39,962,500 This was last updated October 5, 2026.",
+    "said": "AES Puerto Rico Plant Modernization ... DOE Funding: $164,500,000 ... Total Value: $819,900,000 AES Warrior Run Generating Plant Recommissioning Project ... DOE Funding: $78,000,000 ... Total Value: $156,000,000 ... Terra Energy Center Corporation ... focusing on engineering and design ... integrated CCUS system to capture greater than 90% of the carbon dioxide (CO2) emissions ... DOE Funding: $89,000,000 ... Total Value: $190,375,155 ... TerraSpark ... Phase 1 (FEED Study) and Phase 2 (Initial Design) ... DOE Funding: $18,500,000 ... Total Value: $39,962,500 This was last updated October 5, 2026.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2111,37 +2145,37 @@
       "June 4, 2026 ... The DPA funding includes up to $425 million for twelve projects selected to expand and reinvigorate America's coal fleet"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": true,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "June 4, 2026 ... The DPA funding includes up to $425 million for twelve projects selected to expand and reinvigorate America's coal fleet",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-10-05",
-    "what": "The Department gives each job its federal sum: Spurlock and Cooper of East Kentucky Power USD 90,600,000, Mitchell USD 51,000,000, Cumberland USD 46,287,600, East Bend USD 33,400,000, Flint Creek USD 29,814,400, Grand River Unit 2 USD 28,518,000, Roxboro USD 28,400,000, Antelope Valley USD 27,441,000, Merom USD 27,200,000, Sooner USD 22,513,000, Apache USD 20,826,000 and Columbia USD 19,000,000: USD 425,000,000 in all (computed).",
+    "what": "Federal money by job, and whole cost: Columbia USD 19,000,000 of 48,500,000; Apache USD 20,826,000 of 60,550,284; Antelope Valley USD 27,441,000 of 70,000,000; East Bend USD 33,400,000 of 83,443,088; Roxboro USD 28,400,000 of 72,673,513; Spurlock and Cooper USD 90,600,000 of 362,400,000; Grand River Unit 2 USD 28,518,000 of 76,579,000; Merom USD 27,200,000 of 69,691,006; Sooner USD 22,513,000 of 57,725,674; Flint Creek USD 29,814,400 of 74,536,000; Cumberland USD 46,287,600 of 115,719,000; Mitchell USD 51,000,000 of 158,600,000. That is USD 425,000,000 of USD 1,250,417,565 (computed).",
     "pages": [
      "https://www.energy.gov/hgeo/defense-production-act-title-iii-project-selections-coal-fleet-projects-and-west-gateway"
     ],
-    "said": "Columbia Energy Center ... Federal Funding: $19,000,000 ... Apache Generating Station ... Federal Funding: $20,826,000 ... Antelope Valley Station ... Federal Funding: $27,441,000 ... East Bend ... Federal Funding: $33,400,000 ... Roxboro ... Federal Funding: $28,400,000 ... H.L. Spurlock and John Sherman Cooper Generating Stations ... Federal Funding: $90,600,000 ... Grand River Dam Authority ... Federal Funding: $28,518,000 ... Merom ... Federal Funding: $27,200,000 ... Sooner ... Federal Funding: $22,513,000 ... Flint Creek ... Federal Funding: $29,814,400 ... Cumberland Fossil Plant ... Federal Funding: $46,287,600 ... Mitchell ... Federal Funding: $51,000,000 ... This was last updated October 5, 2026.",
+    "said": "Columbia Energy Center ... $19,000,000 ... Total Value: $48,500,000 ... Apache ... $20,826,000 ... Total Value: $60,550,284 ... Antelope Valley ... $27,441,000 ... Total Value: $70,000,000 ... East Bend ... $33,400,000 ... Total Value: $83,443,088 ... Roxboro ... $28,400,000 ... Total Value: $72,673,513 ... Spurlock ... $90,600,000 ... Total value: $362,400,000 ... Grand River ... $28,518,000 ... Total Value: $76,579,000 ... Merom ... $27,200,000 ... Total Value: $69,691,006 ... Sooner ... $22,513,000 ... Total Value: $57,725,674 ... Flint Creek ... $29,814,400 ... Total Value: $74,536,000 ... Stewart County ... $46,287,600 ... Total Value: $115,719,000 ... Mitchell ... $51,000,000 ... Total Value: $158,600,000",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2343,7 +2377,7 @@
   },
   {
    "date": "2026-04-13",
-   "what": "The Energy Information Administration counted 2.6 GW of coal capacity retired in 2025, the least since 2010, against 8.5 GW that owners had planned: 4.8 GW was put off and 1.1 GW cancelled. Owners also cancelled 1.2 GW of closures planned for 2027.",
+   "what": "The Energy Information Administration counted 2.6 GW of coal capacity retired in 2025, the least since 2010, against 8.5 GW that owners had planned: 4.8 GW was put off and 1.1 GW cancelled. It said that more would likely have closed but for federal emergency orders, and names five plants under them: Campbell 1,331 MW, Centralia Unit 2 670 MW, Schahfer 722 MW, Culley Unit 2 90 MW and Craig Unit 1 427 MW, 3,240 MW in all (computed).",
    "kind": "record or published count",
    "rank": 1,
    "parties": "US Energy Information Administration",
@@ -2353,40 +2387,40 @@
      "title": "Today in Energy, 13 April 2026",
      "page_age": "",
      "passages": [
-      "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010. At the beginning of 2025, coal plant operators had planned to retire 8.5 GW of capacity; however, 4.8 GW of planned retirements were delayed to a future year, and the operators of two coal plants (1.1 GW) cancelled plans to retire. In addition, the operators of 1.2 GW of capacity planned for retirement in 2027 cancelled their closure plans"
+      "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010. At the beginning of 2025, coal plant operators had planned to retire 8.5 GW of capacity; however, 4.8 GW of planned retirements were delayed to a future year, and the operators of two coal plants (1.1 GW) cancelled plans to retire. ... More coal-fired generating capacity likely would have retired in 2025, but the U.S. Department of Energy issued emergency orders ... J.H. Campbell Units 1, 2 and 3 in Michigan (1,331 MW) Transalta Centralia Unit 2 in Washington (670 MW) R.M. Schahfer Units 17 and 18 in Indiana (722 MW) F.B. Culley Unit 2 in Indiana (90 MW) Craig Unit 1 in Colorado (427 MW)"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010. At the beginning of 2025, coal plant operators had planned to retire 8.5 GW of capacity; however, 4.8 GW of planned retirements were delayed to a future year, and the operators of two coal plants (1.1 GW) cancelled plans to retire. In addition, the operators of 1.2 GW of capacity planned for retirement in 2027 cancelled their closure plans",
+   "read": "2026-12-23",
+   "said": "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010. At the beginning of 2025, coal plant operators had planned to retire 8.5 GW of capacity; however, 4.8 GW of planned retirements were delayed to a future year, and the operators of two coal plants (1.1 GW) cancelled plans to retire. ... More coal-fired generating capacity likely would have retired in 2025, but the U.S. Department of Energy issued emergency orders ... J.H. Campbell Units 1, 2 and 3 in Michigan (1,331 MW) Transalta Centralia Unit 2 in Washington (670 MW) R.M. Schahfer Units 17 and 18 in Indiana (722 MW) F.B. Culley Unit 2 in Indiana (90 MW) Craig Unit 1 in Colorado (427 MW)",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-04-13",
-    "what": "The count for 2025 is published.",
+    "what": "The operators of three other plants, 2.2 GW together, also chose to put off closings set for 2025: Brandon Shores, South Oak Creek and Comanche. Owners cancelled 1.2 GW of closings planned for 2027. The four plants that did close units were Indian River (Unit 4, 410 MW), Cholla (Units 1 and 3, 383 MW), Intermountain (Units 1 and 2, 1,800 MW) and Prairie Creek (Unit 1, 15 MW).",
     "pages": [
      "https://www.eia.gov/todayinenergy/detail.php?id=67427"
     ],
-    "said": "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010.",
+    "said": "the operators of 1.2 GW of capacity planned for retirement in 2027 cancelled their closure plans ... February 2025-Indian River Generating Station Unit 4 in Delaware (410 megawatts or MW) March 2025-Cholla Units 1 and 3 in Arizona (383 MW) October and November 2025-Intermountain Power Project Units 1 and 2 in Utah (1,800 MW) December 2025-Prairie Creek Unit 1 in Iowa (15 MW) ... Plant operators at three other coal-fired power plants with a combined 2.2 GW of capacity have also decided to delay retirements that were originally scheduled for 2025: Brandon Shores (Maryland), South Oak (Wisconsin), and Comanche (Colorado).",
     "publisher": "US Energy Information Administration",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2441,7 +2475,7 @@
   },
   {
    "date": "2026-04",
-   "what": "The Energy Information Administration put the cost of a new coal plant that captures 95 percent of its carbon at USD 7,770 a kW before interest, and USD 5,520 with 30 percent captured, against USD 1,032 for a large gas plant.",
+   "what": "The Energy Information Administration put the cost of a new coal plant that captures 95 percent of its carbon at USD 7,770 a kW before interest, and USD 5,520 with 30 percent captured, against USD 1,032 for a large gas plant without capture and USD 2,824 for a gas plant that captures 95 percent. It assumes that no new coal plant without capture can be built, because of the emission standards in effect in December 2025.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Energy Information Administration",
@@ -2451,26 +2485,26 @@
      "title": "Assumptions to the Annual Energy Outlook 2026: Electricity Market Module",
      "page_age": "",
      "passages": [
-      "Table 3. Cost and performance characteristics of new central station electricity generating technologies ... USC with 30% carbon capture and sequestration (CCS) 2030 650 5 $5,360 1.03 $5,520 $8.68 $49.80 9,751 USC with 95% CCS 2030 650 5 $7,400 1.05 $7,770 $14.36 $90.70 12,293 ... Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226"
+      "AEO2026 assumes new coal plants without CCS cannot be built because of emission standards for new plants that were in effect as of December 2025. ... USC with 30% carbon capture and sequestration (CCS) 2030 650 5 $5,360 1.03 $5,520 $8.68 $49.80 9,751 USC with 95% CCS 2030 650 5 $7,400 1.05 $7,770 $14.36 $90.70 12,293 ... Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226 Combined-cycle with 95% CCS 2029 543 4 $2,567 1.10 $2,824"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 1",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "Table 3. Cost and performance characteristics of new central station electricity generating technologies ... USC with 30% carbon capture and sequestration (CCS) 2030 650 5 $5,360 1.03 $5,520 $8.68 $49.80 9,751 USC with 95% CCS 2030 650 5 $7,400 1.05 $7,770 $14.36 $90.70 12,293 ... Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226",
+   "read": "2026-12-23",
+   "said": "AEO2026 assumes new coal plants without CCS cannot be built because of emission standards for new plants that were in effect as of December 2025. ... USC with 30% carbon capture and sequestration (CCS) 2030 650 5 $5,360 1.03 $5,520 $8.68 $49.80 9,751 USC with 95% CCS 2030 650 5 $7,400 1.05 $7,770 $14.36 $90.70 12,293 ... Combined-cycle-multi-shaft 2028 1,227 3 $1,032 1.00 $1,032 $3.57 $12.69 6,226 Combined-cycle with 95% CCS 2029 543 4 $2,567 1.10 $2,824",
    "checked": {
-    "by": "second reader, coal 1",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
@@ -2481,10 +2515,10 @@
     ],
     "said": "April 2026 ... This assumption includes 36.2 GW of coal capacity retirements after 2025.",
     "publisher": "Energy Information Administration",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2503,37 +2537,37 @@
       "(Issued March 19, 2026) ... to add a provision (Proposed Tariff Provision) to allocate the costs of keeping Units 17 and 18 of the Schahfer generating plant (collectively, Schahfer Units) in operation ... In this order, we grant the Complaint and find that the Proposed Tariff Provision is just and reasonable, subject to modification"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 1",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": true,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "(Issued March 19, 2026) ... to add a provision (Proposed Tariff Provision) to allocate the costs of keeping Units 17 and 18 of the Schahfer generating plant (collectively, Schahfer Units) in operation ... In this order, we grant the Complaint and find that the Proposed Tariff Provision is just and reasonable, subject to modification",
    "checked": {
-    "by": "second reader, coal 1",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-09",
-    "what": "NIPSCO asked to recover USD 62.6 million of net cost for the second quarter of 2026, after USD 38.0 million for the first.",
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The tariff for Schahfer waits on the one for Consumers Energy: the grid operator will file it only after the commission approves that one, and will send invoices only after the commission approves Schahfer's own. NIPSCO has asked to recover USD 38.0 million of net cost for the first quarter of 2026 and USD 62.6 million for the second.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000100/nix-20260930.htm"
     ],
-    "said": "In August 2026, NIPSCO filed its Sections 205, 202(c), and 309 filing to recover $38.0 million of net costs incurred in the first quarter of 2026 to comply with the December 2025 Section 202(c) emergency order. In September 2026, NIPSCO filed its Section 205, 202(c), and 309 filing to recover an additional $62.6 million of net costs incurred in the second quarter of 2026",
+    "said": "In August 2026, NIPSCO filed its Sections 205, 202(c), and 309 filing to recover $38.0 million of net costs incurred in the first quarter of 2026 ... In September 2026, NIPSCO filed its Section 205, 202(c), and 309 filing to recover an additional $62.6 million of net costs incurred in the second quarter of 2026 ... Following FERC’s approval of MISO’s Compliance Tariff Mechanism for Consumers Energy Company, MISO will file NIPSCO’s Compliance Tariff Mechanism with FERC. After FERC’s approval, and sixty days has passed since NIPSCO filed its application to recover its 202(c) costs, MISO will begin invoicing, subject to refund, the designated Market Participants.",
     "publisher": "NiSource",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2636,8 +2670,106 @@
    }
   },
   {
+   "date": "2026-03",
+   "what": "The Federal Energy Regulatory Commission rejected the first tariff written to spread the cost of keeping the Campbell plant open over the grid operator's north and central regions. It had granted Consumers Energy's complaint in August 2025, and the grid operator had filed that tariff in September 2025.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Federal Energy Regulatory Commission; Consumers Energy; MISO",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm",
+     "title": "Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "Consumers’ complaint sought a mechanism in the MISO Tariff that would allow allocation of those compliance costs across the MISO North and Central regions ... In August 2025, FERC granted Consumers’ complaint and ordered MISO to revise its tariff accordingly. MISO submitted a compliance filing with FERC in September 2025 and FERC rejected that filing in March 2026."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "Consumers’ complaint sought a mechanism in the MISO Tariff that would allow allocation of those compliance costs across the MISO North and Central regions ... In August 2025, FERC granted Consumers’ complaint and ordered MISO to revise its tariff accordingly. MISO submitted a compliance filing with FERC in September 2025 and FERC rejected that filing in March 2026.",
+   "checked": {
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-27",
+    "what": "The grid operator filed a revised tariff in April 2026; in its report for the third quarter Consumers Energy said that the commission's approval was still pending.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/811156/000081115626000032/cms-20260930.htm"
+    ],
+    "said": "MISO submitted a revised compliance filing in April 2026 and FERC approval of that filing remains pending.",
+    "publisher": "CMS Energy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-02-26",
+   "what": "Babcock & Wilcox agreed with Base Electron to design and install four power plants of 300 MW each, fired with natural gas, for USD 2.4 billion.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 2,
+   "parties": "Babcock & Wilcox; Base Electron",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000082/bw-20260930.htm",
+     "title": "Form 10-Q for the quarter ended September 30, 2026",
+     "page_age": "",
+     "passages": [
+      "Effective February 26, 2026, we entered into a written definitive agreement with Base Electron, to complete the design and installation of four 300-megawatt natural gas-fired power plants. The total consideration in exchange for completion of this project is $2.4 billion"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "Effective February 26, 2026, we entered into a written definitive agreement with Base Electron, to complete the design and installation of four 300-megawatt natural gas-fired power plants. The total consideration in exchange for completion of this project is $2.4 billion",
+   "checked": {
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The order brought USD 209.5 million of revenue in the first nine months of 2026, more than half (computed) of the USD 398.2 million by which the company's revenue rose. It puts the rise down mainly to need for electricity from fossil fuels, driven by artificial intelligence, data centers and growing economies.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1630805/000163080526000082/bw-20260930.htm"
+    ],
+    "said": "Revenues increased by $398.2 million to $824.9 million in the nine months ended September 30, 2026 compared to $426.7 million in the nine months ended September 30, 2025. The increase is primarily driven by an increase in large project volume, including $209.5 million from Base Electron. This improvement is primarily due to the increasing need for electricity from fossil fuels driven by the demand from AI, data centers and expanding economies.",
+    "publisher": "Babcock & Wilcox",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-02-23",
-   "what": "Owners planned to retire 6.4 GW of coal plants in 2026, almost 4 percent of the US coal fleet, the Energy Information Administration said; it warned that federal orders could put the closures off again.",
+   "what": "Owners planned to retire 6.4 GW of coal plants in 2026, almost 4 percent of the US coal fleet, the Energy Information Administration said; it warned that federal orders could put the closures off again. The largest were Campbell, 1,331 MW, and Cumberland Unit 2, 1,231 MW; Units 7 and 8 of South Oak Creek, 616 MW, had been moved from 2025 into 2026. For 2025 it said that 2.6 GW of an expected 8.0 GW had closed, as federal orders postponed the closing of large coal plants.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "Energy Information Administration",
@@ -2647,26 +2779,26 @@
      "title": "Retirement delays of U.S. electric generating capacity may continue in 2026",
      "page_age": "",
      "passages": [
-      "In 2026, 6.4 GW of coal-fired capacity is scheduled to retire, which accounts for almost 4% of the U.S. coal fleet that was in operation as of the end of 2025. ... Any renewed or new emergency orders could affect retirements planned for this year as well."
+      "In 2026, 6.4 GW of coal-fired capacity is scheduled to retire, which accounts for almost 4% of the U.S. coal fleet that was in operation as of the end of 2025. ... only 2.6 GW out of an anticipated 8.0 GW of coal capacity were retired, as the DOE issued emergency orders that temporarily postponed the retirement of large coal plants. Any renewed or new emergency orders could affect retirements planned for this year as well. Retirements of several coal-fired plants scheduled for last year were postponed to 2026: ... South Oak Creek Units 7 and 8 in Wisconsin, 616 MW ... The largest coal retirements planned for this year are the 1,331-MW J.H. Campbell in Michigan and the 1,231-MW Cumberland Unit 2 in Tennessee."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 1",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "In 2026, 6.4 GW of coal-fired capacity is scheduled to retire, which accounts for almost 4% of the U.S. coal fleet that was in operation as of the end of 2025. ... Any renewed or new emergency orders could affect retirements planned for this year as well.",
+   "read": "2026-12-23",
+   "said": "In 2026, 6.4 GW of coal-fired capacity is scheduled to retire, which accounts for almost 4% of the U.S. coal fleet that was in operation as of the end of 2025. ... only 2.6 GW out of an anticipated 8.0 GW of coal capacity were retired, as the DOE issued emergency orders that temporarily postponed the retirement of large coal plants. Any renewed or new emergency orders could affect retirements planned for this year as well. Retirements of several coal-fired plants scheduled for last year were postponed to 2026: ... South Oak Creek Units 7 and 8 in Wisconsin, 616 MW ... The largest coal retirements planned for this year are the 1,331-MW J.H. Campbell in Michigan and the 1,231-MW Cumberland Unit 2 in Tennessee.",
    "checked": {
-    "by": "second reader, coal 1",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -2677,10 +2809,10 @@
     ],
     "said": "Table 6.4. Retired Utility Scale Generating Units by Operating Company, Plant, and Month, 2026",
     "publisher": "Energy Information Administration",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 1",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2797,37 +2929,37 @@
       "today announced $175 million in funding for six projects to modernize, retrofit, and extend the useful life of coal-fired power plants that serve rural and remote communities across the United States"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, coal 2",
-      "day": "2026-12-22"
+      "by": "second reader, coal 2p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "today announced $175 million in funding for six projects to modernize, retrofit, and extend the useful life of coal-fired power plants that serve rural and remote communities across the United States",
    "checked": {
-    "by": "second reader, coal 2",
-    "day": "2026-12-22"
+    "by": "second reader, coal 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-10-05",
-    "what": "Federal money by job: USD 34,592,797 for Amos and Mountaineer, USD 34,000,000 for Cardinal Units 1 and 2, USD 34,000,000 for Belews Creek, USD 35,000,000 for pollution control at Ghent Unit 2 (of USD 187,300,000), USD 4,273,703 for Fort Martin and USD 33,133,500 for Kyger Creek: USD 175,000,000 in all (computed).",
+    "what": "Federal money by job, and whole cost: Amos and Mountaineer USD 34,592,797 of 87,700,000; Cardinal Units 1 and 2 USD 34,000,000 of 97,821,001; Belews Creek USD 34,000,000 of 99,827,232; pollution control at Ghent Unit 2 USD 35,000,000 of 187,300,000; Fort Martin USD 4,273,703 of 8,547,407; Kyger Creek USD 33,133,500 of 73,630,000. That is USD 175,000,000 of USD 554,825,640 (computed).",
     "pages": [
      "https://www.energy.gov/hgeo/project-selections-broad-agency-announcement-de-foa-0003605-restoring-reliability-coal"
     ],
-    "said": "John E. Amos Power Plant ... DOE Funding: $34,592,797 ... Modernization of Cardinal Units 1 & 2 ... DOE Funding: $34,000,000 ... Belews Creek Coal Reliability Assurance Initiative ... DOE Funding: $34,000,000 ... Ghent Coal-Fired Generating Station ... DOE Funding: $35,000,000 Non-DOE Funding: $152,300,000 (81%) Total Value: $187,300,000 ... Fort Martin Coal Handling Optimization ... DOE Funding: $4,273,703 ... Kyger Creek Station Modernization and Resiliency Project ... DOE Funding: $33,133,500 ... This was last updated October 5, 2026.",
+    "said": "Amos and Mountaineer ... DOE Funding: $34,592,797 ... Total Value: $87,700,000 ... Cardinal ... DOE Funding: $34,000,000 ... Total Value: $97,821,001 ... Belews Creek ... DOE Funding: $34,000,000 ... Total Value: $99,827,232 ... Ghent ... DOE Funding: $35,000,000 ... Total Value: $187,300,000 ... Fort Martin ... DOE Funding: $4,273,703 ... Total Value: $8,547,407 ... Kyger Creek ... DOE Funding: $33,133,500 ... Total Value: $73,630,000 This was last updated October 5, 2026.",
     "publisher": "US Department of Energy",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, coal 2",
-     "day": "2026-12-22"
+     "by": "second reader, coal 2p",
+     "day": "2026-12-23"
     }
    }
   },
