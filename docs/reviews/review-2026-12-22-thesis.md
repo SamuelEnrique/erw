@@ -2,11 +2,10 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 02:56 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 03:14 UTC, 23 December)
 
-**Where it stands.** By their scores, only LNG's report is at your bar of 8 and 8. Time to connect, curtailment and renewable gas ended at 7.5 and 7.5: both
-last readers would show each, and none found a blocking fault. Uranium and crude ended lower. Queue, diesel and coal are unfinished: the account's weekly usage limit
-stopped the work, and it resets on 25 December at 14:00 in Los Angeles. **Your answers to questions 5 and 6 would now move more reports than another round of writing.**
+**Where it stands.** One report is ready to show: LNG. Home solar has the scores but cites sites you ruled out. Renewable gas is @@RNG@@. Time to connect and curtailment ended at 7.5 and 7.5:
+every last reader would show them, none found a blocking fault, and they cite no site you ruled out. **Whether 7.5 is good enough to show, though not to sell, is yours to say: it would add three reports.**
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -15,19 +14,19 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Niche | The tool, last try | By the course, version by version | Fit to carry ERW's name on 4 January? |
 |---|---|---|---|
 | LNG export terminals | 6.5, 6.5 | 7, 8; 7, 7; 8, 8; 8, 8 (chain 995) | **Yes. Clear to show on question 6 since 23 December.** The one to show: `docs/state/c975/agent/lng/lng_v4_clear.md`. It cited three PR Newswire pages: Caturus's two releases now stand on Caturus's own site and Danaos's on its SEC filing. A fresh reader opened all three and found every fact there. Bloomberg, S&P Global and FERC's news page are gone from it too: another source in the same row carried each. No other word changed. It still cites open press pages, mostly for Qatar and the Strait of Hormuz |
-| Wood pellets | 6, 6 | 8, 7; 7, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
-| Renewable diesel | 6, 6 | 8, 7.5; 8, 7; 7.5, 7 (chain 995) | Not at your bar. Every reader would show it |
-| Home solar | 6, 6 | 8, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
-| EV fast charging | 6, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
-| Geothermal | 7, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it |
-| Uranium | 7, 6 | 6.5, 6.5; 7, 7.5; 7.5, 7.5; 6.5, 7.5 | **Not fit: four versions, never 8.** No wrong status or round. The last fell back on one sentence: it says no owner gives the cost of a unit of enrichment, and a prospectus it cites gives USD 30. The check now searches the whole pages for such sentences (it searched passages before). Neither last reader could search the web |
+| Wood pellets | 6, 6 | 8, 7; 7, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it It cites four Argus pages, which question 6 now rules out: they go before it is shown. |
+| Renewable diesel | 6, 6 | 8, 7.5; 8, 7; 7.5, 7 (chain 995) | Not at your bar. Every reader would show it It cites none of the sites of question 6. |
+| Home solar | 6, 6 | 8, 7; 7, 7; 8, 8 (chain 995) | **At your bar by its scores, not yet clear to show.** It cites 14 pages question 6 rules out (eight of PR Newswire's, five of EnergySage's, one of Latitude's). Chain 995 is still reading it again |
+| EV fast charging | 6, 6 | 7, 7 (chain 995) | Not at your bar. Every reader would show it Chain 995 has a third version with its readers. It cites 13 pages question 6 rules out (eight of PR Newswire, five of Cox Automotive). |
+| Geothermal | 7, 6 | 7, 7; 8, 7 (chain 995) | Not at your bar. Every reader would show it. It cites seven pages question 6 rules out, five of them Zanskar's own newsletter on Substack |
+| Uranium | 7, 6 | 6.5, 6.5; 7, 7.5; 7.5, 7.5; 6.5, 7.5 | **Not fit: four versions, never 8.** No wrong status or round. The last fell back on one sentence: it says no owner gives the cost of a unit of enrichment, and a prospectus it cites gives USD 30. The check now searches the whole pages for such sentences (it searched passages before). Neither last reader could search the web It cites 11 pages question 6 rules out. |
 | Renewable gas | 7, 7 | 6.5, 6.5; 6.5, 7.5; 7.5, 6.5; 7.5, 7.5 | **Not at your bar: four versions, both last readers would show it, no blocking fault, no wrong figure.** Its counts of credits agree with EPA's own files, which one reader rebuilt. What held it at 7.5: Love's, which bought a large station network, is missing; credits cancelled because the gas was not used on the road are not named; 2027 is never weighed; page one is dense. It cites none of the sites of question 6. A corrected copy waits for the usage limit |
 | Time to connect | 7, 6 | 6.5, 6.5; 7.5, 7.5; 7.5, 6.5; 7.5, 7.5 | **Not at your bar, but the nearest of ours: four versions, both last readers would show it, no blocking fault.** It cites none of the sites of question 6. What held it at 7.5: FERC's dates for one market put off in August, its orders on load beside a plant, and two owners given as unknown that public pages name. These are put right in a copy that no stranger has read since: `docs/state/c975/agent/tc/tc_v4_after.md`. Neither reader's web search lasted the whole reading |
 | Curtailment | 6, 6 | 6.5, 6.5; 6.5, 6.5; 7, 7.5; 7.5, 7.5 | **Not at your bar: four versions, both last readers would show it, no blocking fault.** It cites none of the sites of question 6. What held it at 7.5: two software firms' raises counted though the report says they do not use surplus power; the buyer's side rests on one company; Texas's approval of two lines told without the motions against it; Rune's sum, which only the press gives (question 5). The lines, the raises and two of the smaller points are put right in a copy that no stranger has read since: `docs/state/c975/agent/curt/curt_v4_after.md`. Web searches ran out for both readers |
-| Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at the October exits, which could be made without penalty; the report does not say so. Version 4, the last, is written without GridTracker and is with its proof reader |
+| Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar, and stopped on your word of 22 December, evening. One reader of version 3 would show it; the other stopped at the October exits, which could be made without penalty. Versions 2 and 3 rest on GridTracker, so neither may be shown. A version 4 without it is written (`docs/state/c975/agent/queue/queue_v4.md`), but its proof's corrections are not in it and nobody has scored it |
 | Crude exports | 7, 6 | 6, 6.5; 7.5, 7; 7, 6.5; 7, 6.5 | **Not fit: four versions, never 8.** No wrong row or figure found, and every sum holds. One reader of the last would show it; the other stopped because it ends its war events in June, says nothing of the December attacks on tankers, and misses October's record freight to China. Both facts are known to us from the press only (question 5). Version 2 scored best (7.5, 7) but cites sites of question 6, Kpler among them; version 4 cites none |
-| US diesel exports (new) | never seen | 7, 6.5; 6.5, 7 | Not yet. One reader of version 2 would show it. No wrong status, round or figure. The other stopped where the report hid Kpler's round, the largest of the niche: we had left the firm out with its data (question 6). It also cannot say whether a cargo to Europe pays. Version 3 under way |
-| US coal plants kept open (new) | never seen | 6.5, 6.5; 6.5, 6.5 | Not yet. The last fault was partly our own table's: it dropped the closing dates of seven coal units in Kansas and Missouri, 4.1 GW, because EIA prints their year with no month. The connector is mended on this branch. Also missing: the buyer and price of the Pleasants plant, which only the press gives (question 5), and Pennsylvania's bid to keep two plants open to 2032. Version 3 under way |
+| US diesel exports (new) | never seen | 7, 6.5; 6.5, 7 | Not yet. One reader of version 2 would show it. No wrong status, round or figure. The other stopped where the report hid Kpler's round, the largest of the niche: we had left the firm out with its data (question 6). It also cannot say whether a cargo to Europe pays. Version 3 is written and passes the code check; nobody has scored it. Stopped on your word |
+| US coal plants kept open (new) | never seen | 6.5, 6.5; 6.5, 6.5 | Not yet. The last fault was partly our own table's: it dropped the closing dates of seven coal units in Kansas and Missouri, 4.1 GW, because EIA prints their year with no month. The connector is mended on this branch. Also missing: the buyer and price of the Pleasants plant, which only the press gives (question 5), and Pennsylvania's bid to keep two plants open to 2032. Version 3 is not begun. Stopped on your word |
 
 - **What the first twelve readings say.** Hardly a figure was wrong. The points went on what the store did not hold (a law of December, a court ruling, a
   young company, a record price) and on what a figure means (the wrong base, unlike margins). Chain 995's first versions stood at 7 to 8, these at 6 to 7.5.
@@ -220,24 +219,27 @@ A second one of the same kind I did leave out. France's energy ministry prints t
 Reuters, and the licence excludes third parties' content. It is the one free price we found that says whether a diesel cargo to Europe pays. If
 you clear it, the diesel report can answer its own question. It is out of the store and the report; four working files of the niche still hold it.
 
-6. **Sites whose terms bar an automated reader: a fault of ours, and it bears on selling.** Your rule is that such a source is listed, not read.
-   We had read robots files and not terms. Last night an agent read the terms of 76 publishers the stores cite. Twenty, beside Kpler, bar an
-   automated reader outright, and most also bar commercial reuse. 249 checked cells in eleven of the fourteen niches rest on them: 63 in the queue niche, none in renewable gas,
-   pellets and renewable diesel. The table is in `docs/state/c975/terms_read.md`.
+6. **Sites whose terms bar an automated reader: decided and done.** You ruled on 22 December that each checked cell moves to the company's own page or goes.
+   No cell of any niche's store rests on such a site now. 47 moved: a script carried a cell only where its passage stands word for word on the new page, and a second
+   reader opened every page. The rest went: GridTracker's counts stand nowhere else, and for the others no page of the company's own was found that we can read and that says it (107 entries, named in `docs/state/c975/terms/dropped.json`).
 
-   | Site | Cells | What it is |
-   |---|---|---|
-   | PR Newswire | 124 | companies' own releases, on a wire |
-   | Newsletters on Substack | 70 | 46 of them GridTracker's, the main count of exits in the queue report |
-   | Argus, Sprott, EnergySage, Spark, ICE and others | 55 | prices, trade news, listings |
+   | Niche | Moved | Went | What the loss is |
+   |---|---|---|---|
+   | LNG | 8 | 9 | Spark Commodities whole, Bridger Photonics' owner and round. The report used none of it |
+   | Queue withdrawals | 5 | 24 | GridTracker's count of exits, issue by issue: the backbone of the report |
+   | Geothermal | 4 | 20 | Zanskar and Endurance Energy whole; the rounds of Hephae and Critical Energy |
+   | Uranium | 8 | 19 | Fluxnium whole; the Sprott trust's holding; Peninsula's reports; the Metropolis plant's output plan |
+   | Home solar | 9 | 15 | GoodLeap's owners and sale of shares; EnergySage's share of quotes; two of Maxwell Power's deals |
+   | EV fast charging | 5 | 11 | Cox Automotive's sales of electric cars, by quarter; Terawatt's loan |
+   | Time to connect | 4 | 8 | GridTracker's shorter wait; Splight's round. The report cites neither |
+   | Curtailment and crude | 4 | 1 | Rondo's status |
 
-   **Done:** the tool no longer asks any of them. Kpler's 28 entries have left the stores, since its terms were the plainest and its figures
-   are what it sells. For the reports being written now, the editors look for each release on the company's own site instead.
-   **Not done, for you:** the other cells stand, in the stores and in the reports already scored, LNG's among them. Thirteen more publishers
-   allow reading but forbid copying without consent (the solar trade group SEIA, Vortexa and GridTracker's own site lead).
-   **I suggest:** (a) every release cell moves to the company's own page before 4 January, or goes; (b) you write to GridTracker: the queue report's
-   last version is being written without its newsletter, and loses the slower exits of 2026 and the fall in offshore wind; (c) the rest goes. Until you answer I call no report fit to sell on this point alone. The drafts on the
-   public branch still hold these figures, Kpler's too: say whether they should be taken out of it.
+   **What follows for the reports:** these cite no such page: LNG's clear copy, renewable gas, time to connect, curtailment, crude (version 4), renewable diesel, coal, and the unscored last
+   versions of queue and diesel exports. So nine in all. Five still do (pellets, home solar, EV, geothermal, uranium) and must be mended on the cleaned stores before they are shown.
+   **For you to send:** a letter to GridTracker, `docs/reviews/gridtracker-permission-email.md`. Nothing was sent. It says that the reports will be sold and that our script had read some
+   issues before we read the terms: decide whether you want both said.
+   **Still open:** the drafts already on the public branch hold these sites' figures, Kpler's too. Say whether they should be taken out. And thirteen more publishers allow reading
+   but forbid copying without consent (SEIA, Vortexa and others, `docs/state/c975/terms_read.md`): your ruling does not name them, so their cells stand.
 
 ## Sources that need permission
 
