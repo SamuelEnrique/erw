@@ -50,19 +50,19 @@ Sources: S25 and S39. Montauk's costs are all those of its RNG segment, Aemetis'
 
 **Where the money comes from.** The gas itself is the small part: natural gas averaged USD 2.95 in the quarter, a full set of 11.6935 RINs at Montauk's USD 2.58 comes to USD 30.17 [a] [S25]. But Montauk sold 13,927 thousand RINs in the quarter and made 1,542 thousand MMBtu: about 9.0 [a] RINs each, worth USD 23.30 [a].
 
-**How much of the landfill margin rests on the RIN.** At 9.0 RINs an MMBtu, ten cents on the RIN is worth USD 0.90 [a]. A fall of USD 0.71 [a], or 27% [a], would take the whole USD 6.40 with royalties unchanged; they are typically a percentage of revenue, so they would fall somewhat too. EPA's average for the week of 23 November 2026 was USD 2.28, 8% [a] under its own average for the quarter. That is 28% [a] of the margin [T1, S25]. 
+**How much of the landfill margin rests on the RIN.** At 9.0 RINs an MMBtu, ten cents on the RIN is worth USD 0.90 [a]. A fall of USD 0.71 [a], or 27% [a], would take the whole USD 6.40 with royalties unchanged; they are typically a percentage of revenue, so they would fall somewhat too. EPA's average for the week of 23 November 2026 was USD 2.28, 8% [a] under its own average for the quarter. That is 28% [a] of the margin [T1, S25].
 
 **The gas plants earned, the company's operations did not.** Montauk's RNG plants made USD 9,864 thousand in the quarter, but the company had an operating loss of USD 966 thousand. Only income from its venture GreenWave (section 5), USD 2,637 thousand, turned that into a profit before tax [S25].
 
 **What the dairy credit does.** Aemetis says the government's new emissions model of 8 September 2026 raised its dairy 45Z credit from about USD 15 to about USD 62 an MMBtu, before the cost of selling it [S38]. It booked USD 20.1 million of credit in the quarter, about USD 11.0 million of it for the first half of the year; the rest is the USD 57.21 in the table [S39].
 
-**At a larger owner the credit is more than the whole profit.** Clean Energy's share of its dairy plants earned USD 10,955 thousand in the quarter before interest, tax and depreciation, as it adjusts the figure. That includes USD 16.1 million [a] of 45Z credit, so without it they lost about USD 5.1 million [a] [S37]. Part of the credit seems to belong to earlier months: its six plants with bp booked USD 17.2 million in the quarter and USD 18.7 million in all nine months [S40]. So Aemetis' margin before the credit is not the rule for dairies.
+**At a larger owner the credit is more than the whole profit.** Clean Energy's share of its dairy plants earned USD 10,955 thousand in the quarter before interest, tax and depreciation, as adjusted. That includes USD 16.1 million [a] of 45Z credit, so without it they lost about USD 5.1 million [a] [S37]. Part of the credit seems to belong to earlier months: its six plants with bp booked USD 17.2 million in the quarter and USD 18.7 million in all nine months [S40]. So Aemetis' margin before the credit is not the rule for dairies.
 
 **Some plants still run below what they were built for.** Clean Energy's six with bp made 3.4 million GGE in nine months, 55% [a] of their full rate, and 68% [a] in the third quarter, when all six ran. South Fork, its own in Texas, ran at 67% [a] over the nine months and about nine tenths [a] in the third quarter [S40, S119]. OPAL's landfill plants took in 76.0% of the gas they are designed for and got RNG from 75.0% of that, about 57% [a] in all [S31].
 
 **Landfills get far less from 45Z for each MMBtu.** EPA's analysis of March 2026, before the new model, put the credit at about USD 33 [a] an MMBtu for dairy manure gas and USD 3.8 [a] for landfill gas [S106]. OPAL, which runs both kinds, booked about USD 4.7 [a] in nine months [S33]. In all it can still be large: WM, the biggest landfill owner here, booked USD 60 million in nine months, USD 33 million of it for their own gas, and expects up to USD 225 million through 2029 [S44].
 
-**The RIN price depends on whose sale it is.** For the same quarter:
+**The RIN price depends on whose sale it is.**
 
 | Third quarter, USD a RIN | 2026 | 2025 | Basis |
 |---|---|---|---|
@@ -75,7 +75,7 @@ Sources: S25 and S39. Montauk's costs are all those of its RNG segment, Aemetis'
 
 WM's price fell 9% [a] while Montauk's rose 13% [a].
 
-**What a plant costs to build,** by the output or capacity each page gives.
+**What a plant costs to build,** by each page's output or capacity.
 
 | Plant | Cost, USD million | Output, MMBtu a year | USD per MMBtu a year [a] |
 |---|---|---|---|
@@ -120,7 +120,7 @@ The 45Z credit is earned on fuel sold to 31 December 2029 [S63], three years fro
 
 Source: T1, plain means of EPA's weekly averages, RINs of every year together.
 
-From 2024 to 2025 the gap shrank mostly because D3 fell. EPA ties that to its proposal of December 2024 to cut the 2024 requirement, final in June 2025, which lowered demand and brought waiver credits back [S106]. The low price of 2019 it lays likely to an oversupply, after many small refineries were exempted for 2017 and 2018 [S106]. In 2026 the gap shrank because D6 rose by about nine tenths [a]. EIA's reason is EPA's rule of March 2026, which raised the volumes of biofuel that must be blended [S193]. For 2025, now closed, a refiner could also use a waiver credit, priced by EPA in March 2026 at USD 1.91 [S103]. It met the cellulosic requirement alone, while a D3 RIN also counts toward two wider ones [S93].
+From 2024 to 2025 the gap shrank mostly because D3 fell. EPA ties that to its proposal of December 2024 to cut the 2024 requirement, final in June 2025, which lowered demand and brought waiver credits back [S106]. The low price of 2019 it lays likely to an oversupply, after many small refineries were exempted for 2017 and 2018 [S106]. In 2026 the gap shrank because D6 rose by about nine tenths [a]. EIA's reason is EPA's rule of March 2026, which raised the volumes of biofuel that must be blended [S193]. For 2025, now closed, a refiner could use a waiver credit, priced by EPA in March 2026 at USD 1.91 [S103]. It met the cellulosic requirement alone, while a D3 RIN also counts toward two wider ones [S93].
 
 For 2025 the plain mean gives USD 2.51, the index Montauk quotes USD 2.34 [S99]. By that index D3 rose to USD 2.47 in nine months of 2026, from USD 2.32 [S25].
 
@@ -389,7 +389,7 @@ Amounts are in USD million. Totals count only amounts the cited pages state.
 
 **OPAL.** Its Class A shares last sold at USD 1.99 on 2 September 2026 [S188]. A director paid USD 1.17 on 23 November and USD 0.61 two days later [S181, S189]; Fortistar, its majority shareholder, paid USD 0.69 on average for 28,281 shares on 14 December [S5]. These are single buyers' prices, not market closes, and the filings name no cause for the fall. Nasdaq asks for USD 1.00 or more [S25]. OPAL had USD 86.0 million of cash on 30 September, and USD 36.0 million [a] more it could draw. It met its loan's terms, with about USD 8.0 million put into its borrowing subsidiary for that in May [S31, S33].
 
-**Montauk.** In October its plant in Turkey, North Carolina, which makes power from swine waste, not vehicle gas, ran into difficulty with engineering reviews, which cut its ability to draw more debt. It met its covenants, the loan's terms, on 30 September, but expects default on 31 December without relief. It counts on a twelve-month pause of the covenants and more borrowing, both in a term sheet that is signed but not binding, and on new money from shareholders, still under discussion with its board. It held USD 12.4 million of free cash. Its next three landfill projects are delayed. Bowerman lacks state approval for its gas connection, Tulsa's connection is being reconsidered, and Rumpke's landfill asked for a new design [S25]. Its shares stood at USD 1.06 on 24 November [S182].
+**Montauk.** In October its plant in Turkey, North Carolina, which makes power from swine waste, not vehicle gas, ran into difficulty with engineering reviews, which limited its borrowing. It met its covenants, the loan's terms, on 30 September, but expects default on 31 December without relief. It counts on a twelve-month pause of the covenants and more borrowing, both in a term sheet that is signed but not binding, and on new money from shareholders, still under discussion with its board. It held USD 12.4 million of free cash. Its next three landfill projects are delayed. Bowerman lacks state approval for its gas connection, Tulsa's connection is being reconsidered, and Rumpke's landfill asked for a new design [S25]. Its shares stood at USD 1.06 on 24 November [S182].
 
 **Aemetis.** The whole company, ethanol included, held USD 3.4 million of cash on 30 September, against USD 316.4 million of long-term debt due within a year and USD 60.5 million of short-term borrowings [S38]. It reports doubt that it can carry on as a going concern [S39]. Its biogas unit must redeem preferred units for USD 117.3 million by 31 December or enter a loan in their place [S39]. That is about 2.0 times [a] a year of dairy sales and 45Z credit at the third quarter's rate.
 

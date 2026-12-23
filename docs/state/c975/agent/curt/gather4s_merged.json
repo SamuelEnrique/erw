@@ -1,0 +1,12 @@
+{
+ "kept": 2,
+ "dropped": [
+  {
+   "id": "e1",
+   "claim": "on 2026-10: The approval of two of Oncor's 765-kilovolt lines for the Permian Basin in West Texas is not settled: Oncor told investors that it is subject to motions for rehearing, which have been filed, and to appeals. In October the Public Utility Commission of Texas gave itself until 6 December 2026 to act on the motions, the longest the law allows.",
+   "mark": "wrong",
+   "why": "Every fact stands on the page, but not on that date: Oncor told investors this in a quarterly report filed on 5 November 2026, which itself speaks of 28 and 31 October as past; only the commission's extension to 6 December 2026 is of October (the order in Docket 59315 is of 15 October 2026). Dated 2026-11-05, with the extension left as \"in October\", the claim would be right."
+  }
+ ],
+ "pointers": []
+}

@@ -162,6 +162,55 @@
    }
   },
   {
+   "date": "2026-12-17",
+   "what": "Texas's administrative law judges recommended for a second time that the state deny the 765-kilovolt line that Oncor and LCRA Transmission Services want to build together to West Texas. They found neither a proven need for reliability nor an estimate of what this line would save consumers in congestion costs. The two builders had argued that it would also cut the curtailment of renewable power from the Permian Basin; the judges called that a purely economic benefit and no independent basis for need.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "State Office of Administrative Hearings; Oncor; LCRA Transmission Services; Public Utility Commission of Texas",
+   "sources": [
+    {
+     "url": "https://interchange.puc.texas.gov/Documents/59182_652_1711201.PDF",
+     "title": "Supplemental Proposal for Decision on Remand, Dockets 59182 and 59475",
+     "page_age": "",
+     "passages": [
+      "December 17, 2026 ... Oncor Electric Delivery Company LLC (Oncor) and LCRA Transmission Services Corporation (together, Applicants) filed joint applications ... (1) a proposed Big Hill-to-Sand Lake 765-kilovolt (kV) transmission line ... recommending that the applications for the Project be denied (the Original PFD) ... will also reduce the need to curtail exports of cost-effective renewable energy from the Permian Basin ... The export and curtailment reductions the Applicants cite are purely economic benefits ... not an independent basis for need ... the record contains neither a demonstrated project-specific reliability need nor a project-specific estimate of congestion cost savings for consumers. ... continue to recommend that the applications in Docket Nos. 59182 and 59475 be denied."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, curt 4s",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "December 17, 2026 ... Oncor Electric Delivery Company LLC (Oncor) and LCRA Transmission Services Corporation (together, Applicants) filed joint applications ... (1) a proposed Big Hill-to-Sand Lake 765-kilovolt (kV) transmission line ... recommending that the applications for the Project be denied (the Original PFD) ... will also reduce the need to curtail exports of cost-effective renewable energy from the Permian Basin ... The export and curtailment reductions the Applicants cite are purely economic benefits ... not an independent basis for need ... the record contains neither a demonstrated project-specific reliability need nor a project-specific estimate of congestion cost savings for consumers. ... continue to recommend that the applications in Docket Nos. 59182 and 59475 be denied.",
+   "checked": {
+    "by": "second reader, curt 4s",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "The commission is to decide at a future open meeting. Parties may file exceptions until 5 January 2027 and replies until 12 January 2027.",
+    "pages": [
+     "https://interchange.puc.texas.gov/Documents/59182_657_1711361.PDF"
+    ],
+    "said": "DATE: 17 December 2026 Please be advised that the supplemental proposal for decision in the above styled docket issued on December 17, 2026. will be considered by commissioners at a future open meeting. ... Deadline for Filing Exceptions To Proposal for Decision: January 5,2027 Deadline for Filing Replies to Exceptions: January 12, 2027",
+    "publisher": "Public Utility Commission of Texas",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, curt 4s",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-12-15",
    "what": "Arevon Energy closed approximately USD 566 million of financing for its 250 MW/1,000 MWh Cormorant battery in Daly City, California, arranged by CIBC, Credit Agricole CIB, Intesa Sanpaolo and National Bank of Canada: a USD 202.5 million construction and term loan, a USD 149.4 million tax equity bridge loan, a USD 174.8 million tax credit bridge loan and a USD 39.5 million letter of credit facility.",
    "kind": "private round or project finance",
