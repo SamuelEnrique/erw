@@ -297,6 +297,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
       three.current = THREE;
       const nodes = snap.nodes.map((n) => ({ ...n, fx: n.x, fy: n.y, fz: n.z }));
       const g = new ForceGraph3D(el, { controlType: "orbit" })
+        .showNavInfo(false)  // session 30053: its line of mouse buttons ("Right-click: pan") stood on phones too; the words under the picture say how it moves
         .width(el.clientWidth).height(el.clientHeight).backgroundColor(PAL.ground)
         .graphData({ nodes, links: linksAt(snap.hours.length - 1) })
         .nodeId("id").nodeLabel((n: object) => (n as NetNode).name)
@@ -748,7 +749,7 @@ export function Network({ snap, supply, live, v3, page }: { snap: Snapshot; supp
         ) : null}
       </div>
       <div className="mt-2 flex flex-wrap items-center gap-4 text-xs text-muted">
-        <span>{shape === "map" ? "Hover a region for its name and figures, click it for its panel; hover a tie for its megawatts. A tie's dash runs from the exporter to the importer; it is wider as the flow is larger. Zoom with the wheel, two fingers or the buttons; drag to move a zoomed map." : shape === "gravity" ? "Hover a circle for its name, click it for its panel." : "Drag to rotate, scroll to zoom, click a grid; it turns slowly until touched."}</span>
+        <span>{shape === "map" ? "Hover a region for its name and figures, click it for its panel; hover a tie for its megawatts. A tie's dash runs from the exporter to the importer; it is wider as the flow is larger. Zoom with the wheel, two fingers or the buttons; drag to move a zoomed map." : shape === "gravity" ? "Hover a circle for its name, click it for its panel." : "Drag to rotate, scroll or pinch to zoom, click or tap a grid; it turns slowly until touched."}</span>
         <span className="flex items-center gap-1">Carbon intensity of generation:
           <span className="inline-block h-2 w-24" style={{ background: "linear-gradient(90deg, var(--color-intensity-low), var(--color-intensity-mid), var(--color-intensity-high))" }} /> {fmt(lo)} to {fmt(hi)} kg CO2/MWh; grey: not held.
           {view.kind === "live" ? <> The color updates daily (latest hour {ciTs.slice(0, 13).replace("T", " ")}:00 UTC); the links and demand, hourly.</> : <> In a story, each day&apos;s own.</>}</span>

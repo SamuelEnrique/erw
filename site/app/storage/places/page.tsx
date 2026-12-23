@@ -32,7 +32,7 @@ const ids = ["us", ...Object.keys(F.authorities).map((c) => `ba:${c}`), ...Objec
 const placeOf = (id: string): Place => (id === "us" ? F.us : id.startsWith("ba:") ? F.authorities[id.slice(3)] : F.states[id.slice(3)]);
 const nameOf = (id: string): string => {
   if (id === "us") return "United States";
-  if (id.startsWith("ba:")) { const p = F.authorities[id.slice(3)]; return p.code === "not named" ? "No authority named in EIA-860M" : `${p.name ?? p.code} (${p.code})${p.grid ? `, ${p.grid}` : ""}`; }
+  if (id.startsWith("ba:")) { const p = F.authorities[id.slice(3)]; return p.code === "not named" ? "No authority named in EIA-860M" : `${p.name && p.name !== p.code ? `${p.name} (${p.code})` : p.code}${p.grid ? `, ${p.grid}` : ""}`; }
   return STATES[id.slice(3)] ?? id.slice(3);
 };
 

@@ -38,8 +38,8 @@ check(/-\$<span data-check="ev\|HI\|npv" data-raw="-2720">2,720</.test(hi), "fau
 // fault 4: a state without a held price says which price is missing, not that a public charger's price is wanted
 const noPower = D.states.map((s) => (s.code === "VT" ? { ...s, power: null } : s));
 const vt = text(draw({ code: "VT" }, noPower));
-check(/The warehouse holds no electricity price for Vermont, so the game has no results to show there\./.test(vt) && !/public charger's price on the left/.test(vt), "fault 4: a state without an electricity price says so in place of the results");
-check(/Type a public charger's price on the left to see the results\./.test(text(draw({ code: "US", v: { homeShare: 50 } }))), "half charged away from home and no public price: the results wait for that price");
+check(/The warehouse holds no electricity price for Vermont, so the game has no results to show there\./.test(vt) && !/public charger's price to see/.test(vt), "fault 4: a state without an electricity price says so in place of the results");
+check(/Type a public charger's price to see the results\./.test(text(draw({ code: "US", v: { homeShare: 50 } }))), "half charged away from home and no public price: the results wait for that price");
 
 // the start prop is for drawing only: the page passes none
 const page = fs.readFileSync(new URL("../app/play/ev/page.tsx", import.meta.url), "utf-8");
