@@ -1,0 +1,229 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Enverus: what it does in the niche: Energy data company that owns Pearl Street Technologies, whose SUGAR and Interconnect software automates interconnection studies for transmission providers and developers (as of 2026-12-21)",
+   "url": "https://pearlstreettechnologies.com/",
+   "said": "Pearl Street’s software solutions SUGAR™ and Interconnect® empower transmission providers, project developers, and other stakeholders to overcome the interconnection backlog. ... By Pearl Street Technologies, a Part of Enverus"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Enverus: is Private, today",
+   "url": "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf",
+   "said": "TO ENVERUS, A BLACKSTONE COMPANY ... completed its previously announced sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Enverus: is owned by Blackstone",
+   "url": "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf",
+   "said": "TO ENVERUS, A BLACKSTONE COMPANY ... completed its previously announced sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone."
+  },
+  {
+   "id": "c2.role",
+   "claim": "GridStrong: what it does in the niche: Sells software that tests the computer models a plant or data center must hand in with its request to connect, before a grid operator does; one of four winners of federal awards for faster connection in December 2026 (as of 2026-12-15)",
+   "url": "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing",
+   "said": "GridStrong is one of four organizations leading projects under the DOE Office of Electricity's SI4Ix initiative. Its Automated Model Quality Testing Platform is in production for data center and power plant interconnection applications. ... Published December 15, 2026 ... Developers and asset owners run the tests before they submit. Regional transmission operators run the same test suites on the applications they receive"
+  },
+  {
+   "id": "c2.status",
+   "claim": "GridStrong: is Private, today",
+   "url": "https://energizecap.com/insights/why-we-invested-in-gridstrong",
+   "said": "Energize Joins $10M Seed Round ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "GridStrong: its named investors include Congruent Ventures, Energize Capital and ENGIE, among others",
+   "url": "https://energizecap.com/insights/why-we-invested-in-gridstrong",
+   "said": "Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE."
+  },
+  {
+   "id": "c2.round",
+   "claim": "GridStrong: its latest funding round is seed, USD 10 million, 2025-09-17, from led by Congruent Ventures, with Energize Capital and ENGIE",
+   "url": "https://energizecap.com/insights/why-we-invested-in-gridstrong",
+   "said": "Sep 17th, 2025 ... Energize Joins $10M Seed Round ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE."
+  },
+  {
+   "id": "c3.role",
+   "claim": "Gridsight: what it does in the niche: Sells software that shows utilities how much their local networks can carry, to connect new demand and small plants faster (as of 2026-12-22)",
+   "url": "https://www.gridsight.ai/",
+   "said": "Gridsight blends real-world physics, data, and AI to show utilities what their networks can carry, where and when. Connect new demand faster ... Utilities are being asked to connect more distributed energy resources"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Gridsight: is Private, today",
+   "url": "https://www.gridsight.ai/newsroom",
+   "said": "Just Announced: Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Gridsight: its named investors include Insight Partners and Airtree",
+   "url": "https://www.gridsight.ai/newsroom",
+   "said": "Gridsight raises $36m in Airtree-backed series B round ... Insight Partners leads Gridsight’s $36M Series B as it expands into the U.S."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Gridsight: its latest funding round is Series B, USD 26 million, 2026-09-01, from led by Insight Partners, with Airtree",
+   "url": "https://www.gridsight.ai/newsroom",
+   "said": "Just Announced: Gridsight Raises $26M Series B ... September 1, 2026 ... Gridsight raises $36m in Airtree-backed series B round ... Insight Partners leads Gridsight’s $36M Series B"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-06: Berkeley Lab reports a pilot at the Midcontinent ISO in which an automated study with SUGAR, the software of Pearl Street Technologies, shortened the study with very high accuracy.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "June 2026 ... MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Berkeley Lab reports a pilot at the Midcontinent ISO in which an automated study with SUGAR, the software of Pearl Street Technologies, shortened the study with very high accuracy.\" is done, and nothing later changed it: It is Berkeley Lab's one-line statement in a list of reforms. The Lab does not say who measured the result.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy ... This brief summary of major reforms is not meant to be exhaustive."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06: More interconnection agreements were processed in 2025 than in any year before at the California ISO, ERCOT, the Southwest Power Pool and the Midcontinent ISO, Berkeley Lab found. Several regions signed a record capacity of new agreements.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "June 2026 ... Interconnection processing volume increased, with record ... capacity of new agreements executed in several regions ... CAISO, ERCOT, SPP, and ... MISO processed more ... interconnection agreements ... (IAs) than any prior year"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"More interconnection agreements were processed in 2025 than in any year before at the California ISO, ERCOT, the Southwest Power Pool and the Midcontinent ISO, Berkeley Lab found. Several regions signed a record capacity of new agreements.\" is done, and nothing later changed it: Berkeley Lab sets it beside low completion rates and long waits: more was processed, and the average time in queues stayed high in most regions.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "Completion rates are generally low; wait times remain long ... The average time projects spent in queues ... remains high in most, but not all, regions."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-06: The Texas grid operator, ERCOT, is not under the jurisdiction of the Federal Energy Regulatory Commission (FERC), so it does not have to follow FERC's Order No. 2023 on connection studies, Berkeley Lab notes.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "June 2026 ... ERCOT is not under FERC ... jurisdiction, and therefore is not required to comply with Order 2023."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"The Texas grid operator, ERCOT, is not under the jurisdiction of the Federal Energy Regulatory Commission (FERC), so it does not have to follow FERC's Order No. 2023 on connection studies, Berkeley Lab notes.\" is done, and nothing later changed it: ERCOT keeps a model of its own, called connect and manage, and goes on automating its studies.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "ERCOT maintains its unique \"Connect and Manage\" model of interconnection, and continues to refine and automate study processes"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-06: The California ISO, ISO New England and the Southwest Power Pool each work with GridUnity to automate the connection process, and the Southwest Power Pool with Hitachi on an artificial intelligence tool for shorter studies, Berkeley Lab reports.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "June 2026 ... CAISO Interconnection Process Enhancements ... Partnered with GridUnity for interconnection process automation and management. ... ISO-NE Focus on Order 2023 compliance ... Partnered with GridUnity for interconnection process automation and management. ... SPP Launched the Consolidated Planning Process ... Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"The California ISO, ISO New England and the Southwest Power Pool each work with GridUnity to automate the connection process, and the Southwest Power Pool with Hitachi on an artificial intelligence tool for shorter studies, Berkeley Lab reports.\" is done, and nothing later changed it: Berkeley Lab lists the partnerships and gives no result for them.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+   "said": "Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation. ... This brief summary of major reforms is not meant to be exhaustive."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-12-03: Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require public utility transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require public utility transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.\" is still open as of 2026-12-03: The bill was signed into law on 3 December 2026, so the year ends on 3 December 2027.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+   "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2022-12-27: Certain offshore projects and projects on federal land may take longer to build and still count as built without a break: up to 10 calendar years after the year construction began, where other plants have four. The IRS says so for the older tax credits, sections 45 and 48.",
+   "url": "https://www.irs.gov/irb/2022-52_IRB",
+   "said": "December 27, 2022 ... placed in service no more than four calendar years after the calendar year during which construction of the qualified facility began ... Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Certain offshore projects and projects on federal land may take longer to build and still count as built without a break: up to 10 calendar years after the year construction began, where other plants have four. The IRS says so for the older tax credits, sections 45 and 48.\" is done, and nothing later changed it: The sentence names the older credits only, sections 45 and 48. It does not say that the ten years hold for the newer ones.",
+   "url": "https://www.irs.gov/irb/2022-52_IRB",
+   "said": "Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-02: Connecting a new power plant was estimated to cost USD 194 per kilowatt (kW) on average for projects that completed their studies, Berkeley Lab found. The average was USD 294 per kW for projects still being studied and USD 671 per kW for those that withdrew. The averages come from studies done from 2018 to 2024 in five areas outside the organized grid markets: PacifiCorp, the Bonneville Power Administration and three Duke Energy utilities.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "said": "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Connecting a new power plant was estimated to cost USD 194 per kilowatt (kW) on average for projects that completed their studies, Berkeley Lab found. The average was USD 294 per kW for projects still being studied and USD 671 per kW for those that withdrew. The averages come from studies done from 2018 to 2024 in five areas outside the organized grid markets: PacifiCorp, the Bonneville Power Administration and three Duke Energy utilities.\" is done, and nothing later changed it: The figures are estimates from the studies, in 2024 dollars, and a plant's final bill can be higher. The developer pays first. In these areas the cost of upgrades to the wider network is often refunded with interest over up to 20 years, but only if the plant begins operating and has paid for all the upgrades, and the interest may not cover the full cost of the money. Those upgrades were 85% of the estimated cost in 2018 to 2024, against 35% in the 2000s.",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf",
+   "said": "should be interpreted as preliminary estimates rather than final, settled amounts. ... realized interconnection costs may exceed the amounts reported here ... are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... The IC can only receive credits if the generator achieves commercial operation, and all network upgrades have been ... completed and paid for by the new generator. ... Although ICs can receive interest on their network upgrades, it may not fully cover their capital carrying costs. ... real $2024-terms/kW ... rising from 35% in ... the 2000s to 85% in"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-03: Entergy Louisiana asked its state regulator to let it build seven new combined cycle gas units of 5,278 MW in all, at about USD 12.9 billion, and three batteries, in the filing that goes with a second new data center of a Meta subsidiary in north Louisiana.",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+   "said": "establishing service to a second new data center to be developed by Evest in north Louisiana. ... Also in March 2026, Entergy Louisiana filed an application with the LPSC for certification to construct seven new combined cycle combustion turbine generation resources totaling 5,278 MW at a total cost of approximately $12.9 billion ... and three battery energy storage systems"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Entergy Louisiana asked its state regulator to let it build seven new combined cycle gas units of 5,278 MW in all, at about USD 12.9 billion, and three batteries, in the filing that goes with a second new data center of a Meta subsidiary in north Louisiana.\" was followed on 2026-12-16: The commission approved the seven units and three batteries on 16 December 2026.",
+   "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+   "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure ... The Commission’s action approves seven additional generation units and three batteries"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-16: Enverus, an energy data and software company backed by Blackstone, took in Grid Strategies, a consultancy in transmission planning and interconnection, which becomes part of its power and renewables team.",
+   "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+   "said": "AUSTIN, Texas (Dec. 16, 2026) - Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Enverus, an energy data and software company backed by Blackstone, took in Grid Strategies, a consultancy in transmission planning and interconnection, which becomes part of its power and renewables team.\" is done, and nothing later changed it: Grid Strategies is now part of Enverus. Enverus says that acquisitions, with the backing of Blackstone, remain its focus.",
+   "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
+   "said": "Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone, acquisitions that continue to enhance energy performance across the ecosystem ... remain our dedicated focus for the future."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-09-01: Gridsight, whose software shows utilities how much their networks can carry, raised a USD 26 million Series B led by Insight Partners.",
+   "url": "https://www.gridsight.ai/newsroom",
+   "said": "Just Announced: Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability ... Gridsight raises $26M to expand its AI-powered grid capacity platform across the US and Australia. ... September 1, 2026 ... Insight Partners leads Gridsight’s $36M Series B as it expands into the U.S."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Gridsight, whose software shows utilities how much their networks can carry, raised a USD 26 million Series B led by Insight Partners.\" is done, and nothing later changed it: The software is made to connect new demand and small plants on local networks.",
+   "url": "https://www.gridsight.ai/",
+   "said": "show utilities what their networks can carry, where and when. Connect new demand faster ... the complexity of the distribution grid is rising ... Utilities are being asked to connect more distributed energy resources"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-08-24: E Source, which serves utilities, bought Aneden Consulting, an engineering firm for connection studies and compliance, whose clients are grid operators, utilities and developers.",
+   "url": "https://www.esource.com/event/e-source-acquires-aneden-consulting-deepen-interconnection-engineering-capabilities",
+   "said": "August 24, 2026 - E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"E Source, which serves utilities, bought Aneden Consulting, an engineering firm for connection studies and compliance, whose clients are grid operators, utilities and developers.\" is done, and nothing later changed it: E Source is a portfolio company of the private equity firm Align Capital Partners. Neither its release nor the seller's lawyers give a price.",
+   "url": "https://www.taftlaw.com/news-events/news/taft-represents-aneden-consulting-in-acquisition-by-e-source/",
+   "said": "Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source, a utilities-focused portfolio company of Align Capital Partners."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-03-04: Enverus agreed to buy Spatial Business Systems, whose software automates the design of substations and power lines for utilities, from the private investment firm Peak Rock Capital. The price was not disclosed.",
+   "url": "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-signs-definitive-agreement-to-sell-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf",
+   "said": "Austin, Texas, March 4, 2026 - An affiliate of Peak Rock Capital (“Peak Rock”), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone. ... automation platform for electric and gas utilities ... with use cases spanning distribution, substation and protection & controls applications"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Enverus agreed to buy Spatial Business Systems, whose software automates the design of substations and power lines for utilities, from the private investment firm Peak Rock Capital. The price was not disclosed.\" was followed on 2026-04-17: The sale was completed on 17 April 2026.",
+   "url": "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf",
+   "said": "April 17, 2026 ... announced today that it has completed its previously announced sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-01-29: Electric Power Engineers, an advisory and engineering firm in Austin, Texas, bought Estudios Electricos, a power systems engineering firm with offices in Argentina, Chile and Colombia.",
+   "url": "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-acquires-estudios-electricos",
+   "said": "AUSTIN, Texas <January 29, 2026> Electric Power Engineers (EPE), a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Electric Power Engineers, an advisory and engineering firm in Austin, Texas, bought Estudios Electricos, a power systems engineering firm with offices in Argentina, Chile and Colombia.\" is done, and nothing later changed it: The firm keeps its own structure, leadership and name; the release gives no price.",
+   "url": "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-acquires-estudios-electricos",
+   "said": "Estudios Eléctricos will continue to operate under its established structure, leadership and regional brand."
+  }
+ ]
+}

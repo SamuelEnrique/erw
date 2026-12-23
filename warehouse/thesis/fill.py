@@ -112,6 +112,11 @@ def press_hosts():
     return PRESS
 
 
+def older_sources(old, url):
+    """The pages an event keeps when it is written again on url: those with a passage, less any whose site is closed to the reader since."""
+    return [s for s in old["sources"] if s.get("passages") and s["url"] != url and not rp.pg.never(s["url"])]
+
+
 def not_primary(url):
     """Why a page is not a primary one, or ""."""
     host = rp.pg.host_of(url)
@@ -456,7 +461,7 @@ def merge(fill, marks, comp=None, year=None, today=None):
             new = {"date": e["date"], "what": e["what"], "kind": e["kind"], "rank": e.get("rank") or 2, "parties": e.get("parties") or "",
                    "sources": [src], "found_by": "chain 975", "lead": "", "day": day, "law": bool(e.get("law")), "read": day, "said": hyphens(e["said"]), "checked": ok}
             if old is not None:
-                new["sources"] += [s for s in old["sources"] if s.get("passages") and s["url"] != e["url"]]
+                new["sources"] += older_sources(old, e["url"])
                 year["events"][year["events"].index(old)] = new
             else:
                 year["events"].append(new)

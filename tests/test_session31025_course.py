@@ -338,6 +338,11 @@ class TermsHosts(unittest.TestCase):
         for u in ("https://www.eia.gov/", "https://www.service.com/", "https://www.police.com/"):      # a host, not the end of a name
             self.assertEqual(fill.rp.pg.never(u), "")
 
+    def test_a_rewritten_event_drops_the_closed_site(self):
+        import fill
+        old = {"sources": [{"url": u, "passages": ["words"]} for u in ("https://www.prnewswire.com/x", "https://www.eia.gov/a", "https://co.example/new")]}
+        self.assertEqual([s["url"] for s in fill.older_sources(old, "https://co.example/new")], ["https://www.eia.gov/a"])
+
     def test_no_store_cell_rests_on_one(self):
         import glob
         import fill
