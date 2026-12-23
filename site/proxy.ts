@@ -99,10 +99,17 @@ export const CLOSED_FILES = /^\/+(seller|battery)\/(.*\/)?[^/]*\.[a-z0-9]+\/*$/i
  * Session 30080 (chain 970): findings/siting_gigawatt.csv and siting_flexible.csv, which carry the Texas commission's
  * transmission charge, held until its permission or the owner's word (tests/test_session4109_public_site.py). */
 export const HELD_FILES = /^\/+(?:(?:findings|board|problems)\/(?:.*\/)?[^/]*(?:batter|storage|seller|game|shoulder)[^/]*\.[a-z0-9]+|findings\/(?:siting_(?:gigawatt|flexible)\.csv|erw_2026_caiso_curtailment_hourly\.csv|erw_2026_research_replication\.py)|findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|problems\/[^/]+\/networks-and-money-e4\.csv|analysis-files\/.*(?:batter|storage|seller|game|shoulder).*\.[a-z0-9]+|analysis-files\/\d{4}-w\d{2}\/.*\.[a-z0-9]+|analysis-files\/gallery\/(?:(?:[^/]*[^a-z/])?(?:pjm|miso|nyiso|isone|nyis|isne)(?:[^a-z/][^/]*)?|watch_dam_awards|watch_spp_regup)\/.*\.[a-z0-9]+|analysis-files\/(?:templates|tables|gallery\/index)\.json|analysis-files\/findings\/(?:.*\/)?[^/]*_(?:1080x1350|1600x900)\.png|network\/story_[^/]*\.json|problems\/(?:.*\/)?[^/]*\.[a-z0-9]+|attention\/(?:.*\/)?[^/]*\.[a-z0-9]+)\/*$/i;
+/** Session 30081 (row C990-2, Samuel's yes of 22 December 2026): a tool's own files open with its page. Each folder below is one
+ * page's; its files answer while that page's line in lib/release.ts says live, and 404 as before while it is in review. An address
+ * with ".." in it is never opened this way. */
+const PAGE_OF_FILES: [RegExp, string][] = [
+  [/^\/+seller\//i, "/cost-of-power/seller"], [/^\/+battery\//i, "/cost-of-power/battery"], [/^\/+board\/s\//i, "/board"]];
 export function closedFile(path: string): boolean {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a malformed escape stays as it is */ }
   const p = plain.split(/[?#]/)[0];
+  const page = p.includes("..") ? undefined : PAGE_OF_FILES.find(([folder]) => folder.test(p))?.[1];
+  if (page && statusOf(page) === "live") return false;
   return CLOSED_FILES.test(p) || HELD_FILES.test(p);
 }
 

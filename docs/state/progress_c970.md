@@ -320,3 +320,6 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   Texas commission's transmission table (`tests/test_session4109_public_site.py`).
 - 03:26 30080, landing 71: those two cards, their pictures and their two CSV files are shut to a visitor, so the rule no longer holds Home and Research.
   The files answered anyone by address until this lands. Question 8 asks whether the charge may be shown.
+- 03:35 30081, **the opening of Batteries and Generators, on `wip/c970-opening`: HELD, it lands only on Samuel's word on the day.** Two lines in
+  `site/lib/release.ts`, two in `tests/open_pages.py`, and row C990-2: a tool's files open with its page and shut with it. It is built on landing
+  71. The day before, merge main into it and gate it.

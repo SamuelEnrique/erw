@@ -11,6 +11,8 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 OPEN = [
+    "/cost-of-power/battery",   # Samuel's yes of 22 December 2026 (session 30081)
+    "/cost-of-power/seller",
     # the owner's instruction of 30 November 2026 (session 11808)
     "/demos",
     "/demos/battery",

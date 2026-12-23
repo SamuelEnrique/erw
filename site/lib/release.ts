@@ -21,9 +21,9 @@ export const RELEASE: Record<string, Status> = {
   // methods notes are in review. Three pages stayed open then: /cost-of-power/battery, /network and /storage. Since
   // session 166 (8 October 2026) those three are in review too: no page is live.
   "/": "review",
-  "/cost-of-power/battery": "review",  // session 166 (the owner's instruction of 8 October 2026): no page is live
+  "/cost-of-power/battery": "live",  // session 30081: open since Samuel opened the site (his yes of 22 December 2026)
   "/cost-of-power/battery/awards": "review",  // session 115: what Texas's storage resources were awarded day-ahead; without its own line it would take the live battery page's status
-  "/cost-of-power/seller": "review",
+  "/cost-of-power/seller": "live",  // session 30081: the same
   // session 145: /cost-of-power/seller/v2 is retired and redirects to /cost-of-power/seller (next.config.ts); its line stays so that an address typed by hand never reads as a page with no status
   "/cost-of-power/seller/v2": "review",  // session 107: version 2 of the seller's tab; without its own line it would take the live tab's status
   "/network": "review",  // session 166: in review

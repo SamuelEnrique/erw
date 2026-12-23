@@ -288,8 +288,11 @@ class TheHeldFiles(unittest.TestCase):
             "const inner = proxy.config.matcher[0].slice(2, -1).replaceAll('/', '\\\\/');"
             "const re = new RegExp(`^(?:\\\\/(_next\\\\/data\\\\/[^/]{1,}))?(?:\\\\/(${inner}))(\\\\.json|\\\\.rsc|\\\\.segments\\\\/.+\\\\.segment\\\\.rsc)?[\\\\/#\\\\?]?$`);"
             f"const closed = {json.dumps(closed)}; const opened = {json.dumps(opened)};"
+            "const rel = await import('./lib/release.ts'); const kept = { ...rel.RELEASE };"   # session 30081: closed is what they are while their pages are in review
+            "for (const p of ['/cost-of-power/battery', '/cost-of-power/seller', '/board']) rel.RELEASE[p] = 'review';"
+            "const shut = closed.map((p) => [p, proxy.visitorGets(p), proxy.reviewerGets(p), re.test(p)]); Object.assign(rel.RELEASE, kept);"
             "console.log(JSON.stringify({"
-            "  closed: closed.map((p) => [p, proxy.visitorGets(p), proxy.reviewerGets(p), re.test(p)]),"
+            "  closed: shut,"
             "  opened: opened.map((p) => [p, proxy.visitorGets(p)]),"
             "  pages: ['/research', '/research/card/gas_sets_price', '/board', '/learn/problems/storage-and-taxes'].map((p) => [p, proxy.visitorGets(p)]),"
             "}));")

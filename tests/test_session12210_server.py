@@ -172,8 +172,11 @@ class TheClosedFiles(unittest.TestCase):
             "  '/seller/prices/ercot_2025.json', '/battery/erw_2026_battery_dispatch.csv', '/battery/erw_2026_battery_replication.py',"
             "  '/Seller/erw_2026_generator_hourly.csv', '/BATTERY/erw_2026_battery_dispatch.csv', '//seller/erw_2026_generator_hourly.csv', '/%73eller/erw_2026_generator_hourly.csv'];"
             "const open = ['/fonts/Inter-Variable.ttf', '/brand/erw-favicon.svg', '/cost-of-power/battery/months.csv', '/llms.txt', '/favicon.ico', '/grid/erw_2026_grid_replication.csv'];"
+            "const rel = await import('./lib/release.ts'); const kept = { ...rel.RELEASE };"   # session 30081: closed is what they are while their pages are in review
+            "for (const p of ['/cost-of-power/battery', '/cost-of-power/seller', '/board']) rel.RELEASE[p] = 'review';"
+            "const shut = closed.map((p) => [p, proxy.visitorGets(p), proxy.reviewerGets(p), re.test(p)]); Object.assign(rel.RELEASE, kept);"
             "console.log(JSON.stringify({"
-            "  closed: closed.map((p) => [p, proxy.visitorGets(p), proxy.reviewerGets(p), re.test(p)]),"
+            "  closed: shut,"
             "  open: open.map((p) => [p, proxy.visitorGets(p), re.test(p)]),"
             "  customer: proxy.visitorGets('/battery/customer'), seller: proxy.visitorGets('/cost-of-power/seller'),"
             "}));")
