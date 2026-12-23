@@ -21,3 +21,19 @@ export function readAgain(read, wait, now = Date.now) {
     return doc;
   };
 }
+
+/** Session 30093: whether a key's figure comes from the hourly network file, alone or inside a derived answer (calc|...). */
+export const fromNetFile = (check) => /(^|\|)(net|netsnap)[|~]/.test(check);
+
+/**
+ * Session 30093: the figure to hold a page against. A page keeps the file it read for up to an hour (revalidate HOURLY) and EIA
+ * revises hours, so when the file is rebuilt during a run the page can hold the build the run began with and the check the newer
+ * one (13:07 UTC, 23 December 2026: 1 MW on one tie). The current build is asked first; only where the page differs from it is
+ * the run's first build asked, and only a figure equal to that one takes its place. {t, atStart}: atStart says which was used.
+ */
+export async function netFigure(raw, current, first) {
+  const equal = (t) => t !== undefined && t !== null && Number.isFinite(Number(raw)) && raw !== "" && Math.abs(Number(t) - Number(raw)) < 1e-9 * Math.max(1, Math.abs(Number(t)));
+  if (equal(current)) return { t: current, atStart: false };
+  const t = await first();
+  return equal(t) ? { t, atStart: true } : { t: current, atStart: false };
+}

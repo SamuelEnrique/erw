@@ -43,11 +43,33 @@ class NetHour(unittest.TestCase):
             "held": 1, "gap": None, "later": 95019, "never": None, "none": None, "once": [1, 1], "twice": [2, 2], "dropped": 49575, "unknown": None,
             "asked": ["2026-12-21T04:00:00Z", "2026-12-20T04:00:00Z"]})
 
+    @unittest.skipUnless(shutil.which("node"), "node is not here")
+    def test_a_page_may_hold_the_build_the_run_began_with_and_no_other_figure(self):
+        code = """
+import { fromNetFile, netFigure } from "./net-hour.mjs";
+let asked = 0;
+const first = async () => { asked++; return 310; };
+console.log(JSON.stringify({
+  now: await netFigure("311", 311, first), none: asked,
+  start: await netFigure("310", 311, first), other: await netFigure("312", 311, first), empty: await netFigure("", 311, async () => 0),
+  gone: await netFigure("310", undefined, first), never: (await netFigure("310", undefined, async () => undefined)).atStart,
+  keys: ["net|tie|SWPP|AECI|h", "netsnap|PJM|demand_mw|h", "calc|pct|net~import~SWPP~h|series~x", "series|eia930_all_demand|net_x|h", "calc|diff|series~planet~x|y"].map(fromNetFile),
+}));
+"""
+        r = subprocess.run(["node", "--input-type=module", "-e", code], cwd=SCRIPTS, capture_output=True, text=True, encoding="utf-8", timeout=60)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(json.loads(r.stdout), {
+            "now": {"t": 311, "atStart": False}, "none": 0, "start": {"t": 310, "atStart": True}, "other": {"t": 311, "atStart": False},
+            "empty": {"t": 311, "atStart": False}, "gone": {"t": 310, "atStart": True}, "never": False,
+            "keys": [True, True, True, False, False]})
+
     def test_the_check_uses_it(self):
         cv = (SCRIPTS / "check-values.mjs").read_text(encoding="utf-8")
-        self.assertIn('import { netHour, readAgain } from "./net-hour.mjs";', cv)
+        self.assertIn('import { fromNetFile, netFigure, netHour, readAgain } from "./net-hour.mjs";', cv)
+        self.assertIn("netFirst = await netFile()", cv)
+        self.assertIn("finally { netFixed = null; }", cv)
         self.assertIn("return netHour(recentOf(await netFile()), p[3]", cv)
-        self.assertIn("async () => recentOf(await netFileAgain())", cv)
+        self.assertIn("async () => (netFixed ? undefined : recentOf(await netFileAgain()))", cv)
 
 
 if __name__ == "__main__":
