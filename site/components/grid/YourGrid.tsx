@@ -261,7 +261,10 @@ function Clean({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
           <div className="text-xs text-muted">The latest hour EIA has estimated ({local(last.ts_utc, g.tz)})</div>
           <div className="text-3xl tabular-nums"><N t={T} r={last} /></div>
           <div className="mb-2 text-xs text-muted">kg of CO2 per MWh generated here, an average over all the power made</div>
-          <div className="tabular-nums"><N t={T} r={dem} /> <span className="text-xs text-muted">kg CO2 per MWh used here (imports counted at EIA&apos;s estimate)</span></div>
+          {/* session 30033 (row C990-18): a grid with no estimate for the hour read "none kg CO2 per MWh used here" */}
+          {dem
+            ? <div className="tabular-nums"><N t={T} r={dem} /> <span className="text-xs text-muted">kg CO2 per MWh used here (imports counted at EIA&apos;s estimate)</span></div>
+            : <div className="text-xs text-muted" data-no-demand-intensity="1">EIA has no estimate yet for the power used here in that hour, imports counted.</div>}
         </div>
         <div className="min-w-0">
           <LineChart lines={[{ label: "Of generation", color: "accent", points: gen.filter((r) => Date.parse(r.ts_utc) > lt - 24 * H).map((r) => ({ t: Date.parse(r.ts_utc) / 1000, v: r.value })) }]}

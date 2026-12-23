@@ -396,7 +396,9 @@ function Compare({ sc, names, dcNames, P, P2 }: { sc: Record<View, Scn>; names: 
                   const why = l.why?.(res, x[p]) ?? null;
                   // fault 11: a short word in the cell, the reason in its hover (a long reason widened the table past its column)
                   if (v === null) return <td key={p} className={`${cls} italic text-muted`} data-cell={`${p}|${l.key}`}><span className="cursor-help border-b border-dotted border-muted" title={why ?? "not held"}>{l.key === "sev" && x[p].tech !== "natural_gas" ? "none" : "not held"}</span></td>;
-                  return <td key={p} className={cls} data-cell={`${p}|${l.key}`}><Num check={`${inputsKey(x[p])}|${l.figure}`} raw={v}>{displayOf(l.figure, v)}</Num></td>;
+                  return <td key={p} className={cls} data-cell={`${p}|${l.key}`}><Num check={`${inputsKey(x[p])}|${l.figure}`} raw={v}>{displayOf(l.figure, v)}</Num>
+                    {/* session 30033 (row C990-17): a plant's total said nothing of the tax it leaves out; the datacenter's cell did */}
+                    {l.key === "pvtax" && !res.property.held ? <span className="block whitespace-normal text-xs italic text-muted" data-left-out="property" title="Property tax is not included: its rates are each locality's. Type the locality's own rate to add it.">without property tax</span> : null}</td>;
                 })}
               </tr>
             ))}
