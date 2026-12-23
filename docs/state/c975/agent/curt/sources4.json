@@ -2770,24 +2770,34 @@
   "publisher": "Rondo Energy",
   "read": "2026-12-21",
   "said": [
-   "The fashion company is also making an investment in Rondo and joining Rondo's Strategic Investor Advisory Board (SIAB).",
-   "ALAMEDA, Calif., June 19, 2024 ... The fashion company is also making an investment in Rondo and joining Rondo's Strategic Investor Advisory Board (SIAB)."
+   "The fashion company is also making an investment in Rondo and joining Rondo's Strategic Investor Advisory Board (SIAB)."
   ],
   "claims": [
-   "Rondo Energy, status: Private",
-   "Rondo Energy, round: Strategic investment, amount not disclosed, June 2024, from H&M Group (dated 2024-06-19)"
+   "Rondo Energy, status: Private"
   ]
  },
- "S174": {
-  "url": "https://www.prnewswire.com/news-releases/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization-301901797.html",
+ "S219": {
+  "url": "https://www.rondo.com/news-press/rondo-energy-secures-60-million-from-global-giants-and-leading-climate-investors-to-speed-industrial-decarbonization",
   "title": "",
   "publisher": "Rondo Energy",
-  "read": "2026-12-21",
+  "read": "2026-12-23",
   "said": [
-   "The financing brings together funding from current Rondo investors Breakthrough Energy Ventures, Energy Impact Partners, SCG, and TITAN, industrial leaders including Microsoft's Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, and climate investors SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr."
+   "August 16, 2023 ... The financing brings together funding from current Rondo investors Breakthrough Energy Ventures, Energy Impact Partners, SCG, and Titan, industrial leaders including Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, and climate investors SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr."
   ],
   "claims": [
-   "Rondo Energy, owner: named investors: Breakthrough Energy Ventures, Energy Impact Partners, SCG, TITAN, Microsoft's Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, SEEIT and John Doerr"
+   "Rondo Energy, owner: named investors: Breakthrough Energy Ventures, Energy Impact Partners, SCG, Titan, Microsoft’s Climate Innovation Fund, Rio Tinto, SABIC, Aramco Ventures, SDCL Energy Efficiency Income Trust (SEEIT) and John Doerr"
+  ]
+ },
+ "S220": {
+  "url": "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy",
+  "title": "",
+  "publisher": "Rondo Energy",
+  "read": "2026-12-23",
+  "said": [
+   "June 19, 2024 H&M Group invests in Rondo Energy to further strengthen their climate strategy ... The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB)."
+  ],
+  "claims": [
+   "Rondo Energy, round: Strategic investment, amount not disclosed, June 2024, from H&M Group (dated 2024-06-19)"
   ]
  },
  "S175": {

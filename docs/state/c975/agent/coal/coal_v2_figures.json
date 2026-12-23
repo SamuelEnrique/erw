@@ -2465,6 +2465,63 @@
    "times": 0.001,
    "from": "2026-10-01",
    "to": "2026-10-31"
+  },
+  {
+   "name": "mw_martin",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6146",
+     "6146.0"
+    ],
+    "generator_id": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "name": "mw_oak",
+   "t": "T4",
+   "table": "eia860m_operating_generators",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "6180",
+     "6180.0"
+    ],
+    "generator_id": [
+     "OG1",
+     "OG2"
+    ]
+   }
+  },
+  {
+   "name": "schiller",
+   "t": "T5",
+   "table": "eia860m_retired_generators_all",
+   "by": "all",
+   "how": "sum",
+   "column": "net_summer_mw",
+   "where": {
+    "technology": "Conventional Steam Coal",
+    "plant_id": [
+     "2367",
+     "2367.0"
+    ],
+    "retirement_date": [
+     "2025-10-01"
+    ]
+   }
   }
  ],
  "sums": [
@@ -3905,22 +3962,6 @@
    }
   },
   {
-   "name": "war_kwn",
-   "figure": "867",
-   "what": "the same, USD a kW, net",
-   "how": "a/(b*1000)",
-   "in": {
-    "a": [
-     156000000,
-     "S38"
-    ],
-    "b": [
-     180,
-     "S38"
-    ]
-   }
-  },
-  {
    "name": "mit_kw",
    "figure": "245",
    "what": "cost of Mitchell Unit 2's cooling tower, USD a kW",
@@ -3997,22 +4038,6 @@
     "b": [
      1032,
      "S44"
-    ]
-   }
-  },
-  {
-   "name": "ala_lo",
-   "figure": "6.9",
-   "what": "1.25 GW at the agency's cost with 30 percent captured, USD billion",
-   "how": "a*b/1000",
-   "in": {
-    "a": [
-     5520,
-     "S44"
-    ],
-    "b": [
-     1.25,
-     "S98"
     ]
    }
   },
@@ -4610,6 +4635,265 @@
      "S39"
     ]
    }
+  },
+  {
+   "name": "eia5",
+   "figure": "3,240",
+   "what": "the five plants the agency names under federal orders in 2025, MW",
+   "how": "a+b+c+d+e",
+   "in": {
+    "a": [
+     1331,
+     "S42"
+    ],
+    "b": [
+     670,
+     "S42"
+    ],
+    "c": [
+     722,
+     "S42"
+    ],
+    "d": [
+     90,
+     "S42"
+    ],
+    "e": [
+     427,
+     "S42"
+    ]
+   }
+  },
+  {
+   "name": "plan_pc",
+   "figure": "51",
+   "what": "the capacity under orders, percent of the 6.4 GW planned to close in 2026",
+   "how": "100*a/(b*1000)",
+   "in": {
+    "a": [
+     "left26"
+    ],
+    "b": [
+     6.4,
+     "S47"
+    ]
+   }
+  },
+  {
+   "name": "cap_cap",
+   "figure": "2.8",
+   "what": "a new coal plant over a new gas plant, each with 95 percent captured, cost a kW, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     7770,
+     "S44"
+    ],
+    "b": [
+     2824,
+     "S44"
+    ]
+   }
+  },
+  {
+   "name": "vst_tx",
+   "figure": "4,165",
+   "what": "Martin Lake and Oak Grove, MW",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "mw_martin",
+     "all"
+    ],
+    "b": [
+     "mw_oak",
+     "all"
+    ]
+   }
+  },
+  {
+   "name": "bw_pc",
+   "figure": "53",
+   "what": "Base Electron's part of the rise in Babcock & Wilcox's revenue, January to September 2026, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     209.5,
+     "S80"
+    ],
+    "b": [
+     398.2,
+     "S80"
+    ]
+   }
+  },
+  {
+   "name": "who38",
+   "figure": "1,206.2",
+   "what": "whole cost of the four jobs of S38, USD million",
+   "how": "(a+b+c+d)/1000000",
+   "in": {
+    "a": [
+     819900000,
+     "S38"
+    ],
+    "b": [
+     190375155,
+     "S38"
+    ],
+    "c": [
+     156000000,
+     "S38"
+    ],
+    "d": [
+     39962500,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "who53",
+   "figure": "554.8",
+   "what": "whole cost of the six jobs of S53, USD million",
+   "how": "(a+b+c+d+e+g)/1000000",
+   "in": {
+    "a": [
+     187300000,
+     "S53"
+    ],
+    "b": [
+     87700000,
+     "S53"
+    ],
+    "c": [
+     97821001,
+     "S53"
+    ],
+    "d": [
+     99827232,
+     "S53"
+    ],
+    "e": [
+     73630000,
+     "S53"
+    ],
+    "g": [
+     8547407,
+     "S53"
+    ]
+   }
+  },
+  {
+   "name": "who110",
+   "figure": "1,250.4",
+   "what": "whole cost of the twelve jobs of S110, USD million",
+   "how": "(a+b+c+d+e+g+h+i+j+k+l+m)/1000000",
+   "in": {
+    "a": [
+     362400000,
+     "S110"
+    ],
+    "b": [
+     158600000,
+     "S110"
+    ],
+    "c": [
+     115719000,
+     "S110"
+    ],
+    "d": [
+     83443088,
+     "S110"
+    ],
+    "e": [
+     74536000,
+     "S110"
+    ],
+    "g": [
+     76579000,
+     "S110"
+    ],
+    "h": [
+     72673513,
+     "S110"
+    ],
+    "i": [
+     70000000,
+     "S110"
+    ],
+    "j": [
+     69691006,
+     "S110"
+    ],
+    "k": [
+     57725674,
+     "S110"
+    ],
+    "l": [
+     60550284,
+     "S110"
+    ],
+    "m": [
+     48500000,
+     "S110"
+    ]
+   }
+  },
+  {
+   "name": "who",
+   "figure": "3,011.5",
+   "what": "whole cost of the 22 jobs, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "who38"
+    ],
+    "b": [
+     "who53"
+    ],
+    "c": [
+     "who110"
+    ]
+   }
+  },
+  {
+   "name": "who_pc",
+   "figure": "32",
+   "what": "the federal part of it, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "fed_all"
+    ],
+    "b": [
+     "who"
+    ]
+   }
+  },
+  {
+   "name": "who_rest",
+   "figure": "2,061.5",
+   "what": "what is left for others to pay, USD million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "who"
+    ],
+    "b": [
+     "fed_all"
+    ]
+   }
+  },
+  {
+   "name": "who_restb",
+   "figure": "2.1",
+   "what": "the same, USD billion",
+   "how": "a/1000",
+   "in": {
+    "a": [
+     "who_rest"
+    ]
+   }
   }
  ],
  "counts": [
@@ -4628,17 +4912,25 @@
  ],
  "answers": [
   {
-   "said": "They carry no figure, because no page of the court",
-   "why": "Looked on 22 December 2026 at the claims agent's case page (docket and sale lists come back empty), the plant's site and the Colorado commission (both shut to an automated reader), and Xcel's filings to 29 October: none gives the sale or the settlement.",
+   "said": "Centralia's does not say so",
+   "why": "Read S9 whole on 22 and 23 December 2026: it tells TransAlta to keep the unit available and to follow the coordinator's orders; it has no word on economic dispatch or on the hours necessary.",
    "words": [
-    "sale order",
-    "Sale Hearing",
-    "approved the sale",
-    "Pleasants Power Generation",
-    "Comanche 2 settlement",
-    "Comanche Unit 2 settlement"
+    "economic dispatch",
+    "during the hours necessary",
+    "during hours necessary"
    ],
-   "seen": {}
+   "seen": {
+    "S4": "holds the clause for its own unit, not for Centralia",
+    "S5": "holds the clause for its own unit, not for Centralia",
+    "S6": "holds the clause for its own unit, not for Centralia",
+    "S7": "holds the clause for its own unit, not for Centralia",
+    "S8": "holds the clause for its own unit, not for Centralia",
+    "S15": "holds the clause for its own unit, not for Centralia",
+    "S55": "holds the clause for its own unit, not for Centralia",
+    "S101": "holds the clause for its own unit, not for Centralia",
+    "S103": "holds the clause for its own unit, not for Centralia",
+    "S24": "the dispatch of gas plants of the Tennessee Valley Authority"
+   }
   },
   {
    "said": "The pages do not say which units that is",

@@ -1,0 +1,12 @@
+{
+ "kept": 2,
+ "dropped": [
+  {
+   "id": "c1.status",
+   "claim": "Rondo Energy: is Private, today",
+   "mark": "wrong",
+   "why": "The page is of 19 June 2024 and never says that Rondo is private; it says only that H&M Group is making an investment in it, which cannot show the status today, two and a half years later. No listing or sale was seen among the press releases in Rondo's newsroom, and its home page (https://www.rondo.com/), read on 23 December 2026, speaks of \"Rondo's Investors\" and no listing, so the claim may well be so, but by inference and not from this page."
+  }
+ ],
+ "pointers": []
+}
