@@ -2,9 +2,9 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 03:14 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 03:24 UTC, 23 December)
 
-**Where it stands.** One report is ready to show: LNG. Home solar has the scores but cites sites you ruled out. Renewable gas is @@RNG@@. Time to connect and curtailment ended at 7.5 and 7.5:
+**Where it stands.** One report is ready to show: LNG. Home solar has the scores but cites sites you ruled out. Renewable gas stands at 7.5 and 7.5 on its fifth version; the sixth and last is being written. Time to connect and curtailment ended at 7.5 and 7.5:
 every last reader would show them, none found a blocking fault, and they cite no site you ruled out. **Whether 7.5 is good enough to show, though not to sell, is yours to say: it would add three reports.**
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
