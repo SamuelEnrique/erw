@@ -250,3 +250,6 @@ Each can be undone with one commit, or as said.
 66. **The value check waits 65 seconds and reads the hourly network file once more when a page holds an hour newer than its copy.** Gate 33 failed on one
     figure (PJM, 95,019, 23 December 04:00 UTC): the store's cache keeps a copy for 60 seconds, and the file was replaced at 06:06:20, as the page was
     read. The file itself held 95,019. The page must still equal the file. In landing 33 (session 30089). Undone by one revert.
+67. **Landing 32 goes to main inside landing 33.** GitHub did not pass 32 at 06:14: with the tests in batches, two modules could not import the `erw` package,
+    which is not installed there; in one process an earlier module had always added its folder. The batch runner now adds it (session 30090), shown to fail
+    before and pass after on this machine with the package taken off the path. 33 holds 32's commits, so one gate and one check serve both.

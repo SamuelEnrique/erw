@@ -339,3 +339,5 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   first there with the tests four at a time.
 - 06:14 Gate 33 failed on one hour the hourly network file had just gained, no fault of the branch (decision 66); 30089 mends the check, in landing 33,
   gated again. The driver runs again from 32, to 75.
+- 06:23 GitHub did not pass landing 32 (two modules without the `erw` package's folder, decision 67); mended in landing 33 (30090), which now carries 32. Its
+  gate runs from 06:23. `runs/c970/hand33.sh` pushes 33 when it is clean, starts gate 34 and hands over to the driver (33 to 75).
