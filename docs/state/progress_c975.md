@@ -5,16 +5,18 @@ by 4 January 2027. Branch `wip/c975-thesis-store` only, worktree `erw-c975`, fro
 `origin/wip/c950-thesis` merged in. Nothing lands from this window and no file under `site/` is changed. Model spend:
 USD 0 (no model API called, no paid report run; the fillers, readers and writers are agents of this session).
 
-**Stopped at 02:36, 23 December, by the account's weekly usage limit.** It resets on 25 December at 22:00 UTC (14:00 in Los Angeles), and no agent runs
-before then. Nothing on disk was lost. Finished: uranium, time to connect, curtailment, renewable gas, crude (four versions each). What waits, in order:
+**Stopped at 03:38, 23 December, on Samuel's word of 22 December, evening:** question 6 first, then renewable gas alone (two more versions, two readers each), then stop. No new niche, no wake-up set.
+All of it is done. Nothing is running. What was set aside, and waits for his word:
 
-| Niche | Next step |
+| Niche | Where it stands |
 |---|---|
-| queue (version 4, the last) | 18 of the proof's 20 cells are in the store. `queue/right4pb.md` to an editor (one event refused: 46 of the 52 exits show a request, three an uncured fault, three no reason), its marks, `answer4.md`, two strangers |
-| diesel (version 3 of 4) | Written, and the check is clean at about 7,690 words; its editor wanted to cut to 7,500. `course.sh diesel` gives the proof reader's task |
-| coal (version 3 of 4) | `coal/look3.md` was under way and left no file: start it again. The corrected closings table is `runs/c975/tables_coal/eia860m_operating_generators.csv` (EIA's November issue, with `planned_retirement_year`; made by `runs/c975/build_860m_nov.py`): section 5 and page one are to be summed again on it |
-| renewable gas | Only the corrected copy: the small fill `rng/gather4r.json` was not begun (what it takes: verdicts `rng_v4_a.md`, `rng_v4_b.md`), then `extra.py rng 4 r`, marks, `rng_v4_after.md` |
-| uranium, coal, crude, LNG and others | Releases on PR Newswire moved to the companies' own pages (question 6) |
+| queue (version 4, unscored) | Written without GridTracker. 18 of the proof's 20 cells are in the store. `queue/right4pb.md` is the next task (46 of the 52 exits show a request, three an uncured fault, three no reason), then `answer4.md` and two strangers |
+| diesel (version 3, unscored) | Written, the check is clean at about 7,690 words. `course.sh diesel` gives the next task |
+| coal (version 3 not begun) | `coal/look3.md`, from the start. The corrected closings table is `runs/c975/tables_coal/eia860m_operating_generators.csv` (EIA's November issue, with `planned_retirement_year`; made by `runs/c975/build_860m_nov.py`): section 5 and page one are to be summed again on it |
+| pellets, home solar, EV, geothermal, uranium | Their reports still cite pages question 6 rules out; the stores do not. Each needs a mend on the cleaned store |
+
+**Question 6's tools:** `docs/state/c975/terms_move.py make NICHE` (cells carried to the page in `terms/map.json`), `fill.py check`, a second reader by `terms/reader.md`, `fill.py merge`, `terms_move.py drop NICHE`.
+A course past four versions: `course.py --passes N`.
 
 **If this window stops here:** (00:19, 23 December, Samuel's word to go on: parts D, E and F) Reports now go by chain 995's course, as one command:
 `bash docs/state/c975/course.sh KEY [KEY ...]` takes what is answered and names the tasks that wait, one line each (`TASK file -> answer`): hand each task
@@ -94,3 +96,4 @@ A try counts toward the five when two readers read it: a rehearsal and a report 
 | 23:51 | 31033 | Crude 3 read, 7 and 6.5: its last version is being gathered for. Queue 3, renewable gas 3 and uranium 4 are being mended on their proofs (16, 17 and 19 entries), with the page facts gathered and marked first. Renewable gas's first finding may turn round: small refinery exemptions of 2025 free about 95 million credits against the shortfall of 4.7 million. Diesel 2 is with its proof reader; coal 2 and curtailment 4 are being written. The thesis tests exit 0 in four parts |
 | 00:19 | 31034 | Scores: uranium 4 at 6.5 and 7.5 (its course ends, best version 3); queue 3 and renewable gas 3 at 7.5 and 6.5; diesel 2 at 6.5 and 7. Three changes. A sentence that says a thing is absent is now searched for by code in the whole saved pages (`search_pages.py`): two reports lost a reader to one such sentence each. Kpler's terms bar any automated reader: its 28 entries left the stores. The terms of 76 publishers were read (`terms_read.md`): twenty more bar one, 249 cells; the page reader no longer asks them, the editors move each release to the company's own page, and question 6 on Samuel's page asks about the rest. Thesis tests exit 0 in four parts at 00:12 |
 | 02:36 | 31035 | Last versions read: time to connect 7.5, 7.5; curtailment 7.5, 7.5; renewable gas 7.5, 7.5 (all SHOW, no blocking fault); crude 7, 6.5. Coal 2 at 6.5, 6.5. Corrected copies of time to connect and curtailment, checked clean, not read again. EIA-860M: the year of a planned closing was lost where EIA prints no month (seven coal units, 4.1 GW): mended, landing row C975-16. The Rotterdam diesel price left out (Reuters'). Stopped by the weekly usage limit |
+| 03:38 | 31036 | Samuel's ruling on question 6 carried out: 47 cells moved to the companies' own pages and marked right by a second reader, 107 entries dropped, no cell of any store on a barred site. LNG's report is clear to show (`agent/lng/lng_v4_clear.md`). Letter to GridTracker drafted, not sent. Renewable gas 5 and 6 at 7.5, 7.5 each: stopped. Thesis tests: four parts, exit 0 (374, 424, 218, 260 passed) |

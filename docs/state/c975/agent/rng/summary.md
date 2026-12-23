@@ -1,6 +1,6 @@
 # Renewable natural gas for transport (D3 RINs): the course
 
-4 versions were read and no version has two readers at 8. The one to show: `docs/state/c975/agent/rng/rng_v4_full.md`.
+6 versions were read and no version has two readers at 8. The one to show: `docs/state/c975/agent/rng/rng_v6_full.md`.
 
 | Version | Reader a | Reader b |
 |---|---|---|
@@ -8,6 +8,8 @@
 | 2 | 6.5, not yet | 7.5, show |
 | 3 | 7.5, show | 6.5, not yet |
 | 4 | 7.5, show | 7.5, show |
+| 5 | 7.5, show | 7.5, show |
+| 6 | 7.5, show | 7.5, show |
 
 ## What it took
 
@@ -34,10 +36,22 @@
 | look4.md | 243,423 | 42,805 | 6,805,583 | 0 | 0.2 | 4.91 |
 | mark4.md | 219,311 | 14,232 | 1,839,359 | 0 | 0.04 | 1.61 |
 | mark4b.md | 231,457 | 2,668 | 904,914 | 0 | 0.01 | 0.29 |
-| mend4.md | 313,029 | 105,209 | 11,436,284 | 0 | 0.67 | 8.53 |
+| mend4.md | 0 | 105,209 | 11,436,284 | 0 | 0.68 | 8.53 |
 | mark4p.md | 283,966 | 10,025 | 2,674,064 | 0 | 0.1 | 2.0 |
 | read4a.md | 245,816 | 24,278 | 2,519,942 | 8 | 0.08 | 2.07 |
 | read4b.md | 269,403 | 32,850 | 3,405,217 | 18 | 0.12 | 2.53 |
-| **All 25 measured** | 6,667,754 | 957,245 | 118,465,837 | 216 | 4.08 | 84.45 |
+| look5.md | 247,815 | 25,219 | 2,430,526 | 0 | 0.09 | 2.08 |
+| mark5.md | 121,267 | 6,206 | 660,500 | 0 | 0.02 | 0.74 |
+| mend5.md | 181,786 | 65,229 | 5,577,560 | 0 | 0.2 | 3.75 |
+| read5a.md | 293,286 | 25,328 | 2,983,046 | 18 | 0.07 | 2.41 |
+| read5b.md | 237,920 | 21,254 | 2,286,545 | 19 | 0.08 | 1.93 |
+| look6.md | 322,237 | 26,491 | 4,155,615 | 0 | 0.12 | 2.81 |
+| mark6.md | 120,016 | 7,669 | 671,000 | 0 | 0.02 | 0.77 |
+| mark6b.md | 123,365 | 1,443 | 364,812 | 0 | 0.0 | 0.12 |
+| mark6c.md | 125,766 | 868 | 374,044 | 0 | 0.0 | 0.1 |
+| mend6.md | 231,799 | 59,571 | 5,004,892 | 0 | 0.16 | 3.4 |
+| read6a.md | 276,321 | 23,724 | 3,271,044 | 18 | 0.08 | 2.36 |
+| read6b.md | 259,402 | 21,058 | 2,143,235 | 17 | 0.07 | 2.0 |
+| **All 37 measured** | 8,895,705 | 1,241,305 | 148,388,656 | 288 | 5.00 | 106.92 |
 
 Nothing was charged. The last column prices the same tokens at claude-opus-5-5's rates in warehouse/config/model_prices.yaml.
