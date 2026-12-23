@@ -5393,26 +5393,38 @@
       "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue 4",
+      "by": "second reader, queue 4b",
       "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova.",
    "checked": {
-    "by": "second reader, queue 4",
+    "by": "second reader, queue 4b",
     "day": "2026-12-23"
    },
    "state": {
-    "is": "not known"
+    "is": "followed",
+    "date": "2026-03-31",
+    "what": "It closed a USD 28 million Series A led by Energy Impact Partners, its news page reports under 31 March 2026.",
+    "pages": [
+     "https://thinklabs.ai/news?58806ce6_page=2"
+    ],
+    "said": "March 31, 2026 Nvidia-backed ThinkLabs AI raises $28 million to tackle a growing power grid crunch ThinkLabs AI, a startup building artificial intelligence models that simulate the behavior of the electric grid, announced today that it has closed a $28 million Series A financing round led by Energy Impact Partners (EIP)",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, queue 4b",
+     "day": "2026-12-23"
+    }
    }
   }
  ],
@@ -5489,7 +5501,6 @@
  ],
  "passes": [],
  "gaps": [
-  "2024-05-09 ThinkLabs AI came out of General Electric (GE). Its: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

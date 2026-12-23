@@ -3957,7 +3957,7 @@
     ],
     "b": [
      205,
-     "S38"
+     "S36"
     ]
    }
   },
@@ -4912,7 +4912,7 @@
  ],
  "answers": [
   {
-   "said": "Centralia's does not say so",
+   "said": "Centralia's does not say so in its own words",
    "why": "Read S9 whole on 22 and 23 December 2026: it tells TransAlta to keep the unit available and to follow the coordinator's orders; it has no word on economic dispatch or on the hours necessary.",
    "words": [
     "economic dispatch",
@@ -4929,6 +4929,10 @@
     "S55": "holds the clause for its own unit, not for Centralia",
     "S101": "holds the clause for its own unit, not for Centralia",
     "S103": "holds the clause for its own unit, not for Centralia",
+    "S28": "the law's own rule for such orders, as the court quotes it",
+    "S45": "the Schahfer order",
+    "S60": "the Craig order",
+    "S64": "how AEP runs its plants",
     "S24": "the dispatch of gas plants of the Tennessee Valley Authority"
    }
   },
