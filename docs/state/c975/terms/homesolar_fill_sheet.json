@@ -1,0 +1,73 @@
+{
+ "key": "homesolar",
+ "niche": "Home solar after the federal tax credit",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "Aurora Solar: its latest funding round is Series D, USD 200 million, 2022-02-28, from Coatue and Energize Ventures (leads), Fifth Wall, ICONIQ, Lux Capital, Emerson Collective",
+   "url": "https://aurorasolar.com/blog/raising-a-series-d-to-gear-up-for-solars-extraordinary-growth/",
+   "said": "we’ve raised a $200 million Series D funding"
+  },
+  {
+   "id": "c2.role",
+   "claim": "OpenSolar: what it does in the niche: Free software with which more than 25,000 solar installers design and sell systems, in over 160 countries (as of 2025-10-02)",
+   "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+   "said": "a software platform serving more than 25,000 solar installer businesses in over 160 countries"
+  },
+  {
+   "id": "c2.status",
+   "claim": "OpenSolar: is Private, today",
+   "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+   "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "OpenSolar: its named investors include Titanium Ventures, Google and 2150 Sustainability Fund",
+   "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+   "said": "announced new equity financing from leading technology investors including Titanium Ventures, Google, 2150 Sustainability Fund, and other investors"
+  },
+  {
+   "id": "c2.round",
+   "claim": "OpenSolar: its latest funding round is equity round, USD 20 million, 2025-10-02, from Titanium Ventures, Google, 2150 Sustainability Fund, others",
+   "url": "https://www.opensolar.com/post/news/opensolar-launches-ai-technology-for-solar-professionals-and-completes-20m-equity-raise/",
+   "said": "announced new equity financing from leading technology investors ... OpenSolar has now secured $20m in equity financing"
+  },
+  {
+   "id": "c3.role",
+   "claim": "EnergySage: what it does in the niche: A marketplace where homeowners compare quotes from vetted solar installers (as of 2026-12-21)",
+   "url": "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action",
+   "said": "Customers looking to go solar use EnergySage to shop for products and hire vetted, local installers."
+  },
+  {
+   "id": "c3.status",
+   "claim": "EnergySage: is Subsidiary, today",
+   "url": "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action",
+   "said": "EnergySage, a Schneider Electric company"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "EnergySage: is owned by Schneider Electric",
+   "url": "https://perspectives.se.com/blog-stream/your-stakeholders-care-about-sustainability-energysage-can-help-you-and-them-take-action",
+   "said": "EnergySage, a Schneider Electric company"
+  },
+  {
+   "id": "c4.status",
+   "claim": "REC Group: is Subsidiary, today",
+   "url": "https://www.recgroup.com/sites/default/files/2025-01/REC%20Group%20PR_Solar%20Pioneers_SnapSolar_WEB.pdf",
+   "said": "As of December 2021, REC is part of Reliance Industries Limited, India’s largest private sector company"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "REC Group: is owned by Reliance Industries Limited, of India",
+   "url": "https://www.recgroup.com/sites/default/files/2025-01/REC%20Group%20PR_Solar%20Pioneers_SnapSolar_WEB.pdf",
+   "said": "As of December 2021, REC is part of Reliance Industries Limited, India’s largest private sector company"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Freedom Forever: is Private, today",
+   "url": "https://freedomforever.com/about/newsroom/",
+   "said": "Freedom Forever Ranks No. 3669 on the 2025 Inc. 5000 List of America’s Fastest-Growing Private Companies"
+  }
+ ]
+}

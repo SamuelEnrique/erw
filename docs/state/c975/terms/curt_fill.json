@@ -1,0 +1,47 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "by": "chain 975, curt terms",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "Rondo Energy",
+   "status": {
+    "value": "Private",
+    "url": "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy",
+    "said": "The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB).",
+    "publisher": "Rondo Energy"
+   },
+   "not_found": {
+    "role": "as the store holds it; not looked for again",
+    "owner": "as the store holds it; not looked for again",
+    "round": "as the store holds it; not looked for again"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "2026-06-17 The Interior Department and the other defendants filed a notice of appeal of the",
+   "date": "2026-06-17",
+   "what": "The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "U.S. Department of the Interior; Renew Northeast",
+   "law": false,
+   "rank": 3,
+   "url": "https://www.climatecasechart.com/collections/renew-northeast-v-u-s-department-of-the-interior_56e8",
+   "said": "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal.",
+   "publisher": "Renew Northeast v. U.S. Department of the Interior, No. 25-cv-13961, list of filings",
+   "title": "Renew Northeast v. U.S. Department of the Interior, No. 25-cv-13961, list of filings",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-08",
+    "what": "The Congressional Research Service reports that the department's appeal is before the First Circuit; no ruling on it was found.",
+    "url": "https://www.everycrsreport.com/files/2026-07-08_LSB11453_afa9be2acec0d104421816036f6303f9e4a86cca.html",
+    "said": "July 8, 2026 (LSB11453) ... DOI has appealed the ruling to the U.S. Court of Appeals for the First Circuit.",
+    "publisher": "Congressional Research Service (copy at everycrsreport.com)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "key": "uranium",
+ "niche": "Uranium and enrichment for US reactors",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Sprott Physical Uranium Trust: is Public, listed as TSX: U.UN, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm",
+   "said": "Sprott Physical Uranium Trust (“SPUT”) (TSX: U.UN, U.U)"
+  },
+  {
+   "id": "c2.role",
+   "claim": "IsoEnergy: what it does in the niche: Uranium company with resources in Canada, the United States and Australia. In August 2026 it put its past-producing Utah mines into DISA Uranium and invested USD 33 million there, for about 33% of that company. (as of 2026-08-19)",
+   "url": "https://www.isoenergy.ca/news-media/news/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation",
+   "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... IsoEnergy invested US$33 million in the Financing. ... a leading, globally diversified uranium company with substantial current and historical mineral resources in top uranium mining jurisdictions of Canada, the U.S. and Australia"
+  },
+  {
+   "id": "c2.status",
+   "claim": "IsoEnergy: is Public, listed as NYSE American: ISOU, today",
+   "url": "https://www.isoenergy.ca/news-media/news/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation",
+   "said": "IsoEnergy Ltd. (“IsoEnergy”) (NYSE American: ISOU; TSX: ISO)"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Yellow Cake plc: is Public, listed as AIM: YCA, today",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm",
+   "said": "Yellow Cake plc (“Yellow Cake”) (AIM: YCA)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-18: The Sprott Physical Uranium Trust and Yellow Cake plc, two listed funds that hold uranium, said they were in advanced talks for the trust to buy Yellow Cake with its own units, at about GBP 5.81 a share. That is 11% above the last price (computed) but below the GBP 6.93 its uranium and cash are worth. It would value Yellow Cake at about GBP 1,461 million and make a fund of about USD 10 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm",
+   "said": "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... SPUT would acquire the entire issued and to be issued ordinary share capital of Yellow Cake ... with pro forma assets under management of approximately US$10 billion on a combined basis ... the Closing Price of a Yellow Cake Share and Yellow Cake’s NAV per Yellow Cake Share of £5.25 and £6.93 respectively ... would value each Yellow Cake Share at approximately £5.81 and Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Sprott Physical Uranium Trust and Yellow Cake plc, two listed funds that hold uranium, said they were in advanced talks for the trust to buy Yellow Cake with its own units, at about GBP 5.81 a share. That is 11% above the last price (computed) but below the GBP 6.93 its uranium and cash are worth. It would value Yellow Cake at about GBP 1,461 million and make a fund of about USD 10 billion.\" is still open as of 2026-12-18: No offer is made yet: the trust must announce a firm offer or withdraw by 15 January 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm",
+   "said": "There can be no certainty that an offer will be made ... by not later than 5.00 pm on January 15, 2027 (being 28 days after the date of this announcement), SPUT must either announce a firm intention to make an offer for Yellow Cake"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-08-19: IsoEnergy and DISA Technologies formed DISA Uranium: IsoEnergy put in its past-producing Utah uranium mines for shares, and a USD 105 million private placement closed the same day, USD 33 million of it from IsoEnergy, which owns about 33% of the company, the rest from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten.",
+   "url": "https://www.isoenergy.ca/news-media/news/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation",
+   "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares of Common Stock ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing ... with participation from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten. IsoEnergy invested US$33 million in the Financing ... IsoEnergy owns approximately 33% of DISA"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"IsoEnergy and DISA Technologies formed DISA Uranium: IsoEnergy put in its past-producing Utah uranium mines for shares, and a USD 105 million private placement closed the same day, USD 33 million of it from IsoEnergy, which owns about 33% of the company, the rest from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten.\" was followed on 2026-12-14: DISA Uranium secured more than USD 45 million of further commitments.",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001997377/000127956926001147/ex991.htm",
+   "said": "TORONTO, Dec. 14, 2026 ... DISA Uranium secured more than US$45 million in additional investment commitments"
+  }
+ ]
+}

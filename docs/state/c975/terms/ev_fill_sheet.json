@@ -1,0 +1,37 @@
+{
+ "key": "ev",
+ "niche": "Public EV fast charging in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Electric Era Technologies, Inc.: what it does in the niche: Makes battery-backed fast chargers and puts them in for retailers, with 30 deployments active in May 2026; since then it also offers data centers battery systems, under the name CoPower. (as of 2026-05-21)",
+   "url": "https://electricera.tech/resources/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits",
+   "said": "today announced the CoPower Platform, enabling data center operators to rapidly add flexible power capacity ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... a leader in battery-backed EV fast charging infrastructure with 30 active deployments today. ... the first EV fast charging solution designed from the ground up for retailers"
+  },
+  {
+   "id": "c2.role",
+   "claim": "BTC Power: what it does in the niche: Makes DC fast and AC chargers in Irvine, California, with more than 25,000 systems sold; in December 2026 it launched a 320 kW fast charger built to meet the federal NEVI minimum. (as of 2026-12-21)",
+   "url": "https://btcpower.com/blog/btc-power-launches-320-kw-all-in-one-dc-fast-charger-that-meets-nevi-minimums-from-one-enclosure/",
+   "said": "IRVINE, Calif., December 21, 2026 ... BTC POWER today introduced three EV chargers, led by the 320 kW All-in-One DC fast charger, which delivers 160 kW per port and meets the 150 kW-per-port minimum for NEVI ... with 25,000+ charging systems sold across 4 continents ... BTC POWER’s Level 2 AC chargers, All-in-One DC Fast Chargers and DC Split System"
+  },
+  {
+   "id": "c3.owner",
+   "claim": "EVCS: its named investors include Abdo Partners, Spring Lane Capital and the Copulos Group",
+   "url": "https://www.evcs.com/blog/evcs-raises-68-8-million-to-accelerate-expansion-of-west-coast-ev-fast-charging-network",
+   "said": "a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-05-21: Electric Era, a maker of battery-backed fast chargers, launched CoPower, battery systems that add power at data centers whose grid connection is full, a step beyond charging, and named Macquarie Asset Management as a possible lender for the systems' construction under a term sheet that binds neither side.",
+   "url": "https://electricera.tech/resources/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits",
+   "said": "May 21, 2026 ... Electric Era, a leader in battery-backed infrastructure solutions, today announced the CoPower Platform ... they've reached the power capacity limits of their facilities ... The platform combines large-scale battery storage with Electric Era's Energy Intelligence Platform"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Electric Era, a maker of battery-backed fast chargers, launched CoPower, battery systems that add power at data centers whose grid connection is full, a step beyond charging, and named Macquarie Asset Management as a possible lender for the systems' construction under a term sheet that binds neither side.\" was followed on 2026-10-06: Electric Era went on selling fast chargers beside it: it announced charging stations for United Dairy Farmers at six places in Ohio.",
+   "url": "https://electricera.tech/press-releases",
+   "said": "Fueling What's Next: United Dairy Farmers, Inc. Brings Level 3 EV Fast Charging Stations to Six Ohio Locations October 6, 2026"
+  }
+ ]
+}

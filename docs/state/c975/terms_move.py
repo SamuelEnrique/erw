@@ -98,6 +98,10 @@ def make(key):
                 new["state"].pop("title")
         elif bad and st.get("pages"):
             new["state"] = {"is": st["is"], "date": st.get("date", ""), "what": st["what"], "url": st["pages"][0], "said": st["said"], "publisher": st.get("publisher", "")}
+        if bad and clean and "state" not in new:
+            continue      # it has an open page already: drop takes the barred one away
+        if "state" not in new and (key + "|" + e["date"] + "|new state") in SAID:
+            new["state"] = SAID[key + "|" + e["date"] + "|new state"]
         if new.get("url") or (new.get("state") or {}).get("url"):
             out["events"].append(new)
     save(f"{D}{key}_fill.json", out)
@@ -129,6 +133,8 @@ def drop(key):
             year["events"].remove(e)
             continue
         e["sources"] = clean
+        if e.get("said") not in [t for x in clean for t in x.get("passages") or []]:
+            e["said"] = next((x["passages"][0] for x in clean if x.get("passages")), e.get("said"))
         st = e.get("state") or {}
         if any(barred(u) for u in st.get("pages") or []):
             note(name=e["date"], cell="state", value=st.get("what"), page=st["pages"][0])

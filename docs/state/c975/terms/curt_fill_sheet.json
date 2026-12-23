@@ -1,0 +1,25 @@
+{
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Rondo Energy: is Private, today",
+   "url": "https://www.rondo.com/news-press/hm-group-invests-in-rondo-energy-to-further-strengthen-their-climate-strategy",
+   "said": "The fashion company is also making an investment in Rondo and joining Rondo’s Strategic Investor Advisory Board (SIAB)."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-06-17: The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.",
+   "url": "https://www.climatecasechart.com/collections/renew-northeast-v-u-s-department-of-the-interior_56e8",
+   "said": "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"The Interior Department and the other defendants filed a notice of appeal of the Massachusetts federal court's preliminary injunction against their wind and solar permitting policies, and of its order refusing to dismiss the case.\" is still open as of 2026-07-08: The Congressional Research Service reports that the department's appeal is before the First Circuit; no ruling on it was found.",
+   "url": "https://www.everycrsreport.com/files/2026-07-08_LSB11453_afa9be2acec0d104421816036f6303f9e4a86cca.html",
+   "said": "July 8, 2026 (LSB11453) ... DOI has appealed the ruling to the U.S. Court of Appeals for the First Circuit."
+  }
+ ]
+}
