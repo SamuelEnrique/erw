@@ -1,23 +1,23 @@
 # US diesel exports: where the extra barrels came from, what one earns, and what could shrink the trade
-Geography United States | written 22 December 2026 | 104 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 23 December 2026 | 94 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 ## 1. The market on one page
 
 Volumes are in thousand barrels a day (kb/d) unless another unit is named. The tables count distillate fuel oil, which is diesel and heating oil together.
 
-1. **The United States shipped 303 kb/d more after the Strait of Hormuz closed, and about a third of the rise was met by the tanks, which were filling a year before and drained this year.** From March to September 2026 exports averaged 1,577 kb/d, against 1,273 in the same months of 2025 [T1]. Extra output gave another third, and lower home use most of the rest. Against 2024 output gave more, home use nothing, and the tanks 45% [a]. The tanks have been filling again since the end of October (sections 4.1 and 4.4).
+1. **The United States shipped 303 kb/d more after the Strait of Hormuz closed, and about a third of the rise was met by the tanks, which were filling a year before and drained this year.** From March to September 2026 exports averaged 1,577 kb/d, against 1,273 in the same months of 2025 [T1]. Extra output gave another third, and lower home use of petroleum diesel most of the rest, though more biofuel was used beside it. Against 2024 output gave more, home use nothing, and the tanks 45% [a]. The tanks have been filling again since the end of October (sections 4.1 and 4.4).
 
-2. **The world's seaborne diesel exports recovered in October and November, while US exports fell back.** World flows had run 11% below the year before from March to September [S2]. By November more came from Russia, through the strait and from refineries elsewhere, while China curbed its exports [S2]. By weekly estimates the United States shipped less in both months than in September; early December was high again [T4] (sections 4.2 and 5).
+2. **The world's seaborne diesel exports recovered in October and November, while US exports fell back.** World flows had run 11% below the year before from March to September [S2]. By November more came from Russia, through the strait and from refineries elsewhere, while China curbed its exports [S2]. November is the last month EIA counted. By weekly estimates the United States shipped less in both months than in September; early December was high again [T4] (sections 4.2 and 5).
 
-3. **Over the nine months from March to November, what Russia and the Strait of Hormuz lacked was about four times what the United States added.** The two together were short by about 1,050 kb/d [a]; US diesel exports were up 260 [S2]. A return of a quarter of that shortfall would equal the whole US gain. It counts two sources, not the world (section 5).
+3. **Over the nine months from March to November, what Russia and the Strait of Hormuz lacked was about four times what the United States added.** The two together were short by about 1,050 kb/d [a]; US diesel exports were up 260 [S2]. A return of a quarter of that shortfall would equal the whole US gain, but refineries in Russia and in the Middle East run low because they were attacked [S2]. It counts two sources, not the world (section 5).
 
-4. **The cost of the ship is now large enough to decide whether a cargo to Europe pays.** On 4 December a US Gulf Coast cargo sold into northwest Europe left about USD 0.64 a barrel [a], by the count of Kpler, which tracks cargoes, and the route was still open [S13]. A week later the ship cost USD 4.42 a barrel more [S7]. Some diesel sails even when the sum does not pay a trader (section 3.3).
+4. **The ships that carry the fuel were earning about twice as much a day this autumn as in the third quarter.** Four listed owners had fixed part of the fourth quarter at 1.7 to 2.1 times their third-quarter rate [a] [S28] [S79] [S78] [S103]. Whoever hires a ship to export diesel pays that. What it adds to a barrel, and whether a cargo to Europe still pays, this report cannot say (section 3.3).
 
-5. **A Gulf Coast refinery earned USD 30.38 on each barrel it ran in the third quarter, against USD 5.55 a year before.** That is Valero's figure, over all its products [S31]. For 2027 the Energy Information Administration (EIA) forecasts a smaller gap between diesel and crude oil, and smaller US exports, as the world market comes nearer to balance [S2] [S10] (sections 3.1 and 3.4).
+5. **A Gulf Coast refinery earned USD 30.38 on each barrel it ran in the third quarter, against USD 5.55 a year before.** That is Valero's figure, over all its products [S31]. Diesel has come down since: on the Gulf Coast it averaged USD 4.023 a gallon in November, against 4.886 in September [S45]. For 2027 the Energy Information Administration (EIA) forecasts a smaller gap between diesel and crude oil, and smaller US exports, as the world market comes nearer to balance [S2] [S10] (sections 3.1 and 3.4).
 
 6. **Gulf Coast refineries are full, and the year's large refinery deals were for plants that already stand.** In the last week of November the coast used 100.2% of its capacity, the most since the weekly count began in 2010 [T4]. CVR Energy paid USD 4,844 million for two inland plants with their marketing business and stocks [S6]. Valero paid USD 320.5 million for a shut one at Houston, due back by the end of 2027 [S25] [S26]. The sale of Citgo's parent is approved, not closed, and before two courts (sections 4.5 and 7).
 
-7. **On this year's prices, the test in one House bill would have stopped diesel exports at the end of March and not yet let them start again.** The bill bans exports once diesel has cost more than USD 5 a gallon for fourteen days, until it has been under USD 4.50 for thirty [S42]. A ban would itself have moved the price. BOE Report, an oil news site, reported on 22 September 2026 that the president backed the idea of a ban, and India's public broadcaster reported on 3 October 2026 that he had ruled one out (section 8).
+7. **On this year's prices, the test in one House bill would have stopped diesel exports at the end of March and not yet let them start again.** The bill bans exports once diesel has cost more than USD 5 a gallon for fourteen days, until it has been under USD 4.50 for thirty [S42]. A ban would itself have moved the price. Reuters, on the site BOE Report, reported on 22 September 2026 that the president backed the idea of a ban, and India's public broadcaster reported on 3 October 2026 that he had ruled one out (section 8).
 
 ## 2. What this report covers
 
@@ -30,14 +30,13 @@ The niche is diesel made in the United States, the world's largest seaborne expo
 | Terminals | Fuel waits in tanks and is loaded on ships | Enterprise Products Partners, Buckeye, IMTT, Sunoco LP |
 | Trading | A cargo is bought at one coast and sold at another | Trafigura, Centalion (Gunvor until this autumn), Vitol |
 | Shipping | A tanker is hired for a voyage or for a term | Scorpio Tankers, Hafnia, TORM, Ardmore Shipping |
-| Prices and data | Benchmarks, cargo tracking and voyage software | Argus Media, Kpler, Vortexa, Voyager Portal |
+| Prices and data | Benchmarks, cargo tracking and voyage software | Argus Media, Vortexa, Voyager Portal |
 
 Terms a newcomer needs:
 
 - **Margin over Brent.** The price of a barrel of diesel less the price of a barrel of Brent crude oil. It is what refining is paid before any cost.
 - **Credit cost.** US law makes refiners hold credits for the biofuel blended into fuel sold at home. A gallon sold abroad needs none [S30].
-- **Transatlantic margin.** What is left when US Gulf Coast diesel is sold in northwest Europe, after the ship. When it is below zero the trade is said to be closed.
-- **MR tanker.** The medium size of ship that carries refined fuels; most prices of freight in this report are for it.
+- **Day rate.** What a tanker earns for each day at work, after the costs of the voyage such as its fuel. Owners report it; it is not a price for a barrel.
 
 Out of scope: crude oil exports, gasoline and jet fuel, and the refineries of other countries except where they set the price.
 
@@ -64,30 +63,30 @@ Valero's guide, with the credit cost added back, should come close to the market
 
 A diesel margin of USD 72.27 leaves only USD 37.55 because the first is a market guide for one fuel; the second is what the plants kept on all they sold. The operating income is 5.5 times that of a year before [a]. It is for a barrel of oil put through the plant, not for a barrel of diesel, and before head office costs, interest and income tax. Valero does not give a margin for diesel alone after its costs.
 
+The quarter was a high point. The Gulf Coast price of diesel averaged USD 4.886 a gallon in September, 4.780 in October and 4.023 in November [S45]. On the national prices of EIA's December outlook, which has the last weeks of the year as a forecast, diesel over Brent goes from USD 88.43 a barrel in the third quarter to USD 72.51 in the fourth, against USD 34.23 a year before [a] [S10].
+
 ### 3.2 The credit that an export does not carry
 
 The refiners' trade body states the rule in one line: only gasoline and diesel sold at home incur the obligation, and exported fuels do not [S30]. Valero puts the average market cost of complying at USD 14.34 a barrel in the third quarter [S29], or USD 0.34 a gallon [a]. That is USD 7.96 more than a year before [a].
 
-The biomass diesel credit averaged USD 2.10 in the quarter, against USD 1.06 a year before, and the ethanol credit USD 2.09 against USD 0.98 [T6].
+The biomass diesel credit averaged USD 2.10 each in the quarter, against USD 1.06 a year before, and the ethanol credit USD 2.09 each against USD 0.98 [T6].
 
 So at an equal price, a refiner would keep about USD 14 more on the barrel it ships out than on the one it sells at home. The condition matters. The table above suggests that the home price already carries the credit: Valero's guide comes close to EIA's price only when the cost is added back. If the buyer abroad pays that much less than the buyer at home, the refiner gains nothing by exporting.
 
 ### 3.3 On the water
 
-The voyage from the US Gulf Coast to northern Europe is the one for which both the ship and the margin are published.
+A barrel sold abroad has to pay for the ship. The rates of tankers that carry refined fuels rose after the strait closed in March [S54], and this autumn they rose again. Four listed owners report what a ship earns a day.
 
-| Kpler's page | Ship, USD a barrel | Margin left on a cargo to Europe | In USD a barrel |
-|---|---|---|---|
-| 21 October 2026 [S32] | over 400 on the Worldscale index of freight, from about 250, then a little lower | a loss | about 1 below zero |
-| Week before 4 December 2026 [S13] | 9.67 [a] | USD 25.50 a tonne | 3.45 [a] |
-| 4 December 2026 [S13] | 11.74 | USD 4.75 a tonne | 0.64 [a] |
-| 11 December 2026 [S7] | 16.16 | not on the page | |
+| Owner, ships counted | Third quarter 2026, USD a day | Fourth quarter so far, USD a day | Times [a] | Days fixed, and by when |
+|---|---|---|---|---|
+| Scorpio Tankers, medium ships [S27] [S28] | 31,183 | about 58,000 | 1.9 | 80%, 2 December |
+| Ardmore Shipping, medium ships [S79] | 27,031 | about 57,600 | 2.1 | 45%, 3 November |
+| Hafnia, whole fleet [S78] | 32,708 | 55,148 | 1.7 | 74%, 13 November |
+| TORM, whole fleet [S103] | 40,102 | 78,419 | 2.0 | 53%, 28 October |
 
-The tonne is turned into barrels at 7.38 [a], the ratio in Kpler's own October page, where USD 1,477 a tonne is "close to" USD 200 a barrel [S32]. In the week to 4 December the margin fell by USD 2.81 a barrel [a] and the ship rose by USD 2.07 [S13]. The next week the ship rose by another USD 4.42 [S7], about seven times the margin that was left [a]. The price of diesel in Europe may have risen as well, so this does not prove that the trade closed.
+These are averages for the days already fixed, not for the whole quarter, and they cover all fuels and routes, not diesel to Europe alone. They show that hiring a ship became much dearer, whoever pays for it. They do not show what a barrel costs to ship, because that also takes the length of the voyage, its fuel and the size of the cargo.
 
-A closed trade still carries fuel. Kpler says that refiners go on running and that the owner of a cargo can move it at a profit when an outside trader cannot. The US Gulf Coast supplied almost half of northwest Europe's diesel imports in the twelve months to October [S32]. Volume and freight rose together in December: diesel and similar fuels sailing from the Gulf Coast across the Atlantic reached 600 kb/d in the first ten days [S7]. That figure stands in a passage on medium-size tankers and may count those ships only. Kpler put the jump in freight down to record loadings on the Gulf Coast and to naphtha going to Asia, and expected rates to level off [S7].
-
-Shipowners gained. Scorpio's medium tankers cost USD 8,383 a day to run in the third quarter [S27] and were earning about USD 58,000 a day so far in the fourth, with 80% of the days fixed by 2 December [S28]. The other owners are in section 6.
+Shipowners gained. A medium tanker cost Scorpio USD 8,383 a day to run in the third quarter [S27].
 
 ### 3.4 The other refiners, and the forecast
 
@@ -208,11 +207,11 @@ Table T2: EIA's exports of distillate by country, in kb/d, averaged by days.
 
 Source: T2. The count is by the country a cargo is shipped to, which need not be where the fuel is burned.
 
-The extra 303 kb/d split almost evenly. Europe took 110 more, all of it to the Netherlands, Latin America and the Caribbean 99, and all other places 94 [a].
+The extra 303 kb/d split almost evenly. Europe took 110 more, all of it to the Netherlands, Latin America and the Caribbean 99, and all other places 94 [a]. Of those, South Africa took 22, Australia 15 and Togo 10, from almost nothing a year before [T2].
 
 Latin America remains the base of the trade, with 64.1% of the barrels [a]. Mexico, its largest buyer, took 289 kb/d in 2023 and 211 in March to September 2026; Brazil went from 46 to 125.
 
-The two sides swing from month to month. In April Brazil took 53 and the Netherlands 267; in September they were level, at 188 and 187 [S44]. Kpler, which counts ships and not customs papers, had US diesel to Europe down from 298 in September to about 160 in most of October, with about 970 to Latin America [S33], before the rise of December (section 3.3).
+The two sides swing from month to month. In April Brazil took 53 and the Netherlands 267; in September they were level, at 188 and 187 [S44]. The count by country ends there.
 
 ### 4.4 Stocks at home
 
@@ -238,11 +237,11 @@ The national figure hides a thin place. On the East Coast stocks were 20,885 tho
 
 The series is in the last two columns of the first table of section 4.2 [T4]. The coast ran at 100.2% in the week ending 27 November and 99.4% in the week ending 11 December. The share is of the capacity EIA counts as operable, so it can pass 100 for a time, and it covers all fuels. For the whole country EIA put November at 96%, the highest for that month on record, and expects high margins on distillate to keep refineries running hard through March [S12].
 
-For diesel there is a second question: how much of each barrel becomes diesel. By the tables here, each barrel of crude oil run gave 30.5% of a barrel of distillate in March to September 2026 and 30.4% a year before [a] [T1, T4], and the extra output came from 1.8% more crude oil [a]. Kpler has the US share up by about 1.20 percentage points on the year, from March to November [S8]. The two do not count the same thing: Kpler's takes in jet fuel and similar fuels, and two more months. Kpler also wrote that refiners had reached the limit of how far a barrel can be bent this way, and that 300 to 500 kb/d of refining in Europe and the United States could be cut if margins fall further, though it does not expect wide cuts [S8].
+For diesel there is a second question: how much of each barrel becomes diesel. By the tables here, each barrel of crude oil run gave 30.5% of a barrel of distillate in March to September 2026 and 30.4% a year before [a] [T1, T4], and 1.8% more crude oil was run [a]. So through September the extra output came from running more oil, not from drawing more diesel out of each barrel. With the coast near 100%, there is little room left for more of the first.
 
 ## 5. The sum that decides the market
 
-The rise in US exports filled a part of what two sources stopped sending. Since October that shortfall has been closing. EIA's article of 17 December, headed "Global seaborne diesel exports recovered in October", gives the counts, from the ship tracking of Vortexa [S2]. The US months are EIA's weekly estimates of all distillate [T4].
+The rise in US exports filled a part of what two sources stopped sending. In November that shortfall was 880 kb/d, against 1,050 on average from March to November [a]. EIA's article of 17 December, headed "Global seaborne diesel exports recovered in October", gives the counts, from the ship tracking of Vortexa [S2]. The US months are EIA's weekly estimates of all distillate [T4].
 
 | Seaborne diesel, kb/d | 2025 average | March to November 2026 | August | September | October | November | November against the 2025 average [a] |
 |---|---|---|---|---|---|---|---|
@@ -251,19 +250,19 @@ The rise in US exports filled a part of what two sources stopped sending. Since 
 | China | 150 | | 380 | 450 | below 300 | below 300 | up to 150 more |
 | United States, distillate | 1,267 | 1,400 of diesel alone | 1,765 | 1,508 | 1,435 | 1,288 | 21 more |
 
-A blank is a month for which EIA's article prints no number. The strait's lowest month was March, at 40.
+A blank is a month for which EIA's article prints no number. The strait's lowest month was March, at 40. Against November 2025, not the year's average, the United States was 99 less [a] [T4].
 
-**First reading: over nine months, the shortfall was about four times the American gain.** From March to November diesel through the strait was 620 kb/d below the same months of 2025, and Russia's exports 430 below their 2025 average [S2] [a]. Together that is about 1,050 [a], or 4.0 times the 260 more from the United States [S2] [a]. For Russia the base is the whole of 2025. In November alone it was 880 [a]. A return of 25% of the 1,050 equals the whole US gain [a].
+**First reading: over nine months, the shortfall was about four times the American gain.** From March to November diesel through the strait was 620 kb/d below the same months of 2025, and Russia's exports 430 below their 2025 average [S2] [a]. Together that is about 1,050 [a], or 4.0 times the 260 more from the United States [S2] [a]. For Russia the base is the whole of 2025. This counts what was shipped, not what buyers used. A return of 25% of the 1,050 equals the whole US gain [a].
 
-**Second reading: the recovery of October and November did not come from the United States.** World flows rose in both months [S2]. US exports by the weekly count fell in both, from 1,508 in September to 1,435 and 1,288 [T4]. October was still above the year before; November was below it. Nor did the rise from September come from China, which had trebled its exports by then and curbed them in October to keep fuel at home. By November it was Russia, after some exemptions to its bans, the strait, and refineries in the rest of the world, after the jump in prices [S2]. Part of October's rise on the year is a weak base: plants in Belgium and the Netherlands were under heavy maintenance in October 2025 [S2]. Kpler adds that shipments from east of Suez to the west were back in their normal range in October, and that a poorer margin to Europe kept US barrels at home [S95]. The weekly figures are estimates, and in early December US exports were up again, at 1,671.
+**Second reading: the recovery of October and November did not come from the United States.** World flows rose in both months [S2]. US exports by the weekly count fell in both, from 1,508 in September to 1,435 and 1,288 [T4]. October was still above the year before; November was below it. Nor did the rise from September come from China, which had trebled its exports by then and curbed them in October to keep fuel at home. By November it was Russia, after some exemptions to its bans, the strait, and refineries in the rest of the world, after the jump in prices [S2]. Part of October's rise on the year is a weak base: plants in Belgium and the Netherlands were under heavy maintenance in October 2025. EIA also names new European sanctions on Russian crude oil [S2]. The weekly figures are estimates, and in early December US exports were up again, at 1,671.
 
-Why Russia is short matters for how fast it returns. Its refineries run low because of drone attacks by Ukraine, and its curbs since July limit shortages at home [S2]. An order can lift a curb; a damaged plant has to be repaired.
+Why the two are short matters for how fast they return. Refineries in both places run low because they were attacked: Russia's by Ukraine's drones, the Middle East's in the conflict with Iran. Russia has also curbed exports since July to limit shortages at home, and ships are held back in the strait [S2]. An order can lift a curb, and a strait can open; a damaged plant has to be repaired.
 
 Set against this is what can change the US side, in the order of its date.
 
 | When | What | kb/d | Whose | Where it stands |
 |---|---|---|---|---|
-| From 2 October 2026, over four months | 100 million barrels from emergency stocks, diesel first | the diesel part is in words only | G7 and partners | The last of the 400 million barrels promised in March [S36] [S101] |
+| From 2 October 2026, over four months | 100 million barrels from emergency stocks, diesel first | the G7 statement gives no volume of diesel | G7 and partners | The last of the 400 million barrels promised in March [S36] [S101] |
 | 2027, average | Net US exports of distillate, forecast | 190 lower [a] | EIA's outlook | Forecast of 8 December [S11] |
 | End of 2027 | Restart of the Houston refinery | 165 of crude oil, about 50 of distillate [a] | Valero | Bought on 4 December 2026 [S25] [S26] |
 | End of 2027 | Unit that cleans diesel at the Galveston Bay refinery | 90 of ultra-low sulfur diesel | Marathon Petroleum | Under way; for buyers at home and abroad [S23] |
@@ -272,7 +271,7 @@ Set against this is what can change the US side, in the order of its date.
 
 **Third reading: the new capacity found here would not fill the shortfall if it stays.** Houston, at the national yield of section 4.5, Galveston Bay and the seven upgrades come to about 180 kb/d [a], or 20% of November's shortfall [a]. That is a high count: it takes every barrel of the upgrades as diesel and all 90 at Galveston Bay as new, though a unit of that kind may clean fuel that is made already. The two large ones are due only at the end of 2027.
 
-**Fourth reading: EIA expects smaller US exports in 2027 as the world market becomes better balanced.** Its article says the two together [S2]. Its tables show where the 190 kb/d would go: 110 to more home use, which rises from 3.86 to 3.97 million barrels a day [S11], and 50 to lower refinery output, from 5.14 to 5.09 million [S93] [a]. About 30 is left, which a smaller draw on stocks covers [a]. The International Energy Agency is less easy about the year: its oil market report of December 2026 expects tightness in diesel to extend into 2027.
+**Fourth reading: EIA expects smaller US exports in 2027 as the world market becomes better balanced.** Its article says the two together [S2]. Its tables show where the 190 kb/d would go: 110 to more home use, which rises from 3.86 to 3.97 million barrels a day [S11], and 50 to lower refinery output, from 5.14 to 5.09 million [S93] [a]. About 30 is left, which a smaller draw on stocks covers [a]. Neither sees an easy start. EIA expects high margins on distillate to last through March [S12], and the oil market report of the International Energy Agency of December 2026 expects tightness in diesel to extend into 2027.
 
 ## 6. Who is where
 
@@ -301,7 +300,7 @@ Results are for the third quarter of 2026 unless a date is given.
 | Explorer Pipeline | Private; owned by units of Shell, MPLX, Energy Transfer and Phillips 66 [S65] | 660 kb/d of capacity from the Gulf Coast to the Midwest [S64] |
 | Kinder Morgan | Public (NYSE: KMI) | Moved 363 kb/d of diesel, against 373; a customer's refinery at Houston closed in 2025 [S66] |
 | ONEOK | Public (NYSE: OKE) | Shipped 1,615 kb/d of refined products, against 1,526 [S67] |
-| MPLX | Public (NYSE: MPLX); Marathon Petroleum owns its general partner and about 64% of its units | Moved 2,054 kb/d of products at an average USD 1.17 a barrel [S90] |
+| MPLX | Public (NYSE: MPLX); Marathon Petroleum owns the partner that runs it and about 64% of its units, which are its shares | Moved 2,054 kb/d of products at an average USD 1.17 a barrel [S90] |
 
 ### Terminals
 
@@ -322,54 +321,52 @@ Results are for the third quarter of 2026 unless a date is given.
 
 ### Tanker owners
 
-| Company | Status | Third quarter, USD a day | Fourth quarter so far, USD a day |
-|---|---|---|---|
-| Scorpio Tankers | Public (NYSE: STNG); 72 tankers | 31,183, medium ships on the spot market [S27] | about 58,000, 80% of days, 2 December [S28] |
-| Ardmore Shipping | Public (NYSE: ASC) | 27,031, medium ships on the spot market | about 57,600, 45% of days, 3 November [S79] |
-| Hafnia | Public (NYSE: HAFN); over 100 ships | 32,708, the whole fleet | 55,148, 74% of days, 13 November [S78] |
-| TORM | Public (Nasdaq: TRMD) [S17] | 40,102, the whole fleet, against 31,012 a year before | 78,419, 53% of days; medium ships 59,722; 28 October [S103] |
+| Company | Status | What it has |
+|---|---|---|
+| Scorpio Tankers | Public (NYSE: STNG) | 72 product tankers, 35 of them medium [S28] |
+| Ardmore Shipping | Public (NYSE: ASC) [S79] | Medium tankers on the spot market |
+| Hafnia | Public (NYSE: HAFN) | Over 100 ships [S78] |
+| TORM | Public (Nasdaq: TRMD) [S17] | Large and medium ships; its fleet earned USD 31,012 a day in the third quarter of 2025 [S103] |
 
 ### Prices, cargo data and software
 
 | Company | Status | What it sells | Latest money |
 |---|---|---|---|
-| Kpler | Private; management holds the majority, with Sixth Street and Insight Partners [S82] | Tracking of crude oil and fuel cargoes [S80] | Sixth Street bought over USD 1.5 billion of its shares, completed on 20 November 2026 [S81] |
-| Vortexa | Private; Morgan Stanley Expansion Capital and others | Tracking of cargoes at sea | A loan of USD 50 million, April 2026 [S53]; before it a Series C of USD 34 million, January 2024 [S83] |
+| Vortexa | Private; Morgan Stanley Expansion Capital and others | Tracking of cargoes at sea | A loan of USD 50 million, April 2026 [S53]; before it a third large round of shares, called Series C, of USD 34 million, January 2024 [S83] |
 | Argus Media | Private; employees and General Atlantic [S85] | Daily benchmark prices of diesel [S84] | General Atlantic and Argus bought out Hg's shares, January 2024, no sum on the company's own page [S86] |
 | Voyager Portal | Private, Houston; Motion Ventures, Phaze Ventures and ScOp Venture Capital [S88] | Software for voyages and port waiting charges | Funding from Motion Ventures, July 2025, no sum on the company's own page [S87] |
 
-**Privately held and paid by outside investors in the twelve months:** Kpler, by a purchase of shares, and Vortexa, by a loan. Argus Media and Voyager Portal took their latest money before the twelve months began. So outside investors' money in private companies went to those who track cargoes, not to those who make or move the fuel; no young company of the second kind was found raising.
+**Privately held and paid by outside investors in the twelve months:** of the companies in these tables, Vortexa alone, and by a loan. Argus Media and Voyager Portal took their latest money before the twelve months began. No young company that makes or moves the fuel was found raising.
 
 ## 7. Capital in the twelve months
 
 | Kind | Who | Amount | Date | Where it stands |
 |---|---|---|---|---|
 | Purchase of two refineries | CVR Energy, from Marathon Petroleum: St. Paul Park, Minnesota and Mandan, North Dakota | USD 4,844 million, of which USD 4,200 million is the base price and most of the rest stocks | 15 December 2026 | Closed; last adjustments open [S6] |
-| Debt raised for it | CVR Energy: USD 1,250 million of notes, a loan of about USD 1,000 million and about USD 550 million on a credit line | about USD 2,800 million [a] | by 15 December 2026 | Raised; a part went into the purchase [S6] |
-| Shares sold for it | CVR Energy: USD 500 million of common stock in an offering and USD 800 million to Trafigura | USD 1,300 million [a] | by 15 December 2026 | Sold; a part went into the purchase [S6] |
+| Debt raised for it and for older debt | CVR Energy: USD 1,250 million of notes, a loan of about USD 1,000 million and about USD 550 million on a credit line | about USD 2,800 million [a] | by 15 December 2026 | Raised [S6]; beside the purchase it paid off older notes due in 2028, and fees [S104] |
+| Shares sold for the same | CVR Energy: USD 500 million of common stock in an offering and USD 800 million to Trafigura | USD 1,300 million [a] | by 15 December 2026 | Sold [S6]; used as in the row above |
 | Purchase of a shut refinery | Valero, from LyondellBasell: Houston | USD 320.5 million | 4 December 2026 | Closed [S26] |
-| Purchase of shares in a data company | Sixth Street, in Kpler | over USD 1.5 billion | 20 November 2026 | Closed [S81] |
 | Loan | Oxford Finance, to Vortexa | USD 50 million | 14 April 2026 | Closed [S53] |
 | Federal awards | Department of Energy, to seven refineries | more than USD 26 million, beside USD 104 million of private money | 21 December 2026 | Chosen; promised, not paid out [S1] |
 | Pipeline to be built | Phillips 66, Kinder Morgan, HF Sinclair: Western Gateway | valued at about USD 5.0 billion, of which about USD 1.5 billion is lines Kinder Morgan already owns | 11 August 2026 | Decided, not built; due in 2029 [S47] |
-| Rival bid | Citgo's parent, by Gold Reserve | USD 12.1 billion | 30 November 2026 | Before the court [S15] [S16] |
+| Rival bid | Citgo's parent, by Gold Reserve | put at USD 12.1 billion, not all of it cash | 30 November 2026 | Before the court [S15] [S100] |
 
 The second and third rows helped to pay the first, so the three are not to be added up. The sale of Citgo's parent was ordered before the twelve months and is told below.
 
-**Who provided it.** For CVR it was mostly lenders: 68% of the USD 4,100 million it raised is debt [a]. Trafigura also bought some of the stocks at the plants [S6] and is their exclusive supplier of crude oil for ten years, with some exceptions [S97]. In Kpler an investment firm bought shares. The announcement spoke of over USD 1 billion [S82] and the closing of over USD 1.5 billion [S81]. The closing says that shares were acquired, not whether the business itself received new money.
+**Who provided it.** For CVR it was mostly lenders: 68% of the USD 4,100 million it raised is debt [a]. Trafigura also bought some of the stocks at the plants [S6] and is their exclusive supplier of crude oil for ten years, with some exceptions [S97].
 
 **What a barrel a day of capacity was worth.** Each price is divided by what it buys, and the things bought differ.
 
 | What | USD for each barrel a day [a] | What the figure leaves out or takes in |
 |---|---|---|
-| Houston, bought shut | 1,942 | The cost of the restart is not in it; the 165 kb/d is what Valero expects to start first |
-| St. Paul Park and Mandan, bought running | 23,729 | The base price over 177 kb/d [S104]; it also buys the marketing business, and leaves out the stocks |
+| Houston, bought shut | 1,942 | Leaves out the restart, and the environmental liabilities, pension costs and duties to staff that Valero took on [S26]; the 165 kb/d is what it expects to start first |
+| St. Paul Park and Mandan, bought running | 23,729 | The base price over 177 kb/d; it also buys the marketing business, three terminals and an interest in a crude oil pipeline [S104], and leaves out the stocks and the environmental liabilities taken on [S6] |
 | Seven upgrades | 3,250 | Counts output, not crude oil capacity; awards and private money together |
 | Western Gateway | 21,739 | A pipeline, not a refinery; a system of 1,300 miles, of which 887 are to be newly built; the sum is the project's value with the lines that exist [S47] [S48] |
 
-**Citgo: two prices for one company, and a year between them.** The federal court in Delaware chose the bid of Elliott and Amber Energy, made in August 2025 [S15], and signed the order on 29 November 2025 [S102]. The headline price is USD 5.9 billion, or USD 8 billion with what Elliott would pay the holders of a Venezuelan bond [S15]. The year's margins came after that. Citgo now expects to earn USD 7.2 to 7.5 billion in 2026 before interest, tax, depreciation and amortization, and to hold USD 6.7 to 7.0 billion of cash at its end [S58]. That is more cash than the headline price, so a price for each barrel a day would say little.
+**Citgo: two bids for one company, and a year between them.** A federal court in Delaware is selling Citgo's parent to pay creditors who hold court judgments. It chose the bid of Amber Energy, the vehicle of the investment manager Elliott, made in August 2025 [S15] [S99], and signed the order on 29 November 2025 [S102]. The headline price is USD 5.9 billion, or USD 8 billion with what Elliott would pay the holders of a Venezuelan bond [S15]. The year's margins came after that. Citgo now expects to earn USD 7.2 to 7.5 billion in 2026 before interest, tax, depreciation and amortization, and to hold USD 6.7 to 7.0 billion of cash at its end [S58]. That is more cash than the headline price, so a price for each barrel a day would say little.
 
-Gold Reserve makes that point in its motion against the sale. Its own bid of USD 12.1 billion is 1.5 times the USD 8 billion [a]. It sets aside USD 3 billion for the bondholders, if needed, and rests on letters from two financial institutions that are not commitments to lend [S15]. Elliott, the court's Special Master and four creditors oppose the motion. By Gold Reserve's own count, the creditors who back it or do not oppose it hold 83.5% of the claims in the court's order of payment [S16]. The order is also under appeal. The appeals court for the Third Circuit heard argument on 21 October 2026 [S99], and on 21 December the appeal was pending and the US Treasury's licence for the sale outstanding [S100]. The bond is secured on the shares of Citgo, and the Treasury has put off to 22 January 2027 the day from which its holders may act [S9].
+Gold Reserve makes that point in its motion against the sale. It is a mineral exploration company domiciled in Bermuda, and itself one of those creditors [S15]. It puts its own bid at USD 12.1 billion, 1.5 times the USD 8 billion [a]. Of that, USD 1.5 billion is court judgments given up, not cash, and the USD 3 billion held for the bondholders, if needed [S15], would be paid from Citgo's own cash [S100]. The bid rests on letters from two financial institutions that are not commitments to lend [S15]. Elliott, the Special Master, who carries out the sale for the court, and four creditors oppose the motion. By Gold Reserve's own count, the creditors who back it or do not oppose it hold 83.5% of the judgments in the court's order of payment [S100]. The order is also under appeal. The appeals court for the Third Circuit heard argument on 21 October 2026 [S99], and on 21 December the appeal was pending and the US Treasury's licence for the sale outstanding [S100]. The bond is secured on the shares of Citgo, and the Treasury has put off to 22 January 2027 the day from which its holders may act [S9].
 
 **What has no price.** TORM's board turned down Hafnia's offers of a merger for shares; Hafnia is handing its 19.8% of TORM to its own shareholders instead [S17] [S18]. CVR's sale to Trafigura mixes common shares with preferred ones [S6].
 
@@ -377,10 +374,10 @@ Gold Reserve makes that point in its motion against the sale. Its own bid of USD
 
 | Date | Measure | What it does | Where it stands |
 |---|---|---|---|
-| 17 December 2026 | European Union, 22nd package of sanctions | Bans fuels refined elsewhere from Russian fuel oil or vacuum gas oil, with an exception for net exporters of such oil; the ban on fuels from Russian crude oil has held since 21 January 2026 | Adopted; starts on 19 March 2027 [S3] [S4] |
+| 17 December 2026 | European Union, 22nd package of sanctions | Bans fuels refined elsewhere from Russian fuel oil or vacuum gas oil, two heavy oils that refineries turn into lighter fuel, with an exception for net exporters of such oil; the ban on fuels from Russian crude oil has held since 21 January 2026 | Adopted; starts on 19 March 2027 [S3] [S4] |
 | 13 November 2026 | Jones Act waiver, third extension | Suspends the law on shipping between US ports, for listed cargoes | Cargoes loaded by 14 February 2027 [S55] |
 | 13 October 2026 | EPA proposal on biofuel duties | Would add duties carried over from 2025 to the rule for 2026 and 2027, which the refiners took to the federal appeals court in Washington on 29 May | Proposed; the suit is filed [S51] [S50] |
-| 5 October 2026 | US tax relief on diesel, Executive Order 14435 | Defers some federal tax and waives the penalty for dyed diesel on the highway | The dyed diesel part runs through 31 March 2027 [S34] [S35] |
+| 5 October 2026 | US tax relief on diesel, Executive Order 14435 | Defers some federal tax and waives the penalty for using dyed diesel, sold for use off the road, on the highway | The dyed diesel part runs through 31 March 2027 [S34] [S35] |
 | 2 October 2026 | G7 statement | Carries out what was left of the March commitments with 100 million barrels; no export limits between G7 countries | A pledge; the release is under way [S36] |
 | October 2026 | China's curbs on fuel exports | Keep fuel at home; diesel exports fell from 450 kb/d in September to below 300 | In place in October and November, the months counted [S2] |
 | 16 September 2026 | Diesel Price Reduction Act of 2026, House bill | Bans diesel exports by a price test | Sent to the House Committee on Foreign Affairs that day [S42] |
@@ -400,7 +397,7 @@ Gold Reserve makes that point in its motion against the sale. Its own bid of USD
 
 This is a test of the rule, not of history: the bill came in September, and a ban would itself have moved the price. The price has fallen on every Monday since 26 October, but not yet to the lower line.
 
-**For and against a ban.** For it stands the pump price, which gives one bill its name and its test. BOE Report reported on 22 September 2026 that the president backed the idea of a ban, and India's public broadcaster reported on 3 October 2026 that he had ruled one out after Europe agreed to supply more diesel. In between, the refiners' and producers' trade bodies wrote to him that a ban would force refineries to run less, and that Secretaries Wright and Burgum think so too [S39]. The American Petroleum Institute gives the reason: the Gulf Coast makes more diesel than its region uses [S40]. The coast made 3,027 kb/d in March to September and used 812 [T1].
+**For and against a ban.** For it stands the pump price, which gives one bill its name and its test. Reuters, on the site BOE Report, reported on 22 September 2026 that the president backed the idea of a ban. India's public broadcaster reported on 3 October 2026 that he had ruled one out after Europe agreed to supply more diesel, and had said that none was ever planned. In between, the refiners' and producers' trade bodies wrote to him that a ban would force refineries to run less, and that Secretaries Wright and Burgum think so too [S39]. The American Petroleum Institute gives the reason: the Gulf Coast makes more diesel than its region uses [S40]. The coast made 3,027 kb/d in March to September and used 812 [T1].
 
 ## 9. The last twelve months, in order of weight
 
@@ -415,32 +412,30 @@ This is a test of the rule, not of history: the bill came in September, and a ba
 9. **21 September 2026.** Diesel at the pump reached USD 6.529 a gallon, the highest since 1994; it was USD 4.786 on 21 December [S41].
 10. **22 October 2026.** Valero reported a third-quarter net income of USD 6.8 billion [S31]; its later filing put the gain from distillate margins at about USD 5.5 billion [S29].
 11. **8 December 2026.** EIA forecast lower prices and smaller US net exports for 2027 [S10] [S11].
-12. **11 December 2026.** The ship to northern Europe rose to USD 16.16 a barrel [S7].
-13. **4 and 15 December 2026.** Valero closed its purchase at Houston, and CVR Energy its purchase of two Marathon refineries [S26] [S6].
-14. **21 October and 30 November 2026.** The appeal over the sale of Citgo's parent was heard, and Gold Reserve bid against it [S99] [S15].
-15. **20 November 2026.** Sixth Street completed its purchase of shares in Kpler [S81].
-16. **17 December 2026.** The European Union widened its ban on fuels made from Russian oil [S3].
-17. **11 August 2026.** Three companies decided to build the Western Gateway pipeline by 2029 [S47].
-18. **21 December 2026.** The Department of Energy chose seven refineries for upgrades [S1].
+12. **4 and 15 December 2026.** Valero closed its purchase at Houston, and CVR Energy its purchase of two Marathon refineries [S26] [S6].
+13. **21 October and 30 November 2026.** The appeal over the sale of Citgo's parent was heard, and Gold Reserve bid against it [S99] [S15].
+14. **17 December 2026.** The European Union widened its ban on fuels made from Russian oil [S3].
+15. **11 August 2026.** Three companies decided to build the Western Gateway pipeline by 2029 [S47].
+16. **21 December 2026.** The Department of Energy chose seven refineries for upgrades [S1].
 
 ## 10. Open questions
 
-- **How soon do Russia and the Strait of Hormuz come back?** November is the last month counted. For Russia it turns on repairs as much as on permits, and EIA's article does not say how long the exemptions of October hold [S2].
+- **How soon do Russia and the Strait of Hormuz come back?** November is the last month EIA counted. For both it turns on repairs as well as on permits and safe passage, and EIA's article does not say how long Russia's exemptions of October hold [S2].
 - **Does China ship again?** Its exports trebled and were cut back within three months. Below 300 kb/d is still above the 150 of 2025 [S2].
-- **Is 2027 easier or still tight?** EIA and the International Energy Agency differ (section 5).
-- **Is the trade with Europe still open?** Kpler called it open on 4 December [S13], before the ship rose by USD 4.42 a barrel [S7].
+- **When does 2027 ease?** Both EIA and the International Energy Agency expect a tight start; EIA sees the market nearer balance over the year (section 5).
+- **Does the trade with Europe still pay?** Ships earn about twice their third-quarter rate (section 3.3), and the Gulf Coast price has fallen since September [S45]. The count by country ends in September [S44].
 - **What will Houston make, and at what cost?** Valero gives a price, a date and a crude oil rate; its announcement does not give the cost of the restart or the diesel it will yield [S25].
 - **Did buyers at home use less diesel, or another fuel?** The use of biofuels rose by 66 kb/d as that of petroleum diesel fell by 95, but only against 2025 (section 4.1).
 - **What happens to the credit cost, and who keeps it?** The suit of 29 May and the EPA's October proposal pull in opposite directions [S50] [S51].
-- **Who will own Citgo's 829 kb/d?** The motion, the appeal and the Treasury's licence are all open, and the bondholders' date is 22 January 2027 [S16] [S100] [S9].
+- **Who will own Citgo's 829 kb/d?** The motion, the appeal and the Treasury's licence are all open, and the bondholders' date is 22 January 2027 [S100] [S9].
 - **How much fuel will Western Gateway draw from export after 2029?** Its 230 kb/d equal 17% of what the Gulf Coast exported in March to September [a], but some of it is to come from the Midwest.
 
 ## 11. What this report leaves out
 
 - **What is told from the press.** The president's words on a ban are told from https://boereport.com/2026/09/22/trump-says-he-backs-the-idea-of-a-ban-on-diesel-exports/amp/ and https://newsonair.gov.in/us-president-trump-rules-out-us-diesel-export-ban/, and the International Energy Agency's view of 2027 from https://www.iea.org/reports/oil-market-report-december-2026. They carry no figure and nothing is built on them. The public record of the two House bills could not be opened, so a step after 16 September may be missing here.
-- **October and November by buyer.** EIA's count by country ends in September.
-- **The rest of the world.** Refineries outside Russia, the Middle East, China and the United States shipped more in October and November; this report has no volume for them, or for the demand that fell with the price.
-- **The price a foreign buyer paid.** The report has the price on the Gulf Coast, the ship and one margin, all for the route to Europe. For Latin America, which takes more than Europe, it has volumes and no freight or margin.
+- **Cargo counts and freight by a paid data firm.** They are missing because its terms need permission first, and the firm is left out of section 6 with them. What a voyage to Europe costs a barrel, what a cargo leaves there, and which buyers took the barrels after September are therefore not here.
+- **The rest of the world.** Refineries outside Russia, the Middle East, China and the United States shipped more in October and November; this report has no volume for them.
+- **The price a foreign buyer paid.** The report has the price on the Gulf Coast and what ships earn a day. For Europe and for Latin America, which takes more, it has volumes and no price.
 - **The tariff on the Colonial pipeline and the fee at a dock.** Without them the cost of bringing a barrel to a ship is incomplete.
 - **New export docks.** No decision in 2026 to build one was found.
 
@@ -458,15 +453,11 @@ This is a test of the rule, not of history: the bill came in September, and a ba
 - S4: European Commission, EU adopts 22nd package of sanctions against Russia. https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en
 - S5: US Energy Information Administration, Weekly U.S. Exports of Total Distillate (Thousand Barrels per Day). https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIEXUS2&f=W
 - S6: CVR Energy, 8-K of 15 December 2026, on the purchase of two refineries. https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm
-- S7: Kpler, 11 December 2026: VLCC rates search for a floor as MRs surge. https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge
-- S8: Kpler, 11 December 2026: The barrel has bent; refiners hit the limits of middle distillate maximisation. https://www.kpler.com/blog/the-barrel-has-bent-refiners-hit-the-limits-of-middle-distillate-maximisation
 - S9: US Treasury, Office of Foreign Assets Control, frequently asked question 595, on Venezuela-related General License 5BB. https://ofac.treasury.gov/faqs/595
 - S10: US Energy Information Administration, Short-Term Energy Outlook, December 2026, Table 2. https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf
 - S11: US Energy Information Administration, Short-Term Energy Outlook, December 2026, Table 4a: petroleum supply, net imports and stocks. https://www.eia.gov/outlooks/steo/tables/pdf/4atab.pdf
 - S12: US Energy Information Administration, Short-Term Energy Outlook, December 2026, petroleum products. https://www.eia.gov/outlooks/steo/report/petro_prod.php
-- S13: Kpler, 4 December 2026: Midsize rates gain ground as VLCCs retreat. https://www.kpler.com/blog/midsize-rates-gain-ground-as-vlccs-retreat
 - S15: Gold Reserve, Gold Reserve files motion to set aside CITGO sale order and submits new $12.1 billion bid. https://goldreserve.bm/news/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-121-billion-bid-to-acquire-citgo
-- S16: Gold Reserve, news release of 21 December 2026, on its reply in the Citgo sale case. https://goldreserve.bm/news/gold-reserve-files-reply-in-support-of-rule-60-motion-in-citgo-sale-proceedings
 - S17: TORM, Response to Hafnia's Intention to Exit its Shareholding in TORM. https://www.sec.gov/Archives/edgar/data/1655891/000091957426008184/p15157214_exh99-1.htm
 - S18: Hafnia, stock exchange notice of 17 December 2026, on the distribution of its TORM shares. https://www.sec.gov/Archives/edgar/data/1815779/000114036126048395/ef20087911_ex99-1.htm
 - S22: Marathon Petroleum, report for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm
@@ -479,8 +470,6 @@ This is a test of the rule, not of history: the bill came in September, and a ba
 - S29: Valero Energy, 10-Q for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm
 - S30: American Fuel & Petrochemical Manufacturers, statement on its suit over the biofuel rule for 2026 and 2027. https://afpm.org/newsroom/news/afpm-suing-epa-over-rfs-set-2-rule-administrations-most-expensive-regulation
 - S31: Valero Energy, third quarter 2026 results. https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm
-- S32: Kpler, October 2026: Diesel arbitrage: why freight has shut the Europe import window. https://www.kpler.com/blog/diesel-arbitrage-why-freight-has-shut-the-europe-import-window
-- S33: Kpler, 26 October 2026: Economics improve but arbs remain closed into Europe. https://www.kpler.com/blog/economics-improve-but-arbs-remain-closed-into-europe
 - S34: The White House, Executive Order 14435, Emergency Tax Relief on Diesel Fuel. https://www.whitehouse.gov/presidential-actions/2026/10/emergency-tax-relief-on-diesel-fuel/
 - S35: Internal Revenue Service, news release of 17 December 2026, on dyed diesel penalty relief. https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting
 - S36: UK Government, G7 Leaders' Statement on global energy security and market stability. https://www.gov.uk/government/news/g7-leaders-statement-on-global-energy-security-and-market-stability
@@ -527,9 +516,6 @@ This is a test of the rule, not of history: the bill came in September, and a ba
 - S77: Vitol, ESG report for 2025. https://www.vitol.com/wp-content/uploads/2026/06/Vitol-ESG-report-2025.pdf
 - S78: Hafnia, results for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm
 - S79: Ardmore Shipping, results for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm
-- S80: Kpler, page on its oil and chemicals data. https://www.kpler.com/solutions/fundamental-intelligence/oils-chemicals
-- S81: Kpler, release of 20 November 2026 on the completion of Sixth Street's investment. https://www.kpler.com/blog/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth
-- S82: Sixth Street, release on its investment in Kpler. https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street
 - S83: Vortexa, release of 8 January 2024 on its Series C. https://assets.ctfassets.net/flb0vcva9nx7/5XOHq2p3y9smvhsGZ73KCR/c123b88ac48197a4e6c30dea2a292377/CRC6178910-FINAL-Vortexa-x-Expansion-Capital-Series-C.pdf
 - S84: Argus Media, page on its US products prices. https://www.argusmedia.com/en/solutions/products/argus-us-products
 - S85: Argus Media, about Argus: its owners. https://www.argusmedia.com/en/about-argus
@@ -541,7 +527,6 @@ This is a test of the rule, not of history: the bill came in September, and a ba
 - S92: Enterprise Products Partners, 10-K for 2025. https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm
 - S93: US Energy Information Administration, Short-Term Energy Outlook, December 2026, Table 4b: refinery output of distillate. https://www.eia.gov/outlooks/steo/tables/pdf/4btab.pdf
 - S94: US Energy Information Administration, Weekly U.S. Refiner and Blender Net Production of Distillate Fuel Oil. https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDIRPUS2&f=W
-- S95: Kpler, 26 November 2026: The (relatively) bearish case for diesel. https://www.kpler.com/blog/the-relatively-bearish-case-for-diesel
 - S97: CVR Energy, 8-K of 3 November 2026, on the crude oil supply agreement with Trafigura. https://www.sec.gov/Archives/edgar/data/1376139/000119312526444428/d87305d8k.htm
 - S98: Phillips 66, 10-Q for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm
 - S99: Amber Energy, brief of 14 December 2026 against Gold Reserve's motion in the Citgo sale case. https://goldreserve.bm/s/3-Elliott-Amber-_-Answering-Brief-in-Opposition.pdf

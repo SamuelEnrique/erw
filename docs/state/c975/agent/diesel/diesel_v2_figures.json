@@ -4686,6 +4686,48 @@
    "from": "2024-03-01",
    "to": "2024-09-30",
    "times": 0.004672897196261682
+  },
+  {
+   "name": "zaf",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NSF:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "aus",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NAS:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
+  },
+  {
+   "name": "tgo",
+   "t": "T2",
+   "table": "eia_petroleum_exports_by_destination",
+   "entity": [
+    "eia_petroleum_exports:NUS-NTO:EPD0"
+   ],
+   "variable": "exports",
+   "by": "all",
+   "how": "sum",
+   "from": "2026-03-01",
+   "to": "2026-09-30",
+   "times": 0.004672897196261682
   }
  ],
  "sums": [
@@ -5663,97 +5705,6 @@
    }
   },
   {
-   "name": "bpt",
-   "figure": "7.38",
-   "what": "barrels in a tonne of diesel, from one price Kpler gives in both units",
-   "how": "a / b",
-   "in": {
-    "a": [
-     1477,
-     "S32"
-    ],
-    "b": [
-     200,
-     "S32"
-    ]
-   }
-  },
-  {
-   "name": "m4",
-   "figure": "0.64",
-   "what": "Kpler's margin of 4 December, USD a barrel",
-   "how": "a / b",
-   "in": {
-    "a": [
-     4.75,
-     "S13"
-    ],
-    "b": [
-     "bpt"
-    ]
-   }
-  },
-  {
-   "name": "m27",
-   "figure": "3.45",
-   "what": "Kpler's margin a week before, USD a barrel",
-   "how": "a / b",
-   "in": {
-    "a": [
-     25.5,
-     "S13"
-    ],
-    "b": [
-     "bpt"
-    ]
-   }
-  },
-  {
-   "name": "dm",
-   "figure": "2.81",
-   "what": "fall in the margin over that week, USD a barrel",
-   "how": "a - b",
-   "in": {
-    "a": [
-     "m27"
-    ],
-    "b": [
-     "m4"
-    ]
-   }
-  },
-  {
-   "name": "f27",
-   "figure": "9.67",
-   "what": "the ship's cost a week before 4 December, USD a barrel",
-   "how": "a - b",
-   "in": {
-    "a": [
-     11.74,
-     "S13"
-    ],
-    "b": [
-     2.07,
-     "S13"
-    ]
-   }
-  },
-  {
-   "name": "x7",
-   "figure": "7",
-   "what": "the next rise in the ship's cost, times the margin that was left",
-   "how": "a / b",
-   "in": {
-    "a": [
-     4.42,
-     "S7"
-    ],
-    "b": [
-     "m4"
-    ]
-   }
-  },
-  {
    "name": "s2025",
    "figure": "28.40",
    "what": "EIA's wholesale price of diesel over Brent crude, 2025, USD a barrel",
@@ -6423,49 +6374,174 @@
      "ccap"
     ]
    }
+  },
+  {
+   "name": "rsc",
+   "figure": "1.9",
+   "what": "Scorpio's medium tankers, fourth quarter so far over the third quarter of 2026",
+   "how": "a / b",
+   "in": {
+    "a": [
+     58000,
+     "S28"
+    ],
+    "b": [
+     31183,
+     "S27"
+    ]
+   }
+  },
+  {
+   "name": "ras",
+   "figure": "2.1",
+   "what": "Ardmore's medium tankers, the same",
+   "how": "a / b",
+   "in": {
+    "a": [
+     57600,
+     "S79"
+    ],
+    "b": [
+     27031,
+     "S79"
+    ]
+   }
+  },
+  {
+   "name": "rha",
+   "figure": "1.7",
+   "what": "Hafnia's whole fleet, the same",
+   "how": "a / b",
+   "in": {
+    "a": [
+     55148,
+     "S78"
+    ],
+    "b": [
+     32708,
+     "S78"
+    ]
+   }
+  },
+  {
+   "name": "rto",
+   "figure": "2.0",
+   "what": "TORM's whole fleet, the same",
+   "how": "a / b",
+   "in": {
+    "a": [
+     78419,
+     "S103"
+    ],
+    "b": [
+     40102,
+     "S103"
+    ]
+   }
+  },
+  {
+   "name": "q426",
+   "figure": "72.51",
+   "what": "diesel over Brent, fourth quarter of 2026, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     4.23,
+     "S10"
+    ],
+    "b": [
+     105.15,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "q425",
+   "figure": "34.23",
+   "what": "diesel over Brent, fourth quarter of 2025, USD a barrel",
+   "how": "42 * a - b",
+   "in": {
+    "a": [
+     2.33,
+     "S10"
+    ],
+    "b": [
+     63.63,
+     "S10"
+    ]
+   }
+  },
+  {
+   "name": "novyr",
+   "figure": "99",
+   "what": "US distillate exports, November 2026 below November 2025, thousand barrels a day",
+   "how": "a - b",
+   "in": {
+    "a": [
+     "wxmon",
+     "2025-11"
+    ],
+    "b": [
+     "wxmon",
+     "2026-11"
+    ]
+   }
   }
  ],
  "counts": [],
  "answers": [
   {
-   "said": "Valero does not give a margin for diesel alone after its costs",
-   "why": "S29, S31, S25 and S26 read whole: the margin a barrel is over all products; diesel appears only as a market guide over Brent and as a USD 5.5 billion gain in total."
-  },
-  {
-   "said": "EIA s next weekly count of exports is due on 23 December",
-   "why": "S5 is one national total a week with no destination; S44, by country, is monthly and ends in September."
-  },
-  {
-   "said": "Valero gives a price a date and a crude oil rate",
-   "why": "S25 gives USD 320.5 million, 165,000 barrels a day of crude capacity and year-end 2027; S26 the closing. No restart cost and no product split in either passage."
-  },
-  {
-   "said": "What will Houston make and at what cost",
-   "why": "S25 and S26 as above: no restart cost and no product split in either passage."
-  },
-  {
    "said": "A blank is a month for which EIA s article prints no number",
    "why": "S2 read whole on 22 December 2026: it prints Russia for September and November, the strait for March and November, China for August, September and (as below 300,000) October and November."
-  },
-  {
-   "said": "The closing says that shares were acquired",
-   "why": "S81 and S82 read whole: S81 says Sixth Street acquired over USD 1.5bn worth of shares; neither splits new money from shares bought from holders."
-  },
-  {
-   "said": "11 December 2026 S7 16 16 not on the page",
-   "why": "S7 read whole: the rate, its rise and its cause; no margin on a cargo."
-  },
-  {
-   "said": "For Russia it turns on repairs as much as on permits",
-   "why": "S2 read whole: exemptions passed in October; no end or term is told."
   },
   {
    "said": "That is more cash than the headline price",
    "why": "S58 and S15: cash of USD 6.7 to 7.0 billion against USD 5.9 billion; the sentence is a choice of the report, not an absence on a page."
   },
   {
-   "said": "So outside investors money in private companies",
-   "why": "gather1_note.md, part 8: searches for young private companies of this niche in the last 18 months gave Kpler and Voyager Portal; Vortexa's loan; no maker or mover of fuel."
+   "said": "Valero does not give a margin for diesel alone after its costs",
+   "why": "S25, S26, S29 and S31, whole pages: the margin a barrel is over all products; diesel stands only as a market guide over Brent and as a gain in total.",
+   "words": [
+    "margin per barrel of diesel",
+    "diesel margin per barrel",
+    "diesel operating income per barrel"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "For both it turns on repairs",
+   "why": "S2, whole page: exemptions passed in October; no term or end is told.",
+   "words": [
+    "exemptions expire",
+    "exemptions end",
+    "exemptions run",
+    "exemptions until"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "What will Houston make and at what cost",
+   "why": "S25 and S26, whole pages: price, date and a crude oil rate; no cost of the restart and no diesel yield.",
+   "words": [
+    "restart cost",
+    "cost to restart",
+    "cost of the restart",
+    "restart capital"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "From 2 October 2026 over four months",
+   "why": "S36, whole page, and every other cited page: no volume of diesel in the release.",
+   "words": [
+    "barrels of diesel",
+    "diesel barrels"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "of the companies in these tables Vortexa alone",
+   "why": "The latest money of each private company in the tables of section 6, by its own cell; searches for young companies of the niche in the last 18 months are in gather1_note.md, part 8."
   }
  ]
 }
