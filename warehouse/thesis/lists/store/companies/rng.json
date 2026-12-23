@@ -1238,10 +1238,10 @@
     ],
     "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc.",
     "publisher": "U.S. Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
     }
    },
    "owner": {
@@ -1251,10 +1251,10 @@
     ],
     "said": "At U.S. Energy ®, we’re a part of something bigger. For over 75 years, our parent company, U.S. Venture, Inc.",
     "publisher": "U.S. Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -1265,16 +1265,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Buys, markets and supplies RNG, for vehicle fleets among others, and handles compliance: over 55 projects and over 140 transport distribution points, by its own count.",
+    "value": "Supplies, takes and markets RNG and handles its compliance: over 55 projects and over 140 transport distribution points, by its own undated page, which does not say who owns those points.",
     "pages": [
      "https://www.us-energy.com/alternative-energy/renewable-natural-gas/"
     ],
     "said": "Renewable natural gas (RNG) supply, offtake, and marketing from U.S. Energy. 55+ projects, 140+ transportation distribution points, in-house compliance.",
     "publisher": "U.S. Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, rng_companies",
-     "day": "2026-12-21"
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-21"
    }
@@ -2550,6 +2550,56 @@
      "day": "2026-12-22"
     },
     "as_of": "2022-09-30"
+   }
+  },
+  {
+   "name": "Love's Alternative Energy (Trillium until April 2025)",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy"
+    ],
+    "said": "Love's, today announced a member of its family of companies, Trillium Energy Solutions, a top provider of alternative fueling solutions, will be rebranded as Love's Alternative Energy.",
+    "publisher": "Love's",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
+    }
+   },
+   "owner": {
+    "value": "Love's, a family-owned operator of travel stops",
+    "pages": [
+     "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy"
+    ],
+    "said": "a member of its family of companies, Trillium Energy Solutions ... will be rebranded as Love's Alternative Energy ... the family-owned and -operated business headquartered in Oklahoma City ... The company's core business is travel stops and convenience stores",
+    "publisher": "Love's",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs a network of compressed natural gas stations: 107 locations in the US and Canada, by its owner's count of April 2025, after it bought 44 from U.S. Energy. All its US stations are supplied with 100% RNG.",
+    "pages": [
+     "https://www.loves.com/news/2025/april/loves-rebrands-trillium-to-loves-alternative-energy"
+    ],
+    "said": "its recent acquisition of 44 public and private CNG stations from U.S. Energy. This brings the CNG dispensing network to 107 locations nationwide and in Canada. All of the U.S. CNG station are supplied with 100% renewable natural gas (RNG).",
+    "publisher": "Love's",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, rng 5",
+     "day": "2026-12-23"
+    },
+    "as_of": "2025-04-28"
    }
   }
  ],
