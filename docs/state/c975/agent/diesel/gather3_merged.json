@@ -1,0 +1,36 @@
+{
+ "kept": 25,
+ "dropped": [
+  {
+   "id": "c1.round",
+   "claim": "Kpler: its latest funding round is Purchase of a minority stake (closed), over USD 1.5 billion, 2026-11-20, from Sixth Street",
+   "mark": "wrong",
+   "why": "The cited page of 20 November 2026 says Sixth Street 'has acquired over $1.5bn worth of shares in the company'; it does not say the stake is a minority. That word stands only in the announcement of 3 June, made when the sum was 'over $1 billion' (management 'will remain majority owners'). Write 'Purchase of shares (closed)', or cite the June page for the minority. Neither page says how much of the money was new to Kpler."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Argus Media: is owned by Mark Adrian Binks, who holds 75% or more of the shares of Fleet Finco, its holding company",
+   "mark": "wrong",
+   "why": "The page names Mark Adrian Binks as holding '75% or more' of Fleet Finco Limited since 21 February 2024, still active, but it does not name Argus and does not say who holds the rest. That Fleet Finco stands over Argus Media Limited is on five other pages of the register (01642534, 10136815, 10201754, 10201437, 10136400), each opened and each active. 'Is owned by' leaves out the vehicle of General Atlantic that took over a holding in July 2021 (this sheet's c3.round). Write that he controls it, with 75% or more of the holding company's shares, and that the other holders are not stated."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Argus Media: its latest funding round is Sale of a stake from one General Atlantic fund to another, not disclosed, 2021-07, from A continuation vehicle managed by General Atlantic",
+   "mark": "wrong",
+   "why": "The page says 'Argus was sold from General Atlantic's Core Program to a continuation vehicle managed by General Atlantic'; it does not say 'a stake', nor how large. It is a sale between two funds of one manager, not money raised by Argus. That it is the latest is not shown: the UK register records a new controlling holder of the holding company from 21 February 2024."
+  },
+  {
+   "id": "c8.role",
+   "claim": "Ardmore Shipping: what it does in the niche: Runs 24 tankers: 18 MR, a medium size that carries fuels, and six that carry fuels or chemicals. The MR ships earned USD 27,031 a day on the spot market in the third quarter of 2026 and USD 36,772 over nine months, against USD 23,422 a year before; the 45% of fourth quarter days fixed by 3 November were at about USD 57,600. (as of 2026-11-03)",
+   "mark": "wrong",
+   "why": "The 24 ships, 18 of them MR, are the count 'as of September 30, 2026'. The same page says the Ardmore Endeavour, an MR, 'was delivered to the buyer in October 2026', so by 3 November there were 23: 17 MR and six product and chemical tankers, as Ardmore's own fleet page lists today (ardmoreshipping.com/our-fleet). The day rates and the 45% are right."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-02: US exports of distillate fuel, mostly diesel, were above the year before already in the two months before the war with Iran: 1,232 thousand barrels a day in January 2026 against 1,209 thousand, and 1,141 thousand in February against 885 thousand.",
+   "mark": "wrong",
+   "why": "The four figures are right, but EIA's table says nothing of a war with Iran or of when it began, nor that distillate is mostly diesel. January's gap is only 23 thousand barrels a day. Leave the war out, or cite a page that dates it."
+  }
+ ],
+ "pointers": []
+}

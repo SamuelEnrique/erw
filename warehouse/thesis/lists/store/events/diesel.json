@@ -711,50 +711,50 @@
   },
   {
    "date": "2026-11-12",
-   "what": "Citgo reported net income of USD 2.2 billion for the third quarter of 2026. It expected earnings before interest, tax, depreciation and amortization of USD 7.2 to 7.5 billion for the year, and USD 6.7 to 7.0 billion of cash at the end of it.",
+   "what": "Citgo, in its results for the third quarter of 2026, said it expected earnings before interest, tax, depreciation and amortization of USD 7.2 to 7.5 billion for the year, and USD 6.7 to 7.0 billion of cash at the end of it, as told by Gold Reserve, a rival bidder for its parent.",
    "kind": "record or published count",
    "rank": 1,
-   "parties": "Citgo Petroleum",
+   "parties": "Citgo Petroleum; Gold Reserve",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/citgo-reports-record-third-quarter-2026-results-302937367.html",
-     "title": "CITGO Reports Record Third Quarter 2026 Results",
+     "url": "https://goldreserve.bm/news/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-121-billion-bid-to-acquire-citgo",
+     "title": "Gold Reserve files motion to set aside CITGO sale order and submits new $12.1 billion bid",
      "page_age": "",
      "passages": [
-      "HOUSTON, Nov. 12, 2026 ... led to third quarter net income of $2.2 billion ... CITGO is projecting full-year 2026 EBITDA in the range of $7.2 - $7.5 billion and a year-end cash balance in the range of $6.7 - $7.0 billion, assuming no material changes in working capital."
+      "In its third quarter 2026 results released on November 12, 2026, CITGO projected full-year 2026 EBITDA of $7.2 to $7.5 billion, and a year-end 2026 cash balance of $6.7 billion to $7.0 billion."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 2",
-      "day": "2026-12-22"
+      "by": "second reader, diesel 3",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "HOUSTON, Nov. 12, 2026 ... led to third quarter net income of $2.2 billion ... CITGO is projecting full-year 2026 EBITDA in the range of $7.2 - $7.5 billion and a year-end cash balance in the range of $6.7 - $7.0 billion, assuming no material changes in working capital.",
+   "read": "2026-12-23",
+   "said": "In its third quarter 2026 results released on November 12, 2026, CITGO projected full-year 2026 EBITDA of $7.2 to $7.5 billion, and a year-end 2026 cash balance of $6.7 billion to $7.0 billion.",
    "checked": {
-    "by": "second reader, diesel 2",
-    "day": "2026-12-22"
+    "by": "second reader, diesel 3",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-11-30",
-    "what": "Gold Reserve, a rival bidder, argues that Elliott's headline price of USD 5.9 billion is less than the cash Citgo expects to hold.",
+    "what": "Gold Reserve argues that Elliott's headline price of USD 5.9 billion is less than the cash Citgo expects to hold.",
     "pages": [
      "https://goldreserve.bm/news/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-121-billion-bid-to-acquire-citgo"
     ],
-    "said": "Elliott's headline purchase price is $5.9 billion ... Gold Reserve believes that allowing Elliott to acquire CITGO for a headline purchase price that is less than the cash CITGO expects to hold at year-end, and with more than $5 billion in excess cash, would be inequitable",
+    "said": "Elliott’s headline purchase price is $5.9 billion ... Gold Reserve believes that allowing Elliott to acquire CITGO for a headline purchase price that is less than the cash CITGO expects to hold at year-end",
     "publisher": "Gold Reserve",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, diesel 2",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1152,7 +1152,7 @@
   },
   {
    "date": "2026-10-28",
-   "what": "Scorpio Tankers reported net income of USD 224.3 million for the third quarter of 2026, against USD 84.5 million a year before, with a gain of USD 152.6 million on ships it sold. Its medium-size tankers earned USD 31,183 a day on the spot market and cost USD 8,383 a day to run. It sold one built in 2014 for USD 37.5 million.",
+   "what": "Scorpio Tankers reported net income of USD 224.3 million for the third quarter of 2026, against USD 84.5 million a year before, with a gain of USD 152.6 million on ships it sold. For the first nine months its large tankers (LR2) averaged USD 52,390 a day, against USD 31,542 a year before, and its medium ones (MR) USD 37,877, against USD 21,839. An MR cost USD 8,383 a day to run in the third quarter.",
    "kind": "record or published count",
    "rank": 2,
    "parties": "Scorpio Tankers",
@@ -1162,40 +1162,40 @@
      "title": "Scorpio Tankers, third quarter 2026 results",
      "page_age": "",
      "passages": [
-      "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... MR $ 31,183 $ 27,551 $ 12,986 ... the 2014 built scrubber-fitted MR product tanker, STI Dama, for $37.5 million ... compared to net income of $84.5 million for the three months ended September 30, 2025 ... MR TCE per revenue day (2) $ 31,073 $ 23,962 $ 37,877 $ 21,839 Bareboat charter hire rate per revenue day (2) $ 12,986 $ 12,986 $ 12,986 $ 12,986 Vessel operating costs per day (3) $ 8,383 $ 7,858"
+      "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... compared to net income of $84.5 million for the three months ended September 30, 2025 ... LR2 TCE per revenue day (2) $ 55,184 $ 31,482 $ 52,390 $ 31,542 ... MR TCE per revenue day (2) $ 31,073 $ 23,962 $ 37,877 $ 21,839 ... Vessel operating costs per day (3) $ 8,383"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 1",
-      "day": "2026-12-22"
+      "by": "second reader, diesel 3",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... MR $ 31,183 $ 27,551 $ 12,986 ... the 2014 built scrubber-fitted MR product tanker, STI Dama, for $37.5 million ... compared to net income of $84.5 million for the three months ended September 30, 2025 ... MR TCE per revenue day (2) $ 31,073 $ 23,962 $ 37,877 $ 21,839 Bareboat charter hire rate per revenue day (2) $ 12,986 $ 12,986 $ 12,986 $ 12,986 Vessel operating costs per day (3) $ 8,383 $ 7,858",
+   "read": "2026-12-23",
+   "said": "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... compared to net income of $84.5 million for the three months ended September 30, 2025 ... LR2 TCE per revenue day (2) $ 55,184 $ 31,482 $ 52,390 $ 31,542 ... MR TCE per revenue day (2) $ 31,073 $ 23,962 $ 37,877 $ 21,839 ... Vessel operating costs per day (3) $ 8,383",
    "checked": {
-    "by": "second reader, diesel 1",
-    "day": "2026-12-22"
+    "by": "second reader, diesel 3",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-12-02",
-    "what": "Ships of that size were earning about USD 58,000 a day so far in the fourth quarter, with 80% of the days fixed.",
+    "what": "So far in the fourth quarter the large ships were earning about USD 176,000 a day on the spot market and the medium ones USD 58,000.",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm"
     ],
-    "said": "December 2, 2026 ... MR $ 58,000 2,925 80 %",
+    "said": "December 2, 2026 ... LR2 $ 176,000 1,040 71 % ... MR $ 58,000 2,925 80 %",
     "publisher": "Scorpio Tankers",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, diesel 1",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1886,6 +1886,55 @@
    }
   },
   {
+   "date": "2026-09-14",
+   "what": "The US Treasury issued a new licence, 52C, for business with the Venezuelan state oil company. It does not allow a transfer of shares in Citgo or its two parents, or any change to their boards, officers or governance.",
+   "kind": "licence or permit",
+   "rank": 2,
+   "parties": "US Treasury Department, Office of Foreign Assets Control; Petroleos de Venezuela (PDVSA); PDV Holding; Citgo Petroleum",
+   "sources": [
+    {
+     "url": "https://ofac.treasury.gov/faqs/1245",
+     "title": "Frequently asked question 1245, on Venezuela General License 52C",
+     "page_age": "",
+     "passages": [
+      "What activities are authorized by Venezuela General License (GL) 52C ... transactions involving the transfer of equity interest in PDV Holding, CITGO Holding, or CITGO Petroleum Corp.; transactions to affect or alter the governance of PDV Holding, Inc., Citgo Holding, Inc., or CITGO Petroleum Corporation, including the appointment, removal, or replacement of any director, officer, or other corporate governance official"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 3",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "What activities are authorized by Venezuela General License (GL) 52C ... transactions involving the transfer of equity interest in PDV Holding, CITGO Holding, or CITGO Petroleum Corp.; transactions to affect or alter the governance of PDV Holding, Inc., Citgo Holding, Inc., or CITGO Petroleum Corporation, including the appointment, removal, or replacement of any director, officer, or other corporate governance official",
+   "checked": {
+    "by": "second reader, diesel 3",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-09-14",
+    "what": "It is still the licence in force on the Treasury's list.",
+    "pages": [
+     "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions"
+    ],
+    "said": "Venezuela General License 52C - Authorizing Certain Transactions Involving Petróleos de Venezuela, S.A. (September 14, 2026)",
+    "publisher": "US Treasury Department, Office of Foreign Assets Control",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-09",
    "what": "Mexico, Brazil and the Netherlands bought almost the same amount of US distillate fuel in September 2026: 191, 188 and 187 thousand barrels a day. Since April, Brazil had gone up from 53 thousand and the Netherlands down from 267 thousand.",
    "kind": "record or published count",
@@ -2225,6 +2274,55 @@
     "checked": {
      "by": "second reader, diesel 2",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-06-03",
+   "what": "Sixth Street, an investment firm, agreed to buy a minority stake in Kpler, a data firm that tracks cargoes and ships, for over USD 1 billion. Kpler's management kept the majority, Insight Partners stayed in with part of its money, and Five Arrows sold out.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "Kpler; Sixth Street; Insight Partners; Five Arrows",
+   "sources": [
+    {
+     "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
+     "title": "Kpler Announces Strategic Growth Equity Investment from Sixth Street",
+     "page_age": "",
+     "passages": [
+      "June 3, 2026 ... it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 3",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 3, 2026 ... it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company.",
+   "checked": {
+    "by": "second reader, diesel 3",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "The investment closed. Sixth Street had bought over USD 1.5 billion of shares, and Five Arrows was out.",
+    "pages": [
+     "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth"
+    ],
+    "said": "November 20, 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team. Five Arrows has exited its investment.",
+    "publisher": "Sixth Street",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2621,6 +2719,55 @@
    }
   },
   {
+   "date": "2026-01-21",
+   "what": "The European Union's ban on fuels that other countries refine from Russian crude oil took effect.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "European Union member states; Council of the European Union",
+   "sources": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202602846",
+     "title": "Council Regulation (EU) 2026/2846 of 17 December 2026, article 3ma of Regulation 833/2014 as it now reads",
+     "page_age": "",
+     "passages": [
+      "It shall be prohibited, as of 21 January 2026, to purchase, import or transfer, directly or indirectly into the Union, petroleum products falling under CN code 2710 obtained in a third country from crude oil falling under CN code 2709 00 originating in Russia."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 3",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "It shall be prohibited, as of 21 January 2026, to purchase, import or transfer, directly or indirectly into the Union, petroleum products falling under CN code 2710 obtained in a third country from crude oil falling under CN code 2709 00 originating in Russia.",
+   "checked": {
+    "by": "second reader, diesel 3",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "The Union widened the ban to fuels made from Russian fuel oil or vacuum gas oil, as of 19 March 2027.",
+    "pages": [
+     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202602846"
+    ],
+    "said": "17 December 2026 ... It shall be prohibited, as of 19 March 2027 to purchase, import or transfer, directly or indirectly into the Union petroleum products falling under CN code 2710 obtained in a third country from fuel oil or vacuum gas oil originating in Russia.",
+    "publisher": "Council of the European Union (Official Journal)",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2025-11-29",
    "what": "The federal court in Delaware signed the order that approves the sale of the shares of PDV Holding, the parent of Citgo, to Amber Energy.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -2666,6 +2813,55 @@
     "checked": {
      "by": "second reader, diesel 2",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2024-10-22",
+   "what": "Vortexa, which tracks fuel cargoes at sea, borrowed USD 25 million from CIBC Innovation Banking.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Vortexa; CIBC Innovation Banking",
+   "sources": [
+    {
+     "url": "https://assets.ctfassets.net/flb0vcva9nx7/5p6yOwOE4HcwbSenyvIyTL/77a759838600b61c3e3f4ddb2697a9b5/Vortexa-CIBC-press-release_Oct2024-FK-markup_v2.docx.pdf",
+     "title": "Vortexa Announces a $25m Strategic Debt Financing with CIBC Innovation Banking Following its $34m Series C Funding Led by Morgan Stanley",
+     "page_age": "",
+     "passages": [
+      "London,UK-22ndOctober,2024 ... isproudtoannouncea$25mstrategicdebtfinancingwithCIBCInnovationBanking"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, diesel 3",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "London,UK-22ndOctober,2024 ... isproudtoannouncea$25mstrategicdebtfinancingwithCIBCInnovationBanking",
+   "checked": {
+    "by": "second reader, diesel 3",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-04-14",
+    "what": "It borrowed again, USD 50 million from Oxford Finance.",
+    "pages": [
+     "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf"
+    ],
+    "said": "14th April, 2026 ... today announced a $50m strategic debt financing with Oxford Finance LLC",
+    "publisher": "Vortexa",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, diesel 3",
+     "day": "2026-12-23"
     }
    }
   }

@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 00:33 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 00:35 UTC, 23 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -212,6 +212,9 @@ fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdal
 
 One smaller point. Uranium's prices for enrichment, and one forecast of its need, come from companies' own filings that quote paid price
 services (UxC, TradeTech). I left them in, because the filing is the page we cite. If you want only figures the companies own, say so and they go.
+A second one of the same kind I did leave out. France's energy ministry prints the Rotterdam diesel price each week under an open licence, but it credits
+Reuters, and the licence excludes third parties' content. It is the one free price we found that says whether a diesel cargo to Europe pays. If
+you clear it, the diesel report can answer its own question. It is out of the store and the report; three working files of the niche still hold it.
 
 6. **Sites whose terms bar an automated reader: a fault of ours, and it bears on selling.** Your rule is that such a source is listed, not read.
    We had read robots files and not terms. Last night an agent read the terms of 76 publishers the stores cite. Twenty, beside Kpler, bar an

@@ -73,7 +73,7 @@ The last line is what was left, against Brent, for the voyage, the trader and an
 
 **The gap can also close in days.** Brent at USD 101.36 stood 17.15 [a] above WTI on 8 December, and 5.37 [a] above on the 11th [T6].
 
-**A new well has room now, about half of what November's average gave. At the end of 2027 the average one in the Permian has little by EIA's forecast, and a large firm's has more.** Firms gave these break-evens in March: USD 67 on average in the Permian, up from 65 a year before; and, across all regions, 59 for large firms, those that produce 10,000 barrels a day or more, and 68 for small ones [S79]. Set them against WTI at Cushing:
+**An average new Permian well has room now, about half of what November's price gave. At the end of 2027 it has little by EIA's forecast, and a large firm's well has more.** Firms gave these break-evens in March: USD 67 on average in the Permian, up from 65 a year before; and, across all regions, 59 for large firms, those that produce 10,000 barrels a day or more, and 68 for small ones [S79]. Set them against WTI at Cushing:
 
 | WTI | USD a barrel | Over the Permian's 67 [a] | Over the large firms' 59 [a] | Over the small firms' 68 [a] |
 |---|---|---|---|---|
@@ -409,7 +409,7 @@ The rise of 103.2 million barrels [a] is less than half of what is owed. Refilli
 |---|---|---|
 | Trafigura | Private, owned by employees [S111] | A major share of the barrels released from the reserve, close to USD 3.5 billion of transactions on its balance sheet on 30 September [S10] |
 | S&P Global | Listed [S153] | Through Platts, one of a handful of firms that assess the price of Dated Brent [S168] |
-| Argus Media | Private [S169]; Adrian Binks holds 75% or more, through a chain of UK companies [S170] | The index prices of crude at Midland and Houston that Enterprise uses in its filings [S42] |
+| Argus Media | Private [S169]; Adrian Binks holds 75% or more of the UK company at the head of its owners [S170] | The index prices of crude at Midland and Houston that Enterprise uses in its filings [S42] |
 | Kpler | Private | Trade data and ship tracking; Sixth Street bought over USD 1.5 billion of its shares, complete on 20 November 2026 [S167] |
 | Vortexa | Private | Ship and cargo data; USD 50 million of debt from Oxford Finance, April 2026 [S77]; Series C of USD 34 million led by funds of Morgan Stanley Expansion Capital, January 2024 [S114] |
 | Voyager Portal | Private | Software for voyages and for the charges when a ship is kept waiting; funding from Motion Ventures, July 2025, no sum on the company's own page [S115] |
@@ -456,7 +456,7 @@ Of these private data and tool companies the pages cited show two that took new 
 | 1 October 2026 | Air permits for Blue Marlin | Would let it load about 605 million barrels a year [S47] | Draft; comments closed on 29 October [S145]. For the license, section 5 |
 | 5 November 2026 | Rules for deepwater port applications | Move the work from the Coast Guard to the Maritime Administration [S31] | Proposed; comments due by 4 January 2027 |
 | 24 April 2026 | Ceiling on oil pipeline rates, five years from 1 July 2026 | Producer prices minus 0.55%, where it was plus 0.78% [S71] | In force; petitions for review are pending [S33] |
-| 7 May 2026 | H.R. 8670 | Would ban exports of crude, gasoline and diesel until the war with Iran is over and the Strait of Hormuz open [S66] | In committee; offered again as an amendment on 18 June [S67]. |
+| 7 May 2026 | H.R. 8670 | Would ban exports of crude, gasoline and diesel until the war with Iran is over and the Strait of Hormuz open [S66] | In committee; offered again as an amendment on 18 June [S67] |
 | 28 September 2026 | US Treasury General License 46E | Authorizes certain activities with oil from Venezuela [S159] | On the Treasury's list of licenses in force on 22 December |
 | 6 November 2026 | US port fees on Chinese ships | Suspends the action again, so that no ship owes them when it calls to load [S28] | Through 9 January 2027 |
 | 4 February 2025 | China's extra tariff of 10% on US crude | Runs from 10 February 2025 [S97] | A second order covers US goods in general: section 10 |

@@ -1,0 +1,130 @@
+{
+ "by": "second reader, diesel 3",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "The page does not use the word private: it says management keeps the majority beside two investment firms."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "wrong",
+   "why": "The cited page of 20 November 2026 says Sixth Street 'has acquired over $1.5bn worth of shares in the company'; it does not say the stake is a minority. That word stands only in the announcement of 3 June, made when the sum was 'over $1 billion' (management 'will remain majority owners'). Write 'Purchase of shares (closed)', or cite the June page for the minority. Neither page says how much of the money was new to Kpler."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "The page ties ORBCOMM's AIS business to November 2025 through 'respectively', in the passage on Energy's revenue."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "The page gives the legal form of the parent, Fleet Bidco; the register's overview of 01642534 gives Argus Media itself as an active 'Private limited Company'."
+  },
+  "c3.owner": {
+   "mark": "wrong",
+   "why": "The page names Mark Adrian Binks as holding '75% or more' of Fleet Finco Limited since 21 February 2024, still active, but it does not name Argus and does not say who holds the rest. That Fleet Finco stands over Argus Media Limited is on five other pages of the register (01642534, 10136815, 10201754, 10201437, 10136400), each opened and each active. 'Is owned by' leaves out the vehicle of General Atlantic that took over a holding in July 2021 (this sheet's c3.round). Write that he controls it, with 75% or more of the holding company's shares, and that the other holders are not stated."
+  },
+  "c3.round": {
+   "mark": "wrong",
+   "why": "The page says 'Argus was sold from General Atlantic's Core Program to a continuation vehicle managed by General Atlantic'; it does not say 'a stake', nor how large. It is a sale between two funds of one manager, not money raised by Argus. That it is the latest is not shown: the UK register records a new controlling holder of the holding company from 21 February 2024."
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": "USD 36,298 is the page's figure adjusted for gains and losses on freight derivatives; its table also gives 36,212."
+  },
+  "c8.role": {
+   "mark": "wrong",
+   "why": "The 24 ships, 18 of them MR, are the count 'as of September 30, 2026'. The same page says the Ardmore Endeavour, an MR, 'was delivered to the buyer in October 2026', so by 3 November there were 23: 17 MR and six product and chemical tankers, as Ardmore's own fleet page lists today (ardmoreshipping.com/our-fleet). The day rates and the 45% are right."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "How much of the money was new to Kpler is not said."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The page calls Vortexa a provider of 'real-time global energy and freight analytics'; it does not speak of tracking cargoes."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The page credits the quotations to Reuters ('Source : DGEC-REUTERS', 'Source : Reuters'); it names neither Platts nor Argus. They are spot prices, CAF (cost, insurance, freight), at Rotterdam for north west Europe, so delivered. The site's open licence (Etalab 2.0) leaves out content whose rights are held by third parties, so whether it covers Reuters' quotations is not settled by the page. The ministry's week runs from Friday to Thursday."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The four figures are right, but EIA's table says nothing of a war with Iran or of when it began, nor that distillate is mostly diesel. January's gap is only 23 thousand barrels a day. Leave the war out, or cite a page that dates it."
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "September's 1,529 against 1,221 is right and is the latest month (released 30 November 2026), but 'further above it from March on' is not so: June was 1,432 against 1,408, a gap of 24, and March's gap of 234 is smaller than February's 256. Write that every month from January to September was above the year before."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "The paragraph spares fuels from the partner countries of Annex LI and presumes in favour of net exporters of crude oil."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "Later pages of Gold Reserve hold the same argument: on 15 December Venezuela and PDVSA agreed that the price had become 'unconscionable', and on 21 December it filed its reply; the court has not ruled."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The day of issue stands on the Treasury's list of licences (14 September 2026); the page cited says 'Date Updated: September 14, 2026'."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "No 52D is on the list; the newest Venezuelan licence seen there is 5BB of 10 December 2026, on the 2020 bond."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
