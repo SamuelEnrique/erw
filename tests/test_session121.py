@@ -26,6 +26,8 @@ import unittest
 
 import yaml
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(ROOT, "warehouse", "output")
 for p in ("warehouse/chat", "warehouse/chat/eval", "warehouse"):
@@ -442,7 +444,7 @@ console.log(JSON.stringify({{ text: historyText(cleanHistory(h)), opening: p.ope
         for words in ("stream: true", "history", 'data-premise="1"', "data-nearest=", "data-chart-check=", "data-progress=", 'data-new-conversation="1"',
                       "The nearest thing the warehouse does hold", "The question assumes something the tables do not show.", "chartPoints(s.rows, s.group_by)"):   # session 161: the group says whether a key is a time or an hour of the day
             self.assertIn(words, page)
-        self.assertIn('"/ask/ercot": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/ask/ercot"), src("site", "lib", "release.ts"))
 
     def test_no_em_dash_in_what_the_session_wrote(self):
         for parts in (("warehouse", "chat", "ercot.py"), ("warehouse", "chat", "ask.py"), ("warehouse", "chat", "eval", "ercot_eval_s121.py"), ("warehouse", "chat", "eval", "ercot_expected_s121.py"),

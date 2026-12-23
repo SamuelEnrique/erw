@@ -23,6 +23,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -224,7 +226,7 @@ class ThePageAroundTheMap(unittest.TestCase):
         self.assertIn("JSON.stringify({ held: false,", r)
         self.assertIn('path.join(process.cwd(), "data", "regions", rel)', src("site", "lib", "regionsdata.ts"))
         rel = src("site", "lib", "release.ts")
-        self.assertIn('  "/grid": "review",', rel)
+        self.assertIn(release_line("/grid") + ",", rel)
         self.assertNotIn("/grid/boundaries", rel)      # no line of its own: an address under a page takes the page's status
 
     @unittest.skipUnless(NODE, "node is not installed")

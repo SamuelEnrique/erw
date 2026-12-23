@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
@@ -21,7 +23,7 @@ class Demos(unittest.TestCase):
     def test_the_four_are_open_and_no_other_and_in_no_menu(self):
         rel = src("site", "lib", "release.ts")
         live = re.findall(r'"(/[^"]*)": "live"', rel)
-        self.assertEqual(live, ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(live, OPEN)
         self.assertIn('const ONLY_ITSELF = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"];', rel)
         self.assertNotIn('"/demos', src("site", "lib", "pages.ts"))
 

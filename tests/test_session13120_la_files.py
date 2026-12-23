@@ -24,6 +24,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 
@@ -205,7 +207,7 @@ class LA84TheEntityRoute(unittest.TestCase):
         self.assertIn('if (statusOf(page) === "live") return null;', body)
         self.assertIn('if (await internalOk(internalCookieOf(req.headers.get("cookie")))) return null;', body)
         self.assertIn("return new NextResponse(null, { status: 404,", body)
-        self.assertIn('"/map": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/map") + ",", src("site", "lib", "release.ts"))
 
 
 class LA86ThePriceMap(unittest.TestCase):

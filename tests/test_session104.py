@@ -12,6 +12,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 import iso_prices as ip  # noqa: E402
@@ -135,8 +137,8 @@ class ThePage(unittest.TestCase):
         self.assertIn("data-board-summary", page)
         self.assertIn("data-board-withheld={w.iso}", page)
         self.assertIn("so no number is shown", page)                # a failed read shows no number
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/board/v3":\s*"review"')
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/board":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/board/v3", r"\s*"))
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/board", r"\s*"))
         old = src("site", "app", "board", "page.tsx")
         self.assertNotIn("board3", old)
         r = subprocess.run(["git", "log", "--format=%s", "-1", "--", "site/app/board/page.tsx"], cwd=ROOT, capture_output=True, text=True)

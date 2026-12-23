@@ -14,6 +14,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STDIN = "JSON.parse(await new Promise((done) => { let s = ''; process.stdin.on('data', (d) => { s += d; }); process.stdin.on('end', () => done(s)); }))"
 
@@ -166,8 +168,8 @@ class TheRules(unittest.TestCase):
 class ThePage(unittest.TestCase):
     def test_in_review_with_its_own_line_and_the_live_tab_untouched(self):
         rel = src("site", "lib", "release.ts")
-        self.assertRegex(rel, r'"/cost-of-power/seller/v2":\s*"review"')          # without it the page would take the live tab's status
-        self.assertRegex(rel, r'"/cost-of-power/seller":\s*"review"')            # session 126: the tab itself went to review on 5 October 2026 (the owner's instruction)
+        self.assertRegex(rel, release_line("/cost-of-power/seller/v2", r"\s*"))          # without it the page would take the live tab's status
+        self.assertRegex(rel, release_line("/cost-of-power/seller", r"\s*"))            # session 126: the tab itself went to review on 5 October 2026 (the owner's instruction)
         out = node("const r = await import('./lib/release.ts'); console.log(JSON.stringify([r.statusOf('/cost-of-power/seller/v2'), r.statusOf('/cost-of-power/seller/v2?iso=caiso'), r.statusOf('/cost-of-power/seller')]));")
         self.assertEqual(out, ["review", "review", "review"])
         page = src("site", "app", "_retired", "seller-v2", "page.tsx")

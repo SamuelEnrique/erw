@@ -29,6 +29,8 @@ from unittest import mock
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
@@ -287,7 +289,7 @@ class ThePage(unittest.TestCase):
         self.assertIn('{ source: "/curtailment/v2", destination: "/curtailment", permanent: true }', src("site", "next.config.ts"))
         d = node("import { statusOf } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/curtailment'), statusOf('/curtailment/v2'), statusOf('/data/methods/curtailment')]));")
         self.assertEqual(d, ["review", "review", "review"])
-        self.assertIn('"/curtailment/v2": "review"', src("site", "lib", "release.ts"))                       # its line stays: an address typed by hand has a status
+        self.assertIn(release_line("/curtailment/v2"), src("site", "lib", "release.ts"))                       # its line stays: an address typed by hand has a status
         self.assertNotIn("/curtailment/v2", src("site", "lib", "audience.ts"))
         self.assertIn('href: "/curtailment", label: "Curtailment", line: "Wind and solar output curtailed, by grid', src("site", "lib", "pages.ts"))
         import scheduled

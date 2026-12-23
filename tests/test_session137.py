@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
@@ -162,9 +164,9 @@ class Ceilings(unittest.TestCase):
 
     def test_both_pages_stay_in_review(self):
         release = src("site", "lib", "release.ts")
-        self.assertIn('"/ask/ercot": "review"', release)
-        self.assertNotIn('"/grid/ercot": "live"', release)
-        self.assertNotIn('"/grid": "live"', release)
+        self.assertIn(release_line("/ask/ercot"), release)
+        self.assertIn(release_line("/grid/ercot"), release)
+        self.assertIn(release_line("/grid"), release)
 
 
 if __name__ == "__main__":

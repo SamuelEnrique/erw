@@ -17,6 +17,8 @@ import unittest
 import numpy as np
 import pandas as pd
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 for p in ("warehouse", "warehouse/connectors", "warehouse/derived"):
     sys.path.insert(0, os.path.join(ROOT, p))
@@ -261,7 +263,7 @@ class Site(unittest.TestCase):
     # session 126 (the owner's instruction, 5 October 2026): the home page, About, Terms, the seller's tab and the four
     # methods notes went to review; three pages stayed open. Session 166 (the owner's instruction of 8 October 2026):
     # those three went to review too; no page is live
-    LIVE = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"]   # the owner's instruction of 30 November 2026 (session 11808)
+    LIVE = OPEN   # the owner's instruction of 30 November 2026 (session 11808)
     # chain 795: the menu pages in review by default, with no line of their own: site/lib/release.ts is changed on
     # Samuel's word only. statusOf answers "review" for a path with no entry
     BY_DEFAULT = ("/ai-energy", "/conditions", "/congestion", "/equities", "/forecast", "/industry", "/states")

@@ -17,6 +17,8 @@ import unittest
 import numpy as np
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -303,7 +305,7 @@ class Repository(unittest.TestCase):
 
     def test_the_page_is_in_review_and_says_what_the_remainder_is_not(self):
         with open(os.path.join(SITE, "lib", "release.ts"), encoding="utf-8") as f:
-            self.assertIn('"/demand/weather": "review"', f.read())
+            self.assertIn(release_line("/demand/weather"), f.read())
         with open(os.path.join(SITE, "app", "_retired", "demand-weather", "page.tsx"), encoding="utf-8") as f:  # session 152: the page file as built is kept there; the view is components/demand/Weather.tsx (tests/test_session152.py)
             page = f.read()
         for words in ("What the remainder is not", "The warehouse cannot split them", "data-summary", "Census Bureau",   # session 129: the weights are the Bureau's

@@ -26,6 +26,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 WORDS = re.compile(r"batter|storage", re.I)
@@ -169,7 +171,7 @@ class LA10TheGamesRoutes(unittest.TestCase):
         self.assertIn('if (statusOf(PLAY_PAGE) === "live") return null;', g)
         self.assertIn('if (await internalOk(internalCookieOf(req.headers.get("cookie")))) return null;', g)
         self.assertIn("return new NextResponse(null, { status: 404,", g)
-        self.assertIn('"/play/battery": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/play/battery") + ",", src("site", "lib", "release.ts"))
 
 
 class LA11HeldGridsByAnyWord(unittest.TestCase):

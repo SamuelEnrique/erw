@@ -13,6 +13,8 @@ import re
 import sys
 import unittest
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -391,10 +393,10 @@ class Site(unittest.TestCase):
 
     def test_privacy_and_terms_say_what_the_code_does(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/privacy": "review"', rel)
+        self.assertIn(release_line("/privacy"), rel)
         # every page stays in review but the four the owner opened on 30 November 2026 (session 11808)
         live = re.findall(r'"(/[^"]*)": "live"', rel.split("export const RELEASE")[1].split("};")[0])
-        self.assertEqual(live, ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(live, OPEN)
         p = src("site", "app", "privacy", "page.tsx")
         cookie, view = re.search(r'export const COOKIE = "(\w+)"', rel).group(1), re.search(r'export const VIEW = "(\w+)"', rel).group(1)
         self.assertIn(cookie, p)

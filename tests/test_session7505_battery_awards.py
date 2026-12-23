@@ -16,6 +16,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 REP = os.path.join(ROOT, "replication", "battery_awards")
@@ -60,7 +62,7 @@ class ThePage(unittest.TestCase):
         self.assertIn("One week is one week.", rt)                               # a table of one week reads as it did (tests/test_session120_page.py)
         self.assertIn("days of one autumn", rt)
         self.assertIn("<AwardsDecisions />", page)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/cost-of-power/battery/awards":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/cost-of-power/battery/awards", r"\s*"))
 
     def test_the_decisions_each_have_a_default_and_a_source(self):
         d = src("site", "app", "cost-of-power", "battery", "awards", "Decisions.tsx")

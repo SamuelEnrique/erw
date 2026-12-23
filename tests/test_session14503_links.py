@@ -21,6 +21,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 FILES = [
@@ -95,7 +97,7 @@ class TheRule(unittest.TestCase):
 
     def test_no_live_line_added(self):
         live = re.findall(r'"(/[^"]*)": "live"', src("site", "lib", "release.ts"))
-        self.assertEqual(live, ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(live, OPEN)
 
 
 class TheNodeTests(unittest.TestCase):

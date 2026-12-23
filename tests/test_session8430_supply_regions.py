@@ -20,6 +20,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -152,7 +154,7 @@ class TheSource(unittest.TestCase):
         self.assertIn('"fixture" in v && v.fixture && !process.env.ERW_REGIONS_DIR', src("site", "lib", "countryfiles.ts"))
 
     def test_the_page_stays_in_review(self):
-        self.assertIn('"/supply": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/supply"), src("site", "lib", "release.ts"))
 
     def test_no_ledger_no_ranking_and_no_share_covered_by_imports(self):
         code = src("site", "components", "supply", "Country.tsx") + src("site", "lib", "countrytrade.ts")

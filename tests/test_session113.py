@@ -29,6 +29,8 @@ from xml.etree import ElementTree
 import openpyxl
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 for p in ("warehouse", "warehouse/connectors", "warehouse/deals"):
     sys.path.insert(0, os.path.join(ROOT, p))
@@ -429,8 +431,8 @@ class DealsPage(unittest.TestCase):
 
     def test_it_is_in_review_and_the_older_page_is_as_it_was(self):
         release = src("site", "lib", "release.ts")
-        self.assertRegex(release, r'"/deals/v2": "review"')
-        self.assertRegex(release, r'"/deals": "review"')
+        self.assertRegex(release, release_line("/deals/v2"))
+        self.assertRegex(release, release_line("/deals"))
         r = subprocess.run(["git", "status", "--porcelain", "--", "site/app/deals/page.tsx", "site/app/deals/DealsTable.tsx"],
                            cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(r.stdout.strip(), "")

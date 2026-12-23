@@ -16,6 +16,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -398,7 +400,7 @@ class ThePage(unittest.TestCase):
         cfg = src("site", "next.config.ts")
         for old in ("/markets", "/board/v3", "/board/v4"):
             self.assertIn(f'{{ source: "{old}", destination: "/board", permanent: true }}', cfg)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/board":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/board", r"\s*"))
         self.assertTrue(os.path.exists(os.path.join(SITE, "app", "board", "page.tsx")))
         for gone in (("board", "v3"), ("board", "v4"), ("markets",)):
             self.assertFalse(os.path.exists(os.path.join(SITE, "app", *gone)), gone)

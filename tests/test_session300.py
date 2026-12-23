@@ -17,6 +17,8 @@ import os
 import re
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 EM = chr(0x2014)
@@ -51,7 +53,7 @@ class TheOrder(unittest.TestCase):
         self.assertIn("<ToolPage>", p)
         self.assertNotRegex(visible(p), r"#[0-9a-fA-F]{3,6}\b")          # no color of its own: the tokens only
         self.assertNotIn("font-family", visible(p))
-        self.assertIn('"/": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/"), src("site", "lib", "release.ts"))
 
     def test_every_read_is_required(self):
         p = self.page

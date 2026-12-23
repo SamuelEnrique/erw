@@ -22,6 +22,8 @@ import subprocess
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -211,8 +213,8 @@ class TheSource(unittest.TestCase):
 
     def test_the_page_stays_in_review(self):
         release = src("site", "lib", "release.ts")
-        self.assertIn('"/demand": "review"', release)
-        self.assertNotIn('"/demand": "live"', release)
+        self.assertIn(release_line("/demand"), release)
+        self.assertIn(release_line("/demand"), release)
 
     def test_no_estimate_no_ledger_and_no_advice_in_the_view(self):
         code = shown(src("site", "components", "demand", "Country.tsx") + src("site", "lib", "countrydemand.ts")).lower()

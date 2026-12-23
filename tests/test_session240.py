@@ -11,6 +11,8 @@ import os
 import re
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -97,7 +99,7 @@ class TheWallFolded(unittest.TestCase):
         page = src("site", "app", "board", "page.tsx")   # session 1137: the footer also carries the rows' own CSV
         self.assertIn("return <Brand><BoardView file={file} under={<Fold label=\"Tables and licenses\" value={`${new Set(TABLES).size} tables`}><TableLicenses tables={TABLES} /></Fold>} footer={<>", page)
         self.assertIn("<TableDownloads tables={TABLES} /></>} /></Brand>;", page)
-        self.assertIn('"/board": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/board"), src("site", "lib", "release.ts"))
 
     def test_the_browser_check_reads_the_top_block_and_the_folds(self):
         c = src("site", "scripts", "check-board.mjs")

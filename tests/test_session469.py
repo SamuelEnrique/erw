@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -94,8 +96,8 @@ class ThePage(unittest.TestCase):
         # opens a page can meet; the owner opened four that day (session 11808). It holds what it was for: /policy is in review,
         # and the list of open pages is the owner's four
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/policy": "review"', rel)
-        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertIn(release_line("/policy"), rel)
+        self.assertEqual(re.findall(r'"(/[^"]*)": "live"', rel), OPEN)
 
 
 class TheMethodNote(unittest.TestCase):

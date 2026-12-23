@@ -13,6 +13,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT_FLOW = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EM_FLOW = chr(0x2014)
 FILES_FLOW = [
@@ -225,7 +227,7 @@ class NothingOfTheGalleryIsLost(unittest.TestCase):
                     "!(c.id in SUPERSEDED)", "data-superseded={old.card_id}", "export const revalidate = 3600;"):
             self.assertIn(bit, page, bit)
         # the gallery was a section of /analysis, never an address of its own: no redirect, and the page stays in review
-        self.assertRegex(text_flow("site", "lib", "release.ts"), r'"/analysis": "review"')
+        self.assertRegex(text_flow("site", "lib", "release.ts"), release_line("/analysis"))
         self.assertNotIn("gallery", text_flow("site", "next.config.ts"))
 
     def test_the_weekly_run_still_writes_what_the_flow_reads(self):

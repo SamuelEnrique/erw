@@ -10,6 +10,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -51,7 +53,7 @@ class TheThreeWaysIn(unittest.TestCase):
         # Session 166 (the owner's instruction of 8 October 2026): no page is live, so no way in opens on an open page;
         # what still must hold: every listed status is the gate's, and the gate holds no live page.
         # (session 11808: but the four demo pages of 30 November 2026, which are no tool of any audience)
-        self.assertEqual(self.out["live"], ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(self.out["live"], OPEN)
         self.assertTrue(all(s == "review" for a in self.out["audiences"] for _, s, _ in a["listed"]))
 
     def test_every_tool_has_a_page_and_a_question(self):
@@ -85,7 +87,7 @@ class TheThreeWaysIn(unittest.TestCase):
 class ThePage(unittest.TestCase):
     def test_in_review_with_the_draft_menu_inside_it(self):
         page = src("site", "app", "home", "v2", "page.tsx")
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/home/v2":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/home/v2", r"\s*"))
         self.assertIn('data-draft-menu="1"', page)
         self.assertIn("Draft menu, shown on this page only", page)
         self.assertIn("data-one-sentence", page)

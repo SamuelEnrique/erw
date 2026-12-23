@@ -15,6 +15,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 import eia_ba_boundaries as BA  # noqa: E402
@@ -113,7 +115,7 @@ class WhatTheSecondPullReached(unittest.TestCase):
         self.assertNotIn("HIFLD", src("warehouse", "metadata", "sources.csv"))
 
     def test_the_page_stays_in_review(self):
-        self.assertIn('"/network": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/network"), src("site", "lib", "release.ts"))
 
     def test_no_em_dash(self):
         for parts in (("warehouse", "connectors", "eia_ba_boundaries.py"), ("docs", "methods", "grid_network.md"), ("tests", "test_session180b.py")):
