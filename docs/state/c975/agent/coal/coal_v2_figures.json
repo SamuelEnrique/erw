@@ -2558,22 +2558,6 @@
    }
   },
   {
-   "name": "cap_now",
-   "figure": "808.0",
-   "what": "fall of coal capacity in operation from December 2025 to October 2026, MW",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "capm",
-     "2025-12"
-    ],
-    "b": [
-     167461.9,
-     "S1"
-    ]
-   }
-  },
-  {
    "name": "gen_drop",
    "figure": "6.7",
    "what": "fall of coal power, January to September 2026 against the same months of 2025, percent",
@@ -3926,26 +3910,6 @@
    }
   },
   {
-   "name": "key_kw",
-   "figure": "348",
-   "what": "price of the Keystone share, USD a kW of summer capacity",
-   "how": "a*1000000/(b/100*c*1000)",
-   "in": {
-    "a": [
-     73,
-     "S30"
-    ],
-    "b": [
-     12.34,
-     "S30"
-    ],
-    "c": [
-     "mw_keystone",
-     "all"
-    ]
-   }
-  },
-  {
    "name": "war_kw",
    "figure": "761",
    "what": "cost of restarting Warrior Run, USD a kW, gross",
@@ -4601,26 +4565,6 @@
    }
   },
   {
-   "name": "dte_mw",
-   "figure": "4,336.0",
-   "what": "DTE Electric's Belle River and Monroe, MW",
-   "how": "a+b+c",
-   "in": {
-    "a": [
-     "mw_belle",
-     "all"
-    ],
-    "b": [
-     "mw_monroe34",
-     "all"
-    ],
-    "c": [
-     "mw_monroe12",
-     "all"
-    ]
-   }
-  },
-  {
    "name": "june",
    "figure": "775",
    "what": "limits of the two programmes of 4 June 2026, USD million",
@@ -4937,28 +4881,6 @@
    }
   },
   {
-   "said": "The pages do not say which units that is",
-   "why": "T2 and S1 give capacity for the whole country and no unit; S48 names no coal unit retired in 2026; T4 still lists Coleto Creek as an operating coal unit.",
-   "words": [
-    "coal units retired",
-    "coal capacity retired",
-    "retired coal"
-   ],
-   "seen": {
-    "S107": "a closed plant site of Santee Cooper, Jefferies, now for batteries"
-   }
-  },
-  {
-   "said": "The pages cited do not say why the market met less",
-   "why": "Opened S22 on 22 December 2026 and read every passage with Campbell or emergency order: it gives the sums of the orders and no cause for the change.",
-   "words": [
-    "lower MISO revenues",
-    "decrease in MISO revenues",
-    "higher costs at Campbell"
-   ],
-   "seen": {}
-  },
-  {
    "said": "The pages cited on Campbell do not say how much of its fall",
    "why": "Opened S15 and S22 on 22 December 2026 and searched for outage, maintenance and forced near Campbell: S15 gives the output and no cause; S22 has no sentence with Campbell and outage.",
    "words": [
@@ -4979,18 +4901,6 @@
     "cost of keeping Craig"
    ],
    "seen": {}
-  },
-  {
-   "said": "The pages do not say that a settlement binds it",
-   "why": "Searched S12, S13, S29 and T11: S12 speaks of settlements and names no plant.",
-   "words": [
-    "Cardinal Unit 3",
-    "Cardinal 3",
-    "Miami Fort"
-   ],
-   "seen": {
-    "S29": "the end date of coal at Miami Fort and the plan to turn it to gas; no settlement"
-   }
   }
  ]
 }

@@ -5,7 +5,7 @@ Geography United States | written 23 December 2026 | 109 sources cited | every f
 
 1. **Most of the coal capacity due to close in 2025 and 2026 has not closed.** Owners planned to close 8.5 GW in 2025 and closed 2.6 GW; the federal count names five plants kept by federal order [S42]. They planned 6.4 GW for 2026 [S47]. The federal list of units retired to October names no coal unit [S48], though Vistra's Coleto Creek in Texas stopped burning coal in September, to turn to gas [S29]. At least 24 percent of the capacity that still has a closing date is loose: under an order, put off or allowed to slip [a] (section 5).
 
-2. **Some owners say that they keep or buy coal plants for rising demand; the plants made less power in 2026.** American Electric Power says that it agreed to buy the Longview plant to support growing demand [S32]. US electricity sales rose 2.4 percent in January to October [a] [S102], but coal power fell 6.7 percent in January to September [a] [T3], both on preliminary figures. Other owners name cost or reliability, and two gave up shares of the Colstrip plant for USD 0 [S56] (section 4.1).
+2. **Some owners say that they keep or buy coal plants for rising demand; the plants made less power in 2026.** American Electric Power says that it agreed to buy the Longview plant to support growing demand [S32]. US electricity sales rose 2.4 percent in January to October [a] [S102], but coal power fell 6.7 percent in January to September [a] [T3], both on preliminary figures. Other owners name cost or peaks, and two gave up shares of the Colstrip plant for USD 0 [S56] (section 4.1). One seller, Merom in Indiana, has sold capacity for 2030 at twice this year's price [a] [S18].
 
 3. **Federal orders hold a small part of the fleet, but about half of what was to close in 2026.** Orders that keep units past a closing or a long shutdown cover seven plants, 2.6 percent of the fleet [a] [T4]. They hold 51 percent of the 6.4 GW planned for 2026 [a] [S47]; owners themselves put off Cumberland 2 [T4] and Oak Creek [S43]. One unit still listed for December is under no order, Comanche 2 in Colorado; KUNC, a Colorado radio station, reported in November 2026 that a proposed settlement would let it run through 2027.
 
@@ -35,7 +35,7 @@ Terms a newcomer needs:
 
 - **Emergency order**: an order of the Secretary of Energy under section 202(c) of the Federal Power Act that a unit stay available to run. They come in steps of about 90 days [S23].
 - **Capacity**: what a plant is paid for being there, by the MW and the day. **Energy** is what it is paid for each MWh it makes.
-- **Reliability contract** (reliability-must-run, or RMR): a fixed yearly payment that keeps a plant from closing until new power lines replace it.
+- **Reliability contract**: a fixed yearly payment that keeps a plant from closing until new power lines replace it.
 - **Summer capacity**: the output a unit can sustain in summer. This report uses it, from the federal unit list, unless it says otherwise; the maker's rating (**nameplate**), used in the orders, differs a little.
 
 ## 3. What one unit earns and costs
@@ -302,9 +302,9 @@ For the other five of 700 MW or more, Crystal River, Shawnee, Gallatin, Sioux an
 
 Comanche 2 is a case apart. Colorado's regulators let it run through 2026, past its date of 31 December 2025 [S112], and the federal list of 22 December 2026 still has it for this month [S3]. KUNC reported in November 2026 that a settlement proposed to those regulators would let it run through 2027.
 
-Four readings of it:
+Four readings of the list:
 
-- **The dated part is small:** 38,691.3 MW, 23 percent of the coal fleet [a]. The federal forecasters' own count, in April, was 36.2 GW of closures after 2025 [S44].
+- **The dated part is small:** 38,691.3 MW, 23 percent of the coal fleet [a].
 - **At least 24 percent of the dated part is already loose** [a]. Beside the 3,249.5 MW under orders [a], 5,975.3 MW has a date that was put off, at Brandon Shores, Columbia, Winyah and Daniel 2, or allowed to slip, at Kingston 1 to 6 and Cumberland 1 [a]. Together that is 9,224.8 MW [a]. It is a floor: Comanche 2, Four Corners and Vistra's plants are not counted.
 - **2027 and 2028 are where the list meets the fleet.** The two years hold 18,278.5 MW [a], and 2028 alone would be the most in one year since 2022 [T4, T5]. Of the two years, 3,714.0 MW, 20 percent, may run on, was put off or is turning to gas [a]: Kingston, Cumberland 1, Daniel 2 and Belle River.
 - **A closing is not always lost power.** Belle River and one unit at Daniel, on the list, and Coleto Creek and Miami Fort, not on it, are to burn gas instead.
@@ -321,7 +321,7 @@ Four readings of it:
 | Stanton 1, Florida | 453.4 | 4 June 2026 [S34] | 28 February 2027 [S35] | 2,603 | 2,962 | up 14 |
 | Sherco 1, Minnesota | 680.0 | 18 December 2026 [S5] | 31 March 2027 [S5] | | Order begins on 31 December 2026 | |
 
-Source: T4 for MW, T6 for output, which is preliminary for 2026.
+Source: T4 for MW, T6 for output, which is preliminary for 2026. In the months of 2025 shown, Campbell alone was under an order.
 
 The seven plants, ten units in all, add up to 4,372.9 MW, 2.6 percent of the fleet's 167,689.9 MW [a]. Of what is listed for November and December 2026, all but Comanche 2, 3,249.5 MW or 91 percent, is under an order [a]. An eighth order is of another kind: the Tennessee Valley Authority itself asked for it, so that both Cumberland units may run at once from 15 December 2026 through 14 March 2027 [S8]. Stanton 1 was about to go into a long cold shutdown, not to retire [S34].
 
@@ -330,7 +330,7 @@ The orders also say when a held unit may run. Those for Campbell [S15], Sherco [
 At Campbell, Schahfer and Centralia every coal unit on the federal list is under the order [T4], so the plant's output is that of the units held.
 
 - **Campbell** ran at 42 percent of full output, against 67 percent the year before [a]. It made 62 percent less in January to June, 55 percent more in July to September, and 41 percent less in October [a]. Part of both periods is under orders. The pages cited on Campbell do not say how much of its fall is repairs and how much is that it was not called on.
-- **Schahfer** made all of its power of 2026 in January and February, 312 GWh. From March to October it drew 17 GWh more than it made [a], which leaves 295.
+- **Schahfer** made 312 GWh in January and February 2026. From March to October it drew 17 GWh more than it made [a], which leaves 295.
 - **Centralia** made none.
 
 At the other three the order covers one unit of several. The orders give that unit's own count: 77,260 MWh at Craig 1 [S4] and 71,710 MWh at Culley 2 [S103] from January to September 2026, and 906 GWh at Stanton 1 from 4 June to 1 October [S101]. That is 2.8, 12 and 70 percent of full output [a].
@@ -382,14 +382,12 @@ Orlando Utilities Commission owns and runs Stanton 1 [S101].
 | Company | Status | What it has | Latest |
 |---|---|---|---|
 | Tennessee Valley Authority | Government | Four coal plants, 24 units, 5,815 MW of summer capability, run at 50 percent of it in the year to September 2026 [a] [S24] | Cumberland is under an order that it asked for [S8] |
-| American Electric Power | Public (Nasdaq: AEP) [S32] | Amos 2,950 MW, Mountaineer 1,320 MW; coal made 43 percent of its regulated plants' power in 2025, at USD 54.86 a ton [S64] | Agreed to buy Longview; in October 2026 Kentucky approved Mitchell's cooling tower on conditions, and West Virginia its construction, not yet how customers pay [S32] |
-| Southern Company | Public (NYSE: SO) | 11,512 MW of coal at six plants run by its Alabama, Georgia and Mississippi companies, Bowen, Miller and Scherer the largest [a] [T4]; coal made 20 percent of its power, January to September 2026 [S61] | One unit at Daniel to be turned to gas [S61] |
-| Duke Energy | Public (NYSE: DUK) [S63] | 10,322 MW listed as coal at seven plants it runs, Gibson and Roxboro the largest [a] [T4]; Belews Creek and Marshall burn coal and gas; coal was 14.5 percent of its energy in 2025 [S62] | Buyer of energy and capacity from Merom from 2029 [S18] |
+| American Electric Power | Public (Nasdaq: AEP) [S32] | Amos 2,950 MW, Mountaineer 1,320 MW; coal made 43 percent of its regulated plants' power in 2025, at USD 54.86 a ton [S64] | Agreed to buy Longview; Kentucky approved Mitchell's cooling tower in October 2026, on condition that the federal money arrives [S32] |
+| Southern Company | Public (NYSE: SO) | 11,512 MW of coal at six plants run by its Alabama, Georgia and Mississippi companies [a] [T4]; coal made 20 percent of its power, January to September 2026 [S61] | One unit at Daniel to be turned to gas [S61] |
+| Duke Energy | Public (NYSE: DUK) [S63] | 10,322 MW listed as coal at seven plants it runs [a] [T4]; Belews Creek and Marshall burn coal and gas; coal was 14.5 percent of its energy in 2025 [S62] | Buyer of energy and capacity from Merom from 2029 [S18] |
 | PacifiCorp | Subsidiary of Berkshire Hathaway Energy | 4,164 MW of coal at eight plants [S65] | |
 | WEC Energy Group | Public (NYSE: WEC) | Oak Creek 7 and 8; a share of Columbia | USD 595.7 million of book value in the two Oak Creek units [S43] |
 | NorthWestern Energy | Subsidiary of Bright Horizon, the former Black Hills, since 13 November 2026 [S67] | Took over the Avista and Puget shares of Colstrip 3 and 4 | USD 0 [S56] |
-
-DTE Electric of Michigan runs Belle River and Monroe [S106], 4,336.0 MW [a] [T4]. Santee Cooper of South Carolina owns Winyah [S107].
 
 ### Owners that sell into the market
 
@@ -400,7 +398,7 @@ DTE Electric of Michigan runs Belle River and Monroe [S106], 4,336.0 MW [a] [T4]
 | NRG Energy | Public (NYSE: NRG) [S50] | 6,345 MW of coal, 4,202 MW of it in Texas, where it ran at 58 percent of full output in 2025 [a] [S69] | |
 | Hallador Energy | Public (Nasdaq: HNRG) | Merom, and coal mines in Indiana [S18]; decided on 8 December to build a 460 MW gas plant beside Merom, about USD 800 million, for the second half of 2028 [S105] | A loan of up to USD 600 million in September 2026 for the gas plant, secured on Merom too; USD 57.5 million of new shares in January [S18]; a programme for up to USD 75 million more [S111] |
 | Longview Power | Subsidiary of Mountain State Energy Holdings | 710 MW in West Virginia [S71] | Being sold to American Electric Power; its filing states no price [S32] |
-| Omnis Pleasants | Subsidiary of Quantum Pleasants, LLC [S72] | 1,278 MW in West Virginia, 136 workers [S72] | Chapter 11 since 26 July 2026 [S109]; it told the court that it would seek to sell the plant [S72]. The Intelligencer, a West Virginia newspaper, reported in November 2026 that the court had approved one |
+| Omnis Pleasants | Subsidiary of Quantum Pleasants, LLC [S72] | 1,278 MW in West Virginia, 136 workers [S72] | Chapter 11 since 26 July 2026 [S109]; it told the court that it would seek to sell the plant [S72]. The Intelligencer, a West Virginia newspaper, reported in November 2026 that the court had approved a sale |
 
 ### Coal and rail
 
@@ -412,7 +410,7 @@ DTE Electric of Michigan runs Belle River and Monroe [S106], 4,336.0 MW [a] [T4]
 | Navajo Transitional Energy | Owned by the Navajo Nation | The Navajo Mine, mines in Montana and Wyoming, mining operations across the Southwest, and seven percent of Four Corners [S77] |
 | BNSF Railway | Subsidiary, Berkshire Hathaway | USD 2,275 million of coal freight, January to September 2026, against USD 2,245 million, on lower volumes that it puts down first to plant closures [S78] |
 
-Plants staying open have not helped every miner. Peabody's margin on Powder River Basin coal fell to USD 0.77 a ton in the third quarter from USD 2.29, as cost rose faster than price. At its other US thermal mines the margin rose to USD 7.35 from USD 1.87 [S25].
+Peabody's margin on Powder River Basin coal fell to USD 0.77 a ton in the third quarter from USD 2.29, as cost rose faster than price; at its other US thermal mines it rose to USD 7.35 from USD 1.87 [S25].
 
 ### Service, ash and new technology
 
@@ -435,7 +433,7 @@ Plants staying open have not helped every miner. Peabody's margin on Powder Rive
 | Terra Energy Center | 1.25 GW in Alaska, to capture more than 90 percent of its carbon [S38] | Agreement in principle for USD 1 billion of Hyundai boilers. KOREIT, a Korean private equity firm, committed USD 500 million of equity, on a government page with no date, so not in section 7 [S98] |
 | TerraSpark | 1,600 MW with carbon capture beside the Mount Storm station in West Virginia, to sell straight to large users on its site | Engineering study and first design, USD 39,962,500, of it USD 18,500,000 federal [S38] |
 
-**Privately held, and raised from outside investors in the twelve months:** Mantel, USD 18 million. Gecko Robotics and ION raised before the period; the site of PHNX puts no date on its total.
+**Privately held, and raised from outside investors in the twelve months:** Mantel, USD 18 million. Gecko Robotics and ION raised before the period.
 
 ## 7. Capital in the twelve months
 
@@ -443,7 +441,7 @@ Plants staying open have not helped every miner. Peabody's margin on Powder Rive
 |---|---|---|---|---|
 | Federal awards | 22 jobs, below | Up to USD 950 million [a] | 11 February and 4 June 2026 | S37, S39, S52 |
 | Loan, secured on Merom and mines too | Hallador, from Kennedy Lewis funds and others, for its gas plant | USD 550 million paid out, of up to USD 600 million | 15 September 2026 | S18 |
-| New shares sold to the public | Babcock & Wilcox, whose growth is mostly gas (section 6) | USD 218.2 million, and USD 41.9 million at market prices | 18 May 2026; nine months to September | S80 |
+| New shares sold to the public | Babcock & Wilcox (section 6) | USD 218.2 million, and USD 41.9 million at market prices | 18 May 2026; nine months to September | S80 |
 | New shares sold to the public | Hallador, 3,194,444 at USD 18.00 | About USD 57.5 million, before costs | January 2026 | S18 |
 | Company round | Mantel | USD 18 million | 24 August 2026 | S100 |
 | Purchase of a share, cash | 12.34 percent of Keystone, sold by Talen | USD 73 million | September 2026 | S30 |
@@ -485,7 +483,7 @@ What it shows:
 - **Most of the federal money goes to plants already at work.** USD 764.5 million, 80 percent, is for 19 such jobs, USD 78 million for a restart and USD 107.5 million for the design of two new plants [a]. The largest of the Defense Production Act jobs, at Spurlock and Cooper, is to let coal plants burn gas as well [S110]. The pages speak of selections and awards, two of the three as limits [S37, S39], not of money paid.
 - **The federal part is about a third of the whole, and half or less in every job.** It is 32 percent [a]. The rest, USD 2,061.5 million [a], is for the owners to find.
 - **The money does not yet build a new plant.** At the federal cost assumption for a coal plant that captures 95 percent, Alaska's 1.25 GW would cost USD 9.7 billion before interest, and before what it costs to build there [a] [S44].
-- **The largest private sum in the table is a loan for gas.** Hallador borrowed USD 550 million to build a gas plant, against its coal plant [S18]. It and Babcock & Wilcox sold USD 317.6 million of new shares [a], not for coal alone; Mantel raised USD 18 million. The sale of Pleasants is left out of this comparison.
+- **The largest private sum in the table is a loan for gas.** Hallador borrowed USD 550 million to build a gas plant, against its coal plant [S18]. It and Babcock & Wilcox, a supplier to gas plants as well, sold USD 317.6 million of new shares [a]; Mantel raised USD 18 million. The sale of Pleasants is left out of this comparison.
 
 ## 8. Policy
 
@@ -498,8 +496,8 @@ What it shows:
 | 17 September 2026 | EPA, carbon limits | Repeals most of the 2024 limits; announced on 14 September with USD 310 billion of projected savings [S26] | Challenged the same day in the appeals court in Washington; a proposal to end the remaining limits is pending [S50] |
 | 19 February 2026 | EPA, mercury and air toxics | Repeals most of the 2024 tightening [S50]; USD 670 million of savings expected [S49] | Challenged in the same court [S50] |
 | 31 December 2025 | EPA, ash transport water | Puts off the zero-discharge limits by five years, to 31 December 2034 at the latest [S57] | Challenged; pending in the Second Circuit [S32] |
-| 11 February 2026 | Executive Order 14386 | Tells the Secretary of War to seek long contracts for coal power for military sites | Names no plant, amount or price; depends on money from Congress [S51] |
-| 8 December 2026 | Ohio, Senate Bill 151 | A coal plant that agreed in a settlement to shut must run on, if certain conditions are met; earlier settlements and cooperatives' plants included, by the bill's analysis [S12] | Takes effect on 9 March 2027 [S13] |
+| 11 February 2026 | Executive Order 14386 | Tells the Secretary of War to seek long contracts for coal power for military sites | Depends on money from Congress [S51] |
+| 8 December 2026 | Ohio, Senate Bill 151 | A coal plant that agreed in a settlement to shut must run on, if certain conditions are met [S12] | Takes effect on 9 March 2027 [S13] |
 | 4 June 2026 | Colorado, act on units held open by federal order | A utility with such a unit must report its cost and output after 150 days, then every 90 [S40] | Law |
 
 ## 9. The last twelve months, in order of weight
@@ -517,7 +515,7 @@ What it shows:
 11. **August 2026.** FERC approves the extension of the Brandon Shores and Wagner contracts through 31 May 2031 [S30].
 12. **March 2026.** FERC agrees that the cost of Schahfer may be shared through a regional tariff [S45], and rejects the first such tariff, for Campbell [S22].
 13. **1 and 19 October 2026.** FERC rejects TransAlta's cost requests for Centralia [S19].
-14. **30 September to 2 November 2026.** Santee Cooper plans to keep Winyah to the end of 2034 [S107]; Arizona Public Service leans to running Four Corners past 2031 [S20, S21].
+14. **30 September to 2 November 2026.** Santee Cooper plans to keep Winyah to the end of 2034 [S107]; Four Corners is to run past 2031, its partner says [S20].
 15. **8 December 2026.** Ohio enacts its law on plants that agreed to shut [S12, S13].
 16. **7 July to 5 November 2026.** Coal units turn to gas: Mississippi lets Daniel convert one [S61], and DTE has one Belle River unit done [S106].
 17. **January to September 2026.** Hallador and Babcock & Wilcox sell new shares [S18, S80], and Hallador borrows USD 550 million for a gas plant [S18].
@@ -536,7 +534,6 @@ What it shows:
 - What the orders cost at Craig, Culley and Stanton: Tri-State is not giving an estimate [S54], and CenterPoint is to file later [S33].
 - Carbon and health effects, jobs, the cost of cleaning up a closed site, and whether the grid would have been short without the orders.
 - Two turns are told from the press: the court's approval of a sale of Pleasants and the settlement proposed for Comanche 2. They carry no figure, because this report takes its figures from primary pages, and nothing is built on them.
-- Federal figures for 2026 are preliminary.
 
 ## References
 

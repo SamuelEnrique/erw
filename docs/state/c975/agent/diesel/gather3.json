@@ -1,0 +1,382 @@
+{
+ "key": "diesel",
+ "niche": "US diesel exports",
+ "geography": "United States",
+ "by": "editor, diesel 3",
+ "day": "2026-12-23",
+ "companies": [
+  {
+   "name": "Kpler",
+   "role": {
+    "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "publisher": "Sixth Street",
+    "said": "Kpler is a leading intelligence platform for global physical trade ... With visibility across more than 40 markets, including energy, dry bulk, power, and maritime transport ... Kpler pioneered LNG cargo tracking and has since grown into a leading provider of trade intelligence across commodity and shipping markets. Through its two complementary platforms, Kpler and MarineTraffic",
+    "value": "Sells data on physical trade in more than 40 markets, energy and shipping among them, from tracking cargoes and ships; it also runs MarineTraffic, a ship tracking platform.",
+    "as_of": "2026-11-20"
+   },
+   "status": {
+    "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
+    "publisher": "Sixth Street",
+    "said": "it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business",
+    "value": "Private"
+   },
+   "owner": {
+    "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "publisher": "Sixth Street",
+    "said": "today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team.",
+    "value": "Its founders and management, with Sixth Street and Insight Partners",
+    "as": "investors"
+   },
+   "round": {
+    "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "publisher": "Sixth Street",
+    "said": "November 20, 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team.",
+    "date": "2026-11-20",
+    "kind": "Purchase of a minority stake (closed)",
+    "amount": "over USD 1.5 billion",
+    "investors": "Sixth Street"
+   }
+  },
+  {
+   "name": "S&P Global Energy (Platts)",
+   "role": {
+    "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/spgi-20260930.htm",
+    "publisher": "S&P Global",
+    "said": "Energy is a leading independent provider of information and benchmark prices for the energy and commodity markets. ... Platts — benchmark products, including price assessments, forward curves, global trading services, and related news and reports ... Automatic Identification System (AIS) data services business of ORBCOMM Inc. in September of 2026, March of 2026 and November of 2025, respectively",
+    "value": "The energy arm of S&P Global. Its Platts line publishes benchmark prices and price assessments for energy and commodity markets, and in November 2025 it bought the ship position (AIS) data business of ORBCOMM.",
+    "as_of": "2026-09-30"
+   },
+   "status": {
+    "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/spgi-20260930.htm",
+    "publisher": "S&P Global",
+    "said": "Common stock (par value $1.00 per share) SPGI New York Stock Exchange ... Our operations consist of four reportable segments: S&P Global Ratings (“Ratings”), S&P Dow Jones Indices (“Indices”), S&P Global Energy (“Energy”)",
+    "value": "Public",
+    "ticker": "NYSE: SPGI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Argus Media",
+   "role": {
+    "url": "https://www.generalatlantic.com/investment/argus-media/",
+    "publisher": "General Atlantic",
+    "said": "Argus Media is an independent provider of global energy and commodity market intelligence.",
+    "value": "Sells market intelligence on energy and commodities worldwide.",
+    "as_of": "2026-12-23"
+   },
+   "status": {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/01642534/persons-with-significant-control",
+    "publisher": "Companies House",
+    "said": "ARGUS MEDIA LIMITED ... Fleet Bidco Limited ... A Private Company Limited By Shares ... Ownership of shares – 75% or more",
+    "value": "Private"
+   },
+   "owner": {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/10201446/persons-with-significant-control",
+    "publisher": "Companies House",
+    "said": "FLEET FINCO LIMITED ... Mr Mark Adrian Binks ... Notified on 21 February 2024 ... Ownership of shares – 75% or more ... Ownership of voting rights - 75% or more",
+    "value": "Mark Adrian Binks, who holds 75% or more of the shares of Fleet Finco, its holding company",
+    "as": "owner"
+   },
+   "round": {
+    "url": "https://www.generalatlantic.com/investment/argus-media/",
+    "publisher": "General Atlantic",
+    "said": "In July 2021, Argus was sold from General Atlantic’s Core Program to a continuation vehicle managed by General Atlantic.",
+    "date": "2021-07",
+    "kind": "Sale of a stake from one General Atlantic fund to another",
+    "amount": "not disclosed",
+    "investors": "A continuation vehicle managed by General Atlantic"
+   }
+  },
+  {
+   "name": "Citgo Petroleum",
+   "role": {
+    "url": "https://www.citgo.com/what-we-do/refineries/",
+    "publisher": "Citgo Petroleum",
+    "said": "Processing up to 829,000 barrels a day, our refineries in Lake Charles, Lemont and Corpus Christi ... Its prime position on the Calcasieu Ship Channel supports seamless distribution across the Gulf Coast and beyond. ... Its prime location near the Port of Corpus Christi supports streamlined distribution to domestic and global markets.",
+    "value": "Runs three refineries, at Lake Charles, Corpus Christi and Lemont, that can process up to 829,000 barrels a day. The one at Corpus Christi serves markets abroad as well as at home.",
+    "as_of": "2026-12-22"
+   },
+   "not_found": {
+    "status": "already in the store, not looked for again",
+    "owner": "already in the store, not looked for again",
+    "round": "already in the store, not looked for again"
+   }
+  },
+  {
+   "name": "Scorpio Tankers",
+   "role": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm",
+    "publisher": "Scorpio Tankers",
+    "said": "LR2 $ 176,000 1,040 71 % ... MR $ 58,000 2,925 80 % ... Scorpio Tankers Inc. currently owns 72 product tankers (23 LR2 tankers, 35 MR tankers and 14 Handymax tankers)",
+    "value": "Owns 72 tankers that carry refined fuels, 23 of them LR2, the large size, and 35 MR, the medium size. So far in the fourth quarter of 2026 the large ones earned about USD 176,000 a day on the spot market, with 71% of the days fixed, and the medium ones USD 58,000, with 80% fixed.",
+    "as_of": "2026-12-02"
+   },
+   "not_found": {
+    "status": "already in the store, not looked for again",
+    "owner": "already in the store, not looked for again",
+    "round": "already in the store, not looked for again"
+   }
+  },
+  {
+   "name": "TORM",
+   "role": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1655891/000091957426007482/p15147800ex_99-1.htm",
+    "publisher": "TORM",
+    "said": "TORM achieved fleet-wide TCE rates of USD/day 40,102 on average (2025, same period: USD/day 31,012) ... Our vessel class LR2 achieved TCE rates of USD/day 52,575, the LR1 vessels achieved TCE rates of USD/day 38,667, and the MR vessels achieved TCE rates of USD/day 36,137. ... TCE per day (USD)* 40,102 31,012 9,090 44,803 28,151 ... As of 28 October 2026, TORM had covered 53% of the Q4 2026 earning days at an average rate of USD/day 78,419. By vessel class, coverage stood at 68% for LR2s at USD/day 112,150, 38% for LR1s at USD/day 106,271 and 49% for MRs at USD/day 59,722.",
+    "value": "Carries refined oil products on its own tankers. In the third quarter of 2026 the large ones (LR2) earned USD 52,575 a day and the medium ones (MR) USD 36,137. The fleet averaged USD 44,803 a day over nine months, against USD 28,151 a year before. For the fourth quarter it had covered 68% of the large ships' days at USD 112,150 and 49% of the medium ones' at USD 59,722 by 28 October.",
+    "as_of": "2026-11-04"
+   },
+   "not_found": {
+    "status": "already in the store, not looked for again",
+    "owner": "already in the store, not looked for again",
+    "round": "already in the store, not looked for again"
+   }
+  },
+  {
+   "name": "Hafnia",
+   "role": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1815779/000114036126044586/ef20085731_ex99-2.htm",
+    "publisher": "Hafnia",
+    "said": "a leading product tanker company with a diversified and modern fleet of over 100 vessels ... resulting in an average TCE3 of USD 32,708 per day. ... 74% of total earning days of the fleet were covered for Q4 2026 at USD 55,148 per day as of 13 November 2026. ... resulting in an average TCE3 of USD 36,298 per day4.",
+    "value": "Runs a fleet of over 100 tankers for refined products. They earned an average of USD 36,298 a day in the first nine months of 2026 and USD 32,708 in the third quarter; 74% of the fourth quarter's days were booked at USD 55,148.",
+    "as_of": "2026-11-13"
+   },
+   "not_found": {
+    "status": "already in the store, not looked for again",
+    "owner": "already in the store, not looked for again",
+    "round": "already in the store, not looked for again"
+   }
+  },
+  {
+   "name": "Ardmore Shipping",
+   "role": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1577437/000110465926121664/asc-ex99d1.htm",
+    "publisher": "Ardmore Shipping",
+    "said": "the average spot TCE rate is approximately $57,600 per day for MR tankers ... the Company had 24 vessels in operation consisting of 18 owned Eco-Design MR tankers ranging in size from 49,400 deadweight tonnes (“dwt”) to 50,200 dwt and six owned Eco-Design IMO 2 product/chemical tankers ... Spot MR Tankers $27,031 $57,600 45% ... Spot TCE per day(2) 27,031 25,538 36,772 23,422",
+    "value": "Runs 24 tankers: 18 MR, a medium size that carries fuels, and six that carry fuels or chemicals. The MR ships earned USD 27,031 a day on the spot market in the third quarter of 2026 and USD 36,772 over nine months, against USD 23,422 a year before; the 45% of fourth quarter days fixed by 3 November were at about USD 57,600.",
+    "as_of": "2026-11-03"
+   },
+   "not_found": {
+    "status": "already in the store, not looked for again",
+    "owner": "already in the store, not looked for again",
+    "round": "already in the store, not looked for again"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-06-03",
+   "what": "Sixth Street, an investment firm, agreed to buy a minority stake in Kpler, a data firm that tracks cargoes and ships, for over USD 1 billion. Kpler's management kept the majority, Insight Partners stayed in with part of its money, and Five Arrows sold out.",
+   "kind": "acquisition or merger",
+   "parties": "Kpler; Sixth Street; Insight Partners; Five Arrows",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sixthstreet.com/newsroom/kpler-announces-strategic-growth-equity-investment-from-sixth-street",
+   "title": "Kpler Announces Strategic Growth Equity Investment from Sixth Street",
+   "said": "June 3, 2026 ... it has secured a minority strategic growth equity investment of over $1 billion from Sixth Street, a leading global investment firm. As part of the transaction, management will remain majority owners of the business, Insight Partners will remain a shareholder and roll a portion of its original investment, and Five Arrows will exit its position in the company.",
+   "publisher": "Sixth Street",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-20",
+    "what": "The investment closed. Sixth Street had bought over USD 1.5 billion of shares, and Five Arrows was out.",
+    "url": "https://www.sixthstreet.com/newsroom/kpler-completes-1-5bn-sixth-street-investment-and-continues-accelerating-growth",
+    "publisher": "Sixth Street",
+    "said": "November 20, 2026 ... today announced the completion of a previously announced investment by Sixth Street, which has acquired over $1.5bn worth of shares in the company. Insight Partners, an investor since 2022, remains a shareholder alongside Kpler's founders François Cazor and Jean Maynier and the management team. Five Arrows has exited its investment."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-10-22",
+   "what": "Vortexa, which tracks fuel cargoes at sea, borrowed USD 25 million from CIBC Innovation Banking.",
+   "kind": "private round or project finance",
+   "parties": "Vortexa; CIBC Innovation Banking",
+   "law": false,
+   "rank": 3,
+   "url": "https://assets.ctfassets.net/flb0vcva9nx7/5p6yOwOE4HcwbSenyvIyTL/77a759838600b61c3e3f4ddb2697a9b5/Vortexa-CIBC-press-release_Oct2024-FK-markup_v2.docx.pdf",
+   "title": "Vortexa Announces a $25m Strategic Debt Financing with CIBC Innovation Banking Following its $34m Series C Funding Led by Morgan Stanley",
+   "said": "London,UK-22ndOctober,2024 ... isproudtoannouncea$25mstrategicdebtfinancingwithCIBCInnovationBanking",
+   "publisher": "Vortexa",
+   "state": {
+    "is": "followed",
+    "date": "2026-04-14",
+    "what": "It borrowed again, USD 50 million from Oxford Finance.",
+    "url": "https://assets.ctfassets.net/flb0vcva9nx7/6hpLHzSx3XCIXpQOXqbvCq/c8266b156edebc4623bd4341cb5ff826/Vortexa_Oxford_-_Press_Release_-_April_14th_2026.pdf",
+    "publisher": "Vortexa",
+    "said": "14th April, 2026 ... today announced a $50m strategic debt financing with Oxford Finance LLC"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-18",
+   "what": "Diesel delivered to Rotterdam, sea freight and insurance paid, averaged 97.83 euro cents a litre in November 2026 and 81.72 so far in December, by the weekly price note of the French energy ministry. In the week to 18 December it averaged USD 997 a tonne.",
+   "kind": "record or published count",
+   "parties": "French Ministry for the Ecological Transition (DGEC)",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/NPG-2026.12.18.pdf",
+   "title": "Cours, prix et marges des produits pétroliers en France et dans l'Union Européenne, 18 December 2026",
+   "said": "Moyennes hebdomadaires Moyennes mensuelles déc.-26 18-déc.-26 11-déc.-26 variation nov.-26 variation (données provisoires) ... Gazole 997 1 045 -48 1 045 1 282 -237 ... Gazole en c€/l Moyenne mensuelle déc.-26 nov.-26 variation France 102,15 114,63 -12,48 U.E. 27 114,84 124,11 -9,27 Cotations 81,72 97,83 -16,11 ... clôture spot CAF (coût-assurance-fret) sur le marché de",
+   "publisher": "French Ministry for the Ecological Transition (DGEC)",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-18",
+    "what": "The note comes out each week, and the December average is provisional.",
+    "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/NPG-2026.12.18.pdf",
+    "publisher": "French Ministry for the Ecological Transition (DGEC)",
+    "said": "Moyennes mensuelles déc.-26 18-déc.-26 11-déc.-26 variation nov.-26 variation (données provisoires)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02",
+   "what": "US exports of distillate fuel, mostly diesel, were above the year before already in the two months before the war with Iran: 1,232 thousand barrels a day in January 2026 against 1,209 thousand, and 1,141 thousand in February against 885 thousand.",
+   "kind": "record or published count",
+   "parties": "US Energy Information Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+   "title": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day)",
+   "said": "U.S. Exports of Distillate Fuel Oil (Thousand Barrels per Day) ... 2025 1,209 885 1,107 1,132 1,322 1,408 1,376 1,344 1,221 1,215 1,265 1,477 2026 1,232 1,141 1,341",
+   "publisher": "US Energy Information Administration",
+   "state": {
+    "is": "followed",
+    "date": "2026-09",
+    "what": "They ran further above it from March on: 1,529 thousand barrels a day in September, the latest month counted, against 1,221 thousand a year before.",
+    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MDIEXUS2&f=M",
+    "publisher": "US Energy Information Administration",
+    "said": "2025 1,209 885 1,107 1,132 1,322 1,408 1,376 1,344 1,221 1,215 1,265 1,477 2026 1,232 1,141 1,341 1,597 1,655 1,432 1,745 1,733 1,529"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-21",
+   "what": "The European Union's ban on fuels that other countries refine from Russian crude oil took effect.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "European Union member states; Council of the European Union",
+   "law": true,
+   "rank": 1,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202602846",
+   "title": "Council Regulation (EU) 2026/2846 of 17 December 2026, article 3ma of Regulation 833/2014 as it now reads",
+   "said": "It shall be prohibited, as of 21 January 2026, to purchase, import or transfer, directly or indirectly into the Union, petroleum products falling under CN code 2710 obtained in a third country from crude oil falling under CN code 2709 00 originating in Russia.",
+   "publisher": "Council of the European Union (Official Journal)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "The Union widened the ban to fuels made from Russian fuel oil or vacuum gas oil, as of 19 March 2027.",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202602846",
+    "publisher": "Council of the European Union (Official Journal)",
+    "said": "17 December 2026 ... It shall be prohibited, as of 19 March 2027 to purchase, import or transfer, directly or indirectly into the Union petroleum products falling under CN code 2710 obtained in a third country from fuel oil or vacuum gas oil originating in Russia."
+   }
+  },
+  {
+   "gap": "Citgo reported net income of USD 2.2 billion for the third quarter of 2026.",
+   "date": "2026-11-12",
+   "what": "Citgo, in its results for the third quarter of 2026, said it expected earnings before interest, tax, depreciation and amortization of USD 7.2 to 7.5 billion for the year, and USD 6.7 to 7.0 billion of cash at the end of it, as told by Gold Reserve, a rival bidder for its parent.",
+   "kind": "record or published count",
+   "parties": "Citgo Petroleum; Gold Reserve",
+   "law": false,
+   "rank": 1,
+   "url": "https://goldreserve.bm/news/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-121-billion-bid-to-acquire-citgo",
+   "title": "Gold Reserve files motion to set aside CITGO sale order and submits new $12.1 billion bid",
+   "said": "In its third quarter 2026 results released on November 12, 2026, CITGO projected full-year 2026 EBITDA of $7.2 to $7.5 billion, and a year-end 2026 cash balance of $6.7 billion to $7.0 billion.",
+   "publisher": "Gold Reserve",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Gold Reserve argues that Elliott's headline price of USD 5.9 billion is less than the cash Citgo expects to hold.",
+    "url": "https://goldreserve.bm/news/gold-reserve-files-motion-to-set-aside-citgo-sale-order-and-submits-new-121-billion-bid-to-acquire-citgo",
+    "publisher": "Gold Reserve",
+    "said": "Elliott’s headline purchase price is $5.9 billion ... Gold Reserve believes that allowing Elliott to acquire CITGO for a headline purchase price that is less than the cash CITGO expects to hold at year-end"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-14",
+   "what": "The US Treasury issued a new licence, 52C, for business with the Venezuelan state oil company. It does not allow a transfer of shares in Citgo or its two parents, or any change to their boards, officers or governance.",
+   "kind": "licence or permit",
+   "parties": "US Treasury Department, Office of Foreign Assets Control; Petroleos de Venezuela (PDVSA); PDV Holding; Citgo Petroleum",
+   "law": true,
+   "rank": 2,
+   "url": "https://ofac.treasury.gov/faqs/1245",
+   "title": "Frequently asked question 1245, on Venezuela General License 52C",
+   "said": "What activities are authorized by Venezuela General License (GL) 52C ... transactions involving the transfer of equity interest in PDV Holding, CITGO Holding, or CITGO Petroleum Corp.; transactions to affect or alter the governance of PDV Holding, Inc., Citgo Holding, Inc., or CITGO Petroleum Corporation, including the appointment, removal, or replacement of any director, officer, or other corporate governance official",
+   "publisher": "US Treasury Department, Office of Foreign Assets Control",
+   "state": {
+    "is": "final",
+    "date": "2026-09-14",
+    "what": "It is still the licence in force on the Treasury's list.",
+    "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/venezuela-related-sanctions",
+    "publisher": "US Treasury Department, Office of Foreign Assets Control",
+    "said": "Venezuela General License 52C - Authorizing Certain Transactions Involving Petróleos de Venezuela, S.A. (September 14, 2026)"
+   }
+  },
+  {
+   "gap": "Scorpio Tankers reported net income of USD 224.3 million",
+   "date": "2026-10-28",
+   "what": "Scorpio Tankers reported net income of USD 224.3 million for the third quarter of 2026, against USD 84.5 million a year before, with a gain of USD 152.6 million on ships it sold. For the first nine months its large tankers (LR2) averaged USD 52,390 a day, against USD 31,542 a year before, and its medium ones (MR) USD 37,877, against USD 21,839. An MR cost USD 8,383 a day to run in the third quarter.",
+   "kind": "record or published count",
+   "parties": "Scorpio Tankers",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026067899/q32026earnings-exhibit991.htm",
+   "title": "Scorpio Tankers, third quarter 2026 results",
+   "said": "the Company had net income of $224.3 million ... a $152.6 million gain on sales of vessels ... compared to net income of $84.5 million for the three months ended September 30, 2025 ... LR2 TCE per revenue day (2) $ 55,184 $ 31,482 $ 52,390 $ 31,542 ... MR TCE per revenue day (2) $ 31,073 $ 23,962 $ 37,877 $ 21,839 ... Vessel operating costs per day (3) $ 8,383",
+   "publisher": "Scorpio Tankers",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "So far in the fourth quarter the large ships were earning about USD 176,000 a day on the spot market and the medium ones USD 58,000.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1483934/000162828026076750/stngexhibit991-12022026.htm",
+    "publisher": "Scorpio Tankers",
+    "said": "December 2, 2026 ... LR2 $ 176,000 1,040 71 % ... MR $ 58,000 2,925 80 %"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.motion.vc/",
+   "why": "Motion Ventures' terms (point 14a) bar any robot or automatic device that monitors or copies its pages. Pages of it were opened before the terms were read; nothing from them is used."
+  },
+  {
+   "url": "https://www.phazeventures.com/",
+   "why": "robots file refuses the reader; it is the likely home of Voyager Portal's Series A"
+  },
+  {
+   "url": "https://www.americafirstrefining.com/",
+   "why": "robots file shuts the reader out by name; the Brownsville refinery"
+  },
+  {
+   "url": "https://www.elementfuels.com/",
+   "why": "robots file shuts the reader out by name; the Brownsville site's earlier developer"
+  },
+  {
+   "url": "https://www.portofbrownsville.com/",
+   "why": "robots file answers 403; the port's release on the refinery"
+  },
+  {
+   "url": "https://gov.texas.gov/news",
+   "why": "robots file shuts the reader out by name; the governor's releases"
+  },
+  {
+   "url": "https://www.spglobal.com/commodity-insights/en",
+   "why": "robots file answers 403; Platts' own pages. S&P Global's filing is used instead"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/citgo-reports-record-third-quarter-2026-results-302937367.html",
+   "why": "the wire's terms bar an automated reader; Citgo's third quarter net income and distillate record stand only here"
+  },
+  {
+   "url": "https://www.argusmedia.com/en/about-argus",
+   "why": "the firm's terms bar an automated reader; its prices, owners and the purchase of Hg's shares in January 2024"
+  }
+ ]
+}

@@ -2428,6 +2428,55 @@
    }
   },
   {
+   "date": "2026-08-10",
+   "what": "CLAI Ventures' investment in Piq Energy was announced on 10 August 2026, in an article by CLAI Ventures that Piq's news page lists. The page gives no sum for it, and the only funding round it lists is the USD 5 million seed round announced on 8 July 2026.",
+   "kind": "private round or project finance",
+   "rank": 3,
+   "parties": "Piq Energy; CLAI Ventures",
+   "sources": [
+    {
+     "url": "https://www.piqenergy.com/article",
+     "title": "Piq Energy, news",
+     "page_age": "",
+     "passages": [
+      "ARTICLE CLAI VENTURES Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures ... ANNOUNCEMENT Jul 8, 2026 Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, queue 4c",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "ARTICLE CLAI VENTURES Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures ... ANNOUNCEMENT Jul 8, 2026 Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement",
+   "checked": {
+    "by": "second reader, queue 4c",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-10",
+    "what": "The announcement stands on the news page, and no later round is listed there.",
+    "pages": [
+     "https://www.piqenergy.com/article"
+    ],
+    "said": "ARTICLE CLAI VENTURES Aug 10, 2026 CLAI Ventures invests in PIQ Energy AI for the grid interconnection bottleneck Funding analysis from CLAI Ventures ... ANNOUNCEMENT Jul 8, 2026 Piq raises $5M seed round Oversubscribed round to help unlock grid bottleneck Seed fundraising announcement",
+    "publisher": "Piq Energy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, queue 4c",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-08-05",
    "what": "CAISO's interconnection rules, in the form in force from 5 August 2026, let a project leave without a penalty in three cases, and the study it has reached decides which test applies. After a cluster restudy its assigned upgrade costs must have risen by more than 25% since the report before it. After the later facilities study they must have risen by more than 100% since the cluster study or restudy. At any stage it owes nothing if its exit does not materially change the cost or timing of others in its cluster. Nothing is owed either before the first cluster study starts.",
    "kind": "market design or grid operator's rule",

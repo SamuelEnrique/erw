@@ -27,7 +27,7 @@
     }
    },
    "owner": {
-    "value": "Its named investors include Active Impact Investments, which lists it among its holdings",
+    "value": "Active Impact Investments, which lists it in its portfolio",
     "pages": [
      "https://www.activeimpactinvestments.com/portfolio"
     ],
@@ -35,7 +35,7 @@
     "publisher": "Active Impact Investments, an investor in Piq Energy",
     "read": "2026-12-23",
     "checked": {
-     "by": "second reader, queue 4b",
+     "by": "second reader, queue 4c",
      "day": "2026-12-23"
     },
     "as": "investors"
