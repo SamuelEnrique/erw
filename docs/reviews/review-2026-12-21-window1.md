@@ -83,7 +83,7 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - **Four wait for something of yours:** Research (question 7), Datacenters (question 8), Ask (its ceiling), About (your paragraph).
 - **The rest stay shut,** as the audit advises: Thesis Builder, the datacenter tracker, Deals, Equities, Contracts, the shoulder hours, Digest, Roundup, Email,
   the method notes, Licenses and Data standard.
-- I tried it: with 48 pages set open every test passes. A page opens or shuts again with two lines.
+- I tried it with 48 pages set open: every test that reads the list of open pages passes. A page opens or shuts again with two lines.
 - **With no answer: only Batteries and Generators open, on your word that day.**
 
 ## Part B: the health gate is open
@@ -232,5 +232,5 @@ Each can be undone with one commit, or as said.
 60. **Two Research cards are shut, with their files: where a gigawatt pays least in Texas, and what stepping off saves.** Their figures hold the Texas
     commission's transmission charge, which our record marks as needing permission (question 8). A test kept Home and Research from opening while they
     waited; now the two cards alone stay shut. Undo: revert session 30080.
-61. **The LNG export report has a page, for your internal view only** (window 3's row C985-1): `/thesis/us-lng-export-terminals`. A visitor is told it does not
+61. **The LNG export report has a page, for your internal view only** (the old laptop's row C985-1): `/thesis/us-lng-export-terminals`. A visitor is told it does not
     exist, and nothing links to it. Whether visitors see it is still yours to say. I changed two lines so that the site builds. Undo: revert landing 72.
