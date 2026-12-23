@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 00:05 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 00:12 UTC, 23 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -22,8 +22,8 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 | Curtailment | 6, 6 | 6.5, 6.5; 6.5, 6.5; 7, 7.5 | Not at your bar. Both readers of version 3 would show it, with no blocking fault. A solar share for California from Berkeley Lab counts rooftops and does not fit our own; Rune's round is known from the press only (question 5). Version 4, the last, under way |
 | Queue withdrawals | 6, 6 | 6.5, 7.5; 7.5, 7.5; 7.5, 6.5 | Not at your bar. One reader of version 3 would show it. The other stopped at the October exits, which could be made without penalty; the report does not say so. Version 4, the last, under way |
 | Crude exports | 7, 6 | 6, 6.5; 7.5, 7; 7, 6.5 | Not at your bar. One reader of version 3 would show it. No wrong figure or row. Both miss the approval day and the cost of one offshore port, which we have found in the trade press only (question 5). Version 4, the last, under way |
-| US diesel exports (new) | never seen | 7, 6.5 | Not yet. One reader of two would show it. No wrong figure or status; it twice says a page gives no date or cause when the page does, and leaves out that world diesel exports recovered in October. Version 2 under way |
-| US coal plants kept open (new) | never seen | 6.5, 6.5 | Not yet. Both readers stopped at one false total: it counts four federal awards, USD 253 million, where its own cited pages give eleven, USD 576 million by both readers' count. The sale of the Pleasants plant is missing, and so is demand, the reason the plants are wanted. No wrong status. Version 2 under way |
+| US diesel exports (new) | never seen | 7, 6.5 | Not yet. One reader of two would show it. No wrong figure or status; it twice says a page gives no date or cause when the page does, and leaves out that world diesel exports recovered in October. Version 2, without Kpler's figures, is being read |
+| US coal plants kept open (new) | never seen | 6.5, 6.5 | Not yet. Both readers stopped at one false total: it counts four federal awards, USD 253 million, where its own cited pages give eleven, USD 576 million by both readers' count. The sale of the Pleasants plant is missing, and so is demand, the reason the plants are wanted. No wrong status. Version 2 written, with its proof reader |
 
 - **What the first twelve readings say.** Hardly a figure was wrong. The points went on what the store did not hold (a law of December, a court ruling, a
   young company, a record price) and on what a figure means (the wrong base, unlike margins). Chain 995's first versions stood at 7 to 8, these at 6 to 7.5.
@@ -213,11 +213,24 @@ fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdal
 One smaller point. Uranium's prices for enrichment, and one forecast of its need, come from companies' own filings that quote paid price
 services (UxC, TradeTech). I left them in, because the filing is the page we cite. If you want only figures the companies own, say so and they go.
 
-**Six: a fault of ours, Kpler.** Kpler counts oil cargoes, and the crude and diesel reports used its open pages. Its robots file lets a reader
-in, but its terms bar any automated reader and any reuse without its written consent. We read the terms only tonight. By your rule its 28
-entries have left the two stores, the tool no longer asks its site, and the next versions carry none of it. **The earlier drafts still hold its
-figures, on the public branch.** Shall I take those drafts out of the branch, or shall we ask Kpler first? An agent is reading the terms of the
-other data publishers we cite.
+6. **Sites whose terms bar an automated reader: a fault of ours, and it bears on selling.** Your rule is that such a source is listed, not read.
+   We had read robots files and not terms. Last night an agent read the terms of 76 publishers the stores cite. Twenty, beside Kpler, bar an
+   automated reader outright, and most also bar commercial reuse. 249 checked cells in eleven of the fourteen niches rest on them: 63 in the queue niche, none in renewable gas,
+   pellets and renewable diesel. The table is in `docs/state/c975/terms_read.md`.
+
+   | Site | Cells | What it is |
+   |---|---|---|
+   | PR Newswire | 124 | companies' own releases, on a wire |
+   | Newsletters on Substack | 70 | 46 of them GridTracker's, the main count of exits in the queue report |
+   | Argus, Sprott, EnergySage, Spark, ICE and others | 55 | prices, trade news, listings |
+
+   **Done:** the tool no longer asks any of them. Kpler's 28 entries have left the stores, since its terms were the plainest and its figures
+   are what it sells. For the reports being written now, the editors look for each release on the company's own site instead.
+   **Not done, for you:** the other cells stand, in the stores and in the reports already scored, LNG's among them. Thirteen more publishers
+   allow reading but forbid copying without consent (the solar trade group SEIA, Vortexa and GridTracker's own site lead).
+   **I suggest:** (a) every release cell moves to the company's own page before 4 January, or goes; (b) you write to GridTracker, since the queue
+   report cannot do without it; (c) the rest goes. Until you answer I call no report fit to sell on this point alone. The drafts on the
+   public branch still hold these figures, Kpler's too: say whether they should be taken out of it.
 
 ## Sources that need permission
 

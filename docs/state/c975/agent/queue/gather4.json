@@ -1,0 +1,358 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "by": "editor, queue 4",
+ "day": "2026-12-22",
+ "companies": [
+  {
+   "name": "Golden State Wind",
+   "role": {
+    "value": "Held a federal lease for offshore wind off California. In April 2026 it agreed to give the lease up.",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Bluepoint Wind and Golden State Wind have each separately agreed to voluntarily end their offshore wind leases",
+    "publisher": "US Department of the Interior",
+    "as_of": "2026-04-27"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.goldenstatewind.com/",
+    "said": "Golden State Wind is a joint venture of Ocean Winds (OW) and Reventus Power, managed by OW.",
+    "publisher": "Golden State Wind"
+   },
+   "owner": {
+    "value": "Ocean Winds, itself a joint venture of EDP Renewables and ENGIE, and Reventus Power, a portfolio company of CPP Investments",
+    "as": "owner",
+    "url": "https://www.goldenstatewind.com/",
+    "said": "Golden State Wind is a joint venture of Ocean Winds (OW) and Reventus Power, managed by OW. ... Created as a 50/50 joint venture of EDP Renewables and ENGIE ... As a portfolio company of CPP Investments’ Sustainable Energies group, Reventus invests flexibly",
+    "publisher": "Golden State Wind"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Bluepoint Wind",
+   "role": {
+    "value": "Held a federal offshore wind lease (OCS-A 0537). In April 2026 it agreed to give the lease up.",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Bluepoint Wind and Golden State Wind have each separately agreed to voluntarily end their offshore wind leases ... Bluepoint Wind offshore wind project (Lease No. OCS-A 0537)",
+    "publisher": "US Department of the Interior",
+    "as_of": "2026-04-27"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind.",
+    "publisher": "US Department of the Interior"
+   },
+   "owner": {
+    "value": "Global Infrastructure Partners, a part of BlackRock (50%), and Ocean Winds (50%)",
+    "as": "owner",
+    "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+    "said": "Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind.",
+    "publisher": "US Department of the Interior"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   }
+  },
+  {
+   "name": "Current Hydro",
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://www.currenthydro.com/news-blog/tom-salter-vice-president-construction",
+    "said": "Current Hydro is wholly owned by Conifer Infrastructure Partners, a U.S.-based infrastructure investment firm.",
+    "publisher": "Current Hydro"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-09-21",
+   "what": "The Midcontinent grid operator, MISO, asked FERC to change its rules so as to speed up its last old study group. It filed the plan, which it calls a Legacy Queue Acceleration Proposal, on 21 September 2026 and asked that it take effect on 19 October, the day before that group had to decide whether to go on.",
+   "kind": "market design or grid operator's rule",
+   "parties": "Midcontinent Independent System Operator (MISO); FERC",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19661.pdf",
+   "title": "Combined Notice of Filings #1, Federal Register, 25 September 2026",
+   "said": "Docket Numbers: ER26–3813–000. ... Applicants: Midcontinent ... Independent System Operator, Inc. ... Tariff Amendment: 2026–09–21_Att X-Legacy Queue ... Acceleration Proposal to be effective 10/ ... 19/2026. ... Filed Date: 9/21/26. ... Accession Number: 20260921–5258.",
+   "publisher": "Federal Energy Regulatory Commission, in the Federal Register",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-20",
+    "what": "The group reached its decision point on 20 October 2026, and many of its projects left within days. No page of FERC that could be opened shows its answer.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+    "said": "Nov 05, 2026 ... reached Decision Point 2 (DP 2) on October 20",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-23",
+   "what": "MISO's plan would let the projects of its 2022 study group leave once without penalty before the group's decision point of 20 October 2026, GridTracker reported. It would also make a free exit harder later on: the cost of a project's grid upgrades would have to rise by 50%, no longer 35%. For every group the last study phase would be run again only once. MISO said that the group would otherwise be delayed by at least 18 months. The states of the region gave tentative support. At least one developer objected that the higher threshold moves risk onto the projects that stay.",
+   "kind": "market design or grid operator's rule",
+   "parties": "Midcontinent Independent System Operator (MISO); FERC; Organization of MISO States",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-nyisos-new-cluster-a",
+   "title": "Queue Update, 23 October 2026",
+   "said": "Oct 23, 2026 ... In comments filed October 5, the Organization of MISO States tentatively supported MISO’s proposal to accelerate DPP-2022 ... The proposal would give DPP-2022 projects a one-time opportunity to withdraw penalty-free before the cycle’s October 20 decision point. The proposal would also raise the network upgrade cost increase that allows a penalty-free exit later in the process from 35% to 50%. For all cycles, MISO would limit the final study phase to one restudy. MISO says that without these changes, DPP-2022 would likely be delayed at least 18 months. At least one developer raised concerns that the higher threshold shifts financial risk onto projects that remain in the queue. (Docket ER26-3813-000)",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-05",
+    "what": "GridTracker reported a wave of exits from the group after the decision point. It says that cost was not the only reason projects left, and it does not mention the free exit.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
+    "said": "Nov 05, 2026 ... reached Decision Point 2 (DP 2) on October 20 ... cost was not the only factor that contributed to developer withdrawal decisions",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-20",
+   "what": "GridTracker began its newsletter on the US interconnection queues, which comes out about every two weeks. The first issue covers 2 to 15 May 2026 and counts 4.56 GW of withdrawals. The newsletter's counts therefore do not reach back to January and cannot give a total for the year.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/gridtracker-insights-may-2-15-2026",
+   "title": "GridTracker Insights, 2 to 15 May 2026",
+   "said": "GridTracker Insights - May 2 – 15, 2026 ... May 20, 2026 ... This report covers all U.S. transmission grid interconnection queues ... Welcome to the first issue of our newsletter ... This newsletter delivers biweekly insights ... 157 new projects totaling 36.92 GW entered the queues against 4.56 GW of withdrawals",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-02",
+    "what": "The latest issue found is that of 2 December 2026, with 7.1 GW of withdrawals in 42 projects.",
+    "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
+    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-09",
+   "what": "GridTracker counted 38.2 GW of withdrawals in 167 projects over 16 to 29 May 2026. Most of them came from one study group of the Southwest Power Pool, whose projects left once they had seen their first cost estimates. The Bonneville Power Administration's queue lost 4.4 GW in 15 projects.",
+   "kind": "record or published count",
+   "parties": "GridTracker; Southwest Power Pool; Bonneville Power Administration",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/gridtracker-update-massive-spp-withdrawals",
+   "title": "GridTracker Update: Massive SPP Withdrawals",
+   "said": "Queue Activity Update for the weeks of May 16 -May 29 ... Jun 09, 2026 ... Withdrawals: 38.2 GW (167 projects) ... which exited the queue after receiving their Phase 1 interconnection cost estimates ... Bonneville Power Administration (BPA): 4.4 GW (15 projects) of withdrawals",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-06-18",
+    "what": "The next two weeks saw more: 53.4 GW in 384 projects.",
+    "url": "https://newsletter.interconnection.fyi/p/a-battle-in-ercot-over-colocation",
+    "said": "Jun 18, 2026 ... What happened from May 30 - Jun 12, 2026 ... Withdrawals: 53.4 GW (384 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-18",
+   "what": "GridTracker counted 53.4 GW of withdrawals in 384 projects over 30 May to 12 June 2026; further down the same issue gives 52.4 GW. Most of it was PJM striking out old requests from its former queue, which GridTracker sets apart from active projects that truly withdraw.",
+   "kind": "record or published count",
+   "parties": "GridTracker; PJM Interconnection",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/a-battle-in-ercot-over-colocation",
+   "title": "GridTracker newsletter, 18 June 2026",
+   "said": "Jun 18, 2026 ... What happened from May 30 - Jun 12, 2026 ... Withdrawals: 53.4 GW (384 projects) ... PJM clearing out legacy, serial queue requests ... stranded serial requests rather than active queue projects truly withdrawing ... 52.4 GW (384 projects) of withdrawals, are each the product of a single-entity data event rather than a shift in the market",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-07-01",
+    "what": "Over 13 to 26 June 2026 the count fell to 4.85 GW in 26 projects.",
+    "url": "https://newsletter.interconnection.fyi/p/amazon-goes-nuclear-in-ercot-virginia",
+    "said": "Jul 01, 2026 ... What happened from June 13 - June 26, 2026 ... Withdrawals: 4.85 GW (26 projects)",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-27",
+   "what": "The largest exits of August 2026 were batteries in the West. Every project of 1 GW or more that GridTracker saw leave in the two weeks to 21 August was a battery or a battery paired with another plant. Five were requests of 1.3 GW each to the Bonneville Power Administration, all entered on one day in November 2023. Bonneville does not publish the developers' names. GridTracker says that two of the five, at one substation, look like one developer's requests for different versions of a single project.",
+   "kind": "record or published count",
+   "parties": "GridTracker; Bonneville Power Administration",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
+   "title": "Big Withdrawals in WECC, Batch Zero Pauses in TX, and more",
+   "said": "Aug 27, 2026 ... Every withdrawal at or above 1 GW this period is a battery or battery hybrid in the non-ISO West. Five of those are 1.3 GW BPA requests that entered the queue on the same day in November 2023. Two of the projects requested service at the La Pine 230 kV substation and withdrew together. BPA does not publish developer names in its queue data, so we cannot confirm common ownership, but identical capacity at a shared point of interconnection with a shared queue date is consistent with a developer submitting multiple requests for different configurations of one project rather than distinct developments.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-18",
+    "what": "Some Bonneville requests came back: GridTracker counts 32 that returned to active status in the data. It does not say which.",
+    "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
+    "said": "Nov 18, 2026 ... accounts for 32 BPA requests returning to active status in the data",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-07",
+   "what": "Two large western projects left although they held signed agreements to connect: 1 GW of solar with batteries in Wyoming and 800 MW of wind with batteries in Idaho. GridTracker counts both among the exits from the queue of Idaho Power. It does not name the developers or say why they left.",
+   "kind": "record or published count",
+   "parties": "GridTracker; Idaho Power",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update",
+   "title": "Queue Update, 7 October 2026",
+   "said": "Oct 07, 2026 ... Idaho Power accounts for 2.3 GW, including two projects with executed IAs (1 GW solar+battery in Wyoming, 800 MW wind+battery in Idaho). ... a 1 GW solar+battery project in southwest Wyoming and an 800 MW wind+battery project in south-central Idaho (both had signed interconnection agreements)",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "final",
+    "date": "2026-10-07",
+    "what": "Both are counted as withdrawn.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update",
+    "said": "Oct 07, 2026 ... Withdrawals: ... two projects with executed IAs",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-23",
+   "what": "Five requests to Portland General Electric, 1.75 GW in all, left together at one substation in Jefferson County, Oregon, GridTracker reported. It does not name the developers.",
+   "kind": "record or published count",
+   "parties": "GridTracker; Portland General Electric",
+   "law": false,
+   "rank": 2,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-nyiso-c26-misos-zero",
+   "title": "Queue Update, 23 September 2026",
+   "said": "Sep 23, 2026 ... five PGE requests totaling 1.75 GW withdrew from the Mountain View 500 kV substation in Jefferson County",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-23",
+    "what": "The five are counted as withdrawn.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-nyiso-c26-misos-zero",
+    "said": "Sep 23, 2026 ... driven by five Portland General Electric requests that withdrew at the Mountain View 500 kV substation",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-29",
+   "what": "GridTracker's issue of 29 July 2026 tells of three large exits in the West. A battery project of 2.0 GW in La Paz County, Arizona, left California's queue. NV Energy cleared about 3.6 GW of battery and gas requests. And a portfolio of more than 3 GW of the Los Angeles Department of Water and Power left the queue of the Intermountain Power Agency in Utah.",
+   "kind": "record or published count",
+   "parties": "GridTracker; California ISO; NV Energy; Los Angeles Department of Water and Power; Intermountain Power Agency",
+   "law": false,
+   "rank": 1,
+   "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
+   "title": "Queue Update, 29 July 2026",
+   "said": "Jul 29, 2026 ... NV Energy cleared roughly 3.6 GW of battery and gas requests and a Los Angeles Department of Water and Power portfolio of more than 3 GW withdrew from Intermountain Power Agency’s queue (Utah). Western Arizona and California saw a further 4.16 GW of withdrawals, all of it CAISO, led by a 2.0 GW battery project in La Paz County.",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "final",
+    "date": "2026-07-29",
+    "what": "All three are counted as withdrawn.",
+    "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
+    "said": "Jul 29, 2026 ... all of it CAISO, led by a 2.0 GW battery project in La Paz County",
+    "publisher": "GridTracker (Interconnection.fyi)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "AES wrote off USD 128 million before tax in the first nine months of 2026 on US renewable projects that it judged no longer viable, after USD 132 million in the same months of 2025. When it gives a project up, it writes off all it has spent on developing it. The report does not say how many of these projects were waiting in an interconnection queue, or what part of the sum was queue deposits.",
+   "kind": "record or published count",
+   "parties": "AES",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm",
+   "title": "AES Corporation, quarterly report to 30 September 2026 (Form 10-Q)",
+   "said": "AES Clean Energy Development has a pipeline of U.S. renewables projects that are in various stages of development and construction. In some cases, if development efforts are not successful, the Company may abandon a particular project, writing off all the intangible assets and capitalized development costs incurred. ... The Company recognized $128 million and $132 million of pre-tax asset impairment expense related to the write-off of projects that were determined to be no longer viable during the nine months ended September 30, 2026 and 2025, respectively.",
+   "publisher": "The AES Corporation (SEC filing)",
+   "state": {
+    "is": "final",
+    "date": "2026-09-30",
+    "what": "USD 90 million of it fell in the third quarter of 2026, mostly after a review of budgets and of projects still in development.",
+    "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000156/aes-20260930.htm",
+    "said": "The $90 million of pre-tax impairment expense recorded during the three months ended September 30, 2026 was primarily related to a review of project budgets and the strategic evaluation of certain development-stage assets, resulting in the write-down of projects that no longer meet our investment criteria.",
+    "publisher": "The AES Corporation (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-05-09",
+   "what": "ThinkLabs AI came out of General Electric. Its own news page carries reports of May and June 2024 that call it a spinout of GE and a spinoff of GE Vernova, and that give it USD 5 million of seed money and a strategic relationship with GE Vernova.",
+   "kind": "private round or project finance",
+   "parties": "ThinkLabs AI; GE Vernova",
+   "law": false,
+   "rank": 2,
+   "url": "https://thinklabs.ai/news?58806ce6_page=3",
+   "title": "ThinkLabs AI, news",
+   "said": "June 4, 2024 GE Vernova spinoff ThinkLabs AI developing artificial intelligence tool to boost grid reliability ... May 9, 2024 GE spinout ThinkLabs has a new copilot offering for the grid The company is stepping out on its own with $5 million in seed funding and a “strategic relationship” with GE Vernova.",
+   "publisher": "ThinkLabs AI",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-22",
+    "what": "The company now names Energy Impact Partners as leader of its USD 28 million Series A, with NVIDIA's venture arm and Edison International. Its founder and chief executive was a general manager at GE Vernova.",
+    "url": "https://thinklabs.ai/about",
+    "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International. ... served as General Manager of Grid Orchestration at GE Vernova",
+    "publisher": "ThinkLabs AI"
+   }
+  },
+  {
+   "gap": "The Interior Department agreed with two offshore wind developers to end their",
+   "date": "2026-04-27",
+   "what": "The Interior Department agreed with two offshore wind developers to end their federal leases, on the model of its earlier deal with TotalEnergies. Bluepoint Wind belongs half to Global Infrastructure Partners, part of BlackRock, and half to Ocean Winds. Global Infrastructure Partners is to be repaid the bid for its lease, up to USD 765 million, as it invests that much in a US gas export plant. Golden State Wind, off California, is also half owned by Ocean Winds. It can recover approximately USD 120 million in lease fees after investing the same amount in US oil and gas assets, energy infrastructure or gas export projects.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "US Department of the Interior; Global Infrastructure Partners; Ocean Winds; Bluepoint Wind; Golden State Wind",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.doi.gov/pressreleases/interior-announces-two-historic-agreements-promote-affordable-reliable-energy",
+   "title": "Interior Announces Two Historic Agreements to Promote Affordable, Reliable Energy",
+   "said": "following the model of its recent deal with TotalEnergies. ... Global Infrastructure Partners, a part of BlackRock, a 50% owner of Bluepoint Wind. ... Ocean Winds North America, a 50% owner of Bluepoint Wind and Golden State Wind. ... has committed to invest up to $765 million, the original bid amount for the Bluepoint Wind offshore wind project (Lease No. OCS-A 0537), into a U.S.-based liquefied natural gas (LNG) facility. Following this accelerated investment, Interior will cancel the lease and reimburse ... California ... Golden State Wind will be eligible to recover approximately $120 million in lease fees after an investment has been made of an equal amount in the development of U.S. oil and gas assets, energy infrastructure, and/or LNG projects along the Gulf Coast.",
+   "publisher": "US Department of the Interior",
+   "state": {
+    "is": "followed",
+    "date": "2026-09-22",
+    "what": "Eight states, New York first among them, sued on 22 September 2026 in a federal court in New York to undo the Bluepoint Wind settlement and the cancellation of its lease. It concerns that one lease.",
+    "url": "https://www.mass.gov/doc/bluepoint-complaint/download",
+    "said": "Filed 09/22/26 ... UNITED STATES DISTRICT COURT FOR THE EASTERN DISTRICT OF NEW YORK STATE OF NEW YORK ... STATE OF NEW JERSEY ... STATE OF CONNECTICUT ... STATE OF DELAWARE ... STATE OF MAINE ... COMMONWEALTH OF MASSACHUSETTS ... STATE OF RHODE ISLAND ... STATE OF VERMONT ... between the United States and Bluepoint that unlawfully cancels offshore wind lease number OCS-A 0537 (the Lease) ... Vacating the Lease cancellation and Settlement Agreement",
+    "publisher": "State of New York and seven other states (their complaint)"
+   }
+  },
+  {
+   "gap": "GridTracker, which supplies queue data to Berkeley Lab, reported that 733 GW",
+   "date": "2026-02",
+   "what": "GridTracker, which supplies queue data to Berkeley Lab, reported that 733 GW of proposed generation in 4,061 projects withdrew from US interconnection queues in 2025. The count takes in projects that left the active or the suspended pool during the year. Where a queue gives no date of withdrawal, the project counts in the month in which GridTracker first saw the change. The 296 GW it had reported for 2024 left out withdrawals without a recorded date, and it puts the true 2024 total at roughly 440 to 590 GW.",
+   "kind": "record or published count",
+   "parties": "GridTracker",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.interconnection.fyi/blog/2024-to-2025-queue-changes",
+   "title": "733 GW Withdrew from U.S. Interconnection Queues in 2025",
+   "said": "In 2025, 733 GW of proposed generation withdrew from U.S. interconnection queues across 4,061 projects. ... Withdrawal dates: We use the reported withdrawal date when available. When not reported, we attribute the withdrawal to the month when we first detected the status change in our monthly snapshots. Scope: The 733 GW headline figure counts projects that transitioned out of the Active or Suspended pool during 2025. ... Our 2024 retrospective reported 296 GW withdrawn, but that figure only included projects with explicitly recorded withdrawal dates. We estimate that captured between 50% and 67% of actual 2024 withdrawals, implying a true 2024 total of roughly 440 to 590 GW. ... the research firm behind the interconnection data in LBNL's Queued Up",
+   "publisher": "GridTracker (Interconnection.fyi)",
+   "state": {
+    "is": "followed",
+    "date": "2026-06",
+    "what": "Berkeley Lab, which works from GridTracker's data, estimates that over 750 GW withdrew in 2025.",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+    "said": "June 2026 ... Over 600 GW of new interconnection requests were submitted in 2025 while over 750 GW were withdrawn",
+    "publisher": "Lawrence Berkeley National Laboratory"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.utilitydive.com/news/ferc-miso-interconnection-queue-study/875449/",
+   "why": "answers 403; by a reader's search extract it reports FERC's approval of the free exit"
+  },
+  {
+   "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19661/combined-notice-of-filings-1",
+   "why": "robots file; the same notice was read at govinfo.gov"
+  }
+ ]
+}
