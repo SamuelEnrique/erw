@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 02:36 UTC, 23 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 02:56 UTC, 23 December)
 
 **Where it stands.** By their scores, only LNG's report is at your bar of 8 and 8. Time to connect, curtailment and renewable gas ended at 7.5 and 7.5: both
 last readers would show each, and none found a blocking fault. Uranium and crude ended lower. Queue, diesel and coal are unfinished: the account's weekly usage limit
@@ -14,7 +14,7 @@ or four versions have been read. Every version and verdict is kept in `docs/stat
 
 | Niche | The tool, last try | By the course, version by version | Fit to carry ERW's name on 4 January? |
 |---|---|---|---|
-| LNG export terminals | 6.5, 6.5 | 7, 8; 7, 7; 8, 8; 8, 8 (chain 995) | **Yes by its scores**, once question 6 is answered: some of its cells stand on PR Newswire and like sites. The one to read: `docs/state/c995/agent/lng_agent4.md` on `wip/c995-judgment` |
+| LNG export terminals | 6.5, 6.5 | 7, 8; 7, 7; 8, 8; 8, 8 (chain 995) | **Yes. Clear to show on question 6 since 23 December.** The one to show: `docs/state/c975/agent/lng/lng_v4_clear.md`. It cited three PR Newswire pages: Caturus's two releases now stand on Caturus's own site and Danaos's on its SEC filing. A fresh reader opened all three and found every fact there. Bloomberg, S&P Global and FERC's news page are gone from it too: another source in the same row carried each. No other word changed. It still cites open press pages, mostly for Qatar and the Strait of Hormuz |
 | Wood pellets | 6, 6 | 8, 7; 7, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Renewable diesel | 6, 6 | 8, 7.5; 8, 7; 7.5, 7 (chain 995) | Not at your bar. Every reader would show it |
 | Home solar | 6, 6 | 8, 7; 7, 7 (chain 995) | Not at your bar. Every reader would show it |
