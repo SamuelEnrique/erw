@@ -239,4 +239,4 @@ Each can be undone with one commit, or as said.
     needed" there. EIA's public figures stay. Undo: revert sessions 30082 and 30083.
 63. **I built the site with question 9's 38 pages open and followed 704 links as a visitor.** No error text, no missing number; held prices and files stay
     refused. Two faults: twelve pages linked method notes that stay in review, 57 addresses in all, and 59 data files of the problem sets answered "Not
-    found". The links are words now; the files open with the problem sets, except one that holds held prices. Undo: revert landing 75.
+    found". The links are words now; the files open with the problem sets, except one that holds held prices. At a phone's width all 38 pages fit and none throws an error. Undo: revert landing 75.
