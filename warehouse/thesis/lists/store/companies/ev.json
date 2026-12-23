@@ -3,7 +3,7 @@
  "key": "ev",
  "niche": "Public EV fast charging in the US",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/ev_try1.md",
   "docs/state/c930/reports/ev_try2.md",
@@ -237,20 +237,7 @@
      "says": "Electrify America's latest round given as not disclosed"
     }
    ],
-   "role": {
-    "value": "Operates a public network of fast chargers open to all EVs, more than 6,200 chargers at over 1,200 stations in the US and Canada; it adds about 700 chargers and 140 stations a year and expects a similar pace in 2027.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/electrify-america-unveils-plans-for-continued-growth-new-flagship-station-and-next-generation-chargers-302950817.html"
-    ],
-    "said": "The company currently adds about 700 chargers and 140 new stations each year and anticipates a similar pace of expansion in 2027. ... building a coast-to-coast DC fast charging network open to all EV drivers. Today, that network is one of the largest in North America, with more than 6,200 chargers at over 1,200 stations across the U.S. and Canada.",
-    "publisher": "Electrify America (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
-    },
-    "as_of": "2026-11-30"
-   }
+   "role": null
   },
   {
    "name": "IONNA",
@@ -502,14 +489,14 @@
    "role": {
     "value": "Makes battery-backed fast chargers and puts them in for retailers, with 30 deployments active in May 2026; since then it also offers data centers battery systems, under the name CoPower.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits-302778587.html"
+     "https://electricera.tech/resources/electric-era-launches-copower-platform-to-unlock-data-center-revenue-growth-constrained-by-grid-power-limits"
     ],
-    "said": "today announced the CoPower Platform, enabling data center operators to ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... a leader in battery-backed EV fast charging infrastructure with 30 active deployments today. ... Electric Era, America's leading retail-first EV charging company",
-    "publisher": "Electric Era (PR Newswire)",
-    "read": "2026-12-22",
+    "said": "today announced the CoPower Platform, enabling data center operators to rapidly add flexible power capacity ... CoPower represents Electric Era's expansion beyond EV charging into broader power infrastructure optimization. ... a leader in battery-backed EV fast charging infrastructure with 30 active deployments today. ... the first EV fast charging solution designed from the ground up for retailers",
+    "publisher": "Electric Era",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, ev_v4",
-     "day": "2026-12-22"
+     "by": "second reader, ev terms",
+     "day": "2026-12-23"
     },
     "as_of": "2026-05-21"
    }
@@ -736,14 +723,14 @@
    "role": {
     "value": "Makes DC fast and AC chargers in Irvine, California, with more than 25,000 systems sold; in December 2026 it launched a 320 kW fast charger built to meet the federal NEVI minimum.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/btc-power-launches-320-kw-all-in-one-dc-fast-charger-that-meets-nevi-minimums-from-one-enclosure-302972879.html"
+     "https://btcpower.com/blog/btc-power-launches-320-kw-all-in-one-dc-fast-charger-that-meets-nevi-minimums-from-one-enclosure/"
     ],
-    "said": "BTC POWER today introduced three EV chargers, led by the 320 kW All-in-One DC fast charger, which delivers 160 kW per port and meets the 150 kW-per-port minimum for NEVI ... with 25,000+ charging systems sold across 4 continents ... its headquarters and Buy America production facility in Irvine, Calif",
-    "publisher": "BTC POWER (PR Newswire)",
-    "read": "2026-12-21",
+    "said": "IRVINE, Calif., December 21, 2026 ... BTC POWER today introduced three EV chargers, led by the 320 kW All-in-One DC fast charger, which delivers 160 kW per port and meets the 150 kW-per-port minimum for NEVI ... with 25,000+ charging systems sold across 4 continents ... BTC POWER’s Level 2 AC chargers, All-in-One DC Fast Chargers and DC Split System",
+    "publisher": "BTC Power",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
+     "by": "second reader, ev terms",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-21"
    }
@@ -852,38 +839,14 @@
   },
   {
    "name": "bp pulse",
-   "status": {
-    "value": "Subsidiary",
-    "pages": [
-     "https://www.prnewswire.com/news/bp-pulse/"
-    ],
-    "said": "bp's global EV charging business, bp pulse",
-    "publisher": "bp (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
-    }
-   },
-   "owner": {
-    "value": "bp",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/bp-signs-deal-with-simon-to-expand-ultra-fast-ev-charging-network-in-us-302193822.html"
-    ],
-    "said": "bp pulse is bp's electric vehicle (EV) charging business.",
-    "publisher": "bp (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, ev_mend",
-     "day": "2026-12-21"
-    },
-    "as": "owner"
-   },
-   "round": {
-    "applies": false,
-    "why": "subsidiary"
-   },
-   "gaps": [],
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "bp's EV charging network, with 892 charging ports in the US in the Department of Energy's count of 21 December 2026.",
@@ -1108,20 +1071,7 @@
    },
    "gaps": [],
    "leads": [],
-   "role": {
-    "value": "Warehouse club that hosts fast charging at some US warehouses; Electric Era installed DC fast chargers at a Florida warehouse in 54 days in 2025.",
-    "pages": [
-     "https://www.prnewswire.com/news/electric-era/"
-    ],
-    "said": "Jun 19, 2025, 10:00 ET Unprecedented: Electric Era Sets New Industry Standard With 54-day DC Fast Charger Installation at Florida Costco Wholesale Location ... Electric Era Powers Costco's Rapid EV Charging Rollout",
-    "publisher": "Electric Era (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, ev_companies",
-     "day": "2026-12-21"
-    },
-    "as_of": "2025-06-19"
-   }
+   "role": null
   },
   {
    "name": "SparkCharge",
@@ -1394,20 +1344,7 @@
      "day": "2026-12-21"
     }
    },
-   "owner": {
-    "value": "funds advised by Basalt Infrastructure Partners, which invested USD 50 million in May 2024, and Ultra Capital, which led a USD 15 million round in 2022",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/ev-charging-company-envirospark-secures-50-million-investment-from-basalt-infrastructure-partners-302134720.html"
-    ],
-    "said": "ATLANTA, May 1, 2024 /PRNewswire/ ... announced it has secured a $50 million investment by funds advised by Basalt Infrastructure Partners LLP ... Building upon the momentum of its $15M funding round led by Ultra Capital in 2022",
-    "publisher": "EnviroSpark (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, ev_v2",
-     "day": "2026-12-21"
-    },
-    "as": "investors"
-   },
+   "owner": null,
    "round": {
     "value": "equity offering by its holding company, EnviroSpark Holdings, Inc., reported to the SEC on Form D, USD 3,013,128 sold of USD 11,500,000 offered",
     "pages": [
@@ -1426,7 +1363,9 @@
     "investors": "not named",
     "class": "investment"
    },
-   "gaps": [],
+   "gaps": [
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Designs, installs and operates charging stations for property owners, Level 2 and fast (Level 3), with more than 10,000 ports installed.",
@@ -1562,26 +1501,10 @@
     },
     "as": "investors"
    },
-   "round": {
-    "value": "Five-year senior secured loan facility, up to USD 300 million: USD 150 million committed and USD 150 million optional",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/terawatt-infrastructure-secures-300m-in-secured-debt-financing-to-expand-its-full-stack-autonomous-vehicle-infrastructure-platform-302808743.html"
-    ],
-    "said": "Up to $300 million five-year senior secured facility, with $150 million committed and $150 million incremental option, provided by a syndicate of top-tier global banks ... RBC Capital Markets, LLC served as the sole structuring agent and coordinating lead arranger, with SMBC as coordinating lead arranger, administrative and collateral agent, and UBS Investment Bank as coordinating lead arranger.",
-    "publisher": "Terawatt Infrastructure",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, ev_v17",
-     "day": "2026-12-22"
-    },
-    "date": "2026-06-24",
-    "kind": "Five-year senior secured loan facility",
-    "amount": "up to USD 300 million: USD 150 million committed and USD 150 million optional",
-    "investors": "RBC Capital Markets (lead), SMBC and UBS Investment Bank",
-    "class": "debt"
-   },
+   "round": null,
    "gaps": [
-    "status: the second reader marked what was found wrong: The page is a Form D signed 16 September 2022 for USD 5,000,000 of equity and cannot say what is so in December 2026; no sale or listing was found on the company's news page (to 24 November 2026), whose about page says only that it is backed by leading climate and infrastructure investors."
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
    ],
    "leads": [],
    "role": {
@@ -1771,14 +1694,14 @@
    "owner": {
     "value": "Abdo Partners, Spring Lane Capital and the Copulos Group",
     "pages": [
-     "https://www.prnewswire.com/news-releases/evcs-raises-68-8-million-to-accelerate-expansion-of-west-coast-ev-fast-charging-network-301581099.html"
+     "https://www.evcs.com/blog/evcs-raises-68-8-million-to-accelerate-expansion-of-west-coast-ev-fast-charging-network"
     ],
-    "said": "LOS ANGELES, July 6, 2022 /PRNewswire/ -- EVCS, one of the largest electric vehicle (EV) fast-charging network operators on the West Coast, today announced the completion of a $68.8 million funding raise, comprised of a $50 million debt facility from Spring Lane Capital, and a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group",
+    "said": "a Series A equity investment of $18.8 million co-led by Abdo Partners, Spring Lane Capital and the Copulos Group",
     "publisher": "EVCS",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, ev_v17",
-     "day": "2026-12-22"
+     "by": "second reader, ev terms",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
@@ -1820,9 +1743,14 @@
  ],
  "plants": [],
  "gaps": [
+  "bp pulse: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "bp pulse: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "bp pulse: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "EnviroSpark: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
   "Gravity: status: the second reader marked what was found wrong: The page gives only the name Gravity (linked to gravitytechnologies.com) and an investor's name, says its list holds active and past investments, and leaves unmarked companies that are listed (Denali Therapeutics, Compass Therapeutics), so it does not bear that Gravity is private today; the company's own home page does not say either, and no sale or listing was found.",
   "Gravity: round: gravitytechnologies.com, its press room and GV's portfolio give neither the day nor the sum of a round; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
-  "Terawatt Infrastructure: status: the second reader marked what was found wrong: The page is a Form D signed 16 September 2022 for USD 5,000,000 of equity and cannot say what is so in December 2026; no sale or listing was found on the company's news page (to 24 November 2026), whose about page says only that it is backed by leading climate and infrastructure investors.",
+  "Terawatt Infrastructure: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Terawatt Infrastructure: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
   "Red E Charge: status: redecharge.com (home, about, news, careers, terms, privacy) does not say; its privacy policy names Red E Charging LLC, a Michigan company; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
   "Red E Charge: owner: redecharge.com (home, about, news, careers, terms, privacy) does not say; its privacy policy names Red E Charging LLC, a Michigan company; the SEC's bulk list of filers of 26 November 2026 has no filer of that name",
   "Red E Charge: round: redecharge.com (home, about, news, careers, terms, privacy) does not say; its privacy policy names Red E Charging LLC, a Michigan company; the SEC's bulk list of filers of 26 November 2026 has no filer of that name"

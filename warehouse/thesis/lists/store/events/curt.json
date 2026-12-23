@@ -4476,35 +4476,23 @@
       "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, curt_v2",
-      "day": "2026-12-21"
+      "by": "second reader, curt terms",
+      "day": "2026-12-23"
      }
-    },
-    {
-     "url": "https://www.latitudemedia.com/news/burgum-doi-will-fight-judges-ruling-lifting-renewable-energy-blockade/",
-     "title": "Burgum: DOI will fight judge’s ruling lifting renewable energy blockade",
-     "page_age": "",
-     "passages": [
-      "Interior Secretary Doug Burgum said Wednesday that the administration will **appeal a federal judge’s ruling blocking his department from enforcing a ...",
-      "The Interior Secretary’s comments dim the chances of bipartisan permitting reform in Congress. The Interior Secretary’s comments dim the chances of bipartisan permitting reform in Congress. Burgum: DOI will fight judge’s ruling lifting renewable energy blockade The Interior Secretary’s comments dim"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/curt.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
+   "read": "2026-12-23",
    "said": "Challenge to federal agency actions disfavoring development of renewable energy facilities on public and private lands. ... United States District Court for the District of Massachusetts (D. Mass.) ... 06/17/2026 Renew Northeast v. U.S. Department of the Interior - notice of appeal Notice of appeal filed by defendants. The defendants filed a notice of appeal of the preliminary injunction and the order denying dismissal.",
    "checked": {
-    "by": "second reader, curt_v2",
-    "day": "2026-12-21"
+    "by": "second reader, curt terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -4515,10 +4503,10 @@
     ],
     "said": "July 8, 2026 (LSB11453) ... DOI has appealed the ruling to the U.S. Court of Appeals for the First Circuit.",
     "publisher": "Congressional Research Service (copy at everycrsreport.com)",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, curt_v2",
-     "day": "2026-12-21"
+     "by": "second reader, curt terms",
+     "day": "2026-12-23"
     }
    }
   },

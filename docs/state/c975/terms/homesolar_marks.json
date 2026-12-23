@@ -1,0 +1,50 @@
+{
+ "by": "second reader, homesolar terms",
+ "day": "2026-12-23",
+ "marks": {
+  "c1.round": {
+   "mark": "not found",
+   "why": "Only the date is missing: the page's text bears no date of the round or of the post. It carries: Series D, USD 200 million, co-led by Coatue and Energize Ventures, with Fifth Wall, ICONIQ, Lux Capital and Emerson Collective."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "not found",
+   "why": "The page does not call OpenSolar private and names no owner. It carries only: new equity financing from Titanium Ventures, Google, 2150 Sustainability Fund and other investors, 2 October 2025."
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "By a page of 14 June 2023: 'EnergySage, a Schneider Electric company'. The page says nothing later."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": "By a page of 14 June 2023: 'EnergySage, a Schneider Electric company'. The page says nothing later."
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": "By a release of 17 December 2024. The page says nothing later."
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": "By a release of 17 December 2024. The page says nothing later."
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": "By a newsroom headline of 12 August 2025 that ranks it among private companies. The page says nothing later."
+  }
+ }
+}

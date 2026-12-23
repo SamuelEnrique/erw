@@ -3835,44 +3835,29 @@
    "sources": [
     {
      "url": "https://www.enbridge.com/stories/2026/may/enbridge-ingleside-energy-center-more-exports-extra-storage-larger-import-volumes",
-     "title": "EIEC, exports and expansion: America's largest crude export facility sees further growth",
+     "title": "EIEC, exports and expansion: America’s largest crude export facility sees further growth",
      "page_age": "",
      "passages": [
-      "The EIEC’s Phase VII tank expansion added an extra 2.5 million barrels of storage, bringing the facility’s total to 20 million barrels. Expansion of our Gray Oak Pipeline, the largest of five Texas pipelines delivering oil to the EIEC, is now complete, with Gray Oak now moving more than a million (1,020,000) barrels per day."
+      "On May 8, as part of Enbridge’s Q1 financial results ... The EIEC’s Phase VII tank expansion added an extra 2.5 million barrels of storage, bringing the facility’s total to 20 million barrels. Expansion of our Gray Oak Pipeline, the largest of five Texas pipelines delivering oil to the EIEC, is now complete ... with Gray Oak now moving more than a million (1,020,000) barrels per day"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, crude_v1",
-      "day": "2026-12-22"
-     }
-    },
-    {
-     "url": "https://www.prnewswire.com/news-releases/enbridge-reports-strong-first-quarter-results-reaffirms-2026-financial-guidance-and-grows-secured-backlog-to-40-billion-302766377.html",
-     "title": "Enbridge Reports Strong First Quarter Results",
-     "page_age": "",
-     "passages": [
-      "the Enbridge Ingleside Energy Center Phase VII storage expansion and Gray Oak pipeline expansion entered service"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, crude 1",
-      "day": "2026-12-21"
+      "by": "second reader, crude terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "The EIEC’s Phase VII tank expansion added an extra 2.5 million barrels of storage, bringing the facility’s total to 20 million barrels. Expansion of our Gray Oak Pipeline, the largest of five Texas pipelines delivering oil to the EIEC, is now complete, with Gray Oak now moving more than a million (1,020,000) barrels per day.",
+   "read": "2026-12-23",
+   "said": "On May 8, as part of Enbridge’s Q1 financial results ... The EIEC’s Phase VII tank expansion added an extra 2.5 million barrels of storage, bringing the facility’s total to 20 million barrels. Expansion of our Gray Oak Pipeline, the largest of five Texas pipelines delivering oil to the EIEC, is now complete ... with Gray Oak now moving more than a million (1,020,000) barrels per day",
    "checked": {
-    "by": "second reader, crude_v1",
-    "day": "2026-12-22"
+    "by": "second reader, crude terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
@@ -3883,10 +3868,10 @@
     ],
     "said": "The Gray Oak Pipeline expansion is in service, increasing capacity to roughly 1.02 million barrels per day",
     "publisher": "Enbridge",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, crude_v1",
-     "day": "2026-12-22"
+     "by": "second reader, crude terms",
+     "day": "2026-12-23"
     }
    }
   },

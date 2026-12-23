@@ -1661,52 +1661,14 @@
   },
   {
    "name": "Splight",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news/splight/"
-    ],
-    "said": "Splight Raises $12.4M to Expand Transmission Capacity with Machine Learning Amid Surging Demand from Data Centers and Utilities",
-    "publisher": "Splight (its release on PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
-    }
-   },
-   "owner": {
-    "value": "Blue Bear Capital and ZOMA Capital",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html"
-    ],
-    "said": "today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital.",
-    "publisher": "Splight (its release on PR Newswire, 26 August 2025)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, tc_mend",
-     "day": "2026-12-21"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "SAFE funding round, USD 12.4 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/splight-raises-12-4m-to-expand-transmission-capacity-with-machine-learning-amid-surging-demand-from-data-centers-and-utilities-302538185.html"
-    ],
-    "said": "Aug. 26, 2025 ... today announced a $12.4 million SAFE funding round led by Blue Bear Capital, with participation from ZOMA Capital.",
-    "publisher": "Splight (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
-    },
-    "date": "2025-08-26",
-    "kind": "SAFE funding round",
-    "amount": "USD 12.4 million",
-    "investors": "led by Blue Bear Capital, with ZOMA Capital",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Sells a control system that watches the grid in real time and adjusts connected plants or loads when conditions change, so existing lines can carry more; it runs on more than 4 GW of plants, and the company now focuses on North America",
@@ -2404,6 +2366,9 @@
  "gaps": [
   "Grid United: round: gridunited.com, its founders' pages, its Texas filings and ALLETE's annual report give no equity round; only the press tells of its chairman's money",
   "GridUnity: status: its about, careers, lab and news pages, all read 22 December 2026: none says who owns it",
+  "Splight: status: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Splight: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Splight: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
   "Invenergy: round: not asked again: this fill is for the owners only",
   "GridTracker: status: its about page and Interconnection.fyi, read 22 December 2026: neither says",
   "GridTracker: owner: the same pages: none is named",

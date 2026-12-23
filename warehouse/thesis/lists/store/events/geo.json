@@ -3,7 +3,7 @@
  "key": "geo",
  "niche": "Geothermal power in the US",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/geo_try1.md",
   "docs/state/c930/reports/geo_try2.md",
@@ -669,21 +669,6 @@
    "parties": "Fervo Energy; buyers of its shares",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html",
-     "title": "Hagens Berman's release of 17 December 2026 on the Fervo Energy class action",
-     "page_age": "",
-     "passages": [
-      "The federal securities class action was filed on November 19, 2026 ... Nikolov v. Fervo Energy Company, Case No. 4:26-cv-10141 (U.S. District Court for the Southern District of Texas) ... Fervo shares closed as low as $7.79 per share on November 5, 2026 ... representing a decline of more than 71% from the $27.00 IPO offering price. ... inconsistent production temperatures, premature thermal decline, and injected water loss rates substantially higher than required for commercial viability. ... drilling cost data inconsistent with pre-IPO trends ... material constraints on electricity transmission capacity"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, geo_v9",
-      "day": "2026-12-22"
-     }
-    },
-    {
      "url": "https://www.rgrdlaw.com/cases-fervo-energy-company-class-action-lawsuit-frvo.html",
      "title": "Fervo Energy Company Class Action Lawsuit - FRVO",
      "page_age": "",
@@ -704,25 +689,13 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "The federal securities class action was filed on November 19, 2026 ... Nikolov v. Fervo Energy Company, Case No. 4:26-cv-10141 (U.S. District Court for the Southern District of Texas) ... Fervo shares closed as low as $7.79 per share on November 5, 2026 ... representing a decline of more than 71% from the $27.00 IPO offering price. ... inconsistent production temperatures, premature thermal decline, and injected water loss rates substantially higher than required for commercial viability. ... drilling cost data inconsistent with pre-IPO trends ... material constraints on electricity transmission capacity",
+   "said": "Captioned Nikolov v. Fervo Energy Company, No. 26-cv-10141 (S.D. Tex), the Fervo Energy class action lawsuit charges Fervo Energy and certain of Fervo Energy’s top executives, directors, and underwriters of the IPO with violations of the Securities Act of 1933. ... (i) Fervo Energy’s pilot plant was experiencing inconsistent production temperatures and premature thermal decline; (ii) Fervo Energy’s Enhanced Geothermal Systems operations were experiencing significant injected water loss ... (iii) Fervo Energy’s drilling costs were not declining as represented ... (iv) Fervo Energy lacked sufficient transmission capacity ... At the time the complaint was filed, Fervo Energy’s stock price had closed as low as $7.79 per share, a more than 71% decline from the $27.00 per share IPO price.",
    "checked": {
     "by": "second reader, geo_v9",
     "day": "2026-12-22"
    },
    "state": {
-    "is": "still open",
-    "date": "2026-12-17",
-    "what": "The case is at its start: the deadline to ask to be lead plaintiff is 19 January 2027.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html"
-    ],
-    "said": "Dec. 17, 2026 ... The deadline to move the Court for appointment as Lead Plaintiff in Nikolov v. Fervo Energy Company is January 19, 2027.",
-    "publisher": "Hagens Berman Sobol Shapiro LLP, a plaintiffs' law firm",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v9",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -1510,55 +1483,6 @@
    }
   },
   {
-   "date": "2026-10-19",
-   "what": "Endurance Energy said its test plant on an underwater volcano 300 miles off the Oregon coast made more electricity than it used for 8.7 seconds on 27 September, with a peak of 16.5 kW net, from the heat of a natural vent. It also completed a 52-foot well, which was too restrictive to run the plant.",
-   "kind": "construction, first operation or restart step",
-   "rank": 2,
-   "parties": "Endurance Energy",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html",
-     "title": "Endurance Energy Drills World's First Subsea Geothermal Well and Runs First Net-Positive Power Plant",
-     "page_age": "",
-     "passages": [
-      "SEATTLE, Oct. 19, 2026 ... 300 miles off the Oregon coast ... \"On Sept. 27, we put a power plant on an active underwater volcano and made power,\" ... completed a 52-foot (16-meter) geothermal well. ... Connected to a nearby natural vent ... For 8.7 seconds, the system generated more electricity than it consumed ... a peak of 16.5 kilowatts net. ... The newly drilled well delivered hot fluid but was too restrictive to run the plant."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, geo_v24",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "SEATTLE, Oct. 19, 2026 ... 300 miles off the Oregon coast ... \"On Sept. 27, we put a power plant on an active underwater volcano and made power,\" ... completed a 52-foot (16-meter) geothermal well. ... Connected to a nearby natural vent ... For 8.7 seconds, the system generated more electricity than it consumed ... a peak of 16.5 kilowatts net. ... The newly drilled well delivered hot fluid but was too restrictive to run the plant.",
-   "checked": {
-    "by": "second reader, geo_v24",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-10-19",
-    "what": "An upgraded test plant is to be deployed this winter. The first commercial project, in Tonga, targets first power in 2027.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
-    ],
-    "said": "This winter, Endurance will deploy Gentoo, a refurbished and upgraded version of Adélie ... Endurance's first commercial project is in development in the Kingdom of Tonga, targeting first power in 2027.",
-    "publisher": "Endurance Energy",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v24",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-10-08",
    "what": "The Bureau of Land Management reported USD 42.4 million in geothermal lease sales so far in 2026, USD 25.8 million of it from July through September, including an August sale in Oregon that brought in more than USD 1.1 million on two parcels of more than 9,500 acres.",
    "kind": "record or published count",
@@ -1641,19 +1565,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-11-19",
-    "what": "A securities class action was filed on 19 November 2026 by buyers of the shares sold in the public offering. The law firm that tells of it says the complaint counts the report among the disclosures after which the shares fell.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302971120.html"
-    ],
-    "said": "The federal securities class action was filed on November 19, 2026 ... According to the complaint, the truth emerged through a series of disclosures that drove FRVO stock down more than 71% below its $27.00 IPO price: October 6, 2026 Investigative Report: Short-seller and investigative research firm Morpheus Research published a report",
-    "publisher": "Hagens Berman, a law firm that seeks clients for the suit",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v18",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -2392,55 +2304,6 @@
    }
   },
   {
-   "date": "2026-07-09",
-   "what": "Hephae Energy Technology completed a USD 17.8 million Series A co-led by Susquehanna Sustainable Investments and Underground Ventures, with Nabors Industries among the other investors, to bring its high-temperature drilling systems to market; its total capital raised is USD 24.7 million.",
-   "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "Hephae Energy Technology; Susquehanna Sustainable Investments; Underground Ventures; Nabors Industries",
-   "sources": [
-    {
-     "url": "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot",
-     "title": "Hephae Energy Technology Raises $17.8 Million for Commercial Deployment of Superhot Drilling Tech",
-     "page_age": "",
-     "passages": [
-      "today announced the successful completion of a $17.8 million Series A financing round to accelerate the commercial deployment of its advanced drilling systems to expand the frontier of depth, heat, and drilling speed. This new round brings total capital raised to $24.7M. ... The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, geo_v2",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "today announced the successful completion of a $17.8 million Series A financing round to accelerate the commercial deployment of its advanced drilling systems to expand the frontier of depth, heat, and drilling speed. This new round brings total capital raised to $24.7M. ... The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries.",
-   "checked": {
-    "by": "second reader, geo_v2",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-07-09",
-    "what": "The round is complete.",
-    "pages": [
-     "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot"
-    ],
-    "said": "today announced the successful completion of a $17.8 million Series A financing round",
-    "publisher": "Hephae Energy Technology (its release)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v2",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-07-07",
    "what": "Quaise Energy raised USD 134 million in the first close of its Series B, led by Prelude Ventures, with JERA, Idemitsu Kosan and nearly all its existing investors, to fund Project Obsidian in Oregon and its millimeter wave drill.",
    "kind": "private round or project finance",
@@ -2670,19 +2533,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-10-19",
-    "what": "Founders Fund led the round, which came to USD 54 million. The company has raised USD 63 million in all.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
-    ],
-    "said": "The company has raised $63M to date, including a $54M Series A led by Founders Fund.",
-    "publisher": "Endurance Energy",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v24",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -3079,55 +2930,6 @@
   },
   {
    "date": "2026-05-08",
-   "what": "Zanskar announced a 20-year power purchase agreement to deliver 100 MW of geothermal power from multiple projects to NV Energy by 2030, upon approval of NV Energy's 2026 Integrated Resource Plan by the Public Utilities Commission of Nevada.",
-   "kind": "agreement with a buyer or a supplier",
-   "rank": 1,
-   "parties": "Zanskar; NV Energy",
-   "sources": [
-    {
-     "url": "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase",
-     "title": "Zanskar Inks 100 MW Power Purchase Agreement to Provide Carbon-Free, Firm Power to NV Energy",
-     "page_age": "",
-     "passages": [
-      "today announced that it has entered a 20-year Power Purchase Agreement (PPA) with NV Energy to deliver 100MW of reliable, baseload geothermal power upon approval of NV Energy’s 2026 Integrated Resource Plan filed with the Public Utilities Commission of Nevada (PUCN). ... Zanskar will deliver 100 MW of geothermal power to NV Energy by 2030. The PPA, which runs through 2050, encompasses multiple projects"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, geo_events",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "today announced that it has entered a 20-year Power Purchase Agreement (PPA) with NV Energy to deliver 100MW of reliable, baseload geothermal power upon approval of NV Energy’s 2026 Integrated Resource Plan filed with the Public Utilities Commission of Nevada (PUCN). ... Zanskar will deliver 100 MW of geothermal power to NV Energy by 2030. The PPA, which runs through 2050, encompasses multiple projects",
-   "checked": {
-    "by": "second reader, geo_events",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-11-17",
-    "what": "The commission's decision on the resource plan was still to come, in December 2026.",
-    "pages": [
-     "https://www.sec.gov/Archives/edgar/data/71180/000110465926128853/tm2629719-1_424b5.htm"
-    ],
-    "said": "a PUCN decision on these agreements is anticipated in the first quarter of 2027, following a PUCN decision on the companies’ joint integrated resource plan filing in December 2026.",
-    "publisher": "Nevada Power Company",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, geo_events",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
-   "date": "2026-05-08",
    "what": "Amazon said it is working with NV Energy to add 100 MW of geothermal power from Zanskar to the grid for its future data centers near Reno, Nevada, beside 600 MW of solar and 600 MW of batteries from Primergy, and that it pays all costs of powering its data centers, new generation included.",
    "kind": "agreement with a buyer or a supplier",
    "rank": 1,
@@ -3281,44 +3083,44 @@
    "parties": "Zanskar; Just Climate; Spring Lane Capital",
    "sources": [
     {
-     "url": "https://zanskargeothermal.substack.com/p/zanskar-closes-40m-in-novel-development",
-     "title": "Zanskar Closes $40M in Novel Development Capital Financing, structured to scale to $100M",
+     "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+     "title": "Zanskar closes $40 million in novel development capital financing, structured to scale to $100 million",
      "page_age": "",
      "passages": [
-      "today announced the closing of $40 million in a Development Capital Facility, co-led by Just Climate and Spring Lane Capital. ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100M as the portfolio scales."
+      "today announced the closing of $40 million in a development capital facility, co-led by Just Climate and Spring Lane Capital ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100 million"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_events",
-      "day": "2026-12-21"
+      "by": "second reader, geo terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
-   "said": "today announced the closing of $40 million in a Development Capital Facility, co-led by Just Climate and Spring Lane Capital. ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100M as the portfolio scales.",
+   "read": "2026-12-23",
+   "said": "today announced the closing of $40 million in a development capital facility, co-led by Just Climate and Spring Lane Capital ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100 million",
    "checked": {
-    "by": "second reader, geo_events",
-    "day": "2026-12-21"
+    "by": "second reader, geo terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
-    "date": "2026-05-08",
-    "what": "Zanskar's later release counts the facility as closed.",
+    "date": "2026-04-16",
+    "what": "The financing is closed, by the lender's own release.",
     "pages": [
-     "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase"
+     "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/"
     ],
-    "said": "Within this year alone, Zanskar raised $115M in Series C funding, closed $40M in novel development capital, and signed a GEODE agreement with CC Power.",
-    "publisher": "Zanskar",
-    "read": "2026-12-21",
+    "said": "today announced the closing of $40 million in a development capital facility, co-led by Just Climate and Spring Lane Capital ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100 million",
+    "publisher": "Just Climate (co-lead lender)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, geo_events",
-     "day": "2026-12-21"
+     "by": "second reader, geo terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3330,44 +3132,44 @@
    "parties": "Zanskar; California Community Power",
    "sources": [
     {
-     "url": "https://zanskargeothermal.substack.com/p/zanskar-and-cc-power-sign-geode-agreement",
-     "title": "Zanskar and CC Power Sign GEODE Agreement",
+     "url": "https://cacommunitypower.org/cc-power-signs-3-geode-agreements-to-incentivize-california-geothermal-development/",
+     "title": "CC Power Signs 3 GEODE Agreements to Incentivize California Geothermal Development",
      "page_age": "",
      "passages": [
-      "April 13, 2026 - Zanskar, the first AI-native geothermal energy company, has signed a Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreement with California Community Power (CC Power). CC Power is a joint powers authority representing nine California CCAs ... CC Power and its CCA members will have the opportunity to support the development of Zanskar’s greenfield geothermal projects and procure power from them."
+      "Sacramento, CA, April 13, 2026 - California Community Power (CC Power) has executed Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreements with three geothermal developers ... Zanskar will utilize its market-leading prospecting toolkit and AI platform to identify and pursue and develop undiscovered greenfield geothermal projects within the CAISO balancing authority area for CC Power’s procurement. ... California Community Power is a joint powers authority comprised of nine California CCAs."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, geo_v2",
-      "day": "2026-12-22"
+      "by": "second reader, geo terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "April 13, 2026 - Zanskar, the first AI-native geothermal energy company, has signed a Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreement with California Community Power (CC Power). CC Power is a joint powers authority representing nine California CCAs ... CC Power and its CCA members will have the opportunity to support the development of Zanskar’s greenfield geothermal projects and procure power from them.",
+   "read": "2026-12-23",
+   "said": "Sacramento, CA, April 13, 2026 - California Community Power (CC Power) has executed Geothermal Exploration, Offtake and Development Engagement (GEODE) Agreements with three geothermal developers ... Zanskar will utilize its market-leading prospecting toolkit and AI platform to identify and pursue and develop undiscovered greenfield geothermal projects within the CAISO balancing authority area for CC Power’s procurement. ... California Community Power is a joint powers authority comprised of nine California CCAs.",
    "checked": {
-    "by": "second reader, geo_v2",
-    "day": "2026-12-22"
+    "by": "second reader, geo terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-04-13",
     "what": "It gives the aggregators an opportunity to buy, not a contract to buy: Zanskar must first find the fields.",
     "pages": [
-     "https://zanskargeothermal.substack.com/p/zanskar-and-cc-power-sign-geode-agreement"
+     "https://cacommunitypower.org/cc-power-signs-3-geode-agreements-to-incentivize-california-geothermal-development/"
     ],
-    "said": "Zanskar will use its market-leading prospecting toolkit to locate new utility-scale geothermal resources across California ISO’s balancing authority area, and through the GEODE agreement, CC Power and its CCA members will have the opportunity to support the development",
-    "publisher": "Zanskar",
-    "read": "2026-12-22",
+    "said": "Through the GEODE Agreements, CC Power and each developer will work in good faith to mature commercial relationships, track project development milestones, and work toward negotiating long-term power purchase agreements.",
+    "publisher": "California Community Power",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, geo_v2",
-     "day": "2026-12-22"
+     "by": "second reader, geo terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3907,55 +3709,6 @@
     "checked": {
      "by": "second reader, geo_v22",
      "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-01-21",
-   "what": "Zanskar raised a USD 115 million Series C led by Spring Lane Capital, which brings its total equity funding to USD 180 million, to build geothermal plants at sites it has discovered.",
-   "kind": "private round or project finance",
-   "rank": 1,
-   "parties": "Zanskar; Spring Lane Capital",
-   "sources": [
-    {
-     "url": "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following",
-     "title": "Zanskar raises $115M Series C Following Record-Setting Year of Geothermal Discoveries",
-     "page_age": "",
-     "passages": [
-      "to begin building geothermal power plants at sites it has discovered within its multi-gigawatt geothermal pipeline ... today announced a $115 million Series C funding round led by Spring Lane Capital. ... brings Zanskar’s total equity funding to date to $180 million."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, geo_events",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "to begin building geothermal power plants at sites it has discovered within its multi-gigawatt geothermal pipeline ... today announced a $115 million Series C funding round led by Spring Lane Capital. ... brings Zanskar’s total equity funding to date to $180 million.",
-   "checked": {
-    "by": "second reader, geo_events",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-04-16",
-    "what": "Zanskar said the round had since been expanded with a further investment from Just Climate.",
-    "pages": [
-     "https://zanskargeothermal.substack.com/p/zanskar-closes-40m-in-novel-development"
-    ],
-    "said": "April 16, 2026 ... This announcement follows Zanskar's recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate.",
-    "publisher": "Zanskar",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, geo_evmend",
-     "day": "2026-12-21"
     }
    }
   },
@@ -4694,6 +4447,9 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-11-19 Fervo Energy was sued in a securities class action: told once, and no later held line says where it stands",
+  "2026-10-06 Morpheus Research, a short seller, published a report on: told once, and no later held line says where it stands",
+  "2026-06-11 Endurance Energy, a Seattle developer of geothermal power from: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Fervo's short report, share collapse and class action are missing (geo_try5 a)",
   "missing or stale (a reader's lead): Fervo's August 2026 share fall is missing (geo_try5 a)",
   "missing or stale (a reader's lead): XGS's DOE selection is not mentioned (geo_try5 a)",

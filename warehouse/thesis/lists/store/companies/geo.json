@@ -3,7 +3,7 @@
  "key": "geo",
  "niche": "Geothermal power in the US",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/geo_try1.md",
   "docs/state/c930/reports/geo_try2.md",
@@ -480,96 +480,6 @@
      "day": "2026-12-22"
     },
     "as_of": "2026-12-22"
-   }
-  },
-  {
-   "name": "Zanskar",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following"
-    ],
-    "said": "today announced a $115 million Series C funding round led by Spring Lane Capital. The round included participation from Obvious Ventures, who led the Series B; Union Square Ventures and Lowercarbon Capital, who co-led the Series A; and more than a dozen other notable energy and technology investors, including Munich Re Ventures, Susquehanna Sustainable Investments",
-    "publisher": "Zanskar",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
-    }
-   },
-   "owner": {
-    "value": "Backed by Spring Lane Capital, Obvious Ventures, Union Square Ventures, Lowercarbon Capital, Munich Re Ventures and Susquehanna Sustainable Investments, among others",
-    "pages": [
-     "https://zanskargeothermal.substack.com/p/zanskar-raises-115m-series-c-following"
-    ],
-    "said": "today announced a $115 million Series C funding round led by Spring Lane Capital. The round included participation from Obvious Ventures, who led the Series B; Union Square Ventures and Lowercarbon Capital, who co-led the Series A; and more than a dozen other notable energy and technology investors, including Munich Re Ventures, Susquehanna Sustainable Investments",
-    "publisher": "Zanskar",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series C, expanded after its first announcement, USD 115 million in January 2026, before a further investment whose sum is not disclosed",
-    "pages": [
-     "https://justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/"
-    ],
-    "said": "16 April, 2026 ... \"Spring Lane is excited to follow on our Series C investment in Zanskar ... This announcement follows Zanskar's recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate.",
-    "publisher": "Just Climate (investor)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v10",
-     "day": "2026-12-22"
-    },
-    "date": "2026-04-16",
-    "kind": "Series C, expanded after its first announcement",
-    "amount": "USD 115 million in January 2026, before a further investment whose sum is not disclosed",
-    "investors": "Spring Lane Capital, Just Climate (the expansion)",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [
-    {
-     "cell": "round",
-     "reader": "geo_try2 a",
-     "says": "Zanskar's USD 40 million development financing of April 2026 is missing"
-    },
-    {
-     "cell": "round",
-     "reader": "geo_try3 a",
-     "says": "Zanskar's latest round is given as debt, not its Series C"
-    },
-    {
-     "cell": "round",
-     "reader": "geo_try3 b",
-     "says": "Zanskar's latest round is a credit facility, not its Series C"
-    },
-    {
-     "cell": "round",
-     "reader": "geo_try4 b",
-     "says": "Zanskar's April 2026 facility is missing from Capital"
-    },
-    {
-     "cell": "round",
-     "reader": "geo_try5 a",
-     "says": "Zanskar facility row omits an investor"
-    }
-   ],
-   "role": {
-    "value": "Finds geothermal fields with artificial intelligence and builds on them: it has a 20-year contract to sell 100 MW to NV Energy by 2030, which waits for Nevada's regulator, and it turned around the Lightning Dock field in New Mexico.",
-    "pages": [
-     "https://zanskargeothermal.substack.com/p/zanskar-inks-100-mw-power-purchase"
-    ],
-    "said": "The 20-year PPA will deliver 100 MW of new, reliable geothermal power to NV Energy by 2030 ... upon approval of NV Energy's 2026 Integrated Resource Plan filed with the Public Utilities Commission of Nevada (PUCN). Zanskar uses artificial intelligence and other advanced technologies to de-risk geothermal exploration and drilling. ... Following the turnaround of Lightning Dock in New Mexico, now the site of the most productive pumped geothermal well in the United States",
-    "publisher": "Zanskar",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, geo_companies",
-     "day": "2026-12-21"
-    },
-    "as_of": "2026-05-08"
    }
   },
   {
@@ -1697,54 +1607,14 @@
      "day": "2026-12-21"
     }
    },
-   "owner": {
-    "value": "Backed by Susquehanna Sustainable Investments, Underground Ventures, Nabors Industries, Centaurus Capital, Elemental Impact, Exa Ventures, Future Ventures and the Grantham Foundation, among others",
-    "pages": [
-     "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot"
-    ],
-    "said": "The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries.",
-    "publisher": "Hephae Energy Technology (its release)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v2",
-     "day": "2026-12-22"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series A, USD 17.8 million",
-    "pages": [
-     "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot"
-    ],
-    "said": "July 9, 2026 ... today announced the successful completion of a $17.8 million Series A financing round ... The financing round was co-led by Susquehanna Sustainable Investments and Underground Ventures, with participation from alfa8, Baruch Future Ventures, Centaurus Capital LP, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation for The Protection of the Environment, New System Ventures, and True North Institute, joining existing investor Nabors Industries.",
-    "publisher": "Hephae Energy Technology (its release)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v2",
-     "day": "2026-12-22"
-    },
-    "date": "2026-07-09",
-    "kind": "Series A",
-    "amount": "USD 17.8 million",
-    "investors": "Susquehanna Sustainable Investments and Underground Ventures (co-led), Nabors Industries, alfa8, Baruch Future Ventures, Centaurus Capital, Elemental Impact, Exa Ventures, Future Ventures, Grantham Foundation, New System Ventures, True North Institute",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
-   "role": {
-    "value": "Builds high-temperature drilling tools for geothermal developers: its measurement-while-drilling system works at up to 210°C, against 175°C for older systems, and it is developing tools for more than 300°C.",
-    "pages": [
-     "https://natlawreview.com/press-releases/hephae-energy-technology-raises-178-million-commercial-deployment-superhot"
-    ],
-    "said": "The financing will support the commercial deployment of Hephae's Pandora210® Measurement-While-Drilling (MWD) system that can operate at temperatures up to 210°C, exceeding commercial benchmarks of 175°C for legacy MWD systems, and fund R&D into the next generation of drilling technology that can exceed 300°C.",
-    "publisher": "Hephae Energy Technology (its release)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v2",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-07-09"
-   }
+   "role": null
   },
   {
    "name": "Critical Energy",
@@ -1761,39 +1631,12 @@
      "day": "2026-12-21"
     }
    },
-   "owner": {
-    "value": "Backed by MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
-    "pages": [
-     "https://michaelpalank.substack.com/p/power-through-critical-energy"
-    ],
-    "said": "Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital.",
-    "publisher": "Michael Palank, general partner of MaC Venture Capital (investor)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v3",
-     "day": "2026-12-22"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "seed rounds, with a new debt facility, USD 22 million, debt included",
-    "pages": [
-     "https://michaelpalank.substack.com/p/power-through-critical-energy"
-    ],
-    "said": "Jun 17, 2026 ... Critical Energy, which today is announcing it has raised $22M in funding across multiple seed rounds and a new debt facility. MaC is excited to be joining an investor group that includes Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital.",
-    "publisher": "Michael Palank, general partner of MaC Venture Capital (investor)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v3",
-     "day": "2026-12-22"
-    },
-    "date": "2026-06-17",
-    "kind": "seed rounds, with a new debt facility",
-    "amount": "USD 22 million, debt included",
-    "investors": "MaC Venture Capital, Upfront Ventures, Susa Ventures, Box Group, Scribble, Climate Capital, Clocktower, Liquid2, Susquehanna Sustainable Investments, Underground Ventures, Humba, Ritual and NosTerra Venture Capital",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+    "round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)"
+   ],
    "leads": [],
    "role": {
     "value": "Builds modular power plants for geothermal and waste heat, in sizes of 2.5 MW and 5 MW. Its first demonstration system made over 50 kW in testing.",
@@ -2094,70 +1937,6 @@
     },
     "as_of": "2026-04-07"
    }
-  },
-  {
-   "name": "Endurance Energy",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
-    ],
-    "said": "Endurance Energy is a Seattle-based company developing the first commercial subsea geothermal power systems. ... The company has raised $63M to date, including a $54M Series A led by Founders Fund.",
-    "publisher": "Endurance Energy",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v24",
-     "day": "2026-12-22"
-    }
-   },
-   "owner": {
-    "value": "Backed by Founders Fund, Construct Capital, Point72 and Riot, among the investors in its Series A",
-    "pages": [
-     "https://www.constructcap.com/articles/investing-in-endurance-the-ocean-floor-is-the-next-energy-frontier"
-    ],
-    "said": "Construct Capital is an early stage venture capital firm ... we're proud to announce our investment in their Series A alongside Founders Fund, Point72, Riot, and others.",
-    "publisher": "Construct Capital (investor)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v24",
-     "day": "2026-12-22"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series A, USD 54 million",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
-    ],
-    "said": "The company has raised $63M to date, including a $54M Series A led by Founders Fund.",
-    "publisher": "Endurance Energy",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v24",
-     "day": "2026-12-22"
-    },
-    "date": "2026-06",
-    "kind": "Series A",
-    "amount": "USD 54 million",
-    "investors": "Founders Fund (lead)",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Develops geothermal power systems that sit on the seafloor, from Seattle. It has a test plant and no commercial one: the test plant made more power than it used for 8.7 seconds in September 2026, off the Oregon coast. Its first commercial project is in Tonga, with first power targeted for 2027.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/endurance-energy-drills-worlds-first-subsea-geothermal-well-and-runs-first-net-positive-power-plant-302912079.html"
-    ],
-    "said": "During a three-week deployment at Axial Seamount, 300 miles off the Oregon coast ... \"On Sept. 27, we put a power plant on an active underwater volcano and made power,\" ... For 8.7 seconds, the system generated more electricity than it consumed ... Adélie was a test article, not a commercial-scale power plant. ... Endurance's first commercial project is in development in the Kingdom of Tonga, targeting first power in 2027. ... Endurance Energy is a Seattle-based company developing the first commercial subsea geothermal power systems.",
-    "publisher": "Endurance Energy",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, geo_v24",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-10-19"
-   }
   }
  ],
  "plants": [
@@ -2289,6 +2068,10 @@
   }
  ],
  "gaps": [
+  "Hephae Energy Technology: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Hephae Energy Technology: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Critical Energy: owner: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
+  "Critical Energy: round: its only page is on a site whose terms bar automated readers (Samuel's ruling, 22 December 2026)",
   "AlterG Resources: status: altergresources.com, its only site, names its board and managers and does not say how it is held; no filer of that name at the SEC",
   "AlterG Resources: round: altergresources.com names no financing",
   "GreenFire Energy: status: greenfireenergy.com cannot be read, and no other primary page says what it is today",

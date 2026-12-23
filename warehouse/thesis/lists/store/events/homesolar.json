@@ -3,7 +3,7 @@
  "key": "homesolar",
  "niche": "Home solar after the federal tax credit",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "primary pages, each named in its line"
  ],
@@ -1320,55 +1320,6 @@
    }
   },
   {
-   "date": "2026-10-01",
-   "what": "Maxwell Power, which sells homes the power of solar and batteries on long contracts, closed a commitment of USD 800 million from Fairtide Partners to buy the projects it develops. With USD 250 million in 2024 and USD 750 million in June 2026, Fairtide has now committed USD 1.8 billion.",
-   "kind": "private round or project finance",
-   "rank": 1,
-   "parties": "Maxwell Power; Fairtide Partners",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html",
-     "title": "Maxwell Power Secures an additional $800 Million from Fairtide Partners",
-     "page_age": "",
-     "passages": [
-      "SALT LAKE CITY, Oct. 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\") today announced the successful closing of an investment commitment of $800 million from Fairtide Partners (\"Fairtide\") to purchase battery storage and solar power projects. Following investments of $250 million in 2024 and $750 million in June 2026, this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell. ... Our customers purchase power on long-term contracts that lock in savings."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, homesolar_v16",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "SALT LAKE CITY, Oct. 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\") today announced the successful closing of an investment commitment of $800 million from Fairtide Partners (\"Fairtide\") to purchase battery storage and solar power projects. Following investments of $250 million in 2024 and $750 million in June 2026, this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell. ... Our customers purchase power on long-term contracts that lock in savings.",
-   "checked": {
-    "by": "second reader, homesolar_v16",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-10-01",
-    "what": "Maxwell is to use the money to take its home power plan to new markets.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html"
-    ],
-    "said": "With this latest round of funding from Fairtide, Maxwell will expand the Maxwell Power Plan to new markets",
-    "publisher": "Maxwell Power",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v16",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-09-30",
    "what": "California's governor signed SB 868, which frees small plug-in solar panels from the utility connection rules for home systems until January 2030.",
    "kind": "law, tax guidance or tariff",
@@ -1419,55 +1370,6 @@
   },
   {
    "date": "2026-09-30",
-   "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in half a year, in part, it said, because the marketplace had only lately begun to offer it.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "EnergySage",
-   "sources": [
-    {
-     "url": "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/",
-     "title": "EnergySage Intel: Home Electrification Marketplace Report, 23rd edition",
-     "page_age": "",
-     "passages": [
-      "Sep 30, 2026 ... Throughout the first six months after the expiration of the 30% federal tax credit for purchased residential solar systems ... More installers are offering third-party ownership (TPO) options to help homeowners get there: the share quoting TPO on EnergySage climbed from about 14% to roughly 41% in just six months, though that growth varies by market and is partly due to TPO's recent availability on the marketplace."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, homesolar_v1",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Sep 30, 2026 ... Throughout the first six months after the expiration of the 30% federal tax credit for purchased residential solar systems ... More installers are offering third-party ownership (TPO) options to help homeowners get there: the share quoting TPO on EnergySage climbed from about 14% to roughly 41% in just six months, though that growth varies by market and is partly due to TPO's recent availability on the marketplace.",
-   "checked": {
-    "by": "second reader, homesolar_v1",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-09-30",
-    "what": "EnergySage reported that the share of installers quoting solar owned by a third party on its marketplace rose from about 14 percent to roughly 41 percent in half a year, in part, it said, because the marketplace had only lately begun to offer it.",
-    "pages": [
-     "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/"
-    ],
-    "said": "Sep 30, 2026 ... Throughout the first six months after the expiration of the 30% federal tax credit for purchased residential solar systems ... More installers are offering third-party ownership (TPO) options to help homeowners get there: the share quoting TPO on EnergySage climbed from about 14% to roughly 41% in just six months, though that growth varies by market and is partly due to TPO's recent availability on the marketplace.",
-    "publisher": "EnergySage",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v1",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-09-30",
    "what": "California's governor signed SB 913, by Senator Josh Becker, on counting groups of home batteries and other customer devices toward the power capacity that the state's electricity suppliers must line up.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
@@ -1508,55 +1410,6 @@
     ],
     "said": "SB 913 Page 1 Date of Hearing: June 24, 2026 ... Requires the California Public Utilities Commission (CPUC) ... on or before June 30, 2027, to enhance existing market-integrated pathways for aggregated distributed capacity resources, as defined, to qualify as RA capacity. ... Aggregated distributed capacity resources receive full RA credit for their entire capacity, including energy they export to the grid beyond the customer's meter. ... to include aggregated distributed capacity resources in RA filings",
     "publisher": "California State Assembly, Committee on Utilities and Energy",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v19",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-09-30",
-   "what": "Paying at the start for a system a company owns cost a home less than buying one with cash, by EnergySage's figures for its marketplace in the first half of 2026: prepaid power purchase agreements were 57 percent cheaper and prepaid leases 39 percent cheaper.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "EnergySage",
-   "sources": [
-    {
-     "url": "https://www.energysage.com/press/energysage-intel-home-electrification-marketplace-report-23/",
-     "title": "EnergySage Marketplace Report, 23rd edition",
-     "page_age": "",
-     "passages": [
-      "Sep 30, 2026 ... homeowners shopping on EnergySage.com between January 1 and June 30, 2026 ... Pre-paid \"lease-to-own\" options delivered the biggest savings of any financing type: compared with a cash purchase, pre-paid PPAs and leases were 57% and 39% cheaper, respectively."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, homesolar_v19",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Sep 30, 2026 ... homeowners shopping on EnergySage.com between January 1 and June 30, 2026 ... Pre-paid \"lease-to-own\" options delivered the biggest savings of any financing type: compared with a cash purchase, pre-paid PPAs and leases were 57% and 39% cheaper, respectively.",
-   "checked": {
-    "by": "second reader, homesolar_v19",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-10-16",
-    "what": "The lower price rests on the commercial tax credit, which the company that owns the system claims and can pass on. The home can take ownership later.",
-    "pages": [
-     "https://www.energysage.com/solar/pre-paid-solar-leases-and-ppas/"
-    ],
-    "said": "Updated Oct 16, 2026 ... Because the financing company owns the system, these projects still qualify for the commercial solar tax credit, which can be passed on to you through lower payments. ... These hybrid financing arrangements let you pay upfront for a lease or PPA at a discounted rate (thanks to that same commercial tax credit the provider claims), then take ownership of the system down the road.",
-    "publisher": "EnergySage",
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, homesolar_v19",
@@ -2597,55 +2450,6 @@
    }
   },
   {
-   "date": "2026-06-01",
-   "what": "Maxwell Power, until then named HDM Renewable Finance, closed a commitment of USD 750 million from Fairtide Partners to pay for solar and battery projects, which took Fairtide's total to more than USD 1 billion.",
-   "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "Maxwell Power; Fairtide Partners",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/maxwell-power-raises-750-million-from-fairtide-partners-302784641.html",
-     "title": "Maxwell Power Raises $750 Million from Fairtide Partners",
-     "page_age": "",
-     "passages": [
-      "SAN DIEGO, June 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\"), formerly known as HDM Renewable Finance, today announced the successful closing of an investment commitment of $750 million from Fairtide Partners to finance battery storage and solar power projects. This investment increases Fairtide's total commitment to more than $1 billion for projects developed by Maxwell."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, homesolar_v16",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "SAN DIEGO, June 1, 2026 /PRNewswire/ -- Maxwell Power (\"Maxwell\"), formerly known as HDM Renewable Finance, today announced the successful closing of an investment commitment of $750 million from Fairtide Partners to finance battery storage and solar power projects. This investment increases Fairtide's total commitment to more than $1 billion for projects developed by Maxwell.",
-   "checked": {
-    "by": "second reader, homesolar_v16",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-10-01",
-    "what": "Fairtide added a further USD 800 million on 1 October 2026, for a total of USD 1.8 billion.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/maxwell-power-secures-an-additional-800-million-from-fairtide-partners-302896142.html"
-    ],
-    "said": "SALT LAKE CITY, Oct. 1, 2026 ... an investment commitment of $800 million from Fairtide Partners ... this latest round increases Fairtide's total commitment to $1.8 billion for projects developed by Maxwell.",
-    "publisher": "Maxwell Power",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, homesolar_v16",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-05-28",
    "what": "New York's budget put USD 200 million into NY-Sun, the state programme that pays part of the cost of rooftop and community solar.",
    "kind": "law, tax guidance or tariff",
@@ -3049,55 +2853,6 @@
     "checked": {
      "by": "second reader, homesolar 3",
      "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-04-08",
-   "what": "Palmetto said it had completed a transfer of USD 300 million of investment tax credits to two Fortune 1000 companies.",
-   "kind": "private round or project finance",
-   "rank": 1,
-   "parties": "Palmetto",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/palmetto-mobilizes-300-million-in-itc-transfers-as-corporate-demand-for-transferable-cleanenergy-credits-accelerates-302737364.html",
-     "title": "Palmetto Mobilizes $300 Million in ITC Transfers as Corporate Demand for Transferable Clean-Energy Credits Accelerates",
-     "page_age": "",
-     "passages": [
-      "CHARLOTTE, N.C., April 8, 2026 /PRNewswire/ -- Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to two Fortune 1000 partners."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, homesolar 2",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "CHARLOTTE, N.C., April 8, 2026 /PRNewswire/ -- Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to two Fortune 1000 partners.",
-   "checked": {
-    "by": "second reader, homesolar 2",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-04-08",
-    "what": "Palmetto said it had completed a transfer of USD 300 million of investment tax credits to two Fortune 1000 companies.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/palmetto-mobilizes-300-million-in-itc-transfers-as-corporate-demand-for-transferable-cleanenergy-credits-accelerates-302737364.html"
-    ],
-    "said": "CHARLOTTE, N.C., April 8, 2026 /PRNewswire/ -- Palmetto, America's leading consumer energy platform, today announced the completion of its next $300 million Investment Tax Credit (ITC) transfer to two Fortune 1000 partners.",
-    "publisher": "Palmetto",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, homesolar 2",
-     "day": "2026-12-21"
     }
    }
   },

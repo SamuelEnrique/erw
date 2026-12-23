@@ -126,8 +126,12 @@ def drop(key):
             if not c.get("role") and not fl.cl.filled(c.get("status")):
                 comp["companies"].remove(c)
                 note(name=c["name"], cell="the row", value="nothing of it is left on an open page", page="")
+    fill, marks = load(f"{D}{key}_fill.json", {}), load(f"{D}{key}_marks.json", {}).get("marks", {})
+    refused = {(e["date"], e["what"][:60]) for i, e in enumerate(fill.get("events", []), 1) if e.get("url") and marks.get(f"e{i}", {}).get("mark") != "right"}
     for e in list(year["events"]):
         clean = [s for s in e["sources"] if not barred(s["url"])]
+        if clean and len(clean) < len(e["sources"]) and (e["date"], e["what"][:60]) in refused:
+            clean = []      # its open page does not carry what it tells (queue, 23 December: a regulator's order beside a newsletter's count)
         if not clean:
             note(name=e["date"], cell="event", value=e["what"], page=e["sources"][0]["url"])
             year["events"].remove(e)

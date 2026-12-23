@@ -909,55 +909,6 @@
    }
   },
   {
-   "date": "2026-12-02",
-   "what": "GridTracker, the firm behind the data in Berkeley Lab's yearly queue report, counted about 2.00 TW in 8,771 active requests to connect. Batteries held about 463 GW and gas about 421 GW, up roughly 70% in a year. Solar, alone and with storage, was down about 20%.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
-     "title": "Interconnection.fyi newsletter, 2 December 2026",
-     "page_age": "",
-     "passages": [
-      "The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue. ... Battery storage (about 463 GW) and gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, tc 4",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue. ... Battery storage (about 463 GW) and gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago.",
-   "checked": {
-    "by": "second reader, tc 4",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-12-22",
-    "what": "The count is refreshed every day from the public queues of more than 50 grid operators and utilities.",
-    "pages": [
-     "https://www.interconnection.fyi/about-gridtracker"
-    ],
-    "said": "GridTracker, the research firm behind the interconnection data in LBNL's Queued Up ... 50+ Queues Covered Daily Data Refreshes",
-    "publisher": "GridTracker",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc 4",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-12",
    "what": "The solar industry's association and Wood Mackenzie estimated that about 240 GW (direct current) of utility-scale solar began construction in time to keep its tax credits, with over 10 GW more of commercial and community solar.",
    "kind": "record or published count",
@@ -2665,55 +2616,6 @@
    }
   },
   {
-   "date": "2026-07-14",
-   "what": "GridTracker counted a shorter wait in the first half of 2026: plants that came online had waited a median of 4.8 years from their request, against 5.5 years for those of 2025. Projects that withdrew had spent a median of 21 months in the queue, against 35 months in 2025.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
-     "title": "Queues Are Healing: What's Happened So Far In 2026",
-     "page_age": "",
-     "passages": [
-      "Projects that reached commercial operation in the first half waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, tc 4",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Projects that reached commercial operation in the first half waited a median of 4.8 years from queue entry, down from 5.5 years for projects completing in 2025. ... Projects that withdrew in the first half had spent a median of 21 months in the queue, down from 35 months for 2025's withdrawals and 40 months in 2024.",
-   "checked": {
-    "by": "second reader, tc 4",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-07-14",
-    "what": "In the same half year 245 GW withdrew and 224 GW of new requests came in; the queue ended June at 1,919 GW, 3.5% smaller than at the start of the year.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened"
-    ],
-    "said": "Withdrawals slowed to 245 GW across 1,319 projects. New applications nearly matched the withdrawn volume, adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year.",
-    "publisher": "GridTracker",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc 4",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-07-08",
    "what": "Piq Energy, which makes grid planning software, raised a USD 5 million seed round.",
    "kind": "private round or project finance",
@@ -2747,41 +2649,29 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "final",
-    "date": "2026-08-10",
-    "what": "Active Impact Investments led the round, with the Cisco Foundation, New Climate Ventures and CLAI Ventures among the other investors.",
-    "pages": [
-     "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
-    ],
-    "said": "Aug 10, 2026 ... Today, we are pleased to announce our investment in PIQ Energy ... The seed round was led by Active Impact Investments, with participation from Cisco Foundation, New Climate Ventures, and others, and we are glad to be investing alongside them.",
-    "publisher": "CLAI Ventures (an investor in the round)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc_v5",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
    "date": "2026-07-08",
-   "what": "AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to growth in demand: it has signed letters of agreement that support up to 41 GW of potential new load through 2030. It says the work will also help connect new power plants.",
+   "what": "AEP Texas announced a loan of up to USD 3.26 billion from the U.S. Department of Energy for nearly 100 projects that rebuild, rewire or add about 2,800 miles of transmission lines. The company ties the work to growth in demand: it has signed letters of agreement that support up to 41 GW of potential new load through 2030.",
    "kind": "loan, guarantee, award or programme",
    "rank": 2,
    "parties": "U.S. Department of Energy; AEP Texas",
    "sources": [
     {
      "url": "https://www.aep.com/news/stories/view/12063/",
-     "title": "AEP Texas Advances Reliability and Growth with Federal Funding",
+     "title": "AEP Texas Advances Reliability and Growth with Federal Funding Expected to Save Customers $685 Million",
      "page_age": "",
      "passages": [
-      "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) ... to finance a portfolio of nearly 100 projects ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030. ... to strengthen reliability, connect new load and generation resources ... to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles."
+      "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing ... to finance a portfolio of nearly 100 projects ... AEP Texas plans to use the funds to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles. ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v10",
-      "day": "2026-12-22"
+      "by": "second reader, tc terms",
+      "day": "2026-12-23"
      }
     },
     {
@@ -2798,29 +2688,17 @@
       "by": "second reader, tc_events",
       "day": "2026-12-21"
      }
-    },
-    {
-     "url": "https://www.latitudemedia.com/news/doe-3-26-billion-transmission-loan-aep-texas/",
-     "title": "DOE closes $3.26 billion transmission loan to AEP Texas",
-     "page_age": "",
-     "passages": [
-      "July 8, 2026\n\nThe Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like ...",
-      "DOE closes $3.26 billion transmission loan to AEP Texas DOE closes $3.26 billion transmission loan to AEP Texas The Department of Energy said today that it closed a $3.26 billion loan to AEP Texas to help fund nearly 100 transmission projects like reconductoring existing lines and building new infra"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy's (DOE) Office of Energy Dominance Financing (EDF) ... to finance a portfolio of nearly 100 projects ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030. ... to strengthen reliability, connect new load and generation resources ... to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles.",
+   "read": "2026-12-23",
+   "said": "(July 8, 2026) - AEP Texas, a subsidiary of American Electric Power (Nasdaq: AEP), has entered into an agreement for a loan of up to $3.26 billion from the U.S. Department of Energy’s (DOE) Office of Energy Dominance Financing ... to finance a portfolio of nearly 100 projects ... AEP Texas plans to use the funds to rebuild or reconductor existing transmission lines, as well as build new transmission lines, spanning approximately 2,800 miles. ... AEP Texas has signed letters of agreement (LOAs) supporting up to 41 gigawatts (GW) of potential new load additions through 2030",
    "checked": {
-    "by": "second reader, tc_v10",
-    "day": "2026-12-22"
+    "by": "second reader, tc terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -2831,10 +2709,10 @@
     ],
     "said": "the subset of Eligible Projects set forth on Schedule 5.01(a) (the \"Anchor Projects\") ... approval by DOE that the Project is an Eligible Project ... ANCHOR PROJECTS 1.Abilene NW to Mulberry Creek 138 kV Rebuild 2.Falfurrias to King Ranch 138 kV Line Rebuild ... 8.Haskell to Rule 69 kV Line Rehab PRELIMINARY ELIGIBLE PROJECTS 1.None.",
     "publisher": "AEP Texas (SEC filing, the loan guarantee agreement)",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v10",
-     "day": "2026-12-22"
+     "by": "second reader, tc terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3383,39 +3261,26 @@
      "title": "California ISO 2026 year in review",
      "page_age": "",
      "passages": [
-      "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid, with the CAISO being able to access 3,167 MW of that power."
+      "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-21",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v2",
-      "day": "2026-12-21"
+      "by": "second reader, tc terms",
+      "day": "2026-12-23"
      }
-    },
-    {
-     "url": "https://www.rtoinsider.com/133829-massive-sunzia-wind-project-starts-commercial-operation/",
-     "title": "Massive SunZia Wind Project Starts Commercial Operation - RTO Insider",
-     "page_age": "",
-     "passages": [
-      "Jun 5, 2026",
-      "Elaine Goodman Pattern Energy’s SunZia wind and transmission projects - which combined are the largest clean energy infrastructure proje...",
-      "Pattern Energy’s massive SunZia wind and transmission projects are now delivering power to California customers. Pattern Energy’s massive SunZia wind and transmission projects are now delivering power to California customers. Massive SunZia Wind Project Starts Commercial Operation Pattern Energy’s m"
-     ],
-     "read": "the events store's passages, as docs/state/c930/packets/final/tc.md prints them",
-     "retrieved": "2026-12-14",
-     "primary": "trade or business press"
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-21",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-21",
-   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid, with the CAISO being able to access 3,167 MW of that power.",
+   "read": "2026-12-23",
+   "said": "In June, the 550-mile SunZia transmission line was energized. It is designed to deliver up to 3,650 MW of New Mexico wind energy to Arizona and the CAISO grid",
    "checked": {
-    "by": "second reader, tc_v2",
-    "day": "2026-12-21"
+    "by": "second reader, tc terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -3426,10 +3291,10 @@
     ],
     "said": "today announced that SunZia, the largest renewable energy infrastructure project in U.S. history is fully operational.",
     "publisher": "Pattern Energy",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -5051,55 +4916,6 @@
    }
   },
   {
-   "date": "2026-02-24",
-   "what": "Crux, a finance platform for clean energy, estimated in February 2026 that by the middle of the year about 170 GW of wind and solar would have secured tax credits by an early start of construction. About 70 GW of it was secured under the older credits, and the rest under the credits that replaced them. It counted announced projects not yet in service against each start date, from 31 December 2024 to 4 July 2026.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "Crux",
-   "sources": [
-    {
-     "url": "https://www.crux.com/blog/the-state-of-clean-energy-finance-in-2025-q-a-with-cruxs-katie-bays",
-     "title": "The state of clean energy finance in 2025: Q&A with Crux's Katie Bays",
-     "page_age": "",
-     "passages": [
-      "Last updated: February 24, 2026 ... the volume of projects that had been announced but had not yet entered service based upon the various safe-harbor milestones ... whether December 31, 2024, all the way through July 4, 2026. ... Our estimate is that by mid-2026, roughly 170 gigawatts of wind and solar capacity will be safe harbored into either the legacy tax credits or a technology-neutral tax credit. Of that, we estimate about 70 gigawatts are safe harbored into the legacy tax credit rules."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, tc 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Last updated: February 24, 2026 ... the volume of projects that had been announced but had not yet entered service based upon the various safe-harbor milestones ... whether December 31, 2024, all the way through July 4, 2026. ... Our estimate is that by mid-2026, roughly 170 gigawatts of wind and solar capacity will be safe harbored into either the legacy tax credits or a technology-neutral tax credit. Of that, we estimate about 70 gigawatts are safe harbored into the legacy tax credit rules.",
-   "checked": {
-    "by": "second reader, tc 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-02-24",
-    "what": "The estimate was made before the deadline of 4 July 2026. Crux says that some large investors prefer projects under the older credits.",
-    "pages": [
-     "https://www.crux.com/blog/the-state-of-clean-energy-finance-in-2025-q-a-with-cruxs-katie-bays"
-    ],
-    "said": "Last updated: February 24, 2026 ... some large tax equity investors do have a stated preference for projects that are eligible for legacy tax credits.",
-    "publisher": "Crux",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-02-20",
    "what": "The U.S. Energy Information Administration said that developers planned to add 86 GW of large power plants to the US grid in 2026, which would be a record, after 53 GW in 2025, the most in a single year since 2002.",
    "kind": "record or published count",
@@ -5574,19 +5390,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-07-14",
-    "what": "The July letter gives 5.5 years for projects completing in 2025, and does not say why the figure moved.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened"
-    ],
-    "said": "down from 5.5 years for projects completing in 2025",
-    "publisher": "GridTracker",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, tc 4",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -6661,6 +6465,8 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-07-08 Piq Energy, which makes grid planning software, raised a: told once, and no later held line says where it stands",
+  "2026-02 GridTracker's own count for 2025 had plants waiting a: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's fourth expedited-track acceptance is in the cited source but not reported. (tc_try5 a)",
   "missing or stale (a reader's lead): Policy is padded with PJM co-location orders and omits FERC's MISO and fast-track rulings. (tc_try5 a)",
   "missing or stale (a reader's lead): FERC's 16 April and 18 June 2026 large-load orders are missing from the timeline. (tc_try5 b)",

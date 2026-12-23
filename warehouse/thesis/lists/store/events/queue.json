@@ -649,55 +649,6 @@
    }
   },
   {
-   "date": "2026-12-02",
-   "what": "GridTracker counted 7.1 GW of withdrawals in 42 projects in its issue of 2 December 2026, down from 16 GW two weeks before. New requests were about 11 GW. No gas project withdrew. Active gas capacity stood at about 421 GW, up roughly 70% in a year, while solar, alone and with storage, was down about 20%.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew",
-     "title": "A Huge Offshore Wind Project Withdrew in NYISO, Georgia is Growing Gas Capacity, and More",
-     "page_age": "",
-     "passages": [
-      "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... No gas withdrawals. ... New requests totaled about 11 GW this period, down from roughly 51 GW two weeks ago. Withdrawals fell to about 7 GW from 16 GW ... gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... No gas withdrawals. ... New requests totaled about 11 GW this period, down from roughly 51 GW two weeks ago. Withdrawals fell to about 7 GW from 16 GW ... gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-12-02",
-    "what": "It is the latest issue found on 22 December 2026.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-12-01",
    "what": "BPA began the second phase of the study of its first group of interconnection requests.",
    "kind": "market design or grid operator's rule",
@@ -845,104 +796,6 @@
    }
   },
   {
-   "date": "2026-11-18",
-   "what": "GridTracker counted 15.5 GW of withdrawals in 95 projects in its issue of 18 November 2026, which covers about two weeks. New requests were roughly 51 GW, the largest two-week total since early August.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
-     "title": "Queue Update, 18 November 2026",
-     "page_age": "",
-     "passages": [
-      "Here's what happened in the past 2 weeks ... Nov 18, 2026 ... Withdrawals: 15.5 GW (95 projects) ... roughly 51 GW of new requests against 16 GW of withdrawals. ... represent the largest two-week total since early August."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Here's what happened in the past 2 weeks ... Nov 18, 2026 ... Withdrawals: 15.5 GW (95 projects) ... roughly 51 GW of new requests against 16 GW of withdrawals. ... represent the largest two-week total since early August.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-11-18",
-   "what": "The grid operators' proposals for large loads, which answer FERC's orders of June 2026, had been filed by mid-November. PJM proposed one shared study of load and generation requests. The Midcontinent operator proposed a review process for large load projects and agreements that keep costs off existing customers. California proposed services for loads that can cut their use, and New England would have large loads bring new capacity of their own.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 1,
-   "parties": "FERC; PJM Interconnection; Midcontinent Independent System Operator; California Independent System Operator (CAISO); ISO New England",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
-     "title": "Queue Update, 18 November 2026",
-     "page_age": "",
-     "passages": [
-      "Nov 18, 2026 ... Proposals from grid operators in response to FERC's June 2026 show cause orders have landed. ... that would study large load and generation requests in a single one-year process ... MISO proposed a Large Load Project Review process, new transmission service options, and cost recovery agreements to prevent cost shifts to existing customers. CAISO proposed new service options for flexible large loads that can cut their use when transmission capability is unavailable. ISO-NE would require large loads to bring their own new capacity."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Nov 18, 2026 ... Proposals from grid operators in response to FERC's June 2026 show cause orders have landed. ... that would study large load and generation requests in a single one-year process ... MISO proposed a Large Load Project Review process, new transmission service options, and cost recovery agreements to prevent cost shifts to existing customers. CAISO proposed new service options for flexible large loads that can cut their use when transmission capability is unavailable. ISO-NE would require large loads to bring their own new capacity.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-12-02",
-    "what": "The Southwest Power Pool's answer came last. It proposes a service for flexible loads that does not trigger grid upgrades.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... SPP was the last of the six grid operators to respond to FERC's June show cause orders. ... Under PALS, a load's consumption follows price-sensitive bids capped at $25/MWh, and the service doesn't require supporting generation or trigger network upgrades.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-11-16",
    "what": "CAISO answered FERC's order of June 2026 on large loads with a tariff amendment. California's transmission owners are to set the deposits, the security and the way costs are recovered in tariffs of their own, and CAISO expects those to deal with speculative requests.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1041,153 +894,6 @@
    }
   },
   {
-   "date": "2026-11-05",
-   "what": "GridTracker counted 35.8 GW of withdrawals in 204 projects over the last two weeks of October 2026, and most of it came from one study group of the Midcontinent Independent System Operator (MISO). That group reached a decision point on 20 October, after a study had set each project's share of the cost of grid upgrades. The projects that left held less than half of the group's capacity but most of its upgrade cost, and the typical one faced several times the cost per kilowatt of one that stayed. Most of that cost lay in the south of the region. The higher the cost assigned to a project, the more likely it was to leave, GridTracker found, but cost was not the only reason: some projects with low assigned costs left too, and a few with very high ones stayed.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker; Midcontinent Independent System Operator",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from",
-     "title": "Queue Update: 25 GW Withdraws from MISO, Fast-track Gas Grows, and More",
-     "page_age": "",
-     "passages": [
-      "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... between October 17 and 30 ... MISO drives nearly all of the activity this period ... reached Decision Point 2 (DP 2) on October 20, after Phase 2 study results had assigned each project its share of network upgrade costs. ... The 166 projects that withdrew account for about 43% of that capacity but nearly 80% of the costs ... the median withdrawn project faced about $530/kW in upgrade costs, compared with about $90/kW for projects that remained in the queue. ... withdrawal rates in DPP-2022 rise steadily with cost. ... under $150/kW, about a fifth of capacity withdrew, while seven projects (1.3 GW) remain in the queue despite allocations above $600/kW. ... MISO South accounted for ... about three-quarters of its allocated costs"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 1",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Nov 05, 2026 ... Withdrawals: 35.8 GW (204 projects) ... between October 17 and 30 ... MISO drives nearly all of the activity this period ... reached Decision Point 2 (DP 2) on October 20, after Phase 2 study results had assigned each project its share of network upgrade costs. ... The 166 projects that withdrew account for about 43% of that capacity but nearly 80% of the costs ... the median withdrawn project faced about $530/kW in upgrade costs, compared with about $90/kW for projects that remained in the queue. ... withdrawal rates in DPP-2022 rise steadily with cost. ... under $150/kW, about a fifth of capacity withdrew, while seven projects (1.3 GW) remain in the queue despite allocations above $600/kW. ... MISO South accounted for ... about three-quarters of its allocated costs",
-   "checked": {
-    "by": "second reader, queue 1",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The next weeks were quieter: GridTracker counted 7.1 GW in 42 projects in its report of 2 December 2026.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 1",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-10-23",
-   "what": "GridTracker counted 8.00 GW of withdrawals in 38 projects in its issue of 23 October 2026, for early October.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-nyisos-new-cluster-a",
-     "title": "Queue Update, 23 October 2026",
-     "page_age": "",
-     "passages": [
-      "Oct 23, 2026 ... Withdrawals: 8.00 GW (38 projects) ... about 8 GW withdrew in early October"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3b",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Oct 23, 2026 ... Withdrawals: 8.00 GW (38 projects) ... about 8 GW withdrew in early October",
-   "checked": {
-    "by": "second reader, queue 3b",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-11-05",
-    "what": "GridTracker's issue of 5 November 2026 gives 16 GW of withdrawals for the period before 17 October.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/queue-update-25-gw-withdraws-from"
-    ],
-    "said": "Nov 05, 2026 ... about 36 GW withdrew between October 17 and 30 ... In the prior period, we saw 43 GW of additions and 16 GW of withdrawals",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3b",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-10-21",
-   "what": "PacifiCorp's window for its Cluster 6 closed. By GridTracker's report of 18 November 2026 the group held 100 active requests for about 15 GW, and 19 more, for roughly 1.9 GW, had withdrawn before they even appeared in the queue data. It is smaller than the clusters before it.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "PacifiCorp; GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon",
-     "title": "Large Load Reform on the Horizon, ERCOT's Queue Shuffle, and More",
-     "page_age": "",
-     "passages": [
-      "Nov 18, 2026 ... This cluster includes 100 active requests totaling about 15 GW, filed during the application window from Sep 10 to Oct 21. ... Cluster 6 is also smaller than PacifiCorp's previous clusters, and 19 of its requests (roughly 1.9 GW) had already withdrawn before appearing in the queue data."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 2",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Nov 18, 2026 ... This cluster includes 100 active requests totaling about 15 GW, filed during the application window from Sep 10 to Oct 21. ... Cluster 6 is also smaller than PacifiCorp's previous clusters, and 19 of its requests (roughly 1.9 GW) had already withdrawn before appearing in the queue data.",
-   "checked": {
-    "by": "second reader, queue 2",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-11-18",
-    "what": "The cluster was in PacifiCorp's queue, as GridTracker's report of 18 November 2026 shows.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon"
-    ],
-    "said": "Nov 18, 2026 ... PacifiCorp posted requests from their generator interconnection Cluster 6. This cluster includes 100 active requests",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 2",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-10-13",
    "what": "GridUnity, whose software manages requests to connect to the grid, said that it is investing an additional USD 100 million in its platform, supported by a USD 45 million matching grant from the U.S. Department of Energy.",
    "kind": "loan, guarantee, award or programme",
@@ -1281,55 +987,6 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, queue 2c",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-10-07",
-   "what": "GridTracker counted 30.30 GW of withdrawals in 164 projects in its issue of 7 October 2026, after two periods of between 5 and 6 GW each. A few data releases drive the total, it says.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update",
-     "title": "Queue Update: Big Withdrawals in PJM, Air Permits Paused in Texas, and More",
-     "page_age": "",
-     "passages": [
-      "Oct 07, 2026 ... Withdrawals: 30.30 GW (164 projects) ... The two prior periods each saw only between 5 and 6 GW of withdrawals. As is typical for our bi-weekly updates, a few data releases drive the totals"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Oct 07, 2026 ... Withdrawals: 30.30 GW (164 projects) ... The two prior periods each saw only between 5 and 6 GW of withdrawals. As is typical for our bi-weekly updates, a few data releases drive the totals",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
      "day": "2026-12-22"
     }
    }
@@ -1482,70 +1139,6 @@
    }
   },
   {
-   "date": "2026-09-28",
-   "what": "PJM began the first study phase of Cycle 1, the first cycle of its reformed interconnection process. Developers withdrew a group of requests in the days before, just ahead of the last day to leave without penalty, GridTracker reported. Gas made up the largest share of what left.",
-   "kind": "market design or grid operator's rule",
-   "rank": 1,
-   "parties": "PJM Interconnection; GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update",
-     "title": "Queue Update: Big Withdrawals in PJM, Air Permits Paused in Texas, and More",
-     "page_age": "",
-     "passages": [
-      "Fifty-one Cycle 1 requests totaling about 15 GW withdrew between September 22 and 25, just ahead of PJM's penalty-free withdrawal deadline before Phase 1 began on September 28. ... Cycle 1, PJM's first cluster under its reformed interconnection process ... About 15 GW across 51 Cycle 1 requests ... Gas makes up the largest share of Cycle 1 withdrawals at about 7 GW ... of the 715 projects accepted into the cycle withdrew before Phase 1, leaving 617 projects and about 169 GW in study."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue_v10",
-      "day": "2026-12-22"
-     }
-    },
-    {
-     "url": "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf",
-     "title": "RWE Americas, LLC v. PJM Interconnection, L.L.C., Order Denying Complaint, Docket No. EL26-106-000",
-     "page_age": "",
-     "passages": [
-      "prior to Phase I of the corresponding Cycle, and only valid New Service Requests will proceed past the Application Phase ... Cycle 01 Phase I System Impact Study ... PJM asserts that Phase I already began as of September 28, 2026"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue_v2",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Fifty-one Cycle 1 requests totaling about 15 GW withdrew between September 22 and 25, just ahead of PJM's penalty-free withdrawal deadline before Phase 1 began on September 28. ... Cycle 1, PJM's first cluster under its reformed interconnection process ... About 15 GW across 51 Cycle 1 requests ... Gas makes up the largest share of Cycle 1 withdrawals at about 7 GW ... of the 715 projects accepted into the cycle withdrew before Phase 1, leaving 617 projects and about 169 GW in study.",
-   "checked": {
-    "by": "second reader, queue_v10",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-12-17",
-    "what": "The phase is not finished: PJM moved the posting of its results to 26 March 2027.",
-    "pages": [
-     "https://www.ferc.gov/sites/default/files/2026-12/EL26-106-000.pdf"
-    ],
-    "said": "Cycle 01 Phase I System Impact Study results, with the modified Cycle 01 schedule reflecting a new date of Friday, March 26, 2027",
-    "publisher": "Federal Energy Regulatory Commission",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue_v10",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-09-24",
    "what": "FERC denied Oklo's complaint against the removal of its 750 MW project from PJM's Cycle 01. The case turned on the corrected computer model of the plant, which showed that only its 300 MW of fuel cells would be stable, and not its nuclear and gas units. FERC found that an applicant has only one chance to correct the faults PJM first finds. It added that Oklo can still correct the faults and submit the project to the next cycle, Cycle 02.",
    "kind": "order or decision of a regulator, a commission, a governor or a court",
@@ -1591,55 +1184,6 @@
     "checked": {
      "by": "second reader, queue 4p",
      "day": "2026-12-23"
-    }
-   }
-  },
-  {
-   "date": "2026-09-23",
-   "what": "Withdrawals were low for two periods running: about 5 GW from 22 August to 4 September 2026, and 5.99 GW in 33 projects in the two weeks after, GridTracker reported.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-nyiso-c26-misos-zero",
-     "title": "Queue Update, 23 September 2026",
-     "page_age": "",
-     "passages": [
-      "Sep 23, 2026 ... Withdrawals: 5.99 GW (33 projects) ... This was the second consecutive quiet period for the queues. ... the Aug 22nd - Sep 4th period landed closer to 10 GW and 5 GW of new additions and withdrawals, respectively."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Sep 23, 2026 ... Withdrawals: 5.99 GW (33 projects) ... This was the second consecutive quiet period for the queues. ... the Aug 22nd - Sep 4th period landed closer to 10 GW and 5 GW of new additions and withdrawals, respectively.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
     }
    }
   },
@@ -2281,55 +1825,6 @@
    }
   },
   {
-   "date": "2026-08-27",
-   "what": "GridTracker counted 55.5 GW of withdrawals in 179 projects over the two weeks to 21 August 2026, its second largest two-week total of the year to then. The Bonneville Power Administration's queue lost 24.7 GW in 58 projects, all from its transition group, and that of the Los Angeles Department of Water and Power 14.8 GW in 27. Part of the count is late record keeping: 24 of the 27 left between February and June.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker; Bonneville Power Administration; Los Angeles Department of Water and Power",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
-     "title": "Big Withdrawals in WECC, Batch Zero Pauses in TX, and more",
-     "page_age": "",
-     "passages": [
-      "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... All 58 withdrawals are recorded as Transition Cluster projects. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 2b",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Aug 27, 2026 ... Withdrawals: 55.5 GW (179 projects) ... Bonneville Power Administration (BPA) alone saw 24.7 GW of withdrawals across 58 projects. LADWP: 14.8 GW across 27 projects. ... the second largest two-week total we've seen so far in 2026. ... All 58 withdrawals are recorded as Transition Cluster projects. ... only three of its 27 withdrawals this period include withdrawal dates between August 8th and 21st. The remaining 24 range from February 25th through June 26th, which suggests this is a larger queue data update",
-   "checked": {
-    "by": "second reader, queue 2b",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-11-18",
-    "what": "GridTracker's issue of 18 November 2026 counts 9 more Bonneville withdrawals, for 3.07 GW, and 32 Bonneville requests that returned to active status in the data. It does not say which requests those are.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon"
-    ],
-    "said": "Nov 18, 2026 ... BPA 3.07 GW (9) ... The non-CAISO West's active queue grew to about 466 GW (accounts for 32 BPA requests returning to active status in the data)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 2b",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-08-24",
    "what": "E Source, a portfolio company of Align Capital Partners that focuses on utilities, bought Aneden Consulting, an interconnection and compliance firm founded in 2017. The notice gives no price. It ties the purchase to the growth of the interconnection queues.",
    "kind": "acquisition or merger",
@@ -2374,104 +1869,6 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, queue 2b",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-08-12",
-   "what": "The national interconnection queue passed 2 terawatts (TW) again when PJM's first cycle under its reformed process entered GridTracker's data at once. GridTracker had waited for those requests since PJM announced the cycle in late April. The total stood at 2.01 TW in 9,068 projects, against 1.79 TW in 8,335 two weeks before.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker; PJM Interconnection",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large",
-     "title": "Queue Update: PJM's Cycle 1 Is In",
-     "page_age": "",
-     "passages": [
-      "Aug 12, 2026 ... we have been waiting for PJM’s release of interconnection queue data for the first cycle of its reformed process since PJM announced it in late April. ... With PJM’s first reformed cycle (C01) now reflected in the data, we are back to over that threshold at 2.01 TW of active queue capacity across 9,068 projects, up from 1.79 TW across 8,335 projects last period."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3p",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Aug 12, 2026 ... we have been waiting for PJM’s release of interconnection queue data for the first cycle of its reformed process since PJM announced it in late April. ... With PJM’s first reformed cycle (C01) now reflected in the data, we are back to over that threshold at 2.01 TW of active queue capacity across 9,068 projects, up from 1.79 TW across 8,335 projects last period.",
-   "checked": {
-    "by": "second reader, queue 3p",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The total has hardly moved since: about 2.00 TW in 8,771 projects on 2 December 2026.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3p",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-08-12",
-   "what": "GridTracker counted 4.36 GW of withdrawals in 24 projects between 25 July and 6 August 2026, a fall of 73.7% from the period before.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large",
-     "title": "Queue Update, 12 August 2026",
-     "page_age": "",
-     "passages": [
-      "Aug 12, 2026 ... Withdrawals: 4.36 GW (24 projects) ... between July 25th and Aug 6th ... Withdrawals fell 73.7% to 4.36 GW compared to last period"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Aug 12, 2026 ... Withdrawals: 4.36 GW (24 projects) ... between July 25th and Aug 6th ... Withdrawals fell 73.7% to 4.36 GW compared to last period",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
      "day": "2026-12-22"
     }
    }
@@ -2820,300 +2217,6 @@
    }
   },
   {
-   "date": "2026-07-29",
-   "what": "GridTracker counted 16.54 GW of withdrawals in 67 projects in its issue of 29 July 2026, which covers about two weeks. More than three quarters of what left included storage.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
-     "title": "Queue Update, 29 July 2026",
-     "page_age": "",
-     "passages": [
-      "Here's what happened in the past 2 weeks ... Jul 29, 2026 ... Withdrawals: 16.54 GW (67 projects) ... more than three quarters of everything that left the queue included storage."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Here's what happened in the past 2 weeks ... Jul 29, 2026 ... Withdrawals: 16.54 GW (67 projects) ... more than three quarters of everything that left the queue included storage.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-07-29",
-   "what": "California's active queue fell from roughly 190 GW in August 2025 to about 105 GW in late July 2026, the steepest sustained decline of any market, GridTracker reported. About 11.6 GW of it left Cluster 15 in the four weeks before.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker; California Independent System Operator (CAISO)",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
-     "title": "Queue Update, 29 July 2026",
-     "page_age": "",
-     "passages": [
-      "Jul 29, 2026 ... CAISO shed an additional 4.16 GW this period, extending the Cluster 15 attrition tracked earlier this month. Combined with the 7.44 GW flagged two weeks ago, that puts cumulative exits from the cohort at roughly 11.6 GW across two periods. CAISO's active queue has fallen from roughly 190 GW last August to about 105 GW today, the steepest sustained decline of any market."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Jul 29, 2026 ... CAISO shed an additional 4.16 GW this period, extending the Cluster 15 attrition tracked earlier this month. Combined with the 7.44 GW flagged two weeks ago, that puts cumulative exits from the cohort at roughly 11.6 GW across two periods. CAISO's active queue has fallen from roughly 190 GW last August to about 105 GW today, the steepest sustained decline of any market.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-08-12",
-    "what": "The exits then slowed: GridTracker's next issue records one California withdrawal, of 250 MW.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/queue-update-pjms-cycle-1-is-in-large"
-    ],
-    "said": "Aug 12, 2026 ... CAISO: 250 MW, a single project and a reprieve from the substantial Cluster 15 queue attrition observed over the last month.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-07-29",
-   "what": "Some developers may be going around the queue. Requests for surplus interconnection service, which add a project where service has already been secured, were 17 of 72 new requests, for 1.76 GW, in GridTracker's issue of 29 July 2026. PacifiCorp also signed four surplus agreements in Utah. GridTracker reads this as a possible sign that developers want to avoid long cluster studies and the grid upgrade costs that come with them.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "GridTracker; PacifiCorp; Duke Energy Florida",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queue-update-load-cluster-studies",
-     "title": "Queue Update, 29 July 2026",
-     "page_age": "",
-     "passages": [
-      "Jul 29, 2026 ... surplus interconnection requests accounted for 17 of the 72 new requests (1.76 GW), roughly a fifth of added capacity, including eight Duke Energy Florida battery projects and four SPP requests. PacifiCorp also executed four surplus agreements in Utah. This may be a sign that developers are looking for ways around lengthy cluster studies and the network upgrade costs that come with them by adding storage at points where interconnection service has already been secured."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Jul 29, 2026 ... surplus interconnection requests accounted for 17 of the 72 new requests (1.76 GW), roughly a fifth of added capacity, including eight Duke Energy Florida battery projects and four SPP requests. PacifiCorp also executed four surplus agreements in Utah. This may be a sign that developers are looking for ways around lengthy cluster studies and the network upgrade costs that come with them by adding storage at points where interconnection service has already been secured.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-09-23",
-    "what": "GridTracker wrote in September 2026 that existing power plants and their interconnection rights continue to be a viable and faster path for new capacity.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/queue-update-nyiso-c26-misos-zero"
-    ],
-    "said": "Sep 23, 2026 ... Existing power plants and interconnection rights continue to be a viable, and faster, path for new capacity seeking interconnection.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-07-16",
-   "what": "GridTracker counted 14.09 GW of withdrawals in 54 projects in its issue of 16 July 2026, which covers about two weeks. California's grid operator accounted for 7.44 GW of it, mostly batteries from Cluster 15.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "GridTracker; California Independent System Operator (CAISO)",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/colocation-in-ercot-evolves-virginia",
-     "title": "Queue update of 16 July 2026",
-     "page_age": "",
-     "passages": [
-      "Here's what happened in the past 2 weeks ... Jul 16, 2026 ... Withdrawals: 14.09 GW (54 projects) ... CAISO: 7.44 GW of mostly Cluster 15 battery project exits."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Here's what happened in the past 2 weeks ... Jul 16, 2026 ... Withdrawals: 14.09 GW (54 projects) ... CAISO: 7.44 GW of mostly Cluster 15 battery project exits.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The latest issue found, of 2 December 2026, counts 7.1 GW of withdrawals in 42 projects for its period.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects)",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-07-14",
-   "what": "Withdrawals from US interconnection queues slowed to 245 GW in 1,319 projects in the first half of 2026, from 283 GW a year before, GridTracker reported. Of it 144 GW in 807 projects left in April and May, for three reasons: exits from a Midcontinent ISO study group, the closing of PJM's old queue, whose projects had to apply again by 27 April, and projects of a Southwest Power Pool study group that left once they saw their study results. Most of the May wave was the PJM clean-out. New requests added 224 GW, and the queue ended June at 1,919 GW, down 3.5% since the start of the year. Projects that left had spent a median of 21 months in the queue, against 35 for those that left in 2025. GridTracker reads this as weak projects leaving earlier, which FERC's Order No. 2023 was meant to bring about. Those that began operating had waited a median of 4.8 years, down from 5.5.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker; PJM Interconnection; Southwest Power Pool; Midcontinent ISO",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
-     "title": "Queues Are Healing: What's Happened So Far In 2026",
-     "page_age": "",
-     "passages": [
-      "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 4.8 years from queue entry, down from 5.5 years ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals ... Studies are flagging non-viable projects earlier, and developers are cutting their losses sooner. That was the design intent of FERC Order 2023. It appears to be working."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3pb",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Withdrawals slowed to 245 GW across 1,319 projects. ... adding 224 GW. The queue ended June at 1,919 GW, down 3.5% from the start of the year. ... in April and May: 144 GW across 807 projects, driven by more MISO DPP 2025 withdrawals, PJM cleaning out their legacy serial queue, and SPP's DISIS 2024 Phase 1 decision point. ... Most of that May wave was administrative. ... reapply as new projects ... closed on April 27. ... dropped once they saw their study results. ... 283 GW exited in the first six months ... a median of 4.8 years from queue entry, down from 5.5 years ... a median of 21 months in the queue, down from 35 months for 2025's withdrawals ... Studies are flagging non-viable projects earlier, and developers are cutting their losses sooner. That was the design intent of FERC Order 2023. It appears to be working.",
-   "checked": {
-    "by": "second reader, queue 3pb",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The queue stood at about 2.00 TW in 8,771 projects on 2 December 2026, a little under the 2.01 TW of the issue before. Withdrawals in the period were 7.1 GW in 42 projects.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... Withdrawals: 7.1 GW (42 projects) ... The active queue sits at about 2.00 TW across 8,771 projects, down slightly from 2.01 TW in our last issue.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3pb",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-07-14",
-   "what": "The offshore wind capacity waiting in US queues was cut nearly in half in 2025 and fell another 58% in the first half of 2026, to 6.9 GW nationwide, GridTracker reported.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "GridTracker",
-   "sources": [
-    {
-     "url": "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened",
-     "title": "Queues Are Healing: What's Happened So Far In 2026",
-     "page_age": "",
-     "passages": [
-      "Offshore wind, already cut nearly in half last year, fell another 58% and now totals 6.9 GW nationwide."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue 3",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Offshore wind, already cut nearly in half last year, fell another 58% and now totals 6.9 GW nationwide.",
-   "checked": {
-    "by": "second reader, queue 3",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "The largest withdrawal in GridTracker's issue of 2 December 2026 was an offshore wind project, Bluepoint Wind, whose developer had agreed in April to give up its federal lease in exchange for reimbursement.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... The largest withdrawal this period was Bluepoint Wind (1.3 GW) in NYISO. In April, the project developer agreed to give up its federal offshore lease in exchange for reimbursement.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-07-08",
    "what": "Piq Energy, whose software runs the grid studies needed to connect new projects, announced a USD 5 million seed round.",
    "kind": "private round or project finance",
@@ -3283,44 +2386,44 @@
    "parties": "Wood Mackenzie; LandGate",
    "sources": [
     {
-     "url": "https://www.landgate.com/news/wood-mackenzie-acquires-landgate",
-     "title": "Wood Mackenzie acquires LandGate",
+     "url": "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/",
+     "title": "Wood Mackenzie acquires LandGate to deliver connected intelligence for the new era of US power markets",
      "page_age": "",
      "passages": [
-      "24 June 2026 - Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate."
+      "today announced the acquisition of LandGate. ... LandGate offers a highly differentiated and proprietary data and analytics solution, leveraging insights on the US power transmission grid and more than 150 million land parcels"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, queue_v12",
-      "day": "2026-12-22"
+      "by": "second reader, queue terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "24 June 2026 - Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate.",
+   "read": "2026-12-23",
+   "said": "today announced the acquisition of LandGate. ... LandGate offers a highly differentiated and proprietary data and analytics solution, leveraging insights on the US power transmission grid and more than 150 million land parcels",
    "checked": {
-    "by": "second reader, queue_v12",
-    "day": "2026-12-22"
+    "by": "second reader, queue terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
-    "date": "2026-12-21",
-    "what": "LandGate calls itself a Wood Mackenzie business.",
+    "date": "2026-06-24",
+    "what": "Wood Mackenzie says in its release that it has acquired LandGate.",
     "pages": [
-     "https://www.landgate.com/about-us"
+     "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/"
     ],
-    "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection",
-    "publisher": "LandGate",
-    "read": "2026-12-22",
+    "said": "today announced the acquisition of LandGate. ... LandGate offers a highly differentiated and proprietary data and analytics solution, leveraging insights on the US power transmission grid and more than 150 million land parcels",
+    "publisher": "Wood Mackenzie",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3345,21 +2448,6 @@
       "by": "second reader, queue 3",
       "day": "2026-12-22"
      }
-    },
-    {
-     "url": "https://newsletter.interconnection.fyi/p/big-withdrawals-in-wecc-batch-zero",
-     "title": "Big Withdrawals in WECC, Batch Zero Pauses in TX, and more",
-     "page_age": "",
-     "passages": [
-      "FERC issued the orders on June 18 and directed each RTO and ISO to demonstrate that its tariff appropriately handles the interconnection of large and co-located loads."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, queue_v10",
-      "day": "2026-12-22"
-     }
     }
    ],
    "found_by": "chain 975",
@@ -3373,19 +2461,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "All six grid operators have responded, the Southwest Power Pool last. No FERC decision on the proposals was found by 22 December 2026.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... SPP files its response to FERC's large-load show cause order. SPP was the last of the six grid operators to respond to FERC's June show cause orders.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue 3",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -3618,19 +2694,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-12-02",
-    "what": "GridTracker counts about 2.00 TW (2,000 GW) in the queue by its own method on 2 December 2026, in 8,771 projects. Gas stood at about 421 GW, up roughly 70% in a year, while solar was down about 20%.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/a-huge-offshore-wind-project-withdrew"
-    ],
-    "said": "Dec 02, 2026 ... The active queue sits at about 2.00 TW across 8,771 projects ... gas (about 421 GW, up roughly 70% year over year) still lead, while solar and solar+storage are each down about 20% from a year ago.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue_v10",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -3731,19 +2795,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-07-14",
-    "what": "GridTracker reported in July 2026 that gas projects are completed at much higher rates than solar, storage and wind projects. The gas capacity in the queues grew from 247 GW to 305 GW in the first half of 2026.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened"
-    ],
-    "said": "Jul 14, 2026 ... Active gas capacity climbed from 247 GW to 305 GW ... And while gas projects grow in abundance, they also tend to be the most resilient, completing at much higher rates than solar, storage, and wind projects.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue_v10",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -3780,19 +2832,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-11-18",
-    "what": "In ERCOT's autumn update batteries and solar were 51 of the 53 projects that withdrew, GridTracker reported. Most were in the facilities study, and 11, for 3.0 GW, had signed interconnection agreements.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/large-load-reform-on-the-horizon"
-    ],
-    "said": "Nov 18, 2026 ... Battery and solar projects accounted for 51 of the 53 withdrawals ... Most were still in facility study, but 11 (3.0 GW) had executed interconnection agreements.",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue_v10",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -3829,19 +2869,7 @@
     "day": "2026-12-22"
    },
    "state": {
-    "is": "followed",
-    "date": "2026-07-14",
-    "what": "Withdrawals slowed in the first half of 2026: GridTracker counted 245 GW, against 283 GW a year before.",
-    "pages": [
-     "https://newsletter.interconnection.fyi/p/queues-are-healing-whats-happened"
-    ],
-    "said": "Jul 14, 2026 ... Withdrawals slowed to 245 GW across 1,319 projects. ... the half-year total of 245 GW runs well behind 2025, when 283 GW exited in the first six months",
-    "publisher": "GridTracker (Interconnection.fyi)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue_v14",
-     "day": "2026-12-22"
-    }
+    "is": "not known"
    }
   },
   {
@@ -5746,6 +4774,11 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-06-18 FERC found that CAISO's rules for connecting large loads: told once, and no later held line says where it stands",
+  "2026-06 The capacity still active in US interconnection queues fell: told once, and no later held line says where it stands",
+  "2026-06 Of the capacity that asked to connect to US: told once, and no later held line says where it stands",
+  "2026-06 Solar and battery projects make up most of those: told once, and no later held line says where it stands",
+  "2026-06 Berkeley Lab named the likely reasons why so much: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",

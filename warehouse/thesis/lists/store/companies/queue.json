@@ -938,27 +938,27 @@
    "status": {
     "value": "Subsidiary",
     "pages": [
-     "https://www.landgate.com/about-us"
+     "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/"
     ],
-    "said": "LandGate, a Wood Mackenzie business, is the leading provider of data solutions for site selection, origination, development, financing, and market analysis of energy and infrastructure projects",
-    "publisher": "LandGate",
-    "read": "2026-12-22",
+    "said": "today announced the acquisition of LandGate.",
+    "publisher": "Wood Mackenzie",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue terms",
+     "day": "2026-12-23"
     }
    },
    "owner": {
     "value": "Wood Mackenzie, which announced the purchase on 24 June 2026",
     "pages": [
-     "https://www.landgate.com/news/wood-mackenzie-acquires-landgate"
+     "https://www.woodmac.com/press-releases/wood-mackenzie-acquires-landgate-to-deliver-connected-intelligence-for-the-new-era-of-us-power-markets/"
     ],
-    "said": "24 June 2026 - Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate.",
-    "publisher": "LandGate and Wood Mackenzie",
-    "read": "2026-12-22",
+    "said": "Wood Mackenzie, a global leader in data, analytics and insights for the energy and natural resources industry, today announced the acquisition of LandGate.",
+    "publisher": "Wood Mackenzie",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
+     "by": "second reader, queue terms",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -968,20 +968,7 @@
    },
    "gaps": [],
    "leads": [],
-   "role": {
-    "value": "Sells site selection data for energy projects, with its own studies of how much power can be taken at more than 21,000 US grid connection points.",
-    "pages": [
-     "https://www.landgate.com/"
-    ],
-    "said": "Proprietary offtake capacity studies at 21,000+ Points of Interconnection across the US.",
-    "publisher": "LandGate",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, queue_v12",
-     "day": "2026-12-22"
-    },
-    "as_of": "2026-12-21"
-   }
+   "role": null
   },
   {
    "name": "Cleanview",

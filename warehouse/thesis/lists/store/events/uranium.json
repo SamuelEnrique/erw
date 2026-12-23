@@ -3,7 +3,7 @@
  "key": "uranium",
  "niche": "Uranium and enrichment for US reactors",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/uranium_try1.md",
   "docs/state/c930/reports/uranium_try2.md",
@@ -12,55 +12,6 @@
  ],
  "events": [
   {
-   "date": "2026-12-21",
-   "what": "The Sprott Physical Uranium Trust, the largest fund that holds uranium itself, held 81,697,348 pounds of U3O8 and had net assets of USD 7.43 billion. Its units sold on the exchange for about 19% less than their share of those assets.",
-   "kind": "record or published count",
-   "rank": 1,
-   "parties": "Sprott Physical Uranium Trust",
-   "sources": [
-    {
-     "url": "https://sprott.com/investment-strategies/physical-commodity-funds/uranium/",
-     "title": "Sprott Physical Uranium Trust",
-     "page_age": "",
-     "passages": [
-      "As of December 21, 2026 ... Premium / Discount -19.03% Total lbs of U308 81,697,348 Total Net Asset Value US$7.43 Billion ... The World's Largest Physical Uranium Fund*"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v10",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "As of December 21, 2026 ... Premium / Discount -19.03% Total lbs of U308 81,697,348 Total Net Asset Value US$7.43 Billion ... The World's Largest Physical Uranium Fund*",
-   "checked": {
-    "by": "second reader, uranium_v10",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "final",
-    "date": "2026-12-21",
-    "what": "It is the latest count published.",
-    "pages": [
-     "https://sprott.com/investment-strategies/physical-commodity-funds/uranium/"
-    ],
-    "said": "Data last updated Monday, December 21, 2026 6:00 PM EST ... Total Pounds. of U308 held within Trust* 81,697,348",
-    "publisher": "Sprott",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v10",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-12-18",
    "what": "The Sprott Physical Uranium Trust and Yellow Cake plc, two listed funds that hold uranium, said they were in advanced talks for the trust to buy Yellow Cake with its own units, at about GBP 5.81 a share. That is 11% above the last price (computed) but below the GBP 6.93 its uranium and cash are worth. It would value Yellow Cake at about GBP 1,461 million and make a fund of about USD 10 billion.",
    "kind": "acquisition or merger",
@@ -68,44 +19,44 @@
    "parties": "Sprott Physical Uranium Trust; Yellow Cake; Sprott",
    "sources": [
     {
-     "url": "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm",
      "title": "Sprott Physical Uranium Trust and Yellow Cake PLC Confirm They Are in Advanced Discussions Regarding a Possible Combination",
      "page_age": "",
      "passages": [
-      "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... with pro forma assets under management of approximately US$10 billion on a combined basis ... the Closing Price of a Yellow Cake Share and Yellow Cake’s NAV per Yellow Cake Share of £5.25 and £6.93 respectively, in each case on December 17, 2026 (being the last business day before this announcement), the Possible Combination would value each Yellow Cake Share at approximately £5.81 and Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million."
+      "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... SPUT would acquire the entire issued and to be issued ordinary share capital of Yellow Cake ... with pro forma assets under management of approximately US$10 billion on a combined basis ... the Closing Price of a Yellow Cake Share and Yellow Cake’s NAV per Yellow Cake Share of £5.25 and £6.93 respectively ... would value each Yellow Cake Share at approximately £5.81 and Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium 1",
-      "day": "2026-12-22"
+      "by": "second reader, uranium terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... with pro forma assets under management of approximately US$10 billion on a combined basis ... the Closing Price of a Yellow Cake Share and Yellow Cake’s NAV per Yellow Cake Share of £5.25 and £6.93 respectively, in each case on December 17, 2026 (being the last business day before this announcement), the Possible Combination would value each Yellow Cake Share at approximately £5.81 and Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million.",
+   "read": "2026-12-23",
+   "said": "are in advanced discussions regarding a possible recommended all-share-for-unit combination of Yellow Cake and SPUT ... SPUT would acquire the entire issued and to be issued ordinary share capital of Yellow Cake ... with pro forma assets under management of approximately US$10 billion on a combined basis ... the Closing Price of a Yellow Cake Share and Yellow Cake’s NAV per Yellow Cake Share of £5.25 and £6.93 respectively ... would value each Yellow Cake Share at approximately £5.81 and Yellow Cake’s existing issued and to be issued ordinary share capital at approximately £1,461 million",
    "checked": {
-    "by": "second reader, uranium 1",
-    "day": "2026-12-22"
+    "by": "second reader, uranium terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-18",
     "what": "No offer is made yet: the trust must announce a firm offer or withdraw by 15 January 2027.",
     "pages": [
-     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+     "https://www.sec.gov/Archives/edgar/data/1512920/000110465926138907/tm2632260d1_ex99-1.htm"
     ],
-    "said": "There can be no certainty that an offer will be made ... by not later than 5.00 pm on January 15, 2027 (being 28 days after the date of this announcement), SPUT must either announce a firm intention to make an offer for Yellow Cake in accordance with Rule 2.7 of the UK Code or announce that it does not intend to make an offer",
-    "publisher": "Sprott",
-    "read": "2026-12-22",
+    "said": "There can be no certainty that an offer will be made ... by not later than 5.00 pm on January 15, 2027 (being 28 days after the date of this announcement), SPUT must either announce a firm intention to make an offer for Yellow Cake",
+    "publisher": "Sprott Inc. (SEC Form 6-K, Exhibit 99.1)",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, uranium 1",
-     "day": "2026-12-22"
+     "by": "second reader, uranium terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1399,55 +1350,6 @@
    }
   },
   {
-   "date": "2026-11-10",
-   "what": "FluxPoint Energy closed its seed round, to pay for the design and permitting of its planned US uranium conversion plant.",
-   "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "FluxPoint Energy",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html",
-     "title": "FluxPoint Energy Closes Seed Funding Round to Advance U.S. Uranium Conversion Facility",
-     "page_age": "",
-     "passages": [
-      "Nov. 10, 2026 ... today announced the closing of its seed funding round. ... Proceeds will advance front-end engineering design (FEED), support regulatory and permitting activities, and expand the company's development team."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "Nov. 10, 2026 ... today announced the closing of its seed funding round. ... Proceeds will advance front-end engineering design (FEED), support regulatory and permitting activities, and expand the company's development team.",
-   "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-11-10",
-    "what": "FluxPoint is targeting its first commercial production in 2030 to 2031.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxpoint-energy-closes-seed-funding-round-to-advance-us-uranium-conversion-facility-302934544.html"
-    ],
-    "said": "FluxPoint is targeting initial commercial production in 2030-2031.",
-    "publisher": "FluxPoint Energy (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
    "date": "2026-11-09",
    "what": "Ur-Energy said it expects to deliver 700,000 pounds of uranium in 2026 at an average USD 67 a pound, 300,000 pounds less than it had forecast. It took in USD 28.7 million in the first nine months of the year from holders of warrants who bought 19.1 million new shares at USD 1.50 each.",
    "kind": "record or published count",
@@ -2227,55 +2129,6 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v11",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-10-30",
-   "what": "Peninsula Energy reported that its Lance operation in Wyoming drummed 15,588 pounds of uranium in the quarter to 30 September 2026, against 17,385 pounds in its whole year to June 2026. It had withdrawn its guidance of 400,000 to 500,000 pounds for 2026 because output rose more slowly than expected, and wrote USD 50.1 million off its assets.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "Peninsula Energy",
-   "sources": [
-    {
-     "url": "https://announcements.asx.com.au/asxpdf/20261030/pdf/07601fk0319q7j.pdf",
-     "title": "Peninsula Energy, quarterly activities report to 30 September 2026",
-     "page_age": "",
-     "passages": [
-      "No production guidance in place for CY2026. ... Non-cash impairment expense of US$50.1 million recognised for FY2026 ... the Company's previously announced CY2026 production guidance of 400,000 to 500,000 pounds of U O was withdrawn due to the slower-than- 3 8 expected ramp-up over the first half of the year. ... 1Q27 YTD 4Q26 3Q26 2Q26 1Q26 FY26 Sep-26 FY27 Jun-26 Mar-26 Dec-25 Sep-25 ... Pounds drummed 15,588 15,588 11,482 2,067 3,000 836 17,385"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v13",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "No production guidance in place for CY2026. ... Non-cash impairment expense of US$50.1 million recognised for FY2026 ... the Company's previously announced CY2026 production guidance of 400,000 to 500,000 pounds of U O was withdrawn due to the slower-than- 3 8 expected ramp-up over the first half of the year. ... 1Q27 YTD 4Q26 3Q26 2Q26 1Q26 FY26 Sep-26 FY27 Jun-26 Mar-26 Dec-25 Sep-25 ... Pounds drummed 15,588 15,588 11,482 2,067 3,000 836 17,385",
-   "checked": {
-    "by": "second reader, uranium_v13",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-11-30",
-    "what": "A cyber security incident reported on 23 November 2026 stopped Lance. A week later Peninsula expected to restart extraction within 3 to 5 days and to return to full operations over 4 to 6 weeks.",
-    "pages": [
-     "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cc8n2rjqp7.pdf"
-    ],
-    "said": "its 100%-owned Lance Uranium Project in Wyoming, USA following the cyber security incident reported on 23 November 2026 ... the Company expects to restart wellfield uranium extraction operations and the ion exchange uranium capture circuit within the next 3-5 days and progressively return to full operations over the next 4-6 weeks",
-    "publisher": "Peninsula Energy (ASX announcement)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v13",
      "day": "2026-12-22"
     }
    }
@@ -3604,55 +3457,6 @@
    }
   },
   {
-   "date": "2026-09-21",
-   "what": "Fluxnium announced a USD 7 million seed round led by Congruent Ventures, with Constellation Technology Ventures and Active Impact Investments, to develop its fibre for drawing uranium from seawater.",
-   "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "Fluxnium; Congruent Ventures; Constellation Technology Ventures; Active Impact Investments",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html",
-     "title": "Fluxnium Secures $7 Million Seed Round to Build a New Domestic Supply of Uranium",
-     "page_age": "",
-     "passages": [
-      "Sept. 21, 2026 ... a pioneer of domestic uranium supply adsorbed from seawater, today announced a $7 million seed round led by Congruent Ventures, with participation from Constellation Technology Ventures, the venture investing organization within Constellation ... and Active Impact Investments ... its proprietary high-surface-area fiber"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "Sept. 21, 2026 ... a pioneer of domestic uranium supply adsorbed from seawater, today announced a $7 million seed round led by Congruent Ventures, with participation from Constellation Technology Ventures, the venture investing organization within Constellation ... and Active Impact Investments ... its proprietary high-surface-area fiber",
-   "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-09-21",
-    "what": "The money is for further development, pilot testing and scale-up.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/fluxnium-secures-7-million-seed-round-to-build-a-new-domestic-supply-of-uranium-302883764.html"
-    ],
-    "said": "Proceeds will go towards further development, pilot testing and scale-up of Fluxnium's technology platform.",
-    "publisher": "Fluxnium (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
-    }
-   }
-  },
-  {
    "date": "2026-09-18",
    "what": "The Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 became law: it orders duties of up to 500% on goods from Russia, tells the President to carry out the existing ban on Russian uranium, and from the day the waivers of that ban must end, 1 January 2028, orders sanctions on the heads of Rosatom. It exempts low-enriched uranium imported under such a waiver.",
    "kind": "law, tax guidance or tariff",
@@ -4321,36 +4125,36 @@
   },
   {
    "date": "2026-08-19",
-   "what": "IsoEnergy and DISA Technologies formed DISA Uranium: IsoEnergy put in its past-producing Utah uranium mines for shares, and a USD 105 million private placement closed the same day, USD 33 million of it from IsoEnergy, which owns about 33% of the company, the rest from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten.",
+   "what": "IsoEnergy and DISA Technologies formed DISA Uranium: IsoEnergy put in its past-producing Utah uranium mines for shares, and a USD 105 million private placement closed the same day, USD 33 million of it from IsoEnergy, which owns about 33% of the company. The others who took part are named as Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten.",
    "kind": "private round or project finance",
    "rank": 1,
    "parties": "DISA Uranium Corporation; IsoEnergy; DISA Technologies; Tembo Capital; BHP Ventures; Galvanize Climate Solutions",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html",
+     "url": "https://www.isoenergy.ca/news-media/news/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation",
      "title": "IsoEnergy and DISA Technologies Announce Closing of Transaction to Form DISA Uranium Corporation",
      "page_age": "",
      "passages": [
-      "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing (the \"Financing\"), with participation from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten. IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis"
+      "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares of Common Stock ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing ... with participation from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten. IsoEnergy invested US$33 million in the Financing ... IsoEnergy owns approximately 33% of DISA"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, uranium_v4",
-      "day": "2026-12-22"
+      "by": "second reader, uranium terms",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing (the \"Financing\"), with participation from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten. IsoEnergy invested US$33 million in the Financing. Following completion of the Transaction and Financing, IsoEnergy owns approximately 33% of DISA Uranium on a fully diluted basis",
+   "read": "2026-12-23",
+   "said": "IsoEnergy contributed its portfolio of permitted, past-producing conventional uranium mines in Utah ... in exchange for 1,677,350 shares of Common Stock ... Concurrent with the closing of the Transaction, DISA Uranium closed on the commitments for its previously announced US$105 million private placement financing ... with participation from Tembo Capital, BHP Ventures, Galvanize Climate Solutions, Valor Equity Partners, Evok Innovations, Halliburton Labs and Veriten. IsoEnergy invested US$33 million in the Financing ... IsoEnergy owns approximately 33% of DISA",
    "checked": {
-    "by": "second reader, uranium_v4",
-    "day": "2026-12-22"
+    "by": "second reader, uranium terms",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
@@ -4361,10 +4165,10 @@
     ],
     "said": "TORONTO, Dec. 14, 2026 ... DISA Uranium secured more than US$45 million in additional investment commitments",
     "publisher": "IsoEnergy, its largest shareholder (SEC filing)",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, uranium_v4",
-     "day": "2026-12-22"
+     "by": "second reader, uranium terms",
+     "day": "2026-12-23"
     }
    }
   },
@@ -6219,55 +6023,6 @@
    }
   },
   {
-   "date": "2026-05-14",
-   "what": "Peninsula Energy, which owns the Lance uranium operation in Wyoming, arranged USD 56 million to bring it towards full production: about USD 25.9 million (computed) of new shares at AUD 0.35 each and a USD 30 million convertible note from Washington H. Soul Pattinson.",
-   "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "Peninsula Energy; Washington H. Soul Pattinson",
-   "sources": [
-    {
-     "url": "https://announcements.asx.com.au/asxpdf/20260514/pdf/06zlb8jwn8jlln.pdf",
-     "title": "Peninsula secures US$56M funding package",
-     "page_age": "",
-     "passages": [
-      "Peninsula Energy secures US$56 million funding package to accelerate mine development and production growth towards full scale production at the Lance Uranium Project in Wyoming, USA. ... at A$0.35 per share to raise up to A$21.8 million (US$15.7 million1) before costs ... at an offer price of A$0.35 per share to raise up to A$14.2 million (US$10.2 million1) before costs ... A binding commitment for a US$30 million convertible note debt facility secured with Washington H. Soul Pattinson & Co"
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium 2",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Peninsula Energy secures US$56 million funding package to accelerate mine development and production growth towards full scale production at the Lance Uranium Project in Wyoming, USA. ... at A$0.35 per share to raise up to A$21.8 million (US$15.7 million1) before costs ... at an offer price of A$0.35 per share to raise up to A$14.2 million (US$10.2 million1) before costs ... A binding commitment for a US$30 million convertible note debt facility secured with Washington H. Soul Pattinson & Co",
-   "checked": {
-    "by": "second reader, uranium 2",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-10-30",
-    "what": "The convertible note was drawn in full in the quarter to September 2026, which Peninsula ended with USD 33.6 million of cash.",
-    "pages": [
-     "https://announcements.asx.com.au/asxpdf/20261030/pdf/07601fk0319q7j.pdf"
-    ],
-    "said": "Quarter-end cash balance of US$33.6 million, following full drawdown of the Soul Patts Convertible Debt Facility during the quarter.",
-    "publisher": "Peninsula Energy (ASX announcement)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium 2",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
    "date": "2026-05",
    "what": "The NRC accepted Orano's application for the Project IKE enrichment plant in Oak Ridge, Tennessee, for review on an accelerated 12-month timeline, which Orano targeted for completion by April 2027 with construction to begin in September 2027.",
    "kind": "licence or permit",
@@ -6362,55 +6117,6 @@
     "checked": {
      "by": "second reader, uranium 4b",
      "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-04-30",
-   "what": "DISA Technologies, now part of DISA Uranium, closed a USD 33 million financing led by Galvanize and supported by BHP Ventures, with Evok Innovations, Constellation Energy, Halliburton Labs, Valor Equity Partners and Veriten taking part again.",
-   "kind": "private round or project finance",
-   "rank": 2,
-   "parties": "DISA Technologies; Galvanize; BHP Ventures",
-   "sources": [
-    {
-     "url": "https://www.prnewswire.com/news-releases/disa-technologies-closes-33m-strategic-financing-led-by-galvanize-and-supported-by-bhp-ventures-302758232.html",
-     "title": "DISA Technologies Closes $33M Strategic Financing Led by Galvanize and Supported by BHP Ventures",
-     "page_age": "",
-     "passages": [
-      "Apr. 30, 2026 ... has closed a $33 million strategic financing led by Galvanize and supported by BHP Ventures. ... Key existing investors including Evok Innovations, Constellation Energy, Halliburton Labs, Valor Equity Partners, and Veriten continued their participation in the round."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-21",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v2",
-      "day": "2026-12-21"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-21",
-   "law": false,
-   "read": "2026-12-21",
-   "said": "Apr. 30, 2026 ... has closed a $33 million strategic financing led by Galvanize and supported by BHP Ventures. ... Key existing investors including Evok Innovations, Constellation Energy, Halliburton Labs, Valor Equity Partners, and Veriten continued their participation in the round.",
-   "checked": {
-    "by": "second reader, uranium_v2",
-    "day": "2026-12-21"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-08-19",
-    "what": "DISA Technologies combined with IsoEnergy's Utah uranium mines to form DISA Uranium.",
-    "pages": [
-     "https://www.prnewswire.com/news-releases/isoenergy-and-disa-technologies-announce-closing-of-transaction-to-form-disa-uranium-corporation-302855666.html"
-    ],
-    "said": "Aug. 19, 2026 ... completion of the previously announced transaction to form DISA Uranium ... DISA Uranium combined IsoEnergy's Utah Portfolio with DISA's proprietary HPSA",
-    "publisher": "IsoEnergy and DISA Technologies (PR Newswire)",
-    "read": "2026-12-21",
-    "checked": {
-     "by": "second reader, uranium_v2",
-     "day": "2026-12-21"
     }
    }
   },
@@ -7126,104 +6832,6 @@
     "read": "2026-12-22",
     "checked": {
      "by": "second reader, uranium_v4",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-02-10",
-   "what": "Solstice Advanced Materials projected that its Metropolis, Illinois, plant would make more than 10 thousand tonnes of uranium hexafluoride in 2026, about 20% more than its planned output in 2024. It is the only plant in the United States that makes it.",
-   "kind": "record or published count",
-   "rank": 2,
-   "parties": "Solstice Advanced Materials; ConverDyn",
-   "sources": [
-    {
-     "url": "https://prnewswire.com/news-releases/solstice-advanced-materials-announces-expansion-of-uranium-conversion-production-to-support-strong-nuclear-industry-customer-demand-302684108.html",
-     "title": "Solstice Advanced Materials Announces Expansion of Uranium Conversion Production",
-     "page_age": "",
-     "passages": [
-      "its Metropolis Works, Ill., facility is projected to produce over 10 kilotonnes (10 kt) of uranium hexafluoride (UF6) in 2026, which represents about a 20% increase from its planned output in 2024. ... Metropolis Works is the only UF6 conversion facility in the United States."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium_v14",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "its Metropolis Works, Ill., facility is projected to produce over 10 kilotonnes (10 kt) of uranium hexafluoride (UF6) in 2026, which represents about a 20% increase from its planned output in 2024. ... Metropolis Works is the only UF6 conversion facility in the United States.",
-   "checked": {
-    "by": "second reader, uranium_v14",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "followed",
-    "date": "2026-07-20",
-    "what": "Solstice put the plant's capacity at more than 10 thousand tonnes a year, largely contracted through 2030.",
-    "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2064953/000121390026079407/ea029850001ex99-1.htm"
-    ],
-    "said": "Investor Update July 20th, 2026 ... 10+ kt/yr Annual Conversion Capacity $2+ billion High - Quality Order Backlog Production Capacity Largely Contracted Through 2030",
-    "publisher": "Solstice Advanced Materials (SEC filing)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium_v14",
-     "day": "2026-12-22"
-    }
-   }
-  },
-  {
-   "date": "2026-02-10",
-   "what": "Solstice Advanced Materials, whose Metropolis, Illinois, plant is the only one in the United States that turns uranium into UF6, said it had hired an engineering firm to make a first study of new capacity, and had begun talks with customers on long-term supply.",
-   "kind": "construction, first operation or restart step",
-   "rank": 1,
-   "parties": "Solstice Advanced Materials; ConverDyn",
-   "sources": [
-    {
-     "url": "https://prnewswire.com/news-releases/solstice-advanced-materials-announces-expansion-of-uranium-conversion-production-to-support-strong-nuclear-industry-customer-demand-302684108.html",
-     "title": "Solstice Advanced Materials Announces Expansion of Uranium Conversion Production",
-     "page_age": "",
-     "passages": [
-      "Metropolis Works is the only UF6 conversion facility in the United States. ... Solstice has also retained a leading engineering, procurement and construction firm to conduct an initial engineering analysis for new capacity expansion investments and, at the same time, has initiated long-term supply discussions with customers."
-     ],
-     "read": "read_page.py",
-     "retrieved": "2026-12-22",
-     "primary": "primary page",
-     "checked": {
-      "by": "second reader, uranium 4",
-      "day": "2026-12-22"
-     }
-    }
-   ],
-   "found_by": "chain 975",
-   "lead": "",
-   "day": "2026-12-22",
-   "law": false,
-   "read": "2026-12-22",
-   "said": "Metropolis Works is the only UF6 conversion facility in the United States. ... Solstice has also retained a leading engineering, procurement and construction firm to conduct an initial engineering analysis for new capacity expansion investments and, at the same time, has initiated long-term supply discussions with customers.",
-   "checked": {
-    "by": "second reader, uranium 4",
-    "day": "2026-12-22"
-   },
-   "state": {
-    "is": "still open",
-    "date": "2026-11-04",
-    "what": "Solstice put its nuclear orders at USD 2.6 billion and called demand for conversion robust.",
-    "pages": [
-     "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000098/exhibit991-earningsrelease.htm"
-    ],
-    "said": "Demand for the Company’s conversion services continues to be robust, with the backlog for Nuclear now at $2.6 billion.",
-    "publisher": "Solstice Advanced Materials (SEC filing)",
-    "read": "2026-12-22",
-    "checked": {
-     "by": "second reader, uranium 4",
      "day": "2026-12-22"
     }
    }
