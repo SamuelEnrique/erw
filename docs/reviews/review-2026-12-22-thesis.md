@@ -2,7 +2,7 @@
 
 Chain 975, begun 21 December 2026, kept current. Internal. Reading time: about four minutes.
 
-## Which reports can carry ERW's name on 4 January (kept current; last written 23:51 UTC, 22 December)
+## Which reports can carry ERW's name on 4 January (kept current; last written 00:02 UTC, 23 December)
 
 **The course now is chain 995's, on your word of 22 December.** An agent writes the report from the checked store and our tables, two
 fresh readers judge it, each alone, and an editor who has first read as the next reader will mends it. It goes round until both give 8,
@@ -178,7 +178,7 @@ fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdal
 - The store makes the writer's notes longer, so I plan on USD 1.00 a run, which is also the tool's own hard stop.
 - **First test: one run, at most USD 1.00. All three steps: at most USD 3.00.** Nothing is spent before you say yes.
 
-## Five questions for you
+## Six questions for you
 
 1. **Paren's free quarterly report on EV charging.** It gives the country's use rate, which every EV reader asks for. Its terms
    need permission to reuse the figures. Shall we ask for it? The country's price no longer waits on it: an agent found it in another
@@ -212,6 +212,12 @@ fuels, and Arizona's vote on its largest utility's rates. One round had: Heimdal
 
 One smaller point. Uranium's prices for enrichment, and one forecast of its need, come from companies' own filings that quote paid price
 services (UxC, TradeTech). I left them in, because the filing is the page we cite. If you want only figures the companies own, say so and they go.
+
+**Six: a fault of ours, Kpler.** Kpler counts oil cargoes, and the crude and diesel reports used its open pages. Its robots file lets a reader
+in, but its terms bar any automated reader and any reuse without its written consent. We read the terms only tonight. By your rule its 28
+entries have left the two stores, the tool no longer asks its site, and the next versions carry none of it. **The earlier drafts still hold its
+figures, on the public branch.** Shall I take those drafts out of the branch, or shall we ask Kpler first? An agent is reading the terms of the
+other data publishers we cite.
 
 ## Sources that need permission
 

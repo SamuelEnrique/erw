@@ -3,7 +3,7 @@
  "key": "diesel",
  "niche": "US diesel exports",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "primary pages, each named in its line"
  ],
@@ -172,7 +172,7 @@
   },
   {
    "date": "2026-12-17",
-   "what": "World seaborne exports of diesel rose in October and November 2026, the US Energy Information Administration reported, after running 11% below the year before from March to September. June was the lowest month.",
+   "what": "World seaborne exports of diesel rose in October and November 2026, the US Energy Information Administration reported, after running 11% below the year before from March to September. June was the lowest month. Refineries in the Middle East and in Russia are running low because of attacks: in the conflict with Iran, and by Ukraine's drones.",
    "kind": "record or published count",
    "rank": 1,
    "parties": "US Energy Information Administration; Vortexa (the count)",
@@ -182,14 +182,14 @@
      "title": "Global seaborne diesel exports recovered in October",
      "page_age": "",
      "passages": [
-      "Global seaborne diesel exports recovered in October ... Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June"
+      "Global seaborne diesel exports recovered in October ... Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June ... Refineries in the Middle East are operating at low utilization rates because of attacks in the conflict with Iran and shipping constraints through the Strait of Hormuz ... Russia's refineries are operating at low utilization rates because of drone attacks by Ukraine."
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 2",
-      "day": "2026-12-22"
+      "by": "second reader, diesel 2p",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -198,24 +198,24 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "Global seaborne diesel exports recovered in October ... Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June",
+   "said": "Global seaborne diesel exports recovered in October ... Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June ... Refineries in the Middle East are operating at low utilization rates because of attacks in the conflict with Iran and shipping constraints through the Strait of Hormuz ... Russia's refineries are operating at low utilization rates because of drone attacks by Ukraine.",
    "checked": {
-    "by": "second reader, diesel 2",
-    "day": "2026-12-22"
+    "by": "second reader, diesel 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-17",
-    "what": "Refineries in the rest of the world shipped more as well in October and November, after the jump in the price of diesel in September and October.",
+    "what": "Refineries in the rest of the world shipped more as well in October and November, after the jump in the price of diesel. The rise on the year was large in October partly because refineries in Belgium and the Netherlands were in heavy maintenance in October 2025, and partly because of new European sanctions on Russian crude oil.",
     "pages": [
      "https://www.eia.gov/todayinenergy/detail.php?id=68624"
     ],
-    "said": "Diesel exports also increased from refineries in the rest of the world in October and November, following the spike in diesel prices in September and October.",
+    "said": "Diesel exports also increased from refineries in the rest of the world in October and November, following the spike in diesel prices in September and October. The particularly large year-over-year export increase in October from other countries is a result of a number of factors, including reduced refinery runs in October 2025 because of a heavy maintenance season in countries such as Belgium and the Netherlands, and geopolitical developments such as new EU sanctions on buying and processing Russian crude oil.",
     "publisher": "US Energy Information Administration",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 2",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -270,7 +270,7 @@
   },
   {
    "date": "2026-12-15",
-   "what": "CVR Energy bought Marathon Petroleum's refineries at St. Paul Park, Minnesota and Mandan, North Dakota, with their fuel marketing business, for USD 4,844 million, of which USD 4,200 million was the base price. It paid with cash and part of what it raised: USD 1,250 million of new notes, a loan of USD 1,000 million, about USD 550 million drawn on a credit line and USD 1,300 million of new shares (computed), USD 800 million of them sold to Trafigura.",
+   "what": "CVR Energy bought Marathon Petroleum's refineries at St. Paul Park, Minnesota and Mandan, North Dakota, with their fuel marketing business, for USD 4,844 million, of which USD 4,200 million was the base price. It took on liabilities of the business too, environmental ones among them, and the price is still to be settled for the last adjustments. It paid with cash and part of what it raised: USD 1,250 million of new notes, a loan of USD 1,000 million, about USD 550 million drawn on a credit line and USD 1,300 million of new shares (computed), USD 800 million of them sold to Trafigura.",
    "kind": "acquisition or merger",
    "rank": 2,
    "parties": "CVR Energy; Marathon Petroleum; Trafigura",
@@ -280,14 +280,14 @@
      "title": "CVR Energy, 8-K of 15 December 2026",
      "page_age": "",
      "passages": [
-      "including the Mandan Refinery, the related marketing business ... approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million ... a combination of cash on hand and a portion of the net proceeds from each of (i) the Company's offering of $1,250 million aggregate principal amount of New Notes, (ii) borrowings of approximately $1,000 million under the Term Loan Credit Facility, (iii) approximately $550 million of borrowings under the ABL Facility, (iv) the Company's $500 million offering of 10,515,248 shares of Common Stock (as defined below), (v) $800 million from the Commercial Investor Equity Investment (as defined in Item 3.02 below) and (vi) the purchase by an affiliate of Trafigura US Holdings, Inc."
+      "including the Mandan Refinery, the related marketing business ... approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million ... The purchase price remains subject to final post-closing adjustments ... The Company also assumed certain liabilities relating to the Acquired Business, including environmental liabilities ... a combination of cash on hand and a portion of the net proceeds from each of (i) the Company's offering of $1,250 million aggregate principal amount of New Notes, (ii) borrowings of approximately $1,000 million under the Term Loan Credit Facility, (iii) approximately $550 million of borrowings under the ABL Facility, (iv) the Company's $500 million offering of 10,515,248 shares of Common Stock (as defined below), (v) $800 million from the Commercial Investor Equity Investment"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 2",
-      "day": "2026-12-22"
+      "by": "second reader, diesel 2p",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -296,24 +296,24 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "including the Mandan Refinery, the related marketing business ... approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million ... a combination of cash on hand and a portion of the net proceeds from each of (i) the Company's offering of $1,250 million aggregate principal amount of New Notes, (ii) borrowings of approximately $1,000 million under the Term Loan Credit Facility, (iii) approximately $550 million of borrowings under the ABL Facility, (iv) the Company's $500 million offering of 10,515,248 shares of Common Stock (as defined below), (v) $800 million from the Commercial Investor Equity Investment (as defined in Item 3.02 below) and (vi) the purchase by an affiliate of Trafigura US Holdings, Inc.",
+   "said": "including the Mandan Refinery, the related marketing business ... approximately $4,844 million. This consisted of the aggregate base purchase price of $4,200 million ... The purchase price remains subject to final post-closing adjustments ... The Company also assumed certain liabilities relating to the Acquired Business, including environmental liabilities ... a combination of cash on hand and a portion of the net proceeds from each of (i) the Company's offering of $1,250 million aggregate principal amount of New Notes, (ii) borrowings of approximately $1,000 million under the Term Loan Credit Facility, (iii) approximately $550 million of borrowings under the ABL Facility, (iv) the Company's $500 million offering of 10,515,248 shares of Common Stock (as defined below), (v) $800 million from the Commercial Investor Equity Investment",
    "checked": {
-    "by": "second reader, diesel 2",
-    "day": "2026-12-22"
+    "by": "second reader, diesel 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-12-15",
-    "what": "The sale has closed. An affiliate of Trafigura also bought certain stocks held at the plants, and the price is still to be settled for the last adjustments.",
+    "what": "The sale has closed. The money raised also redeemed CVR Energy's older notes due in 2028 and paid fees. The purchase took in an interest in a crude oil pipeline, tanks and three terminals, and an affiliate of Trafigura bought certain stocks held at the plants.",
     "pages": [
-     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm"
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/exhibit991-acquisitionclos.htm"
     ],
-    "said": "The acquisition contemplated by the Purchase Agreement closed on December 15, 2026 ... The purchase price remains subject to final post-closing adjustments ... the purchase by an affiliate of Trafigura US Holdings, Inc. (\"Trafigura\") of certain inventory relating to the Acquired Business",
+    "said": "December 15, 2026 ... announced the completion of its previously announced acquisition ... including an interest in a crude oil pipeline, storage capacity and three terminals. It also includes a marketing business ... CVR Energy funded the purchase price, the redemption of its 2028 Notes (defined below) and the related fees and expenses with ... The purchase by an affiliate of Trafigura of certain inventory relating to the Acquired Business",
     "publisher": "CVR Energy",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 2",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -564,7 +564,7 @@
   },
   {
    "date": "2026-11-30",
-   "what": "Gold Reserve asked a Delaware court to set aside its approval of the sale of Citgo's parent to Elliott and Amber Energy, and bid USD 12.1 billion for it. Elliott's price is USD 5.9 billion, or USD 8 billion with what it would pay holders of a Venezuelan bond. Gold Reserve's bid sets aside USD 3 billion for those holders, if needed, and rests on letters from two financial institutions that are not commitments to lend.",
+   "what": "Gold Reserve, a mineral exploration company domiciled in Bermuda, asked a Delaware court to set aside its approval of the sale of Citgo's parent to Elliott and Amber Energy, and made a bid it puts at USD 12.1 billion. Of that, USD 6 billion would pay the senior creditors in cash, USD 1.5 billion is court judgments given up, its own among them, USD 1.6 billion would go to junior creditors, and USD 3 billion is held for holders of a Venezuelan bond, if needed. Elliott's price is USD 5.9 billion, or USD 8 billion with what it would pay those holders. The new bid rests on letters from two financial institutions that are not commitments to lend.",
    "kind": "acquisition or merger",
    "rank": 1,
    "parties": "Gold Reserve; Amber Energy (Elliott); PDV Holding; Citgo Petroleum; US District Court for the District of Delaware",
@@ -574,14 +574,14 @@
      "title": "Gold Reserve files motion to set aside CITGO sale order and submits new $12.1 billion bid",
      "page_age": "",
      "passages": [
-      "a new bid to acquire the PDVH shares for a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included ... the new bid reserves $3 billion to satisfy the 2020 Bondholders, if necessary ... Gold Reserve has obtained highly confident letters from two financial institutions ... highly confident letters are not commitments to provide financing"
+      "a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included ... Key elements of Gold Reserve's new bid include $6 billion to satisfy, in full and in cash, all senior creditors in the court-approved priority waterfall; the extinguishment of $1.5 billion in judgments through the credit bid of certain judgments, including Gold Reserve's; and $1.6 billion in payments to junior creditors in the waterfall ... the new bid reserves $3 billion to satisfy the 2020 Bondholders, if necessary ... Gold Reserve has obtained highly confident letters from two financial institutions ... Gold Reserve is a primarily US-owned mineral exploration and development company, domiciled in Bermuda ... highly confident letters are not commitments to provide financing"
      ],
      "read": "read_page.py",
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 2",
-      "day": "2026-12-22"
+      "by": "second reader, diesel 2p",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -590,24 +590,24 @@
    "day": "2026-12-22",
    "law": false,
    "read": "2026-12-22",
-   "said": "a new bid to acquire the PDVH shares for a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included ... the new bid reserves $3 billion to satisfy the 2020 Bondholders, if necessary ... Gold Reserve has obtained highly confident letters from two financial institutions ... highly confident letters are not commitments to provide financing",
+   "said": "a total purchase value of $12.1 billion ... Elliott's headline purchase price is $5.9 billion, or $8 billion when the $2.1 billion that Elliott would pay to the 2020 Bondholders is included ... Key elements of Gold Reserve's new bid include $6 billion to satisfy, in full and in cash, all senior creditors in the court-approved priority waterfall; the extinguishment of $1.5 billion in judgments through the credit bid of certain judgments, including Gold Reserve's; and $1.6 billion in payments to junior creditors in the waterfall ... the new bid reserves $3 billion to satisfy the 2020 Bondholders, if necessary ... Gold Reserve has obtained highly confident letters from two financial institutions ... Gold Reserve is a primarily US-owned mineral exploration and development company, domiciled in Bermuda ... highly confident letters are not commitments to provide financing",
    "checked": {
-    "by": "second reader, diesel 2",
-    "day": "2026-12-22"
+    "by": "second reader, diesel 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
     "date": "2026-12-21",
-    "what": "Gold Reserve filed its reply. Elliott, the court's Special Master and four creditors, Crystallex among them, oppose the motion; by its own count, those who back it or do not oppose it are 83.5% of the order of payment the court has set. No ruling is reported.",
+    "what": "Gold Reserve filed its reply. It says the holders of the bond would be paid in full out of Citgo's own excess cash. Elliott, the court's Special Master and four creditors, Crystallex among them, oppose the motion; by Gold Reserve's count, the creditors who back it or do not oppose it hold 83.5% of the judgments in the court's order of payment. The motion is still before the court.",
     "pages": [
-     "https://goldreserve.bm/news/gold-reserve-files-reply-in-support-of-rule-60-motion-in-citgo-sale-proceedings"
+     "https://goldreserve.bm/s/2026-12-21-2727-Crystallex-International-Corporation-v-REPLY-BRIEF-re-2711-MOTION-to-Vacate-2553-Opi.pdf"
     ],
-    "said": "addresses the three opposition briefs filed in response to the Rule 60 Motion: by Elliott; Crystallex, OIEG, ACL, and Rusoro; and the Special Master. ... the creditors supporting or not opposing Gold Reserve's Motion constitute a total of 83.5% of the waterfall ... looks forward to the Delaware Court's consideration of the issues raised",
-    "publisher": "Gold Reserve",
+    "said": "Filed 12/21/26 ... filed by Elliott (D.I. 2719), Crystallex, OIEG, ACL, and Rusoro (collectively, \"Crystallex\") (D.I. 2720), and the Special Master ... the AJCs supporting or not opposing the Motion hold circa $17.2 billion in judgments, representing 83.5% of the waterfall. Indeed, of the 15 separate AJCs in the waterfall, only four (4) opposed the Motion ... Under the new bid, the 2020 Bondholders will be satisfied in full using CITGO's excess cash, which will be available to Gold Reserve (or any other purchaser) at closing",
+    "publisher": "Gold Reserve (its reply brief to the US District Court for the District of Delaware)",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 2",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 2p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -1119,8 +1119,8 @@
      "retrieved": "2026-12-22",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, diesel 2",
-      "day": "2026-12-22"
+      "by": "second reader, diesel 2p",
+      "day": "2026-12-23"
      }
     }
    ],
@@ -1131,22 +1131,22 @@
    "read": "2026-12-22",
    "said": "from a subsidiary of LyondellBasell Industries N.V. (\"Lyondell\") for a purchase price of $320.5 million, subject to closing adjustments. ... Valero currently expects to initially restart 165,000 BPD of light sweet crude processing capacity by year-end 2027.",
    "checked": {
-    "by": "second reader, diesel 2",
-    "day": "2026-12-22"
+    "by": "second reader, diesel 2p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-12-04",
-    "what": "The sale closed at USD 320.5 million, and Valero now owns the site.",
+    "what": "The sale closed at USD 320.5 million. Valero now owns the site and has taken on its environmental liabilities, its pension costs and duties to employees that go with them.",
     "pages": [
      "https://www.lyondellbasell.com/en/who-we-are/updates-events/corporate--financial-news/lyondellbasell-completes-sale-of-former-houston-refinery-site/"
     ],
-    "said": "Dec. 04, 2026 (GLOBE NEWSWIRE) -- LyondellBasell (NYSE: LYB) today announced it has completed the sale of the former Houston Refinery site and related assets to Valero Refining-Texas, L.P. ... for a total purchase price of $320.5 million. With closing complete, Valero has assumed ownership of the site",
+    "said": "Dec. 04, 2026 (GLOBE NEWSWIRE) -- LyondellBasell (NYSE: LYB) today announced it has completed the sale of the former Houston Refinery site and related assets to Valero Refining-Texas, L.P. ... for a total purchase price of $320.5 million. With closing complete, Valero has assumed ownership of the site and responsibility for ongoing site operations, environmental liabilities, pension costs and related employee obligations.",
     "publisher": "LyondellBasell",
     "read": "2026-12-22",
     "checked": {
-     "by": "second reader, diesel 2",
-     "day": "2026-12-22"
+     "by": "second reader, diesel 2p",
+     "day": "2026-12-23"
     }
    }
   },

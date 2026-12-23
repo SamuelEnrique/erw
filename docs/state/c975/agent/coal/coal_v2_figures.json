@@ -3005,38 +3005,6 @@
    }
   },
   {
-   "name": "cf_campbell",
-   "figure": "66",
-   "what": "Campbell's coal-fired output of 2025, percent of full summer output",
-   "how": "100*a*1000/(b*8760)",
-   "in": {
-    "a": [
-     "g_campbell",
-     2025
-    ],
-    "b": [
-     "mw_campbell",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "cf_centralia",
-   "figure": "54",
-   "what": "Centralia's coal-fired output of 2025, percent of full summer output",
-   "how": "100*a*1000/(b*8760)",
-   "in": {
-    "a": [
-     "g_centralia",
-     2025
-    ],
-    "b": [
-     "mw_centralia",
-     "all"
-    ]
-   }
-  },
-  {
    "name": "cf_schahfer",
    "figure": "22",
    "what": "Schahfer's coal-fired output of 2025, percent of full summer output",
@@ -3176,38 +3144,6 @@
     ],
     "b": [
      "mw_baldwin",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "cf_kincaid",
-   "figure": "27",
-   "what": "Kincaid's coal-fired output of 2025, percent of full summer output",
-   "how": "100*a*1000/(b*8760)",
-   "in": {
-    "a": [
-     "g_kincaid",
-     2025
-    ],
-    "b": [
-     "mw_kincaid",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "cf_newton",
-   "figure": "71",
-   "what": "Newton's coal-fired output of 2025, percent of full summer output",
-   "how": "100*a*1000/(b*8760)",
-   "in": {
-    "a": [
-     "g_newton",
-     2025
-    ],
-    "b": [
-     "mw_newton",
      "all"
     ]
    }
@@ -5017,7 +4953,7 @@
    "why": "Opened S15 and S22 on 22 December 2026 and searched for outage, maintenance and forced near Campbell: S15 gives the output and no cause; S22 has no sentence with Campbell and outage."
   },
   {
-   "said": "Cost: Tri-State is not giving an estimate for Craig",
+   "said": "What the orders cost at Craig, Culley and Stanton",
    "why": "S54 says that Tri-State is not providing estimates at this time; S33 that a filing for the cost of Culley will be made later; S101 and S4 give no cost."
   },
   {

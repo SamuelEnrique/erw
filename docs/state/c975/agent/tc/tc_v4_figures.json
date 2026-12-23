@@ -3699,22 +3699,6 @@
  ],
  "sums": [
   {
-   "name": "gap",
-   "figure": "39",
-   "what": "Months by which the median wait from request to operation grew, 2008 to 2025",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "us_med",
-     "2025"
-    ],
-    "b": [
-     "us_med",
-     "2008"
-    ]
-   }
-  },
-  {
    "name": "gap10",
    "figure": "27",
    "what": "The same, 2010 to 2025",
@@ -3779,38 +3763,6 @@
    }
   },
   {
-   "name": "tx1",
-   "figure": "1.9",
-   "what": "The same for Texas",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "ra_tx",
-     "2025"
-    ],
-    "b": [
-     "ra_tx",
-     "2024"
-    ]
-   }
-  },
-  {
-   "name": "out1",
-   "figure": "4.9",
-   "what": "The same outside Texas",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "ra_out",
-     "2025"
-    ],
-    "b": [
-     "ra_out",
-     "2024"
-    ]
-   }
-  },
-  {
    "name": "yrsigned",
    "figure": "9.5",
    "what": "Years of building at the 2025 pace in the 549 GW with a draft or signed agreement",
@@ -3827,54 +3779,6 @@
    }
   },
   {
-   "name": "yruc",
-   "figure": "1.7",
-   "what": "Years of building at the 2025 pace in what is being built",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "ucall",
-     "all"
-    ],
-    "b": [
-     "add",
-     "2025"
-    ]
-   }
-  },
-  {
-   "name": "ucshare",
-   "figure": "34",
-   "what": "Part of the planned list that is being built or is finished, percent",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "ucall",
-     "all"
-    ],
-    "b": [
-     "plall",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "gasmore",
-   "figure": "24.8",
-   "what": "GW by which gas in the planned list exceeds gas with a draft or signed agreement",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "pl_gas",
-     "all"
-    ],
-    "b": [
-     45,
-     "S67"
-    ]
-   }
-  },
-  {
    "name": "gasuc",
    "figure": "17",
    "what": "Part of the planned gas that is being built, percent",
@@ -3887,18 +3791,6 @@
     "b": [
      "pl_gas",
      "all"
-    ]
-   }
-  },
-  {
-   "name": "solmon",
-   "figure": "78",
-   "what": "Solar: median months from request to operation, projects begun operating in 2025",
-   "how": "12*a",
-   "in": {
-    "a": [
-     "solw",
-     "2025"
     ]
    }
   },
@@ -4140,22 +4032,6 @@
    }
   },
   {
-   "name": "st",
-   "figure": "10,180",
-   "what": "USD a request: Bonneville's first group study so far",
-   "how": "a*10**6/b",
-   "in": {
-    "a": [
-     1.7,
-     "S87"
-    ],
-    "b": [
-     167,
-     "S87"
-    ]
-   }
-  },
-  {
    "name": "auc",
    "figure": "10.50",
    "what": "USD per kW: California's auction price",
@@ -4347,53 +4223,6 @@
    }
   },
   {
-   "name": "solwin",
-   "figure": "144.9",
-   "what": "GW of solar and wind on the planned list",
-   "how": "a+b",
-   "in": {
-    "a": [
-     "pl_sol",
-     "all"
-    ],
-    "b": [
-     "pl_win",
-     "all"
-    ]
-   }
-  },
-  {
-   "name": "nofermi",
-   "figure": "58.1",
-   "what": "GW of planned gas without Fermi America",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "pl_gas",
-     "all"
-    ],
-    "b": [
-     "own",
-     "Fermi America"
-    ]
-   }
-  },
-  {
-   "name": "nofermi2",
-   "figure": "13.1",
-   "what": "GW by which that exceeds gas with a draft or signed agreement",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "nofermi"
-    ],
-    "b": [
-     45,
-     "S67"
-    ]
-   }
-  },
-  {
    "name": "ccshare",
    "figure": "66",
    "what": "Part of the planned gas that is combined cycle, percent",
@@ -4488,34 +4317,6 @@
    }
   },
   {
-   "name": "cyw1",
-   "figure": "3.1",
-   "what": "Years of sales in the lower connection bill at the upper contract price of the West",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "con1"
-    ],
-    "b": [
-     "p2"
-    ]
-   }
-  },
-  {
-   "name": "cyw2",
-   "figure": "4.3",
-   "what": "The same at the lower contract price of the West",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "con1"
-    ],
-    "b": [
-     "p1"
-    ]
-   }
-  },
-  {
    "name": "ferckw",
    "figure": "3.02",
    "what": "USD per kW: what a plant of 250 MW hands over when it applies, FERC's example",
@@ -4596,22 +4397,6 @@
    }
   },
   {
-   "name": "stall",
-   "figure": "29,900",
-   "what": "USD a request: Bonneville's first group study at its own estimate for the whole",
-   "how": "a*10**6/b",
-   "in": {
-    "a": [
-     5,
-     "S87"
-    ],
-    "b": [
-     167,
-     "S87"
-    ]
-   }
-  },
-  {
    "name": "p3",
    "figure": "9.1",
    "what": "USD million: a year's output at a contract price of USD 45 per MWh",
@@ -4638,34 +4423,6 @@
     "b": [
      80,
      "S28"
-    ]
-   }
-  },
-  {
-   "name": "cye1",
-   "figure": "1.3",
-   "what": "Years of sales in the lower connection bill at the upper contract price elsewhere",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "con1"
-    ],
-    "b": [
-     "p4"
-    ]
-   }
-  },
-  {
-   "name": "cye2",
-   "figure": "2.4",
-   "what": "The same at the lower contract price elsewhere",
-   "how": "a/b",
-   "in": {
-    "a": [
-     "con1"
-    ],
-    "b": [
-     "p3"
     ]
    }
   },
