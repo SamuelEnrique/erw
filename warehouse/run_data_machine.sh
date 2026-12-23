@@ -636,6 +636,7 @@ soft_step dm_seller_hybrid "$PYTHON" warehouse/scheduled.py seller_hybrid
 # Session 30001 (chain 970): the page files both daily runs build (the board, the data center years) are resolved by the
 # same script, and commits left here by earlier nights are replayed one after another, each with conflicts of its own, so
 # the resolver is asked again at each stop (it was asked once, and three nights' commits stayed here from 18 December).
+mains_kept=""
 resolve_stops() {
   local n
   for n in $(seq 1 20); do
@@ -645,6 +646,8 @@ resolve_stops() {
       echo "a conflict outside the generated files: $(tail -1 runs/data_machine_resolve_metadata.out | cut -c1-400)"
       return 1
     fi
+    # session 30091: the page sets a landing of the night rebuilt are main's; the record of the push names them
+    mains_kept="$mains_kept$(sed -n "s/^kept from main, the next run builds it again: / /p" runs/data_machine_resolve_metadata.out | tr -d '\r\n')"
     if GIT_EDITOR=true git rebase --continue > /dev/null 2>&1; then
       echo "the generated files' conflicts resolved (scripts/resolve_metadata.py), $n stops: rebase exit=0"
       return 0
@@ -838,6 +841,6 @@ done
 if [ "$rc" -ne 0 ]; then
   "$PYTHON" warehouse/health.py record --step "dm_commit" --status failed --reason "git push exit $rc"
 else
-  "$PYTHON" warehouse/health.py record --step "dm_commit" --status ok --reason "page files $day pushed to main"
+  "$PYTHON" warehouse/health.py record --step "dm_commit" --status ok --reason "page files $day pushed to main${mains_kept:+; kept from main:$mains_kept}"
 fi
 exit 0
