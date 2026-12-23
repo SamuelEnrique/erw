@@ -3,7 +3,7 @@
  "key": "tc",
  "niche": "Time to connect new power plants to the grid",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/packets/final/tc.md",
   "docs/state/c930/reports/tc_try1.md",
@@ -169,44 +169,44 @@
    "parties": "Enverus; Grid Strategies; Blackstone",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html",
+     "url": "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/",
      "title": "Grid Strategies Joins Enverus to Combine Grid Expertise with Data and Software",
      "page_age": "",
      "passages": [
-      "AUSTIN, Texas, Dec. 16, 2026 ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus."
+      "AUSTIN, Texas (Dec. 16, 2026) - Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v12",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "AUSTIN, Texas, Dec. 16, 2026 ... Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus.",
+   "read": "2026-12-23",
+   "said": "AUSTIN, Texas (Dec. 16, 2026) - Grid Strategies, a trusted consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and FERC and state regulatory policy, officially joins Enverus ... Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone",
    "checked": {
-    "by": "second reader, tc_v12",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-12-16",
     "what": "Grid Strategies is now part of Enverus. Enverus says that acquisitions, with the backing of Blackstone, remain its focus.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software-302969294.html"
+     "https://gridstrategiesllc.com/project/grid-strategies-joins-enverus-to-combine-grid-expertise-with-data-and-software/"
     ],
     "said": "Grid Strategies will now be a part of the Power & Renewables team within Enverus. ... with the backing of Blackstone, acquisitions that continue to enhance energy performance across the ecosystem ... remain our dedicated focus for the future.",
-    "publisher": "Enverus",
-    "read": "2026-12-22",
+    "publisher": "Grid Strategies",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v12",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -665,7 +665,7 @@
   },
   {
    "date": "2026-12-03",
-   "what": "Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.",
+   "what": "Congress gave the Federal Energy Regulatory Commission (FERC) one year to start a rule on faster connection studies. Section 2110 of the act says the rule must require public utility transmission providers to share and use, as appropriate, artificial intelligence, machine learning and automation in studying requests to connect. FERC must start and finish such a rule at least once every four years. The act names no product.",
    "kind": "law, tax guidance or tariff",
    "rank": 1,
    "parties": "United States Congress; Federal Energy Regulatory Commission",
@@ -678,23 +678,23 @@
       "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 4",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": true,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES. ... Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures ... to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests. ... shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years",
    "checked": {
-    "by": "second reader, tc 4",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "still open",
@@ -705,10 +705,10 @@
     ],
     "said": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347",
     "publisher": "The White House",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 4",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2063,50 +2063,50 @@
   },
   {
    "date": "2026-09-01",
-   "what": "Gridsight, whose software shows utilities how much spare capacity their networks have so that they can connect customers faster, raised a USD 26 million Series B led by Insight Partners.",
+   "what": "Gridsight, whose software shows utilities how much their networks can carry, raised a USD 26 million Series B led by Insight Partners.",
    "kind": "private round or project finance",
    "rank": 2,
-   "parties": "Gridsight; Insight Partners; Galvanize; Airtree; Energy Transition Ventures; Aera VC",
+   "parties": "Gridsight; Insight Partners; Airtree",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html",
-     "title": "Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability",
+     "url": "https://www.gridsight.ai/newsroom",
+     "title": "Newsroom, with the company's announcement of its Series B",
      "page_age": "",
      "passages": [
-      "Sept. 1, 2026 ... today announced it has raised a US$26 million Series B led by Insight Partners ... Our platform helps utilities quantify that capacity, connect customers faster"
+      "Just Announced: Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability ... Gridsight raises $26M to expand its AI-powered grid capacity platform across the US and Australia. ... September 1, 2026 ... Insight Partners leads Gridsight’s $36M Series B as it expands into the U.S."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 2",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "Sept. 1, 2026 ... today announced it has raised a US$26 million Series B led by Insight Partners ... Our platform helps utilities quantify that capacity, connect customers faster",
+   "read": "2026-12-23",
+   "said": "Just Announced: Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability ... Gridsight raises $26M to expand its AI-powered grid capacity platform across the US and Australia. ... September 1, 2026 ... Insight Partners leads Gridsight’s $36M Series B as it expands into the U.S.",
    "checked": {
-    "by": "second reader, tc 2",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-09-01",
-    "what": "The money is meant for growth in the United States, where Xcel Energy and United Illuminating are customers. What it helps to connect is mostly new demand and small plants, not large ones.",
+    "what": "The software is made to connect new demand and small plants on local networks.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+     "https://www.gridsight.ai/"
     ],
-    "said": "The round will accelerate Gridsight's US expansion ... connecting a surge of data centers, EVs and distributed energy resources ... Gridsight is already working with leading US utilities, including Xcel Energy and United Illuminating, an Avangrid subsidiary.",
+    "said": "show utilities what their networks can carry, where and when. Connect new demand faster ... the complexity of the distribution grid is rising ... Utilities are being asked to connect more distributed energy resources",
     "publisher": "Gridsight",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 2",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -2231,30 +2231,30 @@
    "parties": "E Source; Align Capital Partners; Aneden Consulting",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/e-source-acquires-aneden-consulting-to-deepen-interconnection-engineering-capabilities-302857854.html",
+     "url": "https://www.esource.com/event/e-source-acquires-aneden-consulting-deepen-interconnection-engineering-capabilities",
      "title": "E Source Acquires Aneden Consulting to Deepen Interconnection Engineering Capabilities",
      "page_age": "",
      "passages": [
-      "Aug. 24, 2026 ... E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers."
+      "August 24, 2026 - E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 2",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "Aug. 24, 2026 ... E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers.",
+   "read": "2026-12-23",
+   "said": "August 24, 2026 - E Source, a grid, operations, and customer solutions company focused on the utility sector, has acquired Aneden Consulting, an interconnection and compliance firm ... Aneden Consulting serves clients across the energy ecosystem, including ISOs, RTOs, utilities, independent power producers, and renewable energy developers.",
    "checked": {
-    "by": "second reader, tc 2",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
@@ -2265,10 +2265,10 @@
     ],
     "said": "Taft is pleased to have acted as legal counsel to Aneden Consulting in its acquisition by E Source, a utilities-focused portfolio company of Align Capital Partners.",
     "publisher": "Taft Stettinius & Hollister, counsel to Aneden Consulting",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 2",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -3924,6 +3924,202 @@
    }
   },
   {
+   "date": "2026-06",
+   "what": "Berkeley Lab reports a pilot at the Midcontinent ISO in which an automated study with SUGAR, the software of Pearl Street Technologies, shortened the study with very high accuracy.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; Midcontinent ISO; Pearl Street Technologies",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 10, on reforms",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "It is Berkeley Lab's one-line statement in a list of reforms. The Lab does not say who measured the result.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "MISO Increased milestone payments ... Pilot test of automated study using SUGAR software (Pearl Street Technologies) reduced study timeline by ... with very high accuracy ... This brief summary of major reforms is not meant to be exhaustive.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "More interconnection agreements were processed in 2025 than in any year before at the California ISO, ERCOT, the Southwest Power Pool and the Midcontinent ISO, Berkeley Lab found. Several regions signed a record capacity of new agreements.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; California ISO; ERCOT; Southwest Power Pool; Midcontinent ISO",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 4, high-level findings",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... Interconnection processing volume increased, with record ... capacity of new agreements executed in several regions ... CAISO, ERCOT, SPP, and ... MISO processed more ... interconnection agreements ... (IAs) than any prior year"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... Interconnection processing volume increased, with record ... capacity of new agreements executed in several regions ... CAISO, ERCOT, SPP, and ... MISO processed more ... interconnection agreements ... (IAs) than any prior year",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Berkeley Lab sets it beside low completion rates and long waits: more was processed, and the average time in queues stayed high in most regions.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Completion rates are generally low; wait times remain long ... The average time projects spent in queues ... remains high in most, but not all, regions.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "The Texas grid operator, ERCOT, is not under the jurisdiction of the Federal Energy Regulatory Commission (FERC), so it does not have to follow FERC's Order No. 2023 on connection studies, Berkeley Lab notes.",
+   "kind": "record or published count",
+   "rank": 1,
+   "parties": "Lawrence Berkeley National Laboratory; ERCOT; Federal Energy Regulatory Commission",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 10, on reforms",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... ERCOT is not under FERC ... jurisdiction, and therefore is not required to comply with Order 2023."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... ERCOT is not under FERC ... jurisdiction, and therefore is not required to comply with Order 2023.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "ERCOT keeps a model of its own, called connect and manage, and goes on automating its studies.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "ERCOT maintains its unique \"Connect and Manage\" model of interconnection, and continues to refine and automate study processes",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
+   "date": "2026-06",
+   "what": "The California ISO, ISO New England and the Southwest Power Pool each work with GridUnity to automate the connection process, and the Southwest Power Pool with Hitachi on an artificial intelligence tool for shorter studies, Berkeley Lab reports.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Lawrence Berkeley National Laboratory; GridUnity; Hitachi; California ISO; ISO New England; Southwest Power Pool",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+     "title": "Queued Up: 2026 Edition, slide 10, on reforms",
+     "page_age": "",
+     "passages": [
+      "June 2026 ... CAISO Interconnection Process Enhancements ... Partnered with GridUnity for interconnection process automation and management. ... ISO-NE Focus on Order 2023 compliance ... Partnered with GridUnity for interconnection process automation and management. ... SPP Launched the Consolidated Planning Process ... Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "June 2026 ... CAISO Interconnection Process Enhancements ... Partnered with GridUnity for interconnection process automation and management. ... ISO-NE Focus on Order 2023 compliance ... Partnered with GridUnity for interconnection process automation and management. ... SPP Launched the Consolidated Planning Process ... Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-06",
+    "what": "Berkeley Lab lists the partnerships and gives no result for them.",
+    "pages": [
+     "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    ],
+    "said": "Partnered with Hitachi to develop AI solution to reduce study analysis times, and with GridUnity for process automation. ... This brief summary of major reforms is not meant to be exhaustive.",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
+    }
+   }
+  },
+  {
    "date": "2026-05-19",
    "what": "The California ISO's Board of Governors approved the 2025-2026 transmission plan on 19 May 2026: 38 projects at an estimated USD 6.7 billion, more than half of them driven by forecast load growth and most of the others needed to reach areas where new power plants are to be built or to keep supply reliable.",
    "kind": "market design or grid operator's rule",
@@ -4602,10 +4798,10 @@
     ],
     "said": "April 17, 2026 ... announced today that it has completed its previously announced sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone.",
     "publisher": "Peak Rock Capital",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v12",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -4655,6 +4851,55 @@
     "checked": {
      "by": "second reader, tc_v5",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2026-03",
+   "what": "Entergy Louisiana asked its state regulator to let it build seven new combined cycle gas units of 5,278 MW in all, at about USD 12.9 billion, and three batteries, in the filing that goes with a second new data center of a Meta subsidiary in north Louisiana.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "Entergy Louisiana; Louisiana Public Service Commission; Evest LLC; Meta Platforms",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000325/etr-20260930.htm",
+     "title": "Entergy Corporation, Form 10-Q for the quarter to 30 September 2026",
+     "page_age": "",
+     "passages": [
+      "establishing service to a second new data center to be developed by Evest in north Louisiana. ... Also in March 2026, Entergy Louisiana filed an application with the LPSC for certification to construct seven new combined cycle combustion turbine generation resources totaling 5,278 MW at a total cost of approximately $12.9 billion ... and three battery energy storage systems"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": false,
+   "read": "2026-12-23",
+   "said": "establishing service to a second new data center to be developed by Evest in north Louisiana. ... Also in March 2026, Entergy Louisiana filed an application with the LPSC for certification to construct seven new combined cycle combustion turbine generation resources totaling 5,278 MW at a total cost of approximately $12.9 billion ... and three battery energy storage systems",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "The commission approved the seven units and three batteries on 16 December 2026.",
+    "pages": [
+     "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills"
+    ],
+    "said": "Today, the Louisiana Public Service Commission approved the energy infrastructure ... The Commission’s action approves seven additional generation units and three batteries",
+    "publisher": "Entergy",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -5016,37 +5261,37 @@
       "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects."
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v10",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
+   "read": "2026-12-23",
    "said": "February 2026 ... Areas (BAs) outside of the major ISO/RTOs: The Bonneville Power Authority (BPA), PacifCorp East and West (PAC), Duke Energy Carolinas (DEC), Duke Energy Progress (DEP), and Duke Energy Florida (DEF). ... We rely on mean statistics ... Recent (2018-2024) projects that complete all ... ($194/kW), compared to active ($294/kW) and ... withdrawn ($671/kW) projects.",
    "checked": {
-    "by": "second reader, tc_v10",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-02",
-    "what": "The figures are estimates from the studies, in 2024 dollars, and a plant's final bill can be higher. The developer pays first, but in these areas the cost of upgrades to the wider network is often refunded over up to 20 years. Those upgrades were 85% of the estimated cost in 2018 to 2024, against 35% in the 2000s.",
+    "what": "The figures are estimates from the studies, in 2024 dollars, and a plant's final bill can be higher. The developer pays first. In these areas the cost of upgrades to the wider network is often refunded with interest over up to 20 years, but only if the plant begins operating and has paid for all the upgrades, and the interest may not cover the full cost of the money. Those upgrades were 85% of the estimated cost in 2018 to 2024, against 35% in the 2000s.",
     "pages": [
      "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
     ],
-    "said": "should be interpreted as preliminary estimates rather than final, settled amounts. ... realized interconnection costs may exceed the amounts reported here ... up-front expenses that provide system-wide benefits (e.g., network upgrade costs) are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... real $2024-terms/kW ... rising from 35% in ... the 2000s to 85% in",
+    "said": "should be interpreted as preliminary estimates rather than final, settled amounts. ... realized interconnection costs may exceed the amounts reported here ... are often refunded by the transmission provider to the IC over time and with interest, up to 20 years. ... The IC can only receive credits if the generator achieves commercial operation, and all network upgrades have been ... completed and paid for by the new generator. ... Although ICs can receive interest on their network upgrades, it may not fully cover their capital carrying costs. ... real $2024-terms/kW ... rising from 35% in ... the 2000s to 85% in",
     "publisher": "Lawrence Berkeley National Laboratory",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v10",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -5254,44 +5499,44 @@
    "parties": "Electric Power Engineers; Estudios Electricos",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/electric-power-engineers-acquires-estudios-electricos-expanding-grid-solutions-capabilities-across-latin-america-302674434.html",
+     "url": "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-acquires-estudios-electricos",
      "title": "Electric Power Engineers Acquires Estudios Electricos, Expanding Grid Solutions Capabilities Across Latin America",
      "page_age": "",
      "passages": [
-      "AUSTIN, Texas, Jan. 29, 2026 ... a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia"
+      "AUSTIN, Texas <January 29, 2026> Electric Power Engineers (EPE), a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc 2",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "AUSTIN, Texas, Jan. 29, 2026 ... a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia",
+   "read": "2026-12-23",
+   "said": "AUSTIN, Texas <January 29, 2026> Electric Power Engineers (EPE), a global advisory and engineering firm ... today announced the acquisition of Estudios Eléctricos, a leading South American power systems engineering firm. With offices in Argentina, Chile, and Colombia",
    "checked": {
-    "by": "second reader, tc 2",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "final",
     "date": "2026-01-29",
     "what": "The firm keeps its own structure, leadership and name; the release gives no price.",
     "pages": [
-     "https://www.prnewswire.com/news-releases/electric-power-engineers-acquires-estudios-electricos-expanding-grid-solutions-capabilities-across-latin-america-302674434.html"
+     "https://epeconsulting.com/epe-intelligence/news/electric-power-engineers-acquires-estudios-electricos"
     ],
     "said": "Estudios Eléctricos will continue to operate under its established structure, leadership and regional brand.",
     "publisher": "Electric Power Engineers",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 2",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },
@@ -6051,6 +6296,55 @@
     "checked": {
      "by": "second reader, tc 2",
      "day": "2026-12-22"
+    }
+   }
+  },
+  {
+   "date": "2022-12-27",
+   "what": "Certain offshore projects and projects on federal land may take longer to build and still count as built without a break: up to 10 calendar years after the year construction began, where other plants have four. The IRS says so for the older tax credits, sections 45 and 48.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 2,
+   "parties": "Internal Revenue Service",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/irb/2022-52_IRB",
+     "title": "Notice 2022-61, Internal Revenue Bulletin 2022-52",
+     "page_age": "",
+     "passages": [
+      "December 27, 2022 ... placed in service no more than four calendar years after the calendar year during which construction of the qualified facility began ... Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-23",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, tc 4p",
+      "day": "2026-12-23"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-23",
+   "law": true,
+   "read": "2026-12-23",
+   "said": "December 27, 2022 ... placed in service no more than four calendar years after the calendar year during which construction of the qualified facility began ... Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began.",
+   "checked": {
+    "by": "second reader, tc 4p",
+    "day": "2026-12-23"
+   },
+   "state": {
+    "is": "final",
+    "date": "2022-12-27",
+    "what": "The sentence names the older credits only, sections 45 and 48. It does not say that the ten years hold for the newer ones.",
+    "pages": [
+     "https://www.irs.gov/irb/2022-52_IRB"
+    ],
+    "said": "Certain offshore projects and projects built on federal land under §§ 45 and 48 satisfy the Continuity Requirement if such a project is placed into service no more than 10 calendar years after the calendar year during which construction of the project began.",
+    "publisher": "Internal Revenue Service",
+    "read": "2026-12-23",
+    "checked": {
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    }
   },

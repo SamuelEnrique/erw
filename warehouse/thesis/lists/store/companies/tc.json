@@ -3,7 +3,7 @@
  "key": "tc",
  "niche": "Time to connect new power plants to the grid",
  "geography": "United States",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "built_from": [
   "docs/state/c930/reports/tc_try1.md",
   "docs/state/c930/reports/tc_try2.md",
@@ -947,27 +947,27 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html"
+     "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf"
     ],
-    "said": "AGREEMENT TO SELL SPATIAL BUSINESS SYSTEMS TO ENVERUS, A BLACKSTONE COMPANY ... to Enverus, a leading energy data analytics platform backed by Blackstone.",
-    "publisher": "Peak Rock Capital (its release on PR Newswire, 4 March 2026)",
-    "read": "2026-12-21",
+    "said": "TO ENVERUS, A BLACKSTONE COMPANY ... completed its previously announced sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone.",
+    "publisher": "Peak Rock Capital, 17 April 2026",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    },
    "owner": {
     "value": "Blackstone",
     "pages": [
-     "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html"
+     "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf"
     ],
-    "said": "AGREEMENT TO SELL SPATIAL BUSINESS SYSTEMS TO ENVERUS, A BLACKSTONE COMPANY ... to Enverus, a leading energy data analytics platform backed by Blackstone.",
-    "publisher": "Peak Rock Capital (its release on PR Newswire, 4 March 2026)",
-    "read": "2026-12-21",
+    "said": "TO ENVERUS, A BLACKSTONE COMPANY ... completed its previously announced sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone.",
+    "publisher": "Peak Rock Capital, 17 April 2026",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     },
     "as": "owner"
    },
@@ -1030,10 +1030,10 @@
     ],
     "said": "Pearl Street’s software solutions SUGAR™ and Interconnect® empower transmission providers, project developers, and other stakeholders to overcome the interconnection backlog. ... By Pearl Street Technologies, a Part of Enverus",
     "publisher": "Pearl Street Technologies, a part of Enverus",
-    "read": "2026-12-21",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-21"
    }
@@ -1600,46 +1600,46 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.prnewswire.com/news/gridstrong/"
+     "https://energizecap.com/insights/why-we-invested-in-gridstrong"
     ],
-    "said": "today announced it has raised an oversubscribed seed",
-    "publisher": "GridStrong (its release on PR Newswire)",
-    "read": "2026-12-21",
+    "said": "Energize Joins $10M Seed Round ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in the round",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_companies",
-     "day": "2026-12-21"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Congruent Ventures, Energize Capital and Engie Renewables North America, among others",
+    "value": "Congruent Ventures, Energize Capital and ENGIE, among others",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+     "https://energizecap.com/insights/why-we-invested-in-gridstrong"
     ],
-    "said": "The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
-    "publisher": "GridStrong (its release on PR Newswire, 17 September 2025)",
-    "read": "2026-12-21",
+    "said": "Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in the round",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_mend",
-     "day": "2026-12-21"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
    "round": {
     "value": "seed, USD 10 million",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridstrong-secures-10m-in-seed-funding-to-automate-grid-compliance-and-reliability-302558254.html"
+     "https://energizecap.com/insights/why-we-invested-in-gridstrong"
     ],
-    "said": "Sep 17, 2025 ... today announced it has raised an oversubscribed seed funding round ... The $10 million round was led by Congruent Ventures with participation from Energize Capital, along with strategic investments from Engie Renewables North America and other major utilities.",
-    "publisher": "GridStrong (PR Newswire)",
-    "read": "2026-12-21",
+    "said": "Sep 17th, 2025 ... Energize Joins $10M Seed Round ... Energize Capital is proud to participate in the $10M seed financing for GridStrong ... Congruent Ventures led the round, with participation from strategic utility investors, including ENGIE.",
+    "publisher": "Energize Capital, an investor in the round",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc_v2",
-     "day": "2026-12-21"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     },
     "date": "2025-09-17",
     "kind": "seed",
     "amount": "USD 10 million",
-    "investors": "led by Congruent Ventures, with Energize Capital and Engie Renewables North America",
+    "investors": "led by Congruent Ventures, with Energize Capital and ENGIE",
     "class": "equity round"
    },
    "gaps": [],
@@ -2048,63 +2048,63 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+     "https://www.gridsight.ai/newsroom"
     ],
-    "said": "today announced it has raised a US$26 million Series B led by Insight Partners, with participation from Galvanize and existing investors Airtree, Energy Transition Ventures and Aera VC.",
+    "said": "Just Announced: Gridsight Raises $26M Series B to Unlock Electric Grid Capacity and Affordability",
     "publisher": "Gridsight",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 2",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     }
    },
    "owner": {
-    "value": "Insight Partners, Galvanize, Airtree, Energy Transition Ventures and Aera VC",
+    "value": "Insight Partners and Airtree",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+     "https://www.gridsight.ai/newsroom"
     ],
-    "said": "led by Insight Partners, with participation from Galvanize and existing investors Airtree, Energy Transition Ventures and Aera VC",
+    "said": "Gridsight raises $36m in Airtree-backed series B round ... Insight Partners leads Gridsight’s $36M Series B as it expands into the U.S.",
     "publisher": "Gridsight",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 2",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     },
     "as": "investors"
    },
    "round": {
     "value": "Series B, USD 26 million",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+     "https://www.gridsight.ai/newsroom"
     ],
-    "said": "Sept. 1, 2026 ... today announced it has raised a US$26 million Series B led by Insight Partners, with participation from Galvanize and existing investors Airtree, Energy Transition Ventures and Aera VC.",
+    "said": "Just Announced: Gridsight Raises $26M Series B ... September 1, 2026 ... Gridsight raises $36m in Airtree-backed series B round ... Insight Partners leads Gridsight’s $36M Series B",
     "publisher": "Gridsight",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 2",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     },
     "date": "2026-09-01",
     "kind": "Series B",
     "amount": "USD 26 million",
-    "investors": "Insight Partners, which led it, with Galvanize, Airtree, Energy Transition Ventures and Aera VC",
+    "investors": "led by Insight Partners, with Airtree",
     "class": "equity round"
    },
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells software that shows utilities how much spare capacity their networks have, mostly to connect new demand and small plants; Xcel Energy and United Illuminating are US customers",
+    "value": "Sells software that shows utilities how much their local networks can carry, to connect new demand and small plants faster",
     "pages": [
-     "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html"
+     "https://www.gridsight.ai/"
     ],
-    "said": "Sept. 1, 2026 ... connecting a surge of data centers, EVs and distributed energy resources ... Our platform helps utilities quantify that capacity, connect customers faster ... Gridsight is already working with leading US utilities, including Xcel Energy and United Illuminating, an Avangrid subsidiary.",
+    "said": "Gridsight blends real-world physics, data, and AI to show utilities what their networks can carry, where and when. Connect new demand faster ... Utilities are being asked to connect more distributed energy resources",
     "publisher": "Gridsight",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 2",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4p",
+     "day": "2026-12-23"
     },
-    "as_of": "2026-09-01"
+    "as_of": "2026-12-22"
    }
   },
   {
