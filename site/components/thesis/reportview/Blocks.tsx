@@ -13,7 +13,7 @@ export function Words({ x, flat = false }: { x: Inline[]; flat?: boolean }) {
     if (p.t === "code") return <code key={i} className="font-mono text-[0.95em]">{p.s}</code>;
     if (p.t === "url") return <a key={i} href={p.s} target="_blank" rel="noopener noreferrer" className="break-all text-xs">{p.s}</a>;
     if (p.t === "sections") return <Fragment key={i}>{p.s.split(/(\d+)/).map((q, j) => (j % 2 ? <a key={j} href={`#section-${q}`} className={INLINE_LINK}>{q}</a> : q))}</Fragment>;
-    if (p.t === "text") return <Fragment key={i}>{p.s}</Fragment>;
+    if (p.t !== "mark") return <Fragment key={i}>{p.s}</Fragment>;
     return (
       <span key={i} className={flat ? "font-sans text-xs text-muted" : "relative -top-[0.35em] ml-0.5 font-sans text-xs font-normal leading-none text-muted"} data-marks="1">
         {p.ids.map((id, j) => <Fragment key={id}>{j ? ", " : ""}{/^[ST]\d+$/.test(id) ? <a href={`#${id}`} data-src={id} className={MARK}>{id}</a> : <span data-src={id === "a" ? "a" : undefined}>{id}</span>}</Fragment>)}
@@ -74,6 +74,7 @@ export function BlockView({ b, name }: { b: Block; name: string }) {
   if (b.t === "h") return <h3 className="m-0 mt-4 font-serif text-[20px] font-semibold leading-snug"><Words x={b.x} /></h3>;
   if (b.t === "p") return <p className="m-0 max-w-[72ch] text-base leading-relaxed"><Words x={b.x} /></p>;
   if (b.t === "table") return <ReportTable head={b.head} rows={b.rows} name={name} />;
+  if (b.t !== "ol" && b.t !== "ul") return null;   // no other kind (lib/thesis/reportmd.ts); it lets the type check see the items
   if (b.t === "ol") return <Numbered items={b.items} />;
   return <ul className="m-0 flex max-w-[72ch] list-none flex-col gap-0 border-t border-ink p-0">{b.items.map((x, i) => <li key={i} className="border-b border-rule py-3 text-base leading-relaxed"><Words x={x} /></li>)}</ul>;
 }
