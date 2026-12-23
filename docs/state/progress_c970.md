@@ -7,8 +7,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
 0b. **In order after 16:15 UTC on 22 December, once GitHub's daily run has pushed:** 18, 19, 20 (gated clean at 13:23, 13:52 and 14:22 UTC),
-   then 21 to 37, the launch audit's mends, each stacked on the one before. `wip/c970-land37` holds the commits of all; each is gated
-   in its turn from its own branch (`task/c970-land-21` to `-37` on the data machine; the session numbers are below).
+   then 21 to 43, the launch audit's mends, each stacked on the one before. `wip/c970-land43` holds the commits of all; each is gated
+   in its turn from its own branch (`task/c970-land-21` to `-43` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -225,6 +225,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   - 36 (30044, row 16): the customer battery page opens on Seattle City Light's published rates, said to be an example, one button to clear.
     Seattle's and not Austin's: Austin's tariff carries "no unauthorized use", Seattle's page has no such words.
   - 37 (30045, row 38): which session or ruling made a choice is drawn in the internal view alone.
+  - 38 (30046, row C990-10): the seller page's price years menu opens on the page's own twelve months; every window names its months.
+  - 39 (30047, rows C990-49, 51, 52, 53): the battery's sentence says what each figure assumes; the queues page leads with the newest wait
+    with 30 dated requests; regions with under nine tenths of an event's hours are not ranked.
+  - 40 (30048, row C990-7): the board's Texas rows, still since 24 November: the resolver joins the two builds row by row. Tried at full
+    size on the real files: 95 rows and 111 files kept, ERCOT to 19 to 21 December. Works from the first night after it lands.
+  - 41 (30049, rows C990-21, 50): `/datacenters` opens by grid; what is held for a license is said once a page.
+  - 42 (30050, row C990-54): the gas card's headline is worked out from its bars. Question 6 of the review page.
+  - 43 (30051, the rest of row C990-38): no session, chain or ruling in a choice's words, default or source for a visitor
+    (`site/lib/publicwords.ts`), nor in the policy notes, the stored answers and 24 sentences typed in pages.
 - Row 39 (the demos) is built on `wip/c970-demos` and **not** landed: those four pages are open, and a landing may move nothing on an open
   page. Question 5 of the review page.
 - Eleven older tests fail where `site/node_modules` exists and skip in the gate, where it does not yet (sessions 148, 7534, 8901, 7601,
