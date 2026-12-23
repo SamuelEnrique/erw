@@ -5758,22 +5758,6 @@
    }
   },
   {
-   "name": "drin",
-   "figure": "7.96",
-   "what": "rise in the credit cost a barrel over the year, USD",
-   "how": "a - b",
-   "in": {
-    "a": [
-     14.34,
-     "S29"
-    ],
-    "b": [
-     6.38,
-     "S29"
-    ]
-   }
-  },
-  {
    "name": "s2025",
    "figure": "28.40",
    "what": "EIA's wholesale price of diesel over Brent crude, 2025, USD a barrel",

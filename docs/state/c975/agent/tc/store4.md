@@ -190,6 +190,14 @@ Everything below was read on the page it cites and marked right there by a secon
 - **GridTracker** | role: Sells data on requests to connect, gathered every day from more than 50 queues; its researchers are co-authors of Berkeley Lab's yearly queue report (as of 2026-12-22) [S177] | status: not found on a primary page | owner: not found on a primary page | round: not found on a primary page
 - **PowerWorld** | role: Makes Simulator, a program that solves power flows for systems of up to 500,000 buses, and sells it from a public price list that starts at USD 11,000 (as of 2026-12-22) [S175] | status: not found on a primary page | owner: not found on a primary page | round: not found on a primary page
 
+## Series of ERW tables chosen for this niche (table | entity | variable | unit | span | what it measures)
+
+- interconnection_durations_summary | lbnl_durations:us | median_months | month | 2004-01-01 to 2025-01-01 | the niche's own question: median months from interconnection request to operation, US, by the year projects began operating (Berkeley Lab)
+- interconnection_phases_annual | queue:us:all | request_to_agreement_median_months | month | 2004-01-01 to 2025-01-01 | the niche's own question: median months from interconnection request to signed interconnection agreement, US, by the year of the agreement (Berkeley Lab): the studies' part of the wait
+- interconnection_phases_annual | queue:us:all | agreement_to_operation_median_months | month | 2007-01-01 to 2025-01-01 | the niche's own question: median months from signed interconnection agreement to operation, US, by the year operation began (Berkeley Lab): the building part of the wait
+- interconnection_queue_summary | queue:us:all | mw_entered | MW | 1995-01-01 to 2025-01-01 | the niche's own question: MW of requests entering US interconnection queues in the year
+- interconnection_durations_summary | lbnl_durations:ercot | median_months | month | 2012-01-01 to 2025-01-01 | the niche's own question: median months from interconnection request to operation, ERCOT, by the year projects began operating (Berkeley Lab)
+
 ## Other ERW tables with current US series (any that bears on the niche may be used)
 
 - afdc_station_counts_annual (884 series): U.S. Department of Energy, Alternative Fuels Data Center, historical alternative fueling station counts by state and fuel type, near the end of each December, 2007 to 2025
