@@ -4758,49 +4758,49 @@
   },
   {
    "date": "2026-03-04",
-   "what": "Enverus agreed to buy Spatial Business Systems, whose software automates the design of substations and power lines for utilities, from the private investment firm Peak Rock Capital. The price was not disclosed.",
+   "what": "Enverus, backed by Blackstone, agreed to buy Spatial Business Systems, whose software automates engineering design for electric and gas utilities, substations and distribution networks included, from an affiliate of the private investment firm Peak Rock Capital. The release gives no price.",
    "kind": "acquisition or merger",
    "rank": 2,
    "parties": "Enverus; Spatial Business Systems; Peak Rock Capital; Blackstone",
    "sources": [
     {
-     "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-signs-definitive-agreement-to-sell-spatial-business-systems-to-enverus-a-blackstone-company-302703315.html",
+     "url": "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-signs-definitive-agreement-to-sell-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf",
      "title": "Peak Rock Capital affiliate signs definitive agreement to sell Spatial Business Systems to Enverus, a Blackstone company",
      "page_age": "",
      "passages": [
-      "AUSTIN, Texas, March 4, 2026 ... Peak Rock Capital (\"Peak Rock\"), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone. ... automation platform for electric and gas utilities ... with use cases spanning distribution, substation and protection & controls applications"
+      "Austin, Texas, March 4, 2026 - An affiliate of Peak Rock Capital (“Peak Rock”), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone. ... SBS is a leading intelligent design automation platform for electric and gas utilities ... AI-driven software solutions across the engineering design life cycle ... with use cases spanning distribution, substation and protection & controls applications"
      ],
      "read": "read_page.py",
-     "retrieved": "2026-12-22",
+     "retrieved": "2026-12-23",
      "primary": "primary page",
      "checked": {
-      "by": "second reader, tc_v12",
-      "day": "2026-12-22"
+      "by": "second reader, tc 4pb",
+      "day": "2026-12-23"
      }
     }
    ],
    "found_by": "chain 975",
    "lead": "",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "law": false,
-   "read": "2026-12-22",
-   "said": "AUSTIN, Texas, March 4, 2026 ... Peak Rock Capital (\"Peak Rock\"), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone. ... automation platform for electric and gas utilities ... with use cases spanning distribution, substation and protection & controls applications",
+   "read": "2026-12-23",
+   "said": "Austin, Texas, March 4, 2026 - An affiliate of Peak Rock Capital (“Peak Rock”), a leading private investment firm focused on the middle-market, announced today that it has signed a definitive agreement for the sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus, a leading energy data analytics platform backed by Blackstone. ... SBS is a leading intelligent design automation platform for electric and gas utilities ... AI-driven software solutions across the engineering design life cycle ... with use cases spanning distribution, substation and protection & controls applications",
    "checked": {
-    "by": "second reader, tc_v12",
-    "day": "2026-12-22"
+    "by": "second reader, tc 4pb",
+    "day": "2026-12-23"
    },
    "state": {
     "is": "followed",
     "date": "2026-04-17",
-    "what": "The sale was completed on 17 April 2026.",
+    "what": "The sale was announced as completed on 17 April 2026.",
     "pages": [
      "https://peakrockcapital.com/media/Peak-Rock-Capital-affiliate-completes-previously-announced-sale-of-Spatial-Business-Systems-to-Enverus-a-Blackstone-company_vF.pdf"
     ],
-    "said": "April 17, 2026 ... announced today that it has completed its previously announced sale of Spatial Business Systems (\"SBS\" or the \"Company\") to Enverus, a leading energy data analytics platform backed by Blackstone.",
+    "said": "April 17, 2026 - An affiliate of Peak Rock Capital (“Peak Rock”), a leading private investment firm focused on the middle-market, announced today that it has completed its previously announced sale of Spatial Business Systems (“SBS” or the “Company”) to Enverus",
     "publisher": "Peak Rock Capital",
     "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 4p",
+     "by": "second reader, tc 4pb",
      "day": "2026-12-23"
     }
    }

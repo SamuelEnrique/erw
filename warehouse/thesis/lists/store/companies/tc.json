@@ -1645,16 +1645,16 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Sells software that tests the computer models a plant or data center must hand in with its request to connect, before a grid operator does; one of four winners of federal awards for faster connection in December 2026",
+    "value": "Sells software that tests the computer models a power plant or data center must hand in with its request to connect; it leads one of the four projects under an Energy Department program to speed grid connections",
     "pages": [
      "https://www.gridstrong.ai/resources/doe-si4ix-automated-model-quality-testing"
     ],
-    "said": "GridStrong is one of four organizations leading projects under the DOE Office of Electricity's SI4Ix initiative. Its Automated Model Quality Testing Platform is in production for data center and power plant interconnection applications. ... Published December 15, 2026 ... Developers and asset owners run the tests before they submit. Regional transmission operators run the same test suites on the applications they receive",
+    "said": "GridStrong is one of four organizations leading projects under the DOE Office of Electricity's SI4Ix initiative. Its Automated Model Quality Testing Platform is in production for data center and power plant interconnection applications. ... Published December 15, 2026 ... Developers and asset owners run the tests before they submit.",
     "publisher": "GridStrong",
-    "read": "2026-12-22",
+    "read": "2026-12-23",
     "checked": {
-     "by": "second reader, tc 1",
-     "day": "2026-12-22"
+     "by": "second reader, tc 4pb",
+     "day": "2026-12-23"
     },
     "as_of": "2026-12-15"
    }
