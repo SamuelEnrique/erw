@@ -7,7 +7,7 @@ Geography United States | written 22 December 2026 | 128 sources cited | every f
 
 2. **Before the agreement, Texas and the rest are far apart.** Projects that signed in 2025 had waited a median of 22 months in Texas and 55 elsewhere [T2]. The second figure holds no project of the grid operator PJM, New York or the Southeast [S67], so it is not the whole country (section 3).
 
-3. **Agreements far outrun building.** Several regions signed a record capacity of new agreements in 2025, and about 549 GW held a draft or signed one at its end [S67]. In October 2026, 98.4 GW was being built or was finished and not yet operating [T5]; in the whole of 2025, 57.8 GW had started [T4]. Of the older capacity that signed, in the grids that give the date, 41% had withdrawn by the end of 2025 [S67] (sections 4 and 5).
+3. **Agreements far outrun building.** Several regions signed a record capacity of new agreements in 2025, and about 549 GW held a draft or a signed one at its end [S67]. In October 2026, 98.4 GW was being built or was finished and not yet operating [T5]; in the whole of 2025, 57.8 GW had started [T4]. Of the older capacity that signed, in the grids that give the date, 41% had withdrawn by the end of 2025 [S67] (sections 4 and 5).
 
 4. **A wind or solar plant begun in 2025 that signs only now has about as long as the usual wait.** It counts as built without a break if it is in service by the end of 2029 [S155], about 36 months from the day of this report [a]. Outside Texas the median from agreement to operation was 37 months in 2025, for plants of all kinds [T2]. A start in 2024 leaves about 24 months [a]. Many such plants signed earlier, and a later one can still show that work went on without a break (section 5).
 
@@ -232,7 +232,7 @@ GW. First three columns: Berkeley Lab [S67]. Its shares are of active requests o
 
 A start by the end of 2025 also escapes the law's bar on material assistance from a "prohibited foreign entity"; the IRS guidance on it is interim [S170].
 
-Much solar was begun in time. The Solar Energy Industries Association counted in December, after the deadline, about 240 GW of utility-scale solar and over 10 GW of smaller commercial and community plants secured by an early start, and called connection delays a key risk to watch [S146]. Its count is in direct current; the other GW here are not.
+Much solar was begun in time. The Solar Energy Industries Association counted in December, after the deadline, about 240 GW of utility-scale solar and over 10 GW of smaller commercial and community plants secured by an early start, and called connection delays a key risk to watch [S146]. Its count is in direct current, so it does not compare with the GW elsewhere here.
 
 The test itself changed four weeks before the deadline. IRS Notice 2025-42 [S53] had let most of these projects show a start only by physical work; before it, spending 5% of the cost was also enough [S156]. On 6 June 2026 the federal district court in Washington struck the notice down in full [S154]. The government's 60 days to appeal ended on 5 August without one. A request for more time was due by 4 September (section 12). The IRS may still write new guidance [S156].
 

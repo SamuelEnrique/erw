@@ -10,7 +10,7 @@
 | Both | Page one dense, points repeated | Mended: about half the figures, seven items of one point each |
 | Both | Stilted phrases | Mended: all named ones are gone |
 | A | Study cost rested on one interim number | Taken out, with its source |
-| B | A newer count of the queue missing | Mended: page one 6 and "Two counts of the queue" in section 4 |
+| B | A newer count of the queue missing | Stays: the one count of 2026 is on a site closed to our reader; section 13 says so |
 | B | Tax dates not counted from the report's day | Mended: about 12, 24, 36 and 48 months from 22 December 2026 |
 | B | Whether the government asked for more time in the IRS case | Stays: the one page is of the day itself, the docket is shut to us, IRS bulletins to 21 December hold nothing |
 | B | Finding on money rested on unlike companies | Mended: off page one; the three neighbours (USD 389 million) are named in section 10 |
@@ -20,8 +20,8 @@
 | Both | Who must act by when | Mended: dates and duties in section 8 |
 
 What my own reading added
-- The wait of 4.8 years for the first half of 2026 is in finding 1 with its caution (5.9 in February became 5.5 in July).
-- Louisiana's seven units (no fuel named), GE Vernova on 3 December, 488 GW signed by GridTracker's count, ERCOT's cost files.
+- After the proof: GridTracker's newsletter, CLAI Ventures and Crux are out, with every figure from them; see `tc_v4_proof_done.md`.
+- Louisiana's seven gas units with their cost, GE Vernova on 3 December, ERCOT's cost files, the record year for new agreements.
 - Fermi: the ended lease and the other customer's prepayment stand side by side.
 
 Tried as the proof reader would
@@ -32,6 +32,6 @@ Tried as the proof reader would
 - The gains of section 9 are the sellers' or their customers' words; four are told of real use, two are claims of what a product can do.
 
 Open for the readers
-- Length: 7,758 words by my count, over the 7,500 wanted and under the check's limit of 7,800.
-- Cut for length: SEIA's and EIA's outlooks, Notice 2026-15's row, yearly wind and storage columns.
+- Length: 7,739 words by my count, over the 7,500 wanted and under the check's limit of 7,800.
+- Cut for length: EIA's outlook, Notice 2026-15's row, yearly wind and storage columns.
 - `course_check.py` is clean; what it lists to look at are constants (calendar years, hours in a year, the example plant).

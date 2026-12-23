@@ -3347,7 +3347,7 @@
   },
   {
    "name": "d6up",
-   "figure": "93",
+   "figure": "94",
    "what": "rise of the D6 price, mean of 2026 on mean of 2025, percent (about nine tenths)",
    "how": "100*(a/b-1)",
    "in": {
