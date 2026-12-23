@@ -192,6 +192,13 @@ def month_date(year, month):
     return out
 
 
+def year_only(year):
+    """Session 31035: the year of a date EIA prints with no month (seven coal units of the 2026-10 issue, 4,102.8 MW, planned to close in 2030, 2032 or 2039). month_date leaves such a
+    date blank, since no month may be made up, and the year was lost with it: a reader of the table took the units for ones with no closing date. Every dated row has its year here."""
+    y = num(year)
+    return pd.Series(["" if pd.isna(v) else f"{int(v):04d}" for v in y], index=year.index)
+
+
 def read_sheet(content, sheet):
     # session 7016 (chain 301, done-line request 33): pandas' default missing values turned EIA's text "NA" into nothing,
     # so two generators whose id EIA prints as NA (plants 62844 and 64835, vintage 2026-09) lost their id. The sheet is
@@ -271,6 +278,7 @@ def build(kind, sheets, content, vintage, url, got, log):
     if kind == "operating":
         out["operating_year"], out["operating_month"] = d["Operating Year"], d["Operating Month"]
         out["planned_retirement_date"] = month_date(d["Planned Retirement Year"], d["Planned Retirement Month"])
+        out["planned_retirement_year"] = year_only(d["Planned Retirement Year"])
     elif kind == "planned":
         out["planned_operation_date"] = month_date(d["Planned Operation Year"], d["Planned Operation Month"])
     else:
@@ -361,6 +369,8 @@ def main(argv=None):
                         f"{INSTRUCTIONS}; technology_group is an ERW grouping of EIA's technology text.",
                         "Snapshot: the table holds one vintage; a new vintage replaces its rows. Earlier "
                         "vintages are in the raw files and the archive. Dates are EIA months, written as the first of the month.",
+                        "planned_retirement_year: the year EIA prints for a planned closing, also where it prints no month and "
+                        "planned_retirement_date is therefore blank (session 31035); operating table only.",
                         "energy_capacity_mwh: EIA's Nameplate Energy Capacity (MWh), the energy a storage unit holds "
                         "(session 34); empty where EIA gives none. EIA's Planned sheet carries no such column, so it "
                         "is empty in the planned table.",
