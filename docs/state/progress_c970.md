@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 41 (the last at 11:22 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 43 (the last at 12:21 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 42 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 44 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -343,7 +343,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   gate runs from 06:23. `runs/c970/hand33.sh` pushes 33 when it is clean, starts gate 34 and hands over to the driver (33 to 75).
 - 07:19 Landing 33 is live with 32 in it, 0 differences: GitHub's check and merge took 24 minutes where 29's tests alone took 36. Gate 34 ran across the
   07:06 refresh of the hourly network file and passed; 34 is on GitHub, gate 35 runs.
-- 09:29 The nightly run of 22 December ended: 15 h 20 min from the lock at 18:09, result 0. The two forecast steps took 4.5 h (about 12 on Sunday). The
+- 09:29 The nightly run of 22 December ended: 15 h 20 min from the lock at 18:09, result 0. The two forecast steps took 4.5 h (about 5 on Sunday, whose 12 h held steps of Sundays alone). The
   health gate is green. Its commit stayed on this machine (decision 68): the main checkout stands at `055323a7b8`, which landing 41 brings to main.
 - 10:12 **Before 17:00 UTC:** the main checkout takes main (`git merge --ff-only origin/main`, after 41 is live), so that the next run has today's code.
   The nightly task runs at normal priority from 17:00 (decision 69). `-At 09:00` is needed each time it is registered: the script's default is 10:00.
@@ -351,3 +351,8 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   so far: with November in the file California's curtailment peaks at 14:00, not 15:00, on the clock; the test now reads January to October (30092).
 - 11:25 The main checkout stands at main (`ce0872019f`). It takes main once more before 17:00 UTC, for landing 42's mend of the nightly commit.
 - 11:26 The driver had stopped at 43: its remote branch held a notes commit of 22 December that the local one did not. Merged, gated, driver on again from 42.
+- 11:55 The main checkout stands at `7bafec7524`, landing 42 in it: the run of 17:00 UTC has the mend of its commit. Landing 43 live at 12:21.
+- 12:30 **Why the run still takes 15 h** (`runs/c970/night_times.py`, `prof1.py`, on this machine): of 914 minutes, the forecasts 288, uploads and archive 221, the
+  rest 405 (sync 63, queue statistics 49, scanner 48). `run.py` fits seven years of days again each night for 64 places, one after another: 50 s a
+  place alone, about 130 that night. **To do after the run of 23 December, the first at normal priority:** time it again; if the forecasts still pass 2
+  hours, run the places of `run.py` and `ahead.py` in three processes (420 MB each); the figures must be the same to the byte.

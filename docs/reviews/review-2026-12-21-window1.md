@@ -119,6 +119,9 @@ Each can be undone with one commit, or as said.
    be brought back with one command (ruling 23).
 6. **The nightly run does its sums on one thread.** It is about four times faster at them, and the results are the same to
    the last digit. (`warehouse/run_data_machine.sh`)
+   **Corrected on 23 December:** the night hardly shortened. The two forecast steps that run every night took about 5 hours on 20 December and 4.5 on
+   the 22nd; the rest of that Sunday's 12 hours were steps that run only on Sundays. One place's forecast takes 50 seconds by itself and took about 130 that
+   night, at Windows' low priority beside the landing gates. The task runs at normal priority from 23 December (decision 69).
 7. **A Thesis Builder run takes its niche's company list by itself.** The writer reads it after the year's events, and the
    run's log says what the report leaves out. `--companies-from none` turns it off. (`warehouse/thesis/run_lists.py`)
 8. **The testing note loses eight battery-model passages, not only the two bullets:** the same model stood in other
