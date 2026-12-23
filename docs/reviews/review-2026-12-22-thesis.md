@@ -214,7 +214,7 @@ One smaller point. Uranium's prices for enrichment, and one forecast of its need
 services (UxC, TradeTech). I left them in, because the filing is the page we cite. If you want only figures the companies own, say so and they go.
 A second one of the same kind I did leave out. France's energy ministry prints the Rotterdam diesel price each week under an open licence, but it credits
 Reuters, and the licence excludes third parties' content. It is the one free price we found that says whether a diesel cargo to Europe pays. If
-you clear it, the diesel report can answer its own question. It is out of the store and the report; three working files of the niche still hold it.
+you clear it, the diesel report can answer its own question. It is out of the store and the report; four working files of the niche still hold it.
 
 6. **Sites whose terms bar an automated reader: a fault of ours, and it bears on selling.** Your rule is that such a source is listed, not read.
    We had read robots files and not terms. Last night an agent read the terms of 76 publishers the stores cite. Twenty, beside Kpler, bar an
