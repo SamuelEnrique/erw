@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 38 (the last at 09:43 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 41 (the last at 11:22 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 39 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 42 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -347,3 +347,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   health gate is green. Its commit stayed on this machine (decision 68): the main checkout stands at `055323a7b8`, which landing 41 brings to main.
 - 10:12 **Before 17:00 UTC:** the main checkout takes main (`git merge --ff-only origin/main`, after 41 is live), so that the next run has today's code.
   The nightly task runs at normal priority from 17:00 (decision 69). `-At 09:00` is needed each time it is registered: the script's default is 10:00.
+- 11:22 Landing 41 is live, 0 differences, with the page files of the night of 22 December. Its first gate stopped on one test pinned to the year's months
+  so far: with November in the file California's curtailment peaks at 14:00, not 15:00, on the clock; the test now reads January to October (30092).
+- 11:25 The main checkout stands at main (`ce0872019f`). It takes main once more before 17:00 UTC, for landing 42's mend of the nightly commit.
+- 11:26 The driver had stopped at 43: its remote branch held a notes commit of 22 December that the local one did not. Merged, gated, driver on again from 42.
