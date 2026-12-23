@@ -1,0 +1,3617 @@
+{
+ "tables": [
+  {
+   "name": "d3y",
+   "t": "T1",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d3",
+   "variable": "price_weekly_avg",
+   "by": "year",
+   "how": "mean",
+   "from": "2014-01-01"
+  },
+  {
+   "name": "d6y",
+   "t": "T1",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d6",
+   "variable": "price_weekly_avg",
+   "by": "year",
+   "how": "mean",
+   "from": "2014-01-01"
+  },
+  {
+   "name": "d3m",
+   "t": "T1",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d3",
+   "variable": "price_weekly_avg",
+   "by": "month",
+   "how": "mean",
+   "from": "2023-06-01"
+  },
+  {
+   "name": "d6m",
+   "t": "T1",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d6",
+   "variable": "price_weekly_avg",
+   "by": "month",
+   "how": "mean",
+   "from": "2023-06-01"
+  },
+  {
+   "name": "d3q",
+   "t": "T1",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d3",
+   "variable": "price_weekly_avg",
+   "by": "quarter",
+   "how": "mean",
+   "from": "2025-01-01"
+  },
+  {
+   "name": "d3w",
+   "t": "T1",
+   "table": "epa_rin_prices_weekly",
+   "entity": "epa_rin:d3",
+   "variable": "price_weekly_avg",
+   "by": "day",
+   "how": "value",
+   "from": "2026-09-28"
+  },
+  {
+   "name": "gy",
+   "t": "T2",
+   "table": "epa_rfs_rins_monthly",
+   "entity": "epa_rfs:d3",
+   "variable": "rins_generated",
+   "by": "year",
+   "how": "sum",
+   "from": "2014-01-01",
+   "times": 1e-06
+  },
+  {
+   "name": "gm",
+   "t": "T2",
+   "table": "epa_rfs_rins_monthly",
+   "entity": "epa_rfs:d3",
+   "variable": "rins_generated",
+   "by": "month",
+   "how": "value",
+   "from": "2025-01-01",
+   "times": 1e-06
+  },
+  {
+   "name": "f60",
+   "t": "T3",
+   "table": "epa_rfs_fuel_annual",
+   "entity": "epa_rfs:d3:60",
+   "variable": "rins_generated",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06
+  },
+  {
+   "name": "f190",
+   "t": "T3",
+   "table": "epa_rfs_fuel_annual",
+   "entity": "epa_rfs:d3:190",
+   "variable": "rins_generated",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06
+  },
+  {
+   "name": "f195",
+   "t": "T3",
+   "table": "epa_rfs_fuel_annual",
+   "entity": "epa_rfs:d3:195",
+   "variable": "rins_generated",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06
+  },
+  {
+   "name": "f200",
+   "t": "T3",
+   "table": "epa_rfs_fuel_annual",
+   "entity": "epa_rfs:d3:200",
+   "variable": "rins_generated",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06
+  },
+  {
+   "name": "f215",
+   "t": "T3",
+   "table": "epa_rfs_fuel_annual",
+   "entity": "epa_rfs:d3:215",
+   "variable": "rins_generated",
+   "by": "year",
+   "how": "value",
+   "times": 1e-06
+  },
+  {
+   "name": "lcy",
+   "t": "T4",
+   "table": "carb_lcfs_credit_prices",
+   "entity": "carb:lcfs_credit",
+   "variable": "credit_price_weekly_avg",
+   "by": "year",
+   "how": "mean"
+  },
+  {
+   "name": "lcm",
+   "t": "T4",
+   "table": "carb_lcfs_credit_prices",
+   "entity": "carb:lcfs_credit",
+   "variable": "credit_price_weekly_avg",
+   "by": "month",
+   "how": "mean",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "lcw",
+   "t": "T4",
+   "table": "carb_lcfs_credit_prices",
+   "entity": "carb:lcfs_credit",
+   "variable": "credit_price_weekly_avg",
+   "by": "day",
+   "how": "value",
+   "from": "2026-11-01"
+  },
+  {
+   "name": "lcq",
+   "t": "T4",
+   "table": "carb_lcfs_credit_prices",
+   "entity": "carb:lcfs_credit",
+   "variable": "credit_price_weekly_avg",
+   "by": "quarter",
+   "how": "mean",
+   "from": "2025-01-01"
+  },
+  {
+   "name": "cng",
+   "t": "T5",
+   "table": "afdc_station_counts_annual",
+   "entity": "afdc_st:US",
+   "variable": "stations_cng",
+   "by": "year",
+   "how": "value"
+  },
+  {
+   "name": "vf",
+   "t": "T6",
+   "table": "eia_gas_other_uses_state_annual",
+   "entity": "eia_gas_other_uses:VDV:NUS",
+   "variable": "consumption_vehicle_fuel",
+   "by": "year",
+   "how": "value",
+   "times": 0.001
+  },
+  {
+   "name": "vca",
+   "t": "T6",
+   "table": "eia_gas_other_uses_state_annual",
+   "entity": "eia_gas_other_uses:VDV:SCA",
+   "variable": "consumption_vehicle_fuel",
+   "by": "year",
+   "how": "value",
+   "times": 0.001
+  },
+  {
+   "name": "hc",
+   "t": "T7",
+   "table": "eia_gas_heat_content_monthly",
+   "entity": "eia_gas_heat_content:NGA_EPG0_VGTH_NUS_BTUCF",
+   "variable": "heat_content",
+   "by": "year",
+   "how": "mean",
+   "from": "2014-01-01"
+  },
+  {
+   "name": "dzm",
+   "t": "T8",
+   "table": "eia_retail_fuel_prices",
+   "entity": "eia:EMD_EPD2D_PTE_NUS_DPG",
+   "variable": "retail_price",
+   "by": "month",
+   "how": "mean",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "dzy",
+   "t": "T8",
+   "table": "eia_retail_fuel_prices",
+   "entity": "eia:EMD_EPD2D_PTE_NUS_DPG",
+   "variable": "retail_price",
+   "by": "year",
+   "how": "mean",
+   "from": "2014-01-01"
+  },
+  {
+   "name": "dzw",
+   "t": "T8",
+   "table": "eia_retail_fuel_prices",
+   "entity": "eia:EMD_EPD2D_PTE_NUS_DPG",
+   "variable": "retail_price",
+   "by": "day",
+   "how": "value",
+   "from": "2025-12-01"
+  }
+ ],
+ "sums": [
+  {
+   "name": "tenm",
+   "figure": "1,268.7",
+   "what": "D3 RINs made in January to October 2026, million",
+   "how": "a+b+c+d+e+f+g+h+i+j",
+   "in": {
+    "a": [
+     "gm",
+     "2026-01"
+    ],
+    "b": [
+     "gm",
+     "2026-02"
+    ],
+    "c": [
+     "gm",
+     "2026-03"
+    ],
+    "d": [
+     "gm",
+     "2026-04"
+    ],
+    "e": [
+     "gm",
+     "2026-05"
+    ],
+    "f": [
+     "gm",
+     "2026-06"
+    ],
+    "g": [
+     "gm",
+     "2026-07"
+    ],
+    "h": [
+     "gm",
+     "2026-08"
+    ],
+    "i": [
+     "gm",
+     "2026-09"
+    ],
+    "j": [
+     "gm",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "rng25",
+   "figure": "1,207.3",
+   "what": "D3 RINs of 2025 from renewable natural gas in all its forms, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "f190",
+     "2025"
+    ],
+    "b": [
+     "f195",
+     "2025"
+    ],
+    "c": [
+     "f215",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "rng24",
+   "figure": "973.4",
+   "what": "D3 RINs of 2024 from renewable natural gas in all its forms, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "f190",
+     "2024"
+    ],
+    "b": [
+     "f200",
+     "2024"
+    ],
+    "c": [
+     "f215",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "rng26",
+   "figure": "1,198.9",
+   "what": "D3 RINs of 2026 from renewable natural gas in all its forms, to EPA's file of November, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f195",
+     "2026"
+    ],
+    "b": [
+     "f215",
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "rng2014",
+   "figure": "32.6",
+   "what": "D3 RINs of 2014 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2014"
+    ],
+    "b": [
+     "f200",
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "rng2015",
+   "figure": "139.9",
+   "what": "D3 RINs of 2015 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2015"
+    ],
+    "b": [
+     "f200",
+     "2015"
+    ]
+   }
+  },
+  {
+   "name": "rng2016",
+   "figure": "188.6",
+   "what": "D3 RINs of 2016 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2016"
+    ],
+    "b": [
+     "f200",
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "rng2017",
+   "figure": "240.6",
+   "what": "D3 RINs of 2017 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2017"
+    ],
+    "b": [
+     "f200",
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "rng2018",
+   "figure": "304.2",
+   "what": "D3 RINs of 2018 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2018"
+    ],
+    "b": [
+     "f200",
+     "2018"
+    ]
+   }
+  },
+  {
+   "name": "rng2019",
+   "figure": "404.3",
+   "what": "D3 RINs of 2019 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2019"
+    ],
+    "b": [
+     "f200",
+     "2019"
+    ]
+   }
+  },
+  {
+   "name": "rng2020",
+   "figure": "503.8",
+   "what": "D3 RINs of 2020 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2020"
+    ],
+    "b": [
+     "f200",
+     "2020"
+    ]
+   }
+  },
+  {
+   "name": "rng2021",
+   "figure": "567.8",
+   "what": "D3 RINs of 2021 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2021"
+    ],
+    "b": [
+     "f200",
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "rng2022",
+   "figure": "667.2",
+   "what": "D3 RINs of 2022 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2022"
+    ],
+    "b": [
+     "f200",
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "rng2023",
+   "figure": "773.4",
+   "what": "D3 RINs of 2023 from renewable natural gas in all its forms, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "f190",
+     "2023"
+    ],
+    "b": [
+     "f200",
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "eth26",
+   "figure": "7.1",
+   "what": "cellulosic ethanol's share of 2026's D3 RINs, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "f60",
+     "2026"
+    ],
+    "b": [
+     "gy",
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "left",
+   "figure": "51",
+   "what": "ordinary natural gas still burned in vehicles in 2025, million gallons equivalent",
+   "how": "a-b",
+   "in": {
+    "a": [
+     806,
+     "S84"
+    ],
+    "b": [
+     755,
+     "S84"
+    ]
+   }
+  },
+  {
+   "name": "truckuse",
+   "figure": "9,756",
+   "what": "fuel a heavy truck burns in a year, gallons",
+   "how": "1000*a/b",
+   "in": {
+    "a": [
+     40,
+     "S40"
+    ],
+    "b": [
+     4.1,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "cetot",
+   "figure": "14.6",
+   "what": "growth of all fuel Clean Energy sold, first nine months of 2026 on 2025, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     251.6,
+     "S37"
+    ],
+    "b": [
+     219.5,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "cerng",
+   "figure": "14.0",
+   "what": "growth of the RNG Clean Energy sold, first nine months, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     197.4,
+     "S37"
+    ],
+    "b": [
+     173.2,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "cashare",
+   "figure": "38",
+   "what": "California's part of the RINs from renewable natural gas in 2024, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     370.6,
+     "S106"
+    ],
+    "b": [
+     "rng24"
+    ]
+   }
+  },
+  {
+   "name": "outca",
+   "figure": "603",
+   "what": "RINs from renewable natural gas in 2024 outside California, million",
+   "how": "b-a",
+   "in": {
+    "a": [
+     370.6,
+     "S106"
+    ],
+    "b": [
+     "rng24"
+    ]
+   }
+  },
+  {
+   "name": "stfall",
+   "figure": "20",
+   "what": "fall of the stations selling compressed natural gas from 2016 to 2025, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     "cng",
+     "2025"
+    ],
+    "b": [
+     "cng",
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "rinx",
+   "figure": "6.7",
+   "what": "D3 RINs of 2025 over those of 2016, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "gy",
+     "2025"
+    ],
+    "b": [
+     "gy",
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "gap2014",
+   "figure": "0.30",
+   "what": "D3 less D6, 2014, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2014"
+    ],
+    "b": [
+     "d6y",
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "gap2015",
+   "figure": "0.33",
+   "what": "D3 less D6, 2015, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2015"
+    ],
+    "b": [
+     "d6y",
+     "2015"
+    ]
+   }
+  },
+  {
+   "name": "gap2016",
+   "figure": "0.95",
+   "what": "D3 less D6, 2016, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2016"
+    ],
+    "b": [
+     "d6y",
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "gap2017",
+   "figure": "1.83",
+   "what": "D3 less D6, 2017, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2017"
+    ],
+    "b": [
+     "d6y",
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "gap2018",
+   "figure": "1.96",
+   "what": "D3 less D6, 2018, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2018"
+    ],
+    "b": [
+     "d6y",
+     "2018"
+    ]
+   }
+  },
+  {
+   "name": "gap2019",
+   "figure": "1.14",
+   "what": "D3 less D6, 2019, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2019"
+    ],
+    "b": [
+     "d6y",
+     "2019"
+    ]
+   }
+  },
+  {
+   "name": "gap2020",
+   "figure": "0.99",
+   "what": "D3 less D6, 2020, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2020"
+    ],
+    "b": [
+     "d6y",
+     "2020"
+    ]
+   }
+  },
+  {
+   "name": "gap2021",
+   "figure": "1.39",
+   "what": "D3 less D6, 2021, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2021"
+    ],
+    "b": [
+     "d6y",
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "gap2022",
+   "figure": "1.69",
+   "what": "D3 less D6, 2022, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2022"
+    ],
+    "b": [
+     "d6y",
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "gap2023",
+   "figure": "1.09",
+   "what": "D3 less D6, 2023, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2023"
+    ],
+    "b": [
+     "d6y",
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "gap2024",
+   "figure": "2.41",
+   "what": "D3 less D6, 2024, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2024"
+    ],
+    "b": [
+     "d6y",
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "gap2025",
+   "figure": "1.62",
+   "what": "D3 less D6, 2025, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2025"
+    ],
+    "b": [
+     "d6y",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "gap2026",
+   "figure": "0.69",
+   "what": "D3 less D6, 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3y",
+     "2026"
+    ],
+    "b": [
+     "d6y",
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "gapm01",
+   "figure": "1.31",
+   "what": "D3 less D6, month 01 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-01"
+    ],
+    "b": [
+     "d6m",
+     "2026-01"
+    ]
+   }
+  },
+  {
+   "name": "gapm02",
+   "figure": "1.19",
+   "what": "D3 less D6, month 02 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-02"
+    ],
+    "b": [
+     "d6m",
+     "2026-02"
+    ]
+   }
+  },
+  {
+   "name": "gapm03",
+   "figure": "1.07",
+   "what": "D3 less D6, month 03 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-03"
+    ],
+    "b": [
+     "d6m",
+     "2026-03"
+    ]
+   }
+  },
+  {
+   "name": "gapm04",
+   "figure": "0.83",
+   "what": "D3 less D6, month 04 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-04"
+    ],
+    "b": [
+     "d6m",
+     "2026-04"
+    ]
+   }
+  },
+  {
+   "name": "gapm05",
+   "figure": "0.65",
+   "what": "D3 less D6, month 05 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-05"
+    ],
+    "b": [
+     "d6m",
+     "2026-05"
+    ]
+   }
+  },
+  {
+   "name": "gapm06",
+   "figure": "0.55",
+   "what": "D3 less D6, month 06 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-06"
+    ],
+    "b": [
+     "d6m",
+     "2026-06"
+    ]
+   }
+  },
+  {
+   "name": "gapm07",
+   "figure": "0.34",
+   "what": "D3 less D6, month 07 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-07"
+    ],
+    "b": [
+     "d6m",
+     "2026-07"
+    ]
+   }
+  },
+  {
+   "name": "gapm08",
+   "figure": "0.42",
+   "what": "D3 less D6, month 08 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-08"
+    ],
+    "b": [
+     "d6m",
+     "2026-08"
+    ]
+   }
+  },
+  {
+   "name": "gapm09",
+   "figure": "0.40",
+   "what": "D3 less D6, month 09 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-09"
+    ],
+    "b": [
+     "d6m",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "name": "gapm10",
+   "figure": "0.43",
+   "what": "D3 less D6, month 10 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-10"
+    ],
+    "b": [
+     "d6m",
+     "2026-10"
+    ]
+   }
+  },
+  {
+   "name": "gapm11",
+   "figure": "0.42",
+   "what": "D3 less D6, month 11 of 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3m",
+     "2026-11"
+    ],
+    "b": [
+     "d6m",
+     "2026-11"
+    ]
+   }
+  },
+  {
+   "name": "mrev",
+   "figure": "27.20",
+   "what": "Montauk, RNG revenue for each MMBtu made, third quarter of 2026, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     41937,
+     "S25"
+    ],
+    "b": [
+     1542,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "mroy",
+   "figure": "5.56",
+   "what": "Montauk, royalties, transport and plant fuel for each MMBtu, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     8572,
+     "S25"
+    ],
+    "b": [
+     1542,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "mdep",
+   "figure": "4.56",
+   "what": "Montauk, depreciation, depletion and amortization for each MMBtu, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     7039,
+     "S25"
+    ],
+    "b": [
+     1542,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "mop",
+   "figure": "6.40",
+   "what": "Montauk, operating income of the RNG segment for each MMBtu, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     9864,
+     "S25"
+    ],
+    "b": [
+     1542,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "mcash",
+   "figure": "10.96",
+   "what": "the same before depreciation, USD",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "mop"
+    ],
+    "b": [
+     "mdep"
+    ]
+   }
+  },
+  {
+   "name": "rinmm",
+   "figure": "30.17",
+   "what": "RINs one MMBtu can earn, at Montauk's price, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     11.6935,
+     "S25"
+    ],
+    "b": [
+     2.58,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "agas",
+   "figure": "3.15",
+   "what": "Aemetis dairy, gas for each MMBtu sold, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     499,
+     "S39"
+    ],
+    "b": [
+     158.2,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "arin",
+   "figure": "21.22",
+   "what": "Aemetis dairy, RINs for each MMBtu sold, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     3357,
+     "S39"
+    ],
+    "b": [
+     158.2,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "alcfs",
+   "figure": "12.74",
+   "what": "Aemetis dairy, California credits for each MMBtu sold, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     2016,
+     "S39"
+    ],
+    "b": [
+     158.2,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "arev",
+   "figure": "37.12",
+   "what": "Aemetis dairy, revenue from customers for each MMBtu sold, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     5872,
+     "S39"
+    ],
+    "b": [
+     158.2,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "acost",
+   "figure": "33.40",
+   "what": "Aemetis dairy, cost of goods sold for each MMBtu sold, USD",
+   "how": "(a-g)/b",
+   "in": {
+    "a": [
+     25923,
+     "S39"
+    ],
+    "g": [
+     20639,
+     "S39"
+    ],
+    "b": [
+     158.2,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "amar",
+   "figure": "3.72",
+   "what": "Aemetis dairy, revenue less cost of goods sold before the tax credit, for each MMBtu, USD",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "arev"
+    ],
+    "b": [
+     "acost"
+    ]
+   }
+  },
+  {
+   "name": "aown",
+   "figure": "9.1",
+   "what": "Aemetis dairy, tax credit of the quarter without the catch-up, USD million",
+   "how": "a/1000-b",
+   "in": {
+    "a": [
+     20051,
+     "S39"
+    ],
+    "b": [
+     11.0,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "acred",
+   "figure": "57.21",
+   "what": "the same for each MMBtu sold, USD",
+   "how": "1000*a/b",
+   "in": {
+    "a": [
+     "aown"
+    ],
+    "b": [
+     158.2,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "lcper",
+   "figure": "0.176",
+   "what": "Aemetis dairy, California credits for each MMBtu sold",
+   "how": "a/b",
+   "in": {
+    "a": [
+     27.8,
+     "S38"
+    ],
+    "b": [
+     158.2,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "fair",
+   "figure": "44",
+   "what": "WM Fairless, cost for each MMBtu a year, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     131,
+     "S123"
+    ],
+    "b": [
+     3,
+     "S123"
+    ]
+   }
+  },
+  {
+   "name": "simi",
+   "figure": "45",
+   "what": "WM Simi Valley, cost for each MMBtu a year, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     100,
+     "S72"
+    ],
+    "b": [
+     2.2,
+     "S72"
+    ]
+   }
+  },
+  {
+   "name": "bowlo",
+   "figure": "65",
+   "what": "Montauk Bowerman, low cost for each MMBtu a year, USD",
+   "how": "1000000*a/(b*c)",
+   "in": {
+    "a": [
+     85,
+     "S25"
+    ],
+    "b": [
+     3600,
+     "S25"
+    ],
+    "c": [
+     365,
+     "days in a year"
+    ]
+   }
+  },
+  {
+   "name": "bowhi",
+   "figure": "72",
+   "what": "the same, high cost, USD",
+   "how": "1000000*a/(b*c)",
+   "in": {
+    "a": [
+     95,
+     "S25"
+    ],
+    "b": [
+     3600,
+     "S25"
+    ],
+    "c": [
+     365,
+     "days in a year"
+    ]
+   }
+  },
+  {
+   "name": "tullo",
+   "figure": "46",
+   "what": "Montauk Tulsa, low cost for each MMBtu a year, USD",
+   "how": "1000000*a/(b*c)",
+   "in": {
+    "a": [
+     25,
+     "S25"
+    ],
+    "b": [
+     1500,
+     "S25"
+    ],
+    "c": [
+     365,
+     "days in a year"
+    ]
+   }
+  },
+  {
+   "name": "tulhi",
+   "figure": "64",
+   "what": "the same, high cost, USD",
+   "how": "1000000*a/(b*c)",
+   "in": {
+    "a": [
+     35,
+     "S25"
+    ],
+    "b": [
+     1500,
+     "S25"
+    ],
+    "c": [
+     365,
+     "days in a year"
+    ]
+   }
+  },
+  {
+   "name": "rumlo",
+   "figure": "26",
+   "what": "Montauk Rumpke, low cost for each MMBtu a year, USD",
+   "how": "1000000*a/(b*c)",
+   "in": {
+    "a": [
+     70,
+     "S25"
+    ],
+    "b": [
+     7500,
+     "S25"
+    ],
+    "c": [
+     365,
+     "days in a year"
+    ]
+   }
+  },
+  {
+   "name": "rumhi",
+   "figure": "33",
+   "what": "the same, high cost, USD",
+   "how": "1000000*a/(b*c)",
+   "in": {
+    "a": [
+     90,
+     "S25"
+    ],
+    "b": [
+     7500,
+     "S25"
+    ],
+    "c": [
+     365,
+     "days in a year"
+    ]
+   }
+  },
+  {
+   "name": "sfork",
+   "figure": "262",
+   "what": "South Fork, cost for each MMBtu a year, USD",
+   "how": "8*a/b",
+   "in": {
+    "a": [
+     85,
+     "S119"
+    ],
+    "b": [
+     2.6,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "yrsl",
+   "figure": "4.0",
+   "what": "years of Montauk's margin before depreciation that cover Fairless's cost of one MMBtu a year",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "fair"
+    ],
+    "b": [
+     "mcash"
+    ]
+   }
+  },
+  {
+   "name": "opalplant",
+   "figure": "57",
+   "what": "OPAL, design intake turned into RNG, third quarter of 2026, percent",
+   "how": "a*b/100",
+   "in": {
+    "a": [
+     76.0,
+     "S31"
+    ],
+    "b": [
+     75.0,
+     "S31"
+    ]
+   }
+  },
+  {
+   "name": "opalint",
+   "figure": "36.1",
+   "what": "OPAL, a year's interest on the term loan at the effective rate, USD million",
+   "how": "a*b/100",
+   "in": {
+    "a": [
+     396.716,
+     "S33"
+    ],
+    "b": [
+     9.1,
+     "S33"
+    ]
+   }
+  },
+  {
+   "name": "opalmm",
+   "figure": "7.13",
+   "what": "the same for each MMBtu at the nine months' rate of output, USD",
+   "how": "a/(b/9*12)",
+   "in": {
+    "a": [
+     "opalint"
+    ],
+    "b": [
+     3.8,
+     "S33"
+    ]
+   }
+  },
+  {
+   "name": "disc1",
+   "figure": "91",
+   "what": "Clean Energy, price of its credits of USD 26.8 million, percent of face",
+   "how": "100*a/(b+c)",
+   "in": {
+    "a": [
+     24.3,
+     "S40"
+    ],
+    "b": [
+     26.0,
+     "S40"
+    ],
+    "c": [
+     0.8,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "disc2",
+   "figure": "90",
+   "what": "joint ventures' 45Z credits, percent of face",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     3.6,
+     "S40"
+    ],
+    "b": [
+     4.0,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "close",
+   "figure": "508.8",
+   "what": "paid at closing or drawn at the start in the three largest financings with an amount, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     155.0,
+     "S99"
+    ],
+    "b": [
+     120,
+     "S100"
+    ],
+    "c": [
+     233.8,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "repl",
+   "figure": "488.8",
+   "what": "of that, what repaid earlier money or went to the seller, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     155.0,
+     "S99"
+    ],
+    "b": [
+     100,
+     "S100"
+    ],
+    "c": [
+     233.8,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "replp",
+   "figure": "96",
+   "what": "the same, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "repl"
+    ],
+    "b": [
+     "close"
+    ]
+   }
+  },
+  {
+   "name": "psic",
+   "figure": "130",
+   "what": "Power Sustainable's two loans with an amount, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     85,
+     "S107"
+    ],
+    "b": [
+     45,
+     "S73"
+    ]
+   }
+  },
+  {
+   "name": "hasi",
+   "figure": "600",
+   "what": "HASI, commitments with an amount in the year, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     400.0,
+     "S82"
+    ],
+    "b": [
+     200.0,
+     "S99"
+    ]
+   }
+  },
+  {
+   "name": "neoeq",
+   "figure": "1,333",
+   "what": "Neogenyx, all the equity at HASI's price, USD million",
+   "how": "a/0.3",
+   "in": {
+    "a": [
+     400.0,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "neodebt",
+   "figure": "467",
+   "what": "enterprise value less that equity, USD million",
+   "how": "1000*a-b",
+   "in": {
+    "a": [
+     1.8,
+     "S86"
+    ],
+    "b": [
+     "neoeq"
+    ]
+   }
+  },
+  {
+   "name": "lcbank",
+   "figure": "20",
+   "what": "fall of California's bank of credits in the year to June 2026, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     34.8,
+     "S42"
+    ],
+    "b": [
+     43.4,
+     "S43"
+    ]
+   }
+  },
+  {
+   "name": "cagr",
+   "figure": "23",
+   "what": "growth of all natural gas used in California's vehicles, 2019 to 2024, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     374.4,
+     "S106"
+    ],
+    "b": [
+     305.0,
+     "S106"
+    ]
+   }
+  },
+  {
+   "name": "wmrin",
+   "figure": "9",
+   "what": "fall of WM's price for its federal credits on a year before, percent",
+   "how": "100*(1-a/b)",
+   "in": {
+    "a": [
+     2.32,
+     "S45"
+    ],
+    "b": [
+     2.56,
+     "S45"
+    ]
+   }
+  },
+  {
+   "name": "mrinup",
+   "figure": "13",
+   "what": "rise of Montauk's price for its RINs on a year before, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     2.58,
+     "S25"
+    ],
+    "b": [
+     2.29,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "rngmm25",
+   "figure": "103",
+   "what": "the gas behind the RNG RINs of 2025, million MMBtu",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "rng25"
+    ],
+    "b": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "capuse",
+   "figure": "46",
+   "what": "the same, percent of the plants' yearly capacity",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "rngmm25"
+    ],
+    "b": [
+     226,
+     "S118"
+    ]
+   }
+  },
+  {
+   "name": "face",
+   "figure": "26.8",
+   "what": "face value of the credits Clean Energy itself sold, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     26.0,
+     "S40"
+    ],
+    "b": [
+     0.8,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "mcb",
+   "figure": "16.23",
+   "what": "Montauk, costs of the RNG segment before depreciation for each MMBtu, USD",
+   "how": "(a-d)/b",
+   "in": {
+    "a": [
+     32073,
+     "S25"
+    ],
+    "d": [
+     7039,
+     "S25"
+    ],
+    "b": [
+     1542,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "adep",
+   "figure": "7.69",
+   "what": "Aemetis dairy, depreciation and amortization for each MMBtu sold, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     1216,
+     "S39"
+    ],
+    "b": [
+     158.2,
+     "S39"
+    ]
+   }
+  },
+  {
+   "name": "acb",
+   "figure": "25.71",
+   "what": "Aemetis dairy, cost of goods sold before all of that depreciation, USD an MMBtu",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "acost"
+    ],
+    "b": [
+     "adep"
+    ]
+   }
+  },
+  {
+   "name": "acash",
+   "figure": "11.40",
+   "what": "Aemetis dairy, margin before depreciation and before the tax credit, USD an MMBtu",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "amar"
+    ],
+    "b": [
+     "adep"
+    ]
+   }
+  },
+  {
+   "name": "rinper",
+   "figure": "9.0",
+   "what": "Montauk, RINs sold for each MMBtu made, third quarter of 2026",
+   "how": "a/b",
+   "in": {
+    "a": [
+     13927,
+     "S25"
+    ],
+    "b": [
+     1542,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "rinrev",
+   "figure": "23.30",
+   "what": "Montauk, RIN sales for each MMBtu made at its average price, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "rinper"
+    ],
+    "b": [
+     2.58,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "beven2",
+   "figure": "0.71",
+   "what": "the fall in the RIN price that takes the whole operating income of the RNG plants at the RINs sold, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     9864,
+     "S25"
+    ],
+    "b": [
+     13927,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "tenc",
+   "figure": "0.90",
+   "what": "what ten cents on the RIN is worth for each MMBtu made, USD",
+   "how": "0.1*a",
+   "in": {
+    "a": [
+     "rinper"
+    ]
+   }
+  },
+  {
+   "name": "epadrop",
+   "figure": "0.20",
+   "what": "EPA's mean of the third quarter less its week of 23 November 2026, USD a RIN",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "d3q",
+     "2026-Q3"
+    ],
+    "b": [
+     "d3w",
+     "2026-11-23"
+    ]
+   }
+  },
+  {
+   "name": "epahit",
+   "figure": "1.80",
+   "what": "that fall for each MMBtu Montauk made, USD",
+   "how": "a*b",
+   "in": {
+    "a": [
+     "epadrop"
+    ],
+    "b": [
+     "rinper"
+    ]
+   }
+  },
+  {
+   "name": "mho",
+   "figure": "5.08",
+   "what": "Montauk, head office and other operating loss for each MMBtu of RNG made, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     7838,
+     "S25"
+    ],
+    "b": [
+     1542,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "epad",
+   "figure": "33",
+   "what": "EPA's estimate of the credit on dairy manure gas, USD an MMBtu",
+   "how": "a*b",
+   "in": {
+    "a": [
+     4.11,
+     "S106"
+    ],
+    "b": [
+     8,
+     "S108"
+    ]
+   }
+  },
+  {
+   "name": "epal",
+   "figure": "3.8",
+   "what": "EPA's estimate of the credit on landfill gas, USD an MMBtu",
+   "how": "a*b",
+   "in": {
+    "a": [
+     0.47,
+     "S106"
+    ],
+    "b": [
+     8,
+     "S108"
+    ]
+   }
+  },
+  {
+   "name": "yrsd2",
+   "figure": "17",
+   "what": "years of Aemetis' margin before depreciation and tax credit that cover the first",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sfmlo"
+    ],
+    "b": [
+     "acash"
+    ]
+   }
+  },
+  {
+   "name": "yrsdc2",
+   "figure": "2.8",
+   "what": "years of that margin and the quarter's own tax credit that cover the first",
+   "how": "a/(b+c)",
+   "in": {
+    "a": [
+     "sfmlo"
+    ],
+    "b": [
+     "acash"
+    ],
+    "c": [
+     "acred"
+    ]
+   }
+  },
+  {
+   "name": "dzup",
+   "figure": "88.8",
+   "what": "rise of diesel from 12 January to 21 September 2026, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "dzw",
+     "2026-09-21"
+    ],
+    "b": [
+     "dzw",
+     "2026-01-12"
+    ]
+   }
+  },
+  {
+   "name": "ceq3",
+   "figure": "11.1",
+   "what": "growth of all fuel Clean Energy sold, third quarter of 2026 on 2025, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     85.1,
+     "S37"
+    ],
+    "b": [
+     76.6,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "neox",
+   "figure": "26",
+   "what": "Neogenyx, enterprise value over the segment's adjusted EBITDA of 2025, times",
+   "how": "1000000*a/b",
+   "in": {
+    "a": [
+     1.8,
+     "S86"
+    ],
+    "b": [
+     69063,
+     "S34"
+    ]
+   }
+  },
+  {
+   "name": "maas",
+   "figure": "48.0",
+   "what": "paid by Clean Energy into the Maas projects so far, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     12.0,
+     "S40"
+    ],
+    "b": [
+     36.0,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "fortdrawn",
+   "figure": "154.8",
+   "what": "OPAL, preferred stock facility drawn by 30 September 2026, USD million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     180,
+     "S100"
+    ],
+    "b": [
+     25.2,
+     "S31"
+    ]
+   }
+  },
+  {
+   "name": "fortlate",
+   "figure": "34.8",
+   "what": "of that, drawn after closing, USD million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "fortdrawn"
+    ],
+    "b": [
+     120,
+     "S100"
+    ]
+   }
+  },
+  {
+   "name": "replall",
+   "figure": "80",
+   "what": "older money or sellers, percent of the closings with the later draws counted in",
+   "how": "100*a/(b+c+d)",
+   "in": {
+    "a": [
+     "repl"
+    ],
+    "b": [
+     "close"
+    ],
+    "c": [
+     "fortlate"
+    ],
+    "d": [
+     66.0,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "aemx2",
+   "figure": "2.0",
+   "what": "Aemetis Biogas, redemption price over four times the third quarter's sales and own tax credit, times",
+   "how": "a/(4*(b/1000+c))",
+   "in": {
+    "a": [
+     117.3,
+     "S39"
+    ],
+    "b": [
+     5872,
+     "S39"
+    ],
+    "c": [
+     "aown"
+    ]
+   }
+  },
+  {
+   "name": "sepall26",
+   "figure": "1,000.8",
+   "what": "D3 RINs of 2026 separated for any reason, EPA file of November 2026, million: made less cancelled less still tied to gas",
+   "how": "(m-r-l-u)/1000000",
+   "in": {
+    "m": [
+     1290777387,
+     "S201"
+    ],
+    "r": [
+     70532302,
+     "S201"
+    ],
+    "l": [
+     8181092,
+     "S201"
+    ],
+    "u": [
+     211226931,
+     "S201"
+    ]
+   }
+  },
+  {
+   "name": "sepall25o",
+   "figure": "876.6",
+   "what": "the same of 2025, file of November 2025, million",
+   "how": "(m-r-l-u)/1000000",
+   "in": {
+    "m": [
+     1068468472,
+     "S210"
+    ],
+    "r": [
+     3036699,
+     "S210"
+    ],
+    "l": [
+     8996,
+     "S210"
+    ],
+    "u": [
+     188788834,
+     "S210"
+    ]
+   }
+  },
+  {
+   "name": "sepall25",
+   "figure": "1,205.3",
+   "what": "the same of 2025, file of November 2026, million",
+   "how": "(m-r-l-u)/1000000",
+   "in": {
+    "m": [
+     1291640381,
+     "S201"
+    ],
+    "r": [
+     85227021,
+     "S201"
+    ],
+    "l": [
+     472882,
+     "S201"
+    ],
+    "u": [
+     673292,
+     "S201"
+    ]
+   }
+  },
+  {
+   "name": "usegr",
+   "figure": "14.2",
+   "what": "growth of D3 RINs separated as transportation fuel, same files, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     922011038,
+     "S200"
+    ],
+    "b": [
+     807427044,
+     "S208"
+    ]
+   }
+  },
+  {
+   "name": "allgr",
+   "figure": "14.2",
+   "what": "growth of D3 RINs separated for any reason, same files, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "sepall26"
+    ],
+    "b": [
+     "sepall25o"
+    ]
+   }
+  },
+  {
+   "name": "sh25o",
+   "figure": "82.0",
+   "what": "share of the RINs made that had been separated, 2025 in November 2025, percent",
+   "how": "100*a/(b/1000000)",
+   "in": {
+    "a": [
+     "sepall25o"
+    ],
+    "b": [
+     1068468472,
+     "S209"
+    ]
+   }
+  },
+  {
+   "name": "sh25",
+   "figure": "93.3",
+   "what": "the same, 2025 in November 2026, percent",
+   "how": "100*a/(b/1000000)",
+   "in": {
+    "a": [
+     "sepall25"
+    ],
+    "b": [
+     1291640381,
+     "S201"
+    ]
+   }
+  },
+  {
+   "name": "sh26",
+   "figure": "77.5",
+   "what": "the same, 2026 in November 2026, percent",
+   "how": "100*a/(b/1000000)",
+   "in": {
+    "a": [
+     "sepall26"
+    ],
+    "b": [
+     1290777387,
+     "S201"
+    ]
+   }
+  },
+  {
+   "name": "wait26",
+   "figure": "219.4",
+   "what": "D3 RINs of 2026 still tied to gas, November 2026, million",
+   "how": "(l+u)/1000000",
+   "in": {
+    "l": [
+     8181092,
+     "S201"
+    ],
+    "u": [
+     211226931,
+     "S201"
+    ]
+   }
+  },
+  {
+   "name": "wait25o",
+   "figure": "122.7",
+   "what": "the same of 2025, November 2025, million: locked and available of both of its lines",
+   "how": "(l+u+k-w)/1000000",
+   "in": {
+    "l": [
+     8996,
+     "S210"
+    ],
+    "u": [
+     188788834,
+     "S210"
+    ],
+    "k": [
+     7461994,
+     "S210"
+    ],
+    "w": [
+     73524965,
+     "S210"
+    ]
+   }
+  },
+  {
+   "name": "wait25",
+   "figure": "1.1",
+   "what": "the same of 2025, November 2026, million",
+   "how": "(l+u)/1000000",
+   "in": {
+    "l": [
+     472882,
+     "S201"
+    ],
+    "u": [
+     673292,
+     "S201"
+    ]
+   }
+  },
+  {
+   "name": "rest25",
+   "figure": "328.6",
+   "what": "D3 RINs of 2025 separated after the file of November 2025, million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "sepall25"
+    ],
+    "b": [
+     "sepall25o"
+    ]
+   }
+  },
+  {
+   "name": "prop",
+   "figure": "1,376.0",
+   "what": "2026 if it grows in the same proportion as 2025 after November, million",
+   "how": "a*b/c",
+   "in": {
+    "a": [
+     "sepall26"
+    ],
+    "b": [
+     "sepall25"
+    ],
+    "c": [
+     "sepall25o"
+    ]
+   }
+  },
+  {
+   "name": "propov",
+   "figure": "16",
+   "what": "that less the requirement, million",
+   "how": "a-1000*r",
+   "in": {
+    "a": [
+     "prop"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "same",
+   "figure": "1,329.5",
+   "what": "2026 if it adds the same number as 2025 after November, million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sepall26"
+    ],
+    "b": [
+     "rest25"
+    ]
+   }
+  },
+  {
+   "name": "samesh",
+   "figure": "31",
+   "what": "the requirement less that, million",
+   "how": "1000*r-a",
+   "in": {
+    "a": [
+     "same"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "needgr",
+   "figure": "12.8",
+   "what": "requirement of 2026 over what 2025 came to, percent",
+   "how": "100*(1000*r/a-1)",
+   "in": {
+    "a": [
+     "sepall25"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "need27",
+   "figure": "18.6",
+   "what": "requirement of 2027 over what 2025 came to, percent",
+   "how": "100*(1000*r/a-1)",
+   "in": {
+    "a": [
+     "sepall25"
+    ],
+    "r": [
+     1.43,
+     "S22"
+    ]
+   }
+  },
+  {
+   "name": "u25q2",
+   "figure": "255.4",
+   "what": "RINs of 2025 separated as transportation fuel, added in April to June, million",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     341789051,
+     "S212"
+    ],
+    "b": [
+     86341478,
+     "S213"
+    ]
+   }
+  },
+  {
+   "name": "u26q2",
+   "figure": "299.2",
+   "what": "the same of 2026, April to June, million",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     417039311,
+     "S204"
+    ],
+    "b": [
+     117796127,
+     "S205"
+    ]
+   }
+  },
+  {
+   "name": "u25q3",
+   "figure": "277.6",
+   "what": "RINs of 2025 separated as transportation fuel, added in July to September, million",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     619408736,
+     "S211"
+    ],
+    "b": [
+     341789051,
+     "S212"
+    ]
+   }
+  },
+  {
+   "name": "u26q3",
+   "figure": "317.3",
+   "what": "the same of 2026, July to September, million",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     734350683,
+     "S203"
+    ],
+    "b": [
+     417039311,
+     "S204"
+    ]
+   }
+  },
+  {
+   "name": "u25q4",
+   "figure": "188.0",
+   "what": "RINs of 2025 separated as transportation fuel, added in October and November, million",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     807427044,
+     "S208"
+    ],
+    "b": [
+     619408736,
+     "S211"
+    ]
+   }
+  },
+  {
+   "name": "u26q4",
+   "figure": "187.7",
+   "what": "the same of 2026, October and November, million",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     922011038,
+     "S200"
+    ],
+    "b": [
+     734350683,
+     "S203"
+    ]
+   }
+  },
+  {
+   "name": "uq1",
+   "figure": "36.4",
+   "what": "change on a year, separated as transportation fuel, January to March, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     117796127,
+     "S205"
+    ],
+    "b": [
+     86341478,
+     "S213"
+    ]
+   }
+  },
+  {
+   "name": "uq2",
+   "figure": "17.1",
+   "what": "change on a year, April to June, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "u26q2"
+    ],
+    "b": [
+     "u25q2"
+    ]
+   }
+  },
+  {
+   "name": "uq3",
+   "figure": "14.3",
+   "what": "change on a year, July to September, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "u26q3"
+    ],
+    "b": [
+     "u25q3"
+    ]
+   }
+  },
+  {
+   "name": "uq4",
+   "figure": "-0.2",
+   "what": "change on a year, October and November, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "u26q4"
+    ],
+    "b": [
+     "u25q4"
+    ]
+   }
+  },
+  {
+   "name": "m25q1",
+   "figure": "265.9",
+   "what": "D3 RINs made in January to March 2025, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "gm",
+     "2025-01"
+    ],
+    "b": [
+     "gm",
+     "2025-02"
+    ],
+    "c": [
+     "gm",
+     "2025-03"
+    ]
+   }
+  },
+  {
+   "name": "m26q1",
+   "figure": "339.2",
+   "what": "D3 RINs made in January to March 2026, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "gm",
+     "2026-01"
+    ],
+    "b": [
+     "gm",
+     "2026-02"
+    ],
+    "c": [
+     "gm",
+     "2026-03"
+    ]
+   }
+  },
+  {
+   "name": "mq1",
+   "figure": "27.6",
+   "what": "change on a year, D3 RINs made, January to March, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "m26q1"
+    ],
+    "b": [
+     "m25q1"
+    ]
+   }
+  },
+  {
+   "name": "m25q2",
+   "figure": "331.4",
+   "what": "D3 RINs made in April to June 2025, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "gm",
+     "2025-04"
+    ],
+    "b": [
+     "gm",
+     "2025-05"
+    ],
+    "c": [
+     "gm",
+     "2025-06"
+    ]
+   }
+  },
+  {
+   "name": "m26q2",
+   "figure": "385.5",
+   "what": "D3 RINs made in April to June 2026, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "gm",
+     "2026-04"
+    ],
+    "b": [
+     "gm",
+     "2026-05"
+    ],
+    "c": [
+     "gm",
+     "2026-06"
+    ]
+   }
+  },
+  {
+   "name": "mq2",
+   "figure": "16.3",
+   "what": "change on a year, D3 RINs made, April to June, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "m26q2"
+    ],
+    "b": [
+     "m25q2"
+    ]
+   }
+  },
+  {
+   "name": "m25q3",
+   "figure": "350.8",
+   "what": "D3 RINs made in July to September 2025, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "gm",
+     "2025-07"
+    ],
+    "b": [
+     "gm",
+     "2025-08"
+    ],
+    "c": [
+     "gm",
+     "2025-09"
+    ]
+   }
+  },
+  {
+   "name": "m26q3",
+   "figure": "407.3",
+   "what": "D3 RINs made in July to September 2026, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "gm",
+     "2026-07"
+    ],
+    "b": [
+     "gm",
+     "2026-08"
+    ],
+    "c": [
+     "gm",
+     "2026-09"
+    ]
+   }
+  },
+  {
+   "name": "mq3",
+   "figure": "16.1",
+   "what": "change on a year, D3 RINs made, July to September, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "m26q3"
+    ],
+    "b": [
+     "m25q3"
+    ]
+   }
+  },
+  {
+   "name": "ggeepa",
+   "figure": "767",
+   "what": "RNG in vehicles in 2025 by the RINs separated as transportation fuel, million GGE",
+   "how": "8*a/1000000/b",
+   "in": {
+    "a": [
+     1121705501,
+     "S200"
+    ],
+    "b": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "ggeeia",
+   "figure": "537",
+   "what": "all gas in vehicles in 2025 by EIA, million GGE",
+   "how": "8*v*h/1000",
+   "in": {
+    "v": [
+     "vf",
+     "2025"
+    ],
+    "h": [
+     "hc",
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "eiaout",
+   "figure": "361",
+   "what": "natural gas EIA counts in vehicles outside California in 2024, million ethanol-equivalent gallons",
+   "how": "(a-b)*h/1000*r",
+   "in": {
+    "a": [
+     "vf",
+     "2024"
+    ],
+    "b": [
+     "vca",
+     "2024"
+    ],
+    "h": [
+     "hc",
+     "2024"
+    ],
+    "r": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "step",
+   "figure": "154.7",
+   "what": "RINs from what 2025 came to up to the requirement of 2026, million",
+   "how": "1000*r-a",
+   "in": {
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "a": [
+     "sepall25"
+    ]
+   }
+  },
+  {
+   "name": "stepgge",
+   "figure": "106",
+   "what": "the same as gas, million GGE",
+   "how": "8*a/b",
+   "in": {
+    "a": [
+     "step"
+    ],
+    "b": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "steptr",
+   "figure": "10,900",
+   "what": "trucks whose yearly fuel that is",
+   "how": "1000000*a/b",
+   "in": {
+    "a": [
+     "stepgge"
+    ],
+    "b": [
+     "truckuse"
+    ]
+   }
+  },
+  {
+   "name": "addgge",
+   "figure": "78",
+   "what": "rise of EPA's count for vehicles to the end of November, million GGE",
+   "how": "8*(a-b)/1000000/r",
+   "in": {
+    "a": [
+     922011038,
+     "S200"
+    ],
+    "b": [
+     807427044,
+     "S208"
+    ],
+    "r": [
+     11.6935,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "gwless",
+   "figure": "2,025",
+   "what": "Montauk, loss before tax of the third quarter without GreenWave, USD thousand",
+   "how": "a-b",
+   "in": {
+    "a": [
+     2637,
+     "S25"
+    ],
+    "b": [
+     612,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "outsh",
+   "figure": "11.4",
+   "what": "outlets' share of Montauk's RINs, nine months of 2026, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     5224,
+     "S25"
+    ],
+    "b": [
+     45886,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "outsh25",
+   "figure": "13.6",
+   "what": "the same, nine months of 2025, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     4288,
+     "S25"
+    ],
+    "b": [
+     31570,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "opalnet",
+   "figure": "53.4",
+   "what": "OPAL, drawn less repaid in nine months, USD million",
+   "how": "(a-b)/1000",
+   "in": {
+    "a": [
+     128382,
+     "S33"
+    ],
+    "b": [
+     74958,
+     "S33"
+    ]
+   }
+  },
+  {
+   "name": "commit",
+   "figure": "780",
+   "what": "committed in the three largest financings with a stated use, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     400.0,
+     "S82"
+    ],
+    "b": [
+     200.0,
+     "S99"
+    ],
+    "c": [
+     180,
+     "S100"
+    ]
+   }
+  },
+  {
+   "name": "waga",
+   "figure": "3.1",
+   "what": "what seven new Waga plants could make in a year, million MMBtu",
+   "how": "(3*a+2*b+c+d)/1000",
+   "in": {
+    "a": [
+     610,
+     "S187"
+    ],
+    "b": [
+     407,
+     "S184"
+    ],
+    "c": [
+     203,
+     "S15"
+    ],
+    "d": [
+     205.0,
+     "S207"
+    ]
+   }
+  },
+  {
+   "name": "made9",
+   "figure": "1,131.9",
+   "what": "D3 RINs made in January to September 2026, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "m26q1"
+    ],
+    "b": [
+     "m26q2"
+    ],
+    "c": [
+     "m26q3"
+    ]
+   }
+  },
+  {
+   "name": "made925",
+   "figure": "948.1",
+   "what": "the same of 2025, million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     "m25q1"
+    ],
+    "b": [
+     "m25q2"
+    ],
+    "c": [
+     "m25q3"
+    ]
+   }
+  },
+  {
+   "name": "made9gr",
+   "figure": "19.4",
+   "what": "change on a year, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "made9"
+    ],
+    "b": [
+     "made925"
+    ]
+   }
+  },
+  {
+   "name": "use9gr",
+   "figure": "18.6",
+   "what": "RINs separated as transportation fuel, nine months, change on a year, percent",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     734350683,
+     "S203"
+    ],
+    "b": [
+     619408736,
+     "S211"
+    ]
+   }
+  },
+  {
+   "name": "short25",
+   "figure": "4.7",
+   "what": "requirement of 2025 less what was separated in the end, million",
+   "how": "1000*r-a",
+   "in": {
+    "r": [
+     1.21,
+     "S22"
+    ],
+    "a": [
+     "sepall25"
+    ]
+   }
+  },
+  {
+   "name": "l2g",
+   "figure": "94",
+   "what": "Land2Gas, net proceeds over the face of its credits, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     21550,
+     "S33"
+    ],
+    "b": [
+     22926,
+     "S33"
+    ]
+   }
+  },
+  {
+   "name": "d3free",
+   "figure": "95",
+   "what": "D3 RINs of 2025 that exempted small refineries need not retire, million: the exempt fuel times the D3 standard",
+   "how": "1000*g*s/100",
+   "in": {
+    "g": [
+     13.38,
+     "S47"
+    ],
+    "s": [
+     0.71,
+     "S93"
+    ]
+   }
+  },
+  {
+   "name": "d3left",
+   "figure": "108",
+   "what": "D3 RINs free after what was put off, million: never owed because of exemptions, less the shortfall of 2025, plus what EPA counts as left of 2024 after deferrals",
+   "how": "a-b+c/1000000",
+   "in": {
+    "a": [
+     "d3free"
+    ],
+    "b": [
+     "short25"
+    ],
+    "c": [
+     17318049,
+     "S106"
+    ]
+   }
+  },
+  {
+   "name": "propleft",
+   "figure": "124",
+   "what": "2026 against its requirement, the same proportion, with what is free of earlier years, million",
+   "how": "p-1000*r+l",
+   "in": {
+    "p": [
+     "prop"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "l": [
+     "d3left"
+    ]
+   }
+  },
+  {
+   "name": "sameleft",
+   "figure": "77",
+   "what": "the same, by the same number of RINs, million",
+   "how": "p-1000*r+l",
+   "in": {
+    "p": [
+     "same"
+    ],
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "l": [
+     "d3left"
+    ]
+   }
+  },
+  {
+   "name": "ex26proj",
+   "figure": "7.55",
+   "what": "fuel EPA assumes exempt in each of 2026 and 2027, billion gallons",
+   "how": "a+b",
+   "in": {
+    "a": [
+     4.35,
+     "S93"
+    ],
+    "b": [
+     3.2,
+     "S93"
+    ]
+   }
+  },
+  {
+   "name": "ex26",
+   "figure": "46",
+   "what": "D3 RINs the need of 2026 would fall by if as much fuel were exempt as in 2025, million",
+   "how": "1000*(g-p)*s/100",
+   "in": {
+    "g": [
+     13.38,
+     "S47"
+    ],
+    "p": [
+     "ex26proj"
+    ],
+    "s": [
+     0.79,
+     "S47"
+    ]
+   }
+  },
+  {
+   "name": "bevenp",
+   "figure": "27",
+   "what": "the fall that takes the whole operating income of the RNG plants, percent of Montauk's price",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "beven2"
+    ],
+    "b": [
+     2.58,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "epadropp",
+   "figure": "8",
+   "what": "the fall since the third quarter by EPA's averages, percent",
+   "how": "100*d/q",
+   "in": {
+    "d": [
+     "epadrop"
+    ],
+    "q": [
+     "d3q",
+     "2026-Q3"
+    ]
+   }
+  },
+  {
+   "name": "epahitp",
+   "figure": "28",
+   "what": "what that takes of the operating income of Montauk's RNG plants, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "epahit"
+    ],
+    "b": [
+     "mop"
+    ]
+   }
+  },
+  {
+   "name": "ocred9",
+   "figure": "4.7",
+   "what": "OPAL, tax credit for each MMBtu made, nine months of 2026, USD",
+   "how": "a/b",
+   "in": {
+    "a": [
+     18,
+     "S33"
+    ],
+    "b": [
+     3.8,
+     "S33"
+    ]
+   }
+  },
+  {
+   "name": "sfm_lo",
+   "figure": "4",
+   "what": "South Fork's cost for each MMBtu a year over the dearest of Montauk's, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sfork"
+    ],
+    "b": [
+     "bowhi"
+    ]
+   }
+  },
+  {
+   "name": "sfm_hi",
+   "figure": "10",
+   "what": "the same over the cheapest of Montauk's, times",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sfork"
+    ],
+    "b": [
+     "rumlo"
+    ]
+   }
+  },
+  {
+   "name": "oldonly",
+   "figure": "313",
+   "what": "paid at closing to lenders and an earlier investor alone, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     155.0,
+     "S99"
+    ],
+    "b": [
+     100,
+     "S100"
+    ],
+    "c": [
+     57.9,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "restsep",
+   "figure": "69",
+   "what": "D3 RINs of 2026 separated on receipt by a refiner, on blending or by designation, million",
+   "how": "(a+b+c)/1000000",
+   "in": {
+    "a": [
+     62300891,
+     "S200"
+    ],
+    "b": [
+     5968091,
+     "S200"
+    ],
+    "c": [
+     857428,
+     "S200"
+    ]
+   }
+  },
+  {
+   "name": "usable25",
+   "figure": "134.4",
+   "what": "D3 RINs of 2025 separated and not retired, EPA file of November 2026, million: free and locked",
+   "how": "(u+l)/1000000",
+   "in": {
+    "u": [
+     133980518,
+     "S201"
+    ],
+    "l": [
+     392422,
+     "S201"
+    ]
+   }
+  },
+  {
+   "name": "deferred",
+   "figure": "27",
+   "what": "what that leaves for new deferrals and waiver credits, million",
+   "how": "a-b",
+   "in": {
+    "a": [
+     "usable25"
+    ],
+    "b": [
+     "d3left"
+    ]
+   }
+  },
+  {
+   "name": "wait4",
+   "figure": "79",
+   "what": "rise of the stock of RINs waiting, November 2026 on November 2025, percent (about four fifths)",
+   "how": "100*(a/b-1)",
+   "in": {
+    "a": [
+     "wait26"
+    ],
+    "b": [
+     "wait25o"
+    ]
+   }
+  },
+  {
+   "name": "cecred",
+   "figure": "16.1",
+   "what": "45Z credit in the third quarter in the result of Clean Energy's dairy plants, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     6.9,
+     "S37"
+    ],
+    "b": [
+     9.2,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "celess",
+   "figure": "5.1",
+   "what": "loss of those plants without it, before interest, tax and depreciation, USD million",
+   "how": "a-b/1000",
+   "in": {
+    "a": [
+     "cecred"
+    ],
+    "b": [
+     10955,
+     "S37"
+    ]
+   }
+  },
+  {
+   "name": "bpout",
+   "figure": "41",
+   "what": "output of the six plants with bp in nine months, percent of a full year",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     3.4,
+     "S40"
+    ],
+    "b": [
+     8.2,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "sfout",
+   "figure": "50",
+   "what": "output of South Fork in nine months, percent of a full year (half)",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     1.3,
+     "S40"
+    ],
+    "b": [
+     2.6,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "sfnlo",
+   "figure": "62.9",
+   "what": "South Fork, cost less its investment tax credit after the cost of selling it, USD million",
+   "how": "a-b+c",
+   "in": {
+    "a": [
+     85,
+     "S119"
+    ],
+    "b": [
+     23.6,
+     "S40"
+    ],
+    "c": [
+     1.5,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "sfnhi",
+   "figure": "66.9",
+   "what": "the same with what went to the outside holder, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     "sfnlo"
+    ],
+    "b": [
+     4.0,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "sfmlo",
+   "figure": "194",
+   "what": "the first for each MMBtu a year, USD, at eight GGE to one MMBtu",
+   "how": "8*a/b",
+   "in": {
+    "a": [
+     "sfnlo"
+    ],
+    "b": [
+     2.6,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "sfmhi",
+   "figure": "206",
+   "what": "the second for each MMBtu a year, USD",
+   "how": "8*a/b",
+   "in": {
+    "a": [
+     "sfnhi"
+    ],
+    "b": [
+     2.6,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "yrsd3",
+   "figure": "18",
+   "what": "the same for the second",
+   "how": "a/b",
+   "in": {
+    "a": [
+     "sfmhi"
+    ],
+    "b": [
+     "acash"
+    ]
+   }
+  },
+  {
+   "name": "yrsdc3",
+   "figure": "3.0",
+   "what": "the same for the second",
+   "how": "a/(b+c)",
+   "in": {
+    "a": [
+     "sfmhi"
+    ],
+    "b": [
+     "acash"
+    ],
+    "c": [
+     "acred"
+    ]
+   }
+  },
+  {
+   "name": "sfown",
+   "figure": "12.7",
+   "what": "South Fork, RINs, California credits and 45Z of nine months, USD million",
+   "how": "a+b+c",
+   "in": {
+    "a": [
+     3.5,
+     "S40"
+    ],
+    "b": [
+     1.5,
+     "S40"
+    ],
+    "c": [
+     7.7,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "ownlo",
+   "figure": "3.7",
+   "what": "years at that pace that cover the first cost, before running costs",
+   "how": "a/(b/9*12)",
+   "in": {
+    "a": [
+     "sfnlo"
+    ],
+    "b": [
+     "sfown"
+    ]
+   }
+  },
+  {
+   "name": "ownhi",
+   "figure": "4.0",
+   "what": "the same for the second",
+   "how": "a/(b/9*12)",
+   "in": {
+    "a": [
+     "sfnhi"
+    ],
+    "b": [
+     "sfown"
+    ]
+   }
+  },
+  {
+   "name": "ownnlo",
+   "figure": "9.4",
+   "what": "the same without 45Z, first cost",
+   "how": "a/((b+c)/9*12)",
+   "in": {
+    "a": [
+     "sfnlo"
+    ],
+    "b": [
+     3.5,
+     "S40"
+    ],
+    "c": [
+     1.5,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "ownnhi",
+   "figure": "10.0",
+   "what": "the same without 45Z, second cost",
+   "how": "a/((b+c)/9*12)",
+   "in": {
+    "a": [
+     "sfnhi"
+    ],
+    "b": [
+     3.5,
+     "S40"
+    ],
+    "c": [
+     1.5,
+     "S40"
+    ]
+   }
+  }
+ ],
+ "counts": [],
+ "answers": [
+  {
+   "said": "No count of the year s sales was found",
+   "why": "The same search."
+  },
+  {
+   "said": "What is not known",
+   "why": "A heading. Each item under it was searched for in the passages of all the sources."
+  },
+  {
+   "said": "Amounts are in USD million No sum means that the page cited gives none",
+   "why": "The pages of S12, S23, S58, S61, S62, S68, S80, S85, S89, S98, S114 and S115 were searched whole for a dollar amount of the deal: the only amounts on them are other matters (assets under management, earlier loans, Divert's valuation)."
+  },
+  {
+   "said": "The largest commitment cited is UPS s",
+   "why": "The passages of S40, S8, S23, S68, S69 and S108 were searched for sums of GGE: UPS's 199 million is the largest; none says how much of it replaces other fuel."
+  }
+ ]
+}

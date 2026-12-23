@@ -228,8 +228,8 @@ services (UxC, TradeTech). I left them in, because the filing is the page we cit
    are what it sells. For the reports being written now, the editors look for each release on the company's own site instead.
    **Not done, for you:** the other cells stand, in the stores and in the reports already scored, LNG's among them. Thirteen more publishers
    allow reading but forbid copying without consent (the solar trade group SEIA, Vortexa and GridTracker's own site lead).
-   **I suggest:** (a) every release cell moves to the company's own page before 4 January, or goes; (b) you write to GridTracker, since the queue
-   report cannot do without it; (c) the rest goes. Until you answer I call no report fit to sell on this point alone. The drafts on the
+   **I suggest:** (a) every release cell moves to the company's own page before 4 January, or goes; (b) you write to GridTracker: the queue report's
+   last version is being written without its newsletter, and loses the slower exits of 2026 and the fall in offshore wind; (c) the rest goes. Until you answer I call no report fit to sell on this point alone. The drafts on the
    public branch still hold these figures, Kpler's too: say whether they should be taken out of it.
 
 ## Sources that need permission
