@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-21T18:22Z",
+ "written": "2026-12-22T18:13Z",
  "green_days": 0,
- "counted_to": "2026-12-20",
+ "counted_to": "2026-12-21",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -7626,6 +7626,121 @@
    "stale": [
     {
      "at": "2026-12-20T15:25",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-21": {
+   "rows": 719,
+   "failed": 8,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 485,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 101
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 7,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 65,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 1,
+     "runs": 66
+    },
+    "local:portable-laptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    },
+    "local:samueloldlaptop": {
+     "ok": 2,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 2
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-21T10:04",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git pull --rebase exit 1: committed here, not pushed"
+    },
+    {
+     "at": "2026-12-21T15:38",
+     "workflow": "daily prices",
+     "step": "portwatch",
+     "reason": "portwatch_chokepoint_transits: portwatch portwatch_chokepoint_transits FAILED, no output file written: RuntimeError: PortWatch chokepoint6 offset 0 failed after 4 attempts: RuntimeError(\"PortWatch err"
+    },
+    {
+     "at": "2026-12-21T15:40",
+     "workflow": "daily prices",
+     "step": "eia860",
+     "reason": "all: eia860 all FAILED, no output file written: RuntimeError: EIA-860M page HTTP 403"
+    },
+    {
+     "at": "2026-12-21T16:41",
+     "workflow": "daily prices",
+     "step": "policy_monitor_refresh",
+     "reason": "policy_monitor_refresh: FAILED for cpuc (recorded; the others ran): cpuc: not asked again today: the request failed: ConnectionError(MaxRetryError(\"HTTPSConnectionPool(host='apps.cpuc.ca.gov', p"
+    },
+    {
+     "at": "2026-12-21T17:46",
+     "workflow": "daily prices",
+     "step": "redivis_upload",
+     "reason": "FAIL price_board_peak_offpeak: RuntimeError: refused: 5,718 rows would shrink the rolling-window table below the 5,721 rows last uploaded (2026-12-20T16:33:02Z); if that is intended, --allow-shrink pr"
+    },
+    {
+     "at": "2026-12-21T18:18",
+     "workflow": "daily prices",
+     "step": "3-run failure streak",
+     "reason": "eia860 eia860m_operating_generators: failed the last 3 runs (20261219T151925Z, 20261220T150821Z, 20261221T154037Z); latest: RuntimeError: EIA-860M page HTTP 403"
+    },
+    {
+     "at": "2026-12-21T18:18",
+     "workflow": "daily prices",
+     "step": "3-run failure streak",
+     "reason": "eia860 eia860m_planned_generators: failed the last 3 runs (20261219T151925Z, 20261220T150821Z, 20261221T154037Z); latest: RuntimeError: EIA-860M page HTTP 403"
+    },
+    {
+     "at": "2026-12-21T18:18",
+     "workflow": "daily prices",
+     "step": "3-run failure streak",
+     "reason": "eia860 eia860m_retired_generators: failed the last 3 runs (20261219T151925Z, 20261220T150821Z, 20261221T154037Z); latest: RuntimeError: EIA-860M page HTTP 403"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-21T16:03",
      "workflow": "daily prices",
      "step": "ercot_as_prices",
      "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"

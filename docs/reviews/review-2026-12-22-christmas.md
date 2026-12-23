@@ -1,15 +1,40 @@
-# Christmas again: three stills to pick from
+# The Christmas film: two treatments to choose from
 
-Chain 980, 22 December 2026. Internal. Reading time: about four minutes. Nothing is posted, and there is no film until you pick.
+Chain 980, 22 December 2026, films added the same evening. Internal. Nothing is posted.
+
+**You picked still 1, the evening against a Sunday, for 24 December. The films are made. Choose how the map moves:**
+
+- **A, the evening crosses the country.** The color sweeps from the Atlantic to the Pacific, the way evening does. My choice: it needs no explaining and never stops moving.
+- **B, the count up.** One region at a time, from the smallest fall (Northwest, 6%) to the largest (Tennessee, 15%). It gives more time to read each number, and the largest comes last.
+
+Write A or B here or in a message: ____
+
+| For | A | B | Size |
+|---|---|---|---|
+| LinkedIn, square | [film](review-2026-12-22-christmas/christmas_evening_a_linkedin.mp4) | [film](review-2026-12-22-christmas/christmas_evening_b_linkedin.mp4) | 2160 x 2160 |
+| Instagram Reels, 9:16 | [film](review-2026-12-22-christmas/christmas_evening_a_reels.mp4) | [film](review-2026-12-22-christmas/christmas_evening_b_reels.mp4) | 1080 x 1920 |
+| X, square | [film](review-2026-12-22-christmas/christmas_evening_a_x.mp4) | [film](review-2026-12-22-christmas/christmas_evening_b_x.mp4) | 1080 x 1080 |
+| LinkedIn thumbnail | [one picture for both](review-2026-12-22-christmas/christmas_evening_thumb_linkedin.png) | the same | 2160 x 2160 |
+
+All of them are in `docs/reviews/review-2026-12-22-christmas/`.
+
+![The LinkedIn thumbnail](review-2026-12-22-christmas/christmas_evening_thumb_linkedin.png)
+
+**Two things to say in your post, because the picture no longer does:**
+- **These are past Christmases, 2019 to 2025,** the middle value for each region. It is not this year's.
+- **The Sunday is a December Sunday at the same temperature.**
+
+**What changed on the map.** Every name and number is clear of every border and of every other label, checked by a script and looked at 390 pixels wide. For that, California, the Carolinas and the Southeast now stand outside the map with a line, and Tennessee is written "Tenn.". The X film is the square again, in a lighter file. I tried 16:9 first: 40% of the frame was empty and the names were 6 pixels tall on a phone.
+
+**The source line, now off the picture:** EIA-930 hourly demand and NOAA temperatures, via ERW. Median of the Christmases of 2019 to 2025, 5 to 9 pm local time, against December Sundays at the same temperature. The figures, the cautions and the tables are below.
+
+## The three stills you picked from
 
 **Your idea holds a real finding, and it is in the evening.** On Christmas Day the country uses about as much electricity until noon as on an ordinary December Sunday. Then it drops away: from 5 to 9 pm it uses about 9% less. That was so in every Christmas from 2019 to 2025.
 
-**Your pick:**
-1. **"Christmas evening is quieter than a Sunday."** My choice. It is the only idea at which all three readers stopped.
+1. **"Christmas evening is quieter than a Sunday."** Picked. It was the only idea at which all three readers stopped.
 2. **"On Christmas Day, gas power plants slow down."**
 3. **"On Christmas morning, America sleeps in."** Redrawn without the explaining sentence.
-
-Write 1, 2 or 3 here or in a message: ____
 
 ![Christmas evening is quieter than a Sunday](review-2026-12-22-christmas/christmas_evening_sq.png)
 
@@ -118,4 +143,4 @@ Two things would have let it answer:
 
 ## Sources
 
-EIA's Hourly Electric Grid Monitor (EIA-930), by way of the ERW tables `eia930_ba_demand_hourly`, `eia930_region_fuel_hourly`, `eia930_region_pair_hourly` and `eia930_all_emissions`, and EIA's daily totals in `eia930_daily_demand`. Temperatures: NOAA stations, `noaa_region_station_hourly`. The regions are EIA's. Scripts and the numbers behind each still: `docs/state/c980/christmas2/`.
+EIA's Hourly Electric Grid Monitor (EIA-930), by way of the ERW tables `eia930_ba_demand_hourly`, `eia930_region_fuel_hourly`, `eia930_region_pair_hourly` and `eia930_all_emissions`, and EIA's daily totals in `eia930_daily_demand`. Temperatures: NOAA stations, `noaa_region_station_hourly`. The regions are EIA's. Scripts and the numbers behind each still: `docs/state/c980/christmas2/`. The films: `docs/state/c980/christmas_film/`.
