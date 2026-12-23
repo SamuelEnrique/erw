@@ -299,38 +299,6 @@
    }
   },
   {
-   "name": "rng2014",
-   "figure": "32.6",
-   "what": "D3 RINs of 2014 from renewable natural gas in all its forms, million",
-   "how": "a+b",
-   "in": {
-    "a": [
-     "f190",
-     "2014"
-    ],
-    "b": [
-     "f200",
-     "2014"
-    ]
-   }
-  },
-  {
-   "name": "rng2015",
-   "figure": "139.9",
-   "what": "D3 RINs of 2015 from renewable natural gas in all its forms, million",
-   "how": "a+b",
-   "in": {
-    "a": [
-     "f190",
-     "2015"
-    ],
-    "b": [
-     "f200",
-     "2015"
-    ]
-   }
-  },
-  {
    "name": "rng2016",
    "figure": "188.6",
    "what": "D3 RINs of 2016 from renewable natural gas in all its forms, million",
@@ -523,22 +491,6 @@
    }
   },
   {
-   "name": "cerng",
-   "figure": "14.0",
-   "what": "growth of the RNG Clean Energy sold, first nine months, percent",
-   "how": "100*(a/b-1)",
-   "in": {
-    "a": [
-     197.4,
-     "S37"
-    ],
-    "b": [
-     173.2,
-     "S37"
-    ]
-   }
-  },
-  {
    "name": "cashare",
    "figure": "38",
    "what": "California's part of the RINs from renewable natural gas in 2024, percent",
@@ -582,38 +534,6 @@
     "b": [
      "gy",
      "2016"
-    ]
-   }
-  },
-  {
-   "name": "gap2014",
-   "figure": "0.30",
-   "what": "D3 less D6, 2014, USD a RIN",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "d3y",
-     "2014"
-    ],
-    "b": [
-     "d6y",
-     "2014"
-    ]
-   }
-  },
-  {
-   "name": "gap2015",
-   "figure": "0.33",
-   "what": "D3 less D6, 2015, USD a RIN",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "d3y",
-     "2015"
-    ],
-    "b": [
-     "d6y",
-     "2015"
     ]
    }
   },
@@ -1193,22 +1113,6 @@
    }
   },
   {
-   "name": "lcper",
-   "figure": "0.176",
-   "what": "Aemetis dairy, California credits for each MMBtu sold",
-   "how": "a/b",
-   "in": {
-    "a": [
-     27.8,
-     "S38"
-    ],
-    "b": [
-     158.2,
-     "S38"
-    ]
-   }
-  },
-  {
    "name": "fair",
    "figure": "44",
    "what": "WM Fairless, cost for each MMBtu a year, USD",
@@ -1459,40 +1363,6 @@
     "c": [
      233.8,
      "S82"
-    ]
-   }
-  },
-  {
-   "name": "repl",
-   "figure": "488.8",
-   "what": "of that, what repaid earlier money or went to the seller, USD million",
-   "how": "a+b+c",
-   "in": {
-    "a": [
-     155.0,
-     "S99"
-    ],
-    "b": [
-     100,
-     "S100"
-    ],
-    "c": [
-     233.8,
-     "S82"
-    ]
-   }
-  },
-  {
-   "name": "replp",
-   "figure": "96",
-   "what": "the same, percent",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     "repl"
-    ],
-    "b": [
-     "close"
     ]
    }
   },
@@ -1807,22 +1677,6 @@
    }
   },
   {
-   "name": "dzup",
-   "figure": "88.8",
-   "what": "rise of diesel from 12 January to 21 September 2026, percent",
-   "how": "100*(a/b-1)",
-   "in": {
-    "a": [
-     "dzw",
-     "2026-09-21"
-    ],
-    "b": [
-     "dzw",
-     "2026-01-12"
-    ]
-   }
-  },
-  {
    "name": "ceq3",
    "figure": "11.1",
    "what": "growth of all fuel Clean Energy sold, third quarter of 2026 on 2025, percent",
@@ -1883,42 +1737,6 @@
     "b": [
      25.2,
      "S31"
-    ]
-   }
-  },
-  {
-   "name": "fortlate",
-   "figure": "34.8",
-   "what": "of that, drawn after closing, USD million",
-   "how": "a-b",
-   "in": {
-    "a": [
-     "fortdrawn"
-    ],
-    "b": [
-     120,
-     "S100"
-    ]
-   }
-  },
-  {
-   "name": "replall",
-   "figure": "80",
-   "what": "older money or sellers, percent of the closings with the later draws counted in",
-   "how": "100*a/(b+c+d)",
-   "in": {
-    "a": [
-     "repl"
-    ],
-    "b": [
-     "close"
-    ],
-    "c": [
-     "fortlate"
-    ],
-    "d": [
-     66.0,
-     "S82"
     ]
    }
   },
@@ -3101,38 +2919,6 @@
    }
   },
   {
-   "name": "bpout",
-   "figure": "41",
-   "what": "output of the six plants with bp in nine months, percent of a full year",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     3.4,
-     "S40"
-    ],
-    "b": [
-     8.2,
-     "S40"
-    ]
-   }
-  },
-  {
-   "name": "sfout",
-   "figure": "50",
-   "what": "output of South Fork in nine months, percent of a full year (half)",
-   "how": "100*a/b",
-   "in": {
-    "a": [
-     1.3,
-     "S40"
-    ],
-    "b": [
-     2.6,
-     "S119"
-    ]
-   }
-  },
-  {
    "name": "sfnlo",
    "figure": "62.9",
    "what": "South Fork, cost less its investment tax credit after the cost of selling it, USD million",
@@ -3260,92 +3046,6 @@
    }
   },
   {
-   "name": "sfown",
-   "figure": "12.7",
-   "what": "South Fork, RINs, California credits and 45Z of nine months, USD million",
-   "how": "a+b+c",
-   "in": {
-    "a": [
-     3.5,
-     "S40"
-    ],
-    "b": [
-     1.5,
-     "S40"
-    ],
-    "c": [
-     7.7,
-     "S40"
-    ]
-   }
-  },
-  {
-   "name": "ownlo",
-   "figure": "3.7",
-   "what": "years at that pace that cover the first cost, before running costs",
-   "how": "a/(b/9*12)",
-   "in": {
-    "a": [
-     "sfnlo"
-    ],
-    "b": [
-     "sfown"
-    ]
-   }
-  },
-  {
-   "name": "ownhi",
-   "figure": "4.0",
-   "what": "the same for the second",
-   "how": "a/(b/9*12)",
-   "in": {
-    "a": [
-     "sfnhi"
-    ],
-    "b": [
-     "sfown"
-    ]
-   }
-  },
-  {
-   "name": "ownnlo",
-   "figure": "9.4",
-   "what": "the same without 45Z, first cost",
-   "how": "a/((b+c)/9*12)",
-   "in": {
-    "a": [
-     "sfnlo"
-    ],
-    "b": [
-     3.5,
-     "S40"
-    ],
-    "c": [
-     1.5,
-     "S40"
-    ]
-   }
-  },
-  {
-   "name": "ownnhi",
-   "figure": "10.0",
-   "what": "the same without 45Z, second cost",
-   "how": "a/((b+c)/9*12)",
-   "in": {
-    "a": [
-     "sfnhi"
-    ],
-    "b": [
-     3.5,
-     "S40"
-    ],
-    "c": [
-     1.5,
-     "S40"
-    ]
-   }
-  },
-  {
    "name": "d6up",
    "figure": "94",
    "what": "rise of the D6 price, mean of 2026 on mean of 2025, percent (about nine tenths)",
@@ -3360,6 +3060,238 @@
      "2025"
     ]
    }
+  },
+  {
+   "name": "repl",
+   "figure": "480",
+   "what": "of that, what repaid earlier money or went to the seller, USD million: 479.8",
+   "how": "a/1000+b+c",
+   "in": {
+    "a": [
+     146000,
+     "S99"
+    ],
+    "b": [
+     100,
+     "S100"
+    ],
+    "c": [
+     233.8,
+     "S82"
+    ]
+   }
+  },
+  {
+   "name": "replp",
+   "figure": "94",
+   "what": "the same, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     "repl"
+    ],
+    "b": [
+     "close"
+    ]
+   }
+  },
+  {
+   "name": "cut25",
+   "figure": "170",
+   "what": "EPA's cut of the 2025 cellulosic requirement, million RINs",
+   "how": "1000*(a-b)",
+   "in": {
+    "a": [
+     1.38,
+     "S93"
+    ],
+    "b": [
+     1.21,
+     "S93"
+    ]
+   }
+  },
+  {
+   "name": "cap20",
+   "figure": "272",
+   "what": "20% of the 2026 requirement, million RINs",
+   "how": "1000*r*p/100",
+   "in": {
+    "r": [
+     1.36,
+     "S22"
+    ],
+    "p": [
+     20,
+     "S47"
+    ]
+   }
+  },
+  {
+   "name": "bp9",
+   "figure": "55",
+   "what": "six plants with bp, nine months against three quarters of a full year, percent",
+   "how": "100*a/(b*3/4)",
+   "in": {
+    "a": [
+     3.4,
+     "S40"
+    ],
+    "b": [
+     8.2,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "bpq",
+   "figure": "68",
+   "what": "the same, the third quarter against a quarter of a full year, percent",
+   "how": "100*a/(b/4)",
+   "in": {
+    "a": [
+     1.4,
+     "S40"
+    ],
+    "b": [
+     8.2,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "sf9",
+   "figure": "67",
+   "what": "South Fork, nine months against three quarters of a full year, percent",
+   "how": "100*a/(b*3/4)",
+   "in": {
+    "a": [
+     1.3,
+     "S40"
+    ],
+    "b": [
+     2.6,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "sfq",
+   "figure": "92",
+   "what": "South Fork, the third quarter against a quarter of a full year, percent (about nine tenths; the page rounds to one decimal)",
+   "how": "100*a/(b/4)",
+   "in": {
+    "a": [
+     0.6,
+     "S40"
+    ],
+    "b": [
+     2.6,
+     "S119"
+    ]
+   }
+  },
+  {
+   "name": "qnlo",
+   "figure": "7.5",
+   "what": "South Fork, years at the third quarter's RINs and California credits, first cost",
+   "how": "a/(4*(b+c))",
+   "in": {
+    "a": [
+     "sfnlo"
+    ],
+    "b": [
+     1.4,
+     "S40"
+    ],
+    "c": [
+     0.7,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "qnhi",
+   "figure": "8.0",
+   "what": "the same, second cost",
+   "how": "a/(4*(b+c))",
+   "in": {
+    "a": [
+     "sfnhi"
+    ],
+    "b": [
+     1.4,
+     "S40"
+    ],
+    "c": [
+     0.7,
+     "S40"
+    ]
+   }
+  },
+  {
+   "name": "outq",
+   "figure": "13.5",
+   "what": "outlets' share of Montauk's RINs, third quarter of 2026, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     2191,
+     "S25"
+    ],
+    "b": [
+     16237,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "outq25",
+   "figure": "10.5",
+   "what": "the same, third quarter of 2025, percent",
+   "how": "100*a/b",
+   "in": {
+    "a": [
+     1178,
+     "S25"
+    ],
+    "b": [
+     11228,
+     "S25"
+    ]
+   }
+  },
+  {
+   "name": "opdraw",
+   "figure": "36.0",
+   "what": "OPAL, unused bank credit and preferred stock not yet drawn, USD million",
+   "how": "a+b",
+   "in": {
+    "a": [
+     10.8,
+     "S31"
+    ],
+    "b": [
+     25.2,
+     "S31"
+    ]
+   }
+  },
+  {
+   "name": "amzv",
+   "figure": "41.1",
+   "what": "shares of Amazon's warrant vested by 30 September 2026, million",
+   "how": "(a-b)/1000000",
+   "in": {
+    "a": [
+     58767714,
+     "S40"
+    ],
+    "b": [
+     17631099,
+     "S40"
+    ]
+   }
   }
  ],
  "counts": [],
@@ -3371,28 +3303,6 @@
   {
    "said": "The largest commitment cited is UPS s",
    "why": "The passages of S40, S8, S23, S68, S69 and S108 were searched for sums of GGE: UPS's 199 million is the largest; none says how much of it replaces other fuel."
-  },
-  {
-   "said": "Spare credits can hold the D3 price down",
-   "why": "EPA says the direction and gives no size: its analysis of March 2026 and its proposal of October were searched whole.",
-   "words": [
-    "RIN price sensitivity",
-    "effect of carryover RINs on RIN prices",
-    "for each additional carryover RIN"
-   ],
-   "seen": {}
-  },
-  {
-   "said": "How far is not known nor how much of 2025",
-   "why": "The two rules, the analysis and the page of deadlines were searched for a count of what companies put off from 2025.",
-   "words": [
-    "2025 deficit",
-    "2025 compliance deficit",
-    "deficits into 2026",
-    "deficits carried into 2026",
-    "owe for 2025"
-   ],
-   "seen": {}
   },
   {
    "said": "Its reports do not say what burns the gas",
@@ -3413,6 +3323,31 @@
    "words": [
     "cellulosic share of the reallocation",
     "reallocate cellulosic"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "How far this time is not known S201",
+   "why": "EPA gives the direction and no size: its analysis of March 2026 and its proposal of October were searched whole. For 2019 it gives a likely cause and no size for the exemptions' part.",
+   "words": [
+    "RIN price sensitivity",
+    "effect of carryover RINs on RIN prices",
+    "for each additional carryover RIN"
+   ],
+   "seen": {}
+  },
+  {
+   "said": "How far this time is not known nor how",
+   "why": "The two rules, the analysis and the page of deadlines were searched for a size of the effect and for a count of what companies put off from 2025.",
+   "words": [
+    "RIN price sensitivity",
+    "effect of carryover RINs on RIN prices",
+    "for each additional carryover RIN",
+    "2025 deficit",
+    "2025 compliance deficit",
+    "deficits into 2026",
+    "deficits carried into 2026",
+    "owe for 2025"
    ],
    "seen": {}
   }
