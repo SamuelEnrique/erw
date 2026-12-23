@@ -114,6 +114,7 @@ export const RELEASE: Record<string, Status> = {
   "/subscribe": "review",
   "/data": "review",
   "/data/standard": "review",
+  "/data/licenses": "review",  // session 30082: its own line, so that it stays shut when /data opens (the launch audit: a working log, not a page)
   "/data/methods": "review",
   "/data/faults": "review",  // session 103: known faults in source data
   // session 238: Automated Analysis is Research, at /research; /analysis and the addresses under it are retired and redirect there (next.config.ts); its line stays so that an address typed by hand never reads as a page with no status
