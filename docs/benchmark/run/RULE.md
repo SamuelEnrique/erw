@@ -89,7 +89,7 @@ What cannot be mended here: every reader is a subagent of Claude Code, so it sta
 
 Web and code missed j28, j29, j30 and j38, and the connector got them. The misses are about what is counted. ERCOT's projects approved for synchronization are not "active" in our table, and web and code counted them. It counted SPP's suspended agreements, and left out New York's units out of service. The questions as asked did not say. The marks stand by the keys: 134. With those four allowed it is 138, and the connector's 139 is no lead. The words were added to all four afterwards, and no key moved.
 
-## The second outside set: the rule, written before a question exists (24 December, 19:35 UTC)
+## The second outside set: the rule, written before a question exists (24 December, 19:15 UTC)
 
 The first outside set showed where the connector failed, and the connector was mended for it. A score on those 40 would now be tuned to them, so they are not asked again. This is the test of the mend.
 
