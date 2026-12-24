@@ -302,3 +302,33 @@ dated entries a template. One word from Samuel puts them back.
 
 Not taken: one color for the Southwest in the bars, the map and the ranking (the spec gives the ranking's first bar to cardinal, and cardinal is too dark on ink);
 "live", the makers under the masthead and another lead: for Samuel.
+
+## Pass 11 (sessions 43000)
+
+Readers' verdicts on pass 10. Graphics editor: no, because "Northwest" was never defined and most readers would take it for Oregon and Washington.
+Venture partner: yes. Designer: the index still read as one template. Impeccable review: 28 of 36, with four sentences called false; each was
+checked against its file and each was false.
+
+What was false, and since when it had been on the page:
+
+- "11 corrected in our tables, 19 still open": the file has 11 settled, 8 with a mend awaiting approval, 11 open. Now said so.
+- "Famous days of Texas prices": two of the seven are California's.
+- "31,108 generators and batteries, each where it stood": 1,017 are being built and 1,311 are planned. The figure is now the 28,780 running.
+- "Texas solar was paid $19.31": that is its output valued at the hub's real-time price, not a payment. Now "was worth", "at the market's price".
+
+Also put right: SPP's 2,000 are limits in the day-ahead market, not lines and transformers; the 1,639 policy items are records, not proceedings;
+"a price in one is the price in all" was unproven and is gone; the "under 0.2 gigawatts" for Mexico was typed and is now computed (0.14).
+
+What a reader sees:
+
+1. The deck says where EIA's Northwest is, and the map draws region borders apart from state borders.
+2. The power prices say "daily mean", their move says "in 7-day mean", and the heat maps say "real-time" in the text above them.
+3. The confession gives the grid operator's own error over the same 17,372 hours: 2.0%, against our 4.9%.
+4. The index's stock phrases ("see who", "see whether", "here is where") are gone but for one.
+5. Smaller: 2023's 0.1 no longer collides with its neighbour; the map's note now measures the names around it and covers none
+   (111 regions and lines tried at 1440, 1280 and 820 with `notes.mjs`; the first two mends still covered some); a finger that scrolls past a line no longer stops the map; two columns of prices from 641 to 760 px; every price line states its span.
+
+Not done, and why: the venture partner would lead with the hours below zero or with datacenters (Samuel's choice, in the review page); the editor
+would make every bar of the ranking black (the spec asks for the first in cardinal); figures stay in Plex Sans (for Samuel).
+
+Before: `stills/p10_1440.jpg`, `stills/p10_390.jpg`. After: `stills/p11_1440.jpg`, `stills/p11_390.jpg`.

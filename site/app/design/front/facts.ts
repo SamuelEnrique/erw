@@ -32,6 +32,8 @@ export const regions: Region[] = home.regions.map((r) => ({ ...r, demand: demand
 const NAME: Record<string, string> = { ...Object.fromEntries(home.regions.map((r) => [r.id, r.name])), CAN: "Canada", MEX: "Mexico" };
 export const nameOf = (id: string) => NAME[id];
 const THE = new Set(["Northwest", "Southwest", "Midwest", "Southeast", "Carolinas", "Mid-Atlantic"]);
+/** How far a region reaches, where its name would mislead: EIA counts Seattle, Nevada Power and Public Service Company of Colorado in one Northwest (site/data/eia930_ba_names.json). */
+export const REACH: Record<string, string> = { NW: "EIA\u2019s Northwest runs from Washington to Nevada and Colorado." };
 export const the = (n: string) => (THE.has(n) ? `the ${n}` : n === "Central" ? "the central Plains" : n);
 
 export const map = home.map, links = LINKS, hours = home.flows.hours, usDemand = home.flows.us_demand;
@@ -64,7 +66,7 @@ export const lead = (() => {
     const side = Object.keys(now).map((id) => { const v = was.map((w) => w.by[id] ?? 0), every = all.map((w) => w.by[id] ?? 0), s = all.map((w) => w.share), ma = mean(every), mb = mean(s);
       return { id, name: nameOf(id), gw: now[id], lo: Math.min(...v), hi: Math.max(...v), rank: v.filter((q) => q < now[id]).length / v.length, most: Math.max(...every), sway: Math.max(...every) - Math.min(...every), follows: every.reduce((a, q, i) => a + (q - ma) * (s[i] - mb), 0) / Math.sqrt(every.reduce((a, q) => a + (q - ma) ** 2, 0) * s.reduce((a, q) => a + (q - mb) ** 2, 0) || 1) }; }).sort((p, q) => q.sway - p.sway);
     // the neighbor whose sending varied most, if the share rose and fell with it; and the largest of the others
-    return { all, since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0] };
+    return { all, since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0], rest: side.slice(1).sort((p, q) => q.most - p.most).slice(1).map((s) => ({ name: s.name, at: Math.max(...all.map((w) => Math.abs(w.by[s.id] ?? 0))) })) };
   })() : null;
   return { taker, source, past };
 })();
@@ -118,5 +120,5 @@ export const pictures = {
   batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), studies: extra.studies as string[],
 };
 export const counts = { tables: tables.listed, rows: tables.rows };
-export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string }>;
-export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; open: number };
+export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string; operator?: string }>;
+export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; held: number; open: number };
