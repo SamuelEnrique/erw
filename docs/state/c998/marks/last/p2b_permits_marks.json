@@ -1,0 +1,22 @@
+{
+ "by": "second reader, aipower last permits",
+ "day": "2026-12-24",
+ "marks": {
+  "e1.state": {
+   "mark": "right",
+   "why": "Right. The page says these permits are for the west campus of Project Matador; the company says it still awaits further air permits for later power."
+  },
+  "e2.state": {
+   "mark": "wrong",
+   "why": "The agenda carries the item, but 'still open as of 2026-12-16' is not so: the commissioners approved the permits at that day's meeting (Energy News Beat, 17 December 2026, citing the Houston Chronicle and quoting Chevron). An agenda says what was to be considered, not that it stayed undecided. Mend without the press: 'was followed on 2026-12-16: the application was on the commissioners' agenda of that day for decision; this page does not give the outcome', and nowhere 'still open' or 'pending'."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

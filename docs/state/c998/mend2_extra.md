@@ -50,3 +50,8 @@ table that has no id may not be cited, so leave its row out and say so in your n
 6. **The owner's sum**: Solaris' return is the company's own claim, ProPetro's payback its target, Atlas' yearly sum a figure worked out from its release. Say which.
 7. **Parts with few young firms**: `docs/state/c998/fills/p2_startups_press.md`, its part on problems with no young firm: an observation, with how many searches, never "nobody".
 8. The press-only turns: `p2_plants_press.md`, `p2_permits_press.md`, `p2_startups_press.md`. One plain sentence, the paper and the month, no figure, only where it changes how a row should be read.
+9. **Dates that must be printed beside their words**: Boom's state (22 October 2026; the core's first firing after that is told by a trade paper only); the Texas list (7 October 2026); SpaceX's prospectus (June 2026); Kilby's agenda ("for
+   consideration" on 16 December 2026; the approval that day is told by the press: say so, and never call it pending).
+10. **The third verdict** is `agent/aipower/aipower_v1_c.md`; the course names only two. All three rule.
+11. **The CSVs**: every table a designer draws from has its file; new ones for the three sums (`aipower_2026_three_sums.csv`), promised against delivered (`aipower_2026_promises.csv`) and the states (`aipower_2026_states_allow.csv`). `thesis_charts.py` writes them all but
+    the three first ones and `aipower_2026_texas_permits.csv`, which has its own script.

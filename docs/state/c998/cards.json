@@ -171,6 +171,18 @@
      "day": "2026-12-24"
     },
     "as_of": "2025-12-09"
+   },
+   "now": {
+    "value": "Its first turbine core is complete, and its factory already makes parts; first customer deliveries are targeted for mid-2027.",
+    "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+    "said": "Boom Supersonic today unveiled its first complete supersonic turbine core ... the Superpower Superfactory is already manufacturing turbine parts as construction continues. ... with first customer deliveries targeted for mid-2027",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-10-22"
    }
   },
   {
@@ -523,13 +535,13 @@
     }
    },
    "buys": {
-    "value": "To put its on-site power plants to work faster, for data centers, microgrids and industry.",
+    "value": "The USD 775 million of new capital is to put its on-site power plants to work faster, for data centers, microgrids and industry; the other USD 225 million buys shares from existing investors. On the same day it agreed to buy Propell, a key supplier that helps make its QPac power system.",
     "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
-    "said": "Proceeds of the capital raise will be used to accelerate deployment of VoltaGrid's behind-the-meter power generation solutions for data centers, microgrids, and industrial applications.",
+    "said": "composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors. Proceeds of the capital raise will be used to accelerate deployment of VoltaGrid’s behind-the-meter power generation solutions for data centers, microgrids, and industrial applications. In addition to the investment, VoltaGrid has signed a definitive agreement to acquire Propell Energy Technology Ltd. and its affiliates (collectively, “Propell”), a key VoltaGrid supplier. ... Propell is a key partner in the manufacturing of the proprietary high-inertia QPac system",
     "publisher": "VoltaGrid",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "by": "second reader, aipower p2b_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-05-11"
@@ -608,6 +620,30 @@
      "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
      "day": "2026-12-24"
     }
+   },
+   "solution": {
+    "value": "A fuel cell whose catalyst is grown one atomic layer at a time, to stand beside the racks and run on natural gas, methanol, hydrogen or ethanol. Its page claims it is up to 85% cheaper and shows no test behind the claim.",
+    "url": "https://www.amphiform.com/",
+    "said": "We grow it one atomic layer at a time with atomic layer deposition ... Up to 85% cheaper ... Modular fuel cells deployed block by block beside the racks ... Natural gas ... Methanol ... Hydrogen ... Ethanol",
+    "publisher": "Amphiform",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "now": {
+    "value": "Building its research laboratory in Oxford; the page names no customer and no unit.",
+    "url": "https://www.new.ox.ac.uk/node/4010",
+    "said": "currently building its research lab in Oxford",
+    "publisher": "New College, Oxford, carrying the company's release",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-14"
    }
   },
   {
@@ -803,6 +839,17 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-09-15"
+   },
+   "background": {
+    "value": "Joshua Persky, the technology chief, has over 20 years in product engineering and manufacturing and has built several fuel cell products; the page names no earlier firm.",
+    "url": "https://www.teragenenergy.com/about",
+    "said": "Joshua Persky CTO and Co-Founder With over 20 years in product engineering, prototyping, and manufacturing scale-up, Joshua has built multiple fuel cell products and the teams behind them.",
+    "publisher": "Teragen Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    }
    }
   },
   {
@@ -947,13 +994,13 @@
     "as_of": "2026-07-30"
    },
    "now": {
-    "value": "Announced a 5.8 gigawatt-hour heat battery at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter.",
+    "value": "It has commissioned a 5 gigawatt-hour heat battery in Big Stone City, South Dakota, and announced a second project, of 5.8 gigawatt-hours, at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter.",
     "url": "https://www.antora.com/insights/pratt",
-    "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas.",
+    "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. ... This deployment is the second major project Antora has announced this year, following the company’s commissioning of a 5 gigawatt-hour system in Big Stone City, South Dakota.",
     "publisher": "Antora Energy",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "by": "second reader, aipower p2b_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-10-01"
@@ -1022,6 +1069,18 @@
      "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
      "day": "2026-12-24"
     }
+   },
+   "now": {
+    "value": "Deploying an 18-month supply of 25 MW, grid power included, with batteries of 12 MW and 60 MWh, at an industrial campus in Southern California, for a manufacturer with an early 2027 deadline.",
+    "url": "https://www.criticalloop.com/news/blog/critical-loop-debuts-clb-5100-power-system-with-25-mw-srg-commercial-deployment",
+    "said": "The launch debuts with a 25 megawatt hybrid microgrid deployment across a SRG COMMERCIAL (SRG) campus in Southern California ... SRG’s tenant, an advanced manufacturer operating under an early 2027 deadline ... Critical Loop is deploying an 18-month hybrid power solution to bridge the gap until the campus receives its permanent grid upgrade. Designed to deliver 25 MW of total capacity ... the local grid connection is limited to approximately 7 MW of firm capacity alongside a 2 MW flexible service connection ... The company will deliver 12 MW | 60 MWh of",
+    "publisher": "Critical Loop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-10-27"
    }
   },
   {
@@ -1390,6 +1449,18 @@
      "by": "second reader, aipower batteries",
      "day": "2026-12-24"
     }
+   },
+   "now": {
+    "value": "Partner of Crusoe to deploy 5 gigawatts of battery backup at several campuses; start-up was to begin in 2026 and run into 2027, and no page read says that it has begun.",
+    "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+    "said": "deploying 5 gigawatts of AI UPS™ technology across multiple hyperscale campuses. Commissioning will commence in 2026 and extend into 2027.",
+    "publisher": "ON.energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-07-21"
    }
   },
   {
@@ -1575,6 +1646,18 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-01-28"
+   },
+   "now": {
+    "value": "By March 2026 its 12 MW, 63 MWh plant of used car batteries and solar for Crusoe had been available 99.2% of the time over its first seven months.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+    "said": "We started 2026 with a proof point. ... In March, our microgrid with Crusoe reached 99.2% operational availability over its first seven months ... The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs to deliver around the clock power to Crusoe Spark modular data centers.",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-03"
    }
   },
   {
@@ -1716,6 +1799,18 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "now": {
+    "value": "Its pilot site near Odessa, West Texas, is a logistics and manufacturing hub with a finished hall and a pilot field of solar arrays; the page claims no running power plant and names no customer.",
+    "url": "https://www.tar.com/terminal-one",
+    "said": "Our pilot facility in West Texas, built in weeks. Terminal One is our logistics and manufacturing hub near Odessa. The site has our hall, a second building, three tents, the steel frame of the next building and our pilot field of solar arrays. ... The finished hall.",
+    "publisher": "TAR",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p2b_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-12-24"

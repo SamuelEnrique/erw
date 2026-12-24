@@ -45,13 +45,13 @@
   },
   {
    "id": "e5",
-   "claim": "on 2025-07-01: New Mexico lets a person take power from a microgrid of at least twenty megawatts that can run apart from the grid, if the person also signs a service agreement with the public utility; its plant must mainly serve those tied, directly or through affiliates, to the microgrid's building.",
+   "claim": "on 2025-07-01: New Mexico lets a person take power from a microgrid of at least twenty megawatts that can run apart from the grid, if the person also signs a service agreement with the public utility; its plant must mainly serve those tied, directly or through affiliates, to the microgrid's construction.",
    "url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0093.pdf",
    "said": "Persons located within the state may receive 13 electricity service using a qualified microgrid ... provided that the 16 person and the electric public utility enter into an electric 17 service agreement. ... not less than twenty 15 megawatts; and 16 (c) is capable of operating 17 independently and disconnected from the grid ... is dedicated to primarily serving the persons connected 21 either directly or indirectly through business affiliates to 22 the construction and installation of a qualified microgrid ... July 1, 2025"
   },
   {
    "id": "e5.state",
-   "claim": "the event \"New Mexico lets a person take power from a microgrid of at least twenty megawatts that can run apart from the grid, if the person also signs a service agreement with the public utility; its plant must mainly serve those tied, directly or through affiliates, to the microgrid's building.\" is done, and nothing later changed it: The law took effect on 1 July 2025.",
+   "claim": "the event \"New Mexico lets a person take power from a microgrid of at least twenty megawatts that can run apart from the grid, if the person also signs a service agreement with the public utility; its plant must mainly serve those tied, directly or through affiliates, to the microgrid's construction.\" is done, and nothing later changed it: The law took effect on 1 July 2025.",
    "url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0093.pdf",
    "said": "The effective date of the 3 provisions of this act is July 1, 2025."
   },
@@ -87,7 +87,7 @@
   },
   {
    "id": "e1.state",
-   "claim": "the event \"Texas received Fermi America's application for the major source air permit of Project Matador on 1 August 2025.\" was followed on 2026-03-27: The commission issued the permits on 25 February 2026; since 27 March 2026 a local taxpayers' association asks a Travis County court to undo them, and nothing of substance has happened in the case since 14 May 2026.",
+   "claim": "the event \"Texas received Fermi America's application for the major source air permit of Project Matador on 1 August 2025.\" was followed on 2026-03-27: The commission issued the permits on 25 February 2026; since 27 March 2026 a local taxpayers' association asks a Travis County court to undo them, and by the company's report of November 2026 nothing of substance has happened in the case since 14 May 2026.",
    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
    "said": "On March 27, 2026, Panhandle Taxpayers for Transparency, an association acting through certain of its members, filed a petition for judicial review in the 200th Judicial District Court of Travis County, Texas ... The petition challenges the February 25, 2026 order of the TCEQ that denied the petitioner’s request for a contested-case hearing and issued Air Quality Permit Nos. 181009, PSDTX1670 and GHGPSDTX254 for the west campus of Project Matador ... The petition seeks reversal of the permit issuance ... The case was assigned to a presiding judge on May 14, 2026, and there has been no substantive docket activity since that date."
   },
@@ -111,9 +111,9 @@
   },
   {
    "id": "e2.state",
-   "claim": "the event \"Texas received the application for the air permit of the Kilby gas plant, filed by Energy Forge One, on 17 October 2025.\" is still open as of 2026-12-24: The agency's list of marked agendas, the record of what the commissioners did, ended with the meeting of 18 November 2026 when read on 24 December, so its own record of the vote was not yet out.",
-   "url": "https://www.tceq.texas.gov/agency/decisions/agendas/comm/markcomm_agendas.html",
-   "said": "The action taken by the Commission on each item is marked below that item. ... 11-18-2026"
+   "claim": "the event \"Texas received the application for the air permit of the Kilby gas plant, filed by Energy Forge One, on 17 October 2025.\" was followed on 2026-12-16: Kilby's application, by Energy Forge One, was on the commissioners' agenda of 16 December 2026 for decision; the agenda does not give the outcome.",
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/261216.pdf",
+   "said": "Consideration of the application by Energy Forge One, LLC for the initial authorization of Air Quality Permit No. 181895, Prevention of Significant Deterioration Permit No. PSDTX1684, and"
   },
   {
    "id": "e1",

@@ -1,0 +1,166 @@
+{
+ "by": "second reader, aipower p2b_plants; second reader, aipower last plants; second reader, aipower p2b_permits; second reader, aipower last permits; second reader, aipower last kilby; second reader, aipower p2b_startups",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "Right. The 75% line has no date of its own; the footer's January 2026 is the only date the page gives for it."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "Right. 'In all' is the reader's sense of the brief, which sets the 24 months against 'less than twelve months' on site; the amendment itself could not be opened."
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "Right as a dated step, and the latest this page gives. It is not the latest state: the press reports that the commissioners approved the permits on 16 December 2026, and no page of the agency that could be opened records the vote. The thesis must not call the permits pending or undecided."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "21 October 2026 is the day it was told; the page does not give the day of signing."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "No signing of the first contract was found on the SEC's list of Liberty's filings or on its own site on 24 December 2026; the 10-Q of 22 October does not mention the agreement."
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "Right. The page says these permits are for the west campus of Project Matador; the company says it still awaits further air permits for later power."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "The agenda's own word is \"consideration\", so \"for consideration\" is closer than \"for decision\". It does not print the name Kilby; permit number 181895 and docket 2026-1292-AIR tie it to the plant."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "This page does not say who owns Will-Power; the notice of registration does ('Will-Power is owned by The Williams Companies, Inc.'): https://pscdocs.utah.gov/electric/25docs/25266001/342811NtcRgstrnLrgSclGnrtnPrvdr11-24-2025.pdf"
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": "The state's Office of Consumer Services recommended approval the same day (https://pscdocs.utah.gov/electric/26docs/26266001/348128OCSIntlCmnts11-24-2026.pdf). No decision on the docket page on 24 December 2026."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": "The filing gives no megawatts for Anthropic, and payment of up to about USD 44.6 billion hangs on delivery and service terms. It is the newest filing on the SEC's list on 24 December 2026."
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "The 1.37 GW is what the campus's first phase can carry, not what a customer has ordered."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": "True of 22 October 2026, the day it carries; not the latest state: the core was first fired on 21 November 2026 (AVweb, 23 November 2026), left out because press pages may not be cited. Keep the day beside the words."
+  }
+ }
+}

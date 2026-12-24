@@ -22,7 +22,7 @@
    "state": {
     "is": "followed",
     "date": "2026-03-27",
-    "what": "The commission issued the permits on 25 February 2026; since 27 March 2026 a local taxpayers' association asks a Travis County court to undo them, and nothing of substance has happened in the case since 14 May 2026.",
+    "what": "The commission issued the permits on 25 February 2026; since 27 March 2026 a local taxpayers' association asks a Travis County court to undo them, and by the company's report of November 2026 nothing of substance has happened in the case since 14 May 2026.",
     "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
     "said": "On March 27, 2026, Panhandle Taxpayers for Transparency, an association acting through certain of its members, filed a petition for judicial review in the 200th Judicial District Court of Travis County, Texas ... The petition challenges the February 25, 2026 order of the TCEQ that denied the petitioner’s request for a contested-case hearing and issued Air Quality Permit Nos. 181009, PSDTX1670 and GHGPSDTX254 for the west campus of Project Matador ... The petition seeks reversal of the permit issuance ... The case was assigned to a presiding judge on May 14, 2026, and there has been no substantive docket activity since that date.",
     "publisher": "Fermi Inc., filing with the SEC"
@@ -41,11 +41,11 @@
    "said": "The permit application was received on October 17, 2025, and declared administratively complete on October 24, 2025.",
    "publisher": "Texas Commission on Environmental Quality",
    "state": {
-    "is": "still open",
-    "date": "2026-12-24",
-    "what": "The agency's list of marked agendas, the record of what the commissioners did, ended with the meeting of 18 November 2026 when read on 24 December, so its own record of the vote was not yet out.",
-    "url": "https://www.tceq.texas.gov/agency/decisions/agendas/comm/markcomm_agendas.html",
-    "said": "The action taken by the Commission on each item is marked below that item. ... 11-18-2026",
+    "is": "followed",
+    "date": "2026-12-16",
+    "what": "Kilby's application, by Energy Forge One, was on the commissioners' agenda of 16 December 2026 for decision; the agenda does not give the outcome.",
+    "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/261216.pdf",
+    "said": "Consideration of the application by Energy Forge One, LLC for the initial authorization of Air Quality Permit No. 181895, Prevention of Significant Deterioration Permit No. PSDTX1684, and",
     "publisher": "Texas Commission on Environmental Quality"
    }
   },
@@ -94,7 +94,7 @@
   {
    "gap": "",
    "date": "2025-07-01",
-   "what": "New Mexico lets a person take power from a microgrid of at least twenty megawatts that can run apart from the grid, if the person also signs a service agreement with the public utility; its plant must mainly serve those tied, directly or through affiliates, to the microgrid's building.",
+   "what": "New Mexico lets a person take power from a microgrid of at least twenty megawatts that can run apart from the grid, if the person also signs a service agreement with the public utility; its plant must mainly serve those tied, directly or through affiliates, to the microgrid's construction.",
    "kind": "law, tax guidance or tariff",
    "parties": "State of New Mexico; HB 93 (2025)",
    "law": true,

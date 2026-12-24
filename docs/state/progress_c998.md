@@ -4,17 +4,16 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (10:52 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5 (`agent/aipower/aipower_v1_a.md`, `_b.md`, `_c.md`). Pass 2 is being gathered by three
-agents, by `docs/state/c998/pass2.md`: parts `p2_plants`, `p2_startups`, `p2_permits` in `docs/state/c998/fills/`. When the three files are there: `combine.py partsheet PART` for each, a second reader on each
-(`docs/state/c998/marker.md`), `combine.py fill docs/state/c998/agent/aipower/gather2.json p2_plants p2_startups p2_permits`, a note `gather2_note.md`, `bash docs/state/c998/course.sh` (it makes the sheet), `combine.py join`
-for its marks, `cards.py merge` for the cards, the course again, `card_sources.py 2`, and the writer's mend task. Do not run `store.sh` again.
+**If this window stops here:** (11:24 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5. Pass 2 is gathered, marked by second readers and in the store (391 sources, 454 with the startups' and the investors' pages). Version 2
+is being written: the tasks are `docs/state/c998/agent/aipower/mend2.md` and `docs/state/c998/mend2_extra.md`, the report `docs/state/c998/agent/aipower/aipower_v2.md`. When it is there: `bash docs/state/c998/course.sh` (check, then proof), and after the proof
+the three readers again (`reader_c.py 2` makes the third copy). Do not run `store.sh` again.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | done: 1,205 cells read by second readers in all, 78 of them marked wrong; the wrong ones written again and read again, or left out; 36 startups' cards, 99 investor pairs |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
 | C | The thesis by the course | version 1 written and mended, 10,094 words, 259 sources |
-| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2 being gathered |
+| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2 being written |
 | E | The designer's brief | |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
 
@@ -29,3 +28,5 @@ for its marks, `cards.py merge` for the cards, the course again, `card_sources.p
 - The thesis tests (182): one fails, `test_session15201_thesis.LongSpanLead.test_a_short_span_and_a_missing_point`. It fails the same on chain 975's branch, without this chain's change; not mended here.
 - Round 3 of the store was filed as "nothing found": the 13 cells still empty had been looked for twice that day, and no readable primary page gives them.
 - One filler had ranked events from 1 to 18; the ranks were set to the store's 1 to 3. A rank is a weight, not a fact: no cell changed.
+- The three readers of version 1 found the same first fault, and it was this session's: the writer had been told to leave Bryant Ranch's 15-year term out because the store lacked it. A term on a cited page is gathered, not left out.
+- The Texas agency's list of turbine permits (an Excel file, once fetched, robots file and policies read first: the path is open and the content public domain) was read by a script here, because the page reader opens no Excel file. A second reader counted it again with other code.
