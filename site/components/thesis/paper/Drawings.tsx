@@ -105,14 +105,14 @@ function wrap(s: string, n: number): string[] {
 /* ---------------------------------------------------------------- volume: columns, and the capacity as a step over them */
 export function Volume({ exports, running, withStarting }: { exports: Point[]; running: Point[]; withStarting: Point[] }) {
   const [box, W] = useWidth<HTMLDivElement>(800);
-  const H = W < 560 ? 300 : 380, T = 30, B = 26, n = exports.length, slot = W / n, bw = slot * 0.62, Y = (v: number) => T + (H - T - B) * (1 - v / 18.4);
+  const H = W < 560 ? 320 : 380, T = 30, B = W < 560 ? 44 : 26, n = exports.length, slot = W / n, bw = slot * 0.62, Y = (v: number) => T + (H - T - B) * (1 - v / 18.4);
   const step = (p: Point[]) => p.map((q, i) => `${i ? "L" : "M"}${slot * i},${Y(q.v!)}L${slot * (i + 1)},${Y(q.v!)}`).join("");
   const small = W < 560;
   return (
     <div ref={box}><svg width={W} height={H} role="img" aria-label="US LNG exports by year, against the capacity of the trains">
       {exports.map((q, i) => <g key={q.x}><rect x={slot * i + (slot - bw) / 2} y={Y(q.v!)} width={bw} height={Y(0) - Y(q.v!)} fill={RED} />
-        <text x={slot * i + slot / 2} y={Y(0) - 9} textAnchor="middle" className="n" style={{ fill: "#fff", fontSize: small ? 12 : 13 }}>{q.say}</text>
-        <text x={slot * i + slot / 2} y={H - 7} textAnchor="middle" className="g">{small ? `’${q.x.slice(2, 4)}` : q.x.slice(0, 4)}</text></g>)}
+        <text x={slot * i + slot / 2} y={small ? H - 7 : Y(0) - 9} textAnchor="middle" className="n" style={{ fill: small ? INK : "#fff", fontSize: small ? 12 : 13 }}>{q.say}</text>
+        <text x={slot * i + slot / 2} y={small ? H - 25 : H - 7} textAnchor="middle" className="g">{small ? `’${q.x.slice(2, 4)}` : q.x.slice(0, 4)}</text></g>)}
       <path d={step(running)} fill="none" stroke={INK} strokeWidth="2.5" />
       <path d={step(withStarting).replace(/^/, "")} fill="none" stroke={INK} strokeWidth="1.5" strokeDasharray="4 3" />
       <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke={INK} />
@@ -127,7 +127,7 @@ export function Volume({ exports, running, withStarting }: { exports: Point[]; r
 export function Gap({ dock, home, europe, asia, gapWord }: { dock: Point[]; home: Point[]; europe: Point[]; asia: Point[]; gapWord: string }) {
   const [box, W] = useWidth<HTMLDivElement>(1240);
   const [at, setAt] = useState<number | null>(null);
-  const small = W < 640, H = small ? 380 : 470, T = 14, B = 28, R = small ? 74 : 168, L = 30, n = europe.length;
+  const small = W < 640, H = small ? 380 : 470, T = 14, B = 28, R = small ? 90 : 168, L = 30, n = europe.length;
   const X = (i: number) => L + 8 + ((W - L - R - 8) * i) / (n - 1), Y = (v: number) => T + (H - T - B) * (1 - v / 31);
   const line = (p: Point[]) => p.map((q, i) => (q.v === null ? "" : `${i && p[i - 1].v !== null ? "L" : "M"}${X(i).toFixed(1)},${Y(q.v).toFixed(1)}`)).join("");
   const last = dock.reduce((a, q, i) => (q.v === null ? a : i), 0), from = 2;
@@ -147,9 +147,9 @@ export function Gap({ dock, home, europe, asia, gapWord }: { dock: Point[]; home
         {S.slice().reverse().map((s) => <path key={s.name} d={line(s.p)} fill="none" stroke={s.c} strokeWidth={s.w} strokeLinejoin="round" />)}
         {/* the gap, measured on the last month that has both */}
         <line x1={X(last)} x2={X(last)} y1={Y(europe[last].v!) + 5} y2={Y(dock[last].v!) - 5} stroke={INK} />
-        <text x={X(last) - 9} y={(Y(europe[last].v!) + Y(dock[last].v!)) / 2 - 3} textAnchor="end" className="s" style={{ fontSize: small ? 16 : 19, fontWeight: 640 }}>{gapWord}</text>
-        <text x={X(last) - 9} y={(Y(europe[last].v!) + Y(dock[last].v!)) / 2 + 17} textAnchor="end" className="n">{europe[last].say} against {dock[last].say}</text>
-        <circle cx={X(1)} cy={Y(europe[1].v!)} r="4" fill={RED} /><text x={X(1)} y={Y(europe[1].v!) + (small ? 34 : 24)} textAnchor="middle" className="n" style={{ fill: RED }}>{europe[1].say}</text>
+        <text x={X(last) - (small ? 5 : 9)} y={small ? Y(11.6) : (Y(europe[last].v!) + Y(dock[last].v!)) / 2 - 3} textAnchor="end" className="s" style={{ fontSize: small ? 13.5 : 19, fontWeight: 640 }}>{gapWord}</text>
+        <text x={X(last) - (small ? 5 : 9)} y={small ? Y(11.6) + 17 : (Y(europe[last].v!) + Y(dock[last].v!)) / 2 + 17} textAnchor="end" className="n">{europe[last].say} against {dock[last].say}</text>
+        <circle cx={X(1)} cy={Y(europe[1].v!)} r="4" fill={RED} /><text x={X(1) + (small ? 3 : 0)} y={Y(europe[1].v!) + (small ? -14 : 24)} textAnchor={small ? "end" : "middle"} className="n" style={{ fill: RED }}>{europe[1].say}</text>
         {S.map((s, k) => { const i = ends[k], q = s.p[i], x = k === 2 ? X(i) + 10 : W - R + 10, y = k === 2 ? Y(q.v!) + 5 : want[k] + 4.5; return <g key={s.name}><circle cx={X(i)} cy={Y(q.v!)} r={s.w > 2 ? 4 : 2.5} fill={s.c} />
           <text x={x} y={y} className={s.w > 2 ? "b" : ""} style={{ fill: s.c === QUIET ? GREY : s.c }}>{s.name} <tspan className="n" style={{ fontWeight: 400 }}>{q.say}</tspan></text></g>; })}
       </svg>

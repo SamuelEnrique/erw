@@ -223,3 +223,5 @@ body:has(.np) > main { max-width: none; padding: 0; }
 }
 .np .inside a { font-size: 21px; }
 .np .sale .note { white-space: nowrap; }
+
+@media (max-width: 899px) { .np .deal .when { max-width: 42vw; } }

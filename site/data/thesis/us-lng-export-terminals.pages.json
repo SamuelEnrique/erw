@@ -1177,7 +1177,7 @@
   "deck": "Most of the open questions in this market have a date attached, and eight of the ten drawn here fall in 2027.",
   "calendar": {
    "title": "When the open questions are due an answer",
-   "unit": "The dates the companies, the courts and EIA give. A bar is a period, a dot a day or a month.",
+   "unit": "The dates the companies, the courts and EIA give.",
    "source": "Sources: beside each line.",
    "of": [
     {
