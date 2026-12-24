@@ -1,0 +1,167 @@
+{
+ "part": "s_events",
+ "cells": [
+  {
+   "id": "e12",
+   "claim": "on 2026-04-15: AirComply launched software that reads air permits, tracks their duties and drafts reports, with a licensed professional to check and sign each output. It says one permit takes about 3 minutes against 30 to 40 hours for a senior reviewer. The launch page names no customer and no data center.",
+   "url": "https://aircomply.com/blog-launch.html",
+   "said": "AirComply deconstructs an air permit into a tracked condition register in about 3 minutes, work that takes a senior reviewer 30 to 40 hours by hand. ... Nothing is submitted on AI authority. Every output is staged for a licensed professional to verify and sign. Today we are launching AirComply, ... It reads permits the way senior reviewers do, tracks every obligation, and drafts the documents your program runs on. ... April 15, 2026"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"AirComply launched software that reads air permits, tracks their duties and drafts reports, with a licensed professional to check and sign each output. It says one permit takes about 3 minutes against 30 to 40 hours for a senior reviewer. The launch page names no customer and no data center.\" is still open as of 2026-12-24: Its feature list, read on this day, marks the drafting of new, changed and renewed permit applications as available, and the test of whether major source review applies as still in development.",
+   "url": "https://aircomply.com/features.html",
+   "said": "Features marked ✓ Live are built and deployed today. Features marked ⚡ Coming Soon are in active development. ... Permit application draftingNew source, modification, and renewal application prep ✓ ✓ ... NSR / PSD applicability determinationMajor and minor NSR with contemporaneous netting Soon Soon"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Form Energy, maker of iron-air batteries, raised USD 405 million: Engine Ventures, an investor in it, lists the Financial Times headline of that day among the news of its companies. The list names no lead and no other investor.\" was followed on 2026-08-12: Form Energy raised another USD 750 million, its Series G.",
+   "url": "https://engineventures.com/companies/form-energy",
+   "said": "Form Energy Secures $750M in Series G Financing to Scale Iron-Air Battery Manufacturing and Accelerate Commercial Deployments Engine Ventures Aug 12, 2026"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2024-10-09: Form Energy, maker of iron-air batteries, raised USD 405 million: Engine Ventures, an investor in it, lists the Financial Times headline of that day among the news of its companies. The list names no lead and no other investor.",
+   "url": "https://engineventures.com/news/media-coverage/p7",
+   "said": "Form Energy raises $405mn to develop rust-powered batteries FT Oct 09, 2024 Companies Form Energy"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-07-28: Project Jupiter's own website says that the New Mexico campus will run on a fuel cell system behind the meter, that Oracle will pay for the project's power costs, and that the only tie to the grid will supply the office building and the first ramp and commissioning of equipment. The page is Oracle's statement, current as of 28 July 2026.",
+   "url": "https://projectjupitertogether.com/faqs/",
+   "said": "Project Jupiter's fuel cell-based system will operate behind the meter, and Oracle will pay for the project's power costs. The facility's only connection to the grid will be to supply power to the office building and for initial ramp and equipment commissioning. ... All information in this article is current as of July 28, 2026 and Oracle undertakes no duty to update any statement"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"STL Partners, a research firm, put the cost to a developer of a late data center at as much as USD 14.2 million a month for a typical 60 MW site in the United States. In its indicative case the project's return falls from 17.1% to 12.6% when it is three months late.\" was followed on 2026-12-24: STL Partners offers a newer report on what delays cost and who is liable; the page, undated and read on this day, asks for a form and shows no figure.",
+   "url": "https://stlpartners.com/free_reports/when-days-cost-millions-getting-ahead-of-data-centre-delay-risk/",
+   "said": "This report examines why data centre delivery delays occur, what they cost developers, where liability sits and how CFOs can limit the impact."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2025-03-27: STL Partners, a research firm, put the cost to a developer of a late data center at as much as USD 14.2 million a month for a typical 60 MW site in the United States. In its indicative case the project's return falls from 17.1% to 12.6% when it is three months late.",
+   "url": "https://stlpartners.com/press/delays-in-data-centre-construction/",
+   "said": "Delays in data centre construction can cost developers as much as USD14.2 million per month, according to the latest findings from research and consulting company STL Partners. This calculation is based on a typical 60 MW data centre in the US. ... In an indicative scenario for a 60 MW data centre construction project, the IRR is 17.1% if delivered on time, falling to 15.5% in the case of a one-month delay and to 12.6% if delayed by three months."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2025-11-10: VoltaGrid named who arranged its debt: JPMorgan Chase Bank is administrative agent of the USD 3.0 billion loan against its assets, with Goldman Sachs, BMO, TD, Wells Fargo and MUFG among the joint lead arrangers, and Goldman Sachs led the sale of the secured notes.",
+   "url": "https://voltagrid.com/voltagrid-closes-5-0-billion-comprehensive-financing-package-consisting-of-2-0-billion-of-senior-secured-second-lien-notes-and-3-0-billion-asset-based-loan-facility",
+   "said": "The Notes offering was led by Goldman Sachs & Co. LLC as left lead joint bookrunner. ... The $3.0 billion ABL facility was arranged with JPMorgan Chase Bank, N.A., acting as Administrative Agent, and JPMorgan Chase Bank, N.A., Goldman Sachs Bank USA, BMO Capital Markets Corp., TD Securities, Wells Fargo, MUFG Bank Ltd.,"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"VoltaGrid named who arranged its debt: JPMorgan Chase Bank is administrative agent of the USD 3.0 billion loan against its assets, with Goldman Sachs, BMO, TD, Wells Fargo and MUFG among the joint lead arrangers, and Goldman Sachs led the sale of the secured notes.\" is done, and nothing later changed it: Closed: USD 2.0 billion of notes due 2030 and the USD 3.0 billion loan, USD 5.0 billion together.",
+   "url": "https://voltagrid.com/voltagrid-closes-5-0-billion-comprehensive-financing-package-consisting-of-2-0-billion-of-senior-secured-second-lien-notes-and-3-0-billion-asset-based-loan-facility",
+   "said": "it has successfully closed a $5.0 billion comprehensive financing package, consisting of $2.0 billion of senior secured second lien notes due 2030 (the \"Notes\") and a $3.0 billion asset-based revolving credit facility"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Crusoe, which builds the Abilene, Texas AI data center, said that the site connects directly to the ERCOT grid and that the GE Vernova gas turbines installed there will be used as backup power for the data halls, in place of diesel generators.\" is still open as of 2026-12-24: Crusoe's Abilene page, undated and read on this day, still gives the gas turbines the part of backup; it does not say how many run.",
+   "url": "https://www.crusoe.ai/about/communities/texas/abilene",
+   "said": "Natural gas turbines with advanced emissions control provide cleaner backup power than diesel generators."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-08-05: Crusoe, which builds the Abilene, Texas AI data center, said that the site connects directly to the ERCOT grid and that the GE Vernova gas turbines installed there will be used as backup power for the data halls, in place of diesel generators.",
+   "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
+   "said": "August 5, 2025 ... The Abilene data center connects directly to the ERCOT grid, allowing us to primarily draw from the region's robust and growing supply of renewable energy. ... we've strategically installed advanced natural gas turbines from GE Vernova. Ultimately, this plant will be used for backup power for the data halls, rather than traditional, higher-emission diesel generators."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Project Jupiter's own website says that the New Mexico campus will run on a fuel cell system behind the meter, that Oracle will pay for the project's power costs, and that the only tie to the grid will supply the office building and the first ramp and commissioning of equipment. The page is Oracle's statement, current as of 28 July 2026.\" is still open as of 2026-12-24: The county's page of the project's commitments, read on this day, says that the companies will pay for the microgrid and the energy it makes for the data center, and that other customers' power costs will not be touched; it still describes natural gas generation and battery storage.",
+   "url": "https://www.donaana.gov/departments/administration/economic_development/project_jupiter_companies_commitments.php",
+   "said": "(the \"Onsite Microgrid System\") that includes natural gas generation, large-scale battery storage, ... The microgrid and energy generated by the Onsite Microgrid System and used by the data center will be paid for by the Companies. The Onsite Microgrid System will not impact existing customers' power reliability or costs."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-03: Macquarie Capital Venture Capital invested in Foresight Works, whose AI platform helps construction and infrastructure executives deliver large programmes on time, in a USD 25 million Series A round. The page is that of Macquarie's law firm; it names no other investor and does not say who led.",
+   "url": "https://www.jonesday.com/en/practices/experience/2026/03/macquarie-makes-strategic-investment-into-foresight-works",
+   "said": "Jones Day advised Macquarie Capital Venture Capital on its strategic investment into Foresight Works, an AI-driven predictive project delivery platform. The US$25 million Series A funding round will support Foresight's continued product innovation and global expansion. Foresight's platform empowers construction and infrastructure executives with clearer, data-driven insights to deliver complex capital programmes on time. ... March 2026"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Macquarie Capital Venture Capital invested in Foresight Works, whose AI platform helps construction and infrastructure executives deliver large programmes on time, in a USD 25 million Series A round. The page is that of Macquarie's law firm; it names no other investor and does not say who led.\" is done, and nothing later changed it: The law firm lists the investment as made, under March 2026.",
+   "url": "https://www.jonesday.com/en/practices/experience/2026/03/macquarie-makes-strategic-investment-into-foresight-works",
+   "said": "Macquarie makes strategic investment into Foresight Works ... March 2026"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-12-24: RTDS Technologies, which sells a grid simulator, says on an undated page read on 24 December 2026 that faults between different vendors' equipment in a data center's power system can be hard to find, and that wiring the real controls to a simulated grid in a laboratory tests them together before anything is energized. It names EdgeTunePower as a vendor that runs such a laboratory.",
+   "url": "https://www.rtds.com/blogposts/hil-testing-for-data-centers",
+   "said": "Protection mis-coordination, control instability, and vendor-to-vendor interoperability issues can be difficult to identify; that's where real-time simulators and HIL testing come in. ... With HIL testing, actual protection relays, UPS controllers, plant controlers, and power management systems are connected into a simulated power grid and exercised under realistic conditions in the safety of a lab. ... Interactions between equipment from multiple vendors can be tested directly. ... EdgeTunePower is an EMS/PMS vendor and leader in the HIL testing space; ... Their lab includes an RTDS Simulator"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"RTDS Technologies, which sells a grid simulator, says on an undated page read on 24 December 2026 that faults between different vendors' equipment in a data center's power system can be hard to find, and that wiring the real controls to a simulated grid in a laboratory tests them together before anything is energized. It names EdgeTunePower as a vendor that runs such a laboratory.\" is still open as of 2026-12-24: A national laboratory tested the controls of the developer Verrus's data center design this way; the page names no gigawatt plant and no off-grid one so tested.",
+   "url": "https://www.rtds.com/blogposts/hil-testing-for-data-centers",
+   "said": "At NLR, the control software coordinating this system was put to the test using the RTDS Simulator in their impressive HIL laboratory."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2025-09-30: Fermi America, which plans its own power plant for a data center campus in Texas, told investors that using a larger number of smaller gas turbines makes the coordination of several vendors, building contractors and commissioning phases more complex.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390025093848/ea0252333-09.htm",
+   "said": "As filed with the Securities and Exchange Commission on September 30, 2025. ... Fermi's decision to deploy a larger number of modular, smaller-frame gas turbines on an accelerated schedule introduces execution risks related to equipment availability, procurement timelines, and construction labor. While this approach enhances system reliability and reduces reserve capacity requirements, it also increases the complexity of coordination across multiple vendors, EPC contractors, and commissioning phases."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Fermi America, which plans its own power plant for a data center campus in Texas, told investors that using a larger number of smaller gas turbines makes the coordination of several vendors, building contractors and commissioning phases more complex.\" is still open as of 2025-09-30: A risk told to investors, not an event that has happened: it could delay the first blocks of power.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390025093848/ea0252333-09.htm",
+   "said": "Delays in turbine delivery, civil works, or fuel routing may materially adversely impact the readiness of initial MW blocks or delay the commissioning of downstream combined cycle assets."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-07-28: INNIO told investors that it had secured a 1.1 GW order for main power behind the meter from a new customer, a developer and operator of mega-scale data centers, to be served by its J624 gas engine and delivered in phases over several years. The slide names neither the customer nor the place, and no delivery year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526318820/d174544dex992.htm",
+   "said": "Secured 1.1 GW prime power order from new customer ... Customer is a developer and operator of mega - scale ... data centers ... INNIO's J624 gas engine expected to deliver resilient, ... scalable, and efficient behind - the - meter power ... Phased, multi - year delivery schedule"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-10-27: INNIO told investors of a 620 MW follow-on order of gas engines that adds to the 1.1 GW booked in the second quarter of 2026: 1.72 GW in the two orders (computed). The filing does not name the customer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm",
+   "said": "620 MW follow-on order - adding to the 1.1 GW booked in Q2 2026 - and a long-term lifecycle service agreement for the first 500 MW of previously ordered capacity, including major overhauls extending into a second engine lifetime",
+   "computed": [
+    {
+     "figure": "1.72",
+     "how": "1.1 + 620 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"INNIO told investors that it had secured a 1.1 GW order for main power behind the meter from a new customer, a developer and operator of mega-scale data centers, to be served by its J624 gas engine and delivered in phases over several years. The slide names neither the customer nor the place, and no delivery year.\" was followed on 2026-10-27: A follow-on order added 620 MW, and a long-term service agreement was signed for the first 500 MW.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm",
+   "said": "620 MW follow-on order - adding to the 1.1 GW booked in Q2 2026 - and a long-term lifecycle service agreement for the first 500 MW of previously ordered capacity, including major overhauls extending into a second engine lifetime"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-10-27: INNIO told investors of a 450 MW order from Liberty Energy for data center projects in North America, with behind-the-meter power to be delivered by 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm",
+   "said": "450 MW order for next generation data center projects in North America from Liberty Energy - with behind-the-meter power solutions to be delivered by 2028"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"INNIO told investors of a 620 MW follow-on order of gas engines that adds to the 1.1 GW booked in the second quarter of 2026: 1.72 GW in the two orders (computed). The filing does not name the customer.\" is still open as of 2026-10-27: INNIO's slides of the same day call the customer a leading developer and operator of mega-scale data center campuses; it also took a long-term service agreement for the first 500 MW ordered before. They give no delivery year for this order.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/innioq32026earningsprese.htm",
+   "said": "Leading developer and operator of mega - scale data center campuses • Adds to 1.1 GW booked in Q2 • In Q3 entered long - term lifecycle service agreement for first 500 MW of previously ordered capacity"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"INNIO told investors of a 450 MW order from Liberty Energy for data center projects in North America, with behind-the-meter power to be delivered by 2028.\" is still open as of 2026-10-27: On order: the slides of the same day say containerized Jenbacher J624 engines, delivered by 2028; they give no day of running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/innioq32026earningsprese.htm",
+   "said": "Jenbacher J624 containerized engines for Liberty Energy to support deployment of fast - track AI factories • Behind - the - meter power solutions will be delivered by 2028"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-08-17: NVIDIA signed two agreements to put USD 3.0 billion into SB Energy: it paid USD 1.5 billion the same day for shares to be delivered later at 90% of the public offering price, and agreed to buy another USD 1.5 billion of shares at the full offering price when the offering closes. The shares carry no vote.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "On August 17, 2026, Energy Global entered into the Prepaid Forward Contract with NVIDIA ... initial public offering price before underwriting discounts and expenses, multiplied by 90%. NVIDIA funded the full $1.5 billion under the Prepaid Forward Contract on August 17, 2026, ... On August 17, 2026, we entered into a Share Purchase Agreement with NVIDIA, under which NVIDIA agreed to purchase shares of a newly authorized and designated class of non-voting Class N common stock, in a private placement simultaneously with the closing of this offering. ... The number of shares will equal $1.5 billion divided by the per-share initial public offering price ... (reflecting an investment from NVIDIA of $3.0 billion in total between the Prepaid Forward Contract and the Share Purchase Agreement)."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"NVIDIA signed two agreements to put USD 3.0 billion into SB Energy: it paid USD 1.5 billion the same day for shares to be delivered later at 90% of the public offering price, and agreed to buy another USD 1.5 billion of shares at the full offering price when the offering closes. The shares carry no vote.\" is still open as of 2026-11-19: The second USD 1.5 billion and the delivery of the prepaid shares both wait on SB Energy's public offering.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "This commitment is contingent upon, and is expected to close simultaneously with or immediately prior to, the closing of this offering, subject to the satisfaction of certain customary closing conditions. Separately, NVIDIA has also prepaid $1.5 billion to purchase shares of our Class N common stock at a price per share equal to 90% of the initial public offering price pursuant to a prepaid forward contract, which will settle upon or immediately prior to the completion of this offering."
+  }
+ ]
+}
