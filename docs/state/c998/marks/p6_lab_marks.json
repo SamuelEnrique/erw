@@ -1,0 +1,127 @@
+{
+ "by": "second reader, p6_lab",
+ "day": "2026-12-24",
+ "marks": {
+  "b61": {
+   "mark": "right",
+   "why": "The magazine of 16 November quotes Creed on the call: 'now taking some large reciprocating orders as far out as 2029 and turbine orders into 2030'. It says how far the book reaches, not that nothing earlier is free."
+  },
+  "b62": {
+   "mark": "right",
+   "why": "A statement in the 10-Q, not the slide: about 1.1 GW 'delivered or on-order', about 510 MW under contracts, all remaining units by late fiscal 2028. 1,100 less 510 is 590, from two rounded figures. The 1.1 GW leaves out what is not yet ordered under the Caterpillar framework."
+  },
+  "b63": {
+   "mark": "right",
+   "why": "The slide's title says 'Illustrative Deployed GWs at Year End'; the six figures and the 6 to 12 months are there; 800 and 1,200 less 510 are 290 and 690. It is an illustration and includes machines not yet ordered."
+  },
+  "b64": {
+   "mark": "wrong",
+   "why": "The negotiations and 'as early as late 2027' are said. That the awards 'would take from what is not under contract' is the gatherer's addition: the page does not say which machines would serve them.",
+   "right_claim": "ProPetro said on 28 October 2026 that it was in advanced negotiations with datacenters on several hundred megawatts, and that potential further datacenter awards could begin deploying as early as late 2027. Nothing was signed."
+  },
+  "b65": {
+   "mark": "right",
+   "why": "45 sets of 11.2 MW are 504 MW; 8 May 2026; deliveries 'scheduled to commence in the second half of 2027'."
+  },
+  "b66": {
+   "mark": "right",
+   "why": "3 GW of deployed plants by 2029 is a plan; 'firm reservation contract on 400 MW in 2027'; the 330 MW ended early after the project was 'modified and delayed'. All as of March 2026; Liberty's results of October name no Vantage figure."
+  },
+  "b67": {
+   "mark": "right",
+   "why": "As the report says; 114.0 and 163.0 million make the 277.0, two and seven turbines the nine. It does not say whether they had run."
+  },
+  "b68": {
+   "mark": "right",
+   "why": "'Based on expected deliveries under our contracted orders': the 3,500 is owned plus on order, not a plan without orders, and it is reached only by the end of 2029. Contracts added again: 900 Stateline, 660 Hatchbo, 640 Customer C [S112], 900 of 29 October [S59], 3,100 MW. The October 900 is not in the others: in September Solaris counted 'more than 2,300 MW' under long-term contracts and 900 to 1,000 MW free, in November 3.2 GW and 400 MW 'in contracting discussions' of 3.6 GW."
+  },
+  "b69": {
+   "mark": "right",
+   "why": "818 MW is the weighted average for the third quarter, 892 for the nine months."
+  },
+  "b70": {
+   "mark": "right",
+   "why": "'Secured 30 turbine delivery slots from a private party'; the 10-Q names it, Colusa Power Infrastructure Partners, and calls the transfer a complete novation."
+  },
+  "b71": {
+   "mark": "right",
+   "why": "1,332 is 600 reserved and 732 under review; 760 'available' is additional power 'from other sources'. 'Reserved' rests on a non-binding letter, by Fermi's 10-Q as the edition cites it."
+  },
+  "b73": {
+   "mark": "right",
+   "why": "All in item 41 of the agenda, which is the commission's summary of the order, not the order's own text. It speaks of the construction of the permanent turbines as delayed."
+  },
+  "b74": {
+   "mark": "right",
+   "why": "11 March 2026, about 1.2 GW, 'after about seven months of review', by the company's sheet."
+  },
+  "b75": {
+   "mark": "wrong",
+   "why": "72.8 MW blocks, five of them, and the SGT-800 are right. But 364 MW is not the site's peak: it is the five blocks together (5 x 72.8). The site is a datacenter of 300 MW, for which 510 MW of such blocks must be installed.",
+   "right_claim": "Wärtsilä's case for large turbines with steam is built from blocks of 72.8 MW, on the Siemens SGT-800: five of them, 364 MW, for a datacenter of 300 MW off the grid, and 510 MW installed once reserves for 99.9 percent uptime are counted."
+  },
+  "b76": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "b77": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  }
+ },
+ "add_cells": [
+  {
+   "claim": "VoltaGrid spoke on 11 May 2026 of an order book of about 7.5 GW between then and 2030. It does not say how much of it is under contract to customers. Its 4.3 GW 'fully contracted' is of November 2025.",
+   "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+   "title": "VoltaGrid Announces $1 Billion Strategic Equity Investment from Blackstone and Halliburton to Fund Growth and Acquisition of Propell",
+   "publisher": "VoltaGrid",
+   "date": "2026-05-11",
+   "said": "~7.5 GW order book between now and 2030"
+  },
+  {
+   "claim": "VoltaGrid ordered 1.5 GW of gas engines from INNIO on 11 February 2026, after it had called its 4.3 GW fully contracted, for delivery by 2028; it names no customer for them.",
+   "url": "https://voltagrid.com/voltagrid-orders1-5-gw-for-behind-the-meter-power-generation-from-innio",
+   "title": "VoltaGrid Orders 1.5 GW for Behind-the-Meter Power Generation from INNIO",
+   "publisher": "VoltaGrid",
+   "date": "2026-02-11",
+   "said": "Delivery is scheduled by 2028."
+  }
+ ],
+ "edition_fixes": [
+  {
+   "file": "docs/state/c998/editions/lab_after.md",
+   "before": "# One early seller shows 500 MW unsold, for 2029; two are nearly sold out, and makers of large machines offer 2029 to 2032",
+   "after": "# One early seller shows over 500 MW unsold, for 2029; two show little left, and makers of large machines take orders for 2029 to 2032"
+  },
+  {
+   "file": "docs/state/c998/editions/lab_after.md",
+   "before": "**Two early sellers are nearly sold out.**",
+   "after": "**Two early sellers show little left.**"
+  },
+  {
+   "file": "docs/state/c998/editions/lab_after.md",
+   "before": "VoltaGrid called its 4.3 GW to 2028 \"fully contracted\" [S509].",
+   "after": "VoltaGrid called its 4.3 GW to 2028 \"fully contracted\" in November 2025 [S509]."
+  },
+  {
+   "file": "docs/state/c998/editions/lab_after.md",
+   "before": "**One seller's filings show 500 MW unsold.**",
+   "after": "**One seller's filings show over 500 MW unsold.**"
+  },
+  {
+   "file": "docs/state/c998/editions/lab_after.md",
+   "before": "**Makers offer 2029 to 2032.** Caterpillar takes some large engine orders",
+   "after": "**Makers take orders for 2029 to 2032.** Caterpillar, as a trade magazine quotes it, takes some large engine orders"
+  },
+  {
+   "file": "docs/state/c998/editions/lab_after.md",
+   "before": "On average 818 MW were at work in the third quarter",
+   "after": "On average 818 MW were deployed in the third quarter"
+  },
+  {
+   "file": "docs/state/c998/editions/lab_after.md",
+   "before": "Southaven's permanent turbines came late, so temporary ones ran on",
+   "after": "Southaven's permanent turbines were delayed, so temporary ones ran on"
+  }
+ ]
+}

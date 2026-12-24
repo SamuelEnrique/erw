@@ -131,3 +131,14 @@ brookfield.com
 blueowl.com
 # Personal use only, no incorporating: read the strict way (session 42103); for Samuel to rule
 stlpartners.com
+# Found by the mender of infra.md (session 42116): robots file or terms; the words stand in fills/p6_infra.json, "hosts"
+oilandgas360.com
+ogj.com
+power-technology.com
+# Found by the mender of seed.md (session 42116): terms; the words stand in fills/p6_seed.json, "hosts"
+aircomply.com
+insurancebusinessmag.com
+thesaasnews.com
+techfundingnews.com
+# Found by the lab edition's mender (session 42116): "you may not use any robot, spider or other automatic device"
+manufacturing-today.com

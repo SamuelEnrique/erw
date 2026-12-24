@@ -413,3 +413,82 @@ Each line was marked by a second reader against its page. The id stands in `sour
 - Reuters, by The Star, September 2026 (by the third reader of the report, not opened here): SB Energy's public offering was put off.
 - Trade press, July 2026: Brookfield and Bloom announced the larger framework on 30 June 2026.
 - Oil and Gas Journal, December 2026 (by the third reader, not opened here): a bank's analysts have put a cost on Argo alone.
+
+## p6_seed
+
+- [S410] (s61, 2026-11-12) Nscale's draft prospectus says that one statement of work with Microsoft, valued at USD 3.22 billion, was terminated because the local power provider withdrew the connection date and the power allocated to Nscale's datacenter site in Loughton, United Kingdom. It says that no other statement of work is touched and that it stays committed to the site. It does not say who terminated.
+- [S745] (s62, 2026-12-09) In the illustration of a study by STL Partners, paid for by Foresight Works, a 60 MW datacenter that is 120 days late could owe its tenants USD 86 million and recover only USD 6 to 12 million from contractors, as Reinsurance News reports it. A model by order of a seller, no case.
+- [S745] (s63, 2026-12-09) Of 99 people in datacenter finance, risk and development asked for that study, 79 percent said that contracts and insurance together cover less than half of their possible exposure to delay, 39 percent had bought delay-in-start-up insurance for their most recent project, and 52 percent had high confidence in their completion date at financial close, as Reinsurance News reports it.
+- [S745] (s64, 2026-12-09) Howden, an insurance broker, says that it works with insurers on solutions for delay without damage; the page names no policy, insurer or price. The same page quotes a European site selection executive from the study: 'Most of the time, all of those compensations never get paid.'
+- [S588] (s65, 2026-08) In the sale of 14 used turbines to Puerto Rico's power authority in March 2024 the seller agreed by side letter, in view of the findings in the borescope reports, to do major maintenance on up to seven units at its own cost if the buyer asked in writing within twelve months of closing. General Electric or a GE-qualified third party was to certify completion, and the parent, New Fortress Energy, guaranteed the obligation. The bureau tells of the letter; the letter itself was not read.
+- [S587] (s66, 2024-03-15) The sale contract holds the seller's word that the assets are in good operating condition, lasting twelve months after closing, and lists as exceptions to it the findings of 15 borescope inspection reports, 14 by PPG Energy and one by GE, dated May 2023 to March 2024 (counted). Some units have two reports. The list stands in brackets in the signed copy, with a note that two reports were still pending. The parent guarantees the seller's indemnity, at most the whole price.
+- [S588] (s67, 2026-08) As of 28 August 2026 the grid operator LUMA's daily report showed 4 of the 14 turbines in operation, 2 out of service and 8 in forced outage; Genera, the plant's operator, had reported only 2 removed from service, in a filing of 25 June 2026. The bureau is concerned that the failures may be tied to upkeep, for which it had approved about USD 17 million a year, and orders the buyer to say whether it ever asked for the maintenance promised in the side letter. It finds no cause.
+- [S588] (s68, 2026-08) GE Vernova's exchange of the hot section and combustor of one of these turbines cost USD 3.75 million. An all-in estimate for restoring two others, on a proposal by Siemens Energy of March 2026, came to about USD 6.05 million; that work was suspended.
+- [S746] (s69, 2026-11-09) USP&E, a seller that says it has delivered power projects since 2002, sells used gas turbines from its own stock and others', with inspection, installation and operation. Its buyers' guide of 9 November 2026 says that the warranty on a used unit is usually limited or none. It says that it publishes no unit prices.
+- [S747] (s610, 2026-11-25) Mechademy announced on 25 November 2026 a Series A of USD 9.5 million led by Silverton Partners, with Titanium Innovations Investments and CSL Ventures; the round closed earlier in 2026, and all capital raised is more than USD 12.5 million. The money is for its move from oil and gas into power plants.
+- [S748] (s611, open) ThinkLabs, of New York, closed a Series A of USD 28 million, a trade council's news page says. The page writes a dollar sign and the firm's place, New York; it gives no day.
+- [S587] (s612, 2024-03-15) The 15 inspection reports listed in the sale contract of March 2024 cover 11 of the 14 turbines, four of them twice (counted by unit); two more reports were still pending at signing.
+
+**Looked for and not found**
+
+- The answers of Genera and the power authority to the bureau's questions, due 9 September 2026, and any record of its conference of 15 September 2026: two searches, nothing.
+- The operator's own filing of 25 June 2026 on the two failed units (energia.pr.gov): the file is over the reader's limit of 40 MB, so it was not read; what stands here of it is the bureau's word.
+- Critical Energy's round on its own page or an investor's: its page lists only headlines; susaventures.com and upfront.com show no news page, and MaC Venture Capital's news and portfolio pages do not name it.
+- ThinkLabs' sum in US dollars on its own page (closed host), its lead investor's (closed) or a release (closed); Blackhorn Ventures' page on it tells no round.
+- A price for cover against delay, forecasts of schedules, permit software or a turbine's inspection, or a count of buyers: nplan.io and paces.com show none, and the other pages read name none.
+- The side letter itself: the contract's copy on the bureau's site does not hold it.
+
+**Told only by the press: no figure, no source number**
+
+- TechCrunch and The Next Web, June 2026: Critical Energy's round was a seed led by Susa Ventures and Upfront Ventures, with a smaller part in venture debt.
+- BetaKit, VentureBeat and Axios, March and April 2026: ThinkLabs' Series A was told in US dollars, and the larger sum is the same round in Canadian dollars.
+- Axios and Technical.ly, March 2026: Claros raised a seed round for power gear inside datacenters.
+- Data Center Dynamics, pv magazine and SiliconANGLE, September 2026: Rune raised a Series A for small datacenters at solar farms.
+
+## p6_infra
+
+- [S749] (i61, 2026-11-16) Mississippi's Environmental Quality Permit Board upheld, at the end of a hearing on 9 and 10 November 2026, the permit under which SpaceX's subsidiary MZX Tech may install 41 permanent gas turbines at Southaven; the vote was 6 to 1 and the permit was not changed.
+- [S188] (i62, 2026-06-12) MZX Tech, the customer of Solaris' Stateline venture and holder of its other 49.9 percent, is a wholly owned subsidiary of SpaceX, by SpaceX's prospectus of June 2026.
+- [S59] (i63, 2026-09-30) Stonebriar's loan on Stateline's machines floats until each advance is converted: 5.94 percent plus the greater of SOFR or 4.31 percent, so 10.25 percent or more (computed); from the conversion it is fixed at 9.85 percent, subject to one adjustment to market rates on that day.
+- [S112] (i64, 2026-09) The 30 turbine delivery slots that Solaris took over in March 2026 are to give it over 500 MW between early 2027 and 2029.
+- [S165] (i65, 2026-07-13) Williams' slide on the sale shows the price of buying its partners out as a multiple of their share of the last twelve months' EBITDA: 2.3 times in year 8, 1.6 in year 9, 0.8 in year 10 and 0.0 in year 11. It is an illustration on Williams' forecasts for the five projects at a cost of capital of 6.35 percent, and prints no yearly EBITDA.
+- [S59] (i66, 2026-09-30) Two of the 30 Baker Hughes turbines whose delivery slots Solaris took over in March 2026 were delivered in September 2026; the rest are to come until September 2029.
+
+**Told only by the press: no figure, no source number**
+
+- Kilby's air permits approved by the Texas commission on 16 December 2026: several papers in search results; the host oilandgas360.com shuts the reader out by its robots file.
+- Semafor, October 2026: Kilby's investment decision may slip into 2027 (search result, not opened).
+- Reuters, November 2026, by other papers: a market source's prices for used turbines (search result, not opened).
+- Oil and Gas Journal, December 2026: a bank's analysts have put a cost on Argo alone, below the inference in the edition (search result; the host's terms bar automated reading).
+
+## p6_lab
+
+- [S750] (b61, 2026-11-16) Caterpillar's chief executive said on the call of 29 October 2026 that the company takes some large engine orders as far out as 2029 and turbine orders into 2030. The words are the call's as a trade magazine quotes them; the transcript's own host is closed to automated readers.
+- [S751] (b62, period to 2026-09-30) ProPetro had about 1.1 GW of generation delivered or on order at 30 September 2026 and about 510 MW committed under contracts, so about 590 MW ordered and not under contract (computed); it expects all remaining ordered units by late in fiscal year 2028.
+- [S752] (b63, 2026-10-28) ProPetro's slides draw the power it could have running at each year's end, as an illustration: about 0.5 GW in 2027, 0.8 in 2028, 1.2 in 2029, 1.7 in 2030, 2.2 in 2031 and 2.6 in 2032, with 6 to 12 months between a machine's delivery and its use. Less the 510 MW under contract that leaves about 290 MW at the end of 2028 and 690 at the end of 2029 (computed).
+- [S73] (b64, 2026-10-28) ProPetro said on 28 October 2026 that it was in advanced negotiations with datacenters on several hundred megawatts, and that potential further datacenter awards could begin deploying as early as late 2027. Nothing was signed.
+- [S753] (b65, 2026-05-08) Liberty Energy ordered 45 gas engines of 11.2 MW each, over 500 MW, from Bergen Engines for datacenters in the United States, told on 8 May 2026, with deliveries to begin in the second half of 2027.
+- [S754] (b66, 2026-03) Liberty Energy's slides of March 2026 plan 3 GW of power plants by 2029, call Vantage's 400 MW of 2027 a firm reservation, and say that another reservation, of 330 MW, ended early after the customer's site was changed and delayed.
+- [S59] (b67, period to 2026-09-30) Since the middle of 2026 Solaris has secured 15 turbines of about 390 MW, most of it for use from the first quarter of 2027: nine bought from private parties for about USD 277.0 million in cash, and six from suppliers, paid by milestones. The report does not say whether the nine had run before.
+- [S59] (b68, period to 2026-09-30) Solaris expects more than 3,500 MW by the end of 2029 from the orders it has, and says the majority is committed to customers.
+- [S59] (b69, period to 2026-09-30) Solaris had 818 MW deployed on average in the third quarter of 2026.
+- [S112] (b70, 2026-09) In March 2026 Solaris took over 30 turbine delivery slots, over 500 MW, from a private party.
+- [S48] (b71, 2026-11-12) Fermi's slides of November 2026 show, for the end of 2028, 1,332 MW of its own power, 600 of it reserved and 732 under review, and 760 MW more as available from other sources.
+- [S399] (b73, 2026-08-27) Mississippi's order says that the 41 permanent turbines at Southaven, permitted in March 2026, were delayed by supply chain trouble, and that this is why MZX asked to run 13 temporary ones past their twelve months.
+- [S403] (b74, open) By the company's undated fact sheet Mississippi's permit for the permanent plant at Southaven, about 1.2 GW, came on 11 March 2026 after about seven months of review.
+- [S502] (b75, 2026-03-18) Wärtsilä's case for large turbines with steam is built from blocks of 72.8 MW, on the Siemens SGT-800: five of them, 364 MW, for a datacenter of 300 MW off the grid, and 510 MW installed once reserves for 99.9 percent uptime are counted.
+- [S205] (b76, 2026-05-11) VoltaGrid spoke on 11 May 2026 of an order book of about 7.5 GW between then and 2030. It does not say how much of it is under contract to customers. Its 4.3 GW 'fully contracted' is of November 2025.
+- [S239] (b77, 2026-02-11) VoltaGrid ordered 1.5 GW of gas engines from INNIO on 11 February 2026, after it had called its 4.3 GW fully contracted, for delivery by 2028; it names no customer for them.
+
+**Looked for and not found**
+
+- Caterpillar's own transcript on an open host: it stands on s25.q4cdn.com, closed.
+- Nscale's December statement on its own site: the address of its press page answers 404.
+- A supply contract of Liberty's signed in December 2026.
+- A year for Siemens Energy's next free turbine: not in its call of 30 September nor its slides of 11 November 2026.
+- Any price paid or transfer made of a whole load in ERCOT's study.
+- What Bloom can still deliver, and by when, in its results of 22 October 2026.
+
+**Told only by the press: no figure, no source number**
+
+- Several papers, December 2026: Nscale hopes to close Monarch's financing in the first quarter of 2027 and to resume work then.

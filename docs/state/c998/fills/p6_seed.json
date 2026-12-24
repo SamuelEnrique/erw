@@ -1,0 +1,209 @@
+{
+ "part": "p6_seed",
+ "by": "mender of seed.md (session 42116)",
+ "day": "2026-12-24",
+ "cells": [
+  {
+   "id": "s61",
+   "claim": "Nscale's draft prospectus says that one statement of work with Microsoft, valued at USD 3.22 billion, was terminated because the local power provider withdrew the connection date and the power allocated to Nscale's datacenter site in Loughton, United Kingdom. It says that no other statement of work is touched and that it stays committed to the site. It does not say who terminated.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "title": "Nscale, Form S-1/A",
+   "publisher": "Nscale, in a filing with the Securities and Exchange Commission",
+   "date": "2026-11-12",
+   "said": "a single statement of work valued at $3.22 billion was terminated without any impact to any other statements of work. This resulted from a site-specific development at our data center site in Loughton, UK, whereby the local power provider withdrew the connection date and the associated power allocation"
+  },
+  {
+   "id": "s62",
+   "claim": "In the illustration of a study by STL Partners, paid for by Foresight Works, a 60 MW datacenter that is 120 days late could owe its tenants USD 86 million and recover only USD 6 to 12 million from contractors, as Reinsurance News reports it. A model by order of a seller, no case.",
+   "url": "https://www.reinsurancene.ws/stl-partners-and-howden-report-four-in-five-data-centre-leaders-lack-delay-cover/",
+   "title": "STL Partners and Howden report four in five data centre leaders lack delay cover",
+   "publisher": "Reinsurance News",
+   "date": "2026-12-09",
+   "said": "In an illustrative 60 MW development, a delay of 120 days could generate $86 million in tenant compensation obligations, while developers may be able to recover only USD $6-12 million from contractors."
+  },
+  {
+   "id": "s63",
+   "claim": "Of 99 people in datacenter finance, risk and development asked for that study, 79 percent said that contracts and insurance together cover less than half of their possible exposure to delay, 39 percent had bought delay-in-start-up insurance for their most recent project, and 52 percent had high confidence in their completion date at financial close, as Reinsurance News reports it.",
+   "url": "https://www.reinsurancene.ws/stl-partners-and-howden-report-four-in-five-data-centre-leaders-lack-delay-cover/",
+   "title": "STL Partners and Howden report four in five data centre leaders lack delay cover",
+   "publisher": "Reinsurance News",
+   "date": "2026-12-09",
+   "said": "79% believe their contractual arrangements and insurance policies combined cover less than half of their potential financial exposure to delays ... Just 39% of those surveyed had purchased DSU insurance for their most recent project ... Only 52% of respondents said they had a high level of confidence in their project's completion date at financial close."
+  },
+  {
+   "id": "s64",
+   "claim": "Howden, an insurance broker, says that it works with insurers on solutions for delay without damage; the page names no policy, insurer or price. The same page quotes a European site selection executive from the study: most of the compensation owed for delay is never paid.",
+   "url": "https://www.reinsurancene.ws/stl-partners-and-howden-report-four-in-five-data-centre-leaders-lack-delay-cover/",
+   "title": "STL Partners and Howden report four in five data centre leaders lack delay cover",
+   "publisher": "Reinsurance News",
+   "date": "2026-12-09",
+   "said": "We then work with insurers to build more targeted solutions for risks that have historically been hard to place - non-damage delay exposures, contractor liability gaps, developer compensation ... \"Most of the time, all of those compensations never get paid,\" one European site selection executive told STL Partners."
+  },
+  {
+   "id": "s65",
+   "claim": "In the sale of 14 used turbines to Puerto Rico's power authority in March 2024 the seller agreed by side letter, in view of the findings in the borescope reports, to do major maintenance on up to seven units at its own cost if the buyer asked in writing within twelve months of closing. General Electric or a GE-qualified third party was to certify completion, and the parent, New Fortress Energy, guaranteed the obligation. The bureau tells of the letter; the letter itself was not read.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
+   "title": "Resolution and order, case NEPR-MI-2024-0005, on the temporary generation fleet",
+   "publisher": "Puerto Rico Energy Bureau",
+   "date": "2026-08",
+   "said": "in consideration of maintenance findings disclosed in borescope reports ... the Seller further agreed, by side letter, that upon written request of the Buyer no later than twelve (12) months following closing, the Seller would provide major maintenance for up to seven (7) units ... at the Seller's sole cost ... with completion certified by General Electric or a GE-qualified third party. These obligations constitute \"Guaranteed Obligations\" of New Fortress Energy Inc."
+  },
+  {
+   "id": "s66",
+   "claim": "The sale contract holds the seller's word that the assets are in good operating condition, lasting twelve months after closing, and lists as exceptions to it the findings of 15 borescope inspection reports, 14 by PPG Energy and one by GE, dated May 2023 to March 2024 (counted). Some units have two reports. The list stands in brackets in the signed copy, with a note that two reports were still pending. The parent guarantees the seller's indemnity, at most the whole price.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf",
+   "title": "Asset purchase agreement of 15 March 2024, exhibit C in case NEPR-AP-2024-0001",
+   "publisher": "New Fortress Energy's unit and Puerto Rico Electric Power Authority",
+   "date": "2024-03-15",
+   "said": "The Acquired Assets are (i) structurally sound and in good operating condition, subject to normal or routine maintenance ... Except as set forth in the Schedules ... The findings set forth in the Borescope Inspection Report by PPG Energy, visit date November 30, 2023 ... [Section 5.6] shall survive until the twelve (12) months' anniversary of the Closing Date"
+  },
+  {
+   "id": "s67",
+   "claim": "On 28 August 2026 the grid operator LUMA's daily report showed 4 of the 14 turbines in operation, 2 out of service and 8 in forced outage, while Genera, the plant's operator, reported only 2 removed from service. The bureau is concerned that the failures may be tied to upkeep, for which it had approved about USD 17 million a year, and orders the buyer to say whether it ever asked for the maintenance promised in the side letter. It finds no cause.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
+   "title": "Resolution and order, case NEPR-MI-2024-0005, on the temporary generation fleet",
+   "publisher": "Puerto Rico Energy Bureau",
+   "date": "2026-08",
+   "said": "Although Genera reports that only 2 units have been removed from service, LUMA's Daily Generation Availability Report, as of August 28, 2026, shows that only 4 out of 14 units are in operation ... 2 units as \"out of service\" and 8 units as \"forced outage\" ... State whether PREPA submitted the written request contemplated by the APA side letter"
+  },
+  {
+   "id": "s68",
+   "claim": "GE Vernova's exchange of the hot section and combustor of one of these turbines cost USD 3.75 million. An all-in estimate for restoring two others, on a proposal by Siemens Energy of March 2026, came to about USD 6.05 million; that work was suspended.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
+   "title": "Resolution and order, case NEPR-MI-2024-0005, on the temporary generation fleet",
+   "publisher": "Puerto Rico Energy Bureau",
+   "date": "2026-08",
+   "said": "GE Vernova performed a hot-section and combustor exchange on TM2500 Unit 557-238 at Palo Seco, at a cost of $3,752,573.24 ... Siemens Energy ... hot-section exchange with an all-in restoration estimate of approximately $6,050,000"
+  },
+  {
+   "id": "s69",
+   "claim": "USP&E, a seller that says it has delivered power projects since 2002, sells used gas turbines from its own stock and others', with inspection, installation and operation. Its buyers' guide of 9 November 2026 says that the warranty on a used unit is usually limited or none. It says that it publishes no unit prices.",
+   "url": "https://uspeglobal.com/articles/used-gas-turbines-for-sale/",
+   "title": "Used Gas Turbines for Sale: How to Buy the Right Unit Without Costly Surprises",
+   "publisher": "USP&E, a seller",
+   "date": "2026-11-09",
+   "said": "Warranty | Full factory warranty | Usually limited or none | Varies by refurbisher and scope ... it removes technical and commercial risk for buyers through engineering, inspection, EPC ... and O&M ... Supply comes from USP&E's own inventory plus equipment sourced from OEMs, IPPs, banks and asset owners."
+  },
+  {
+   "id": "s610",
+   "claim": "Mechademy announced on 25 November 2026 a Series A of USD 9.5 million led by Silverton Partners, with Titanium Innovations Investments and CSL Ventures; the round closed earlier in 2026, and all capital raised is more than USD 12.5 million. The money is for its move from oil and gas into power plants.",
+   "url": "https://www.mechademy.com/resources/mechademy-raises-9-5-million-series-a",
+   "title": "Mechademy Raises $9.5 Million Series A Led by Silverton Partners to Bring Physics-Based AI to Power Generation",
+   "publisher": "Mechademy",
+   "date": "2026-11-25",
+   "said": "announced the completion of its $9.5 million Series A funding round led by Silverton Partners. Titanium Innovations Investments participated in the round, as did CSL Ventures, which led Mechademy's seed financing. Including this round, which closed earlier this year, total capital raised stands at more than $12.5 million."
+  },
+  {
+   "id": "s611",
+   "claim": "ThinkLabs, of New York, closed a Series A of USD 28 million, a trade council's news page says. The page writes a dollar sign and the firm's place, New York; it gives no day.",
+   "url": "https://iotm2mcouncil.org/iot-library/news/smart-energy-news/thinklabs-raises-28m-to-help-utilities-optimise-grid/",
+   "title": "ThinkLabs raises $28m to help utilities optimise grid",
+   "publisher": "IoT M2M Council",
+   "date": "open",
+   "said": "New York-based ThinkLabs, an AI-powered grid intelligence company, has closed a $28m series A financing round."
+  },
+  {
+   "id": "s612",
+   "claim": "The 15 inspection reports listed in the sale contract of March 2024 cover 11 of the 14 turbines, four of them twice (counted by unit); two more reports were still pending at signing.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf",
+   "title": "Asset purchase agreement of 15 March 2024, exhibit C in case NEPR-AP-2024-0001",
+   "publisher": "New Fortress Energy's unit and Puerto Rico Electric Power Authority",
+   "date": "2024-03-15",
+   "said": "the borescope reports were received recently, two of which are still pending"
+  }
+ ],
+ "hosts": [
+  {
+   "host": "reinsurancene.ws",
+   "verdict": "open",
+   "terms": "https://www.reinsurancene.ws/disclaimer/",
+   "words": "no word on automated readers or on reuse; 'for general information purposes only'"
+  },
+  {
+   "host": "energia.pr.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "sec.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "uspeglobal.com",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found"
+  },
+  {
+   "host": "mechademy.com",
+   "verdict": "open",
+   "terms": "https://www.mechademy.com/terms-and-conditions",
+   "words": "no word on automated readers"
+  },
+  {
+   "host": "iotm2mcouncil.org",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "no terms page found; used because the firm's page, the lead investor's and the release stand on closed hosts"
+  },
+  {
+   "host": "aircomply.com",
+   "verdict": "closed",
+   "terms": "https://aircomply.com/terms.html",
+   "words": "'You agree not to: ... Use automated scripts, bots, or scrapers to access the Service', and the Service is 'AirComply's platform, website, or services (collectively, the \"Service\")'. The launch, features and pricing pages had been read before the terms were read in full; S605 and S606 rest on it and are out of the mended edition"
+  },
+  {
+   "host": "insurancebusinessmag.com",
+   "verdict": "closed",
+   "terms": "https://www.insurancebusinessmag.com/us/conditions-of-use/",
+   "words": "'The automated and/or systematic collection of data from this website is prohibited.'"
+  },
+  {
+   "host": "thesaasnews.com",
+   "verdict": "closed",
+   "terms": "https://www.thesaasnews.com/terms-conditions/",
+   "words": "'Use bots, spiders, crawlers, automated tools, scripts ... to access, copy, monitor, or extract Site content'"
+  },
+  {
+   "host": "techfundingnews.com",
+   "verdict": "closed",
+   "terms": "https://techfundingnews.com/terms-of-use/",
+   "words": "'you will not access the Site through automated or non-human means, whether through a bot, script, or otherwise'"
+  },
+  {
+   "host": "edison.com",
+   "verdict": "closed in part",
+   "terms": "https://www.edison.com/website-terms-of-use",
+   "words": "bars bots 'in a manner that interferes with' its site; not opened further"
+  },
+  {
+   "host": "inforcapital.com",
+   "verdict": "none shown",
+   "terms": "",
+   "words": "a deal database's page on ThinkLabs was read and is not used"
+  },
+  {
+   "host": "paces.com",
+   "verdict": "open",
+   "terms": "https://www.paces.com/terms-and-conditions",
+   "words": "'Data mining or large scale extraction of data for use in Customer portals or internal or external tools, is prohibited': reading one page is not that, by our reading; the lead's call"
+  }
+ ],
+ "not_found": [
+  "The answers of Genera and the power authority to the bureau's questions, due 9 September 2026, and any record of its conference of 15 September 2026: two searches, nothing.",
+  "The operator's own filing of 25 June 2026 on the two failed units (energia.pr.gov): the file is over the reader's limit of 40 MB, so it was not read; what stands here of it is the bureau's word.",
+  "Critical Energy's round on its own page or an investor's: its page lists only headlines; susaventures.com and upfront.com show no news page, and MaC Venture Capital's news and portfolio pages do not name it.",
+  "ThinkLabs' sum in US dollars on its own page (closed host), its lead investor's (closed) or a release (closed); Blackhorn Ventures' page on it tells no round.",
+  "A price for cover against delay, forecasts of schedules, permit software or a turbine's inspection, or a count of buyers: nplan.io and paces.com show none, and the other pages read name none.",
+  "The side letter itself: the contract's copy on the bureau's site does not hold it."
+ ],
+ "press_only": [
+  "TechCrunch and The Next Web, June 2026: Critical Energy's round was a seed led by Susa Ventures and Upfront Ventures, with a smaller part in venture debt.",
+  "BetaKit, VentureBeat and Axios, March and April 2026: ThinkLabs' Series A was told in US dollars, and the larger sum is the same round in Canadian dollars.",
+  "Axios and Technical.ly, March 2026: Claros raised a seed round for power gear inside datacenters.",
+  "Data Center Dynamics, pv magazine and SiliconANGLE, September 2026: Rune raised a Series A for small datacenters at solar farms."
+ ]
+}

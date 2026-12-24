@@ -1876,7 +1876,8 @@
    "6 GW Air Permit Issued by TCEQ ... 2.2 GW Total Capacity ... Includes 200MW of power from Xcel Energy and six SGT-800 turbines on order and expected to be delivered in 2028.",
    "Fermi Power is total sellable power at year end at elevation. ... 2027 Fermi Power · 600 MW Additional Power 600 · Reserved ... 2028 Fermi Power · 1,332 MW ... 2029 Fermi Power · 2,000 MW",
    "Fermi Power is total sellable power at year end ... 600 MW Reserved for 2027 by Major Hyperscaler ... 2027 Maximum Power 925 MW Generation turbines and other equipment if all contracted ... 2027 Fermi Power · 600 MW Additional Power 600 · Reserved 325 · Available",
-   "Stats shown are as of October 31, 2026 ... GE 6Bs ALL ONSITE 100% O N S I T E 6 of 6 units onsite Fleet delivered Turbines 3/3 Generators 3/3"
+   "Stats shown are as of October 31, 2026 ... GE 6Bs ALL ONSITE 100% O N S I T E 6 of 6 units onsite Fleet delivered Turbines 3/3 Generators 3/3",
+   "2028 Fermi Power · 1,332 MW Additional Power 600 · Reserved 732 · Under review 760 · Available"
   ],
   "claims": [
    "Fermi America estimated the time from its investment decision to power by turbine: 8 months for three GE Vernova FR6B units (116 MW), 15 months for six Siemens SGT-800 (296 MW) and 22 months for three Siemens SGT6-5000F (728 MW).",
@@ -1884,7 +1885,8 @@
    "Fermi America's 2.2 GW of capacity counts 200 MW from the utility Xcel Energy and six turbines on order for delivery in 2028, against air permits issued for 6 GW.",
    "Fermi America planned to have 600 MW of its own power to sell at the end of 2027, all reserved, 1,332 MW at the end of 2028 and 2,000 MW at the end of 2029.",
    "Its slides of November 2026 show 600 MW of its own power at the end of 2027, reserved by one large customer, and 325 MW more from other sources if all is contracted.",
-   "Fermi's slides of November 2026 count all three gas turbines and their three generators on site."
+   "Fermi's slides of November 2026 count all three gas turbines and their three generators on site.",
+   "Fermi's slides of November 2026 show, for the end of 2028, 1,332 MW of its own power, 600 of it reserved and 732 under review, and 760 MW more as available from other sources."
   ]
  },
  "S50": {
@@ -1948,7 +1950,8 @@
    "with an initial 2 GWs of gross power capacity (1.37 GWs of IT load power capacity) expected to be online by the first half of 2028",
    "with an initial 2 GWs of gross power capacity (1.37 GWs of IT load power capacity) expected to be online by the first half of 2028 ... In March 2026, we acquired 100% of the share capital of American Intelligence & Power Corporation, including the Monarch Compute Campus, a prospective data center site in Mason County, West Virginia",
    "as of the date of this prospectus, we have not obtained binding commitments for any of the financings required to fund performance under the Anthropic Services Agreements, and all such financings remain in process",
-   "approximately $10 billion to $10.5 billion for Building 1. Of this amount, approximately $1 billion had been incurred as of September 30, 2026"
+   "approximately $10 billion to $10.5 billion for Building 1. Of this amount, approximately $1 billion had been incurred as of September 30, 2026",
+   "a single statement of work valued at $3.22 billion was terminated without any impact to any other statements of work. This resulted from a site-specific development at our data center site in Loughton, UK, whereby the local power provider withdrew the connection date and the associated power allocation"
   ],
   "claims": [
    "Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.",
@@ -1959,7 +1962,8 @@
    "Its amended share registration sets a first 2 GW of gross power against 1.37 GW of computing load, 1.46 to 1 (computed), and expects them by the first half of 2028.",
    "Nscale bought the whole firm and with it the campus in March 2026; its amended share registration of 12 November expects the first 2 GW by the first half of 2028.",
    "Nscale said on 12 November 2026 that it had no binding commitment for any of the financing its contracts with Anthropic at Monarch need; it must use best efforts to find it within a set period, whose length the filing does not give.",
-   "Nscale expected the first building at Monarch to cost about USD 10 to 10.5 billion in datacenter and power, of which about USD 1 billion was spent by 30 September 2026, and computers of about USD 21 to 22 billion beside that."
+   "Nscale expected the first building at Monarch to cost about USD 10 to 10.5 billion in datacenter and power, of which about USD 1 billion was spent by 30 September 2026, and computers of about USD 21 to 22 billion beside that.",
+   "Nscale's draft prospectus says that one statement of work with Microsoft, valued at USD 3.22 billion, was terminated because the local power provider withdrew the connection date and the power allocated to Nscale's datacenter site in Loughton, United Kingdom. It says that no other statement of work is touched and that it stays committed to the site. It does not say who terminated."
   ]
  },
  "S51": {
@@ -2126,7 +2130,12 @@
    "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029. ... The Company’s termination rights under the Turbine Supply Contract arise only upon specified supplier default events, including Baker Hughes’ failure to deliver a unit after accrual of maximum delay liquidated damages.",
    "On August 15, 2025, the Company completed the acquisition of 100% of the outstanding equity interests in HVMVLV, LLC (\"HVMVLV\"), a specialty provider of power control and distribution solutions, for total purchase consideration of $59.7 million",
    "On May 23, 2025, Stateline entered into a Loan and Security Agreement (the \"Stateline Term Loan\") with Stonebriar Commercial Finance LLC ... equal to the lesser of $550.0 million or 80% of the total cost of the equipment collateral ... the advance bears interest at a fixed rate of 9.85% per annum, subject to a one-time adjustment based on market rates at that date, and is repaid over a 72-month term, with 80% amortized in equal monthly installments and the remaining 20% due as a balloon payment at maturity. The Stateline Term Loan is secured solely by Stateline's equipment collateral and related contracts and is non-recourse to the Company.",
-   "beginning in the quarter ending March 31, 2027, requires Stateline to maintain a fixed charge coverage ratio of at least 1.35 to 1.00 ... As of September 30, 2026, outstanding advances totaled $408.2 million"
+   "beginning in the quarter ending March 31, 2027, requires Stateline to maintain a fixed charge coverage ratio of at least 1.35 to 1.00 ... As of September 30, 2026, outstanding advances totaled $408.2 million",
+   "Advances initially bear interest at a variable rate equal to 5.94% plus the greater of SOFR or 4.31%, resetting monthly.",
+   "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029.",
+   "we have secured 15 turbines that are expected to add approximately 390 MW of power generation capacity, most of it beginning in the first quarter of 2027. These include nine turbines bought from private parties for approximately $277.0 million in cash",
+   "is now expected to reach a total of more than 3,500 MW by the end of 2029 based on expected deliveries under our contracted orders. The majority of this capacity is currently committed to customers",
+   "Deployed capacity increased to weighted averages of 818 MW and 892 MW, respectively, in the three and nine months ended September 30, 2026"
   ],
   "claims": [
    "Solaris bought seven turbines of over 200 MW from private parties in the fourth quarter of 2026 for about USD 163.0 million in cash, for use from early 2027: about USD 0.8 million a megawatt (computed) before the rest of the plant.",
@@ -2146,7 +2155,12 @@
    "Two units came in September 2026 and the rest come through September 2029. Solaris may end the contract only on set defaults of the supplier, among them a unit still undelivered once Baker Hughes' damages for delay have reached their maximum.",
    "Solaris bought HVMVLV, which supplies power controls and distribution equipment, for USD 59.7 million.",
    "Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, subject to a one-time adjustment to market rates on that day, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.",
-   "USD 408.2 million was drawn at 30 September 2026; from the first quarter of 2027 the venture must earn at least 1.35 times its fixed charges."
+   "USD 408.2 million was drawn at 30 September 2026; from the first quarter of 2027 the venture must earn at least 1.35 times its fixed charges.",
+   "Stonebriar's loan on Stateline's machines floats until each advance is converted: 5.94 percent plus the greater of SOFR or 4.31 percent, so 10.25 percent or more (computed); from the conversion it is fixed at 9.85 percent, subject to one adjustment to market rates on that day.",
+   "Two of the 30 Baker Hughes turbines whose delivery slots Solaris took over in March 2026 were delivered in September 2026; the rest are to come until September 2029.",
+   "Since the middle of 2026 Solaris has secured 15 turbines of about 390 MW, most of it for use from the first quarter of 2027: nine bought from private parties for about USD 277.0 million in cash, and six from suppliers, paid by milestones. The report does not say whether the nine had run before.",
+   "Solaris expects more than 3,500 MW by the end of 2029 from the orders it has, and says the majority is committed to customers.",
+   "Solaris had 818 MW deployed on average in the third quarter of 2026."
   ]
  },
  "S60": {
@@ -2438,7 +2452,8 @@
    "brings our total capacity committed under contract to approximately 510 megawatts",
    "our first data center deployment, which is live and operating today in the U.S. Midwest ... As we have noted previously, timelines have extended",
    "our first data center deployment, which is live and operating today in the U.S. Midwest, is built largely on 2.6-megawatt units",
-   "brings our total capacity committed under contract to approximately 510 megawatts. ... our first data center deployment, which is live and operating today in the U.S. Midwest, is built largely on 2.6-megawatt units"
+   "brings our total capacity committed under contract to approximately 510 megawatts. ... our first data center deployment, which is live and operating today in the U.S. Midwest, is built largely on 2.6-megawatt units",
+   "we remain in advanced negotiations on several hundred megawatts and continue to progress a number of additional opportunities behind them"
   ],
   "claims": [
    "ProPetro said its on-site gas power costs about USD 1.4 to 1.5 million a megawatt with the rest of the plant, and that it aims to earn the money back in four to six years, nearer four for oil, gas and midstream work because those contracts are shorter.",
@@ -2446,7 +2461,8 @@
    "The company had about 510 MW of its total under contract with customers.",
    "A year later it said that first datacenter deployment is live and operating, and that timelines on the next deals have lengthened.",
    "One year on, the company says its first data center deployment, in the Midwest, is live and operating, largely on 2.6 MW units.",
-   "ProPetro, role: An oilfield company whose PROPWR arm rents gas generators under contract. It had about 510 MW under contract in October 2026 and one data center deployment running, in the Midwest. (as of 2026-10-28)"
+   "ProPetro, role: An oilfield company whose PROPWR arm rents gas generators under contract. It had about 510 MW under contract in October 2026 and one data center deployment running, in the Midwest. (as of 2026-10-28)",
+   "ProPetro said on 28 October 2026 that it was in advanced negotiations with datacenters on several hundred megawatts, and that potential further datacenter awards could begin deploying as early as late 2027. Nothing was signed."
   ]
  },
  "S546": {
@@ -3276,7 +3292,9 @@
    "in July 2026, we signed an amendment converting the Hatchbo Agreement into a final operating agreement providing for the delivery and operation of a turnkey power plant of approximately 660 MW with balance of plant, batteries and energy management systems, with a contract tenor of up to 18 years (10-year base term plus an 8-year extension option) ... to an affiliate of an investment-grade technology company ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement",
    "In July 2026, we also signed an amendment converting the Hatchbo Agreement into a final operating agreement ... In connection with this amendment, the contract tenor was extended to up to 18 years (10-year base term plus an 8-year extension option) from up to 15 years (10-year base term plus a 5-year extension option).",
    "Stateline Hatchbo Customer C Executed Apr-2025 Feb-2026; Amended May-2026 and Jul-2026 ... Contracted Capacity ~900 MW ~660 MW ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement",
-   "Stateline Power, LLC (“Stateline”), a variable interest entity in which Solaris holds a 50.1% equity interest, will provide approximately 900 MW of off-grid power generation capacity to a data center customer with deliveries expected through the first quarter of 2027. ... Stateline Hatchbo Customer C Executed Apr-2025 Feb-2026; Amended May-2026 and Jul-2026 Apr-2026 Contracted Capacity ~900 MW ~660 MW ~640 MW Tenor 7 years 10 + 8-year option 10 + 5-year option Cancellation Terms 100% (Years 1-3) / 50% (Year 4+) of remaining undiscounted revenue obligation"
+   "Stateline Power, LLC (“Stateline”), a variable interest entity in which Solaris holds a 50.1% equity interest, will provide approximately 900 MW of off-grid power generation capacity to a data center customer with deliveries expected through the first quarter of 2027. ... Stateline Hatchbo Customer C Executed Apr-2025 Feb-2026; Amended May-2026 and Jul-2026 Apr-2026 Contracted Capacity ~900 MW ~660 MW ~640 MW Tenor 7 years 10 + 8-year option 10 + 5-year option Cancellation Terms 100% (Years 1-3) / 50% (Year 4+) of remaining undiscounted revenue obligation",
+   "in March 2026, we secured 30 turbine delivery slots from a private party, which will provide over 500 MW of incremental power generation",
+   "in March 2026, we secured 30 turbine delivery slots from a private party, which will provide over 500 MW of incremental power generation"
   ],
   "claims": [
    "Solaris estimated USD 820 million of yearly adjusted EBITDA from about 1,850 MW under long-term contracts, the megawatts net of its partner's part: about USD 443 thousand earned a megawatt a year (computed).",
@@ -3286,7 +3304,9 @@
    "Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option; a customer that cancels owes 50% of the revenue left, not discounted, plus all that is left on the services contract, discounted.",
    "In July 2026 the rental became a final operating agreement: the option after the first 10 years went from 5 years to 8.",
    "The rental was amended in May and July 2026 and is now for about 660 MW. By Solaris's table of September 2026 a customer that leaves still owes 50% of the revenue left, and now all that is left on a services contract too.",
-   "Solaris signed its Stateline contract, now about 900 MW of off-grid power for one data center over 7 years, from a venture it owns 50.1%; a buyer that cancels in years 1 to 3 owes 100% of the revenue left."
+   "Solaris signed its Stateline contract, now about 900 MW of off-grid power for one data center over 7 years, from a venture it owns 50.1%; a buyer that cancels in years 1 to 3 owes 100% of the revenue left.",
+   "The 30 turbine delivery slots that Solaris took over in March 2026 are to give it over 500 MW between early 2027 and 2029.",
+   "In March 2026 Solaris took over 30 turbine delivery slots, over 500 MW, from a private party."
   ]
  },
  "S481": {
@@ -3816,12 +3836,14 @@
   "said": [
    "Staff has issued 42 agreed Orders since the last report, and they should be added to the minutes. ... MZX Tech LLC Order No. 7739 26 ... all mobile turbines ... must cease operations at the ... Beginning in mid-2025 than the retirement dates ... began operating up to 69 no addition mobile turbines may portable, temporary turbines ... with 41 permanent for the 14 SMT-130 turbines ... delayed.",
    "continue operating 13 of the 14 ... SMT-130 mobile temporary turbines through December 31, 2026",
-   "turbine will become subject to ... stationary permitting ... requirements"
+   "turbine will become subject to ... stationary permitting ... requirements",
+   "because of supply chain"
   ],
   "claims": [
    "Mississippi's environmental agency reported to its commission an agreed order it had issued, under which xAI's unit MZX, which had run up to 69 temporary turbines at Southaven since mid-2025, must stop each by a set date and bring no more; the 41 permanent turbines were delayed.",
    "Mississippi's order with xAI's MZX Tech, on the commission's agenda of 27 August 2026, let 13 turbines run five months past their twelve-month limit, through 31 December 2026, because the permanent plant was late.",
-   "The same Mississippi order bars new mobile turbines at Southaven after 15 July 2026, sets each one's retirement date, and makes any that breaks its terms subject to stationary permits."
+   "The same Mississippi order bars new mobile turbines at Southaven after 15 July 2026, sets each one's retirement date, and makes any that breaks its terms subject to stationary permits.",
+   "Mississippi's order says that the 41 permanent turbines at Southaven, permitted in March 2026, were delayed by supply chain trouble, and that this is why MZX asked to run 13 temporary ones past their twelve months."
   ]
  },
  "S128": {
@@ -4858,12 +4880,14 @@
   "said": [
    "$5.34B1 raised at ~6.35% cost of equity while preserving upside ... Partner has a target return of 6.35% with no participation in long-term upside ... Buyout Option LTM EBITDA Multiple1 Partner Investment Balance ... WMB's buyout right commences after the 7th anniversary of closing, expected to be July 2033.",
    "provides 59% of expected Power Innovation JV project capital, excluding capitalized interest, in exchange for 49% ownership interest",
-   "10% promote further lifts already compelling returns on the 5 WMB Power Innovation projects underway"
+   "10% promote further lifts already compelling returns on the 5 WMB Power Innovation projects underway",
+   "Year 8 Year 9 Year 10 Year 11 2.3x 1.6x 0.8x 0.0x Note: Power Innovation JV distribution and illustrative buyout reflects Apollo, Aquila, Socrates, STY and Neo forecasts"
   ],
   "claims": [
    "Williams put the cost of its partners' equity in the five power projects at about 6.35%, which is also the partners' target return, with no share for them in the long-term gain; Williams may start to buy them out after the seventh year, expected in July 2033.",
    "In the sale of 49 percent of Williams' first five power projects, Blackstone and its partners bring 59 percent of the expected project capital, capitalized interest left out, for 49 percent of the venture: they pay more than their share.",
-   "Williams calls the extra it receives in that sale a 10 percent promote, and puts the partners' money, USD 5.34 billion, at a cost of about 6.35 percent; so the 6.35 percent is what the partners aim at, not what the plants earn."
+   "Williams calls the extra it receives in that sale a 10 percent promote, and puts the partners' money, USD 5.34 billion, at a cost of about 6.35 percent; so the 6.35 percent is what the partners aim at, not what the plants earn.",
+   "Williams' slide on the sale shows the price of buying its partners out as a multiple of their share of the last twelve months' EBITDA: 2.3 times in year 8, 1.6 in year 9, 0.8 in year 10 and 0.0 in year 11. It is an illustration on Williams' forecasts for the five projects at a cost of capital of 6.35 percent, and prints no yearly EBITDA."
   ]
  },
  "S170": {
@@ -5301,7 +5325,8 @@
    "On April 30, 2026, the Company entered into an asset purchase agreement with an unaffiliated third party to purchase certain mobile gas turbines and related packages for approximately $2,000 million (the \"Turbine Acquisition\"). ... The seller has also agreed to enter into a post-closing services agreement to support the Company's turbine operations. The Turbine Acquisition will help provide power to the Company's data centers.",
    "The closing of the Turbine Acquisition is expected to occur in May 2026 and is subject to customary closing conditions.",
    "COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves. ... Going forward, COLOSSUS II is expected to be primarily powered by a dedicated natural gas power plant, supplemented over time by additional grid capacity",
-   "COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves."
+   "COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves.",
+   "Interests in Stateline held by CTC were subsequently assigned to MZX Tech LLC (“MZX”), another wholly-owned subsidiary of the Company."
   ],
   "claims": [
    "SpaceX said it brought online a first cluster of 130 MW of computing at COLOSSUS in 122 days in an old factory, one of 210 MW at COLOSSUS II in 91 days and a second of 220 MW in 64 days, against about two years for a new 100 MW datacenter. The clocks run to computing brought online, almost entirely on power it built on site; they do not time a power plant.",
@@ -5311,7 +5336,8 @@
    "SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters, and the seller agreed to enter into a contract to support their running afterwards.",
    "The prospectus of June 2026 expected the purchase to close in May 2026.",
    "SpaceX (owner of xAI), role: Brought its COLOSSUS and COLOSSUS II AI data centers online almost entirely on on-site power it designed and built itself; COLOSSUS II is expected to move to a dedicated natural gas power plant, with grid capacity added over time. (as of 2026-06-12)",
-   "SpaceX told investors in June 2026 that COLOSSUS and COLOSSUS II were brought online almost entirely on power made on site, and that COLOSSUS II is to run mainly on its own gas plant with more grid power added over time; the prospectus gives about 1.0 GW of compute for the two and no megawatts for the plants."
+   "SpaceX told investors in June 2026 that COLOSSUS and COLOSSUS II were brought online almost entirely on power made on site, and that COLOSSUS II is to run mainly on its own gas plant with more grid power added over time; the prospectus gives about 1.0 GW of compute for the two and no megawatts for the plants.",
+   "MZX Tech, the customer of Solaris' Stateline venture and holder of its other 49.9 percent, is a wholly owned subsidiary of SpaceX, by SpaceX's prospectus of June 2026."
   ]
  },
  "S403": {
@@ -5322,12 +5348,14 @@
   "said": [
    "All temporary turbines in Tennessee have been removed or converted to permanent turbines under a permit issued by the Shelby County Health Department. ... those will be removed in stages as the permanent plant comes on, with none remaining past July 2027. ... The permanent electrical plant, generating about 1.2 gigawatts, received its Prevention of Significant Deterioration permit from Mississippi on March 11, 2026",
    "In Southaven, permanent generation is being built ... The permanent electrical plant, generating about 1.2 gigawatts, received its Prevention of Significant Deterioration permit from Mississippi on March 11, 2026",
-   "All temporary turbines in Tennessee have been removed or converted to permanent turbines under a permit issued by the Shelby County Health Department."
+   "All temporary turbines in Tennessee have been removed or converted to permanent turbines under a permit issued by the Shelby County Health Department.",
+   "after about seven months of review"
   ],
   "claims": [
    "In a fact sheet that bears no date (its file name reads 8.17) SpaceXAI said the permanent plant is to be about 1.2 GW, that the temporary turbines in Mississippi leave in stages with none past July 2027, and that none is left in Tennessee.",
    "Mississippi issued the air permit for xAI's permanent gas plant at Southaven, of about 1.2 GW, on 11 March 2026, by the company's own fact sheet. The undated sheet says the plant is still being built.",
-   "SpaceX says no temporary turbine is left in Tennessee: at COLOSSUS in Memphis all were removed or turned into permanent ones under the county health department's permit. Its fact sheet of August 2026 gives no size for the turbines that stay in Memphis."
+   "SpaceX says no temporary turbine is left in Tennessee: at COLOSSUS in Memphis all were removed or turned into permanent ones under the county health department's permit. Its fact sheet of August 2026 gives no size for the turbines that stay in Memphis.",
+   "By the company's undated fact sheet Mississippi's permit for the permanent plant at Southaven, about 1.2 GW, came on 11 March 2026 after about seven months of review."
   ]
  },
  "S189": {
@@ -5827,7 +5855,8 @@
    "Founded in 2020 and headquartered in Houston, Texas",
    "composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors. Proceeds of the capital raise will be used to accelerate deployment of VoltaGrid’s behind-the-meter power generation solutions for data centers, microgrids, and industrial applications. In addition to the investment, VoltaGrid has signed a definitive agreement to acquire Propell Energy Technology Ltd. and its affiliates (collectively, “Propell”), a key VoltaGrid supplier. ... Propell is a key partner in the manufacturing of the proprietary high-inertia QPac system",
    "The transaction is expected to materially reduce execution risk across VoltaGrid’s ~7.5 GW order book between now and 2030",
-   "signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities"
+   "signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities",
+   "~7.5 GW order book between now and 2030"
   ],
   "claims": [
    "VoltaGrid signed agreements for a USD 1.0 billion equity investment from Blackstone funds and Halliburton, USD 775 million of it new capital, and agreed to buy its supplier Propell.",
@@ -5877,7 +5906,8 @@
    "VoltaGrid, place: Houston, Texas",
    "VoltaGrid, buys: The USD 775 million of new capital is to put its on-site power plants to work faster, for data centers, microgrids and industry; the other USD 225 million buys shares from existing investors. On the same day it agreed to buy Propell, a key supplier that helps make its QPac power system.",
    "VoltaGrid, now: It has an order book of about 7.5 GW to 2030; the page does not say how much of it runs.",
-   "Blackstone funds in VoltaGrid: USD 1.0 billion equity with Halliburton, signed 2026-05-11; no page read shows it closed, signed; the page says neither led nor took part"
+   "Blackstone funds in VoltaGrid: USD 1.0 billion equity with Halliburton, signed 2026-05-11; no page read shows it closed, signed; the page says neither led nor took part",
+   "VoltaGrid spoke on 11 May 2026 of an order book of about 7.5 GW between then and 2030. It does not say how much of it is under contract to customers. Its 4.3 GW 'fully contracted' is of November 2025."
   ]
  },
  "S206": {
@@ -6270,11 +6300,13 @@
   "read": "2026-12-24",
   "said": [
    "Case example: 300 MW off-grid data centre, Texas ... solution must meet 99.9% uptime and availability requirements ▪ To reach 300 MW with these uptime and availability requirements, you 210 MW need the following installed capacity: 400 165 MW W34 engine: 358 MW 57 MW Aero 465 MW 300 CCGT 510 MW",
-   "Source: Wärtsilä calculations from internal and external sources *Calculations for 358 MW: (33 x 9.2 MW + 6 x 9.2 MW) , W34SG engine Assumptions: SGT-800 (CCGT), LM2500 (Aero) vs. W34SG (engine)"
+   "Source: Wärtsilä calculations from internal and external sources *Calculations for 358 MW: (33 x 9.2 MW + 6 x 9.2 MW) , W34SG engine Assumptions: SGT-800 (CCGT), LM2500 (Aero) vs. W34SG (engine)",
+   "5 × 72.8 MW CCGT units"
   ],
   "claims": [
    "Wärtsilä, which sells engines, worked out that a 300 MW off-grid datacenter in Texas needs 358 MW of its engines for 99.9% uptime, 465 MW of aeroderivative turbines or 510 MW of combined-cycle plant: 1.19, 1.55 and 1.70 megawatts installed for each one served (computed).",
-   "The maker's own calculation, comparing its engine with the turbines of others."
+   "The maker's own calculation, comparing its engine with the turbines of others.",
+   "Wärtsilä's case for large turbines with steam is built from blocks of 72.8 MW, on the Siemens SGT-800: five of them, 364 MW, for a datacenter of 300 MW off the grid, and 510 MW installed once reserves for 99.9 percent uptime are counted."
   ]
  },
  "S409": {
@@ -6539,7 +6571,8 @@
   "said": [
    "VoltaGrid and INNIO have signed an agreement to supply 1.5 gigawatts (GW) of behind-the-meter power generation infrastructure, including 300 Jenbacher gas engines ... The engines are packaged into 25 MW units, enabling rapid, scalable deployment for data center customers across the United States. Delivery is scheduled by 2028.",
    "Delivery is scheduled by 2028.",
-   "The J624 series is integrated into VoltaGrid's proprietary QPac™ platform. The engines are packaged into 25 MW units, enabling rapid, scalable deployment for data center customers across the United States."
+   "The J624 series is integrated into VoltaGrid's proprietary QPac™ platform. The engines are packaged into 25 MW units, enabling rapid, scalable deployment for data center customers across the United States.",
+   "Delivery is scheduled by 2028."
   ],
   "claims": [
    "VoltaGrid ordered 1.5 GW of on-site generation from INNIO for data centers, 300 Jenbacher gas engines packaged into 25 MW units, for delivery by 2028.",
@@ -6549,7 +6582,8 @@
    "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
    "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
    "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
-   "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply."
+   "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
+   "VoltaGrid ordered 1.5 GW of gas engines from INNIO on 11 February 2026, after it had called its 4.3 GW fully contracted, for delivery by 2028; it names no customer for them."
   ]
  },
  "S241": {
@@ -7930,11 +7964,15 @@
   "read": "2026-12-24",
   "said": [
    "The aggregate purchase price payable by Buyer to Seller for the Acquired Assets shall be an amount equal to Three Hundred Six Million, Five Hundred Ninety Eight Thousand, Seven Hundred and Fifty Six Dollars and 47/100 Dollars ($306,598,756.47) ... Schedule 2.1(a) Power Generating Equipment I. San Juan6 No. Equipment Identifying Information (if available) Gas Turbines Ten (10) General Electric (GE) Package Engine ISO Rating (MW)78 TM2500 Gas Turbines (GTs) ... Two (2) General Electric (GE) TM2500 7251610 557-259 30 2. Gen 6 Gas Turbines (GTs) TP-08 557-121 30 3. Two (2) General Electric (GE) TM2500 TM49 481-559 25 4. Gen 4 Gas Turbines (GTs) TM51 481-718 25 Demineralized Water Plant",
-   "“Price Per Additional Unit” means an amount equal to $21,899,911.18 ... the Purchase Option Purchase Price includes the cost for (i) demobilizing and decommissioning the Non-Acquired Units on Site and (ii) the installation and commissioning of the Acquired Additional Units ... Schedule 1.1(b) Additional Units Gas Turbines General Electric (GE) TM2500 Gen 6 Package Serial Engine Serial No. Gas Turbines (GTs) No. 7253292 557-265 7250392 557-239 7253283 557-256 ... ISO Rating Serial No. Serial (MW)11 No. 1. Two (2) General Electric (GE) TM2500 7251610 557-259 30 2. Gen 6 Gas Turbines (GTs)"
+   "“Price Per Additional Unit” means an amount equal to $21,899,911.18 ... the Purchase Option Purchase Price includes the cost for (i) demobilizing and decommissioning the Non-Acquired Units on Site and (ii) the installation and commissioning of the Acquired Additional Units ... Schedule 1.1(b) Additional Units Gas Turbines General Electric (GE) TM2500 Gen 6 Package Serial Engine Serial No. Gas Turbines (GTs) No. 7253292 557-265 7250392 557-239 7253283 557-256 ... ISO Rating Serial No. Serial (MW)11 No. 1. Two (2) General Electric (GE) TM2500 7251610 557-259 30 2. Gen 6 Gas Turbines (GTs)",
+   "The Acquired Assets are (i) structurally sound and in good operating condition, subject to normal or routine maintenance ... Except as set forth in the Schedules ... The findings set forth in the Borescope Inspection Report by PPG Energy, visit date November 30, 2023 ... [Section 5.6] shall survive until the twelve (12) months' anniversary of the Closing Date",
+   "the borescope reports were received recently, two of which are still pending"
   ],
   "claims": [
    "New Fortress sold the island's power authority 14 used mobile gas turbines where they stood at two plants in Puerto Rico, with their water plants, switchgear, pipes and stocks, for USD 306.6 million: about USD 0.75 million a megawatt at the contract's own ratings, 410 MW in all (computed).",
-   "New Fortress's contract of sale with the island's power authority let the buyer add up to three more turbines at USD 21.9 million each, set up and running: about USD 0.73 million a megawatt on the 30 MW by which it rates sold units of that model, Gen 6 (computed)."
+   "New Fortress's contract of sale with the island's power authority let the buyer add up to three more turbines at USD 21.9 million each, set up and running: about USD 0.73 million a megawatt on the 30 MW by which it rates sold units of that model, Gen 6 (computed).",
+   "The sale contract holds the seller's word that the assets are in good operating condition, lasting twelve months after closing, and lists as exceptions to it the findings of 15 borescope inspection reports, 14 by PPG Energy and one by GE, dated May 2023 to March 2024 (counted). Some units have two reports. The list stands in brackets in the signed copy, with a note that two reports were still pending. The parent guarantees the seller's indemnity, at most the whole price.",
+   "The 15 inspection reports listed in the sale contract of March 2024 cover 11 of the 14 turbines, four of them twice (counted by unit); two more reports were still pending at signing."
   ]
  },
  "S588": {
@@ -7943,10 +7981,16 @@
   "publisher": "Puerto Rico Energy Bureau",
   "read": "2026-12-24",
   "said": [
-   "PREPA acquired fourteen (14) of the TM2500 turbine-generator units ... each rated at approximately 25 MW for an aggregate purchase price of$306,598,756.47 ... LUMA's Daily Generation Availability Report, as ofAugust 28, 2026, shows that only 4 out of 14 units are in operation. This report also shows 2 units as \"out of service\" and 8 units as \"forced outage\"."
+   "PREPA acquired fourteen (14) of the TM2500 turbine-generator units ... each rated at approximately 25 MW for an aggregate purchase price of$306,598,756.47 ... LUMA's Daily Generation Availability Report, as ofAugust 28, 2026, shows that only 4 out of 14 units are in operation. This report also shows 2 units as \"out of service\" and 8 units as \"forced outage\".",
+   "in consideration of maintenance findings disclosed in borescope reports ... the Seller further agreed, by side letter, that upon written request of the Buyer no later than twelve (12) months following closing, the Seller would provide major maintenance for up to seven (7) units ... at the Seller's sole cost ... with completion certified by General Electric or a GE-qualified third party. These obligations constitute \"Guaranteed Obligations\" of New Fortress Energy Inc.",
+   "Although Genera reports that only 2 units have been removed from service, LUMA's Daily Generation Availability Report, as of August 28, 2026, shows that only 4 out of 14 units are in operation ... 2 units as \"out of service\" and 8 units as \"forced outage\" ... State whether PREPA submitted the written request contemplated by the APA side letter",
+   "GE Vernova performed a hot-section and combustor exchange on TM2500 Unit 557-238 at Palo Seco, at a cost of $3,752,573.24 ... Siemens Energy ... hot-section exchange with an all-in restoration estimate of approximately $6,050,000"
   ],
   "claims": [
-   "The energy bureau counts them at about 25 MW each, which would make it USD 0.88 million a megawatt (computed). The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes."
+   "The energy bureau counts them at about 25 MW each, which would make it USD 0.88 million a megawatt (computed). The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes.",
+   "In the sale of 14 used turbines to Puerto Rico's power authority in March 2024 the seller agreed by side letter, in view of the findings in the borescope reports, to do major maintenance on up to seven units at its own cost if the buyer asked in writing within twelve months of closing. General Electric or a GE-qualified third party was to certify completion, and the parent, New Fortress Energy, guaranteed the obligation. The bureau tells of the letter; the letter itself was not read.",
+   "As of 28 August 2026 the grid operator LUMA's daily report showed 4 of the 14 turbines in operation, 2 out of service and 8 in forced outage; Genera, the plant's operator, had reported only 2 removed from service, in a filing of 25 June 2026. The bureau is concerned that the failures may be tied to upkeep, for which it had approved about USD 17 million a year, and orders the buyer to say whether it ever asked for the maintenance promised in the side letter. It finds no cause.",
+   "GE Vernova's exchange of the hot section and combustor of one of these turbines cost USD 3.75 million. An all-in estimate for restoring two others, on a proposal by Siemens Energy of March 2026, came to about USD 6.05 million; that work was suspended."
   ]
  },
  "S589": {
@@ -12623,6 +12667,130 @@
   ],
   "claims": [
    "Wärtsilä said on 27 October 2026 that the lead times for its engines continue to grow, because of the orders for energy."
+  ]
+ },
+ "S745": {
+  "url": "https://www.reinsurancene.ws/stl-partners-and-howden-report-four-in-five-data-centre-leaders-lack-delay-cover/",
+  "title": "STL Partners and Howden report four in five data centre leaders lack delay cover",
+  "publisher": "Reinsurance News",
+  "read": "2026-12-24",
+  "said": [
+   "In an illustrative 60 MW development, a delay of 120 days could generate $86 million in tenant compensation obligations, while developers may be able to recover only USD $6-12 million from contractors.",
+   "79% believe their contractual arrangements and insurance policies combined cover less than half of their potential financial exposure to delays ... Just 39% of those surveyed had purchased DSU insurance for their most recent project ... Only 52% of respondents said they had a high level of confidence in their project's completion date at financial close.",
+   "We then work with insurers to build more targeted solutions for risks that have historically been hard to place - non-damage delay exposures, contractor liability gaps, developer compensation ... \"Most of the time, all of those compensations never get paid,\" one European site selection executive told STL Partners."
+  ],
+  "claims": [
+   "In the illustration of a study by STL Partners, paid for by Foresight Works, a 60 MW datacenter that is 120 days late could owe its tenants USD 86 million and recover only USD 6 to 12 million from contractors, as Reinsurance News reports it. A model by order of a seller, no case.",
+   "Of 99 people in datacenter finance, risk and development asked for that study, 79 percent said that contracts and insurance together cover less than half of their possible exposure to delay, 39 percent had bought delay-in-start-up insurance for their most recent project, and 52 percent had high confidence in their completion date at financial close, as Reinsurance News reports it.",
+   "Howden, an insurance broker, says that it works with insurers on solutions for delay without damage; the page names no policy, insurer or price. The same page quotes a European site selection executive from the study: 'Most of the time, all of those compensations never get paid.'"
+  ]
+ },
+ "S746": {
+  "url": "https://uspeglobal.com/articles/used-gas-turbines-for-sale/",
+  "title": "Used Gas Turbines for Sale: How to Buy the Right Unit Without Costly Surprises",
+  "publisher": "USP&E, a seller",
+  "read": "2026-12-24",
+  "said": [
+   "Warranty | Full factory warranty | Usually limited or none | Varies by refurbisher and scope ... it removes technical and commercial risk for buyers through engineering, inspection, EPC ... and O&M ... Supply comes from USP&E's own inventory plus equipment sourced from OEMs, IPPs, banks and asset owners."
+  ],
+  "claims": [
+   "USP&E, a seller that says it has delivered power projects since 2002, sells used gas turbines from its own stock and others', with inspection, installation and operation. Its buyers' guide of 9 November 2026 says that the warranty on a used unit is usually limited or none. It says that it publishes no unit prices."
+  ]
+ },
+ "S747": {
+  "url": "https://www.mechademy.com/resources/mechademy-raises-9-5-million-series-a",
+  "title": "Mechademy Raises $9.5 Million Series A Led by Silverton Partners to Bring Physics-Based AI to Power Generation",
+  "publisher": "Mechademy",
+  "read": "2026-12-24",
+  "said": [
+   "announced the completion of its $9.5 million Series A funding round led by Silverton Partners. Titanium Innovations Investments participated in the round, as did CSL Ventures, which led Mechademy's seed financing. Including this round, which closed earlier this year, total capital raised stands at more than $12.5 million."
+  ],
+  "claims": [
+   "Mechademy announced on 25 November 2026 a Series A of USD 9.5 million led by Silverton Partners, with Titanium Innovations Investments and CSL Ventures; the round closed earlier in 2026, and all capital raised is more than USD 12.5 million. The money is for its move from oil and gas into power plants."
+  ]
+ },
+ "S748": {
+  "url": "https://iotm2mcouncil.org/iot-library/news/smart-energy-news/thinklabs-raises-28m-to-help-utilities-optimise-grid/",
+  "title": "ThinkLabs raises $28m to help utilities optimise grid",
+  "publisher": "IoT M2M Council",
+  "read": "2026-12-24",
+  "said": [
+   "New York-based ThinkLabs, an AI-powered grid intelligence company, has closed a $28m series A financing round."
+  ],
+  "claims": [
+   "ThinkLabs, of New York, closed a Series A of USD 28 million, a trade council's news page says. The page writes a dollar sign and the firm's place, New York; it gives no day."
+  ]
+ },
+ "S749": {
+  "url": "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/",
+  "title": "Mississippi Regulators Uphold Permit Authorizing Permanent Turbines at SpaceX Southaven Plant",
+  "publisher": "Mississippi Free Press",
+  "read": "2026-12-24",
+  "said": [
+   "the board elected to uphold the permit, which would allow SpaceX subsidiary MZX Tech to install 41 stationary gas turbines at its Southaven energy plant"
+  ],
+  "claims": [
+   "Mississippi's Environmental Quality Permit Board upheld, at the end of a hearing on 9 and 10 November 2026, the permit under which SpaceX's subsidiary MZX Tech may install 41 permanent gas turbines at Southaven; the vote was 6 to 1 and the permit was not changed."
+  ]
+ },
+ "S750": {
+  "url": "https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines",
+  "title": "Caterpillar Posts Record $78 Billion Backlog as Power Generation Sales Jump 30% on Turbine and Engine Demand",
+  "publisher": "Turbomachinery International",
+  "read": "2026-12-24",
+  "said": [
+   "now taking some large reciprocating orders as far out as 2029 and turbine orders into 2030"
+  ],
+  "claims": [
+   "Caterpillar's chief executive said on the call of 29 October 2026 that the company takes some large engine orders as far out as 2029 and turbine orders into 2030. The words are the call's as a trade magazine quotes them; the transcript's own host is closed to automated readers."
+  ]
+ },
+ "S751": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000126/pump-20260930.htm",
+  "title": "ProPetro Form 10-Q for the third quarter of 2026",
+  "publisher": "ProPetro Holding Corp.",
+  "read": "2026-12-24",
+  "said": [
+   "we had total capacity committed under contracts of approximately 510 megawatts and total delivered or on-order generation capacity of approximately 1.1 gigawatts excluding equipment not yet ordered un"
+  ],
+  "claims": [
+   "ProPetro had about 1.1 GW of generation delivered or on order at 30 September 2026 and about 510 MW committed under contracts, so about 590 MW ordered and not under contract (computed); it expects all remaining ordered units by late in fiscal year 2028."
+  ]
+ },
+ "S752": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit992-3q26pumpinves.htm",
+  "title": "ProPetro third quarter 2026 investor presentation",
+  "publisher": "ProPetro Holding Corp.",
+  "read": "2026-12-24",
+  "said": [
+   "~0.5 ~0.8 ~1.2 ~1.7 ~2.2 ~2.6 2027 2028 2029 2030 2031 2032 Illustrative Deployed GWs at Year End"
+  ],
+  "claims": [
+   "ProPetro's slides draw the power it could have running at each year's end, as an illustration: about 0.5 GW in 2027, 0.8 in 2028, 1.2 in 2029, 1.7 in 2030, 2.2 in 2031 and 2.6 in 2032, with 6 to 12 months between a machine's delivery and its use. Less the 510 MW under contract that leaves about 290 MW at the end of 2028 and 690 at the end of 2029 (computed)."
+  ]
+ },
+ "S753": {
+  "url": "https://www.piller.com/?p=4272",
+  "title": "Bergen Engines Secures 500MW+ of Orders from Liberty Energy to Advance Power Services for AI Data Centers",
+  "publisher": "Piller Power Systems, for Bergen Engines",
+  "read": "2026-12-24",
+  "said": [
+   "Deliveries are scheduled to commence in the second half of 2027."
+  ],
+  "claims": [
+   "Liberty Energy ordered 45 gas engines of 11.2 MW each, over 500 MW, from Bergen Engines for datacenters in the United States, told on 8 May 2026, with deliveries to begin in the second half of 2027."
+  ]
+ },
+ "S754": {
+  "url": "https://investors.libertyenergy.com/~/media/Files/L/Liberty-Oilfield-IR-V3/reports-and-presentations/2603-ir-presentation.pdf",
+  "title": "Liberty Energy investor presentation, March 2026",
+  "publisher": "Liberty Energy",
+  "read": "2026-12-24",
+  "said": [
+   "Data center site expansion project related to 330MW power reservation agreement announced in Q126 was modified and delayed, resulting in early termination of the agreement"
+  ],
+  "claims": [
+   "Liberty Energy's slides of March 2026 plan 3 GW of power plants by 2029, call Vantage's 400 MW of 2027 a firm reservation, and say that another reservation, of 330 MW, ended early after the customer's site was changed and delayed."
   ]
  }
 }

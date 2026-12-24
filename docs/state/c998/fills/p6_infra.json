@@ -1,0 +1,99 @@
+{
+ "part": "p6_infra",
+ "by": "mender, infra",
+ "day": "2026-12-24",
+ "cells": [
+  {
+   "id": "i61",
+   "claim": "Mississippi's Environmental Quality Permit Board upheld, at the end of a hearing on 9 and 10 November 2026, the permit under which SpaceX's subsidiary MZX Tech may install 41 permanent gas turbines at Southaven; the vote was 6 to 1 and the permit was not changed.",
+   "url": "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/",
+   "title": "Mississippi Regulators Uphold Permit Authorizing Permanent Turbines at SpaceX Southaven Plant",
+   "publisher": "Mississippi Free Press",
+   "date": "2026-11-16",
+   "said": "the board elected to uphold the permit, which would allow SpaceX subsidiary MZX Tech to install 41 stationary gas turbines at its Southaven energy plant"
+  },
+  {
+   "id": "i62",
+   "claim": "MZX Tech, the customer of Solaris' Stateline venture and holder of its other 49.9 percent, is a wholly owned subsidiary of SpaceX, by SpaceX's prospectus of June 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "title": "SpaceX prospectus, 12 June 2026",
+   "publisher": "SpaceX",
+   "date": "2026-06-12",
+   "said": "Interests in Stateline held by CTC were subsequently assigned to MZX Tech LLC (“MZX”), another wholly-owned subsidiary of the Company."
+  },
+  {
+   "id": "i63",
+   "claim": "Stonebriar's loan on Stateline's machines floats until each advance is converted: 5.94 percent plus the greater of SOFR or 4.31 percent, so 10.25 percent or more (computed); from the conversion it is fixed at 9.85 percent, subject to one adjustment to market rates on that day.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "publisher": "Solaris Energy Infrastructure",
+   "date": "2026-09-30",
+   "said": "Advances initially bear interest at a variable rate equal to 5.94% plus the greater of SOFR or 4.31%, resetting monthly."
+  },
+  {
+   "id": "i64",
+   "claim": "The 30 turbine delivery slots that Solaris took over in March 2026 are to give it over 500 MW between early 2027 and 2029.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "title": "Solaris Energy Infrastructure, information for note investors, September 2026",
+   "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
+   "date": "2026-09",
+   "said": "in March 2026, we secured 30 turbine delivery slots from a private party, which will provide over 500 MW of incremental power generation"
+  },
+  {
+   "id": "i65",
+   "claim": "Williams' slide on the sale shows the price of buying its partners out as a multiple of their share of the last twelve months' EBITDA: 2.3 times in year 8, 1.6 in year 9, 0.8 in year 10 and 0.0 in year 11. It is an illustration on Williams' forecasts for the five projects at a cost of capital of 6.35 percent, and prints no yearly EBITDA.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "title": "Williams power joint venture slides, 13 July 2026",
+   "publisher": "Williams",
+   "date": "2026-07-13",
+   "said": "Year 8 Year 9 Year 10 Year 11 2.3x 1.6x 0.8x 0.0x Note: Power Innovation JV distribution and illustrative buyout reflects Apollo, Aquila, Socrates, STY and Neo forecasts"
+  },
+  {
+   "id": "i66",
+   "claim": "Two of the 30 Baker Hughes turbines whose delivery slots Solaris took over in March 2026 were delivered in September 2026; the rest are to come until September 2029.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "publisher": "Solaris Energy Infrastructure",
+   "date": "2026-09-30",
+   "said": "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029."
+  }
+ ],
+ "hosts": [
+  {
+   "host": "mississippifreepress.org",
+   "verdict": "open",
+   "terms": "https://www.mississippifreepress.org/privacy-policy/",
+   "words": "a privacy policy, the only page of terms found; no word in it on automated readers or reuse"
+  },
+  {
+   "host": "oilandgas360.com",
+   "verdict": "closed",
+   "terms": "its robots file",
+   "words": "shuts claudebot out by name; nothing of it was read"
+  },
+  {
+   "host": "ogj.com",
+   "verdict": "closed",
+   "terms": "https://www.endeavorbusinessmedia.com/endeavor-terms",
+   "words": "bars 'robots, spiders, scripts, service, software or any manual or automatic device, tool, or process designed to data mine or scrape the Content'; nothing of it was read"
+  },
+  {
+   "host": "power-technology.com",
+   "verdict": "closed",
+   "terms": "https://www.globaldata.com/terms-conditions/",
+   "words": "bars 'any systematic or automated data collection activities'; nothing of it was read"
+  }
+ ],
+ "same_source": {
+  "i62": "S188",
+  "i63": "S59",
+  "i64": "S112",
+  "i65": "S165"
+ },
+ "press_only": [
+  "Kilby's air permits approved by the Texas commission on 16 December 2026: several papers in search results; the host oilandgas360.com shuts the reader out by its robots file.",
+  "Semafor, October 2026: Kilby's investment decision may slip into 2027 (search result, not opened).",
+  "Reuters, November 2026, by other papers: a market source's prices for used turbines (search result, not opened).",
+  "Oil and Gas Journal, December 2026: a bank's analysts have put a cost on Argo alone, below the inference in the edition (search result; the host's terms bar automated reading)."
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "by": "second reader, p6_infra",
+ "day": "2026-12-24",
+ "marks": {
+  "i61": {
+   "mark": "right",
+   "why": "Hearing of 9 and 10 November, 6 to 1, 'without changes', 41 turbines, MZX Tech a subsidiary of SpaceX. The challengers could still go to court, the page says."
+  },
+  "i62": {
+   "mark": "right",
+   "why": "Note 9 of the prospectus: assigned 'to MZX Tech LLC, another wholly-owned subsidiary of the Company', with the rental agreement; Solaris' report confirms the 49.9 percent."
+  },
+  "i63": {
+   "mark": "right",
+   "why": "Word for word; 5.94 plus 4.31 is 10.25, done again. 72 months from conversion, 80 percent repaid monthly and 20 percent at the end."
+  },
+  "i64": {
+   "mark": "right",
+   "why": "As the document of September 2026 says. The later 10-Q is more exact: two of the 30 were delivered in September 2026 and the rest come until September 2029."
+  },
+  "i65": {
+   "mark": "right",
+   "why": "The four multiples, the five projects, 6.35 percent and 'illustrative' are all on the slide; the multiple is the implied repurchase price over the partners' share of the last twelve months' EBITDA. No yearly EBITDA is printed."
+  },
+  "i66": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  }
+ },
+ "add_cells": [
+  {
+   "claim": "Two of the 30 Baker Hughes turbines whose delivery slots Solaris took over in March 2026 were delivered in September 2026; the rest are to come until September 2029.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "publisher": "Solaris Energy Infrastructure",
+   "date": "2026-09-30",
+   "said": "Two units were delivered in September 2026, and the remaining units will continue to be delivered through September 2029."
+  }
+ ],
+ "edition_fixes": [
+  {
+   "file": "docs/state/c998/editions/infra_after.md",
+   "before": "6.35 percent prices a capped claim that Williams forecasts repaid by year 11",
+   "after": "6.35 percent prices a capped claim that Williams' illustration shows repaid by year 11"
+  },
+  {
+   "file": "docs/state/c998/editions/infra_after.md",
+   "before": "So Williams forecasts the partners whole by year 11",
+   "after": "So the slide has the partners whole by year 11"
+  }
+ ]
+}

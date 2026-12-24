@@ -1,0 +1,206 @@
+{
+ "part": "p6_lab",
+ "by": "mender, lab",
+ "day": "2026-12-24",
+ "cells": [
+  {
+   "id": "b61",
+   "claim": "Caterpillar's chief executive said on the call of 29 October 2026 that the company takes some large engine orders as far out as 2029 and turbine orders into 2030. The words are the call's as a trade magazine quotes them; the transcript's own host is closed to automated readers.",
+   "url": "https://www.turbomachinerymag.com/view/caterpillar-q3-2026-record-78-billion-backlog-power-generation-turbines",
+   "title": "Caterpillar Posts Record $78 Billion Backlog as Power Generation Sales Jump 30% on Turbine and Engine Demand",
+   "publisher": "Turbomachinery International",
+   "date": "2026-11-16",
+   "said": "now taking some large reciprocating orders as far out as 2029 and turbine orders into 2030"
+  },
+  {
+   "id": "b62",
+   "claim": "ProPetro had about 1.1 GW of generation delivered or on order at 30 September 2026 and about 510 MW committed under contracts, so about 590 MW ordered and not under contract (computed); it expects all remaining ordered units by late in fiscal year 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000126/pump-20260930.htm",
+   "title": "ProPetro Form 10-Q for the third quarter of 2026",
+   "publisher": "ProPetro Holding Corp.",
+   "date": "period to 2026-09-30",
+   "said": "we had total capacity committed under contracts of approximately 510 megawatts and total delivered or on-order generation capacity of approximately 1.1 gigawatts excluding equipment not yet ordered un"
+  },
+  {
+   "id": "b63",
+   "claim": "ProPetro's slides draw the power it could have running at each year's end, as an illustration: about 0.5 GW in 2027, 0.8 in 2028, 1.2 in 2029, 1.7 in 2030, 2.2 in 2031 and 2.6 in 2032, with 6 to 12 months between a machine's delivery and its use. Less the 510 MW under contract that leaves about 290 MW at the end of 2028 and 690 at the end of 2029 (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit992-3q26pumpinves.htm",
+   "title": "ProPetro third quarter 2026 investor presentation",
+   "publisher": "ProPetro Holding Corp.",
+   "date": "2026-10-28",
+   "said": "~0.5 ~0.8 ~1.2 ~1.7 ~2.2 ~2.6 2027 2028 2029 2030 2031 2032 Illustrative Deployed GWs at Year End"
+  },
+  {
+   "id": "b64",
+   "claim": "ProPetro said on 28 October 2026 that it was in advanced negotiations with datacenters on several hundred megawatts, which would take from what is not under contract, and that such awards could begin deploying as early as late 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "title": "ProPetro third quarter 2026 earnings call remarks",
+   "publisher": "ProPetro Holding Corp.",
+   "date": "2026-10-28",
+   "said": "we remain in advanced negotiations on several hundred megawatts and continue to progress a number of additional opportunities behind them"
+  },
+  {
+   "id": "b65",
+   "claim": "Liberty Energy ordered 45 gas engines of 11.2 MW each, over 500 MW, from Bergen Engines for datacenters in the United States, told on 8 May 2026, with deliveries to begin in the second half of 2027.",
+   "url": "https://www.piller.com/?p=4272",
+   "title": "Bergen Engines Secures 500MW+ of Orders from Liberty Energy to Advance Power Services for AI Data Centers",
+   "publisher": "Piller Power Systems, for Bergen Engines",
+   "date": "2026-05-08",
+   "said": "Deliveries are scheduled to commence in the second half of 2027."
+  },
+  {
+   "id": "b66",
+   "claim": "Liberty Energy's slides of March 2026 plan 3 GW of power plants by 2029, call Vantage's 400 MW of 2027 a firm reservation, and say that another reservation, of 330 MW, ended early after the customer's site was changed and delayed.",
+   "url": "https://investors.libertyenergy.com/~/media/Files/L/Liberty-Oilfield-IR-V3/reports-and-presentations/2603-ir-presentation.pdf",
+   "title": "Liberty Energy investor presentation, March 2026",
+   "publisher": "Liberty Energy",
+   "date": "2026-03",
+   "said": "Data center site expansion project related to 330MW power reservation agreement announced in Q126 was modified and delayed, resulting in early termination of the agreement"
+  },
+  {
+   "id": "b67",
+   "claim": "Since the middle of 2026 Solaris has secured 15 turbines of about 390 MW, most of it for use from the first quarter of 2027: nine bought from private parties for about USD 277.0 million in cash, and six from suppliers, paid by milestones. The report does not say whether the nine had run before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "publisher": "Solaris Energy Infrastructure",
+   "date": "period to 2026-09-30",
+   "said": "we have secured 15 turbines that are expected to add approximately 390 MW of power generation capacity, most of it beginning in the first quarter of 2027. These include nine turbines bought from private parties for approximately $277.0 million in cash"
+  },
+  {
+   "id": "b68",
+   "claim": "Solaris expects more than 3,500 MW by the end of 2029 from the orders it has, and says the majority is committed to customers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "publisher": "Solaris Energy Infrastructure",
+   "date": "period to 2026-09-30",
+   "said": "is now expected to reach a total of more than 3,500 MW by the end of 2029 based on expected deliveries under our contracted orders. The majority of this capacity is currently committed to customers"
+  },
+  {
+   "id": "b69",
+   "claim": "Solaris had 818 MW deployed on average in the third quarter of 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "publisher": "Solaris Energy Infrastructure",
+   "date": "period to 2026-09-30",
+   "said": "Deployed capacity increased to weighted averages of 818 MW and 892 MW, respectively, in the three and nine months ended September 30, 2026"
+  },
+  {
+   "id": "b70",
+   "claim": "In March 2026 Solaris took over 30 turbine delivery slots, over 500 MW, from a private party.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "title": "Solaris Energy Infrastructure, information for note investors, September 2026",
+   "publisher": "Solaris Energy Infrastructure",
+   "date": "2026-09",
+   "said": "in March 2026, we secured 30 turbine delivery slots from a private party, which will provide over 500 MW of incremental power generation"
+  },
+  {
+   "id": "b71",
+   "claim": "Fermi's slides of November 2026 show, for the end of 2028, 1,332 MW of its own power, 600 of it reserved and 732 under review, and 760 MW more as available from other sources.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+   "title": "Fermi Inc. investor presentation, 12 November 2026",
+   "publisher": "Fermi Inc.",
+   "date": "2026-11-12",
+   "said": "2028 Fermi Power · 1,332 MW Additional Power 600 · Reserved 732 · Under review 760 · Available"
+  },
+  {
+   "id": "b73",
+   "claim": "Mississippi's order says that the 41 permanent turbines at Southaven, permitted in March 2026, were delayed by supply chain trouble, and that this is why MZX asked to run 13 temporary ones past their twelve months.",
+   "url": "https://www.ms.gov/dfa/pmn/Home/DownloadAttachmentFile/608360f3-084a-4f1a-a529-341ebd81eea9",
+   "title": "Commission agenda of 27 August 2026, item 41, Order No. 7739 26",
+   "publisher": "Mississippi Commission on Environmental Quality",
+   "date": "2026-08-27",
+   "said": "because of supply chain"
+  },
+  {
+   "id": "b74",
+   "claim": "By the company's undated fact sheet Mississippi's permit for the permanent plant at Southaven, about 1.2 GW, came on 11 March 2026 after about seven months of review.",
+   "url": "https://memphistn.gov/wp-content/uploads/2026/10/SpaceXAI-Memphis-Fact-Sheet-8.17.pdf",
+   "title": "SpaceXAI in Memphis, fact sheet",
+   "publisher": "SpaceXAI, kept by the City of Memphis",
+   "date": "open",
+   "said": "after about seven months of review"
+  },
+  {
+   "id": "b75",
+   "claim": "Wärtsilä's case for large turbines with steam is built from blocks of 72.8 MW, on the Siemens SGT-800, with five of them for a site's peak of 364 MW and 510 MW installed.",
+   "url": "https://www.wartsila.com/docs/default-source/investors/financial-materials/other-ir-presentations/data-centre-seminar-presentation.pdf?sfvrsn=fff81242_1",
+   "title": "Power supply for data centres, investor seminar, 18 March 2026",
+   "publisher": "Wärtsilä",
+   "date": "2026-03-18",
+   "said": "5 × 72.8 MW CCGT units"
+  },
+  {
+   "id": "b76",
+   "claim": "VoltaGrid spoke on 11 May 2026 of an order book of about 7.5 GW between then and 2030. It does not say how much of it is under contract to customers. Its 4.3 GW 'fully contracted' is of November 2025.",
+   "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+   "title": "VoltaGrid Announces $1 Billion Strategic Equity Investment from Blackstone and Halliburton to Fund Growth and Acquisition of Propell",
+   "publisher": "VoltaGrid",
+   "date": "2026-05-11",
+   "said": "~7.5 GW order book between now and 2030"
+  },
+  {
+   "id": "b77",
+   "claim": "VoltaGrid ordered 1.5 GW of gas engines from INNIO on 11 February 2026, after it had called its 4.3 GW fully contracted, for delivery by 2028; it names no customer for them.",
+   "url": "https://voltagrid.com/voltagrid-orders1-5-gw-for-behind-the-meter-power-generation-from-innio",
+   "title": "VoltaGrid Orders 1.5 GW for Behind-the-Meter Power Generation from INNIO",
+   "publisher": "VoltaGrid",
+   "date": "2026-02-11",
+   "said": "Delivery is scheduled by 2028."
+  }
+ ],
+ "hosts": [
+  {
+   "host": "turbomachinerymag.com",
+   "verdict": "none shown",
+   "terms": "https://www.turbomachinerymag.com/terms",
+   "words": "the page the checker reached shows menus and no terms in its text; no word on automated readers"
+  },
+  {
+   "host": "piller.com",
+   "verdict": "open",
+   "terms": "https://www.piller.com/terms-of-use/",
+   "words": "no word on automated readers"
+  },
+  {
+   "host": "investors.libertyenergy.com",
+   "verdict": "none found",
+   "terms": "",
+   "words": "no terms page found; the front page is read"
+  },
+  {
+   "host": "sec.gov, ms.gov, memphistn.gov",
+   "verdict": "government",
+   "terms": "",
+   "words": "read"
+  },
+  {
+   "host": "wartsila.com, ir.solaris-energy.com, vantage-dc.com, voltagrid.com",
+   "verdict": "in the store",
+   "terms": "",
+   "words": "hosts the store already uses"
+  },
+  {
+   "host": "singjupost.com, stockstory.org, capacityglobal.com, energyconnects.com, oilprice.com",
+   "verdict": "not read",
+   "terms": "",
+   "words": "their robots files shut claudebot out by name"
+  },
+  {
+   "host": "manufacturing-today.com",
+   "verdict": "closed",
+   "terms": "manufacturing-today.com, its terms page",
+   "words": "you may not use any robot, spider or other automatic device to access, acquire, copy or monitor any portion"
+  }
+ ],
+ "not_found": [
+  "Caterpillar's own transcript on an open host: it stands on s25.q4cdn.com, closed.",
+  "Nscale's December statement on its own site: the address of its press page answers 404.",
+  "A supply contract of Liberty's signed in December 2026.",
+  "A year for Siemens Energy's next free turbine: not in its call of 30 September nor its slides of 11 November 2026.",
+  "Any price paid or transfer made of a whole load in ERCOT's study.",
+  "What Bloom can still deliver, and by when, in its results of 22 October 2026."
+ ],
+ "press_only": [
+  "Several papers, December 2026: Nscale hopes to close Monarch's financing in the first quarter of 2027 and to resume work then."
+ ]
+}
