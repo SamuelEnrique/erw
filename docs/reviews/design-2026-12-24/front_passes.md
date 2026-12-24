@@ -270,3 +270,35 @@ scrolls past a chart no longer changes it; a note on the map closes with a touch
 hours its average rests on; each full play no longer leaves a second animation running.
 
 Not taken: "live" (it is in the ERW's own one-line description), the makers under the masthead and a datacenter figure on the first screen: for Samuel.
+
+## Pass 10
+
+Before: `stills/p9_1440.jpg`, `stills/p9_390.jpg`. After: `stills/p10_1440.jpg`, `stills/p10_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | Power on the northern Plains reads 5.75, near its low, beside "up 28.7%": the arrow compares seven-day averages and only the footnote says so | No: those three cells. "Relabel those and I'd run it today" |
+| Venture partner | "Live" is oversold; the lead reports an ordinary week | Yes: "Stanford-built, properly sourced data on the US grid" |
+| Designer | Every one of the twenty small entries carries a date | (not asked) |
+| Impeccable critique | The confession is false: it claims two years of evening forecasts. 27 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+**A false sentence, on the page since the first build.** The confession said "We say each evening how much power Texas will use the next day. Over two
+years we were wrong by 4.9%". The 4.9% is a test of the method on two past years; the first forecast made ahead of its day is from 26 November 2026
+(`docs/methods/predict.md`, section 8). It now says "Tested on the two years to 21 December 2026". The forecast's entry in the index says the same.
+
+Mended:
+
+1. **A power price's move names what it compares**: "7-day mean 27.53, up 28.7%", with the mean in dollars.
+2. **The headline says why**: "as the Northwest sent little". The words appear only when the week falls in the lowest third of the years held ("sent plenty" in the
+   highest third), and not otherwise.
+3. **The index drops its routine dates** into note 6, which lists them; a date stays where it is the story.
+
+Also: Play runs on when the mouse crosses the map; the map fills its panel and the week's line is taller; New England's Canadian line has its name; the phone's map has both
+flows; "Pause motion" for "Hold the dots", shown only when something moves; the tab key follows the page's order on a tablet; the two small charts have hours; 2023's 0.1 is printed.
+
+A departure from B in the prompt ("each index entry shows one real figure ... with its date"): eight dates stand in note 6 and not beside their figures. Four of the designers have called the
+dated entries a template. One word from Samuel puts them back.
+
+Not taken: one color for the Southwest in the bars, the map and the ranking (the spec gives the ranking's first bar to cardinal, and cardinal is too dark on ink);
+"live", the makers under the masthead and another lead: for Samuel.

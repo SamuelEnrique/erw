@@ -42,17 +42,16 @@ function headOf(a: Arc, v: number) {
 const dots = (color: string) => <svg viewBox="0 0 22 6" width="22" height="6" aria-hidden="true"><path d="M3 3h.01M11 3h.01M19 3h.01" stroke={color} strokeWidth="4.500" strokeLinecap="round" /></svg>;
 const KEY_MW = [1000, 3000, 6000];
 
-export function Lead({ outline, regions, links, hours, demand, start, first, home, title, story }: { story: { id: string; lo: number; hi: number } | null; outline: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
+export function Lead({ outline, regions, links, hours, demand, start, first, home, title, story }: { story: string | null; outline: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
   const lit = useRef<On>(null), finger = useRef(false), wired = useRef(0), rest = useRef(false), [resting, setResting] = useState(false); const redraw = useRef<() => void>(() => {}), rouse = useRef<() => void>(() => {});
   const setOn = useCallback((o: On) => { lit.current = o; setOnState(o); redraw.current(); }, []);
   const pos = useRef(start), play = useRef(false), canvas = useRef<HTMLCanvasElement>(null), head = useRef<SVGGElement>(null), track = useRef<HTMLDivElement>(null), drag = useRef(false);
   const arcs = useMemo(() => links.map(arcOf), [links]);
-  const lead0 = story ? home : first[0], lead1 = story ? story.id : first[1], isFirst = useCallback((l: Link) => touches(l, lead0) && touches(l, lead1), [lead0, lead1]);   // in poppy: the line the story is about, or the week's largest
+  const lead0 = story ? home : first[0], lead1 = story ?? first[1], isFirst = useCallback((l: Link) => touches(l, lead0) && touches(l, lead1), [lead0, lead1]);   // in poppy: the line the story is about, or the week's largest
 
-  // the line that moves the headline's share, and what it carried in the same week of earlier years
-  const told = story ? links.findIndex((l) => touches(l, home) && touches(l, story.id)) : -1, homeY = regions.find((r) => r.id === home)?.y ?? 0;
+  const homeY = regions.find((r) => r.id === home)?.y ?? 0;
 
   // ---- the week's average, which the map opens on: what the story beside it is about. Play starts the hours
   const [avg, setAvg] = useState(true), whole = useRef(true);
@@ -81,7 +80,7 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
     const size = () => { const b = c.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); c.width = Math.round(b.width * k); c.height = Math.round(b.height * k); };
     const draw = (now: number) => {
       const dt = last ? Math.min(80, now - last) : 0; last = now;
-      if (play.current && !lit.current) { let p = pos.current + dt / HOUR_MS; if (p >= n - 1) { p = n - 1; back(); } place(p); }
+      if (play.current) { let p = pos.current + dt / HOUR_MS; if (p >= n - 1) { p = n - 1; back(); } place(p); }
       const s = c.width / W, i0 = Math.floor(pos.current), i1 = Math.min(n - 1, i0 + 1), f = pos.current - i0, small = c.getBoundingClientRect().width < 560 ? 1.7 : 1;
       g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height); g.setTransform(s, 0, 0, s, 0, -TOP * s);
       links.forEach((l, i) => {
@@ -139,7 +138,7 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
     if (!on) return null;
     if ("r" in on) {
       const r = regions.find((q) => q.id === on.r)!, held = r.demand.flatMap((q, i) => (q === null ? [] : [i])), d = avg ? (held.length ? mid(r.demand) : null) : r.demand[h], v = avg && held.length ? held.reduce((a, i) => a + r.net[i], 0) / held.length : net(r);   // an average over the hours that are held, the same ones for both
-      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Demand not held this hour" : `${gw(d)} GW in use${!avg ? "" : held.length < n ? ` on average, ${held.length} of ${n} hours held` : " on average"}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`] };
+      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${!avg ? "" : held.length < n ? ` on average; ${n - held.length} of ${n} hours missing` : " on average"}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`] };
     }
     const l = links[on.l], v = flow(on.l), a = arcs[on.l], k = 2 * Math.floor(a.len / 2), most = l.mw.reduce<number>((m, q) => Math.max(m, Math.abs(q ?? 0)), 0);
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW ${avg ? "on average" : "this hour"}`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
@@ -177,8 +176,8 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
           {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" data-g={r.id} className="m-field" onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onClick={() => { if (performance.now() - wired.current < 700) return; if (finger.current && !(on && "r" in on && on.r === r.id)) { stop(); setOn({ r: r.id }); } else window.location.assign(r.href); }} />)}
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ l: i }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onPointerDown={(e) => { if (e.pointerType === "touch") { wired.current = performance.now(); stop(); setOn({ l: i }); } }} />)}
           {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
-          {links.map((l, i) => { const a = arcs[i], k = 2 * Math.floor(a.len * 0.5), v = flow(i), top = isFirst(l), under = a.pts[k + 1] > homeY, x = a.pts[k] - (under ? 26 : 18), y = a.pts[k + 1] + (under ? 36 : -14); return !top && (l.abroad || !touches(l, home) || Math.abs(v) < 100) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : "m-say m-also"}>{gw(v)} GW{avg && i === told && <tspan x={x} dy="20" className="m-then">{story!.lo.toFixed(1)} to {story!.hi.toFixed(1)} before</tspan>}</text>; })}
-          {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? 6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -12 : 4)} textAnchor={south ? "end" : l.b === "NY" ? "middle" : "start"} className="m-land">{name(id)}</text> : null; })}
+          {links.map((l, i) => { const a = arcs[i], k = 2 * Math.floor(a.len * 0.5), v = flow(i), top = isFirst(l), under = a.pts[k + 1] > homeY, q = under ? 2 * Math.floor(a.len * (l.a === home ? 0.68 : 0.32)) : k, x = a.pts[q] - (under ? 16 : 18), y = a.pts[q + 1] + (under ? 32 : -14); return !top && (l.abroad || !touches(l, home) || Math.abs(v) < 100) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : "m-say m-also"}>{gw(v)} GW</text>; })}
+          {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? -12 : l.b === "NE" ? -6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -6 : l.b === "NE" ? -4 : 4)} textAnchor={south || l.b === "NY" || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
           <g className="m-key" transform="translate(6 488)">
             <text y="0">Gigawatts crossing</text>
             {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="29">{v / 1000}</text></g>)}
@@ -192,15 +191,15 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
         {!note && <p className="f-hint"><b>{idle.head}</b>{idle.lines.map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em></p>}
         {note && <p className="f-tip" style={{ ["--tx" as string]: side[0], ["--ty" as string]: side[1], ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} aria-hidden="true"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><span className="t-tap">Tap again for its page</span></em>}</p>}
       </div>
-      <p className="sr-only" role="status">{note ? `${note.head}: ${note.lines.join(", ")}` : ""}</p>
+      <p className="sr-only" role="status">{note ? (playing ? note.head : `${note.head}: ${note.lines.join(", ")}`) : ""}</p>
       <ul className="f-key">
         <li><i className="k-gives" />Sends out more</li>
         <li><i className="k-takes" />Takes in more</li>
-        <li><i className="k-even" />In balance</li>
-        <li>{dots("#F39A1F")}{story ? `${name(story.id)} to ${name(home)}` : "Largest exchange"}</li>
+        {regions.some((r) => Math.abs(net(r)) < 50) && <li><i className="k-even" />In balance</li>}
+        <li>{dots("#F39A1F")}{story ? `${name(story)} to ${name(home)}` : "Largest exchange"}</li>
         <li>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-tap">Tap any region</li>
-        <li className="k-rest"><button type="button" aria-pressed={resting} onClick={() => { rest.current = !rest.current; setResting(rest.current); }}>{resting ? "Move the dots" : "Hold the dots"}</button></li>
+        {(avg || playing) && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
         <li className="k-small">Wider line, more power crossing. Larger mark, more net.</li>
       </ul>
       <div className="f-scrub">

@@ -62,9 +62,9 @@ export const lead = (() => {
   const past = old.length >= 3 && Number(old[0][0]) === Number(week.to.slice(0, 4)) - 1 ? (() => {
     const was = old.map(([year, w]) => ({ year, share: w.share, by: w.by })).reverse(), all = [...was, { year: week.to.slice(0, 4), share: taker.share * 100, by: now as Record<string, number> }];
     const side = Object.keys(now).map((id) => { const v = was.map((w) => w.by[id] ?? 0), every = all.map((w) => w.by[id] ?? 0), s = all.map((w) => w.share), ma = mean(every), mb = mean(s);
-      return { id, name: nameOf(id), gw: now[id], lo: Math.min(...v), hi: Math.max(...v), most: Math.max(...every), sway: Math.max(...every) - Math.min(...every), follows: every.reduce((a, q, i) => a + (q - ma) * (s[i] - mb), 0) / Math.sqrt(every.reduce((a, q) => a + (q - ma) ** 2, 0) * s.reduce((a, q) => a + (q - mb) ** 2, 0) || 1) }; }).sort((p, q) => q.sway - p.sway);
+      return { id, name: nameOf(id), gw: now[id], lo: Math.min(...v), hi: Math.max(...v), rank: v.filter((q) => q < now[id]).length / v.length, most: Math.max(...every), sway: Math.max(...every) - Math.min(...every), follows: every.reduce((a, q, i) => a + (q - ma) * (s[i] - mb), 0) / Math.sqrt(every.reduce((a, q) => a + (q - ma) ** 2, 0) * s.reduce((a, q) => a + (q - mb) ** 2, 0) || 1) }; }).sort((p, q) => q.sway - p.sway);
     // the neighbor whose sending varied most, if the share rose and fell with it; and the largest of the others
-    return { all, since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0] };
+    return { all, since: was[0].year, until: was[was.length - 1].year, lo: Math.min(...was.map((w) => w.share)), hi: Math.max(...was.map((w) => w.share)), swing: side[0].follows > 0.9 && side[0].gw > 0 ? side[0] : null, other: side.slice(1).sort((p, q) => q.most - p.most)[0] };
   })() : null;
   return { taker, source, past };
 })();
