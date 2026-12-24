@@ -836,6 +836,7 @@ Numbered on from item 102. Thirty-eight rounds, all valid (Thanksgiving passed R
     - Charts: `lngprice_run` (each month from 2019) and `lngprice_bars` (November 2025 against November 2026).
 
 114. **SPP held back 2.1 times as much wind power on 1 to 15 December 2026 as on the same days of 2025, the most for those days in 13 years, while its wind and solar output over the year rose only 11%.**
+    - **Withdrawn, 24 December 2026: not to be posted.** The warehouse counted a part of SPP's curtailment twice (row C997-1). On the mended total 2021 had more on those days.
     - Finding Y33 (q833), round Y42, for the trade: every professional stopped in all three draws; five readers passed it on.
     - Why now: this month, and the winter's transmission limits.
     - Source line: Southwest Power Pool, daily wind and solar curtailments.
@@ -1327,6 +1328,7 @@ Numbered on from item 102. Thirty-eight rounds, all valid (Thanksgiving passed R
       - `hosting_power_share_bars`: the share, every other year from 2010 to 2024.
 
 159. **From 1 to 14 December 2026 SPP curtailed 11.7% of the wind power its turbines could have made, the highest share of any year from 2018, level with 2022's 11.6% and twice 2025's 5.7%.**
+    - **Withdrawn, 24 December 2026: not to be posted.** The same double count. The mended share is 10.0%, under 2022's 10.5% and level with 2021's 10.0%.
     - Finding Y83 (q1463), round Y74, for the trade: every professional stopped in every draw; five passed it on.
     - The one number: 11.7%.
     - Why now: December so far; the table runs to 14 December 2026.

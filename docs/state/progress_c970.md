@@ -6,9 +6,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 ## If this window stops here (kept current)
 
 0. Live, each with 0 differences in 29 pages: landings 1 to 74 (the last at 09:19 UTC, 24 December).
-0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
+0a. **The driver** (`runs/c970/drive3.sh <in flight> <gate running> <last>` since 24 December, 19:20: a full drive holds back a gate, not a landing;, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 75 to 78** (76: 30094, the siting files published each night, and 30097, the tests run by name; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 75 to 79** (79: 30098, SPP's old total leaves the stored answers; these notes) (76: 30094, the siting files published each night, and 30097, the tests run by name; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -392,3 +392,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 18:50 **GitHub's daily run put the price board back:** session 30079 (landing 70) made `tests.test_session132` import a neighbour that a run by name does not
   find. The nightly run names its tests the same way, so its groups would have been put back too. 30097 mends it, in landing 76 (decision 75).
 - 18:46 Chain 997 sends its rows with the write commands; this window runs them. SPP's curtailment first, then the Labor Day price.
+- 19:15 Rows C997-1 to C997-4 are read, tried and in landing 76: SPP's curtailment (redispatch plus manual), no price on a closed exchange day, the page reader's
+  terms. **After 76 is live, before the nightly run:** pull main in the main checkout, then `lock.py run --task "spp retotal" -- bash runs/c970/spp_write.sh`, then
+  coverage, the archive and the live set for `spp_curtailment_daily` and `iso_curtailment_monthly`. Copies of today's tables: `runs/archive_restore/`.
+- 19:20 The drive again: 18 GB free at 18:45, 5.7 GB at 19:03, 14 GB at 19:26. SearchIndexer wrote 16 GB in the first half hour after the restart.
+- 19:26 Landing 75 is pushed. Gate 76 runs.
+- 19:35 30098, landing 79: `/ask` and `/grid` kept a recorded answer with SPP's old total for 2023; it is withdrawn. Two findings that waited for Samuel are marked
+  withdrawn, and `docs/accelerator/impact_pathway.md` carries a dated correction. `site/data/research/answers.json` is built again after the tables.
