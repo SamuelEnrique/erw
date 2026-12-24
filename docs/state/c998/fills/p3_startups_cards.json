@@ -26,7 +26,7 @@
     "publisher": "Torus"
    },
    "raised": {
-    "value": "USD 767 million in total. Latest round: USD 500 million of growth capital, told 11 November; the company does not say how much of it is equity.",
+    "value": "USD 767 million in total. Latest round: USD 500 million; the company does not say how much of it is equity.",
     "url": "https://www.torus.co/news",
     "said": "$767M Raised ... Torus Launches Modular AI Infrastructure, Foundry, to Meet Surging AI Inference Demand and Secures $500M in Funding",
     "publisher": "Torus",
@@ -138,7 +138,7 @@
     "as_of": "2026-09-15"
    },
    "solution": {
-    "value": "A battery in one container, placed at warehouses, hotels, factories and shops; Branch sells its stored power to the grid or to buyers such as the largest datacenter owners. The batteries do not stand at a datacenter.",
+    "value": "A battery in one container, placed at warehouses, hotels, factories and shops; Branch sells its stored power to the grid or to buyers such as the largest datacenter owners. Its page names no datacenter among the places where they stand.",
     "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
     "said": "Everything needed to store and deliver electricity fits inside one container about the size of a parking space ... Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... dispatching the battery's stored capacity to the grid or to contracted offtakers such as hyperscalers",
     "publisher": "Clean Energy Ventures, an investor in the company",
@@ -228,7 +228,7 @@
     "as_of": "2026-12-24"
    },
    "background": {
-    "value": "The founders met at the Department of Energy. Adam Blake built a commercial solar company; Nick Poradek sold a company to Liberty Energy; Seth Cohen was a lawyer who worked on restarting nuclear power.",
+    "value": "The founders worked together at the Department of Energy. Adam Blake built a commercial solar company; Nick Poradek sold a company to Liberty Energy; Seth Cohen was a lawyer who worked on restarting nuclear power.",
     "url": "https://mavria.com/introducing",
     "said": "My co-founders and I worked together at the Department of Energy ... He built complex energy equipment, sold his last company to Liberty Energy ... Seth Cohen started as a Kirkland lawyer and ended up at the center of the effort to restart American nuclear power ... I built one of the largest commercial solar companies in the U.S.",
     "publisher": "Mavria"
@@ -279,7 +279,7 @@
    "now": {
     "value": "It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007 at USD 5,618,000 a unit: asking prices, not sales.",
     "url": "https://www.reflowx.com/",
-    "said": "2 x Siemens SGT-500 Gas Turbine Packages – 18.47 MW each – 60 Hz – 2007 Per unit$ 5,618,000.00 ... Kawasaki L30A Gas Turbine – 34 MW – 60 Hz – 2020 Per unit$ 8,374,000.00",
+    "said": "2 x Siemens SGT-500 Gas Turbine Packages – 18.47 MW each – 60 Hz – 2007 Per unit$ 5,618,000 ... Kawasaki L30A Gas Turbine – 34 MW – 60 Hz – 2020 Per unit$ 8,374,000",
     "publisher": "ReflowX",
     "as_of": "2026-12-24"
    },
@@ -301,7 +301,7 @@
     "as_of": "2026-08-13"
    },
    "solution": {
-    "value": "Software that gathers backup generators at businesses, AI data centers among them, and runs them as one power plant when the grid is short; the owner is paid.",
+    "value": "Software that gathers backup generators at businesses, AI data centers among them, and runs them together as one power plant; the owner is paid.",
     "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
     "said": "the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets, turning them into rapidly dispatchable, highly reliable distributed power plants. ... at zero cost to the asset owner, who earns new revenue instead.",
     "publisher": "AGent Energy",
@@ -314,7 +314,7 @@
     "publisher": "AGent Energy"
    },
    "background": {
-    "value": "Stephanie Hendricks was chief operating officer of Voltus, a firm that pays users to cut demand; Françoise Parker sold for Voltus and EnerNOC.",
+    "value": "Stephanie Hendricks was chief operating officer of Voltus; Françoise Parker led sales at Voltus and EnerNOC, firms in the demand response trade.",
     "url": "https://www.agentenergy.com/team",
     "said": "her experiences as Chief Operating Officer at Voltus ... Fran held senior leadership roles across the demand response industry, including Vice President of Enterprise Sales at Voltus and Director of Enterprise Sales at EnerNOC.",
     "publisher": "AGent Energy"
@@ -363,7 +363,7 @@
     "publisher": "Critical Energy"
    },
    "solution": {
-    "value": "Container-sized units that turn that heat into more power, for the on-site turbines and engines of data centers among others. It sells to geothermal wells as well.",
+    "value": "Container-sized units that turn that heat into more power, for the on-site turbines and engines of data centers among others.",
     "url": "https://criticalenergy.com/why-waste-heat/",
     "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity.",
     "publisher": "Critical Energy",
@@ -430,7 +430,7 @@
    "part": "Buyers and builders",
    "mend": true,
    "now": {
-    "value": "It buys its own power plants: in June it contracted for about 438 MW of gas engines from Bergen Engines and signed a letter of intent for 310 MW more.",
+    "value": "For its AI datacenters it contracted for about 438 MW of gas engines from Bergen Engines and signed a letter of intent for 310 MW more.",
     "url": "https://www.crusoe.ai/resources/newsroom/bergen-engines-signs-approx-750mw-u-s-power-agreement-with-crusoe-for-ai-data-centers",
     "said": "The agreement includes approximately a 438MW contract and 310 MW letter of intent (LOI). ... Bergen’s natural gas gensets will provide continuous on-site baseload power generation capability",
     "publisher": "Crusoe",
@@ -592,7 +592,7 @@
    "stage": {
     "value": "Series A",
     "url": "https://www.dgmatrix.com/news-and-media/page/3",
-    "said": "DG Matrix closed a $60 million Series A the same month, led by Engine Ventures",
+    "said": "Heron Power closed a $140 million Series B in February 2026 ... DG Matrix closed a $60 million Series A the same month, led by Engine Ventures",
     "publisher": "DG Matrix",
     "as_of": "2026-02"
    }
@@ -642,7 +642,7 @@
     "url": "https://www.tar.com/",
     "said": "Announcing our $120M Series A led by Spark Capital",
     "publisher": "TAR",
-    "as_of": "2026-09"
+    "as_of": "2026-12-24"
    }
   },
   {

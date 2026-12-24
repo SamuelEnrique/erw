@@ -10,7 +10,7 @@
   {
    "gap": "",
    "date": "2026-11-17",
-   "what": "Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
+   "what": "Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it generally bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
    "kind": "record or published count",
    "parties": "Anthropic",
    "law": false,
@@ -22,7 +22,7 @@
    "state": {
     "is": "final",
     "date": "2026-11-17",
-    "what": "Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
+    "what": "Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it generally bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
     "said": "certain of our planned data center facilities rely on dedicated on-site natural gas-fired generation ... We may be unable to secure firm gas supply and transportation during the development of a facility, causing a planned site to be delayed or abandoned; we may face fuel supply or delivery disruptions once a facility is operating; and because our arrangements generally provide for fuel and related costs to be borne by us on a pass-through basis without cost caps, we remain exposed to increases in the cost of natural gas and its transportation.",
     "publisher": "Anthropic, in a filing with the Securities and Exchange Commission"
@@ -374,7 +374,7 @@
   {
    "gap": "",
    "date": "2026-05-28",
-   "what": "NAES, which runs power plants for their owners, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
+   "what": "NAES, a power plant services company, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
    "kind": "record or published count",
    "parties": "NAES",
    "law": false,
@@ -386,7 +386,7 @@
    "state": {
     "is": "final",
     "date": "2026-05-28",
-    "what": "NAES, which runs power plants for their owners, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
+    "what": "NAES, a power plant services company, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
     "url": "https://www.naes.com/microgrid-testing-for-gw-scale-data-centers/",
     "said": "At GW scale, traditional data center commissioning methods begin to break down. Full-load rejection tests cannot be performed casually at this magnitude. ... The test program must prove the integrated behavior of turbines, reciprocating engines, battery energy storage systems, converters, protection systems, controllers, and IT loads as one coordinated system. That requires a simulation-first approach.",
     "publisher": "NAES"
@@ -437,7 +437,7 @@
   {
    "gap": "",
    "date": "2026-02-02",
-   "what": "Liberty Energy told its investors that its planned on-site power may not manage AI loads well, and that unplanned outages can bring damages or the end of a long contract.",
+   "what": "Liberty Energy told its investors that its planned on-site power may not manage customers' loads well, and that unplanned outages can bring damages or the end of a long contract.",
    "kind": "record or published count",
    "parties": "Liberty Energy",
    "law": false,
@@ -449,7 +449,7 @@
    "state": {
     "is": "final",
     "date": "2026-02-02",
-    "what": "Liberty Energy told its investors that its planned on-site power may not manage AI loads well, and that unplanned outages can bring damages or the end of a long contract.",
+    "what": "Liberty Energy told its investors that its planned on-site power may not manage customers' loads well, and that unplanned outages can bring damages or the end of a long contract.",
     "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
     "said": "Unplanned outages typically can result in lost revenues, inability to perform and potential recognition of liquidated damages owed and/or termination of existing long-term power purchase agreements ... the possibility exists that our planned offerings may not be able to effectively manage related power loads, resulting in potential downtimes and disruptions for our customers.",
     "publisher": "Liberty Energy, in a filing with the Securities and Exchange Commission"
