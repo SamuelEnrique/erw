@@ -19,11 +19,12 @@ are drawn again from version 5's files with version 5's headline and page. Versi
 4's figures that no line of version 5 names (niche_scoreboard, map_boxes, fervo_gap,
 rounds_year, tools_ratings, unit_model) are no longer drawn: their functions stay
 below without a place in the register, and their PNG and SVG stay under figures/ as
-commit 5424f92dc3 has them. Three figures read a second file, each behind a switch
-below and each checked: the annex's names on the map (ANNEX_ON_MAP), the makers'
-ratings beside the wells (RATINGS_BESIDE) and the status that picks the 25 companies
-in scope with a card (ORIGINS_STATUS). The full run also checks that every "Data:"
-line of a page with a figure names a file that is there.
+commit 5424f92dc3 has them. Since the editor's mend after the proof every figure
+reads one file: the three switches below (ANNEX_ON_MAP, RATINGS_BESIDE,
+ORIGINS_STATUS) are off, and on, a switch only checks the figure's file against a
+second file. The counts are 27 in scope (15 core, 12 not proven), a 28th known by
+report only and drawn with its own mark, and 24 in scope with a card. The full run
+also checks that every "Data:" line of a page with a figure names a file that is there.
 
 Version 4 (24 December 2026): the figure lines of the thesis are its editor's and
 are not written from here (--set, which wrote version 3's, is refused). A figure's
@@ -65,10 +66,12 @@ OUT = os.path.join(HERE, "figures")
 THESIS = os.path.join(HERE, "geothermal_thesis_v5.md")
 PRE = "geothermal_2026_"
 MAP_NAMES = True  # version 4's map_boxes: the companies' names in each box, from its company_names
-# Version 5: three second files, each behind a switch (False draws the figure from its one file).
-ANNEX_ON_MAP = True  # page 3: scope_boxes.csv holds no annex; its 11 names and their sum are map_segments.csv's
-RATINGS_BESIDE = True  # page 18: tools_meets.csv holds no maker's rating; the ceilings are tools_ratings.csv's
-ORIGINS_STATUS = True  # page 15: origins_place.csv does not mark the 25 in scope; status_v5 is map_segments.csv's
+# Version 5 as first drawn read three second files, each behind a switch. Since the editor's mend
+# each figure's own file holds what it draws, so all three are off: one file a figure. On, a
+# switch only checks the figure's file against the second file; it draws nothing from it.
+ANNEX_ON_MAP = False  # page 3: scope_boxes.csv now holds the annex's names and sum
+RATINGS_BESIDE = False  # page 18: tools_meets.csv now holds each maker's rating (rating_c)
+ORIGINS_STATUS = False  # page 15: origins_place.csv now marks each company's status (status_v5)
 
 W = 10.0  # inches; at 160 dots an inch the PNG is 1600 pixels wide
 DPI = 160
@@ -432,6 +435,9 @@ def scope_mark(ax, x, y, status, size=5.5, **kw):
     elif status == "not proven":
         ax.plot([x], [y], marker="s", markersize=size, linestyle="", color=GREY, markerfacecolor="white",
                 markeredgewidth=1.1, **kw)
+    elif status == "reported":  # since the mend: a name known by report only, in no count
+        ax.plot([x], [y], marker="o", markersize=size + 0.3, linestyle="", color=INK, markerfacecolor="white",
+                markeredgewidth=1.1, **kw)
     else:
         ax.plot([x], [y], marker="D", markersize=size - 0.7, linestyle="", color=GREY, markerfacecolor="white",
                 markeredgewidth=1.1, **kw)
@@ -439,16 +445,20 @@ def scope_mark(ax, x, y, status, size=5.5, **kw):
 
 SCOPE_KEY = [("sq:ink", "core"), ("osq:grey", "in scope, not proven"),
              ("odiam:grey", "annex: another business, in no count or total")]
+REPORTED_KEY = ("ocirc:ink", "known by report only (reported), in no count")
 
 
 # ---------------------------------------------------------------- page 1
 
 @figure(1, "scope_counts",
-        "The niche on one page: 28 companies in scope, USD 1,898.0 million of private money, and one company holds "
+        "The niche on one page: 27 companies in scope, USD 1,898.0 million of private money, and one company holds "
         "53.3% of it")
 def scope_counts(name, headline):
     rows, _ = read(name, ["what", "value", "unit", "source", "tier"])
-    n_scope = int(num(one(rows, "what", "companies in scope"), "value"))
+    scope_row = one(rows, "what", "companies in scope")
+    n_scope = int(num(scope_row, "value"))
+    n_out = int(num(one(rows, "what", "names looked at and left out"), "value"))
+    share = num(one(rows, "what", "Fervo Energy's share of it"), "value")
     n_core = int(num(one(rows, "what", "of them core"), "value"))
     n_edge = int(num(one(rows, "what", "of them in scope, not proven"), "value"))
     n_annex = int(num(one(rows, "what", "companies of the annex"), "value"))
@@ -460,15 +470,14 @@ def scope_counts(name, headline):
     rep = one(rows, "what", "in scope, with the reported tier")
     s, c, f, a, p = (num(r, "value") for r in (scope, core, fervo, annex, rep))
     check(rep["tier"] == "reported" and scope["tier"] == "first", "the tiers of the rows")
-    # The file has no row for the share. From its two rounded rows it is 53.35%, which a label
-    # would round to 53.4; the page's 53.3% is worked on the sums before rounding (sums.py). So the
-    # share is checked to within a tenth and written only in the headline, in the page's own figure.
-    check((n_scope, n_core, n_edge, n_annex, n_all) == (28, 15, 13, 11, 61) and n_core + n_edge == n_scope
-          and s == 1898.0 and abs(100 * f / s - 53.3) < 0.1, "28 in scope (15 and 13), 11 in the annex, 61 names; "
-          "53.3% of 1,898.0")
-    # The file has no row for the names left out: it is the 61 less the 28 and the 11, a
-    # difference of the file's own rows (the page's table on page 3 gives the same 22).
-    n_out = n_all - n_scope - n_annex
+    # Since the mend the file has a row for the share, worked on the sums before rounding (its two
+    # rounded rows give 53.35%), and a row for the names left out. The 61 names are the 27 in
+    # scope, the annex's 11, the 22 left out and one more, known by report only and in no count.
+    n_rep = n_all - n_scope - n_annex - n_out
+    check((n_scope, n_core, n_edge, n_annex, n_out, n_all) == (27, 15, 12, 11, 22, 61) and n_core + n_edge == n_scope
+          and n_rep == 1 and "a 28th is known by report only" in scope_row["what"]
+          and s == 1898.0 and share == 53.3 and abs(100 * f / s - share) < 0.1,
+          "27 in scope (15 and 12), a 28th by report only, 11 in the annex, 22 left out, 61 names; 53.3% of 1,898.0")
     mw = [one(rows, "what", "under contract to named buyers"),
           one(rows, "what", "geothermal units started in the United States"),
           one(rows, "what", "in operation at Fervo Energy")]
@@ -477,10 +486,12 @@ def scope_counts(name, headline):
         {"header": "Their private money, first tier, USD million, all years"},
         {"label": ["The %d companies in scope" % n_scope],
          "segs": [(f, "card", "Fervo Energy %s" % money(f)), (s - f, "grey", "the others in scope")],
-         "text": money(s)},
+         "text": "%s, %s%% of it Fervo's" % (money(s), share)},
         {"label": ["of it the %d core companies'" % n_core], "segs": [(c, "grey")], "text": money(c)},
-        {"label": ["In scope, with the reported tier"], "segs": [(p, "reported")], "text": money(p) + " (reported)",
-         "text_color": CAP},
+        # The page's table: this sum takes in the 28th company, known by report only (the file's row
+        # says "in scope, with the reported tier" and no more; scope_boxes.csv's head says the same).
+        {"label": ["In scope with the 28th company, with the", "reported tier"], "segs": [(p, "reported")],
+         "text": money(p) + " (reported)", "text_color": CAP},
         {"label": ["The annex's %d companies, apart" % n_annex], "segs": [(a, "hatch")],
          "text": money(a) + ", in no total", "text_color": CAP},
     ]
@@ -504,7 +515,7 @@ def scope_counts(name, headline):
             top + h1 + h2,
             key=[("card", "Fervo Energy, first tier"), ("grey", "other companies in scope, first tier"),
                  ("reported", "with what named papers reported"), ("hatch", "the annex: shown and in no total"),
-                 ("blue", "megawatts")] + SCOPE_KEY)
+                 ("blue", "megawatts")] + SCOPE_KEY + [REPORTED_KEY])
     # The strip of counts: one bar of the 61 names, each part with its mark and its words.
     ax = F.axes(bottom=h1 + h2)
     full = W - 2 * M
@@ -514,12 +525,20 @@ def scope_counts(name, headline):
     ax.set_yticks([])
     ax.text(0, top - 0.17, "The %d names put to the tests" % n_all, fontsize=TEXT, fontweight="bold", va="center")
     parts = [(n_core, "core", "ink", ["core"]), (n_edge, "not proven", "lgrey", ["in scope,", "not proven"]),
+             (n_rep, "reported", "reported", None),
              (n_annex, "annex", "hatch", ["annex: another", "business, in no", "count or total"]),
              (n_out, None, "band", ["looked at and left out"])]
     x, yb = 0.0, top - 0.98
     for n, status, kind, words in parts:
         w = full * n / n_all
         ax.add_patch(Rectangle((x, yb), w, 0.3, zorder=2, **style(kind)))
+        if words is None:  # the one name by report only: too narrow for words under it, so they stand above
+            ax.plot([x + w / 2, x + w / 2], [yb + 0.3, yb + 0.5], color=INK, lw=0.8)
+            scope_mark(ax, x + w / 2 + 0.13, yb + 0.55, status, size=6.5)
+            ax.text(x + w / 2 + 0.26, yb + 0.55, "%d known by report only (reported), in no count" % n, fontsize=SMALL,
+                    color=CAP, va="center")
+            x += w
+            continue
         ax.text(x + 0.02, yb - 0.2, str(n), fontfamily=SERIF, fontsize=17, fontweight="bold", va="center")
         tx = x + 0.02 + (0.34 if n < 100 else 0.5)
         if status:
@@ -582,38 +601,46 @@ def niche_scoreboard(name, headline):
 # ---------------------------------------------------------------- page 3
 
 @figure(3, "scope_boxes",
-        "The map: 28 companies in scope in 4 boxes, and 80.6% of their private money sits with those that build and "
+        "The map: 27 companies in scope in 4 boxes, and 80.6% of their private money sits with those that build and "
         "run the wells")
 def scope_boxes(name, headline):
     cols = ["segment", "core", "in_scope_not_proven", "companies_in_scope", "first_tier_usd_million",
             "share_of_the_in_scope_first_tier_percent", "with_the_reported_tier_usd_million", "core_names",
-            "not_proven_names"]
-    rows, _ = read(name, cols)
+            "not_proven_names", "names_outside_every_count"]
+    every, comments = read(name, cols)
+    # Since the mend the file's last row is the annex, with its names and its sum, and a name known
+    # by report only stands in names_outside_every_count of its box: one file for this figure.
+    rows = [r for r in every if not r["segment"].startswith("Annex")]
+    arow = one(every, "segment", "Annex")
+
+    def split(cell):
+        return [n.strip() for n in cell.split(";") if n.strip()]
+
     top = one(rows, "segment", "Build and run the wells")
-    check(len(rows) == 4 and sum(int(num(r, "companies_in_scope")) for r in rows) == 28
-          and sum(int(num(r, "core")) for r in rows) == 15 and sum(int(num(r, "in_scope_not_proven")) for r in rows) == 13
-          and num(top, "share_of_the_in_scope_first_tier_percent") == 80.6, "28 in scope in 4 boxes, 15 core, 80.6%")
+    annex = [{"company": n} for n in split(arow["names_outside_every_count"])]
+    annex_sum = num(arow, "first_tier_usd_million")
+    by_report = sum(len(split(r["names_outside_every_count"])) for r in rows)
+    check(len(rows) == 4 and sum(int(num(r, "companies_in_scope")) for r in rows) == 27
+          and sum(int(num(r, "core")) for r in rows) == 15 and sum(int(num(r, "in_scope_not_proven")) for r in rows) == 12
+          and num(top, "share_of_the_in_scope_first_tier_percent") == 80.6 and by_report == 1
+          and len(annex) == 11 and annex_sum == 357.9,
+          "27 in scope in 4 boxes, 15 core and 12 not proven, 80.6%; one name by report only; an annex of 11, 357.9")
     names = {}
     for r in rows:
-        core = [n.strip() for n in r["core_names"].split(";") if n.strip()]
-        edge = [n.strip() for n in r["not_proven_names"].split(";") if n.strip()]
+        core = split(r["core_names"])
+        edge = split(r["not_proven_names"])
         check(len(core) == int(num(r, "core")) and len(edge) == int(num(r, "in_scope_not_proven"))
               and len(core) + len(edge) == int(num(r, "companies_in_scope")),
               "the names of the box %s are as many as its counts" % r["segment"])
-        names[r["segment"]] = [(n, "core") for n in core] + [(n, "not proven") for n in edge]
-    # The annex: scope_boxes.csv holds no row for it (its head says so). Its names and their first
-    # tier are read from map_segments.csv, the file the boxes were counted from; a second file for
-    # one figure, behind ANNEX_ON_MAP, and the in-scope names of the two files are checked to agree.
-    annex, annex_sum = [], 0.0
-    if ANNEX_ON_MAP:
-        segs, _ = read("map_segments", ["company", "status_v5", "first_tier_usd_million"])
-        annex = [r for r in segs if r["status_v5"].startswith("annex")]
+        names[r["segment"]] = ([(n, "core") for n in core] + [(n, "not proven") for n in edge]
+                               + [(n + " (reported, in no count)", "reported")
+                                  for n in split(r["names_outside_every_count"])])
+    if ANNEX_ON_MAP:  # off since the mend; on, it checks the boxes' names against map_segments.csv
+        segs, _ = read("map_segments", ["company", "status_v5"])
         inscope = {r["company"]: ("core" if r["status_v5"] == "core" else "not proven") for r in segs
                    if r["status_v5"] in ("core", "in scope, not proven")}
-        boxed = {n: s for box in names.values() for n, s in box}
-        check(len(annex) == 11 and inscope == boxed, "11 names in the annex, and the same 28 names with the same "
-              "status in map_segments.csv as in the boxes")
-        annex_sum = sum(num(r, "first_tier_usd_million", blank_ok=True) or 0.0 for r in annex)
+        boxed = {n: s for box in names.values() for n, s in box if s != "reported"}
+        check(inscope == boxed, "the same 27 names with the same status in map_segments.csv as in the boxes")
     bw, head, gap, step = (W - 2 * M - 3 * 0.15) / 4, 2.38, 0.22, 0.205
     NAME = dict(fontsize=SMALL)
     probe = plt.figure(figsize=(W, 2), dpi=DPI)
@@ -629,12 +656,13 @@ def scope_boxes(name, headline):
     F = Fig(name, headline,
             "Boxes in the order of the chain. Each: its companies in scope and their private money in USD million, all "
             "years; the bar inside is on one scale for all four. A company stands in its primary box"
-            + (". The annex is in no box, no count and no total" if annex else ""),
-            source("the rounds' own pages and filings by company, and named papers for the reported tier"
-                   + ("; the annex from %smap_segments.csv" % PRE if annex else ""), name), body,
+            + (". The annex is in no box, no count and no total" if annex else "")
+            + (". A box's reported-tier sum takes in the name known by report only"
+               if any("only that column's reported sum holds it" in c for c in comments) else ""),
+            source("the rounds' own pages and filings by company, and named papers for the reported tier", name), body,
             key=[("card", "the box of the headline, first tier"), ("grey", "first tier"),
                  ("reported", "with the reported tier (what named papers reported)")]
-            + (SCOPE_KEY if annex else SCOPE_KEY[:2]))
+            + (SCOPE_KEY if annex else SCOPE_KEY[:2]) + [REPORTED_KEY])
     ax = F.axes(left=M - 0.03, right=M - 0.03, top=-0.03, bottom=-0.03)
     ax.set_xlim(-0.03, W - 2 * M + 0.03)
     ax.set_ylim(-0.03, body + 0.03)
@@ -678,7 +706,8 @@ def scope_boxes(name, headline):
                                linestyle=(0, (4, 3))))
         ax.text(0.15, ah - 0.24, "Annex: another business, in no count or total", fontsize=TEXT, fontweight="bold",
                 va="center")
-        ax.text(0.15, ah - 0.5, "%d companies; first tier USD %s million, shown apart" % (len(annex), money(annex_sum)),
+        ax.text(0.15, ah - 0.5, "%d companies; first tier USD %s million, shown apart (USD %s million with the reported "
+                "tier)" % (len(annex), money(annex_sum), money(num(arow, "with_the_reported_tier_usd_million"))),
                 fontsize=SMALL, color=CAP, va="center")
         for k, r in enumerate(annex):
             xa = 0.21 + (k % per) * (full / per)
@@ -910,22 +939,21 @@ def fervo_value(name, headline):
 def capital_category(name, headline):
     rows, _ = read(name, ["category", "who", "usd_million", "date", "source", "in_scope_total_v5", "in_the_page_table"])
     # Version 5: the total is the rows with in_scope_total_v5 yes (a company in scope). Beside them
-    # stand the rows the file still marks in_the_page_table and keeps out of the total: the federal
-    # commitment, a row of the page's table, and Bedrock Energy of the annex, which the page names
-    # in a sentence (the file's head still counts it among "the 12 rows of page 7's table").
+    # stands the one row the file marks in_the_page_table and keeps out of the total: the federal
+    # commitment. Since the mend Bedrock Energy of the annex is no row of the page's table.
     inn = [r for r in rows if r["in_scope_total_v5"] == "yes"]
     out = [r for r in rows if r["in_scope_total_v5"] != "yes" and r["in_the_page_table"] == "yes"]
     total = sum(num(r, "usd_million") for r in inn)
     fervo = sum(num(r, "usd_million") for r in inn if r["who"].startswith("Fervo Energy"))
     check(len(inn) == 10 and round(total, 1) == 3197.4 and round(100 * fervo / total, 1) == 81.2
-          and any(r["category"].startswith("federal commitment") for r in out), "3,197.4 in 10 rows and 81.2%; the "
-          "federal commitment beside them")
+          and len(out) == 1 and out[0]["category"].startswith("federal commitment"), "3,197.4 in 10 rows and 81.2%; "
+          "the federal commitment, and no other row, beside them")
     bars = [{"header": "In the total of USD %s million: raised or committed by a company in scope" % money(total)}]
     for r in inn:
         bars.append({"label": wrapc(r["who"], 50), "sub": ["%s, %s" % (r["category"], r["date"])],
                      "segs": [(num(r, "usd_million"), "card" if r["who"].startswith("Fervo Energy") else "grey")],
                      "text": money(num(r, "usd_million"))})
-    bars.append({"header": "Named on the page, not in the total"})
+    bars.append({"header": "In the page's table, not in the total"})
     for r in out:
         bars.append({"label": wrapc(r["who"], 50), "sub": ["%s, %s" % (r["category"], r["date"])],
                      "segs": [(num(r, "usd_million"), "hatch")], "text": money(num(r, "usd_million")),
@@ -934,7 +962,7 @@ def capital_category(name, headline):
             "Money raised or committed from 24 December 2025 to 24 December 2026, USD million, each sum as its page gives it",
             source(", ".join(ids(r["source"] for r in inn + out)), name), rows_height(bars),
             key=[("card", "Fervo Energy, in the total"), ("grey", "another company in scope, in the total"),
-                 ("hatch", "not in the total: a commitment not closed, or a company of the annex")])
+                 ("hatch", "not in the total: a commitment not closed")])
     draw_hbars(F, F.axes(left=4.85, right=0.85), bars, max(num(r, "usd_million") for r in inn + out))
     F.save()
 
@@ -942,19 +970,20 @@ def capital_category(name, headline):
 # ---------------------------------------------------------------- page 7, its second figure
 
 @figure(7, "fervo_funding",
-        "Fervo's cash is 80.6% of what its megawatts under construction have left to cost at most: USD 462.2 million "
-        "short on one bound, USD 515.2 million over on the other")
+        "By our sum Fervo's cash is between USD 462.2 million short of and USD 515.2 million over what Cape Station's "
+        "499 MW have left to cost")
 def fervo_funding(name, headline):
     # Page 7's "Data:" line names capital_category.csv; this is the page's second figure line, drawn
     # from the file of its own name, which page 2 lists and whose lines are the page's second table.
-    rows, _ = read(name, ["line", "value", "unit", "how"])
+    # Since the mend the sum is on one basis, Cape Station's 499 MW, and is called ours.
+    rows, comments = read(name, ["line", "value", "unit", "how"])
     cash = one(rows, "line", "cash and equivalents")
     p1 = one(rows, "line", "Phase I left")
     p2 = one(rows, "line", "Phase II")
-    b1 = one(rows, "line", "left to spend on the 466 MW, first bound")
+    b1 = one(rows, "line", "left to spend on Cape Station's 499 MW")
     short = one(rows, "line", "cash short of it")
-    plant = one(rows, "line", "plant on the balance sheet beyond the first block")
-    b2 = one(rows, "line", "left to spend, second bound")
+    plant = one(rows, "line", "plant, net of depreciation")
+    b2 = one(rows, "line", "left to spend on the same 499 MW")
     over = one(rows, "line", "cash over it")
     loan = one(rows, "line", "federal loan")
     owed = one(rows, "line", "supplier commitments")
@@ -963,20 +992,22 @@ def fervo_funding(name, headline):
     used = (cash, whole, placed, p1, p2, b1, short, plant, b2, over, loan, owed)
     check(all(r["unit"] == "USD million" for r in used), "the lines of money are in USD million")
     c, v1, v2 = num(cash, "value"), num(b1, "value"), num(b2, "value")
-    check(round(num(whole, "value") - num(placed, "value"), 1) == num(p1, "value") and round(100 * c / v1, 1) == 80.6 and round(v1 - c, 1) == num(short, "value") == 462.2
+    check(round(num(whole, "value") - num(placed, "value"), 1) == num(p1, "value")
+          and round(v1 - c, 1) == num(short, "value") == 462.2
           and round(c - v2, 1) == num(over, "value") == 515.2
-          and round(num(p1, "value") + num(p2, "value"), 1) == v1 and round(v1 - num(plant, "value"), 1) == v2,
-          "80.6%; 462.2 short on the first bound and 515.2 over on the second")
+          and round(num(p1, "value") + num(p2, "value"), 1) == v1 and round(v1 - num(plant, "value"), 1) == v2
+          and "499 MW" in b1["line"] and "499 MW" in b2["line"] and any("No page makes this sum" in x for x in comments),
+          "462.2 short on our first sum and 515.2 over on our second, both on Cape Station's 499 MW")
     bars = [{"header": "The cash"},
             {"label": wrapc(cash["line"], 46), "segs": [(c, "card")], "text": money(c), "text_color": CARD},
-            {"header": "What the 466 MW under construction have left to cost, on two bounds"},
-            {"label": wrapc("First bound: %s" % b1["how"].split(": ")[-1], 46),
+            {"header": "What Cape Station's 499 MW have left to cost, on our two sums"},
+            {"label": wrapc("Our first sum: %s" % b1["how"].split(": ")[-1], 46),
              "sub": wrapc("; ".join(r["line"] + (" " if r["line"].endswith("about") else ": ") + money(num(r, "value"))
                                     for r in (p1, p2)), 60),
              "segs": [(num(p1, "value"), "grey"), (num(p2, "value"), "grey")],
              "text": "%s: the cash is %s short" % (money(v1), money(num(short, "value")))},
-            {"label": wrapc("Second bound: %s" % b2["how"], 46),
-             "sub": wrapc("the first bound less the %s of %s" % (money(num(plant, "value")), plant["line"]), 60),
+            {"label": wrapc("Our second sum: %s" % b2["how"], 46),
+             "sub": wrapc("the first sum less the %s of %s" % (money(num(plant, "value")), plant["line"]), 60),
              "segs": [(v2, "grey")], "text": ""},
             {"header": "Beside them, and not cash in hand"},
             {"label": wrapc(loan["line"], 46), "segs": [(num(loan, "value"), "hatch")],
@@ -984,13 +1015,14 @@ def fervo_funding(name, headline):
             {"label": wrapc(owed["line"], 46), "segs": [(num(owed, "value"), "hatch")],
              "text": money(num(owed, "value")), "text_color": CAP}]
     F = Fig(name, headline,
-            "Fervo Energy, USD million, 30 September 2026: cash against what the second and third blocks of Phase I and "
-            "the 400 MW of Phase II have left to cost by the company's own statements. The bounds differ in how much "
-            "of the plant on the balance sheet is taken as already spent on them. A subtraction, not a forecast; the "
-            "cardinal line is the cash",
+            "Fervo Energy, USD million, 30 September 2026: cash against what Cape Station's 499 MW (99 MW of Phase I, "
+            "33 of them operating, and 400 MW of Phase II) have left to cost on the company's own approximate figures. "
+            "No page makes this sum: it is a subtraction of ours and not a forecast. Our two sums differ in how much of "
+            "the net plant on the balance sheet is taken as already spent on these megawatts; the cardinal line is "
+            "the cash",
             source(", ".join(ids(r["how"] for r in used)) + " and the sums in the file's last column", name),
             rows_height(bars),
-            key=[("card", "cash and equivalents"), ("grey", "left to cost, on a bound"),
+            key=[("card", "cash and equivalents"), ("grey", "left to cost, on one of our two sums"),
                  ("hatch", "shown and not added: a loan not closed, and what is owed to suppliers")])
     ax = F.axes(left=4.75, right=2.6)
     draw_hbars(F, ax, bars, max(v1, c, num(loan, "value")))
@@ -1057,8 +1089,8 @@ def fervo_gap(name, headline):
 # ---------------------------------------------------------------- page 8
 
 @figure(8, "unit_financing",
-        "One kilowatt financed: the cover in year 1 is 1.47 times on flat revenue and 1.22 times if the price rises "
-        "2% a year, against the 1.40 at which the loan is sized")
+        "One kilowatt financed: by our sum the cover is 1.47 times on the fifteen-year average revenue, and 1.22 times "
+        "in year 1 if the price rises 2% a year with the same total")
 def unit_financing(name, headline):
     cols = ["case", "revenue_year_1_usd_per_kw", "revenue_year_15_usd_per_kw", "cover_year_1_times",
             "cover_year_15_times", "first_year_cover_reaches_1_40", "debt_a_kw_at_cover_1_40_in_year_1_usd"]
@@ -1067,14 +1099,17 @@ def unit_financing(name, headline):
     two = one(rows, "case", "revenue, rising 2% a year")
     said = " ".join(comments)
     check(len(rows) == 3 and num(flat, "cover_year_1_times") == 1.47 and num(two, "cover_year_1_times") == 1.22
-          and "USD 4,300 of federal debt" in said and "USD 160 of operating cost" in said,
-          "1.47 on flat revenue and 1.22 at 2% a year; the debt and the operating cost in the file's head")
+          and "USD 4,300 of federal debt" in said and "USD 160 of operating cost" in said
+          and "our sum" in said and "not a test on this revenue" in said and "not a first year" in said,
+          "1.47 on the fifteen-year average and 1.22 in year 1 at 2% a year; our sum; the debt, the operating cost "
+          "and what the 1.40 is in the file's head")
     size = 1.40  # the cover at which the loan is sized: the file's own columns are named for it
     body, low = 5.8, 2.2
     F = Fig(name, headline,
-            "Cover of the federal loan's level payment on USD 4,300 of debt a kilowatt, times, in year 1 and in year 15 "
-            "of the contract, after USD 160 of operating cost, for the same fifteen-year revenue set out three ways. "
-            "A worked illustration: the escalator is an assumption at two values, and no contract price is published",
+            "Our sum: cover of the federal loan's level payment on USD 4,300 of debt a kilowatt, times, in year 1 and in "
+            "year 15 of the contract, after USD 160 of operating cost, for the same fifteen-year revenue set out three "
+            "ways. The flat line is the fifteen-year average, not a first year; the escalator is an assumption at two "
+            "values, and no contract price is published",
             source(", ".join(ids(comments)) + " and the assumptions in the file's head", name), body,
             key=[("circ:card", "year 1, a cover of the headline"), ("circ:ink", "year 1, the third case"),
                  ("osq:grey", "year 15")])
@@ -1084,8 +1119,8 @@ def unit_financing(name, headline):
         if t != size:
             ax.axhline(t, color=RULE, lw=0.8, zorder=0)
     ax.axhline(size, color=INK, lw=1.3, zorder=1)
-    ax.text(3.18, size + 0.018, "1.40: the cover at which\nthe loan is sized", ha="right", va="bottom", fontsize=TEXT,
-            color=INK, linespacing=1.15)
+    ax.text(3.18, size + 0.018, "1.40: the cover at which the\nloan is sized, on a forecast of\ngeneration; not a test "
+            "on this\nrevenue", ha="right", va="bottom", fontsize=SMALL, color=INK, linespacing=1.15)
     tr = mtrans.blended_transform_factory(ax.transData, F.fig.transFigure)
     yl = (F.foot + low - 0.22) / F.H
     for i, r in enumerate(rows):
@@ -1095,7 +1130,7 @@ def unit_financing(name, headline):
         year = int(num(r, "first_year_cover_reaches_1_40"))
         if a == b:
             ax.plot([i], [a], marker="o", markersize=10, color=col, zorder=3)
-            ax.annotate("%.2f in every year" % a, (i, a), xytext=(11, 0), textcoords="offset points", va="center",
+            ax.annotate("%.2f on the average" % a, (i, a), xytext=(11, 0), textcoords="offset points", va="center",
                         fontsize=TEXT, color=col, fontweight="bold")
         else:
             ax.plot([i, i], [a, b], color=LGREY, lw=1.5, zorder=2)
@@ -1253,7 +1288,8 @@ def investors_multi(name, headline):
                        text=str(n) + (", %d reported" % rep if rep > n else ""), text_color=CARD if hot else INK)
         bars.append(row)
     F = Fig(name, headline,
-            "Companies with a card (the 25 in scope and the annex's 11, on this page alone) in which each investor or "
+            "Companies with a card (36 on this page alone: the 24 in scope, the 28th, which is known by report only, "
+            "and the annex's 11) in which each investor or "
             "funder is named, count. Public funders stand apart from "
             "the investors; a bar that is broken runs off the investors' scale and its count is written",
             source(", ".join(ids([r["sources"] for r in rows] + [r["reported_sources"] for r in rows])), name),
@@ -1350,20 +1386,25 @@ def firstcheck_table(name, headline):
 # ---------------------------------------------------------------- page 11
 
 @figure(11, "impair_dated",
-        "What could impair it, dated: 14 earthquakes of magnitude 2.5 or more near Milford in three months, and "
-        "three contract deadlines")
+        "What could impair it, dated: 14 earthquakes of magnitude 2.5 or more near Milford in three months, three "
+        "contract deadlines, and a loan that has not closed")
 def impair_dated(name, headline):
-    rows, comments = read(name, ["day", "what", "figure", "source", "tier"])
+    rows, comments = read(name, ["day", "what", "figure", "source", "tier", "kind"])
     D = datetime.date.fromisoformat
-    span = [r for r in rows if " to " in r["day"]]
-    quakes = [r for r in rows if r["what"].startswith("earthquake")]
-    paper = [r for r in rows if r["tier"] == "reported"]
-    dead = [r for r in rows if r["what"].startswith("deadline")]
-    check(len(span) == 1 and int(num(span[0], "figure")) == 14 and len(quakes) == 3 and len(dead) == 3
-          and all(num(r, "figure") >= 3.0 for r in quakes) and len(paper) == 1
+    span = [r for r in rows if r["kind"] == "count"]
+    quakes = [r for r in rows if r["kind"].startswith("event of magnitude")]  # since the mend, each of the 14
+    big = [r for r in quakes if r["kind"] == "event of magnitude 3.0 or more"]
+    paper = [r for r in rows if r["kind"] == "paper"]
+    dead = sorted((r for r in rows if r["kind"] in ("deadline", "loan")), key=lambda r: r["day"])
+    check(len(span) == 1 and int(num(span[0], "figure")) == len(quakes) == 14 and len(big) == 3
+          and all((num(r, "figure") >= 3.0) == (r in big) and num(r, "figure") >= 2.5 for r in quakes)
+          and len(paper) == 1 and paper[0]["tier"] == "reported"
+          and sum(1 for r in dead if r["kind"] == "deadline") == 3 and sum(1 for r in dead if r["kind"] == "loan") == 1
+          and "has not closed" in one(rows, "kind", "loan")["what"]
           and len(span) + len(quakes) + len(paper) + len(dead) == len(rows)
           and any("names no cause" in c for c in comments),
-          "14 events in one span, three of 3.0 or more by day, one paper, three deadlines, no cause named")
+          "14 events each by day, three of 3.0 or more, one paper, three deadlines, one date of a loan that has not "
+          "closed, no cause named")
     try:
         s0, s1 = [D(x.strip()) for x in span[0]["day"].split(" to ")]
         qd = [D(r["day"].strip()) for r in quakes]
@@ -1372,23 +1413,28 @@ def impair_dated(name, headline):
     except ValueError:
         fail("impair_dated: a day that is not a date")
     d0, dw = datetime.date(2026, 9, 1), datetime.date(2026, 12, 24)  # the catalogue query's span [S399], and the day of writing
-    far = [d for d in dd if (d - dw).days > 31]  # a deadline far beyond the line: set after a break, not to scale
-    check(len(far) <= 1 and all(d >= d0 for d in dd + qd + [pd_, s0]), "the days stand on or after 1 September 2026")
+    far = sorted(d for d in dd if (d - dw).days > 31)  # days far beyond the line: set after a break, not to scale
+    check(len(far) <= 2 and all(d >= d0 for d in dd + qd + [pd_, s0]) and min(qd) == s0 and max(qd) == s1,
+          "the days stand on or after 1 September 2026, and the events run from the first day of the span to its last")
     full = W - 2 * M
     xa, per = 2.45, 4.75 / (dw - d0).days
+    xfar = [8.62] if len(far) == 1 else [8.15, 8.9]
 
     def xof(d):
-        return 8.62 if d in far else xa + per * (d - d0).days
+        return xfar[far.index(d)] if d in far else xa + per * (d - d0).days
 
-    body = 6.05
+    pitch = 0.72
+    body = 4.91 + pitch * (len(dead) - 1)
     F = Fig(name, headline,
-            "By day, 1 September to 24 December 2026: the earthquakes of the public catalogue within 30 km of a point "
-            "near Milford, Utah, by magnitude, the three of 3.0 or more marked; what a paper reported; and the "
-            "deadlines of the leader's contracts. The catalogue names no cause for any event, and none is drawn",
+            "By day, 1 September to 24 December 2026: each earthquake of magnitude 2.5 or more in the public catalogue "
+            "within 30 km of a point near Milford, Utah, by its magnitude, the three of 3.0 or more marked; what a "
+            "paper reported; the deadlines of the leader's contracts and the one date of its federal loan. The "
+            "catalogue names no cause for any event, and none is drawn",
             source(", ".join(ids(r["source"] for r in rows)), name), body,
             key=[("circ:card", "an event of magnitude 3.0 or more, on its day"),
-                 ("band", "the span of the %d events of 2.5 or more" % num(span[0], "figure")),
-                 ("odiam:grey", "what a paper reported (reported)"), ("sq:ink", "a deadline of a contract")])
+                 ("circ:grey", "an event of magnitude 2.5 to 2.99, on its day"),
+                 ("odiam:grey", "what a paper reported (reported)"), ("sq:ink", "a deadline of a contract"),
+                 ("osq:ink", "the loan's one date: a commitment, not closed")])
     ax = F.axes()
     ax.set_xlim(0, full)
     ax.set_ylim(0, body)
@@ -1401,8 +1447,8 @@ def impair_dated(name, headline):
         return y25 + h1 * (m - 2.5) / 0.85
 
     yP = y25 - 0.62
-    yD = [yP - 0.85 - 0.6 * k for k in range(len(dead))]
-    ybot = yD[-1] - 0.42
+    yD = [yP - 0.85 - pitch * k for k in range(len(dead))]
+    ybot = yD[-1] - 0.48
     # the months, and the day of writing
     month = d0
     ax.plot([xa, xof(datetime.date(2027, 1, 1))], [yT + 0.08, yT + 0.08], color=INK, lw=0.8, zorder=1)
@@ -1418,13 +1464,15 @@ def impair_dated(name, headline):
     ax.plot([xw, xw], [ybot, yT + 0.08], color=INK, lw=0.8, zorder=1)
     ax.text(xw - 0.06, ybot - 0.02, "24 Dec 2026, the day of writing", ha="right", va="bottom", fontsize=SMALL, color=CAP)
     if far:
-        xf = xof(far[0])
-        ax.text((xof(datetime.date(2027, 1, 1)) + xf) / 2 + 0.12, yT + 0.25, "/ /", ha="center", va="center",
+        ax.text(xof(datetime.date(2027, 1, 1)) + 0.16, yT + 0.25, "/ /", ha="center", va="center",
                 fontsize=SMALL, color=CAP)
-        ax.plot([xf, xf], [yT + 0.02, yT + 0.08], color=INK, lw=0.8, zorder=1)
-        ax.text(xf, yT + 0.25, "%s %d" % (far[0].strftime("%b"), far[0].year), ha="center", fontsize=SMALL,
-                color=CAP, va="center")
-        ax.text(xf, ybot - 0.02, "not to scale", ha="center", va="bottom", fontsize=SMALL, color=CAP)
+        for d in far:
+            xf = xof(d)
+            ax.plot([xf, xf], [yT + 0.02, yT + 0.08], color=INK, lw=0.8, zorder=1)
+            ax.text(xf, yT + 0.25, "%s %d" % (d.strftime("%b"), d.year), ha="center", fontsize=SMALL,
+                    color=CAP, va="center")
+        ax.text(sum(xfar) / len(xfar), ybot - 0.02, "after the break: not to scale", ha="center", va="bottom",
+                fontsize=SMALL, color=CAP)
 
     def lane(y, title, small):
         k = 0
@@ -1435,21 +1483,21 @@ def impair_dated(name, headline):
             ax.text(0, y - 0.215 * k - 0.02, ln, fontsize=SMALL, color=CAP, va="center")
             k += 1
 
-    # the catalogue: the span of the 14, and the three the file gives by day
-    lane(yT - 0.12, "Earthquakes in the public catalogue", ["magnitude, by day [%s]" % span[0]["source"]])
-    ax.add_patch(Rectangle((xof(s0), y25), xof(s1) - xof(s0), yT - y25, zorder=0, **style("band")))
+    # the catalogue: each of the 14 on its day at its magnitude; the three of 3.0 or more marked and named
+    lane(yT - 0.12, "Earthquakes in the public catalogue",
+         ["magnitude, by day [%s]" % span[0]["source"], "%d events of 2.5 or more," % len(quakes),
+          "%d %s to %d %s" % (s0.day, s0.strftime("%b"), s1.day, s1.strftime("%b"))])
     for m in (2.5, 3.0):
         ax.plot([xa, xw], [yof(m), yof(m)], color=INK if m == 2.5 else LGREY, lw=0.8, zorder=1)
         ax.text(xa - 0.1, yof(m), "magnitude %.1f" % m, ha="right", va="center", fontsize=SMALL, color=CAP)
-    said = "%d events of magnitude 2.5 or more, %s to %s; the file gives the day and the size of the %d of 3.0 or more" % (
-        num(span[0], "figure"), "%d %s" % (s0.day, s0.strftime("%B")), "%d %s" % (s1.day, s1.strftime("%B")),
-        len(quakes))
-    for k, ln in enumerate(wrapc(said, 46)):
-        ax.text(xof(s0) + 0.1, yof(3.0) - 0.3 - 0.2 * k, ln, fontsize=SMALL, color=CAP, va="center")
-    order = sorted(range(len(quakes)), key=lambda i: qd[i])
+    order = [i for i in sorted(range(len(quakes)), key=lambda i: qd[i]) if quakes[i] in big]
+    for i in range(len(quakes)):
+        if quakes[i] not in big:
+            ax.plot([xof(qd[i])], [yof(num(quakes[i], "figure"))], marker="o", markersize=6.5, color=GREY,
+                    markeredgecolor="white", markeredgewidth=0.6, zorder=3, clip_on=False)
     for n, i in enumerate(order):
         x, y = xof(qd[i]), yof(num(quakes[i], "figure"))
-        ax.plot([x], [y], marker="o", markersize=9, color=CARD, zorder=3)
+        ax.plot([x], [y], marker="o", markersize=9, color=CARD, zorder=4)
         ha, dx = ("center", 0.0) if n in (0, len(order) - 1) else ("right", 0.08)
         ax.text(x + dx, y + 0.21, "%s on %d %s" % (quakes[i]["figure"], qd[i].day, qd[i].strftime("%b")), ha=ha,
                 va="center", fontsize=TEXT, color=CARD, fontweight="bold")
@@ -1462,11 +1510,13 @@ def impair_dated(name, headline):
         ax.text(xp - 0.16, yP + 0.1075 * (len(words) - 1) - 0.215 * k, ln, ha="right", va="center", fontsize=SMALL,
                 color=CAP)
     # the deadlines, one row each
-    lane(yD[0] + 0.1, "Deadlines of the contracts", ["[%s]" % ", ".join(ids(r["source"] for r in dead))])
+    lane(yD[0] + 0.1, "Deadlines of the contracts, and the loan's one date",
+         ["[%s]" % ", ".join(ids(r["source"] for r in dead))])
     for r, d, y in zip(dead, dd, yD):
         x = xof(d)
         ax.plot([xa, x], [y, y], color=RULE, lw=0.8, zorder=1)
-        ax.plot([x], [y], marker="s", markersize=8, color=INK, zorder=3)
+        ax.plot([x], [y], marker="s", markersize=8, color=INK, markerfacecolor="white" if r["kind"] == "loan" else INK,
+                markeredgewidth=1.3, zorder=3)
         right = x < xa + 2.0
         words = wrapc("%d %s %d: %s" % (d.day, d.strftime("%b"), d.year, r["what"]), 50 if right else 54)
         for k, ln in enumerate(words):  # a label left of its mark ends before the line of the day of writing
@@ -1642,21 +1692,18 @@ def tools_wells(name, headline):
 # ---------------------------------------------------------------- page 12
 
 @figure(15, "origins_place",
-        "Where the companies come from: 5 of the 25 in scope with a card give a Texas address, and oil and gas is "
+        "Where the companies come from: 5 of the 24 in scope with a card give a Texas address, and oil and gas is "
         "the earlier trade of 5 of the 11 whose origin a page gives")
 def origins_place(name, headline):
-    rows, _ = read(name, ["company", "place_group", "origin_group", "source_of_origin"])
-    # Version 5 counts the 25 companies in scope with a card; the file still holds all 36 with a
-    # card and has no column that tells the annex's 11 from the rest (scope is core or edge). The
-    # status is read from map_segments.csv, a second file for this figure, behind ORIGINS_STATUS.
-    if not ORIGINS_STATUS:
-        fail("origins_place.csv has no column that marks the 25 companies in scope; ORIGINS_STATUS reads it from "
-             "map_segments.csv")
-    segs, _ = read("map_segments", ["company", "status_v5", "card"])
-    inscope = {r["company"] for r in segs if r["status_v5"] in ("core", "in scope, not proven")}
-    check({r["company"] for r in rows} <= {r["company"] for r in segs}, "every company of origins_place.csv is a "
-          "name of map_segments.csv")
-    rows = [r for r in rows if r["company"] in inscope]
+    rows, _ = read(name, ["company", "place_group", "origin_group", "source_of_origin", "status_v5"])
+    # Version 5 counts the companies in scope with a card. Since the mend the file marks each
+    # company's status (status_v5), so the figure reads this one file.
+    if ORIGINS_STATUS:  # off since the mend; on, it checks the file's status against map_segments.csv
+        segs, _ = read("map_segments", ["company", "status_v5"])
+        theirs = {r["company"]: r["status_v5"] for r in segs}
+        check(all(theirs.get(r["company"]) == r["status_v5"] for r in rows), "the status of each company is the "
+              "same in origins_place.csv as in map_segments.csv")
+    rows = [r for r in rows if r["status_v5"] in ("core", "in scope, not proven")]
     last = ["one company in the state", "outside the US", "two countries", "not given"]
     places, trades, with_origin = {}, {}, 0
     for r in rows:
@@ -1667,9 +1714,9 @@ def origins_place(name, headline):
             trades[g] = trades.get(g, 0) + 1
     none = trades.pop("not given", 0)
     states = {k: v for k, v in places.items() if k not in last}
-    check(len(rows) == 25 and max(states, key=states.get) == "Texas" and states["Texas"] == 5 and with_origin == 11
-          and max(trades, key=trades.get) == "oil and gas" and trades["oil and gas"] == 5 and none == 14,
-          "5 of 25 in Texas; oil and gas 5 of the 11 with an origin, 14 with none")
+    check(len(rows) == 24 and max(states, key=states.get) == "Texas" and states["Texas"] == 5 and with_origin == 11
+          and max(trades, key=trades.get) == "oil and gas" and trades["oil and gas"] == 5
+          and none == len(rows) - with_origin, "5 of 24 in Texas; oil and gas 5 of the 11 with an origin")
     left = [{"header": "Head office, the %d in scope with a card" % len(rows)}]
     for k, v in sorted(states.items(), key=lambda kv: -kv[1]):
         left.append({"label": [k], "segs": [(v, "card" if k == "Texas" else "grey")], "text": str(v)})
@@ -1688,8 +1735,7 @@ def origins_place(name, headline):
             "The %d companies in scope with a card, count, by the place group and the origin group of the file; a "
             "company that came out of two things stands in both rows of the right-hand chart, so its rows add to one "
             "more than the %d" % (len(rows), with_origin),
-            source(", ".join(ids(r["source_of_origin"] for r in rows)) + " and the cards on page 14; the status of "
-                   "each company from %smap_segments.csv" % PRE, name), body,
+            source(", ".join(ids(r["source_of_origin"] for r in rows)) + " and the cards on page 14", name), body,
             key=[("card", "the two counts of the headline"), ("grey", "another state or trade"),
                  ("lgrey", "not one state, or no page says")])
     draw_hbars(F, F.axes(left=3.05, right=5.05), left, 14.0)
@@ -1726,9 +1772,10 @@ def fleet_operators(name, headline):
 
 # The page's headline ends on a new gas plant at USD 1,032 to 1,086 per kW; that table (the EIA's
 # assumptions, S400) is in no data file, so the figure's headline stops at what plant_sales.csv holds.
+# A sale is one day and one price: the file's five rows are four sales, one of them on two bases.
 @figure(9, "plant_sales",
-        "Comparables in the niche: five sales of operating plant at USD 2,519 to 4,435 per kW, and the listed "
-        "incumbent at USD 5.84 million a megawatt")
+        "Comparables in the niche: four sales of operating plant on five bases, two of them agreed and not closed, "
+        "at USD 2,519 to 4,435 per kW, and the listed incumbent at USD 5.84 million a megawatt")
 def plant_sales(name, headline):
     cols = ["sale", "when", "status", "price_usd_million", "mw", "usd_per_kw", "price_over_ebitda",
             "basis_of_the_mw", "source", "kind_of_row"]
@@ -1737,10 +1784,15 @@ def plant_sales(name, headline):
     listed = [r for r in rows if r["kind_of_row"] != "a sale"]  # a listed company's business: not a sale
     lo, hi = num(sales[-1], "usd_per_kw"), num(sales[0], "usd_per_kw")
     ormat = one(listed, "sale", "Ormat Technologies, the listed incumbent")
-    check(len(sales) == 5 and (lo, hi) == (2519.0, 4435.0) and len(listed) == 2
+    deals = set((r["when"], r["price_usd_million"]) for r in sales)
+    opened = set((r["when"], r["price_usd_million"]) for r in sales if r["status"].startswith("not closed"))
+    check(len(sales) == 5 and len(deals) == 4 and len(opened) == 2
+          and all(r["status"].startswith(("not closed", "closed")) for r in sales)
+          and (lo, hi) == (2519.0, 4435.0) and len(listed) == 2
           and all("not a sale" in r["kind_of_row"] for r in listed)
           and round(num(ormat, "usd_per_kw") / 1000, 2) == 5.84 and num(ormat, "price_over_ebitda") == 12.3,
-          "five sales, 2,519 to 4,435; the incumbent's business at 5.84 million a megawatt and 12.3 times")
+          "four sales on five bases, two of them not closed, 2,519 to 4,435; the incumbent's business at 5.84 "
+          "million a megawatt and 12.3 times")
 
     def row(r, kind, word):
         v = num(r, "usd_per_kw")
@@ -1750,21 +1802,22 @@ def plant_sales(name, headline):
         if word == "value":
             last = "USD %.2f million a megawatt; %s" % (v / 1000, last)
         return {"label": wrapc(r["sale"], 52),
-                "sub": wrapc("%s; USD %s million over %s MW: %s"
-                             % (r["when"], "{:,.1f}".format(num(r, "price_usd_million")),
+                "sub": wrapc("%s%s; USD %s million over %s MW: %s"
+                             % (r["when"], ", " + r["status"] if r["status"].startswith("not closed") else "",
+                                "{:,.1f}".format(num(r, "price_usd_million")),
                                 "{:,.1f}".format(num(r, "mw")), r["basis_of_the_mw"]), 62) + [last],
                 "segs": [(v, kind)], "text": "{:,.0f}".format(v)}
 
-    bars = [{"header": "The five sales: the price paid over the plant's megawatts"}]
+    bars = [{"header": "The four sales on five bases: the price over the megawatts its row names"}]
     bars += [row(r, "card" if num(r, "usd_per_kw") in (lo, hi) else "grey", "price") for r in sales]
     bars += [{"header": "Not sales: a listed company's whole business (shares plus debt less cash) over its megawatts"}]
     bars += [row(r, "hatch", "value") for r in listed]
     F = Fig(name, headline,
-            "USD per kW, each on the basis its row names, 2024 to 2026; all five sales with Ormat Technologies as "
-            "buyer. The bases differ: read the basis before comparing two rows. The two hatched rows are worked out "
-            "in the thesis and are no one's stated price",
+            "USD per kW, each on the basis its row names, 2024 to 2026; all four sales with Ormat Technologies as "
+            "buyer, and the sale of Coso on two bases. The bases differ: read the basis before comparing two rows. "
+            "The two hatched rows are worked out in the thesis and are no one's stated price",
             source(", ".join(ids(r["source"] for r in rows)), name), rows_height(bars),
-            key=[("card", "the lowest and the highest of the five sales"), ("grey", "the three sales between"),
+            key=[("card", "the lowest and the highest of the five bases"), ("grey", "the three between"),
                  ("hatch", "shown beside them and not a sale: the value of a listed company's business")])
     draw_hbars(F, F.axes(left=5.45, right=0.85), bars, max(num(r, "usd_per_kw") for r in rows))
     F.save()
@@ -2019,23 +2072,29 @@ def open_dates(name, headline):
 
 # ---------------------------------------------------------------- page 12
 
-# The page's headline also has "58 rows" and "USD 1,876.0 million in the core"; scope_year.csv
-# holds neither (they are in rounds_class.csv), so the figure's headline keeps the two it holds.
+# Since the mend scope_year.csv has a row "all" with the page's totals, the core's part of each
+# year and the count of rows of every class, so the figure carries the page's headline whole.
 @figure(12, "scope_year",
-        "Private rounds of the companies in scope: USD 1,898.0 million in the first tier, USD 562.5 million of it "
-        "in 2026")
+        "Private rounds: 58 rows of the companies in scope, USD 1,898.0 million in the first tier (USD 1,876.0 million "
+        "in the core), USD 562.5 million of it in 2026")
 def scope_year(name, headline):
-    S, FV, WO, NS, RP, AN = ("in_scope_first_tier_usd_million", "of_which_fervo_usd_million",
-                             "without_fervo_usd_million", "venture_rounds_with_no_usd_sum",
-                             "with_the_reported_tier_usd_million", "annex_first_tier_usd_million")
-    rows, _ = read(name, ["year", S, FV, WO, NS, RP, AN])
+    S, FV, WO, NS, RP, AN, CO = ("in_scope_first_tier_usd_million", "of_which_fervo_usd_million",
+                                 "without_fervo_usd_million", "venture_rounds_with_no_usd_sum",
+                                 "with_the_reported_tier_usd_million", "annex_first_tier_usd_million",
+                                 "of_which_core_usd_million")
+    rows, _ = read(name, ["year", S, FV, WO, NS, RP, AN, CO, "rows_of_every_class_in_scope"])
+    alls = one(rows, "year", "all")
+    rows = [r for r in rows if r is not alls]
     y26 = one(rows, "year", "2026")
-    tot = {c: sum(num(r, c) for r in rows) for c in (S, FV, WO, NS, RP, AN)}
-    # The years' rows are rounded apart, so a column can differ from the page's total by 0.1.
-    check(abs(tot[S] - 1898.0) < 0.15 and num(y26, S) == 562.5 and abs(tot[FV] - 1012.6) < 0.15
-          and abs(tot[AN] - 357.9) < 0.15 and abs(tot[RP] - 2032.3) < 0.15 and int(tot[NS]) == 8,
-          "1,898.0 in scope, 562.5 of it in 2026, 1,012.6 Fervo's; the annex 357.9; 2,032.3 reported; 8 rounds "
-          "with no sum")
+    tot = {c: num(alls, c) for c in (S, FV, WO, NS, RP, AN, CO)}
+    # The years' rows are rounded apart, so a column can differ from the row "all" by 0.1.
+    check(tot[S] == 1898.0 and tot[CO] == 1876.0 and int(num(alls, "rows_of_every_class_in_scope")) == 58
+          and num(y26, S) == 562.5 and tot[FV] == 1012.6 and tot[AN] == 357.9 and tot[RP] == 2032.3
+          and int(tot[NS]) == 8 and all(abs(sum(num(r, c) for r in rows) - tot[c]) < 0.15 for c in tot)
+          and sum(int(num(r, "rows_of_every_class_in_scope")) for r in rows) == 58
+          and all(num(r, FV) <= num(r, CO) + 0.05 <= num(r, S) + 0.1 for r in rows),
+          "58 rows; 1,898.0 in scope, 1,876.0 of it in the core, 562.5 of it in 2026, 1,012.6 Fervo's; the annex "
+          "357.9; 2,032.3 reported; 8 rounds with no sum")
     years = [r for r in rows if r["year"].strip().isdigit()]
     early = []
     for r in years:  # the years before the first money in scope stand as one column, as in the page's table
@@ -2053,9 +2112,13 @@ def scope_year(name, headline):
             "below, on the same scale, and is in no total",
             source("the rounds' own pages and filings (first tier) and named papers (reported tier), row by row in "
                    "%srounds_class.csv and %srounds_reported.csv" % (PRE, PRE), name), body,
-            key=[("blue", "Fervo Energy, first tier"), ("grey", "the other companies in scope, first tier"),
-                 ("reported", "the year with the reported tier (what named papers reported)"),
+            key=[("blue", "Fervo Energy, first tier"), ("grey", "the other core companies, first tier"),
+                 ("lgrey", "in scope, not proven, first tier (USD %s million, all of it in 2026)"
+                  % money(round(tot[S] - tot[CO], 1))),
+                 ("reported", "the year with the reported tier (what named papers reported, the 28th company with it)"),
                  ("hatch", "the annex, first tier: apart, in no total")])
+    check(all(round(num(r, S) - num(r, CO), 1) == 0 for r in rows if r is not y26), "the money in scope and not "
+          "proven is all in 2026")
     left = 1.75
     ax = F.axes(left=left, right=0.45, top=0.3, bottom=strip + 0.42 + h2 + 0.42)
     axb = F.axes(left=left, right=0.45, top=0.3 + h1 + strip + 0.42, bottom=0.42)
@@ -2069,10 +2132,11 @@ def scope_year(name, headline):
     xs = []
     for i, (label, group) in enumerate(cols):
         x = i + (0.0 if label[0].isdigit() else 0.5)
-        v = {c: sum(num(r, c) for r in group) for c in (S, FV, WO, NS, RP, AN)}
+        v = {c: sum(num(r, c) for r in group) for c in (S, FV, WO, NS, RP, AN, CO)}
         hot = group[0] is y26
         bottom = 0.0
-        for val, kind in ((v[FV], "blue"), (v[WO], "grey")):  # one meaning a color, in every year
+        # one meaning a color, in every year: Fervo, the rest of the core, and in scope and not proven
+        for val, kind in ((v[FV], "blue"), (round(v[CO] - v[FV], 1), "grey"), (round(v[S] - v[CO], 1), "lgrey")):
             if val > 0:
                 ax.bar(x - 0.14, val, bottom=bottom, width=0.5, zorder=2, **style(kind))
                 if kind == "blue" and val > 100:
@@ -2120,110 +2184,104 @@ def scope_year(name, headline):
 
 # ---------------------------------------------------------------- page 18
 
-TEMP = re.compile(r"(?P<pre>(?:never over|over|above) )?(?:(?P<f>\d+) F \((?P<c1>\d+) C\)|(?P<lo>\d+) to (?P<hi>\d+) C"
-                  r"|(?P<c>\d+) C)")
-
-
-def temps(cell, every=False):
-    """The temperatures a cell gives: the first figure of its first clause, as the page's table
-    prints it, or with every the first figure of each clause. Each is (degrees Celsius for the
-    place on the axis, the words as the page gives them in its own unit, degrees Fahrenheit or None)."""
-    out = []
-    for clause in cell.split(";"):
-        m = TEMP.search(clause)
-        if m:
-            pre = m.group("pre") or ""
-            before = clause[:m.start()].strip()
-            if m.group("f"):
-                got = (float(m.group("c1")), "%s%s F (%s C)" % (pre, m.group("f"), m.group("c1")), float(m.group("f")))
-            elif m.group("lo"):
-                got = (float(m.group("hi")), "%s%s to %s C" % (pre, m.group("lo"), m.group("hi")), None)
-            else:
-                got = (float(m.group("c")), "%s%s C" % (pre, m.group("c")), None)
-            if before:  # words that stand before the figure in the cell stay with it
-                got = (got[0], "%s: %s" % (got[1], before), got[2])
-            out.append(got)
-        if not every:
-            break
-    return out
-
-
 @figure(18, "tools_meets",
-        "Tools against wells: where a page gives both figures, the sensor ran 126 F under the rock, and at one "
-        "hotter site tools ran more than 120 hours above 300 C")
+        "Tools against wells: at one field the highest rock temperature of three wells was 376 F and the sensor in "
+        "one of them never read over 250 F, and at one hotter site tools ran more than 120 hours above 300 C")
 def tools_meets(name, headline):
+    # Since the mend the file holds numbers: the rock at rest and the temperature at the sensor in
+    # both scales, what the sensor's figure is, and each maker's rating. Every mark is placed and
+    # labelled from those columns; nothing is read out of a worded cell but which scale its page uses.
     cols = ["where", "rock_at_rest", "at_the_tool_while_drilling", "what_the_page_reports_of_tools", "source",
-            "whose_account"]
+            "whose_account", "rock_at_rest_f", "rock_at_rest_c", "at_the_sensor_f", "at_the_sensor_c",
+            "what_the_sensor_figure_is", "rating_c", "kind"]
     rows, _ = read(name, cols)
+    wells = [r for r in rows if r["kind"] == "well"]
+    ratings = [r for r in rows if r["kind"] == "maker's rating or benchmark"]
+    check(len(wells) + len(ratings) == len(rows) and all(r["where"].startswith("rating: ") for r in ratings)
+          and all(num(r, "rating_c", blank_ok=True) is not None for r in ratings),
+          "every row is a well or a maker's rating, and every rating has its figure")
+
+    def pair(r, what):
+        f, c = num(r, what + "_f", blank_ok=True), num(r, what + "_c", blank_ok=True)
+        if (f is None) != (c is None):
+            fail("tools_meets: %s of %r is in one scale only" % (what, r["where"]))
+        return None if c is None else (f, c)
+
+    def said(fc, cell):
+        """The figure in its page's own scale, the other beside it."""
+        f, c = fc
+        return "%d F (%d C)" % (f, c) if re.search(r"\d F \(", cell) else "%d C (%d F)" % (c, f)
+
+    def sensor_words(r, fc):
+        w, t = r["what_the_sensor_figure_is"], said(fc, r["at_the_tool_while_drilling"])
+        for lead in ("ceiling: ", "floor: "):
+            if w.startswith(lead):
+                first, _, rest = w[len(lead):].partition(", ")
+                return "%s %s%s" % (first, t, ", " + rest if rest else "")
+        return "%s, %s" % (t, w) if w else t
+
     parsed = []
-    for r in rows:
-        calc = r["what_the_page_reports_of_tools"].startswith("not a well")
-        rock = temps(r["rock_at_rest"])
-        tool = temps(r["at_the_tool_while_drilling"], every=calc)
-        if not rock and not tool:
+    for r in wells:
+        rock, tool = pair(r, "rock_at_rest"), pair(r, "at_the_sensor")
+        if rock is None and tool is None:
             fail("tools_meets: the row %r gives no temperature" % r["where"])
-        parsed.append((r, calc, rock, tool, "projected" in r["rock_at_rest"]))
+        parsed.append((r, r["what_the_page_reports_of_tools"].startswith("not a well"), rock, tool,
+                       "projected" in r["rock_at_rest"]))
     both = [p for p in parsed if p[2] and p[3] and not p[1]]
-    blue_mountain = [p for p in both if p[2][0][2] is not None and p[3][0][2] is not None]
-    check(len(blue_mountain) == 1 and blue_mountain[0][2][0][2] - blue_mountain[0][3][0][2] == 126.0
-          and any("more than 120 hours" in p[0]["at_the_tool_while_drilling"] and p[3][0][1].startswith("above 300 C")
-                  for p in both), "126 F between the rock and the sensor at one well; more than 120 hours above 300 C "
-          "at another")
-    groups = [("Where a page gives both: the rock at rest and what the tool met", both),
-              ("Where a page gives what the tool met, and no figure at rest",
-               [p for p in parsed if p[3] and not p[2] and not p[1]]),
-              ("Where a page gives the rock at rest only: no page gives what the tool met",
-               [p for p in parsed if p[2] and not p[3] and not p[1]]),
-              ("Not a well: a calculation a federal laboratory cites", [p for p in parsed if p[1]])]
-    check(sum(len(g) for _, g in groups) == len(rows), "every row of the file falls in one group")
-    ratings, rnote = [], ""
-    if RATINGS_BESIDE:  # a second file: the makers' ratings, each a ceiling
-        rrows, rcomments = read("tools_ratings", ["kind", "who", "item", "temperature_c", "what_the_figure_is", "source"])
-        ratings = [r for r in rrows if r["kind"] in ("benchmark", "incumbent", "federal ask", "startup")]
-        check(len(ratings) + sum(1 for r in rrows if r["kind"] == "well") == len(rrows), "the kinds of row of "
-              "tools_ratings.csv")
-        if any("none of the startups' rows has a run in a geothermal well" in c for c in rcomments):
-            rnote = "none of the startups' rows has a run in a geothermal well on a page read"
+    field = [p for p in both if p[2][0] == 376 and p[3][0] == 250
+             and p[0]["what_the_sensor_figure_is"].startswith("ceiling: never over") and "three wells" in p[0]["where"]]
+    hotter = [p for p in both if p[3][1] == 300 and "more than 120 hours" in p[0]["what_the_sensor_figure_is"]]
+    check(len(field) == 1 and len(hotter) == 1 and hotter[0][2][1] > field[0][2][1],
+          "376 F on three wells and never over 250 F at the sensor of one; more than 120 hours above 300 C at a "
+          "hotter site")
+    groups = [("Both on a page: the rock at rest and the temperature at the sensor", both, True),
+              ("The sensor only: no figure at rest on a page read", [p for p in parsed if p[3] and not p[2] and not p[1]],
+               False),
+              ("At rest only: no page gives what the tool met", [p for p in parsed if p[2] and not p[3] and not p[1]],
+               False),
+              ("Not a well: a calculation a federal laboratory cites", [p for p in parsed if p[1]], False)]
+    check(sum(len(g) for _, g, _ in groups) == len(wells), "every well of the file falls in one group")
     laid, body = [], 0.55
-    for title, group in groups:
+    for title, group, big in groups:
         if not group:
             continue
         laid.append(("head", title, None))
-        body += 0.48
+        body += 0.46
         for p in group:
             r = p[0]
-            label = wrapc(r["where"], 42)
-            sub = wrapc("by %s [%s]" % (r["whose_account"], r["source"]), 50)
-            if p[1]:  # the calculation: its two figures in the cell's own words
-                sub += wrapc(r["at_the_tool_while_drilling"], 50)
-            elif not r["what_the_page_reports_of_tools"].startswith("no page says"):
-                sub += wrapc("its tools: " + r["what_the_page_reports_of_tools"], 50)
-            h = max(0.72, 0.3 + 0.215 * (len(label) - 1 + len(sub)) + 0.16)
-            laid.append(("well", p, (label, sub, h)))
+            by = "by %s [%s]" % (r["whose_account"], r["source"])
+            if big:
+                label, sub = wrapc(r["where"], 42), wrapc(by, 50)
+                if p[1]:  # the calculation: its cell whole, for it holds a second figure the columns do not
+                    sub += wrapc(r["at_the_tool_while_drilling"], 50)
+                h = max(0.78, 0.3 + 0.215 * (len(label) - 1 + len(sub)) + 0.16)
+            else:  # the shorter blocks: a few small lines a well, its marks on the first
+                label, sub = wrapc("%s, %s%s" % (r["where"], by, ": " + r["at_the_tool_while_drilling"] if p[1] else ""),
+                                   54), []
+                h = 0.19 * len(label) + 0.16
+            laid.append(("well" if big else "short", p, (label, sub, h)))
             body += h
     if ratings:
         laid.append(("head", "Beside them: a rating is a ceiling its maker states, not a record of service", None))
-        body += 0.48
-        note = wrapc("from %stools_ratings.csv, a second file%s" % (PRE, "; " + rnote if rnote else ""), 110)
-        laid.append(("note", note, None))
-        body += 0.06 + 0.2 * len(note)
+        body += 0.46
         for r in ratings:
-            laid.append(("rating", r, None))
-            body += 0.5
+            label = wrapc(r["where"][len("rating: "):] + " [%s]" % r["source"], 54)
+            h = 0.19 * len(label) + 0.1
+            laid.append(("rating", r, (label, h)))
+            body += h
     body += 0.1
     x0, x1 = 40.0, 400.0
     left, right = 4.3, 0.35
     per = (W - left - right) / (x1 - x0)  # inches a degree
     F = Fig(name, headline,
-            "Temperature in degrees Celsius across; each mark is labelled in its page's own unit, with the other "
-            "unit beside it where the page gives both. A circle is the rock at rest, a diamond what the tool met "
-            "while mud circulated, and a line joins the two where a page gives both"
+            "Temperature in degrees Celsius across; each mark is labelled in its page's own scale with the other "
+            "beside it. A circle is the rock at rest, a diamond the temperature at the sensor while mud circulated, "
+            "and a line joins the two where a page gives both"
             + (". A rating is a line that ends in a cap at the figure its maker states" if ratings else ""),
-            source(", ".join(ids([r["source"] for r in rows] + [r["source"] for r in ratings]))
-                   + ("; the ratings from %stools_ratings.csv" % PRE if ratings else ""), name), body,
-            key=[("diam:card", "what the tool met, a figure of the headline"), ("diam:blue", "what the tool met, another row"),
+            source(", ".join(ids(r["source"] for r in rows)), name), body,
+            key=[("diam:card", "at the sensor, a figure of the headline"), ("diam:blue", "at the sensor, another well"),
                  ("circ:ink", "the rock at rest"), ("ocirc:ink", "the rock at rest, projected"),
-                 ("odiam:blue", "a calculation, not a measurement")]
+                 ("odiam:blue", "calculated, not measured")]
             + ([("cap:ink", "a ceiling a maker states"), ("aim:ink", "a design aim, not yet a rating")] if ratings else []))
     ax = F.axes(left=left, right=right)
     ax.set_xlim(x0, x1)
@@ -2235,50 +2293,78 @@ def tools_meets(name, headline):
         ax.plot([t, t], [body - 0.34, body - 0.26], color=INK, lw=0.8)
         ax.text(t, body - 0.13, "%d C" % t, ha="right" if t == x1 else "center", va="center", fontsize=SMALL, color=CAP)
     ax.plot([x0, x1], [body - 0.34, body - 0.34], color=INK, lw=0.8)
-    hot = {id(blue_mountain[0][0])} | {id(p[0]) for p in both if p[3][0][1].startswith("above 300 C")}
+    hot = {id(field[0][0]), id(hotter[0][0])}
     white = dict(facecolor="white", edgecolor="none", pad=1.0)
+
+    def mark(r, calc, projected, t, what, ym):
+        if what == "rock":
+            ax.plot([t], [ym], marker="o", markersize=9, color=INK, markerfacecolor="white" if projected else INK,
+                    markeredgewidth=1.3, zorder=3)
+        else:
+            col = CARD if id(r) in hot else BLUE
+            ax.plot([t], [ym], marker="D", markersize=8, color=col, markerfacecolor="white" if calc else col,
+                    markeredgewidth=1.3, zorder=3)
+
     y = body - 0.55
     for kind, item, extra in laid:
         if kind == "head":
-            ax.text(M / W, y - 0.28, item, transform=tr, va="center", fontsize=TEXT, fontweight="bold", clip_on=False)
-            y -= 0.48
-            continue
-        if kind == "note":
-            for k, ln in enumerate(item):
-                ax.text(M / W, y - 0.08 - 0.2 * k, ln, transform=tr, va="center", fontsize=SMALL, color=CAP,
-                        clip_on=False)
-            y -= 0.06 + 0.2 * len(item)
+            ax.text(M / W, y - 0.26, item, transform=tr, va="center", fontsize=TEXT, fontweight="bold", clip_on=False)
+            y -= 0.46
             continue
         if kind == "rating":
             r = item
-            yc = y - 0.17
-            ax.text(M / W, yc, r["who"], transform=tr, va="center", fontsize=TEXT, clip_on=False)
-            ax.text(M / W, yc - 0.21, r["item"], transform=tr, va="center", fontsize=SMALL, color=CAP, clip_on=False)
-            t = num(r, "temperature_c", blank_ok=True)
-            if t is None:  # the page gives no temperature: the row says so in the file's own words
-                ax.text(x0 + 4, yc, r["what_the_figure_is"], va="center", fontsize=SMALL, color=CAP)
-            else:
-                aim = r["what_the_figure_is"].startswith("a design aim")
-                off = t > x1
-                ax.plot([x0, min(t, x1)], [yc, yc], color=INK, lw=1.5, zorder=3, linestyle=(0, (3, 2)) if aim else "-",
-                        solid_capstyle="butt")
-                said = ("aim: %d C" % t if aim else "asked for: up to %d C" % t if r["kind"] == "federal ask"
-                        else "%d C: %s" % (t, r["what_the_figure_is"]) if r["kind"] == "benchmark" else "up to %d C" % t)
-                if off:  # beyond the scale: the line runs off, broken, and the figure is written
-                    for dx in (8, 14):
-                        ax.plot([x1 - dx - 2, x1 - dx + 2], [yc - 0.08, yc + 0.08], color="white", lw=2.6, zorder=4,
-                                solid_capstyle="butt")
-                    ax.text(x1, yc + 0.19, said + ", beyond this scale", ha="right", va="center", fontsize=SMALL,
-                            color=INK)
-                else:
-                    ax.plot([t, t], [yc - 0.085, yc + 0.085], color=INK, lw=1.5 if aim else 3.2, zorder=4,
+            label, h = extra
+            yc = y - 0.14
+            for k, ln in enumerate(label):
+                ax.text(M / W, yc - 0.19 * k, ln, transform=tr, va="center", fontsize=SMALL, clip_on=False)
+            t, nature = num(r, "rating_c"), r["whose_account"]
+            aim = nature.startswith("a design aim")
+            ax.plot([x0, min(t, x1)], [yc, yc], color=INK, lw=1.5, zorder=3, linestyle=(0, (3, 2)) if aim else "-",
+                    solid_capstyle="butt")
+            words = ("aim: %d C" % t if aim else "asked for: up to %d C" % t if nature.startswith("what the test site asked")
+                     else "%d C: %s" % (t, nature) if "level" in nature.split(";")[0] else "up to %d C" % t)
+            if t > x1:  # beyond the scale: the line runs off, broken, and the figure is written
+                for dx in (8, 14):
+                    ax.plot([x1 - dx - 2, x1 - dx + 2], [yc - 0.08, yc + 0.08], color="white", lw=2.6, zorder=4,
                             solid_capstyle="butt")
-                    for k, ln in enumerate(wrapc(said, 44)):
-                        ax.text(t + 0.09 / per, yc - 0.2 * k, ln, va="center", fontsize=SMALL, color=INK)
-            y -= 0.5
+                ax.text(x1 - 20, yc, words + ", beyond this scale", ha="right", va="center", fontsize=SMALL,
+                        color=INK, bbox=white, zorder=5)
+            else:
+                ax.plot([t, t], [yc - 0.085, yc + 0.085], color=INK, lw=1.5 if aim else 3.2, zorder=4,
+                        solid_capstyle="butt")
+                for k, ln in enumerate(wrapc(words, 46)):
+                    ax.text(t + 0.09 / per, yc - 0.19 * k, ln, va="center", fontsize=SMALL, color=INK)
+            y -= h
             continue
         r, calc, rock, tool, projected = item
         label, sub, h = extra
+        if kind == "short":  # one mark on the line of the name, and the words for the figure no page gives
+            ym = y - 0.16
+            for k, ln in enumerate(label):
+                ax.text(M / W, y - 0.16 - 0.19 * k, ln, transform=tr, va="center", fontsize=SMALL, clip_on=False)
+            marks = []
+            if tool:
+                marks.append((tool[1], sensor_words(r, tool), "tool"))
+            if rock:
+                marks.append((rock[1], said(rock, r["rock_at_rest"]) + (", projected" if projected else ""), "rock"))
+            marks.sort()
+            if len(marks) > 1:  # two marks: the line sits lower, one is named above it and one below
+                ym = y - 0.36
+                ax.plot([marks[0][0], marks[-1][0]], [ym, ym], color=LGREY, lw=1.5, zorder=2)
+            for n, (t, words, what) in enumerate(marks):
+                mark(r, calc, projected, t, what, ym)
+                col = INK if what == "rock" else BLUE
+                if len(marks) == 1:
+                    ax.text(t + 0.14 / per, ym, words, ha="left", va="center", fontsize=SMALL, color=col)
+                elif n == 0:
+                    ax.text(t - 0.07 / per, ym + 0.2, words, ha="left", va="center", fontsize=SMALL, color=col)
+                else:
+                    ax.text(t + 0.07 / per, ym - 0.2, words, ha="right", va="center", fontsize=SMALL, color=col)
+            if len(marks) == 1 and marks[0][2] == "rock":
+                ax.text(rock[1] - 0.14 / per, ym, "no page gives what the tool met", ha="right", va="center",
+                        fontsize=SMALL, color=CAP)
+            y -= h
+            continue
         k = 0
         for ln in label:
             ax.text(M / W, y - 0.17 - 0.215 * k, ln, transform=tr, va="center", fontsize=TEXT, clip_on=False)
@@ -2288,36 +2374,26 @@ def tools_meets(name, headline):
                     clip_on=False)
             k += 1
         ym, yl = y - 0.42, y - 0.17
-        marks = sorted([(t[0], t[1], "tool") for t in tool] + [(t[0], t[1] + (", projected" if projected else ""), "rock")
-                                                                for t in rock])
+        marks = []
+        if tool:
+            marks.append((tool[1], sensor_words(r, tool), "tool"))
+        if rock:
+            marks.append((rock[1], said(rock, r["rock_at_rest"]) + (", projected" if projected else "")
+                          + (", the highest of three wells" if "three wells" in r["where"] else ""), "rock"))
+        marks.sort()
         if len(marks) > 1:
             ax.plot([marks[0][0], marks[-1][0]], [ym, ym], color=LGREY, lw=1.5, zorder=2)
-        for n, (t, said, what) in enumerate(marks):
-            if what == "rock":
-                ax.plot([t], [ym], marker="o", markersize=9, color=INK, markerfacecolor="white" if projected else INK,
-                        markeredgewidth=1.3, zorder=3)
-            else:
-                col = CARD if id(r) in hot else BLUE
-                ax.plot([t], [ym], marker="D", markersize=8, color=col, markerfacecolor="white" if calc else col,
-                        markeredgewidth=1.3, zorder=3)
-            if len(marks) == 1:
-                ha, dx = "center", 0.0
-            elif n == 0:
+        for n, (t, words, what) in enumerate(marks):
+            mark(r, calc, projected, t, what, ym)
+            if len(marks) > 1 and n == 0:
                 ha, dx = "right", 0.07 / per
-            elif n == len(marks) - 1:
+            else:
                 ha, dx = "left", -0.07 / per
-            else:
-                ha, dx = "center", 0.0
-            ax.text(t + dx, yl, said, ha=ha, va="center", fontsize=SMALL, bbox=white,
+            ax.text(t + dx, yl, words, ha=ha, va="center", fontsize=SMALL, bbox=white,
                     color=INK if what == "rock" else (CARD if id(r) in hot else BLUE))
-        if len(marks) == 1:  # one mark, and the words for the figure no page gives
-            t = marks[0][0]
-            if marks[0][2] == "rock":
-                ax.text(t - 0.16 / per, ym, "no page gives what the tool met", ha="right", va="center", fontsize=SMALL,
-                        color=CAP)
-            else:
-                ax.text(t + 0.16 / per, ym, "the rock at rest: " + r["rock_at_rest"], ha="left", va="center",
-                        fontsize=SMALL, color=CAP)
+        if len(marks) == 1:  # the sensor alone: the words for the figure at rest
+            ax.text(marks[0][0] + 0.16 / per, ym, "no figure at rest on a page read", ha="left", va="center",
+                    fontsize=SMALL, color=CAP)
         y -= h
     F.save()
 
@@ -2335,8 +2411,10 @@ def toolmakers_rows(name, headline):
         """(a page says it, part of the answer is on a host not readable by us), by the cell's own words."""
         c = cell.strip()
         says = not (c.startswith("no page says") or c.startswith("the page reports no run")
-                    or c.startswith("not a downhole product") or "none named" in c)
-        return says, "not readable by us" in c
+                    or c.startswith("not a downhole product") or c.startswith("not readable by us")
+                    or "none named" in c)
+        whole = c.startswith("not readable by us")  # since the mend: the cell's own answer, not a part of it
+        return says, "not readable by us" in c and not whole, whole
 
     def tag(cell, says):
         """A few of the cell's own words beside its mark: who or what a page names, or what stands
@@ -2347,6 +2425,8 @@ def toolmakers_rows(name, headline):
             if len(first) > 60 and " says " in first:
                 first = first.split(" says ")[0]
             return first if len(first) <= 60 else ""
+        if c.startswith("not readable by us: "):  # which page is shut
+            return c[len("not readable by us: "):].split(" (")[0]
         if c.startswith("no page says"):
             rest = c[len("no page says"):]
             if rest.startswith(": "):
@@ -2358,10 +2438,11 @@ def toolmakers_rows(name, headline):
     grid = [[state(r[c]) for c in cells] for r in rows]
     count = [sum(1 for g in grid if g[j][0]) for j in range(4)]
     closed = [sum(1 for g in grid if g[j][1]) for j in range(4)]
+    n_shut = [sum(1 for g in grid if g[j][2]) for j in range(4)]
     check(len(rows) == 10 and count[2] == 0 and count[0] == 1 and count[1] == 2
-          and all(not g[j][0] for g in grid for j in range(4) if g[j][1])
+          and all(not g[j][0] for g in grid for j in range(4) if g[j][1] or g[j][2])
           and any("not readable by us" in c for c in comments), "10 companies; no price on any page, one run, two "
-          "named customers; a cell not readable by us is also one where no page says")
+          "named customers; a cell not readable by us gives no answer")
     full = W - 2 * M
     cx, cw = 2.3, (full - 2.3) / 4
     probe = plt.figure(figsize=(W, 2), dpi=DPI)
@@ -2374,7 +2455,7 @@ def toolmakers_rows(name, headline):
         tags.append(line)
     plt.close(probe)
     hs = [max(0.44, 0.2 * max(len(t) for t in line) + 0.24) for line in tags]
-    top, foot = 0.72, 0.86
+    top, foot = 0.72, 1.06
     body = top + sum(hs) + foot
     F = Fig(name, headline,
             "For each company of the seed list that sells a tool, a service or a unit: what a page read gives on four "
@@ -2382,7 +2463,8 @@ def toolmakers_rows(name, headline):
             "of an answer. The table under the figure has each cell whole",
             source(", ".join(ids([r["sources"] for r in rows] + [r[c] for r in rows for c in cells])), name), body,
             key=[("sq:ink", "a page says it"), ("ocirc:grey", "no page says"),
-                 ("xsq:grey", "not readable by us: a page that might say it is on a host our reader may not open"),
+                 ("xsq:grey", "not readable by us: the page that would say it is on a host our reader may not open "
+                              "(beside a circle: a part of the answer)"),
                  ("band", "the column of the headline: a price")])
     ax = F.axes()
     ax.set_xlim(0, full)
@@ -2403,16 +2485,17 @@ def toolmakers_rows(name, headline):
         ax.text(0, yc, r["company"], fontsize=TEXT, va="center")
         for j in range(4):
             xm = cx + j * cw + 0.12
-            says, shut = g[j]
+            says, shut, whole = g[j]
             if says:
                 ax.plot([xm], [yc], marker="s", markersize=8, color=INK, zorder=3)
-            else:
+            elif not whole:
                 ax.plot([xm], [yc], marker="o", markersize=7, color=GREY, markerfacecolor="white", markeredgewidth=1.3,
                         zorder=3)
-            if shut:
-                ax.plot([xm + 0.22], [yc], marker="s", markersize=8, color=GREY, markerfacecolor="white",
+            if shut or whole:  # alone where the cell's answer is "not readable by us"; beside the circle where a part is
+                xs_ = xm if whole else xm + 0.22
+                ax.plot([xs_], [yc], marker="s", markersize=8, color=GREY, markerfacecolor="white",
                         markeredgewidth=1.1, zorder=3)
-                ax.plot([xm + 0.22], [yc], marker="x", markersize=4.5, color=GREY, markeredgewidth=1.1, zorder=4)
+                ax.plot([xs_], [yc], marker="x", markersize=4.5, color=GREY, markeredgewidth=1.1, zorder=4)
             for k, ln in enumerate(line[j]):
                 ax.text(xm + (0.44 if shut else 0.22), yc - 0.2 * k, ln, fontsize=SMALL, va="center",
                         color=INK if says else CAP)
@@ -2421,7 +2504,9 @@ def toolmakers_rows(name, headline):
     ax.plot([0, full], [y, y], color=INK, lw=0.8, zorder=2)
     ax.text(0, y - 0.22, "Of the %d companies" % len(rows), fontsize=TEXT, fontweight="bold", va="center")
     for j in range(4):
-        said = ["a page says: %d" % count[j], "no page says: %d" % (len(rows) - count[j])]
+        said = ["a page says: %d" % count[j], "no page says: %d" % (len(rows) - count[j] - n_shut[j])]
+        if n_shut[j]:
+            said.append("not readable by us: %d" % n_shut[j])
         if closed[j]:
             said.append("part not readable: %d" % closed[j])
         for k, ln in enumerate(said):

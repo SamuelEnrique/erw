@@ -2,10 +2,10 @@
  "about": "Chain 996, version 5 of the geothermal thesis, 24 December 2026: the words of its composed pages, in the format of chain 1002's file (site/data/thesis/next-generation-geothermal.pages.json). Every figure stands in docs/state/c996/thesis/geothermal_thesis_v5.md or in its data files under charts/. What a paper reported carries the word reported and the paper's R id. A blank is worded one of two ways, as the thesis words it: no page says, or not readable by us. The keys impair and toolmakers are new in this version; conditions came with version 4.",
  "title": "Next-generation geothermal",
  "niche": {
-  "head": "Twenty-eight companies are in scope, and one of them holds 53.3% of their private money and 87.5% of the megawatts under contract",
+  "head": "Twenty-seven companies are in scope, and one of them holds 53.3% of their private money and 87.5% of the megawatts under contract",
   "deck": [
-   "A company is in scope when it makes geothermal power from a resource that conventional practice could not find or could not use, an engineered reservoir, a closed loop or a hidden system found by a new method, or when it sells a tool, a service or a plant that such a project buys. Twenty-eight are in scope, and fifteen of them are core.",
-   "Fervo Energy holds 53.3% of the USD 1,898.0 million of private money in the 28, 81.2% of the twelve months' capital and 87.5% of the 1,204 MW under contract [a]."
+   "A company is in scope when it makes geothermal power from a resource that conventional practice could not find or could not use, an engineered reservoir, a closed loop or a hidden system found by a new method, or when it sells a tool, a service or a plant that such a project buys. Twenty-seven are in scope, fifteen of them core. A 28th, Endurance Energy, is known by report only and is in no count (reported [R22, R23]).",
+   "Fervo Energy holds 53.3% of the USD 1,898.0 million of private money in the 27, 81.2% of the twelve months' capital and 87.5% of the 1,204 MW under contract [a]."
   ],
   "one": {
    "title": "Fervo Energy's share of the niche",
@@ -13,7 +13,7 @@
    "rest": "",
    "rows": [
     [
-     "Private money of the 28 companies in scope, all years",
+     "Private money of the 27 companies in scope, all years",
      "USD million"
     ],
     [
@@ -25,7 +25,7 @@
      "MW"
     ]
    ],
-   "source": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the rounds of the companies, on their own pages and filings; our calculations [a]. Eight venture rounds in scope give no sum in US dollars, so every sum is a minimum, Fervo's too: on the about USD 1.2 billion its prospectus states, its share would be 57.5% and not 53.3% [a, S201]. With the rounds only the press reported, the total is USD 2,032.3 million and the share 50.2% (reported). Zanskar's 100 MW of contracts await Nevada's commission [S42]; without them the megawatts are 1,104 [a]. Eleven companies in another business, with USD 357.9 million, stand in an annex and in no count [a].",
+   "source": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the rounds of the companies, on their own pages and filings; our calculations [a]. Every sum is a floor, Fervo's too: on the about USD 1.2 billion its prospectus states, its share would be 57.5% and not 53.3% [a, S201]. With what the press reported the 27 hold USD 1,969.3 million, and USD 2,032.3 million with the 28th, where Fervo's share is 50.2% (reported). Zanskar's 100 MW of contracts await Nevada's commission [S42]; without them the megawatts are 1,104 [a]. Eleven companies in another business, with USD 357.9 million, stand in an annex and in no count [a].",
    "runs": "Fervo runs 36 MW and is building 466",
    "unit": "Percent of each total.",
    "legend": [
@@ -201,7 +201,7 @@
    ],
    [
     "In scope, and core",
-    "A company in scope makes such power, or sells a tool, a service or a plant that such a project buys. It is core when it also passes three tests: work in the United States, a private round or offering on a page read, and a dated page no older than four years. Where a test fails it is in scope, not proven."
+    "A company in scope makes such power, or sells a tool, a service or a plant that such a project buys. It is core when it also passes three tests: work in the United States, a private round or offering on a page read, and a dated page no older than four years. Where a test fails it is in scope, not proven. A 28th company is known by report only and is in no count."
    ],
    [
     "Annex",
@@ -244,9 +244,9 @@
  },
  "map": {
   "head": "Four fifths of the private money is in the companies that build and run the wells",
-  "deck": "They hold 80.6% of the USD 1,898.0 million of private money of the 28 companies in scope [a]. Fervo's 1,012.6 is most of that. The fifteen core companies hold 1,876.0 and the thirteen in scope and not proven 22.0 [a]. Eleven companies in another business, with USD 357.9 million, stand in an annex and in no count [a].",
-  "title": "The 28 companies in scope, by what they do in the chain",
-  "unit": "In scope: the product or project makes geothermal power from a resource that conventional practice could not find or could not use, or the company sells what such a project buys. Core, 15 companies: three tests more, work in the United States, a private round or offering on a page read, and a dated page no older than four years. In scope, not proven, 13: a test fails. The tests were run over 61 names.",
+  "deck": "They hold 80.6% of the USD 1,898.0 million of private money of the 27 companies in scope [a]. Fervo's 1,012.6 is most of that. The fifteen core companies hold 1,876.0 and the twelve in scope and not proven 22.0 [a]. Eleven companies in another business, with USD 357.9 million, stand in an annex and in no count [a].",
+  "title": "The 27 companies in scope, by what they do in the chain",
+  "unit": "In scope: the product or project makes geothermal power from a resource that conventional practice could not find or could not use, or the company sells what such a project buys. Core, 15 companies: three tests more, work in the United States, a private round or offering on a page read, and a dated page no older than four years. In scope, not proven, 12: a test fails. The tests were run over 61 names.",
   "cols": [
    "Place in the chain",
    "Core",
@@ -297,10 +297,10 @@
    ]
   },
   "tests": {
-   "head": "The tests, run over every name: 15 core, 13 in scope and not proven, and an annex of 11 in no count",
+   "head": "The tests, run over every name: 15 core, 12 in scope and not proven, a 28th known by report only, and an annex of 11 in no count",
    "text": [
-    "TLS Geothermics is core: six projects in Nevada, an investment of 2022 on its own page, in euros and so in no total, and a place on the Department's list [S304, S307, S217]. Zanskar is core because its method is new, though its resource is hydrothermal. A portfolio page is treated one way: it is a row among the investors and no round [S241, S350]. Critical Energy passes the second test on its own page, which lists an investment of 18 June 2026 with no sum [S381].",
-    "Three names pass the product sentence without a card: Oriah Geothermal, Exceed Geo Energy and Invenergy Geothermal Development. Endurance Energy is in scope by what two papers reported; its own site is not readable by us (reported [R22, R23]). No statable rule picks the eleven of the annex and leaves the rest of ground-source heat, lithium and well reuse outside, so they leave the count."
+    "TLS Geothermics is core: the US subsidiary, established in 2021, of a French company founded in 2012, with six projects in Nevada, an investment of 2022 on its own page, in euros and so in no total, and a place on the Department's list [S304, S307, S217]. Zanskar is core because its method is new, though its resource is hydrothermal. A portfolio page is treated one way: it is a row among the investors and no round [S241, S350]. Critical Energy passes the second test on its own page, which lists an investment of 18 June 2026 with no sum [S381].",
+    "Three names pass the product sentence without a card: Oriah Geothermal, Exceed Geo Energy and Invenergy Geothermal Development. A 28th, Endurance Energy, is known by report only and is in no count, box or first-tier total; its own site is not readable by us (reported [R22, R23]). No statable rule picks the eleven of the annex and leaves the rest of ground-source heat, lithium and well reuse outside, so they leave the count."
    ],
    "cols": [
     "Status under the tests",
@@ -317,14 +317,26 @@
     ],
     [
      "In scope, not proven: a test fails",
-     13,
+     12,
      "22.0",
-     "107.0"
+     "44.0"
     ],
     [
      "In scope, the total",
-     28,
+     27,
      "1,898.0",
+     "1,969.3"
+    ],
+    [
+     "Known by report only, the 28th: in no count of the first tier (reported)",
+     1,
+     "",
+     "63.0"
+    ],
+    [
+     "In scope with the 28th (reported)",
+     28,
+     "",
      "2,032.3"
     ],
     [
@@ -357,7 +369,7 @@
      0,
      170.6,
      "9.0%",
-     170.6
+     "170.6"
     ],
     [
      "Drill, complete and measure",
@@ -366,16 +378,16 @@
      4,
      89.5,
      "4.7%",
-     89.5
+     "89.5"
     ],
     [
      "Build and run the wells",
-     15,
+     14,
      7,
-     8,
+     7,
      1528.8,
      "80.6%",
-     1624.2
+     "1,624.2"
     ],
     [
      "Convert and store",
@@ -384,16 +396,16 @@
      1,
      109.0,
      "5.7%",
-     148.0
+     "148.0"
     ],
     [
      "All in scope",
-     28,
+     27,
      15,
-     13,
+     12,
      1898.0,
      "100.0%",
-     2032.3
+     "2,032.3 with the 28th, in the box that builds and runs the wells"
     ]
    ],
    "source": "Sources: the file of 61 names, with the source that decides each test; our calculations [a]."
@@ -598,8 +610,8 @@
    "asked": "Requested"
   },
   "joined": {
-   "head": "Five counts of Fervo's megawatts stand on its filings, and they are not the same megawatts",
-   "text": "Of 1,054 MW contracted, 36 were operating and 466 under construction on 30 September 2026, which leaves 552 contracted and not begun [a, S14, S202]. The 550 MW the filing counts as ready to build are a count of projects, not of contracts [S202]. The second block synchronized to the grid on 4 November 2026 and the third was in cold commissioning; neither had reached commercial operation when the report was filed [S202]. The company had all 80 permits needed to operate Phase I, and 96 of the 179 needed for Phase II [S202].",
+   "head": "Eight counts of Fervo's megawatts stand on its filings or follow from them, and they are not the same megawatts",
+   "text": "Of 1,054 MW contracted, 36 were operating and 466 under construction on 30 September 2026. By our subtraction that leaves 552 contracted and not begun, if every operating megawatt is contracted, as the filing says only of the 466 [a, S14, S202]. The filing counts 550 MW as ready to build and says their offtake is secured or in advanced negotiations [S202]. The second block synchronized to the grid on 4 November 2026 and the third was in cold commissioning; neither had reached commercial operation when the report was filed [S202]. The company had all 80 permits needed to operate Phase I, and 96 of the 179 needed for Phase II [S202].",
    "cols": [
     "Fervo's megawatts",
     "MW",
@@ -624,17 +636,17 @@
     [
      "Contracted, neither operating nor under construction",
      552,
-     "Our subtraction [a]"
+     "Our subtraction, if every operating megawatt is contracted [a]"
     ],
     [
-     "Ready to build, the filing's own count, not the same megawatts",
+     "Ready to build, as the filing counts it; it says their offtake is secured or in advanced negotiations",
      550,
      "[S202]"
     ],
     [
      "The federal loan's two parts",
      1000,
-     "400 and 600 [a, S148]"
+     "400 and 600, by the release filed with the Form 8-K [a, S1, S148]"
     ],
     [
      "Google's right to an offer, at least",
@@ -647,11 +659,11 @@
      "[S202]; 396 MW are contracted to Google there"
     ]
    ],
-   "source": "Sources: Fervo's release and filings [S14, S202, S148]; our calculations [a]."
+   "source": "Sources: Fervo's releases and filings [S14, S202, S1, S148]; our calculations [a]."
   }
  },
  "cost": {
-  "head": "Fervo expects a kilowatt to cost USD 7,000 over its first three blocks; the first has booked USD 15,585",
+  "head": "Fervo expects a kilowatt to cost USD 7,000 over its first three blocks; the sum placed in service with the first is far above that",
   "deck": "That is Fervo's figure of 9 November 2026 for its first three blocks [S14]. A short seller's report says the company gave 5,000 in October 2024 [S23]. Every lower figure here is a target, a model or an old plant.",
   "title": "The cost of a kilowatt, by who states it",
   "unit": "USD per kW. Coso's is for each kilowatt of average output; by its seller's count of its size it is 2,519.",
@@ -701,7 +713,7 @@
      [
       15585,
       "Its first block",
-      "Placed in service; the filing does not split the plant by block",
+      "The sum placed in service with the first block, over its 33 MW; the company says it is not that block's standalone cost",
       "sold"
      ],
      [
@@ -791,8 +803,8 @@
   "source": "Sources: Fervo [S14, S202]; the Department's report of March 2024 [S324]; the national laboratory's modeled costs, in dollars of 2023, from this version's data file; Ormat on Coso and Blue Mountain [S7, S51, S351]; our calculations [a].",
   "said": [
    [
-    "The first block's plant in service is far above the expected cost",
-    "Fervo placed USD 514.3 million in service for its first block, USD 15,585 for each kilowatt of its 33 MW [a, S202, S14]. Three blocks at about USD 7,000 would be USD 693.0 million, which leaves 178.7 for the other two if nothing more is spent [a, S38]. A further USD 977.4 million of plant stands on the balance sheet beyond the first block. The split of that plant between the blocks built and those under construction: no page says."
+    "The sum placed in service with the first block is far above the expected cost",
+    "Fervo placed USD 514.3 million in service with its first block, a sum the company says is not that block's standalone cost [S202, S14]. Three blocks at about USD 7,000 would be USD 693.0 million, which leaves 178.7 for the other two if nothing more is spent [a, S38]. A further USD 977.4 million of plant, net of depreciation, stands on the whole company's balance sheet beyond that sum [a, S202]. The split of that plant between the blocks built and those under construction: no page says."
    ],
    [
     "The stated cost went up after the drilling got faster",
@@ -834,8 +846,8 @@
   "source": "Sources: Fervo [S201, S202]; Zanskar [S237]; Quaise [S336, S337]; Mazama [S216]; Sage [S210]; TerraWave [S339]; Hephae [S263]; GTO [S347]; the loan [S1, S2]; our calculations [a].",
   "out": [
    "The total counts money raised or committed in the twelve months, with a sum in US dollars on an open page, by a company in scope. So a company of the annex is outside, Bedrock Energy's USD 24.0 million and Controlled Thermal Resources' notes, as are a commitment not closed and the incumbent's own issues. Listed shares were 68.0% of it, private rounds and offerings 17.6% and project debt 14.4% [a].",
-   "The loan is a conditional commitment of up to USD 4.8 billion and has not closed [S1]. Its first part is USD 1.9 billion for 400 MW, about USD 158 million of it interest capitalised during construction. Its second is USD 2.9 billion for a further 600 MW, about USD 345 million of it such interest, which Fervo must elect by 30 September 2027 and which needs a power contract the Department approves [S148, S1].",
-   "At Fervo's first project USD 175.0 million of preferred equity and a loan of about USD 421.4 million stand ahead of its shareholders [S201, S202]. Catalyst paid USD 100.0 million and is owed about 139.0; Centaurus paid 75.0 and is owed about 122.0, then a royalty [a, S201, S202]. Fervo's Series E of December 2025, USD 462.0 million, came before these twelve months [S201]."
+   "The loan is a conditional commitment of up to USD 4.8 billion and has not closed [S1]. Its first part is USD 1.9 billion for 400 MW, about USD 158 million of it interest capitalised during construction. Its second is USD 2.9 billion for a further 600 MW, about USD 345 million of it such interest, which Fervo must elect by 30 September 2027 and which needs a power contract the Department approves. The megawatts are from the release filed with the Form 8-K [S148, S1].",
+   "At Fervo's first project USD 175.0 million of preferred equity and a loan of about USD 421.4 million stand ahead of its shareholders [S201, S202]. By the prospectus's totals Catalyst paid USD 100.0 million and is owed about 139.0; Centaurus paid 75.0 and is owed about 122.0, then a royalty [S201, S202]. Fervo's Series E of December 2025, USD 462.0 million, came before these twelve months [S201]."
   ],
   "rounds": {
    "head": "Without Fervo, 2026 was the largest year for private money",
@@ -994,19 +1006,19 @@
    "also": "also"
   },
   "gap": {
-   "head": "Fervo's cash is USD 462.2 million short of what it is building, or USD 515.2 million over, by how much is already paid for",
+   "head": "By our sum, Fervo's cash is between USD 462.2 million short of and USD 515.2 million over what Cape Station's 499 MW have left to cost",
    "text": [
-    "It had 466 MW under construction and USD 1,916.5 million of cash on 30 September 2026 [S202]. By its own statements Phase I whole is USD 693.0 million, of which 514.3 is in service for the first block, and Phase II is about USD 2.2 billion of spending through 2028. That leaves USD 2,378.7 million to spend if nothing more is spent yet, 462.2 more than the cash [a, S14, S38, S201, S202]. Neither bound holds the 552 MW contracted and not begun [a].",
-    "The bounds differ in one thing the filing does not split. If all USD 977.4 million of plant on the balance sheet beyond the first block is on the 466 MW, an assumption, USD 1,401.3 million is left to spend and the cash exceeds it by 515.2 [a, S202].",
-    "The company's own lines set the pace. Supplier contracts of USD 658.7 million were outstanding that day [S202]. At the USD 450 to 500 million it expects to spend in the rest of 2026, the cash is 3.8 to 4.3 quarters of spending [a, S202, S398]. The first part of the federal loan, if it closes, is USD 1,287.8 million more than the first bound's shortfall [a, S148]."
+    "No page makes this sum. Its one basis is Cape Station's two phases together, 499 MW: the 99 MW of Phase I, 33 of which operate, and the 400 MW of Phase II. Fervo had 466 of them under construction and USD 1,916.5 million of cash on 30 September 2026 [S202]. It expects about USD 7,000 a kilowatt for Phase I, USD 693.0 million, of which 514.3 is placed in service, and about USD 2.2 billion of capital expenditure for Phase II through 2028 [a, S14, S38, S201, S202].",
+    "Our two sums differ in one thing the filing does not split: how much of the USD 977.4 million of plant, net of depreciation and the whole company's, beyond the sum placed in service is already spent on these 499 MW. If none, USD 2,378.7 million is left to spend and the cash is 462.2 short. If all, an assumption, 1,401.3 is left and the cash is 515.2 over [a, S202]. Neither sum holds the 552 MW contracted and not begun [a].",
+    "The company's own lines set the pace. Supplier contracts of USD 658.7 million were outstanding that day [S202]. At the USD 450 to 500 million it expects to spend in the rest of 2026, the cash is 3.8 to 4.3 quarters of spending [a, S202, S398]. The federal loan is conditional; the eligible costs of its first part are USD 1,750.0 million [S148]."
    ],
    "title": "The megawatts being built, and the money at hand",
    "unit": "USD million, on one scale.",
-   "cost": "Left to spend on the 466 MW, first bound",
+   "cost": "Left to spend on Cape Station's 499 MW, our first sum",
    "cash": "Fervo's cash",
-   "gap": "not covered by the cash, on the first bound",
+   "gap": "not covered by the cash, on our first sum",
    "loan": "Federal loan, eligible costs of its first part, if it closes",
-   "source": "Sources: Fervo [S202, S14, S38, S201, S398]; the loan [S148]; our calculations [a]. Phase I is three blocks of 33 MW at about USD 7,000 a kilowatt; Phase II is the company's own figure for its spending through 2028.",
+   "source": "Sources: Fervo [S202, S14, S38, S201, S398]; the loan [S148]; our calculations [a]. The costs are the company's approximate and expected figures: about USD 7,000 a kilowatt for the three blocks of Phase I, and its own figure for Phase II's capital expenditure through 2028.",
    "cols": [
     "Line",
     "USD million",
@@ -1034,34 +1046,34 @@
      "[a]"
     ],
     [
-     "Phase II, the company's spending through 2028, about",
+     "Phase II, the company's cumulative capital expenditure through 2028, about",
      2200.0,
      "[S201, S202]"
     ],
     [
-     "Left to spend on the 466 MW, first bound",
+     "Left to spend on Cape Station's 499 MW: our first sum",
      2378.7,
-     "Nothing spent beyond the first block [a]"
+     "If nothing has been spent beyond the sum placed in service [a]"
     ],
     [
      "Cash short of it",
      462.2,
-     "[a]"
+     "Our first sum less cash [a]"
     ],
     [
-     "Plant on the balance sheet beyond the first block",
+     "Plant, net of depreciation, on the whole company's balance sheet beyond the sum placed in service",
      977.4,
      "[a, S202]"
     ],
     [
-     "Left to spend, second bound",
+     "Left to spend on the same 499 MW: our second sum",
      1401.3,
-     "An assumption: all of that plant is on the 466 MW [a]"
+     "An assumption: all of that net plant, which is the whole company's, is on these 499 MW [a]"
     ],
     [
      "Cash over it",
      515.2,
-     "[a]"
+     "Cash less our second sum [a]"
     ],
     [
      "Federal loan, eligible costs of its first part, if it closes",
@@ -1080,7 +1092,7 @@
   "head": "A drilling contractor and a foundation are each named in the rounds of four companies",
   "deck": "Nabors Industries, the contractor, is in Ignis, GA Drilling, Quaise and Sage [S207, S220, S244, S297]. GA Drilling and Quaise are building new ways to drill hard rock. A paper puts it in a fifth, Hephae (reported [R4]).",
   "title": "The names behind two or more of the 36",
-  "unit": "Investors cross the line between the niche and the annex, so this page alone counts all 36 companies with a card: the 25 in scope and the annex's 11.",
+  "unit": "Investors cross the line between the niche and the annex, so this page alone counts all 36 companies with a card: the 24 in scope, the 28th and the annex's 11.",
   "legend": [
    [
     "ink",
@@ -1142,12 +1154,12 @@
   ]
  },
  "startups": {
-  "head": "Fourteen of the 28 companies in scope have a round with a published sum",
-  "deck": "Fifteen pass the three tests set out on Map and are core. Thirteen are in scope and not proven, ten of them with a card. Their private money comes to USD 1,898.0 million, and each sum is a minimum [a]. Eleven companies in another business stand in an annex, outside every count.",
+  "head": "Fourteen of the 27 companies in scope have a round with a published sum",
+  "deck": "Fifteen pass the three tests set out on Map and are core. Twelve are in scope and not proven, nine of them with a card. Their private money comes to USD 1,898.0 million, and each sum is a floor [a]. A 28th, Endurance Energy, is known by report only, and eleven companies in another business stand in an annex: both are outside every count.",
   "strip": {
-   "title": "The 28 companies in scope: who has a round with a sum in US dollars",
+   "title": "The 27 companies in scope: who has a round with a sum in US dollars",
    "yes": "Fourteen do",
-   "no": "Fourteen do not"
+   "no": "Thirteen do not"
   },
   "title": "Where the companies are",
   "unit": "",
@@ -1168,7 +1180,7 @@
   "source": "Sources: each company's profile, above; for those in scope and not proven and for the annex, the pages listed under Sources.",
   "groups": {
    "one company in the state": "One each in five other states",
-   "not given": "No page says",
+   "not given": "No page says, or not readable by us",
    "outside the US": "Head office outside the United States",
    "two countries": "In two countries",
    "Texas": "Elsewhere in Texas"
@@ -1221,7 +1233,7 @@
      "Its founder is called a serial entrepreneur [S240]"
     ]
    ],
-   "note": "Of the 25 companies in scope with a card, eleven say what came before: five came from oil and gas and three out of a university. For the other 14, no page says."
+   "note": "Of the 24 companies in scope with a card, eleven say what came before: five came from oil and gas and three out of a university. For the other 13, no page says."
   },
   "coreHead": "The fifteen core companies, one by one",
   "coreNote": "Each line is from the company's own pages, its investors', an agency's or a filing, or from the press where it is marked R.",
@@ -1234,10 +1246,10 @@
    "Founded"
   ],
   "glanceNote": "Private money is in USD million, all years. A figure that is not published is left out.",
-  "tableHead": "The 28 in scope in one table",
+  "tableHead": "The 27 in scope in one table",
   "tableNote": "In the order of the value chain, not of merit, the core first. The annex's eleven are apart and in no total.",
   "edgeHead": "In scope and not proven, and the annex",
-  "shortHead": "Thirteen in scope and not proven, and an annex of eleven",
+  "shortHead": "Twelve in scope and not proven, a 28th by report only, and an annex of eleven",
   "last": {
    "Hephae Energy Technology": "USD 17.8 million, 6.3 of it converted from earlier notes, 30 June 2026",
    "GA Drilling": "USD 44.1 million, 24.7 of it new money, no date given"
@@ -1247,7 +1259,7 @@
    "Product",
    "The failing test, or the other business"
   ],
-  "shortNote": "Thirteen pass the product sentence and fail a test, as far as the pages say; three of them have no card. Eleven are in another business and in no count or total: they share investors, rigs or the word with the niche and not its product.",
+  "shortNote": "Twelve pass the product sentence and fail a test, as far as the pages say; three of them have no card. A 28th, Endurance Energy, is known by report only and has no row in any count (reported [R22, R23]). Eleven are in another business and in no count or total: they share investors, rigs or the word with the niche and not its product.",
   "why": {
    "TerraFerno": "Test 1: no page says: its pages give Calgary, Alberta, and no US office. Test 2: no page says: no round on its own pages or its investor's; a paper reported one (reported [R16])",
    "TerraWave Energy": "Test 1: no page says: no US office or project on its own pages",
@@ -1256,8 +1268,8 @@
    "400C Energy": "Test 2: no page says: a federal selection only on the pages read",
    "AlterG Resources": "Test 2: no page says: a federal selection only; no investor named",
    "Birch Geothermal": "Test 2: no page says: no round on its own site; an investor's portfolio page links to it [S350]",
-   "Criterion Energy Partners": "Test 2: no page says: no round or offering on the pages read. Test 3: no page says: the one page read is of March 2022",
-   "Endurance Energy": "Tests 2 and 3: not readable by us: its own site bars automated reading. In scope by what two papers reported (reported [R22, R23])",
+   "Criterion Energy Partners": "Test 3: fails on its date: the one page read is of March 2022. That page gives a strategic investment with no sum",
+   "Endurance Energy": "The 28th, known by report only and in no count: a company for subsea geothermal power by two papers; its own site is not readable by us (reported [R22, R23])",
    "Critical Energy": "Test 1: no page says: its own pages name no office, project or customer place. Its own page lists an investment of 18 June 2026 with no sum [S381]",
    "Oriah Geothermal": "Test 2: no page says: the Department's list and its partner's release name no round. No card",
    "Exceed Geo Energy": "Test 2: no page says: its pages name no investor and no round. No card",
@@ -1311,18 +1323,19 @@
     "Product": "Measurement-while-drilling tools. Its investor's page says they work above 210°C, without saying circulating or static [S241]; an abstract under its own name gives a rating for mud temperatures up to 230°C and a target of 300°C in the coming years [S389]; a paper says up to 210°C (reported [R4])."
    },
    "TLS Geothermics": {
-    "Product": "Three in-house exploration tools, DIG4GEO; six projects in Nevada [S304, S306, S307]",
-    "Now": "On the Department of Energy's list of 21 September 2026 [S217]. Its investment of 2022 is in euros, so in no total [S307]."
+    "Product": "Three in-house exploration tools, DIG4GEO; six projects in Nevada. It is the US subsidiary, established in 2021, of a French company founded in 2012 [S304, S306, S307]",
+    "Now": "On the Department of Energy's list of 21 September 2026 [S217]. Its investment of 2022 is in euros, so in no total [S307].",
+    "Founders": "Jean-Luc Auxietre, co-founder and expert geologist, and Mathieu Auxietre."
    }
   },
   "far": {
    "Dig Energy": "First commercial project, Boston",
-   "Endurance Energy": "Power from volcanic heat on the sea floor, two papers reported (reported [R22, R23]); its own site is not readable by us",
+   "Endurance Energy": "A company for subsea geothermal power, by two papers (reported [R22, R23]); its own site is not readable by us",
    "Hephae Energy Technology": "An abstract of a paper not yet given says its system has been deployed in next-generation geothermal wells, and names no operator, well or date [S389]",
    "Rodatherm Energy": "Pilot loop near Milford, Utah, running and with no power made yet; a 10 MW memorandum"
   },
-  "whereHead": "Five of the 25 in scope with a card give a Texas address, four of them Houston",
-  "whereText": "For six, no page says where the head office is. Three have it outside the United States and one in two countries. The old fleet is in the West: California and Nevada hold 93.3% of it [a, T4]. Of the 15 that give a founding year, eleven date from 2017 on, by our count from the file [a].",
+  "whereHead": "Five of the 24 in scope with a card give a Texas address, four of them Houston",
+  "whereText": "For four, no page says where the head office is, and for one, Mazama, its own site is not readable by us. Three have it outside the United States and one in two countries. The old fleet is in the West: California and Nevada hold 93.3% of it [a, T4].",
   "gaps": {
    "head": "Four known gaps, each in its tier",
    "cols": [
@@ -1336,30 +1349,30 @@
     [
      "Mazama Energy",
      "Its rounds before September 2026",
-     "Its investor says it incubated the company and backs it with Gates Frontier, and names no round [S215]",
+     "Its investor says it incubated the company and backs it with Gates Frontier, and names no round, series or sum [S215]",
      "A paper on the Series B gives no earlier round and no total (reported [R30])",
-     "No page says; the trade paper that may carry them is not readable by us"
+     "Not readable by us: its own site and the trade paper"
     ],
     [
      "Zanskar",
      "Its total of equity raised",
-     "USD 157.0 million in the first tier [S237]",
+     "USD 157.0 million in the first tier; an investor's page says the Series C was later enlarged and gives no sum [S237]",
      "USD 180 million of equity in all, USD 23.0 million above the first tier (reported [R29])",
-     "No page says; its own site is not readable by us"
+     "Not readable by us: its own site"
     ],
     [
      "Critical Energy",
      "The sum and the split of its raise of June 2026",
-     "Its own page lists an investment by one named firm on 18 June 2026 [S381]",
+     "Its own page lists an investment by one named firm on 18 June 2026, with no sum and no round [S381]",
      "USD 22 million, by one line of a roundup (reported [R24])",
-     "No page says; the paper the roundup cites is not readable by us"
+     "No page says"
     ],
     [
      "XGS Energy",
      "Its Series A, and the sum of its Series B",
-     "USD 20 million and USD 13 million by headlines on an investor's page [S212, S214]",
-     "A Series A of USD 20 million led by two named firms (reported [R7])",
-     "No page says; its own site is not readable by us"
+     "USD 20 million and USD 13 million by headlines on an investor's page; a Series B of 2026 with no sum [S214, S212]",
+     "A Series A of USD 20 million led by two named firms, on top of USD 9.7 million and USD 14 million earlier (reported [R7])",
+     "Not readable by us: its own site"
     ]
    ]
   }
@@ -1560,7 +1573,7 @@
    ],
    "D2": [
     "Fervo's days to drill a well fell from 71 to about 20, and its cost a foot from about USD 1,050 to under USD 450 between two projects [S365, S367]. USD 7,000 is under half the Department's estimate for 2023 [a, S324].",
-    "USD 5,500 is a target. The first block's plant in service, USD 15,585 a kilowatt, is far above either figure, and the filing does not split the plant by block [a, S14, S202]."
+    "USD 5,500 is a target. The sum placed in service with the first block, which the company says is not that block's standalone cost, is far above either figure a kilowatt [S14, S202]."
    ],
    "D3": [
     "If all the revenue Fervo added is Google's, its earlier contracts and Google's pay at least USD 83.3 and USD 90.3 per MWh, more than most public ones [a, S327].",
@@ -1575,7 +1588,7 @@
     "It has made no power yet [S216], and Quaise's well is still being drilled [S220]."
    ],
    "D6": [
-    "The government has committed up to USD 4.8 billion, on conditions [S1]. The law of 2025 ends credits early only for wind and solar [S104].",
+    "The government has committed up to USD 4.8 billion, on conditions [S1].",
     "The terms may change before the loan closes, and Fervo gives no assurance that it will close [S148]."
    ],
    "D7": [
@@ -1722,7 +1735,7 @@
     "A valuation for any private round",
     "Fervo's measured output"
    ],
-   "title": "Of the 15 full profiles, how many have no published answer",
+   "title": "Of the 15 full profiles, how many give no answer on a page read",
    "rows": [
     [
      "Headcount",
@@ -1749,9 +1762,9 @@
   "shut": {
    "head": "Not readable by us, and what only the press tells",
    "text": [
-    "The sites of at least nine of the companies in scope, the leader's among them, are not readable by us: they bar automated readers in their terms of use or their robots files, and our reader keeps to both. Those nine hold most of the private money counted here. So are three newswires, the niche's trade paper and several venture firms' sites.",
-    "Among the things such pages may carry are the company's own seismicity disclosure and its reply, if any, to the short seller's report. The state's monthly record of Project Red's two wells is a data service that was not read.",
-    "Only the press tells, and it is marked reported where it stands: the name, lead and investors of Quaise's Series B; the investors of Hephae's, GA Drilling's, TerraFerno's and TerraWave's rounds; Sage's Series A; the sum of Critical Energy's raise; Zanskar's total of equity; Mantle Energy's seed; everything about Endurance Energy; the first day of Fervo's trading; the count of small earthquakes near Milford and the pauses after them."
+    "The sites of at least nine of the companies in scope, the leader's among them, are not readable by us: they bar automated readers in their terms of use or their robots files, and our reader keeps to both. Those nine hold most of the private money counted here. So are three newswires, the niche's trade paper and several venture firms' sites. Among the things such pages may carry are the company's own seismicity disclosure and its reply, if any, to the short seller's report.",
+    "Neither kind of blank: the state's monthly record of Project Red's two wells is a data service and not a page, and it was not read.",
+    "Only the press tells, and it is marked reported where it stands: the lead and investors of Quaise's Series B; the investors of Hephae's, GA Drilling's, TerraFerno's and TerraWave's rounds; Sage's Series A; the sum of Critical Energy's raise; Zanskar's total of equity; Mantle Energy's seed; everything about Endurance Energy; the first day of Fervo's trading; the count of small earthquakes near Milford and the pauses after them."
    ]
   }
  },
@@ -1879,7 +1892,7 @@
   }
  },
  "first": {
-  "head": "Of seventeen companies at or before a Series A, four name a customer or a partner, and none a paying customer in a geothermal well",
+  "head": "Of seventeen companies at or before a Series A, three name a customer or a partner, and none a paying customer in a geothermal well",
   "deck": "The list has one rule: every company in scope with a card, core or not proven, with no Series B or later, no listing and no single round above USD 50 million. Seven of the seventeen hold USD 141.1 million of private money between them [a]. Ten show no private sum on a page read, and public awards come to USD 17.6 million [a].",
   "title": "The seventeen: money, product and customer",
   "unit": "Private money in USD million, all years, least first. Block A is no priced round or a seed; block B is a Series A or a priced round of no named series. What is not published is left out.",
@@ -1900,12 +1913,13 @@
    "Customer",
    "Last round"
   ],
-  "source": "Sources: each company's profile; the press on Critical Energy, TerraFerno and Endurance Energy (reported [R24, R16, R22]). With what the press reported, the private money is USD 163.1 million among eight (reported [R24]). Endurance Energy is off the list: a paper reported a Series A of USD 54 million (reported [R22]). The three names in scope without a card show no round on a page read.",
+  "source": "Sources: each company's profile; the press on Critical Energy and TerraFerno (reported [R24, R16]). With what the press reported, the private money is USD 163.1 million among eight (reported [R24]). The 28th, Endurance Energy, is outside every count: a paper reported a Series A of USD 54 million (reported [R22]). The three names in scope without a card show no round on a page read.",
   "heat": {
-   "head": "Where a page gives both figures, the sensor ran 126°F under the rock, and at one hotter site tools ran more than 120 hours above 300°C",
+   "head": "At one field the highest rock temperature of three wells was 376°F and the sensor in one of them never read over 250°F, and at one hotter site tools ran more than 120 hours above 300°C",
    "text": [
-    "A well has two temperatures: that of its rock at rest, and the lower one its tools meet while mud circulates. At one well in Nevada the rock at rest was 376°F (191°C) and the sensor behind the bit never read over 250°F (121°C): 126°F apart [a, S386]; the developer cools the mud going in [S364]. At Newberry, in rock of 330 to 332°C, another developer's staff report more than 120 circulating hours above 300°C with no failure of a motor or a measurement tool, and name no maker [S385].",
-    "A rating is a ceiling its maker states, and it has to be set against the second. Two laboratories put standard tools near 175°C [S361, S362]; oilfield majors stated a tester at 210°C, a directional system at 230°C and logging tools to 260°C in 2017 [S361]. Hephae's product is worded three ways: above 210°C on its investor's page, up to 230°C in mud in an abstract under its own name, and up to 210°C in a paper (reported [R4]) [S241, S389]. A circulating temperature at Cape Station: no page says, so a rating cannot be set against what a tool meets at the leader's main site."
+    "A well has two temperatures: that of its rock at rest, and the lower one its tools meet while mud circulates. At the Blue Mountain field in northern Nevada the rock at rest reached at most 376°F (191°C), the highest reading on three wells, and while one of them was drilled the sensor about 92 ft behind the bit never read over 250°F (121°C) [a, S386]. The developer cools the mud going in [S364].",
+    "At Newberry, in rock of 330 to 332°C, another developer's staff report more than 120 circulating hours above 300°C with no failure of a motor or a measurement tool, name no maker, and write that such electronics rarely tolerate more than 200 to 225°C [S385]. At a federal test well a company's report gives an average of 164°F (73°C) at the measurement tool while drilling with a partial string of insulated pipe, and 149°F with a full string [a, S390].",
+    "A rating is a ceiling its maker states, and it has to be set against the second temperature. Two laboratories put standard tools near 175°C [S361, S362]; oilfield majors stated a tester at 210°C, a directional system at 230°C and logging tools to 260°C in 2017 [S361]. Hephae's product is worded three ways: above 210°C on its investor's page, up to 230°C in mud in an abstract under its own name, and up to 210°C in a paper (reported [R4]) [S241, S389]. A circulating temperature at Cape Station: no page says."
    ],
    "title": "What a tool meets: the rock at rest, the temperature at the sensor, and the makers' ratings",
    "unit": "Degrees Celsius, with Fahrenheit along the top. A bar is a range. An outline is a rating its maker states, a projection or a calculation, not a temperature a tool has worked at.",
@@ -1931,7 +1945,7 @@
    "rock": [
     [
      "Fervo",
-     "well 34-22, Nevada: the highest equilibrated reservoir temperature",
+     "the Blue Mountain field, Nevada: the highest reading at rest on three wells",
      "191"
     ],
     [
@@ -1965,12 +1979,12 @@
    "tools": [
     [
      "Utah FORGE",
-     "on average at the measurement tool, with insulated drill pipe",
+     "on average at the measurement tool, with a partial string of insulated drill pipe",
      "73"
     ],
     [
      "Fervo",
-     "well 34-22: the sensor behind the bit never read over this",
+     "well 34-22 of that field: the sensor behind the bit never read over this",
      "121"
     ],
     [
@@ -2049,10 +2063,10 @@
     ],
     "rows": [
      [
-      "Fervo Energy, well 34-22, the Blue Mountain field in northern Nevada, 2022 [S386]",
-      "376°F (191°C), the highest equilibrated reservoir temperature",
-      "Never over 250°F (121°C) at the sensor about 92 ft behind the bit",
-      "No temperature-related failure of a measurement or directional tool in two wells"
+      "Fervo Energy, the Blue Mountain field in northern Nevada: three wells, and the sensor in one of them, well 34-22, 2022 [S386]",
+      "376°F (191°C) at most: the highest reading at rest on three wells of the field, not said of the one well",
+      "Never over 250°F (121°C) at the sensor about 92 ft behind the bit while well 34-22 was drilled",
+      "No temperature-related failure of a measurement or directional tool in wells 34A-22 and 34-22"
      ],
      [
       "Mazama Energy, well NW55A-29, Newberry, Oregon, October 2024 to June 2025 [S385]",
@@ -2063,7 +2077,7 @@
      [
       "Utah FORGE, well 16B(78)-32, a federal test well, May 2023 [S390]",
       "No figure at rest in the passage read",
-      "164°F (73°C) on average at the measurement tool, with a partial string of insulated drill pipe",
+      "164°F (73°C) on average at the measurement tool while drilling with a partial string, about 70%, of insulated drill pipe, and 149°F (65°C) with a full string",
       "A measurement tool's battery failed under a recorded 327°F (164°C) while tripping in on an earlier run, as Eavor understands it"
      ],
      [
@@ -2102,7 +2116,7 @@
   "wells": {
    "head": "One contract needs 64 to 80 wells, and the country has drilled 21 a year",
    "text": [
-    "Fervo plans 8 to 10 wells a block and eight blocks for Google [S201, S14]. A federal report counts 87 new wells drilled or spudded in the country between early 2020 and September 2024, an average of 21 a year [S367]. The leader's whole book is 169 to 211 wells [a].",
+    "Fervo plans 8 to 10 wells a block and eight blocks for Google [S201, S14]. A federal report counts 87 new wells drilled or spudded in the country between early 2020 and September 2024 and 20 more approved, an average of 21 a year by its own sum [S367]. The leader's whole book is 169 to 211 wells [a].",
     "At the Department of Energy's USD 5 million a well, the 8 to 10 wells of a 50 MW block are 11.4% to 18.2% of the block's cost [a, S324, S14]. In a laboratory's model of a well, the lines a toolmaker of this thesis sells into are 10.7% of the cost, and casing and cement 58.2% [a, S361]."
    ],
    "title": "Geothermal wells, drilled and needed",
@@ -2191,7 +2205,7 @@
   },
   "named": {
    "Teverra": "The Department of Defense",
-   "Eden GeoPower": "a pilot in Oman",
+   "Eden GeoPower": "No one named: a pilot in Oman",
    "Rodatherm Energy": "Fulcrum Point Holdings",
    "GA Drilling": "400C Energy at Salt Cove, and Petrobras offshore"
   },
@@ -2200,9 +2214,9 @@
    "None named on a page of their own"
   ],
   "strip": {
-   "title": "Four of the seventeen name a customer or a partner on an open page",
-   "names": "Teverra, Eden GeoPower, Rodatherm and GA Drilling",
-   "rest": "Thirteen name none on a page read, and no row names a paying customer in a geothermal well [S230, S243, S372]. The Department of Energy names a well for GreenFire at the Sierra Army Depot [S217]."
+   "title": "Three of the seventeen name a customer or a partner on an open page",
+   "names": "Teverra, Rodatherm and GA Drilling",
+   "rest": "Teverra names the Department of Defense, Rodatherm a memorandum with Fulcrum Point Holdings, and GA Drilling 400C Energy at Salt Cove and Petrobras offshore [S250, S230, S243, S372]. Two of the three are suppliers. Eden GeoPower's pilot in Oman names no one, and no row names a paying customer in a geothermal well."
   },
   "teams": {
    "head": "Outside the list: six companies and two teams with a federal research project and no round on a page read",
@@ -2279,7 +2293,7 @@
   "days": {
    "head": "A supplier is paid for days saved: two tool failures a well cost about five days",
    "text": [
-    "A federal model of 2017 takes a rig at USD 28,500 to 38,400 a day by class of depth: a model's rate, not a contract's [S361]. The larger saving on the pages is the developer's own, and came from learning on contractors' rigs [S365]. Mazama's staff write that their well came in about 8% under its planned cost and give no sum [S385].",
+    "A federal model of 2017 takes a rig at USD 28,500 to 38,400 a day by class of depth: a model's rate, not a contract's [S361]. The table's dollars are our product at those rates, for rig rental alone. The larger saving on the pages is the developer's own, and came from learning on contractors' rigs [S365]. Mazama's staff write that their well came in about 8% under its planned cost and give no sum [S385].",
     "Two figures for drilling time count different things. In the model of a 5,000 m well of USD 16.4 million and 73.5 days, modeled in 2017 and not drilled, drilling time is 6.6% of the cost: one line, the rig's hours while the bit turns [S361]. Fervo's staff write that drilling time accounts for over 75% of total well cost, in one sentence with no breakdown by line [S364]. A supplier's case rests on the second kind of figure only if its product saves days.",
     "The second market is hot oil and gas wells. Oilfield majors already sell tools rated to 210 to 260°C, and GA Drilling names Petrobras, offshore, in a case study [S361, S372]. No page read sizes that market or names a sale into it by a company of this thesis."
    ],
@@ -2316,7 +2330,7 @@
     [
      "Measurement tools and downhole electronics",
      "Steering and measurement tools at USD 500 an hour, USD 252,000 over a well of 21 days; one logging service USD 50,000 [S361]",
-     "Cooling: the sensor stayed 126°F under the rock where a page gives both"
+     "Cooling: at one field the sensor never read over 250°F, where the hottest of three wells was 376°F at rest"
     ],
     [
      "Completion hardware: sleeves, flow control, well integrity",
@@ -2347,7 +2361,7 @@
   }
  },
  "return": {
-  "head": "The federal loan would carry 79.5% of a kilowatt that costs USD 5,500, and the first year covers its payment 1.47 times on flat revenue and 1.22 times if the price rises 2% a year",
+  "head": "By our sum the federal loan's payment is covered 1.47 times on the fifteen-year average revenue, and 1.22 times in year 1 if the price rises 2% a year with the same total",
   "deck": "A worked illustration under stated assumptions: not a forecast, and not the company's figures. Without a credit, a kilowatt at USD 7,000 returns 4.0% a year over the contract's 15 years, under the federal loan's rate as worked here, 5.545%, and 8.2% over 30 years; at USD 5,500, 7.7% and 11.0% [a, S14, S148]. Whether the loan's sizing holds in the first years depends on the shape of the price, and that shape no page says.",
   "title": "One kilowatt's return a year on its whole cost, in six cases",
   "unit": "Percent a year on the whole cost of one kilowatt, before debt and tax, with nothing left at the end. Revenue is USD 791 a kilowatt a year, the fifteen-year average of Google's contract. A worked illustration: not a forecast, and not the company's figures.",
@@ -2414,7 +2428,7 @@
     "USD 445 a year in place of 160: a bound from one old field its buyer means to rebuild"
    ]
   ],
-  "source": "Sources: Fervo's costs, contract and loan [S14, S201, S202, S148]; Coso's revenue and EBITDA [S7]; the tax code and the law of 2025 [S333, S335, S104]; our calculations [a].",
+  "source": "Sources: Fervo's costs, contract and loan [S14, S201, S202, S148, S1]; Coso's revenue and EBITDA [S7]; the tax code [S333, S335]; our calculations [a].",
   "year": {
    "head": "Behind the returns: USD 631 a year from each kilowatt",
    "text": [
@@ -2437,10 +2451,11 @@
    "source": "Sources: Fervo [S14, S201]; the tax code [S333, S335]; our calculations [a]."
   },
   "loan": {
-   "head": "The loan is sized at 1.40 times its payment: flat revenue covers it 1.47 times, and a price that rises 2% a year 1.22 times in year 1",
+   "head": "One method, the fifteen-year total of revenue held fixed: the cover is 1.47 times on the average, and 1.34 or 1.22 times in year 1 if the price rises 1% or 2% a year",
    "text": [
     "The contract's price path is not published, and the prospectus says some contracts may have escalators [S201]. So the same fifteen-year total is set out three ways: flat, and rising 1% and 2% a year, the escalator being our assumption. The payment is the level payment on USD 4,300 of debt a kilowatt over 15 years at 5.545%, USD 429.7 a year [a, S148, T6].",
-    "On flat revenue the cover is 1.47 times in every year: the fifteen-year average, not a first year. If the price rises 2% a year, the first year covers the payment 1.22 times, under the 1.40 at which the loan is sized, and reaches 1.40 in year 7; at 1% it is 1.34 times, and year 5 [a]."
+    "Our method holds the fifteen-year total of revenue fixed, not the first year's price, and divides each year's revenue less USD 160 of operating cost by the payment. On flat revenue the cover is 1.47 times in every year: the fifteen-year average, not a first year. If the price rises 2% a year, the first year covers the payment 1.22 times and reaches 1.40 in year 7; at 1% it is 1.34 times, and year 5 [a].",
+    "The 1.40 is the loan's own sizing, on a P90 generation forecast for the loan's phases by the Department's independent engineer, which no page gives [S148]. It is not a test on the contracted backlog, and the cover on this page is not the loan's own."
    ],
    "title": "The year's cash, as a multiple of the loan's payment, by the shape of the revenue",
    "unit": "",
@@ -2528,7 +2543,7 @@
    "given": [
     [
      "Size",
-     "Conditional, up to USD 4.8 billion: a first part of USD 1.9 billion for 400 MW, about USD 158 million of it interest capitalised during construction, and a second of USD 2.9 billion for a further 600 MW, about USD 345 million of it such interest [S148, S1]"
+     "Conditional, up to USD 4.8 billion: a first part of USD 1.9 billion for 400 MW, about USD 158 million of it interest capitalised during construction, and a second of USD 2.9 billion for a further 600 MW, about USD 345 million of it such interest. The megawatts are from the release filed as an exhibit; the Form 8-K names the parts Phase 400 and Phase 600 [S148, S1]"
     ],
     [
      "The second part",
@@ -2544,7 +2559,7 @@
     ],
     [
      "Sizing",
-     "A debt service cover ratio of 1.40 times on the P90 forecast of the Department's engineer, which is not published [S148]"
+     "A debt service cover ratio of 1.40 times on a P90 generation forecast for the loan's phases by the Department's independent engineer, which no page gives; it is not a test on the contracted backlog [S148]"
     ],
     [
      "Fees",
@@ -2576,7 +2591,7 @@
   "terms": {
    "head": "Change the terms",
    "text": [
-    "The same sum, run on this page. It opens at the cost Fervo expects for its first blocks, with no credit. The law of July 2025 ends these credits only for wind and solar plants [S104]. How fast any company's wells cool: no page says.",
+    "The same sum, run on this page. It opens at the cost Fervo expects for its first blocks, with no credit. How fast any company's wells cool: no page says.",
     "The price it opens at is Google's contract, if only the hours a plant runs are paid for: USD 108.8 a megawatt-hour. Fervo's earlier contracts come to 100.3 by the same sum [a, S14, S201], and seven of the eight public ones with a stated price pay 67.50 to 75 [S327]."
    ],
    "words": {
@@ -2660,8 +2675,8 @@
    ]
   },
   "own": {
-   "head": "Own money beside the loan: USD 1,125 a kilowatt on the first part if a kilowatt costs USD 5,500, and 2,625 if it costs 7,000",
-   "text": "That the megawatts a part would fund cost USD 5,500 or USD 7,000 a kilowatt is an assumption: the filing names no cost for them. With USD 4,300 of debt a kilowatt and the flat payment, the owner's own money returns 1.4% over the contract's 15 years at USD 7,000 and 14.6% at USD 5,500 [a].",
+   "head": "Own money beside the loan, by our sum: USD 1,125 a kilowatt on the first part if a kilowatt costs USD 5,500, and 2,625 if it costs 7,000",
+   "text": "The table is our sum. If both phases cost the USD 5,500 a kilowatt that the company targets for the Google blocks alone, the part of the conditional loan for eligible costs is 79.5% and 77.3% of the cost. The filing names no cost for these megawatts, and its terms are anticipated and may change. With USD 4,300 of debt a kilowatt and the flat payment, the owner's own money returns 1.4% over the contract's 15 years at USD 7,000 and 14.6% at USD 5,500 [a].",
    "cols": [
     "Part of the loan",
     "MW",
@@ -2697,20 +2712,21 @@
      750.0
     ]
    ],
-   "source": "Sources: the loan's terms [S148]; Fervo's two costs [S14]; our calculations [a]."
+   "source": "Sources: the loan's terms and the release filed with them [S148, S1]; Fervo's two costs [S14]; our calculations [a]."
   },
   "preferred": {
-   "head": "The two preferred interests at the first project, as yields",
+   "head": "The two preferred interests at the first project: the prospectus's totals, and our examples",
    "text": [
     "Cape Station Phase I carries USD 175.0 million of project preferred equity. Catalyst paid USD 100.0 million and is owed distributions of about USD 139.0 million through 31 December 2041. Centaurus paid USD 75.0 million: once the assets are in service its units take 60% of distributions until that sum is returned, then 53.6% until a return of 12.5% a year, then 20.0% until that return is reached and 15 years have passed, and after that a royalty of USD 5.0 per MWh [S201, S202].",
-    "The filings give totals and no dates of payment, so the yields assume the sum owed is paid level over the years shown. On these profiles Catalyst's distributions alone yield less than the project's own senior loan costs, about 6.94%, so they are not a market price for preferred equity in such a project [a, S202]. What else, if anything, a holder takes: no page says. Centaurus's level profile meets its stated 12.5% at about eight years [a]."
+    "Distributions must be met before any to the parent; put or call rights, a change of control or a refinancing could change them, and no page says on what terms [S201]. The prospectus gives totals, quarterly payments and an amortizing profile to 2041, and no schedule. The percentages are our examples at named terms, level yearly payments over the years shown, with the royalty and the warrants left out; they are not the yields of the interests.",
+    "On these examples Catalyst's distributions alone return less than the project's own senior loan costs, about 6.94%, so they are not a market price for preferred equity in such a project [a, S202]. What else, if anything, a holder takes: no page says. Centaurus's example meets its stated 12.5% at about eight years [a]."
    ],
    "cols": [
     "Holder",
     "Paid in, USD million",
     "Owed, about",
-    "Paid level over, assumed",
-    "Yield"
+    "Paid in level yearly payments over, our assumption",
+    "Our example, per cent a year"
    ],
    "rows": [
     [
@@ -2753,12 +2769,12 @@
   },
   "tax": {
    "head": "Tax, said once",
-   "text": "Fervo recognised investment tax credits of USD 29.9 million in the third quarter of 2026 on assets placed in service at Cape Station. It may transfer credits, and agreed on 10 April 2026 to sell Phase I's to Liberty Mutual Insurance Company [S202]. The investment credit reduces the depreciable basis by half of the credit [S201]. The law of July 2025 ends the credits only for wind and solar [S104]. Every return here is before tax."
+   "text": "Fervo recognised investment tax credits of USD 29.9 million in the third quarter of 2026 on assets placed in service at Cape Station. It may transfer credits, and agreed on 10 April 2026 to sell Phase I's to Liberty Mutual Insurance Company [S202]. The investment credit reduces the depreciable basis by half of the credit [S201]. Every return here is before tax."
   }
  },
  "compare": {
   "head": "An old plant has sold for USD 2,519 to 4,435 a kilowatt, the listed incumbent is valued at USD 5,839, and a new gas plant costs USD 1,032 to 1,086 to build",
-  "deck": "An operating megawatt with a contract can be priced from five sales, all to one buyer, one of them a field its buyer means to rebuild [a, S7]. A megawatt under contract and not yet built can be priced only from one company's share: USD 3,629 a kilowatt, and USD 7,713 to 9,213 once the cost still to be spent is added [a, S202]. A private developer's round cannot be priced from the pages at all.",
+  "deck": "An operating megawatt with a contract can be priced from four sales on five bases, all to one buyer, two of them agreed and not closed and one a field its buyer means to rebuild [a, S7]. A megawatt under contract and not yet built can be priced only from one company's share: USD 3,629 a kilowatt, and USD 7,713 to 9,213 once the cost still to be spent is added [a, S202]. A private developer's round cannot be priced from the pages at all.",
   "title": "The leader beside the listed incumbent, on the value of the business",
   "unit": "The sums of money share one scale. The value of a business is its shares and its debt, less its cash. Ormat's megawatts are its generation; 495 MW of storage and a products business are inside the same value.",
   "rows": [
@@ -2799,7 +2815,7 @@
    ],
    [
     "revenue",
-    "Revenue: Ormat's Electricity segment alone, middle of its guidance for 2026; Fervo's, nine months",
+    "Revenue: Ormat's Electricity segment alone, middle of its guidance for 2026; Fervo's, the quarter to 30 September 2026",
     "USD million",
     "0.116",
     "705.0"
@@ -2808,7 +2824,7 @@
     "revenue of the whole company",
     "Revenue of the whole company, middle of its guidance",
     "USD million",
-    "not given",
+    "no page says",
     "1,185.0"
    ],
    [
@@ -2822,7 +2838,7 @@
     "value of the business over a year's adjusted EBITDA",
     "Value of the business over a year's adjusted EBITDA",
     "times",
-    "not given",
+    "no page says",
     "12.3"
    ],
    [
@@ -2830,21 +2846,21 @@
     "Value of the business for each kilowatt under contract",
     "USD per kW",
     "3,629",
-    "not given"
+    "no page says"
    ],
    [
     "value of the business if the preferred interests stand at the sums paid in",
     "Value of the business, with the preferred interests at the sums paid in",
     "USD million",
     "3,780.2",
-    "not given"
+    "no page says"
    ]
   ],
   "source": "Sources: Ormat [S21, S51, S3]; Fervo [S202, S106]; our calculations [a]. Fervo's shares are at the close of 23 December 2026, Ormat's at its sale of shares in December. Ormat's cash holds that sale's net proceeds [S3]. On share value alone Ormat is at USD 4.26 million a megawatt and 9.0 times.",
   "sales": {
    "head": "A plant that runs has sold for less than a new one is expected to cost",
    "text": [
-    "Five prices can be read, all paid or agreed by Ormat, from USD 2,519 to 4,435 a kilowatt [a]. Two are the same sale, Coso, whose size is given two ways: 105 MW of average net output by its buyer and 135 MW of net capacity by its seller [S7, S351]. Puna's price is for the 36.7% the buyer did not own, 13.9 MW of a 38 MW plant [a, S51, S353].",
+    "Four sales give five prices, all paid or agreed by Ormat, from USD 2,519 to 4,435 a kilowatt; two of the sales are agreed and not closed [a]. Two prices are the same sale, Coso, whose size is given two ways: 105 MW of average net output by its buyer and 135 MW of net capacity by its seller [S7, S351]. Puna's price is for the 36.7% the buyer did not own, 13.9 MW of a 38 MW plant [a, S51, S353].",
     "Coso's price is 24.3 times the plants' EBITDA of 2025, and 17.2 times with the batteries' expected EBITDA [a, S7]. Three caveats are the buyer's own: the complex operates below its potential generating capacity, its contracts are priced significantly below current market levels, and the buyer plans a new and larger plant of 137 MW there [S7]. So Coso's price is that of a field to be rebuilt."
    ],
    "title": "Prices paid for a kilowatt, and the cost of a new one",
@@ -3059,7 +3075,7 @@
     "What one well pays the line",
     "V5",
     "No price on a page. A federal model's defaults: USD 500 an hour for steering tools, USD 50,000 for a logging service [S361]",
-    "Drilling is 40% or more of a project's cost [S324]",
+    "Drilling is 40% or more of a project's cost by one federal page; the Department's USD 5 million a well gives 11.4% to 18.2% of a block's cost, and the two routes are not reconciled on a page [a, S324]",
     "Casing and cement are 58.2% of the modeled well, and the lines a toolmaker sells into 10.7% [a, S361]",
     "The first price or order on a company's own page"
    ],
@@ -3087,7 +3103,7 @@
     "D2, D3",
     "USD 7,000 a kilowatt expected for three blocks and 5,500 targeted for eight; no contract price published [S14]",
     "Cost a foot fell from about USD 1,050 to under USD 450 between two projects [S367]",
-    "USD 5,500 is a target; the first block's assets in service are far above either figure [S14]",
+    "USD 5,500 is a target; the sum placed in service with the first block, which the company says is not that block's standalone cost, is far above either figure a kilowatt [S14]",
     "The report for the fourth quarter of 2026"
    ],
    [
@@ -3104,8 +3120,8 @@
     "Money and wires for what is contracted",
     "D4, D6",
     "Cash of USD 1,916.5 million; supplier commitments of USD 658.7 million; a conditional federal loan of up to USD 4.8 billion [S202, S1]",
-    "On one bound the cash exceeds what is left to spend on 466 MW by USD 515.2 million [a]",
-    "On the other it is USD 462.2 million short; 552 MW more are contracted and not begun; rights for about 300 MW of Google's 396 [a, S202]",
+    "By our second sum the cash is USD 515.2 million over what Cape Station's 499 MW have left to cost, if all of the whole company's net plant beyond the sum placed in service is on them [a]",
+    "By our first sum it is USD 462.2 million short, if none is; 552 MW more, by our subtraction, are contracted and not begun; rights for about 300 MW of Google's 396 [a, S202]",
     "The loan's closing, which has no date; 30 September 2027 to elect its second part [S148]"
    ],
    [
@@ -3123,8 +3139,8 @@
    "head": "A supplier's revenue is three numbers multiplied: wells a year, what a well pays, the share won",
    "text": [
     "Wells: 21 a year is the country's recent count [S367]; 40 and 105.5 are Google's 80 wells and the leader's 211 contracted wells drilled over two years, an assumption of ours. What a well pays: no company of this thesis publishes a price, so each line is a federal model's default or an assumed bit price [S361, S365, S324]. Share: 100%, 30% and 10% are assumptions of ours.",
-    "A purchase set against revenue. Seven purchases of drilling technology companies by Helmerich & Payne and Nabors from 2017 to 2019 ran from USD 3.4 million to 179.0 million, median 47.9 [a, S376, S377, S378]. The pages give one multiple: one company went for USD 74.3 million with USD 3.3 million of revenue in the four months after, 7.4 times that revenue at a yearly rate [a, S376]. It is one purchase, of 2017, and not a rule.",
-    "Applied to the median price, that multiple is revenue of USD 6.5 million a year, which USD 252,000 a well pays at 26 wells a year with every well won, a little over the country's recent count. A year's revenue equal to the price would take 190 wells a year [a]."
+    "A purchase set against revenue. Seven purchases of drilling technology companies by Helmerich & Payne and Nabors from 2017 to 2019 ran from USD 3.4 million to 179.0 million, median 47.9 [a, S376, S377, S378]. The pages give one purchase's price and that company's revenue: USD 74.3 million in cash, with up to USD 25.0 million more, for a company that brought its buyer USD 3.3 million of revenue from 2 June to 30 September 2017 [S376].",
+    "The rest is our sum. It is one purchase, of 2017, and not a rule: 7.4 times that revenue at a yearly rate, the earnout left out. Applied to the median price it is revenue of USD 6.5 million a year, which USD 252,000 a well pays at 26 wells a year with every well won, a little over the country's recent count; the 21 days behind that sum are a length of ours. A year's revenue equal to the price would take 190 wells a year [a]."
    ],
    "title": "A year's revenue for one line of tools",
    "unit": "USD million a year. The first column is USD paid by one well. Every count of wells but 21, and every share, is an assumption.",
@@ -3188,7 +3204,7 @@
    "marks": [
     [
      6.5,
-     "Revenue at one purchase's multiple, on the median price, 6.5"
+     "Revenue at one purchase's multiple, our sum on the median price, 6.5"
     ],
     [
      47.9,
@@ -3412,6 +3428,12 @@
     "[S201]"
    ],
    [
+    "2027-09-30",
+    "The federal loan: the day by which the company must elect its second part; the loan is a conditional commitment, has not closed and its closing has no date",
+    "Ahead",
+    "[S148]"
+   ],
+   [
     "2028-06-01",
     "Deadline of Phase II",
     "Ahead",
@@ -3429,7 +3451,11 @@
    ],
    [
     "What a paper reported",
-    "A paper wrote on 24 November 2026 that more than 200 earthquakes of magnitude 0.2 to 3.1 were recorded near Milford over two weeks; that Fervo documented three at Cape Station on 3, 12 and 15 September 2026 during stimulation of a newer well pad and suspended injection for more than 24 hours after each; and that its protocol requires a pause of at least six hours from magnitude 2.0 and a suspension of at least 24 hours from magnitude 3.0 (all reported [R31]). The company's own disclosure is on its site, which is not readable by us."
+    "A paper wrote on 24 November 2026 that more than 200 earthquakes of magnitude 0.2 to 3.1 were recorded near Milford over two weeks; that Fervo documented three at Cape Station on 3, 12 and 15 September 2026 during stimulation of a newer well pad and suspended injection for more than 24 hours after each; and that its protocol requires a pause of at least six hours from magnitude 2.0 and a suspension of at least 24 hours from magnitude 3.0 (all reported [R31])."
+   ],
+   [
+    "What the paper says of the cause",
+    "The paper also wrote that a broadcaster, citing the university's seismograph stations, linked the swarm to an ongoing commercial enhanced geothermal development and named no operator (reported [R31]). The company's own disclosure is on its site, which is not readable by us."
    ],
    [
     "Deadlines and damages",
@@ -3481,8 +3507,8 @@
    [
     "Hephae Energy Technology",
     "An abstract of a paper not yet given says its system has been deployed in next-generation geothermal wells, and names no operator, well or date [S389]",
-    "No page says; its own site is not readable by us",
-    "No page says; its own site is not readable by us",
+    "Not readable by us: its own site",
+    "Not readable by us: its own site",
     "Steve Krase and John Clegg, officers and directors; Torsten Kolind [S263]"
    ],
    [
@@ -3504,7 +3530,7 @@
     "No page says: field tests at a test centre in Norway, which is not a geothermal well [S389]; its site's files are on a host not readable by us",
     "Petrobras, offshore, by a case study; 400C Energy at Salt Cove [S372, S243]",
     "No page says",
-    "Founded 2008 by Igor Kocis, Tomas Kristofic, Dusan Kocis and Ivan Kocis [S241]"
+    "Three founders by its own page, Igor Kocis, Dusan Kocis and Tomas Kristofic [S240]; an investor's page gives 2008 and adds a fourth, Ivan Kocis [S241]"
    ],
    [
     "TerraFerno",
@@ -3536,8 +3562,8 @@
    ],
    [
     "400C Energy",
-    "No page says; its media page is not readable by us",
-    "Other power providers, by its own account; none named",
+    "No page says: its media page as read on 22 September 2026 names none [S262]",
+    "Other power providers, by its own account; none named [S243]",
     "No page says",
     "No page says"
    ],
@@ -3552,18 +3578,18 @@
   "text": [
    [
     "Runs",
-    "One row reports a deployment in geothermal wells, in an abstract of a paper not yet given that names no operator, well or date [S389]. One developer reports tools that ran hot for long and names no maker [S385]. Two rows report tests that are not runs in a well [S388, S389]. For the rest, no page says."
+    "One row reports a deployment in geothermal wells, in an abstract of a paper not yet given that names no operator, well or date [S389]. One developer reports tools that ran hot for long and names no maker [S385]. Four rows report tests or demonstrations that are not runs in a geothermal well, GTO Technologies, GA Drilling, TerraWave Energy and Critical Energy, and one a pilot outside the United States, Eden GeoPower [S247, S292, S311, S388, S389]. For the rest, no page says."
    ],
    [
     "Customers and prices",
-    "Two rows name a customer on an open page, neither a paying customer in a geothermal well in the United States. No row gives a price or a unit of sale. For Hephae and 400C Energy part of the blank is of the second kind: their own pages are not readable by us."
+    "Two rows name a customer on an open page, neither a paying customer in a geothermal well in the United States. No row gives a price or a unit of sale. For Hephae the blank is of the second kind: its own site is not readable by us."
    ],
    [
     "People",
-    "Three filings and two investors' pages name officers and directors. Hephae's board changed between its two filings: of the four directors of 2024 three remain, and three joined by 2026 [S264, S263]. Eden GeoPower's lead investor's chief investment officer sits on its board, and it has filed no Form D since October 2023 [S247, S391, S393]. Rodatherm, a developer on the list, recorded over 325°F while drilling its pilot, completed it with Baker Hughes, and slates power for the first quarter of 2027 [S228, S230]."
+    "Three filings and two investors' pages name officers and directors. Hephae's board changed between its two filings: of the four directors of 2024 three remain, and three joined by 2026 [S264, S263]. Eden GeoPower's lead investor's chief investment officer sits on its board, and it has filed no Form D since October 2023 [S247, S391, S393]."
    ]
   ],
-  "source": "Sources: beside each cell; the filings and pages of each company [S263, S264, S247, S391, S392, S393, S241, S311, S256, S292].",
+  "source": "Sources: beside each cell; the filings and pages of each company [S263, S264, S247, S391, S392, S393, S240, S241, S311, S256, S262, S292].",
   "close": "The blanks are the diligence list, and they are of two kinds: where no page says, the question goes to the company; where a page is not readable by us, the answer may already be public."
  }
 }

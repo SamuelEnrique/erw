@@ -25,7 +25,7 @@ The Energy Research Warehouse (ERW) takes no side on any company or security nam
 | of it Fervo Energy's | 1,012.6† | USD million | `charts/geothermal_2026_rounds_class.csv` |
 | Fervo Energy's share of it, on unrounded sums | 53.3† | per cent | `charts/geothermal_2026_rounds_class.csv` |
 | the annex, shown apart | 357.9† | USD million | `charts/geothermal_2026_rounds_class.csv` |
-| in scope, with the reported tier (reported) | 2,032.3 | USD million | `charts/geothermal_2026_rounds_reported.csv` |
+| in scope with the 28th company, with the reported tier (reported; 1,969.3 for the 27) | 2,032.3 | USD million | `charts/geothermal_2026_rounds_reported.csv` |
 | raised or committed in the twelve months, in scope | 3,197.4† | USD million | `charts/geothermal_2026_capital_category.csv` |
 | under contract to named buyers | 1,204† | MW | `charts/geothermal_2026_contracts_buyers.csv` |
 | in operation at Fervo Energy on 30 September 2026 | 36 | MW | [S202] |
@@ -35,7 +35,7 @@ The Energy Research Warehouse (ERW) takes no side on any company or security nam
 
 Data: `charts/geothermal_2026_scope_counts.csv`
 
-**What the numbers mean.** Private money is the *first tier*: venture equity rounds and Form D offerings with a sum in US dollars on the round's own page or filing, each dollar once (page 12). Every sum is a floor: on Fervo's own round figure of about USD 1.2 billion its share is 57.5%† [S201]. With the reported tier the in-scope total is USD 2,032.3 million and Fervo's share 50.2% (reported; page 12). The megawatts under contract include Zanskar's 100 MW of hydrothermal power found by a new method; without it the sum is 1,104 MW†.
+**What the numbers mean.** Private money is the *first tier*: venture equity rounds and Form D offerings with a sum in US dollars on the round's own page or filing, each dollar once (page 12). Every sum is a floor: on Fervo's own round figure of about USD 1.2 billion its share is 57.5%† [S201]. With the reported tier and the 28th company the in-scope total is USD 2,032.3 million and Fervo's share 50.2% (reported; page 12); for the 27 alone it is USD 1,969.3 million (reported; page 3). The megawatts under contract include Zanskar's 100 MW of hydrothermal power found by a new method; without it the sum is 1,104 MW†.
 
 **For someone deciding.** Three facts and no view: where the money is (one developer), what has been measured (weeks of flow, and two accounts of one pilot), and what the share has traded at.
 
@@ -800,7 +800,7 @@ Data: `charts/geothermal_2026_tools_meets.csv`
 | surface power units | not a line of a well; no page says what a unit costs | developers below Fervo's scale; none named on its pages | binding contracts for 500 MW of turbines with Baker Hughes and Turboden | neither: the leader holds binding contracts for 500 MW of turbines with two majors |
 | exploration software and sites | not a line of a well; no page says what a prospect sells for | utilities and power buyers; Zanskar builds on its own finds | no page read says Fervo buys prospects from another company | neither: no page says the leader buys prospects |
 
-**The market in wells** (file `charts/geothermal_2026_wells_market.csv`). At the Department of Energy's USD 5 million a well, the 8 to 10 wells of a 50 MW block are 11.4%† to 18.2%† of the block's cost [S324, S14]. A federal report counts 87 new wells drilled (78) or spudded (9) in the country between early 2020 and September 2024 and 20 more approved, an average of 21 a year by its own sum on the total number of wells [S367]; the leader's whole book is 169 to 211 wells†.
+**The market in wells** (file `charts/geothermal_2026_wells_market.csv`). At the Department of Energy's USD 5 million a well, the 8 to 10 wells of a 50 MW block are 11.4%† to 18.2%† of the block's cost [S324, S14]. A federal report counts 87 new geothermal wells for power generation drilled (78) or spudded (9) in the conterminous United States between early 2020 and September 2024 and 20 more approved, an average of 21 a year by its own sum on the total number of wells [S367]; the leader's whole book is 169 to 211 wells†.
 
 **For someone deciding.** A rating is a claim until a driller names a run, and the temperature it must meet is the mud's, which a developer can lower. On the pages, the figures for a cooler sensor and for days saved are a developer's own cooling and learning; no page gives such a figure for a new product, and the one site where tools ran hot for long names no maker.
 
@@ -897,7 +897,7 @@ Data: `charts/geothermal_2026_conditions_sums.csv`
 | 16 bits at an assumed USD 50,000 a bit | 800,000 | 16.8 | 32.0 | 84.4 | 9.6 | 3.2 |
 | one logging service at USD 50,000 | 50,000 | 1.1 | 2.0 | 5.3 | 0.6 | 0.2 |
 
-**A purchase set against revenue.** Seven purchases of drilling technology companies by Helmerich & Payne and Nabors from 2017 to 2019 ran from USD 3.4 million to USD 179.0 million, median USD 47.9 million† [S376, S377, S378] (file `charts/geothermal_2026_tool_purchases.csv`). The pages give one purchase's price and that company's revenue: USD 74.3 million in cash, with up to USD 25.0 million more, for a company that brought its buyer USD 3.3 million of revenue from 2 June to 30 September 2017 [S376]. The rest is our sum. It is one purchase, of 2017, and not a rule: 7.4 times† that revenue at a yearly rate, the earnout left out; applied to the median price, revenue of USD 6.5 million† a year, which USD 252,000 a well (the model's USD 500 an hour for 21 days, a length of ours) pays at 26 wells† a year with every well won, a little over the country's recent count; a year's revenue equal to the price would take 190 wells† a year. Page 18 has the other sum, days saved times a rig's daily cost.
+**A purchase set against revenue.** Seven purchases of drilling technology companies by Helmerich & Payne and Nabors from 2017 to 2019 ran from USD 3.4 million to USD 179.0 million, median USD 47.9 million† [S376, S377, S378] (file `charts/geothermal_2026_tool_purchases.csv`). The pages give one purchase's price and that company's revenue: USD 74.3 million in cash, with up to USD 25.0 million more, for a company that brought its buyer USD 3.3 million of revenue from 2 June to 30 September 2017 [S376]. The rest is our sum. It is one purchase, of 2017, and not a rule: 7.4 times† that revenue at a yearly rate on 120 days (7.5 on 121, with both end days counted), the earnout left out; applied to the median price, revenue of USD 6.5 million† a year, which USD 252,000 a well (the model's USD 500 an hour for 21 days, a length of ours) pays at 26 wells† a year with every well won, a little over the country's recent count; a year's revenue equal to the price would take 190 wells† a year. Page 18 has the other sum, days saved times a rig's daily cost.
 
 **A developer with a plant, as the cost a kilowatt may bear.** The yearly cash of page 8, USD 631† a kilowatt on flat revenue, pays back the costs below; the leader expects USD 7,000 and targets USD 5,500 [S14].
 
