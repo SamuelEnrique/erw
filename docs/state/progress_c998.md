@@ -4,7 +4,7 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (10:55 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5 (`agent/aipower/aipower_v1_a.md`, `_b.md`, `_c.md`). Pass 2 is being gathered by three
+**If this window stops here:** (10:52 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5 (`agent/aipower/aipower_v1_a.md`, `_b.md`, `_c.md`). Pass 2 is being gathered by three
 agents, by `docs/state/c998/pass2.md`: parts `p2_plants`, `p2_startups`, `p2_permits` in `docs/state/c998/fills/`. When the three files are there: `combine.py partsheet PART` for each, a second reader on each
 (`docs/state/c998/marker.md`), `combine.py fill docs/state/c998/agent/aipower/gather2.json p2_plants p2_startups p2_permits`, a note `gather2_note.md`, `bash docs/state/c998/course.sh` (it makes the sheet), `combine.py join`
 for its marks, `cards.py merge` for the cards, the course again, `card_sources.py 2`, and the writer's mend task. Do not run `store.sh` again.
