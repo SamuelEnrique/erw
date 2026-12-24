@@ -86,3 +86,17 @@
 .np.look .brand-a [data-licenses] { max-width: none; columns: 3 300px; column-gap: 40px; font-size: 12px; line-height: 1.5; margin: 14px 0 22px; }
 /* ---- a page's row of views, where a tool draws it as filled boxes: the open one is ruled in cardinal */
 .np.look .brand-a h1 + div, .np.look .brand-a h1 + nav { margin-top: 14px; }
+/* ---- the charts in the paper's own colors: a fuel keeps one color on every page and on the map, and cardinal, ink, teal, plum and poppy
+   come before any tint of them. The map and the canvases read these from the root. */
+:root:has(.np.look), .np.look .brand-a {
+  --color-fuel-gas: #8C1515; --color-fuel-coal: #2E2D29; --color-fuel-nuclear: #620059; --color-fuel-wind: #175E54; --color-fuel-solar: #E98300; --color-fuel-hydro: #6FA097; --color-fuel-storage: #A3679C; --color-fuel-other: #A39C8F;
+  --chart-series-1: #2E2D29; --chart-series-2: #175E54; --chart-series-3: #E98300; --chart-series-4: #620059; --chart-series-5: #6FA097; --chart-series-6: #958F83; --chart-series-7: #A3679C; --chart-series-8: #C9BFAE;
+}
+/* ---- the price board: the tables' licenses stand at its foot */
+.np.look [data-board] > :has(> [data-licenses]) { order: 9; border-top: 1px solid var(--hair); margin-top: 24px; }
+/* ---- a tool's row of views drawn as buttons: ruled, and the open one in ink with a cardinal rule */
+.np.look .brand-a a.bg-accent[aria-current], .np.look .brand-a a[aria-current].text-white { background: none; color: var(--ink); font-weight: 600; border-color: transparent; border-bottom: 3px solid var(--cardinal); }
+/* ---- a tool's answer in a sentence is a standfirst everywhere, and the bars by year scroll inside their own frame on a phone (on the live page the
+   whole page moves sideways) */
+.np.look .brand-a p.font-serif.text-xl { font-weight: 400; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 62ch; }
+@media (max-width: 899px) { .np.look .brand-a figure[data-look="year-bars"] { overflow-x: auto; } }
