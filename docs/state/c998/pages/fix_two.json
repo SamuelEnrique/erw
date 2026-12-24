@@ -1,0 +1,309 @@
+{
+ "by": "proof reader, part two (rules, capital, investors, first, startups, buyers, believe, unknown, full, and their sources)",
+ "fixes": [
+  {
+   "key": "rules",
+   "before": "Approvals to connect datacenters of 75 MW or more",
+   "after": "Approvals for datacenters of 75 MW or more to draw grid power",
+   "why": "The pause held approvals to energize, not to connect. S94's page says it, and says that 75 MW is the threshold (page read again today)."
+  },
+  {
+   "key": "rules",
+   "before": "A bill filed there would bar permits, service and building for two years for datacenters",
+   "after": "A bill already filed would bar permits, electric service and building for two years for datacenters",
+   "why": "\"Filed there\" puts the filing after 12 January; Senate Bill 296 is filed [S461]."
+  },
+  {
+   "key": "rules",
+   "before": "In force; the 50 hours are under review",
+   "after": "In force; the agency is looking again at the 50 hours in a sister rule",
+   "why": "S682's review is of the sister rule for engines at large sources (40 CFR 63, subpart ZZZZ), not of the one in this row [S678]."
+  },
+  {
+   "key": "capital",
+   "before": "Twenty rounds in young firms made",
+   "after": "Twenty-one rounds in young firms made",
+   "why": "By the page's own criterion Mechademy's Series A of USD 9.5 million, told by the firm on 25 November 2026 [S747], belongs in. 21 rounds make 3,421.0; the first five make 2,625, 76.7 percent. The 3.4 billion and the 77 percent stand."
+  },
+  {
+   "key": "capital",
+   "before": "stand on a page of the firm, its investor or its counsel [a]",
+   "after": "stand on a page of the firm, a backer, a law firm or a founder's college [a]",
+   "why": "Antora's sum stands on the page of a fellowship and Amphiform's on that of an Oxford college [S628, S405]."
+  },
+  {
+   "key": "capital",
+   "before": "The 20 rounds leave out Crusoe, VoltaGrid, Redwood, Torus and Giga, whose sums are anticipated, signed, partly older or hold debt.",
+   "after": "The 21 rounds leave out Crusoe, VoltaGrid, Redwood, Torus and Giga, whose sums are anticipated, signed, partly older or hold debt, and a few whose page gives no month, sum or currency.",
+   "why": "The count, and what else is left out: Mavria and Parallax (no month of a round), Skeleton (no sum), ThinkLabs (no currency or day of its own)."
+  },
+  {
+   "key": "capital",
+   "before": "the partners' share is capped, and",
+   "after": "the partners' return is capped, and",
+   "why": "Their share is 49 percent; what is capped is the return, 6.35 percent [S165]."
+  },
+  {
+   "key": "capital",
+   "before": "It has the partners whole before the contracts of 12.5 years end [S165, S65].",
+   "after": "It has the partners whole before the 12.5-year contracts end, but after Socrates South's first ten years, if the count starts at the sale [S165, S65, a].",
+   "why": "Without the second half the picture reads safer than the edition does: year 11 lies past the ten years that cannot be cancelled."
+  },
+  {
+   "key": "investors",
+   "before": "Sources: pages of the companies, their investors, counsel, two universities and a laboratory, and one newspaper, beside each line.",
+   "after": "Sources, beside each line: pages of the companies, their investors, counsel and one supplier, three universities, a national laboratory and one newspaper.",
+   "why": "Counted: Oxford, Waterloo and Penn State [S405, S646, S626]; GE Vernova is a supplier [S621]."
+  },
+  {
+   "key": "investors",
+   "before": "The companies include small reactors and datacenter builders that are not among the 34 startups [a].",
+   "after": "The companies include makers of small reactors, solar firms and datacenter builders that are not among the 34 startups [a]. NVIDIA gets its shares in SB Energy only if that firm's public offering closes [S134].",
+   "why": "NVIDIA has paid half and holds no share yet, so the ninth company needs the word; Exowatt and SB Energy are solar firms."
+  },
+  {
+   "key": "investors",
+   "before": "build datacenters, store power and bend its use.",
+   "after": "build datacenters, store power and shift when it is used.",
+   "why": "\"Bend its use\" is not English a reader knows."
+  },
+  {
+   "key": "first",
+   "before": "Two forecast schedules; Corgi, by the press, sells cover for delay [S607, S467]",
+   "after": "Two forecast schedules [S607, S467]; Corgi, by the press, sells cover for delay",
+   "why": "The marks belong to Foresight and nPlan; neither page speaks of Corgi, which only the press tells of."
+  },
+  {
+   "key": "startups",
+   "before": "\"Series F, USD 3,900 million, first closing\"",
+   "after": "\"Series F, first closing of an anticipated USD 3,900 million\"",
+   "why": "The release says \"initial closing of its anticipated\" sum [S117]; the row read as if it were in."
+  },
+  {
+   "key": "startups",
+   "before": "What does a site earn for bending?",
+   "after": "What is a site paid for drawing less?",
+   "why": "\"Bending\" is a word of the trade that the page does not explain."
+  },
+  {
+   "key": "startups",
+   "before": "\"Oracle, Vantage\", \"USD 1,000 million",
+   "after": "\"Oracle; Vantage, by a complaint in court\", \"USD 1,000 million",
+   "why": "Neither page cited names a customer (both read again today). Oracle stands in VoltaGrid's own release [S278], Vantage's two campuses in the suit against both [S482]."
+  },
+  {
+   "key": "startups",
+   "before": "[S593, S336, S205]",
+   "after": "[S593, S336, S205, S278, S482]",
+   "why": "The marks for the two customers."
+  },
+  {
+   "key": "startups",
+   "before": "substantial doubt that it can go on, and a customer sues over fires, which it disputes",
+   "after": "substantial doubt that it can stay in business, and a datacenter owner sues over four fires, a claim it disputes",
+   "why": "S28 calls Chirisa the owner of the datacenter; \"which it disputes\" hung on the fires."
+  },
+  {
+   "key": "startups",
+   "before": "\"Ran a factory for eight months, by its release\", \"What do they earn",
+   "after": "\"Kept a factory running through eight months of a utility outage, by its release\", \"What do they earn",
+   "why": "It did not run the factory: it powered it [S316]."
+  },
+  {
+   "key": "startups",
+   "before": "\"Ran a factory for eight months, by its release\", \"A datacenter customer",
+   "after": "\"Kept a factory running through eight months of a utility outage, by its release\", \"A datacenter customer",
+   "why": "The same in the table of early firms."
+  },
+  {
+   "key": "startups",
+   "before": "\"Jupiter Power, Energy Vault\"",
+   "after": "\"Jupiter Power, Energy Vault, RWE\"",
+   "why": "Doubt settled: Peak's own page of its factory says \"customer agreements with Jupiter Power, Energy Vault and RWE Americas\" [S348], read again today. The two pages cited do not name them."
+  },
+  {
+   "key": "startups",
+   "before": "[S592, S39]",
+   "after": "[S592, S39, S348]",
+   "why": "The mark for the customers."
+  },
+  {
+   "key": "startups",
+   "before": "Crusoe, reserved; Great River Energy, a pilot",
+   "after": "Crusoe, reserved; a first pilot, in Minnesota",
+   "why": "Name cut: neither S222 nor S137 names Great River Energy (both read again today). S222 tells of a first commercial pilot in Minnesota."
+  },
+  {
+   "key": "startups",
+   "before": "In are the private young firms found whose pages give at least four of seven facts. Beebop, which pools spare power near a site, was found late and stands only in the table of early firms.",
+   "after": "The 34 are the private young firms found whose pages tell at least four of seven facts about them. Beebop, which pools the spare power of batteries and industrial sites, and Foresight Works, which forecasts building schedules, stand only in the table of early firms.",
+   "why": "The first sentence is no English. Foresight Works is not among the 34 either. S540 does not say \"near a site\"."
+  },
+  {
+   "key": "startups",
+   "before": "is below USD 50 million, a line drawn here [a].",
+   "after": "is below USD 50 million, a line drawn here, and it is not about to list [a].",
+   "why": "The edition's rule; without it ZincFive, with 34.5 million of notes, would belong here."
+  },
+  {
+   "key": "startups",
+   "before": "Eight of the 34, each by its own page or an investor's.",
+   "after": "Eight of the 34, each by its own page, an investor's or, for Mainspring, a state agency's.",
+   "why": "S624 is the California Energy Commission's report."
+  },
+  {
+   "key": "buyers",
+   "before": "and two contracts over 1 GW name no buyer",
+   "after": "and two deals over 1 GW name no buyer",
+   "why": "Liberty's 1,200 MW is a development agreement; its supply contracts were not signed [S85]."
+  },
+  {
+   "key": "buyers",
+   "before": "agreed; supply contracts still to sign in October [S85]",
+   "after": "agreed; in October the supply contracts were still to be signed [S85]",
+   "why": "As it stood it could be read as contracts due in October."
+  },
+  {
+   "key": "buyers",
+   "before": "at least, on 7 April 2026 [S68]",
+   "after": "at least, on 7 April 2026, by a complaint in court [S68]",
+   "why": "The figure is the plaintiffs', as the court set it out, not a finding."
+  },
+  {
+   "key": "believe",
+   "before": "and Solaris' customers owe half or more of the revenue left [S112]",
+   "after": "and three of Solaris' customers would owe half or more of the revenue left if they ended early [S112]",
+   "why": "It holds for the three filed contracts; October's does not tell, and nothing is owed today."
+  },
+  {
+   "key": "believe",
+   "before": "Ten of 15 contracts do not tell [a].",
+   "after": "Ten of the 15 contracts do not say what a leaving buyer owes [a].",
+   "why": "Clipped: \"do not tell\" what?"
+  },
+  {
+   "key": "believe",
+   "before": "Twenty rounds in the year made USD 3.4 billion [a].",
+   "after": "Twenty-one rounds in the year made USD 3.4 billion [a].",
+   "why": "As on the page capital."
+  },
+  {
+   "key": "unknown",
+   "before": "Five answers are due by 1 January 2027",
+   "after": "Six answers are due by 1 January 2027",
+   "why": "The five rows held six: Kilby and Liberty shared one."
+  },
+  {
+   "key": "unknown",
+   "before": "\"text\": \"Kilby's decision to invest [S176], and Liberty's first supply contract, about 500 MW [S85]\", \"kind\": \"decision\"}",
+   "after": "\"text\": \"The decision to invest in Kilby [S176]\", \"kind\": \"decision\"}, {\"from\": \"2026-12-31\", \"to\": \"2026-12-31\", \"when\": \"By the end of 2026\", \"text\": \"Liberty's first supply contract, about 500 MW [S85]\", \"kind\": \"decision\"}",
+   "why": "Two companies, two answers: one row each, so that the drawing shows the six of the headline."
+  },
+  {
+   "key": "unknown",
+   "before": "built and ready [S470]",
+   "after": "built and ready [S470, a]",
+   "why": "The day is computed from the order's term of one year."
+  },
+  {
+   "key": "unknown",
+   "before": "The buyer altogether",
+   "after": "Any word of who the buyer is",
+   "why": "\"The buyer altogether\" is not clear beside the row above it."
+  },
+  {
+   "key": "unknown",
+   "before": "What only a newspaper reported is said to be so, and carries no figure: the pause at Monarch,",
+   "after": "What only a newspaper reported is said to be so and carries no figure, unless a trade page could be opened, as on the cost of delay and ThinkLabs' round [S745, S748]. So it is with the pause at Monarch,",
+   "why": "As written it is not true: two trade pages stand with their figures."
+  },
+  {
+   "key": "sources",
+   "before": "{\"id\": \"S280\", \"title\"",
+   "after": "{\"id\": \"S278\", \"title\": \"VoltaGrid Collaborates with Oracle to Power Next-Gen AI Data Centers\", \"publisher\": \"VoltaGrid\", \"url\": \"https://voltagrid.com/voltagrid-collaborates-with-oracle-to-power-next-gen-ai-data-centers\"}, {\"id\": \"S280\", \"title\"",
+   "why": "New mark in startups (VoltaGrid's customer)."
+  },
+  {
+   "key": "sources",
+   "before": "{\"id\": \"S350\", \"title\"",
+   "after": "{\"id\": \"S348\", \"title\": \"Peak Selects Sacramento to Build America's First Sodium-Ion Grid Storage Factory\", \"publisher\": \"Peak Energy\", \"url\": \"https://peakenergy.com/news/latest/gigafactory-announcement\"}, {\"id\": \"S350\", \"title\"",
+   "why": "New mark in startups (Peak's customers)."
+  },
+  {
+   "key": "sources",
+   "before": "\"publisher\": \"crusoe.ai\"",
+   "after": "\"publisher\": \"Crusoe\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "page on Radiant\", \"publisher\": \"dcvc.com\"",
+   "after": "page on Radiant\", \"publisher\": \"DCVC\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "Series A of Emerald AI\", \"publisher\": \"dcvc.com\"",
+   "after": "Series A of Emerald AI\", \"publisher\": \"DCVC\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "Series D of Radiant\", \"publisher\": \"dcvc.com\"",
+   "after": "Series D of Radiant\", \"publisher\": \"DCVC\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "\"title\": \"labusinessjournal.com: page \\\"turbine tech firm arbor lands 55 million series a\\\", read 24 December 2026\", \"publisher\": \"labusinessjournal.com\"",
+   "after": "\"title\": \"Los Angeles Business Journal, on Arbor's Series A, read 24 December 2026\", \"publisher\": \"Los Angeles Business Journal\"",
+   "why": "The title was made from the web address."
+  },
+  {
+   "key": "sources",
+   "before": "\"publisher\": \"lowercarbon.com\"",
+   "after": "\"publisher\": \"Lowercarbon Capital\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "\"publisher\": \"activatecap.com\"",
+   "after": "\"publisher\": \"Activate Capital\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "\"publisher\": \"vantage-dc.com\"",
+   "after": "\"publisher\": \"Vantage Data Centers\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "\"publisher\": \"pscdocs.utah.gov\"",
+   "after": "\"publisher\": \"Torus, in the docket of the Public Service Commission of Utah\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "\"publisher\": \"gigaenergy.com\"",
+   "after": "\"publisher\": \"Giga Energy\"",
+   "why": "A web address is not a publisher's name."
+  },
+  {
+   "key": "sources",
+   "before": "\"publisher\": \"Critical Energy, listing a press headline\"",
+   "after": "\"publisher\": \"Critical Energy\"",
+   "why": "A note, not a name; the title holds it already."
+  }
+ ],
+ "doubts": [
+  "sums.md needs a line for the 21 rounds: 3,411.5 for the 20, and Mechademy's 9.5 [S747] makes 3,421.0; the first five 2,625 (Valar 1,000, Form 750, Antora 550, Reverion 175, Emerald 150), 76.7 percent. Mechademy says that the round closed \"earlier this year\", and gives no month for the closing, only the day it was told. If that shuts it out, keep twenty: the sum and the percent do not move.",
+  "about.unknown says \"fifteen dates on a line\": with Kilby and Liberty apart there are sixteen rows. Not in my keys, so not changed.",
+  "The names of Crusoe's customers (Cognition, Figure, Perplexity), Paces' (Qcells, Demeter Land Development, onCORE Origination) and Peak's stand word for word on S117, S307 and S348, read again on 24 December 2026, but their sentences are not in the store. Paces' are people quoted as users; whether they pay is not told.",
+  "Emerald AI: \"NVIDIA, a partner\" is right [S643, S644], and NVIDIA is an investor too [S645]. The rung rests on its founder's word.",
+  "Skeleton stands among the seven \"at work in a datacenter\" by its own word alone, with no site and no customer named, and Giga by sites that no page says are for AI. The rows say so; the headline cannot.",
+  "Investors counted again: NVIDIA 9, Lowercarbon 6, Valor 4, ten others 3. Spark would have four with Giga, but Giga's page says only \"Spark\", so it stays at three.",
+  "TAR's round of USD 120 million is counted, but its month stands only in a link's address on its page [S126].",
+  "The 75 MW of the first stop stands on S94's page, not among the store's words for it."
+ ]
+}

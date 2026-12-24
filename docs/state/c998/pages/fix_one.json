@@ -1,0 +1,247 @@
+{
+ "by": "second reader of part one (chain 998, session 42121)",
+ "fixes": [
+  {
+   "key": "niche",
+   "before": "or when the grid is two to four years away",
+   "after": "or when the grid is two to six years away",
+   "why": "The headline held only for the first red bar (25 to 50 months). Done again from the inputs the bars are 25.2 to 49.7, 37.2 to 55.7 and 55.2 to 73.7 months, so the drawing runs from two years to a little over six; an order placed now needs three to nearly five."
+  },
+  {
+   "key": "niche",
+   "before": "away on the day he orders [S190, a].\"",
+   "after": "away on the day he orders small engines, built in 12 to 18 months [S190, a].\"",
+   "why": "25 to 50 holds only for that building time; the other two bars are longer."
+  },
+  {
+   "key": "niche",
+   "before": "The governor of Texas had approvals paused for the grid and then for air permits; both have resumed [S94, S6].",
+   "after": "In Texas the governor had approvals paused; air permits are issued again, and the grid takes loads that need no further study [S94, S6].",
+   "why": "'Both have resumed' says too much: ERCOT resumes only for base load that passed its check [S6], as the date row of 18 December says itself."
+  },
+  {
+   "key": "niche",
+   "before": "A federal court held, on the facts as alleged, that xAI's trailer turbines in Mississippi are not mobile sources [S68].",
+   "after": "A federal court held, on the facts as alleged, that xAI's trailer turbines are not mobile sources [S68].",
+   "why": "Shorter, to keep the block within 70 words with the correction above; the date row names Mississippi."
+  },
+  {
+   "key": "niche",
+   "before": "Socrates South in Ohio, built for a Meta affiliate, goes into service [S65]",
+   "after": "Socrates South in Ohio, built for a Meta affiliate, goes into service [S65, S285]",
+   "why": "Williams' filing, as the store quotes it, does not name Meta; the Ohio board does."
+  },
+  {
+   "key": "wait",
+   "before": "With chips standing idle, a few months of delay cost a computing seller as much as a plant; a landlord needs one to three years",
+   "after": "While chips stand idle, a few months of delay cost as much as a plant; for a landlord it takes one to three years",
+   "why": "'A landlord needs one to three years' does not say of what; 2.6 to 4.1 and 4.2 to 6.6, and 13 to 32 months, done again and right."
+  },
+  {
+   "key": "wait",
+   "before": "about USD 8.6 million a megawatt a year [S54, a]",
+   "after": "about USD 8.6 million a megawatt a year, before every cost of the computing [S54, a]",
+   "why": "The report's table says what this count leaves out; the page said it for EBITDA only."
+  },
+  {
+   "key": "wait",
+   "before": "His lease is not cancelled by a late grid. It starts later, so he loses only what the years of delay are worth, and he waits 13 to 32 months for that to equal a plant [a]. Both rents are taken whole, with nothing off for the plant's fuel and upkeep. Where he bears those, the wait must be longer.",
+   "after": "His lease is taken as kept. It only starts later, so he loses what the delay is worth, and 13 to 32 months of it equal a plant [a]. Some tenants may leave sooner: Anthropic may drop a phase at Riot's site once it is 270 days late [S545]. Both rents are taken whole; where he pays for fuel and upkeep, the wait must be longer.",
+   "why": "'Not cancelled by a late grid' is false as a fact: the page on who pays shows tenants who may leave after 270 days or buy the building after 365. It is an assumption of the sum."
+  },
+  {
+   "key": "wait",
+   "before": "waits over 15 months before its new lines are even proposed",
+   "after": "waits over 15 months before any new line it needs goes for approval",
+   "why": "The plan with the lines is published on 6 March 2028 (14.4 months); 10 April (15.5) is the board's approval [S11]. And not every load needs a line."
+  },
+  {
+   "key": "wait",
+   "before": "[\"red-ring\", \"A date set for the study\"]",
+   "after": "[\"ring\", \"A date set for the study\"]",
+   "why": "The rows carry 'ring'; the legend named another mark."
+  },
+  {
+   "key": "sellers",
+   "before": "Solaris, the largest early seller, has 400 left and is in talks over them [S38].",
+   "after": "Solaris has 400 of its 3,600 left and is in talks over them [S38].",
+   "why": "In this page's own drawing VoltaGrid (5,800) and Williams (5,088) are larger than Solaris (3,600)."
+  },
+  {
+   "key": "sellers",
+   "before": "Each line is one seller's own count, at its own date; the lines are not to be added.",
+   "after": "Each line rests on one seller's own figures, at its own date; the lines are not to be added.",
+   "why": "5,800, 5,088 and 950 are our sums, which no seller gives."
+  },
+  {
+   "key": "sellers",
+   "before": "More promised than the engines it names: 1,200 MW to an AI lab and 400 reserved by Vantage",
+   "after": "More promised than the engines it names: 1,200 MW to an AI lab, by a development agreement, and 400 reserved by Vantage",
+   "why": "No supply contract is signed for the 1,200 [S85]; sums.md says so and the page did not."
+  },
+  {
+   "key": "sellers",
+   "before": "Several hundred of these are in advanced talks [S751, S73, a]",
+   "after": "It is in advanced talks over several hundred megawatts [S751, S73, a]",
+   "why": "The seller does not say that the talks are over these 590 megawatts [S73]."
+  },
+  {
+   "key": "sellers",
+   "before": "and plans for 2.1 GW a year [S596, S46]",
+   "after": "and plans for 2.1 GW a year in 2028 [S596, S46]",
+   "why": "The date was lost: without it the 2.1 GW reads as today's."
+  },
+  {
+   "key": "sellers",
+   "before": "A new order for a large machine is taken for 2029 at the earliest, and more often for 2030 to 2032",
+   "after": "Makers name 2029 to 2032 for new orders of large machines, and most of them 2030 or later",
+   "why": "Caterpillar's words are 'as far out as 2029': the furthest date, not the earliest [S750]."
+  },
+  {
+   "key": "sellers",
+   "before": "as a trade magazine quotes its call [S750]",
+   "after": "\\\"as far out as 2029\\\", as a trade magazine quotes its call [S750]",
+   "why": "The same: the bar must not read as a first date."
+  },
+  {
+   "key": "sellers",
+   "before": "It calls its smaller turbines sold out so far ahead, and gives no year [S72].",
+   "after": "It says that its smaller turbines are sold out far ahead, and gives no year [S72].",
+   "why": "No person would write 'sold out so far ahead'."
+  },
+  {
+   "key": "sellers",
+   "before": "MW of load; part was sold before [S596, a]",
+   "after": "all installed by mid-2028; the MW are load, and part was sold before [S596, a]",
+   "why": "The column promises what the date is, and this row did not tell it."
+  },
+  {
+   "key": "sellers",
+   "before": "To serve 500 MW without the grid, a buyer must order 597 MW of engines, or up to 850 of turbines",
+   "after": "By an engine maker's sums, serving 500 MW without the grid takes 597 MW of engines, or 775 to 850 of turbines",
+   "why": "A seller's sum, which favours his own machine, stood in the headline as a fact."
+  },
+  {
+   "key": "late",
+   "before": "No claim for that. For other delays: damages, rent credits, self-help, and no exit [S134]",
+   "after": "No claim for that. For other delays: damages, rent credits and the right to do the work itself, but not to leave over a missed building date [S134]",
+   "why": "'No exit' is too much: either side may end the lease over early steps, as the page says below. 'Self-help' is a lawyer's word."
+  },
+  {
+   "key": "late",
+   "before": "had sent Jupiter's developer a force majeure notice over late power, and called the project on schedule.",
+   "after": "had sent Jupiter's developer a force majeure notice over late power, while calling the project on schedule.",
+   "why": "As it stood, the press seemed to call it so."
+  },
+  {
+   "key": "late",
+   "before": "Against it, a European site executive told the same study: \\\"Most of the time, all of those compensations never get paid\\\" [S745].",
+   "after": "Yet the money may never change hands. \\\"Most of the time, all of those compensations never get paid\\\", a European site selection executive told the same study [S745].",
+   "why": "'Against it' had nothing to stand against."
+  },
+  {
+   "key": "map",
+   "before": "Site by site, ten places here are shown running in whole or in part",
+   "after": "Line by line, ten entries here are shown running in whole or in part",
+   "why": "One of the ten is Equinix with 19 datacenters."
+  },
+  {
+   "key": "trends",
+   "before": "Four turbines ran on 1 December. By a later fact sheet, which said the third quarter, it is late [S433, S424, S731]",
+   "after": "Four turbines ran on 1 December, and Epoch AI expects all of it about three months later. By a later fact sheet, which said the third quarter, it is late [S433, S424, S731]",
+   "why": "The one outside reading puts it past its first promise, a week before that promise ends; the row left it out."
+  },
+  {
+   "key": "trends",
+   "before": "Where a date slipped, the machine, the permit or the money was missing",
+   "after": "Where a date slipped or is still open, the machine, the permit or the money was missing",
+   "why": "Jupiter stands in the table and is not told of as late."
+  },
+  {
+   "key": "trends",
+   "before": "A line can still take most of a year: Jupiter's",
+   "after": "Approval of a line can still take most of a year: Jupiter's",
+   "why": "The line is approved, not built [S470]."
+  },
+  {
+   "key": "trends",
+   "before": "[\"The machine\", \"Matador, Texas\"",
+   "after": "[\"The machine, put off by the buyer\", \"Matador, Texas\"",
+   "why": "Fermi itself moved the pick-up of the leased units [S47]; no maker was late."
+  },
+  {
+   "key": "cost",
+   "before": "A megawatt costs USD 0.6 million as a bare machine, about 1.5 as a gas plant and 3 or more with a pipeline",
+   "after": "A megawatt costs USD 0.6 to 1.25 million as a bare machine, 1.4 to 2 as a gas plant and over 3 with a pipeline",
+   "why": "The drawing's own rows: machines at 0.60 and 1.25, gas plants at 1.4 to 2.0. The headline took the lowest of the first and the middle of the second."
+  },
+  {
+   "key": "cost",
+   "before": "they fall into line, and fuel cells stand highest at 5.70 [S98, a].",
+   "after": "they fall into line, and the one fuel cell plant stands highest at 5.70 [S98, a].",
+   "why": "One plant, by its owner's plan."
+  },
+  {
+   "key": "cost",
+   "before": "is the rest: foundations, switchgear, pipes, controls and the work [S231, S73, a].",
+   "after": "is roughly the rest of the plant, which ProPetro's figure takes in [S231, S73, a]. Solaris names transformers, switchgear and batteries among such parts [S112].",
+   "why": "No source lists foundations, pipes, controls or the work; ProPetro says only that its figure includes the balance of plant."
+  },
+  {
+   "key": "cost",
+   "before": "USD. The low end is a load at full power all year, the high end one at 80 percent.",
+   "after": "USD. In our sums the low end is a load at full power all year, the high end one at 80 percent.",
+   "why": "Not true of Socrates South, whose two ends are two sizes of the plant."
+  },
+  {
+   "key": "return",
+   "before": "instead of over the 14 months before, it gives 14.7 [a].",
+   "after": "instead of over the 14 months before, it gives about two points more [a].",
+   "why": "14.647 by my own code, so 14.6 and not 14.7: 14.65 was rounded twice, and the sum run on the page will show 14.6. check.py does not hold 14.6 until sums.md says it, so the words tell the step instead."
+  },
+  {
+   "key": "return",
+   "before": "Assumed: the billion is rounded in the filing. Each USD 50 million",
+   "after": "Assumed: a cost of exactly one billion, which is how the filing rounds it. Each USD 50 million",
+   "why": "What is assumed was not said."
+  },
+  {
+   "key": "compare",
+   "before": "The terms run from a bridge of up to 5 years to 20 [S190, S34].",
+   "after": "The terms run from a bridge of up to 5 years to 20 [S187, S34].",
+   "why": "The five years stand in the city's release [S187]; ERock says 'multiple years'."
+  },
+  {
+   "key": "compare",
+   "before": "MZX Tech, wholly owned by SpaceX, which holds 49.9 percent [S188, S112]",
+   "after": "MZX Tech, wholly owned by SpaceX; it also holds 49.9 percent of the venture that sells to it [S188, S112]",
+   "why": "49.9 percent of what, and whose, was not told."
+  },
+  {
+   "key": "compare",
+   "before": "10, 5, \"A Meta affiliate\", ",
+   "after": "10, 5, \"A Meta affiliate [S285]\", ",
+   "why": "The filing does not name Meta, as the store quotes it; the Ohio board does."
+  },
+  {
+   "key": "compare",
+   "before": "Stateline's first three years protect an owner best: all the revenue left is due [S112].",
+   "after": "Of the fees that are filed, Stateline's first three years protect an owner best: all the revenue left is due [S112].",
+   "why": "Socrates' ten years 'noncancellable', in the table above, would protect him longer."
+  },
+  {
+   "key": "exit",
+   "before": "whether the upkeep it paid for was done",
+   "after": "whether the upkeep it had approved money for was done",
+   "why": "The bureau approves the money; it does not pay [S588]."
+  }
+ ],
+ "doubts": [
+  "compare: 'ten of 15 signed contracts' counts Liberty's 1,200 MW, a development agreement whose supply contracts were still to be signed [S85]. 'Fifteen deals' would be exact; the word contracts also stands in niche and believe, so it is left to the lead.",
+  "wait: CoreWeave's 8.6 and 5.3 million are a megawatt of 'active power', which its release does not define [S54]; the plant is counted for each megawatt of critical computing load [S220, S410]. If active power counts the whole site, the months should be shorter by about a quarter.",
+  "niche: the bar 'built in 24 months' is a case. The only later word of the same maker is 18 months to installed for Bryant Ranch, part of it sold before [S596]; the row says that it is a case.",
+  "cost: ERock's prospectus gives one plant's step from machine to plant: 366 MW of generators sold to a regional utility for USD 290 million, 0.79 a megawatt [S190], against 1.51 for McCloud whole [S187]. That the two are one plant is inferred, so it is not written in.",
+  "map: the store also has about 150 MW of fuel cells at US datacenters in mid-2026, an estimate of the report Earthjustice published [S550]. 'The one national count of what runs' holds for all kinds of plant together, and not for fuel cells alone.",
+  "sums.md tells 14.65 as 14.7; by the same method the rate is 14.647, so 14.6. The infra edition prints whole numbers and is not touched."
+ ]
+}

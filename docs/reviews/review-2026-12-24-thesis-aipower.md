@@ -1,76 +1,73 @@
 # Power for AI datacenters that does not wait for the grid: is the thesis ready?
 
-Chain 998, 24 December 2026. Internal. Reading time: about four minutes.
+Chain 998, second window, 24 December 2026. Internal. Reading time: about four minutes. This replaces the page of the morning; the older one is in the history of this file.
 
 ## The answer
 
-**Good enough to show, not at your bar of 8.** Three strangers read the last version, each alone. All three would show it and pay for one copy; none would sign for a year of it as it stands.
+**Yes to show, still not your 8.** The corrected report scored 7, 7.5 and 7.5 from three fresh strangers, and all three would show it. Cutting it into three short editions did not raise the scores: the best short one ties the long report, and the seed edition fell below 7.
 
-| Version | Seed investor | Growth infrastructure investor | Energy lead of an AI lab |
-|---|---|---|---|
-| 1 | 6.5 | 6.5 | 6.5 |
-| 2 | 6.5 | 6.5 | 6.5 |
-| 3 | 6.5 | 6.5 | 6.5 |
-| 4, the last | **7, show** | **7.5, show** | **7, show** |
-| What they would pay for version 4 | about USD 2,500 | USD 3,000 to 5,000 | USD 3,000 to 5,000 |
+| What was read | Reader | Scores | Would show it | Would pay for one copy |
+|---|---|---|---|---|
+| The report, `aipower_v4_after.md` | one of each kind | 7 seed, 7.5 infrastructure, 7.5 AI lab | 3 of 3 | USD 2,000 to 5,000 |
+| Short edition, infrastructure investor | two infrastructure investors | 7 and 7.5 | 2 of 2 | USD 750 to 1,000 |
+| Short edition, AI lab's energy lead | two energy leads | 7 and 6.5 | 1 of 2 | about USD 500 |
+| Short edition, seed investor | two seed investors | 6.5 and 6.5 | 0 of 2 | nothing as it stands; USD 300 to 500 once mended |
 
-New readers every time, so a score is of the version and not of its progress. Four passes were the limit, so there is no fifth.
+The strangers are model readers with a brief, each new and alone. They are not customers, and the prices are their guesses.
 
-**Which file to open:** `docs/state/c998/agent/aipower/aipower_v4_after.md`. It is version 4 with the last readers' main faults put right. A second reader checked every changed line and named twelve more points, all taken in. No stranger has scored it. The scored text is `aipower_v4.md` beside it. **Do not show versions 1 to 3:** they cite sites whose terms bar automated readers.
+**What to open first:** `docs/state/c998/editions/lab_after.md`, seven pages. It answers a question I had not found answered anywhere: who can still sell power, and by when.
 
-## What it says
+## The files
 
-A gas plant beside a datacenter is a bet on the day the grid arrives. If the plant is worth nothing on that day, the rent earned earlier covers its cost only when the grid is 25 to 50 months away at the order, for small engines, and 55 to 74 months for an order the size of Wärtsilä's 790 MW in Texas. One Texas utility's past median wait was 22.6 months. So the thesis holds only where the wait is long, and the report says so.
+- **The three editions, mended after their scores:** `seed_after.md`, `infra_after.md` and `lab_after.md` in `docs/state/c998/editions/`. Seven pages each. No stranger has scored these copies. The scored texts and the six verdicts are beside them.
+- **The best version as composed pages:** `docs/state/c998/pages/on-site-power-for-ai-datacenters.pages.json`, 20 pages, 248 sources, one claim and one drawing a page, in the shape of the geothermal file, with a new page for who can still sell. Two second readers put 88 lines right, the front headline among them. Nobody has drawn it yet: the file is checked for shape, sources and figures, and never seen on a screen. No stranger has scored it.
+- **The long report:** `docs/state/c998/agent/aipower/aipower_v4_after.md`, unchanged since it was scored. Some of its lines are now known to be wrong (below), so show the editions or the pages before it.
 
-What the readers called strong, and had not seen elsewhere:
+## What is new since this morning
 
-1. **Who pays when the grid is late**, clause by clause from filed leases. One landlord signed it both ways.
-2. **Twelve dated promises** against what the same firm says now: two kept or beaten, five late, five not yet due.
-3. **Seven open problems**, each with what would leave no company in it.
+1. **Who can still sell.** Solaris has sold about 3,100 MW of the 3,500 it expects by the end of 2029, and the rest is in talks. ProPetro's filings show about 590 MW beyond its contracts, due by late 2028. Large makers take orders for 2029 to 2032. Both AI lab readers asked for this.
+2. **A plant owner's return from a filing.** Williams' Socrates South: 15 to 18 percent a year over ten years before running costs, 13 to 15 if they take an assumed tenth. One plant, and the title says so.
+3. **Used turbines, told rightly.** We had said that nobody vouched for the condition of the Puerto Rico machines. The contract lists 15 inspection reports and a repair promise stood behind it. Both seed readers caught it by reading our own source.
+4. **What runs in the country.** No official count exists: the federal form asks nothing of a plant with no grid tie. We could document 914 MW at five places on different days. A seller of a tracker counts about 2 GW at four projects.
+5. **Federal air rules, eleven more states and lead investors.** A temporary turbine may stay 24 months under a rule now in court, and still needs its permit. Only New Hampshire and West Virginia say in words that another firm's plant may serve a site with no grid tie, among the eleven added. Of 31 young firms whose last round was looked up, 27 have a named lead.
 
-It covers 34 startups (seven show something running at a datacenter), 20 rounds that make USD 3.4 billion, and 13 investors who stand in three or more of the companies.
+This window added 260 facts to the store, and a second reader marked each one: 59 were wrong as first written, and were written again or left out.
 
 ## Why it is not an 8
 
-- **Texas.** The state stopped datacenter approvals from August to December 2026. Two of our own sources say so and version 4 did not. Put right in the corrected copy.
-- **The build time.** The headline took a small-engine maker's 12 to 18 months of June. In December the same maker said it is committed into early 2028. Put right in the corrected copy.
-- **Used machines.** We showed one asking price of twenty, the dearest, and missed a second sale, of never-fired machines, in an SEC filing. Put right in the corrected copy.
-- **Still missing:** a count of what runs in the whole country; federal air rules for temporary turbines; states beyond four; lead investors of the small rounds; SpaceX's plant at Starbase; the project loan for the New Albany campus.
-- **Dense.** Each reader skipped the sections written for the other two. The corrected copy says on its first page who should read what. Three short reports from the one store may sell better than one long one.
-
-## The fault you should know of
-
-**At 14:03 UTC today I found that we had read and cited sites whose terms bar automated readers.** You forbade that in the task. The page reader checks robots files, not terms, and nobody had looked. By then three versions had been scored on them.
-
-- 56 of version 4's sources stood on such sites, many of them the startups' own.
-- They are gone from the store, the report, its figures and its charts. Where an open page said the same, it took their place and a second reader checked it.
-- What it cost: the price and 15-year term of the Bryant Ranch contract, the size of Mainspring's deal with the utility AEP, a survey on insurance cover, and the own pages of more than a dozen startups, now told by their investors and partners.
-- About 48 sites show no terms page to our reader. They stay. That is a limit of the check.
-- Early working papers of this chain, on this branch, still quote closed pages: 123 files, 126 addresses.
+- **It takes no side.** Three of the six edition readers asked what to back first, and a fourth what to sign. You asked for no advice, so they get evidence for and against. This is the largest thing between the text and an 8, and it is your choice.
+- **One sum has a soft input.** The pages count a computing seller's wait on CoreWeave's revenue for a megawatt of "active power", which CoreWeave does not define. If it means the whole site, those months are about a quarter too long. The page says so.
+- **No prices for the open problems.** Nobody publishes what a buyer would pay for late-grid cover or a guarantee on used turbines, or how many buyers there are.
+- **"Not found" and "not disclosed" tire the reader.** The mended copies have fewer.
 
 ## For your ruling
 
-1. **Is 7, 7.5 and 7 good enough to show to an investor you know?** I would show the corrected copy to one friendly investor and ask what they would cut. I would not sell it yet.
-2. **Eight other niches' stores hold addresses on closed sites**, as they stand on this branch: uranium 18, geothermal 16, curtailment 14, LNG 11, queue 7, time to connect 7, coal 2, EV charging 1. I changed none. Most are startups' own sites, which nobody had listed before today. Should each be cleaned before it is shown? The check is ready: `docs/state/c998/closed.py scan FILE`.
-3. **Project Jupiter's own site**, where Oracle speaks, shows no terms, while oracle.com bars automated readers. We kept it, named as Oracle's word. Say if it should go.
-4. **The working papers that quote closed pages:** leave them as the record, or take the quoted words out? `closed.py scrub` does that and keeps the addresses. I ran it on nothing.
-5. **Facts only the press has** cost points again: rounds of Mainspring, Rune and Arbor, and COLOSSUS II's grid connection of November. Your rule keeps their figures out.
+1. **May an edition take a side,** marked as the ERW's reading and not as advice?
+2. **Which form goes on:** the pages, the short editions or the long report? I would go on with the pages, and with the infrastructure edition as the one to print. I would drop the seed edition as a thing to sell.
+3. **STL Partners** sells its research and allows "personal use" only. I closed it. GE Vernova, Wärtsilä, Nscale and DCVC limit reuse too, but bar no automated reader and tell of their own business; I kept them. Is that the right line?
+4. **Paces** forbids "data mining" in its terms, and Lux and Navitas ask for written consent before their words are reused, as DCVC does. I kept the facts and quote none of their pages at length. Say if they should go.
+5. **This morning's five questions still stand:** whom to show it to, the eight other niches with closed sites in their stores, Project Jupiter's own site, the working papers that quote closed pages, and the facts only the press has.
 
-## What is not known
+## Known to be wrong in the long report
 
-- What a plant fetches on the day its site has the grid. Two signed prices stand near USD 0.75 million a megawatt; neither is such a sale.
-- Whether a late utility counts as force majeure where the lease is silent.
-- How often these plants fail. Sellers tell of uptime; the press told of one failure, in Virginia in July.
+- Used turbines (line 107): no word of the inspections, the repair promise, or that the plant's operator reported two units removed where the grid operator counted eight in forced outage.
+- Twelve dated promises are eleven: the later page on GW Ranch is no later than its first.
+- Stateline's customer is now wholly owned by SpaceX, and what it owes on leaving is not discounted, which makes the owner's cover better than we said.
+- ThinkLabs raised USD 28 million; the 39 we printed is, by the press, in Canadian dollars. Mechademy's round was led by Silverton Partners.
+- One line rests on AirComply and two on STL Partners. Both sites are now closed to us.
+
+## Slips
+
+- **AirComply's terms bar bots.** That was found only this evening. The scored seed edition cites it; the mended copy does not. Show only the mended one.
+- One stranger opened a news page on mainspringenergy.com, a closed site, by mistake. Nothing from it is used.
+- Four gatherers opened a page before they had read that site's terms: nttdata.com, which proved closed and is out; earthjustice.org and projectjupitertogether.com, where no terms were found; and ctas.tennessee.edu, whose disclaimer page refused us.
+- One reader was refused by name on an EPA host and read the same rule on another EPA host. I left both facts out.
+- A commit of mine caught the AI lab edition while its proof was half done. The whole one followed before anybody scored it.
 
 ## What was done without you
 
-- The store: about 2,200 cells were gathered from primary pages and each was marked by a second reader. What was marked wrong was written again or left out.
-- ERW's own tables carry the wait in Texas (`large_load_public`), the generators that run and are planned, and the prices of power and gas. The Texas gas price was last read on 21 October and may be old; the connector should be run before the report is shown.
-- The course's word limit became a setting, because 34 startups do not fit in 7,500 words with everything else.
-- A startup carries a rung, from plan to running at a datacenter, and no word on whom to back: you asked for no advice.
-- Two gatherers opened pages of a closed site before they had read its terms, and one of the last readers was sent on to one by a redirect. Nothing from those pages is used.
-- Three pushes were refused by the long-dash check between 11:23 and 11:44 UTC and I took them for done; the next push carried them.
-- Drive C fell to 4.9 GB, under your floor of 5, at 11:23 and again from 12:50 to 12:53. No agents were started in those minutes. The cause was not found.
-- One old test of the thesis code fails (`test_session15201_thesis`, `LongSpanLead`). It fails the same without this chain's change and is not mended.
+- The third pass ran before the second, so that the editions carry its facts.
+- Your "two strangers each" scored the editions as first written and proofed. Their faults were put right in copies, as you had it done this morning, and the copies were not scored again.
+- `closed_hosts.txt` grew to 136 sites.
 
-Nothing has landed. No file under `site/` changed. Model spend was USD 0. The designer's brief is `docs/state/c998/brief.md`, with one visual and one data file for each part.
+Nothing has landed. No file under `site/` changed, nothing was deployed, and model spend was USD 0. The search for figures of the closed grids ran over `docs/` before each push and found nothing new.

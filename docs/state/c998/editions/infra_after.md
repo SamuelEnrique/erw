@@ -3,7 +3,7 @@
 United States | 24 December 2026 | 53 sources | [a] marks a sum worked out here
 
 1. **15 to 18 percent a year** is what ten years of signed payments on one plant, Williams' Socrates South, return before running costs and with no end value; 13 to 15 if those costs take an assumed tenth. The buyer pays USD 61 to 85 a kilowatt-month, fuel on top [S65, S285, a].
-2. **Half of the revenue left, not discounted,** is what two Solaris customers owe if they leave early; a third owes all of it in the first three years, then half [S112]. For ten of the 15 contracts in the table below, what a leaving buyer owes is not disclosed [a].
+2. **Half of the revenue left, not discounted,** is what two Solaris customers owe if they leave early; a third owes all of it in the first three years, then half [S112]. For ten of the 15 deals in the table below, what a leaving buyer owes is not disclosed [a].
 3. **13 to 32 months** is how long the grid must lag behind the plant before a landlord's earlier rent repays a plant that is then worth nothing [S73, S38, S191, S179, S220, S410, a].
 4. **365 days late, and the tenant may buy the building at market value:** SB Energy signed that in Texas, where a late utility gives it no extra time. In Ohio its dates move with the utility's [S134].
 5. **USD 0.24 to 1.76 million a megawatt** is what six sales of machines and plants have fetched [S576, S245, a]. No page read says that a grid's arrival freed any of them, so what a freed plant would fetch is uncertain.

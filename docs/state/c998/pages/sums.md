@@ -14,3 +14,5 @@ The other sums marked [a] stand in the report (`aipower_v4_after.md`, annex A) a
 - **Seven of 34 have no more than a prototype or a plan** (`startups`): 3 + 4.
 - **Six of thirteen investors stand in Crusoe** (`investors`): NVIDIA, Lowercarbon, Valor, Activate, Salesforce Ventures, Spark [S117, S374].
 - **The federal census's 44.1 MW is 0.0441 GW** (`map.count`) [S717].
+- **Corrected by the second readers (session 42122).** `return`: the rate told above as 14.7 is 14.647, so 14.6. `capital`: 21 rounds, since Mechademy's 9.5 [S747] fits the page's own rule: 3,411.5 + 9.5 = USD 3,421.0 million; the five largest (Valar 1,000, Form 750, Antora 550, Reverion 175, Emerald 150) make 2,625, or 76.7 percent. Mechademy gives the day the round was told and no month of closing; without it the sum and the percent do not move.
+- **Open.** `wait`: CoreWeave's revenue is for each megawatt of "active power", which it does not define [S54]; the plant is counted for each megawatt of computing [S220, S410]. If active power is the whole site, the months are about a quarter shorter.

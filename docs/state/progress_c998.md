@@ -10,10 +10,11 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 |---|---|---|
 | 1 | Three fresh strangers score `aipower_v4_after.md` | done: 7 (seed), 7.5 (infrastructure), 7.5 (AI lab), all three would show it; verdicts in `agent/aipower/aipower_v4_after_a.md`, `_b.md`, `_c.md` |
 | 3 | What was missing: a national count, federal air rules, more states, lead investors; and late events the strangers named | done: 226 cells (`fills/p5_*.json`), each marked by a second reader (`marks/p5_*_marks.json`), joined by `p5_join.py` into `agent/aipower/store5.md` and `sources5.json` |
-| 2 | Three editions under eight pages from the one store, two strangers of its own kind each | scored: seed 6.5 and 6.5; infrastructure 7 and 7.5; AI lab 7 and 6.5 (`editions/NAME_1.md`, `NAME_2.md`). Seven pages each. The faults are being put right in copies beside them, `editions/NAME_after.md` (`editions/mend.md`); the copies are not scored |
-| 4 | The best version in the format of `next-generation-geothermal.pages.json`, under `docs/state/c998/pages/` | brief and check written (`pages/brief.md`, `pages/check.py`); not begun |
+| 2 | Three editions under eight pages from the one store, two strangers of its own kind each | scored: seed 6.5 and 6.5; infrastructure 7 and 7.5; AI lab 7 and 6.5 (`editions/NAME_1.md`, `NAME_2.md`). Seven pages each. Their faults were put right in copies beside them, `editions/NAME_after.md` (`editions/mend.md`), with 34 new cells marked by a second reader; the copies are not scored |
+| 4 | The best version in the format of `next-generation-geothermal.pages.json`, under `docs/state/c998/pages/` | done: 20 pages, 248 sources, `pages/check.py` exit 0; two second readers put 88 lines right (`pages/fix_one.json`, `fix_two.json`); not drawn, not scored |
+| | The page for Samuel, `docs/reviews/review-2026-12-24-thesis-aipower.md` | done |
 
-**If this window stops here:** read the table above and the last commit's message; the files named there say what is next. The sections below are of the first window (sessions 42000 to 42065), whose work is done.
+**Stopped here, as asked.** Nothing is left running. What comes next waits for the rulings on the page for Samuel.
 
 | Part | What | State |
 |---|---|---|
@@ -67,3 +68,7 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 - STL Partners is closed by the strict reading of its terms ("personal use", no incorporating): it sells research. Its source S615 stays in the scored copy and in nothing new. GE Vernova, Wärtsilä, Nscale and DCVC also restrict the reuse of their content, but bar no automated reader and tell of their own business: they stay. For Samuel to rule.
 - Argo's cost was first not printed, since Williams gives none and two honest sums differ by USD 0.6 billion. Both infrastructure readers then took it out of the cited papers by subtraction, so the mended copy tells the subtraction as a range and an inference.
 - No national total is printed as fact: 914 MW is what is documented, on different days; Cleanview's 2 GW is told as Cleanview's.
+- The strangers scored each edition as proofed; the mends went into copies, and no copy was scored again, as the task asked for two strangers each and no more.
+- AirComply was closed when the seed edition's mender read its terms in full ("bots"). `seed.md`, as scored, still cites it; `seed_after.md` and the pages do not.
+- VoltaGrid is told as "does not say" and not as sold out: its "fully contracted" is of November 2025, and it ordered 1.5 GW more in February 2026.
+- The pages say "deals" and not "signed contracts" for the fifteen, since Liberty's is a development agreement.
