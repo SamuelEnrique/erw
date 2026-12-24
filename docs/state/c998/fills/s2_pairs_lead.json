@@ -1,0 +1,131 @@
+{
+ "part": "s2_pairs",
+ "cells": [
+  {
+   "id": "h1",
+   "investor": "NVIDIA",
+   "company": "Emerald AI",
+   "round": "round not said (page read 2026-12-24)",
+   "part": "named as a fellow investor",
+   "url": "https://salesforceventures.com/perspectives/welcome-emerald-ai/",
+   "said": "we're proud to support them alongside fellow investors LowerCarbon Capital, NVIDIA, Radical Ventures, and National Grid. Welcome to Salesforce Ventures, Emerald AI!"
+  },
+  {
+   "id": "h2",
+   "investor": "Lowercarbon Capital",
+   "company": "Emerald AI",
+   "round": "round not said (page read 2026-12-24)",
+   "part": "named as a fellow investor",
+   "url": "https://salesforceventures.com/perspectives/welcome-emerald-ai/",
+   "said": "we're proud to support them alongside fellow investors LowerCarbon Capital, NVIDIA, Radical Ventures, and National Grid. Welcome to Salesforce Ventures, Emerald AI!"
+  },
+  {
+   "id": "h3",
+   "investor": "Salesforce Ventures",
+   "company": "Emerald AI",
+   "round": "round not said (page read 2026-12-24)",
+   "part": "backer, by its own page",
+   "url": "https://salesforceventures.com/perspectives/welcome-emerald-ai/",
+   "said": "we're proud to support them alongside fellow investors LowerCarbon Capital, NVIDIA, Radical Ventures, and National Grid. Welcome to Salesforce Ventures, Emerald AI!"
+  },
+  {
+   "id": "h4",
+   "investor": "Energy Impact Partners",
+   "company": "ThinkLabs AI",
+   "round": "Series A, day not given",
+   "part": "led",
+   "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+   "said": "The Series A funding round was led by Energy Impact Partners, with participation from Nvidia's venture fund NVentures and Edison International"
+  },
+  {
+   "id": "h5",
+   "investor": "NVIDIA",
+   "company": "ThinkLabs AI",
+   "round": "Series A, day not given",
+   "part": "took part, as NVentures",
+   "url": "https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids",
+   "said": "The Series A funding round was led by Energy Impact Partners, with participation from Nvidia's venture fund NVentures and Edison International"
+  },
+  {
+   "id": "h6",
+   "investor": "Energy Impact Partners",
+   "company": "Heron Power",
+   "round": "Series B, 2026-02-18",
+   "part": "took part",
+   "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+   "said": "with participation from existing investors Capricorn Investment Group, Energy Impact Partners, Valor Atreides AI Fund, and Gigascale Capital."
+  },
+  {
+   "id": "h7",
+   "investor": "Capricorn",
+   "company": "Heron Power",
+   "round": "Series B, 2026-02-18",
+   "part": "took part",
+   "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+   "said": "with participation from existing investors Capricorn Investment Group, Energy Impact Partners, Valor Atreides AI Fund, and Gigascale Capital."
+  },
+  {
+   "id": "h8",
+   "investor": "Atreides",
+   "company": "Heron Power",
+   "round": "Series B, 2026-02-18",
+   "part": "took part, through the joint Valor Atreides AI Fund",
+   "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+   "said": "with participation from existing investors Capricorn Investment Group, Energy Impact Partners, Valor Atreides AI Fund, and Gigascale Capital."
+  },
+  {
+   "id": "h9",
+   "investor": "Engine Ventures",
+   "company": "Form Energy",
+   "round": "Series G, 2026",
+   "part": "took part",
+   "url": "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing",
+   "said": "led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds"
+  },
+  {
+   "id": "h10",
+   "investor": "Capricorn",
+   "company": "Form Energy",
+   "round": "Series G, 2026",
+   "part": "took part",
+   "url": "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing",
+   "said": "led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds"
+  },
+  {
+   "id": "h11",
+   "investor": "General Catalyst",
+   "company": "Parallax",
+   "round": "round not said (page of 2026-11-15)",
+   "part": "backer, round not said",
+   "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+   "said": "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund."
+  },
+  {
+   "id": "h12",
+   "investor": "Eclipse",
+   "company": "Parallax",
+   "round": "round not said (page of 2026-11-15)",
+   "part": "backer, round not said",
+   "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+   "said": "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund."
+  },
+  {
+   "id": "h13",
+   "investor": "Founders Fund",
+   "company": "Parallax",
+   "round": "round not said (page of 2026-11-15)",
+   "part": "backer, round not said",
+   "url": "https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/",
+   "said": "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund."
+  },
+  {
+   "id": "h14",
+   "investor": "Salesforce Ventures",
+   "company": "Antora",
+   "round": "Series C, 2026-07",
+   "part": "took part",
+   "url": "https://salesforceventures.com/perspectives/the-future-of-industrial-energy/",
+   "said": "Salesforce Ventures is proud to join Antora's Series C as they scale to deliver firm, dispatchable power for the AI era."
+  }
+ ]
+}

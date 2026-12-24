@@ -72,6 +72,15 @@ def main(n):
     rows.sort(key=lambda r: (-len(seen[r[0]]), r[0], r[1], r[2]))
     put(os.path.join(W, f"funders{n}.md"), "# Investors and the niche's companies, pair by pair, each borne by its page\n\n| Investor | Companies here | Company | Round and date | Part | Source | Page's words |\n|---|---|---|---|---|---|---|\n"
         + "\n".join(f"| {a} | {len(seen[a])} | {b} | {c} | {d} | {i} | {s} |" for a, b, c, d, i, s in rows) + "\n")
+    marks = load(os.path.join(HERE, "marks", "p4_ladder_marks.json"))["marks"]
+    lp = os.path.join(W, "ladder.md")
+    with open(lp, encoding="utf-8") as f:
+        ladder = f.read()
+    for k, x in enumerate(load(os.path.join(HERE, "fills", "p4_ladder.json")), 1):      # a rung whose page came with the swap has an address and no id
+        if x.get("url") and (marks.get(f"L{k}.rung") or {}).get("mark") == "right":
+            i = cite(x["url"], re.sub(r"^www\.", "", x["url"].split("/")[2]), x["said"], f"{x['name']}: how far it has got: {x['rung']}. {x['why']}")
+            ladder = ladder.replace(f"| {x['url']} |", f"| {i} |")
+    put(lp, ladder)
     for x in load(os.path.join(HERE, "extra_sources.json")):      # a file no page reader opens, read by a script of this folder
         i = cite(x["url"], x["publisher"], x["said"][0], x["claims"][0])
         src[i].update(title=x["title"], said=x["said"], claims=x["claims"])
