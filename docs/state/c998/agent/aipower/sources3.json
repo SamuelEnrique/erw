@@ -47,6 +47,11 @@
    "ThinkLabs AI, founded: 2024",
    "ThinkLabs AI, stage: Series A",
    "NVIDIA in ThinkLabs AI: Series A, USD 28 million; its page gives no day, took part",
+   "Energy Impact Partners in ThinkLabs AI: Series A, USD 28 million; its page gives no day, led",
+   "ThinkLabs AI, raised: USD 28 million, its Series A",
+   "ThinkLabs AI, founded: 2024",
+   "ThinkLabs AI, stage: Series A",
+   "NVIDIA in ThinkLabs AI: Series A, USD 28 million; its page gives no day, took part",
    "Energy Impact Partners in ThinkLabs AI: Series A, USD 28 million; its page gives no day, led"
   ]
  },
@@ -68,6 +73,12 @@
   "claims": [
    "Lowercarbon Capital's page on Arbor Energy, undated and read that day, says the firm was founded in 2021.",
    "Arbor Energy, role: Developing 3D-printed turbines that burn natural gas with oxygen and hold back the carbon dioxide, meant as round-the-clock power for data centers. (as of 2026-12-24)",
+   "Arbor Energy, problem: Data centers need more power than the grid can cleanly deliver, and gas turbines are back-ordered for years.",
+   "Arbor Energy, solution: 3D-printed turbines, drawn from rocket engines, that burn natural gas with oxygen and hold back the carbon dioxide.",
+   "Arbor Energy, founders: Brad Hartwig",
+   "Arbor Energy, founded: 2021",
+   "Arbor Energy, place: El Segundo, California",
+   "Arbor Energy, background: Brad Hartwig, the founder, worked on propulsion at SpaceX and Kitty Hawk; Andres Garcia-Clark, the technology chief, was a lead turbomachinery engineer at SpaceX.",
    "Arbor Energy, problem: Data centers need more power than the grid can cleanly deliver, and gas turbines are back-ordered for years.",
    "Arbor Energy, solution: 3D-printed turbines, drawn from rocket engines, that burn natural gas with oxygen and hold back the carbon dioxide.",
    "Arbor Energy, founders: Brad Hartwig",
@@ -309,6 +320,15 @@
    "Mavria, buys: To secure its supplies, grow its manufacturing and hire.",
    "Mavria, stage: seed",
    "Dream Ventures in Mavria: latest round, value USD 1 billion; its page gives no day, took part",
+   "Paradigm in Mavria: latest round, value USD 1 billion; its page gives no day, led",
+   "Mavria, problem: The power and buildings AI needs are still built one custom project at a time, over years.",
+   "Mavria, founders: Adam Blake, Seth Cohen and Nick Poradek",
+   "Mavria, raised: USD 130 million in total, over a pre-seed and a seed round",
+   "Mavria, priced: USD 1 billion, by its latest round",
+   "Mavria, background: The founders worked together at the Department of Energy. Adam Blake built a commercial solar company; Nick Poradek sold a company to Liberty Energy; Seth Cohen was a lawyer who worked on restarting nuclear power.",
+   "Mavria, buys: To secure its supplies, grow its manufacturing and hire.",
+   "Mavria, stage: seed",
+   "Dream Ventures in Mavria: latest round, value USD 1 billion; its page gives no day, took part",
    "Paradigm in Mavria: latest round, value USD 1 billion; its page gives no day, led"
   ]
  },
@@ -328,6 +348,8 @@
    "ReflowX, problem: Power equipment stands idle or mothballed while projects look for machines they can have soon.",
    "ReflowX, solution: A marketplace for used and surplus gas turbines, engines and whole plants, with inspection, transport and installation. Its home page names no datacenter among its buyers.",
    "ReflowX, problem: Power equipment stands idle or mothballed while projects look for machines they can have soon.",
+   "ReflowX, solution: A marketplace for used and surplus gas turbines, engines and whole plants, with inspection, transport and installation. Its home page names no datacenter among its buyers.",
+   "ReflowX, problem: Power equipment stands idle or mothballed while projects look for machines they can have soon.",
    "ReflowX, solution: A marketplace for used and surplus gas turbines, engines and whole plants, with inspection, transport and installation. Its home page names no datacenter among its buyers."
   ]
  },
@@ -342,6 +364,7 @@
   ],
   "claims": [
    "The Siemens units come with a gearbox and a lube oil system and no generator, so their asking price is not that of a whole power plant.",
+   "ReflowX, now: It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007, sold without generators, at USD 5,618,000 a unit: asking prices, not sales.",
    "ReflowX, now: It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007, sold without generators, at USD 5,618,000 a unit: asking prices, not sales.",
    "ReflowX, now: It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007, sold without generators, at USD 5,618,000 a unit: asking prices, not sales."
   ]
@@ -503,6 +526,7 @@
    "A real load is still to come: the company says it is exploring a 30 MW AI datacenter in Utah.",
    "Valar Atomics, role: Builds small reactors to power AI; its Ward 250 reactor runs an AI model on one NVIDIA DGX Spark computer, and it is exploring a 30 MW AI factory in Utah (as of 2026-12-17)",
    "Valar Atomics, now: The Department of Energy cleared Ward 250 for unrestricted operation within its safety basis, and its electricity runs an AI model on one desktop computer: a demonstration, not a datacenter.",
+   "Valar Atomics, now: The Department of Energy cleared Ward 250 for unrestricted operation within its safety basis, and its electricity runs an AI model on one desktop computer: a demonstration, not a datacenter.",
    "Valar Atomics, now: The Department of Energy cleared Ward 250 for unrestricted operation within its safety basis, and its electricity runs an AI model on one desktop computer: a demonstration, not a datacenter."
   ]
  },
@@ -533,6 +557,10 @@
    "Reverion, people: around 250",
    "Reverion, founded: 2022",
    "Reverion, place: Eresing, near Munich, Germany",
+   "RWE in Reverion: Series B, second closing, 2026-12-17, took part",
+   "Reverion, people: around 250",
+   "Reverion, founded: 2022",
+   "Reverion, place: Eresing, near Munich, Germany",
    "RWE in Reverion: Series B, second closing, 2026-12-17, took part"
   ]
  },
@@ -552,6 +580,8 @@
    "Duquesne Light and ThinkLabs AI finished a first phase in which connection requests on six feeders were screened over all 8,760 hours of the year; the step from base case to screened violations took under 60 seconds.",
    "A second phase is planned, in which the utility's engineers sign off every study.",
    "ThinkLabs AI, role: Its software models a utility's grid and runs the studies a new connection waits for. With Duquesne Light it screened connection requests on six feeders over all 8,760 hours of the year in under 60 seconds. (as of 2026-12-17)",
+   "ThinkLabs AI, problem: Every project that wants to connect to the grid waits for a study, and the requests keep growing.",
+   "ThinkLabs AI, now: With Duquesne Light it screened connection requests on 6 feeders; the step from base case to screened violations took under 60 seconds.",
    "ThinkLabs AI, problem: Every project that wants to connect to the grid waits for a study, and the requests keep growing.",
    "ThinkLabs AI, now: With Duquesne Light it screened connection requests on 6 feeders; the step from base case to screened violations took under 60 seconds.",
    "ThinkLabs AI, problem: Every project that wants to connect to the grid waits for a study, and the requests keep growing.",
@@ -650,6 +680,9 @@
    "NVIDIA in Redwood Materials: Series E, closed 2026-01, as its page of 2026-12-16 tells it, took part",
    "Redwood Materials, solution: Storage built from used electric car batteries: 12 MW and 63 MWh with solar, built in under four months, runs Crusoe's modular data centers.",
    "Redwood Materials, now: By March 2026 its 12 MW, 63 MWh plant of used car batteries and solar for Crusoe had been available 99.2% of the time over its first seven months.",
+   "NVIDIA in Redwood Materials: Series E, closed 2026-01, as its page of 2026-12-16 tells it, took part",
+   "Redwood Materials, solution: Storage built from used electric car batteries: 12 MW and 63 MWh with solar, built in under four months, runs Crusoe's modular data centers.",
+   "Redwood Materials, now: By March 2026 its 12 MW, 63 MWh plant of used car batteries and solar for Crusoe had been available 99.2% of the time over its first seven months.",
    "NVIDIA in Redwood Materials: Series E, closed 2026-01, as its page of 2026-12-16 tells it, took part"
   ]
  },
@@ -706,6 +739,7 @@
   "claims": [
    "Full power and a run of 150 hours are still to come, with customer deliveries planned in 2028.",
    "Radiant, now: Its Kaleidos reactor went critical in Idaho; a run of 150 hours at full power comes next, and deliveries are planned for 2028. It lists an Army contract worth up to USD 750 million and a pre-order by Equinix, a datacenter owner, for 20 units.",
+   "Radiant, now: Its Kaleidos reactor went critical in Idaho; a run of 150 hours at full power comes next, and deliveries are planned for 2028. It lists an Army contract worth up to USD 750 million and a pre-order by Equinix, a datacenter owner, for 20 units.",
    "Radiant, now: Its Kaleidos reactor went critical in Idaho; a run of 150 hours at full power comes next, and deliveries are planned for 2028. It lists an Army contract worth up to USD 750 million and a pre-order by Equinix, a datacenter owner, for 20 units."
   ]
  },
@@ -743,6 +777,9 @@
    "Camus Energy, now: PPL, a utility company, widened its work with Camus to flexible grid connections, for data centers among others.",
    "Camus Energy, solution: FlexConnect, software that sets and communicates limits by grid conditions, so that a large customer connects sooner and adjusts its draw; it claims three to five years saved.",
    "Camus Energy, founders: Astrid Atkinson, named as co-founder; the page names no other",
+   "Camus Energy, now: PPL, a utility company, widened its work with Camus to flexible grid connections, for data centers among others.",
+   "Camus Energy, solution: FlexConnect, software that sets and communicates limits by grid conditions, so that a large customer connects sooner and adjusts its draw; it claims three to five years saved.",
+   "Camus Energy, founders: Astrid Atkinson, named as co-founder; the page names no other",
    "Camus Energy, now: PPL, a utility company, widened its work with Camus to flexible grid connections, for data centers among others."
   ]
  },
@@ -761,6 +798,7 @@
    "Antares raised a USD 465 million Series D led by Paradigm, a mix of equity and debt, at a valuation of USD 4 billion after the money.",
    "The round was raised when it was announced.",
    "Antares raised a USD 465 million Series D less than five months later.",
+   "Paradigm in Antares: Series D, 2026-12-14, led (the equity)",
    "Paradigm in Antares: Series D, 2026-12-14, led (the equity)",
    "Paradigm in Antares: Series D, 2026-12-14, led (the equity)"
   ]
@@ -855,6 +893,14 @@
    "Westly Group in Giga Energy: equity in a USD 465 million financing, 2026-12-09, took part",
    "Upper90 in Giga Energy: equity in a USD 465 million financing, 2026-12-09, took part",
    "CIV in Giga Energy: equity in a USD 465 million financing, 2026-12-09, led (the equity)",
+   "Magnetar in Giga Energy: equity in a USD 465 million financing, 2026-12-09, took part",
+   "Giga Energy, solution: Data centers made of factory-built modules on powered land it holds, delivered in as fast as nine months by its own account.",
+   "Giga Energy, raised: USD 465 million in its latest financing, which includes an equity round",
+   "Giga Energy, buys: To develop and build its own AI data centers and to make more of its factory-built parts. The page does not say how much of the money is equity.",
+   "Lowercarbon Capital in Giga Energy: equity in a USD 465 million financing, 2026-12-09, took part",
+   "Westly Group in Giga Energy: equity in a USD 465 million financing, 2026-12-09, took part",
+   "Upper90 in Giga Energy: equity in a USD 465 million financing, 2026-12-09, took part",
+   "CIV in Giga Energy: equity in a USD 465 million financing, 2026-12-09, led (the equity)",
    "Magnetar in Giga Energy: equity in a USD 465 million financing, 2026-12-09, took part"
   ]
  },
@@ -880,6 +926,9 @@
    "Blue Energy, place: Chevy Chase, Maryland",
    "Blue Energy, raised: More than USD 450 million in total",
    "Blue Energy, founded: 2023",
+   "Blue Energy, place: Chevy Chase, Maryland",
+   "Blue Energy, raised: More than USD 450 million in total",
+   "Blue Energy, founded: 2023",
    "Blue Energy, place: Chevy Chase, Maryland"
   ]
  },
@@ -897,6 +946,8 @@
    "Texas announced up to USD 345 million for 14 advanced nuclear projects, with up to USD 7,873,700 of it for Deployable Energy.",
    "Done on that day, as the page tells it.",
    "Two months later its own release gave the test as targeted for 2028.",
+   "Deployable Energy, place: Houston, Texas",
+   "Deployable Energy, now: Its full-power test at Idaho National Laboratory is now targeted for 2028, a year later than its release of October said.",
    "Deployable Energy, place: Houston, Texas",
    "Deployable Energy, now: Its full-power test at Idaho National Laboratory is now targeted for 2028, a year later than its release of October said.",
    "Deployable Energy, place: Houston, Texas",
@@ -922,6 +973,12 @@
    "The merger prospectus says ZincFive's losses raise substantial doubt that it can continue as a going concern.",
    "ZincFive, owner: named investors: Helios Climate Ventures, OGCI Climate Investments",
    "ZincFive, round: secured bridge notes, USD 34,517,297, April 2026 (dated 2026-04-23)",
+   "ZincFive, raised: Latest round: USD 34,517,297 of secured bridge notes from 23 April 2026",
+   "ZincFive, people: 494, of whom 161 in the United States and 331 in China",
+   "ZincFive, founded: 2016, by merger",
+   "ZincFive, place: Tualatin, Oregon",
+   "ZincFive, priced: USD 600,000,000, the value of the shares its owners are to get in the merger that would list it",
+   "ZincFive, now: The vote on the merger that would list it is set for 28 December 2026.",
    "ZincFive, raised: Latest round: USD 34,517,297 of secured bridge notes from 23 April 2026",
    "ZincFive, people: 494, of whom 161 in the United States and 331 in China",
    "ZincFive, founded: 2016, by merger",
@@ -1204,6 +1261,12 @@
    "Peak Energy, raised: Latest round: USD 157 million Series B, of which USD 132 million is equity and USD 25 million debt",
    "Peak Energy, buys: More factory capacity, for commercial deliveries that begin in 2027, and a pilot.",
    "Peak Energy, now: It says it holds more than USD 2.5 billion of customer agreements.",
+   "Peak Energy, stage: Series B",
+   "Peak Energy, problem: Datacenters add to electricity demand, and buyers want more and better storage.",
+   "Peak Energy, solution: Sodium-ion battery systems that need no active cooling, sold for the grid; a datacenter pilot is planned.",
+   "Peak Energy, raised: Latest round: USD 157 million Series B, of which USD 132 million is equity and USD 25 million debt",
+   "Peak Energy, buys: More factory capacity, for commercial deliveries that begin in 2027, and a pilot.",
+   "Peak Energy, now: It says it holds more than USD 2.5 billion of customer agreements.",
    "Peak Energy, stage: Series B"
   ]
  },
@@ -1257,6 +1320,7 @@
    "The draft says the same of its rents in general: paid monthly in advance and rising by that much a year.",
    "NVIDIA has prepaid USD 1.5 billion under a second agreement of the same day. The purchase of USD 1.5 billion of shares waits on SB Energy's public offering, as does the delivery of the prepaid shares. The draft prospectus of 19 November 2026 is still its newest filing.",
    "NVIDIA in SB Energy: USD 1.5 billion prepaid on 2026-08-17; USD 1.5 billion more agreed the same day; shares only if the public offering closes (open at 2026-11-19), sole buyer in both agreements",
+   "NVIDIA in SB Energy: USD 1.5 billion prepaid on 2026-08-17; USD 1.5 billion more agreed the same day; shares only if the public offering closes (open at 2026-11-19), sole buyer in both agreements",
    "NVIDIA in SB Energy: USD 1.5 billion prepaid on 2026-08-17; USD 1.5 billion more agreed the same day; shares only if the public offering closes (open at 2026-11-19), sole buyer in both agreements"
   ]
  },
@@ -1275,6 +1339,9 @@
   "claims": [
    "Radiant announced a new headquarters and factory in El Segundo, California, where it will put together its first reactors for sale, beside its campus in Oak Ridge, Tennessee.",
    "The first deliveries are planned to begin in 2028.",
+   "Radiant, problem: A customer who wants nuclear power has had to turn its own land into a nuclear site, with construction in the ground",
+   "Radiant, solution: Kaleidos, a 1 MW reactor built and fueled in a factory and carried to the customer by truck",
+   "Radiant, place: El Segundo, California",
    "Radiant, problem: A customer who wants nuclear power has had to turn its own land into a nuclear site, with construction in the ground",
    "Radiant, solution: Kaleidos, a 1 MW reactor built and fueled in a factory and carried to the customer by truck",
    "Radiant, place: El Segundo, California",
@@ -1335,6 +1402,7 @@
    "Ground was broken in July 2026; the campus is due to be ready in spring 2027.",
    "Giga Energy said it has more than 258.5 MW of critical IT capacity completed and under development, one figure for both, without saying how much of it runs.",
    "Giga Energy, now: A 10-year lease of USD 1 billion on Project Clay, a 60 MW datacenter in Hunt County, Texas, due in spring 2027.",
+   "Giga Energy, now: A 10-year lease of USD 1 billion on Project Clay, a 60 MW datacenter in Hunt County, Texas, due in spring 2027.",
    "Giga Energy, now: A 10-year lease of USD 1 billion on Project Clay, a 60 MW datacenter in Hunt County, Texas, due in spring 2027."
   ]
  },
@@ -1354,6 +1422,12 @@
   ],
   "claims": [
    "The firm's own fact page, last updated in November 2026, calls 258 MW of sites operational, so its two pages do not agree on what runs.",
+   "Giga Energy, problem: Data centers take 18 to 24 months to build, slower than AI companies need.",
+   "Giga Energy, founders: Brent Whitehead and Matt Lohstroh",
+   "Giga Energy, people: 430+ employees",
+   "Giga Energy, founded: 2019",
+   "Giga Energy, place: Houston, Texas",
+   "Giga Energy, background: Brent Whitehead and Matt Lohstroh were students at Texas A&M when they welded their first data centers in 2019.",
    "Giga Energy, problem: Data centers take 18 to 24 months to build, slower than AI companies need.",
    "Giga Energy, founders: Brent Whitehead and Matt Lohstroh",
    "Giga Energy, people: 430+ employees",
@@ -1601,6 +1675,13 @@
    "Torus, place: Salt Lake City, Utah",
    "Torus, buys: To enlarge its Utah factory and to place its storage and computing units across the United States.",
    "Torus, now: Its datacenter units launched with two first customers, Hydra Host and an AI cloud provider it does not name.",
+   "Torus, problem: Getting power is the biggest bottleneck for AI, while capacity between substations and existing buildings goes unused.",
+   "Torus, solution: Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid.",
+   "Torus, founders: Nate Walkingshaw; the page names no other",
+   "Torus, place: Salt Lake City, Utah",
+   "Torus, buys: To enlarge its Utah factory and to place its storage and computing units across the United States.",
+   "Torus, now: Its datacenter units launched with two first customers, Hydra Host and an AI cloud provider it does not name.",
+   "Magnetar in Torus: USD 500 million of growth capital, 2026-11-11, led",
    "Torus, problem: Getting power is the biggest bottleneck for AI, while capacity between substations and existing buildings goes unused.",
    "Torus, solution: Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid.",
    "Torus, founders: Nate Walkingshaw; the page names no other",
@@ -2058,6 +2139,7 @@
    "The system is being deployed for a tenant's deadline of early 2027.",
    "Critical Loop, role: Puts movable batteries and generators at sites that wait for a grid upgrade; datacenters are among the markets it names, but its first announced 25 MW campus serves a manufacturer. (as of 2026-10-27)",
    "Critical Loop, now: Deploying an 18-month supply of 25 MW, grid power included, with batteries of 12 MW and 60 MWh, at an industrial campus in Southern California, for a manufacturer with an early 2027 deadline.",
+   "Critical Loop, now: Deploying an 18-month supply of 25 MW, grid power included, with batteries of 12 MW and 60 MWh, at an industrial campus in Southern California, for a manufacturer with an early 2027 deadline.",
    "Critical Loop, now: Deploying an 18-month supply of 25 MW, grid power included, with batteries of 12 MW and 60 MWh, at an industrial campus in Southern California, for a manufacturer with an early 2027 deadline."
   ]
  },
@@ -2169,6 +2251,7 @@
    "Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
    "The factory was still being built while it already made parts, and first customer deliveries were targeted for mid-2027.",
    "Boom Supersonic, now: Its first turbine core is complete, and its factory already makes parts; first customer deliveries are targeted for mid-2027.",
+   "Boom Supersonic, now: Its first turbine core is complete, and its factory already makes parts; first customer deliveries are targeted for mid-2027.",
    "Boom Supersonic, now: Its first turbine core is complete, and its factory already makes parts; first customer deliveries are targeted for mid-2027."
   ]
  },
@@ -2186,6 +2269,8 @@
   "claims": [
    "Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
    "Boom Supersonic, role: Developing Superpower, a 42 MW natural gas turbine for AI data centers built on its supersonic jet engine; none is delivered yet, and first customer deliveries are targeted for mid-2027. (as of 2026-10-22)",
+   "Boom Supersonic, founders: Blake Scholl",
+   "Boom Supersonic, founded: 2014",
    "Boom Supersonic, founders: Blake Scholl",
    "Boom Supersonic, founded: 2014",
    "Boom Supersonic, founders: Blake Scholl",
@@ -2253,6 +2338,7 @@
   "claims": [
    "Emerald AI, NVIDIA and Nscale cut the power of a set of AI server racks in Iceland by about 25% for 30 minutes on request.",
    "Emerald AI, problem: New grid capacity takes years, while the grid has spare capacity outside a small number of peak hours.",
+   "Emerald AI, problem: New grid capacity takes years, while the grid has spare capacity outside a small number of peak hours.",
    "Emerald AI, problem: New grid capacity takes years, while the grid has spare capacity outside a small number of peak hours."
   ]
  },
@@ -2270,6 +2356,7 @@
    "Vantage reserved over 1 GW of Heron Power's factory output of solid-state transformers for its datacenter campuses.",
    "Heron Power, role: Makes a solid-state transformer that turns medium-voltage grid power into 800-volt direct current for datacenter racks, with storage built in; not yet in mass production. (as of 2026-10-21)",
    "Heron Power, problem: Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost.",
+   "Heron Power, problem: Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost.",
    "Heron Power, problem: Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost."
   ]
  },
@@ -2283,6 +2370,7 @@
   ],
   "claims": [
    "Heron has since reserved another 1.5 GW of output for Intersect, from the factory it plans in California, with those deliveries to begin in 2028.",
+   "Heron Power, now: Intersect reserved 1.5 GW of its output, from the factory it plans in Morgan Hill, California, for delivery from 2028.",
    "Heron Power, now: Intersect reserved 1.5 GW of its output, from the factory it plans in Morgan Hill, California, for delivery from 2028.",
    "Heron Power, now: Intersect reserved 1.5 GW of its output, from the factory it plans in Morgan Hill, California, for delivery from 2028."
   ]
@@ -2411,6 +2499,11 @@
    "Skeleton Technologies, solution: Supercapacitor cells with power electronics that even out the load beside the computers.",
    "Skeleton Technologies, priced: More than USD 1 billion, by the investment that Siemens led",
    "Skeleton Technologies, buys: More making and research in the United States, for the largest datacenter owners.",
+   "Siemens in Skeleton: strategic investment, 2026-10-14, led",
+   "Skeleton Technologies, problem: Groups of AI chips change their power use in milliseconds, which makes fast load swings and peaks.",
+   "Skeleton Technologies, solution: Supercapacitor cells with power electronics that even out the load beside the computers.",
+   "Skeleton Technologies, priced: More than USD 1 billion, by the investment that Siemens led",
+   "Skeleton Technologies, buys: More making and research in the United States, for the largest datacenter owners.",
    "Siemens in Skeleton: strategic investment, 2026-10-14, led"
   ]
  },
@@ -2471,6 +2564,8 @@
    "American Electric Power agreed to take up to 1.6 GW of Mainspring's linear generators through 2034; its first purchase is 190 MW, for delivery beginning in 2027.",
    "190 MW is bought and the rest is up to AEP's later purchases, through 2034.",
    "Mainspring Energy, role: Makes linear generators that run on natural gas and other fuels, for data centers, utilities and businesses; it says it has more than a gigawatt in advanced development and field operations, the two counted together. (as of 2026-10-13)",
+   "Mainspring Energy, place: Menlo Park, California",
+   "Mainspring Energy, now: American Electric Power, a utility, bought a first 190 MW, for delivery from 2027, under an agreement for up to 1.6 GW through 2034.",
    "Mainspring Energy, place: Menlo Park, California",
    "Mainspring Energy, now: American Electric Power, a utility, bought a first 190 MW, for delivery from 2027, under an agreement for up to 1.6 GW through 2034.",
    "Mainspring Energy, place: Menlo Park, California",
@@ -2574,6 +2669,7 @@
    "Antora Energy announced a 5.8 gigawatt-hour heat battery for a biofuel plant in Pratt, Kansas, an industrial site and not a datacenter.",
    "The project is announced and not complete.",
    "Antora Energy, now: It has commissioned a 5 gigawatt-hour heat battery in Big Stone City, South Dakota, and announced a second project, of 5.8 gigawatt-hours, at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter.",
+   "Antora Energy, now: It has commissioned a 5 gigawatt-hour heat battery in Big Stone City, South Dakota, and announced a second project, of 5.8 gigawatt-hours, at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter.",
    "Antora Energy, now: It has commissioned a 5 gigawatt-hour heat battery in Big Stone City, South Dakota, and announced a second project, of 5.8 gigawatt-hours, at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter."
   ]
  },
@@ -2663,6 +2759,13 @@
    "Reverion closed a USD 175 million Series B led by Kembara to build a factory for 250 MW a year of solid oxide power plants, with datacenters as a new market.",
    "Reverion, role: German maker of 500 kW reversible solid oxide power plants that now aims at datacenters; seven commercial plants run, and its latest round is to pay for a new factory site in Germany for 250 MW a year. (as of 2026-09-29)",
    "Reverion, round: Series B; a second closing on 17 December 2026 added investors and gave no new total, USD 175 million, September 2026, from Kembara (lead), Allianz, KfW Capital, Aurum Impact, Carbon Equity, Extantia, Energy Impact Partners, UVC Partners, EIC Fund, alfa8, Possible Ventures (dated 2026-09-29)",
+   "Reverion, problem: Datacenters wait long for a grid connection and meet growing public objection to their effect on the environment.",
+   "Reverion, solution: Solid oxide power plants of 500 kW a unit that turn gas into power at 74.2 percent efficiency by its own measure, and can run in reverse to store power as gas.",
+   "Reverion, raised: USD 175 million, the latest round (Series B); no total is given",
+   "Reverion, buys: A new plant in Germany able to make 250 megawatts a year, and the scaling of the technology.",
+   "Reverion, now: Seven of its power plants are in regular operation at customers' sites; the page names no datacenter among them.",
+   "Reverion, stage: Series B",
+   "Energy Impact Partners in Reverion: Series B, 2026-09-28, took part",
    "Reverion, problem: Datacenters wait long for a grid connection and meet growing public objection to their effect on the environment.",
    "Reverion, solution: Solid oxide power plants of 500 kW a unit that turn gas into power at 74.2 percent efficiency by its own measure, and can run in reverse to store power as gas.",
    "Reverion, raised: USD 175 million, the latest round (Series B); no total is given",
@@ -2775,7 +2878,8 @@
    "Founded in early 2026 by serial hardware entrepreneur Carl Schoeller",
    "Parallax is currently building its manufacturing headquarters in California.",
    "Parallax aims to have its first prototype up and spinning by the end of the year",
-   "Greylock and General Catalyst led the company’s $75M Series A."
+   "Greylock and General Catalyst led the company’s $75M Series A.",
+   "Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor."
   ],
   "claims": [
    "Parallax, founded in early 2026, showed itself with USD 117 million raised to build a gas generator of about 10 MW without the scarce parts that hold back the big makers.",
@@ -2799,7 +2903,19 @@
    "Parallax, founded: 2026",
    "Parallax, place: California; the page names no city",
    "Parallax, now: Building its factory; it aimed to have a first prototype turning by the end of the year.",
-   "Parallax, stage: Series A"
+   "Parallax, stage: Series A",
+   "Parallax, problem: Gas turbines are the fastest source of firm power, and nobody can get one in the time AI campuses need.",
+   "Parallax, solution: A new gas generator of about 10 MW, designed without the exotic alloys and blades that hold back the big makers. None runs yet: the first shipments are planned for 2028.",
+   "Parallax, founders: Carl Schoeller",
+   "Parallax, raised: USD 117 million: a seed round of USD 42 million and a Series A of USD 75 million",
+   "Parallax, founded: 2026",
+   "Parallax, place: California; the page names no city",
+   "Parallax, now: Building its factory; it aimed to have a first prototype turning by the end of the year.",
+   "Parallax, stage: Series A",
+   "Valor Equity Partners in Parallax: Seed, told 2026-09-24, co-led",
+   "Eclipse in Parallax: Seed, told 2026-09-24, co-led",
+   "Founders Fund in Parallax: Seed, told 2026-09-24, co-led",
+   "General Catalyst in Parallax: Series A, told 2026-09-24, co-led"
   ]
  },
  "S112": {
@@ -2882,6 +2998,8 @@
    "Kairos Power, raised: Its latest investment on its own pages, up to USD 100 million from Samsung C&T in money and engineering services, under a binding term sheet; no total is given",
    "Kairos Power, buys: To deliver Hermes 2, its demonstration plant in Oak Ridge, Tennessee.",
    "Kairos Power, raised: Its latest investment on its own pages, up to USD 100 million from Samsung C&T in money and engineering services, under a binding term sheet; no total is given",
+   "Kairos Power, buys: To deliver Hermes 2, its demonstration plant in Oak Ridge, Tennessee.",
+   "Kairos Power, raised: Its latest investment on its own pages, up to USD 100 million from Samsung C&T in money and engineering services, under a binding term sheet; no total is given",
    "Kairos Power, buys: To deliver Hermes 2, its demonstration plant in Oak Ridge, Tennessee."
   ]
  },
@@ -2944,7 +3062,9 @@
    "alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA",
    "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners",
    "new and existing investors including Founders Fund, GIC, NVIDIA",
-   "Qatar Investment Authority (QIA), Radical Ventures, and TPG"
+   "Qatar Investment Authority (QIA), Radical Ventures, and TPG",
+   "alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG",
+   "Squarepoint Capital, StepStone Group, T. Rowe Price1, Tiger Global, Upper90, Van Eck, XN, and Zigg Capital"
   ],
   "claims": [
    "Crusoe announced the initial closing of an anticipated USD 3.9 billion Series F at a USD 30.9 billion post-money valuation.",
@@ -2976,7 +3096,22 @@
    "Valor Equity Partners in Crusoe: Series F, initial closing, 2026-09-17, co-led",
    "Atreides Management in Crusoe: Series F, initial closing, 2026-09-17, co-led",
    "Founders Fund in Crusoe: Series F, initial closing, 2026-09-17, took part",
-   "Radical Ventures in Crusoe: Series F, initial closing, 2026-09-17, took part"
+   "Radical Ventures in Crusoe: Series F, initial closing, 2026-09-17, took part",
+   "Crusoe, problem: Data center developers choose a site first and then find that power holds them back.",
+   "Crusoe, solution: Builds AI data centers around power it originates itself, and rents computing on them: over 6 GW contracted, 1 GW operating.",
+   "Crusoe, raised: Latest round: USD 3.9 billion Series F, anticipated, at its initial closing",
+   "Crusoe, people: Over 1,800",
+   "Crusoe, priced: USD 30.9 billion after the money, by the first closing of its Series F",
+   "Crusoe, buys: To grow the work it has and to build AI datacenters of its own.",
+   "Crusoe, stage: Series C or later",
+   "NVIDIA in Crusoe: Series F, initial closing, 2026-09-17, took part",
+   "Valor Equity Partners in Crusoe: Series F, initial closing, 2026-09-17, co-led",
+   "Atreides Management in Crusoe: Series F, initial closing, 2026-09-17, co-led",
+   "Founders Fund in Crusoe: Series F, initial closing, 2026-09-17, took part",
+   "Radical Ventures in Crusoe: Series F, initial closing, 2026-09-17, took part",
+   "GIC in Crusoe: Series F, 2026-09-17, took part",
+   "T. Rowe Price in Crusoe: Series F, 2026-09-17, took part",
+   "TPG in Crusoe: Series F, 2026-09-17, took part"
   ]
  },
  "S118": {
@@ -3058,6 +3193,15 @@
    "Branch Energy, stage: Series B",
    "Zero Infinity Partners in Branch Energy: Series B, 2026-09-15, took part",
    "Prelude Ventures in Branch Energy: Series B, 2026-09-15, took part",
+   "Active Impact Investments in Branch Energy: Series B, 2026-09-15, took part",
+   "Branch Energy, problem: Power for AI data centers is needed faster than the aging grid can give it, and new plants and wires take years.",
+   "Branch Energy, solution: A battery in one container, placed at warehouses, hotels, factories and shops; Branch sells its stored power to the grid or to buyers such as the largest datacenter owners. Its page names no datacenter among the places where they stand.",
+   "Branch Energy, founders: Alex Ince-Cushman, co-founder; the page names no other",
+   "Branch Energy, raised: Latest round: USD 33 million Series B",
+   "Branch Energy, now: It is growing from Texas into Illinois and other markets; the page names no datacenter owner that buys from it.",
+   "Branch Energy, stage: Series B",
+   "Zero Infinity Partners in Branch Energy: Series B, 2026-09-15, took part",
+   "Prelude Ventures in Branch Energy: Series B, 2026-09-15, took part",
    "Active Impact Investments in Branch Energy: Series B, 2026-09-15, took part"
   ]
  },
@@ -3079,6 +3223,11 @@
    "Heron Power, status: Private",
    "Heron Power, owner: named investors: Andreessen Horowitz's American Dynamism Fund, Breakthrough Energy Ventures",
    "Heron Power, round: Series B, USD 140 million, February 2026, from Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures, co-leads (dated 2026-02)",
+   "Heron Power, founders: Drew Baglino",
+   "Heron Power, raised: Latest rounds: USD 140 million Series B in February 2026, then a USD 60 million credit facility",
+   "Heron Power, stage: Series B",
+   "Breakthrough Energy Ventures in Heron Power: Series B, 2026-02, co-led",
+   "Andreessen Horowitz in Heron Power: Series B, 2026-02, co-led",
    "Heron Power, founders: Drew Baglino",
    "Heron Power, raised: Latest rounds: USD 140 million Series B in February 2026, then a USD 60 million credit facility",
    "Heron Power, stage: Series B",
@@ -3171,7 +3320,8 @@
    "Announcing our $120M Series A led by Spark Capital",
    "Investors Spark CapitalSeries A lead Buckley VenturesInvestor Align FundInvestor Charlie SonghurstInvestor Angels from Neuralink, Mercor and Anduril",
    "AI needs new power. We build it. ... Grid 4+ years average wait",
-   "Start with powered land, add a shell, or build a turnkey data center with our partners. ... solar and batteries are cheap enough to deliver 24/7 power to a gigawatt campus without the grid that homes rely on. Our robots build these plants in modular blocks ... TAR 26 weeks for 1 GW ... Terminal One Our pilot facility in West Texas."
+   "Start with powered land, add a shell, or build a turnkey data center with our partners. ... solar and batteries are cheap enough to deliver 24/7 power to a gigawatt campus without the grid that homes rely on. Our robots build these plants in modular blocks ... TAR 26 weeks for 1 GW ... Terminal One Our pilot facility in West Texas.",
+   "Buckley VenturesInvestor Align FundInvestor Charlie SonghurstInvestor"
   ],
   "claims": [
    "TAR said Spark Capital led its USD 120 million Series A, for solar and battery plants that power AI with no grid connection.",
@@ -3188,7 +3338,13 @@
    "TAR, solution: Solar and battery plants built off the grid by its own robots, sold as powered land, a powered shell or a finished data center; it claims 26 weeks for 1 GW, and names only a pilot plant so far.",
    "TAR, raised: Latest round: USD 120 million Series A, led by Spark Capital",
    "TAR, stage: Series A",
-   "Spark Capital in TAR: Series A, 2026-09, led"
+   "Spark Capital in TAR: Series A, 2026-09, led",
+   "TAR, problem: AI needs new power, and TAR says the grid takes four years or more to give it.",
+   "TAR, solution: Solar and battery plants built off the grid by its own robots, sold as powered land, a powered shell or a finished data center; it claims 26 weeks for 1 GW, and names only a pilot plant so far.",
+   "TAR, raised: Latest round: USD 120 million Series A, led by Spark Capital",
+   "TAR, stage: Series A",
+   "Spark Capital in TAR: Series A, 2026-09, led",
+   "Charlie Songhurst in TAR: round not said (list read 2026-12-24), backer, round not said"
   ]
  },
  "S127": {
@@ -3276,6 +3432,11 @@
    "Teragen Energy, solution: Modular solid oxide fuel cells of a new design from Berkeley Lab, now at the prototype stage, for datacenters, industrial sites and utilities.",
    "Teragen Energy, raised: USD 6 million, the latest round (pre-seed); no total is given",
    "Teragen Energy, buys: To go from prototypes to its first paid pilot projects.",
+   "Teragen Energy, stage: pre-seed",
+   "Teragen Energy, problem: Power made at the site today costs a lot, pollutes, takes much room and bends little to demand.",
+   "Teragen Energy, solution: Modular solid oxide fuel cells of a new design from Berkeley Lab, now at the prototype stage, for datacenters, industrial sites and utilities.",
+   "Teragen Energy, raised: USD 6 million, the latest round (pre-seed); no total is given",
+   "Teragen Energy, buys: To go from prototypes to its first paid pilot projects.",
    "Teragen Energy, stage: pre-seed"
   ]
  },
@@ -3317,7 +3478,8 @@
    "Radical Ventures, Energy Impact Partners, Lowercarbon Capital",
    "Marunouchi Innovation Partners, Emerson Collective, The Olayan Group",
    "Lowercarbon Capital, Marunouchi Innovation Partners, Emerson Collective",
-   "Salesforce Ventures, GE Vernova, RWE"
+   "Salesforce Ventures, GE Vernova, RWE",
+   "leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE"
   ],
   "claims": [
    "Emerald AI raised USD 150 million in a Series A co-led by Energize Capital and DCVC, at a valuation of USD 1.05 billion.",
@@ -3359,7 +3521,25 @@
    "Energy Impact Partners in Emerald AI: Series A, 2026-08-25, took part",
    "Emerson Collective in Emerald AI: Series A, 2026-08-25, took part",
    "Marunouchi Innovation Partners in Emerald AI: Series A, 2026-08-25, took part",
-   "RWE in Emerald AI: Series A, 2026-08-25, took part"
+   "RWE in Emerald AI: Series A, 2026-08-25, took part",
+   "Emerald AI, solution: Software that lowers an AI datacenter's power use when the grid asks.",
+   "Emerald AI, founders: Varun Sivaram",
+   "Emerald AI, raised: Latest round: USD 150 million Series A at a valuation of USD 1.05 billion",
+   "Emerald AI, priced: USD 1.05 billion, by its Series A",
+   "Emerald AI, buys: To put its software to work worldwide with AI firms, datacenter operators and utilities.",
+   "Emerald AI, stage: Series A",
+   "NVIDIA in Emerald AI: Series A, 2026-08-25, took part",
+   "DCVC in Emerald AI: Series A, 2026-08-25, co-led",
+   "John Doerr in Emerald AI: Series A, 2026-08-25, took part",
+   "Lowercarbon Capital in Emerald AI: Series A, 2026-08-25, took part",
+   "Siemens in Emerald AI: Series A, 2026-08-25, took part",
+   "Salesforce Ventures in Emerald AI: Series A, 2026-08-25, took part",
+   "Radical Ventures in Emerald AI: Series A, 2026-08-25, took part",
+   "Energy Impact Partners in Emerald AI: Series A, 2026-08-25, took part",
+   "Emerson Collective in Emerald AI: Series A, 2026-08-25, took part",
+   "Marunouchi Innovation Partners in Emerald AI: Series A, 2026-08-25, took part",
+   "RWE in Emerald AI: Series A, 2026-08-25, took part",
+   "GE Vernova in Emerald AI: Series A, 2026-08-25, took part"
   ]
  },
  "S131": {
@@ -3384,6 +3564,8 @@
    "NVIDIA in Lancium: strategic investment, sum not given, 2026-08-24, the only investor named",
    "Blackstone funds in Lancium: not said (page of 2026-08-24), backer, round not said",
    "NVIDIA in Lancium: strategic investment, sum not given, 2026-08-24, the only investor named",
+   "Blackstone funds in Lancium: not said (page of 2026-08-24), backer, round not said",
+   "NVIDIA in Lancium: strategic investment, sum not given, 2026-08-24, the only investor named",
    "Blackstone funds in Lancium: not said (page of 2026-08-24), backer, round not said"
   ]
  },
@@ -3396,7 +3578,8 @@
    "August 21, 2026 ... NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories.",
    "Since its founding in 2024, Cloverleaf has advanced a robust development pipeline and delivered multiple GW-scale projects to customers across North America. ... Cloverleaf Infrastructure is a real estate developer that partners with investors, energy innovators and utilities to deliver high-quality, clean-powered shovel-ready sites for technology companies that build and operate data centers",
    "NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories. ... Cloverleaf was formed in 2024 with an initial investment from Sandbrook Capital and NGP Energy Capital.",
-   "NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories"
+   "NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories",
+   "Cloverleaf was formed in 2024 with an initial investment from Sandbrook Capital and NGP Energy Capital"
   ],
   "claims": [
    "NVIDIA bought a minority stake, of undisclosed size, in Cloverleaf Infrastructure, a developer of powered sites.",
@@ -3405,7 +3588,9 @@
    "Cloverleaf Infrastructure, owner: named investors: Sandbrook Capital, NGP Energy Capital and, with a minority stake, NVIDIA",
    "Cloverleaf Infrastructure, round: minority investment, amount not disclosed, August 2026, from NVIDIA (dated 2026-08-21)",
    "NVIDIA in Cloverleaf: minority investment, sum not given, 2026-08-21, the only investor named",
-   "NVIDIA in Cloverleaf: minority investment, sum not given, 2026-08-21, the only investor named"
+   "NVIDIA in Cloverleaf: minority investment, sum not given, 2026-08-21, the only investor named",
+   "NVIDIA in Cloverleaf: minority investment, sum not given, 2026-08-21, the only investor named",
+   "NGP in Cloverleaf: initial investment at its founding, 2024, took part"
   ]
  },
  "S133": {
@@ -3450,6 +3635,7 @@
    "Four months later it said first gas power in 2028 and first nuclear power in 2030, so its own pages disagree by two years.",
    "Blue Energy's latest word for its first Texas project is gas power in 2028 and nuclear power in 2030.",
    "Blue Energy, now: Its release of 17 December expects first gas power in 2028 and first nuclear power in 2030, two years sooner than its own release of 9 December.",
+   "Blue Energy, now: Its release of 17 December expects first gas power in 2028 and first nuclear power in 2030, two years sooner than its own release of 9 December.",
    "Blue Energy, now: Its release of 17 December expects first gas power in 2028 and first nuclear power in 2030, two years sooner than its own release of 9 December."
   ]
  },
@@ -3491,6 +3677,15 @@
    "AGent Energy, now: It says it already runs generators in three wholesale power markets; it does not say how many megawatts.",
    "AGent Energy, stage: seed",
    "CIV in AGent Energy: Series Seed, 2026-08-13, took part",
+   "Zero Infinity Partners in AGent Energy: Series Seed, 2026-08-13, took part",
+   "AGent Energy, problem: Data center demand is outpacing new supply, while backup generators sit idle most of the year.",
+   "AGent Energy, solution: Software that gathers backup generators at businesses, AI data centers among them, and runs them together as one power plant; the owner is paid.",
+   "AGent Energy, raised: USD 17 million in total. Latest round: USD 11 million, a seed round",
+   "AGent Energy, place: Houston, Texas, by the dateline of its release",
+   "AGent Energy, buys: To hire, and to sign up generators at businesses, city buildings, schools and hospitals.",
+   "AGent Energy, now: It says it already runs generators in three wholesale power markets; it does not say how many megawatts.",
+   "AGent Energy, stage: seed",
+   "CIV in AGent Energy: Series Seed, 2026-08-13, took part",
    "Zero Infinity Partners in AGent Energy: Series Seed, 2026-08-13, took part"
   ]
  },
@@ -3502,14 +3697,20 @@
   "said": [
    "in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others.",
    "in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price",
-   "its $750 million Series G preferred stock financing round"
+   "its $750 million Series G preferred stock financing round",
+   "led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn’s Technology Impact Funds",
+   "its $750 million Series G preferred stock financing round led by T. Rowe Price"
   ],
   "claims": [
    "Form Energy raised a USD 750 million Series G led by T. Rowe Price, for the making of its iron-air batteries.",
    "Form Energy, raised: Latest round: USD 750 million Series G, led by T. Rowe Price",
    "Form Energy, stage: Series C or later",
    "Form Energy, raised: Latest round: USD 750 million Series G, led by T. Rowe Price",
-   "Form Energy, stage: Series C or later"
+   "Form Energy, stage: Series C or later",
+   "Form Energy, raised: Latest round: USD 750 million Series G, led by T. Rowe Price",
+   "Form Energy, stage: Series C or later",
+   "Sequoia in Form Energy: Series G, told 2026-08-07, took part",
+   "T. Rowe Price in Form Energy: Series G, told 2026-08-07, led"
   ]
  },
  "S137": {
@@ -3528,6 +3729,9 @@
    "Announced on this day; its counsel's page is dated 7 August.",
    "Form Energy, status: Private",
    "Form Energy, round: Series G, USD 750 million, August 2026 (dated 2026-08-12)",
+   "Form Energy, founders: Mateo Jaramillo, Yet-Ming Chiang, Ted Wiley, William Woodford and Marco Ferrara",
+   "Form Energy, background: Mateo Jaramillo ran Tesla's drivetrain business and led the creation of its energy storage group.",
+   "Form Energy, buys: To make more of its iron-air batteries and put them to commercial use, as its investor's page heads the news.",
    "Form Energy, founders: Mateo Jaramillo, Yet-Ming Chiang, Ted Wiley, William Woodford and Marco Ferrara",
    "Form Energy, background: Mateo Jaramillo ran Tesla's drivetrain business and led the creation of its energy storage group.",
    "Form Energy, buys: To make more of its iron-air batteries and put them to commercial use, as its investor's page heads the news.",
@@ -3584,6 +3788,7 @@
    "Deployable Energy, status: Private",
    "Deployable Energy, owner: named investors: Solaris Energy Infrastructure (NYSE: SEI)",
    "Deployable Energy, round: strategic equity investment, amount not disclosed, August 2026, from Solaris Energy Infrastructure (dated 2026-08-06)",
+   "Deployable Energy, raised: Its latest investment, from Solaris Energy Infrastructure, with no amount given",
    "Deployable Energy, raised: Its latest investment, from Solaris Energy Infrastructure, with no amount given",
    "Deployable Energy, raised: Its latest investment, from Solaris Energy Infrastructure, with no amount given"
   ]
@@ -3692,7 +3897,8 @@
    "Riot Ventures, Snowpoint Ventures, Valor Equity Partners, and other both new and longtime investors",
    "Sequoia was joined in this round by Apandion, Atreides Management, Conviction",
    "HOF Capital, Point72, Riot Ventures",
-   "Sequoia was joined in this round by Apandion, Atreides Management, Conviction, Dream Ventures"
+   "Sequoia was joined in this round by Apandion, Atreides Management, Conviction, Dream Ventures",
+   "Valar Atomics is excited to announce the closing of a $1 billion Series B financing led by Sequoia Capital"
   ],
   "claims": [
    "Valar Atomics closed a USD 1 billion Series B led by Sequoia Capital and a USD 200 million credit facility led by Erebor Bank.",
@@ -3712,7 +3918,15 @@
    "Valor Equity Partners in Valar Atomics: Series B, 2026-08-04, took part",
    "Atreides Management in Valar Atomics: Series B, 2026-08-04, took part",
    "Point72 in Valar Atomics: Series B, 2026-08-04, took part",
-   "Dream Ventures in Valar Atomics: Series B, 2026-08-04, took part"
+   "Dream Ventures in Valar Atomics: Series B, 2026-08-04, took part",
+   "Valar Atomics, raised: Its latest round, a Series B of USD 1 billion, with a credit facility of USD 200 million beside it",
+   "Valar Atomics, buys: To go from showing that one reactor works to making them in fleets.",
+   "Valar Atomics, stage: Series B",
+   "Valor Equity Partners in Valar Atomics: Series B, 2026-08-04, took part",
+   "Atreides Management in Valar Atomics: Series B, 2026-08-04, took part",
+   "Point72 in Valar Atomics: Series B, 2026-08-04, took part",
+   "Dream Ventures in Valar Atomics: Series B, 2026-08-04, took part",
+   "Sequoia in Valar Atomics: Series B, 2026-08-04, led"
   ]
  },
  "S148": {
@@ -3758,6 +3972,8 @@
    "Aalo Atomics, role: Builds reactors to power AI datacenters, sold as plants of 50 MW; the first datacenter it names is one modular Crusoe unit in 2027, as a proof of concept, with 50 MW plants at Crusoe sites intended by the end of 2029 (as of 2026-07-30)",
    "Aalo Atomics, status: Private",
    "Aalo Atomics, owner: named investors: Valor Equity Partners, 50Y, Fine Structure Ventures, Hitachi Ventures, NRG Energy, Vamos Ventures, Tishman Speyer, Kindred Ventures and Harpoon Ventures, among others",
+   "Aalo Atomics, founded: 2023",
+   "Aalo Atomics, place: Austin, Texas",
    "Aalo Atomics, founded: 2023",
    "Aalo Atomics, place: Austin, Texas",
    "Aalo Atomics, founded: 2023",
@@ -3819,6 +4035,20 @@
    "Ribbit Capital in Antora: Series C, 2026-07-30, took part",
    "Activate Capital in Antora: Series C, 2026-07-30, took part",
    "StepStone Group in Antora: Series C, 2026-07-30, took part",
+   "Westly Group in Antora: Series C, 2026-07-30, took part",
+   "Antora Energy, problem: Factories and data centers cannot get enough energy fast enough to grow.",
+   "Antora Energy, solution: Factory-built batteries that charge on cheap electricity, hold it for days as heat in solid carbon, and give it back as heat or power; its first large project is 5 GWh, in South Dakota.",
+   "Antora Energy, raised: Latest round: USD 550 million Series C, co-led by G2 Venture Partners and Eclipse",
+   "Antora Energy, buys: Large projects across the country and a second American factory hub.",
+   "Antora Energy, stage: Series C or later",
+   "Breakthrough Energy Ventures in Antora: Series C, 2026-07-30, took part",
+   "Eclipse in Antora: Series C, 2026-07-30, co-led",
+   "John Doerr in Antora: Series C, 2026-07-30, took part",
+   "Lowercarbon Capital in Antora: Series C, 2026-07-30, took part",
+   "Salesforce Ventures in Antora: Series C, 2026-07-30, took part",
+   "Ribbit Capital in Antora: Series C, 2026-07-30, took part",
+   "Activate Capital in Antora: Series C, 2026-07-30, took part",
+   "StepStone Group in Antora: Series C, 2026-07-30, took part",
    "Westly Group in Antora: Series C, 2026-07-30, took part"
   ]
  },
@@ -3847,6 +4077,8 @@
   ],
   "claims": [
    "Antares raised a USD 470 million Series C co-led by Paradigm and Caffeinated Capital, USD 370 million of it equity and USD 100 million debt, for microreactors that go first to US military bases.",
+   "Paradigm in Antares: Series C, 2026-07-27, co-led",
+   "Point72 in Antares: Series C, 2026-07-27, took part",
    "Paradigm in Antares: Series C, 2026-07-27, co-led",
    "Point72 in Antares: Series C, 2026-07-27, took part",
    "Paradigm in Antares: Series C, 2026-07-27, co-led",
@@ -3944,6 +4176,14 @@
    "Cardinal Data Power, place: Dallas, Texas",
    "Cardinal Data Power, buys: To support its first campus, in West Texas.",
    "Cardinal Data Power, now: A letter of intent, not a contract, for a first datacenter of 750 MW in West Texas, with gas engines reserved from a maker it does not name.",
+   "Cardinal Data Power, stage: Series A",
+   "Cardinal Data Power, problem: AI data centers need more power than is at hand; it offers large, reliable power sooner.",
+   "Cardinal Data Power, solution: Data center campuses with their own gas-fired power, land and pipeline; the first is designed for first power in 2027 and about 1 GW in 2029.",
+   "Cardinal Data Power, founders: the Lyda Hunt Allred and Barbara Crow Hunt families and their family offices",
+   "Cardinal Data Power, raised: about USD 70 million in its latest round, a Series A",
+   "Cardinal Data Power, place: Dallas, Texas",
+   "Cardinal Data Power, buys: To support its first campus, in West Texas.",
+   "Cardinal Data Power, now: A letter of intent, not a contract, for a first datacenter of 750 MW in West Texas, with gas engines reserved from a maker it does not name.",
    "Cardinal Data Power, stage: Series A"
   ]
  },
@@ -3973,6 +4213,9 @@
   "claims": [
    "Crusoe and ON.energy announced a partnership to deploy 5 GW of battery backup systems at several hyperscale campuses, with commissioning from 2026 into 2027.",
    "ON.energy, role: Sells a medium-voltage battery backup system that sits between the power source and an AI datacenter and evens out its swings in demand. (as of 2026-07-21)",
+   "ON.energy, problem: AI datacenters swing between high and low power use up to thousands of times a day, which strains the grid that feeds them.",
+   "ON.energy, solution: A medium-voltage battery backup system that sits between the power source and the datacenter.",
+   "ON.energy, now: Partner of Crusoe to deploy 5 gigawatts of battery backup at several campuses; start-up was to begin in 2026 and run into 2027, and no page read says that it has begun.",
    "ON.energy, problem: AI datacenters swing between high and low power use up to thousands of times a day, which strains the grid that feeds them.",
    "ON.energy, solution: A medium-voltage battery backup system that sits between the power source and the datacenter.",
    "ON.energy, now: Partner of Crusoe to deploy 5 gigawatts of battery backup at several campuses; start-up was to begin in 2026 and run into 2027, and no page read says that it has begun.",
@@ -4203,6 +4446,7 @@
    "Peak Energy chose Sacramento, California, for a factory to make up to 4 GWh a year of sodium-ion batteries for the grid.",
    "Production was to start in the first quarter of 2027.",
    "Peak Energy, place: Burlingame, California",
+   "Peak Energy, place: Burlingame, California",
    "Peak Energy, place: Burlingame, California"
   ]
  },
@@ -4404,6 +4648,12 @@
    "Verse, founders: Seyed Madaeni and Matt Penfold",
    "Verse, raised: Latest round: USD 54 million Series B",
    "Verse, background: Seyed Madaeni was digital chief at Fluence, the battery firm, and before that chief executive of AMS.",
+   "Verse, buys: To develop its product, bring on more than 100 sites within 12 months and manage more batteries.",
+   "Verse, problem: Datacenters wait years for grid power.",
+   "Verse, solution: Software that runs on-site batteries so that the grid sees a flexible load while computing goes on at full speed.",
+   "Verse, founders: Seyed Madaeni and Matt Penfold",
+   "Verse, raised: Latest round: USD 54 million Series B",
+   "Verse, background: Seyed Madaeni was digital chief at Fluence, the battery firm, and before that chief executive of AMS.",
    "Verse, buys: To develop its product, bring on more than 100 sites within 12 months and manage more batteries."
   ]
  },
@@ -4467,7 +4717,8 @@
   "said": [
    "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth",
    "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million",
-   "New funding totaling $20 million to scale operations and support growth driven by increasing power demand and growing grid constraints"
+   "New funding totaling $20 million to scale operations and support growth driven by increasing power demand and growing grid constraints",
+   "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business"
   ],
   "claims": [
    "Aston Power raised USD 20 million, with TDK Ventures and JLL named as investors, to build private grids for data centers.",
@@ -4476,7 +4727,10 @@
    "Aston Power, raised: USD 20 million of new funding, with TDK Ventures and JLL named as investors",
    "Aston Power, buys: To scale up its operations as demand for power grows.",
    "Aston Power, raised: USD 20 million of new funding, with TDK Ventures and JLL named as investors",
-   "Aston Power, buys: To scale up its operations as demand for power grows."
+   "Aston Power, buys: To scale up its operations as demand for power grows.",
+   "Aston Power, raised: USD 20 million of new funding, with TDK Ventures and JLL named as investors",
+   "Aston Power, buys: To scale up its operations as demand for power grows.",
+   "TDK Ventures in Aston Power: funding of USD 20 million, no stage named, 2026-06-16, took part"
   ]
  },
  "S494": {
@@ -4492,6 +4746,10 @@
   "claims": [
    "Its first campuses are a pipeline in Arizona, Texas and New Mexico; none is said to be in service.",
    "Aston Power, role: Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record. (as of 2026-06-16)",
+   "Aston Power, solution: Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record.",
+   "Aston Power, founded: 2022",
+   "Aston Power, place: Raleigh, North Carolina",
+   "Aston Power, now: A pipeline of 2 GW, with first campuses planned in Arizona, Texas and New Mexico; the page names no customer and no campus in service.",
    "Aston Power, solution: Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record.",
    "Aston Power, founded: 2022",
    "Aston Power, place: Raleigh, North Carolina",
@@ -4554,6 +4812,8 @@
    "ZincFive agreed to go public by merging with Spark I, at an enterprise value of about USD 752 million once merged.",
    "ZincFive, role: Makes nickel-zinc batteries that give datacenters short backup power and absorb fast swings of AI load. (as of 2026-06-11)",
    "ZincFive, status: Private",
+   "ZincFive, problem: AI computing makes fast swings in power, and backup batteries must answer without overheating.",
+   "ZincFive, solution: Nickel-zinc battery cabinets for short backup power and AI load swings, with nearly 2 GW shipped or under contract by the end of 2025.",
    "ZincFive, problem: AI computing makes fast swings in power, and backup batteries must answer without overheating.",
    "ZincFive, solution: Nickel-zinc battery cabinets for short backup power and AI load swings, with nearly 2 GW shipped or under contract by the end of 2025.",
    "ZincFive, problem: AI computing makes fast swings in power, and backup batteries must answer without overheating.",
@@ -4620,6 +4880,7 @@
    "Crusoe contracted for about 438 MW of gas engines from Bergen Engines, 47 units (computed), as continuous on-site power for several U.S. AI data centers, and signed a letter of intent for 310 MW more. No price was given.",
    "Deliveries are to be phased through 2027; the 310 MW are a letter of intent, not an order.",
    "Crusoe, now: For its AI datacenters it contracted for about 438 MW of gas engines from Bergen Engines and signed a letter of intent for 310 MW more.",
+   "Crusoe, now: For its AI datacenters it contracted for about 438 MW of gas engines from Bergen Engines and signed a letter of intent for 310 MW more.",
    "Crusoe, now: For its AI datacenters it contracted for about 438 MW of gas engines from Bergen Engines and signed a letter of intent for 310 MW more."
   ]
  },
@@ -4663,6 +4924,8 @@
   "claims": [
    "Gigascale Capital announced its first institutional fund, USD 250 million for founders in energy and other physical industries; it calls speed to power the defining demand, and names Heron Power, Radiant and Arbor Energy in its portfolio.",
    "The fund was raised when it was announced.",
+   "Gigascale Capital in Heron Power: not said (page of 2026-06-01), backer, round not said",
+   "Gigascale Capital in Radiant: not said (page of 2026-06-01), backer, round not said",
    "Gigascale Capital in Heron Power: not said (page of 2026-06-01), backer, round not said",
    "Gigascale Capital in Radiant: not said (page of 2026-06-01), backer, round not said",
    "Gigascale Capital in Heron Power: not said (page of 2026-06-01), backer, round not said",
@@ -4837,6 +5100,17 @@
    "GridCARE, stage: Series A",
    "John Doerr in GridCARE: Series A, 2026-05-15, co-led by the page's headline; its body says Sutter Hill led and he took part",
    "Xora in GridCARE: Series A, 2026-05-15, took part",
+   "Emerson Collective in GridCARE: Series A, 2026-05-15, took part",
+   "GridCARE, problem: New sites such as AI data centers wait six to 10 years for power, though most of the grid's capacity stands unused most of the time.",
+   "GridCARE, solution: Software that models the grid and finds capacity the usual connection study misses, which it says cuts the wait from years to months.",
+   "GridCARE, founders: Amit Narayan and Ram Rajagopal, each named as a co-founder",
+   "GridCARE, raised: USD 64 million in its latest round, a Series A",
+   "GridCARE, place: Redwood City, California (its release's dateline)",
+   "GridCARE, buys: To make faster grid power for AI a trade of its own, by growing its Energize software.",
+   "GridCARE, now: With Portland General Electric it opened a path to over 400 MW in Hillsboro, Oregon, the first 80 MW due in 2026; no page read says that it arrived.",
+   "GridCARE, stage: Series A",
+   "John Doerr in GridCARE: Series A, 2026-05-15, co-led by the page's headline; its body says Sutter Hill led and he took part",
+   "Xora in GridCARE: Series A, 2026-05-15, took part",
    "Emerson Collective in GridCARE: Series A, 2026-05-15, took part"
   ]
  },
@@ -4865,7 +5139,9 @@
    "Today’s fuel cells are heavy and underpowered. ... Most of the “deep” expensive catalyst is never used. ... Demand is most urgent in AI data centres, where build-out is outpacing grid expansion and alternatives.",
    "Amphiform was founded by New College masters student Grisha Sheldunov in 2026",
    "Sheldunov's Oxford-based startup",
-   "has closed a $5.5M pre-seed round led by General Catalyst"
+   "has closed a $5.5M pre-seed round led by General Catalyst",
+   "Amphiform, a deep tech company building a new generation of nano-catalyst energy materials, has closed a $5.5M pre-seed round led by General Catalyst",
+   "co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating"
   ],
   "claims": [
    "Amphiform, a firm founded by an Oxford student in 2026, raised USD 5.5 million for a new fuel cell catalyst, with AI data centers as its first market.",
@@ -4889,7 +5165,17 @@
    "Amphiform, place: Oxford, England",
    "Amphiform, background: Its founder was a master's student at New College, Oxford.",
    "Amphiform, now: Building its research laboratory in Oxford; the page names no customer and no unit.",
-   "Amphiform, stage: pre-seed"
+   "Amphiform, stage: pre-seed",
+   "Amphiform, problem: Most of the costly catalyst in a fuel cell does no work, so fuel cells are heavy and weak; and AI data centers are being built faster than the grid can grow.",
+   "Amphiform, founders: Grisha Sheldunov",
+   "Amphiform, raised: USD 5.5 million, a pre-seed round",
+   "Amphiform, founded: 2026",
+   "Amphiform, place: Oxford, England",
+   "Amphiform, background: Its founder was a master's student at New College, Oxford.",
+   "Amphiform, now: Building its research laboratory in Oxford; the page names no customer and no unit.",
+   "Amphiform, stage: pre-seed",
+   "General Catalyst in Amphiform: Pre-seed, 2026-05-14, led",
+   "Charlie Songhurst in Amphiform: Pre-seed, 2026-05-14, took part"
   ]
  },
  "S499": {
@@ -4943,6 +5229,12 @@
    "VoltaGrid, status: Private",
    "VoltaGrid, owner: named investors: funds managed by Blackstone Tactical Opportunities; Halliburton (investment signed, closing then pending)",
    "VoltaGrid, round: strategic equity investment, signed that day and expected to close in mid-2026, USD 1.0 billion, of which USD 775 million is new capital and USD 225 million a purchase from existing investors, May 2026, from funds managed by Blackstone Tactical Opportunities; Halliburton (dated 2026-05-11)",
+   "VoltaGrid, founders: Nathan Ough",
+   "VoltaGrid, raised: Latest round: USD 1.0 billion from Blackstone funds and Halliburton, signed and not yet closed on that day, of which USD 775 million is new capital",
+   "VoltaGrid, founded: 2020",
+   "VoltaGrid, place: Houston, Texas",
+   "VoltaGrid, buys: The USD 775 million of new capital is to put its on-site power plants to work faster, for data centers, microgrids and industry; the other USD 225 million buys shares from existing investors. On the same day it agreed to buy Propell, a key supplier that helps make its QPac power system.",
+   "Blackstone funds in VoltaGrid: USD 1.0 billion equity with Halliburton, signed 2026-05-11; no page read shows it closed, signed; the page says neither led nor took part",
    "VoltaGrid, founders: Nathan Ough",
    "VoltaGrid, raised: Latest round: USD 1.0 billion from Blackstone funds and Halliburton, signed and not yet closed on that day, of which USD 775 million is new capital",
    "VoltaGrid, founded: 2020",
@@ -5063,6 +5355,8 @@
    "Blue Energy, buys: To buy equipment that takes long to make, develop its projects and run the company.",
    "Engine Ventures in Blue Energy: USD 380 million financing, 2026-04-21, took part",
    "Blue Energy, buys: To buy equipment that takes long to make, develop its projects and run the company.",
+   "Engine Ventures in Blue Energy: USD 380 million financing, 2026-04-21, took part",
+   "Blue Energy, buys: To buy equipment that takes long to make, develop its projects and run the company.",
    "Engine Ventures in Blue Energy: USD 380 million financing, 2026-04-21, took part"
   ]
  },
@@ -5077,6 +5371,7 @@
   ],
   "claims": [
    "Kairos Power broke ground in Oak Ridge, Tennessee, on Hermes 2, a plant of up to 50 MW for the Tennessee Valley Authority's grid.",
+   "Kairos Power, founders: Mike Laufer and Edward Blandford, co-founders",
    "Kairos Power, founders: Mike Laufer and Edward Blandford, co-founders",
    "Kairos Power, founders: Mike Laufer and Edward Blandford, co-founders"
   ]
@@ -5095,6 +5390,8 @@
   "claims": [
    "It reserved a manufacturing slot for the plant's steam turbine, with the supply contract still to be negotiated.",
    "Kairos Power, role: Builds reactors cooled by molten fluoride salt; its Hermes 2 plant in Tennessee, up to 50 MW, is to sell to the Tennessee Valley Authority's grid under its agreement with Google, so it serves datacenters through the grid and not beside them (as of 2026-12-17)",
+   "Kairos Power, founded: 2016",
+   "Kairos Power, now: Reserved factory slots at Omterra, once Siemens Energy, for the steam turbine of its Hermes 2 plant in Oak Ridge, Tennessee.",
    "Kairos Power, founded: 2016",
    "Kairos Power, now: Reserved factory slots at Omterra, once Siemens Energy, for the steam turbine of its Hermes 2 plant in Oak Ridge, Tennessee.",
    "Kairos Power, founded: 2016",
@@ -5255,6 +5552,8 @@
    "Form Energy, problem: Datacenters need firm power without leaning on a short grid.",
    "Form Energy, solution: Iron-air batteries that discharge for up to 100 hours, made in Weirton, West Virginia.",
    "Form Energy, problem: Datacenters need firm power without leaning on a short grid.",
+   "Form Energy, solution: Iron-air batteries that discharge for up to 100 hours, made in Weirton, West Virginia.",
+   "Form Energy, problem: Datacenters need firm power without leaning on a short grid.",
    "Form Energy, solution: Iron-air batteries that discharge for up to 100 hours, made in Weirton, West Virginia."
   ]
  },
@@ -5285,6 +5584,7 @@
   ],
   "claims": [
    "Redwood said Crusoe has raised the computing power it draws on that campus sevenfold, and that the 12 MW, 63 MWh system has run at above 99 percent availability since launch.",
+   "Redwood Materials, problem: Datacenters need power now, and a new grid connection can take two to four years.",
    "Redwood Materials, problem: Datacenters need power now, and a new grid connection can take two to four years.",
    "Redwood Materials, problem: Datacenters need power now, and a new grid connection can take two to four years."
   ]
@@ -5531,6 +5831,7 @@
    "VoltaGrid ordered 1.5 GW of on-site generation from INNIO for data centers, 300 Jenbacher gas engines packaged into 25 MW units, for delivery by 2028.",
    "Delivery is scheduled by 2028.",
    "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
+   "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
    "VoltaGrid, solution: Natural gas engines packaged into 25 MW units and run at the data center as its own power supply."
   ]
  },
@@ -5659,6 +5960,10 @@
    "DG Matrix, raised: Total: over USD 100 million, of which a USD 60 million Series A",
    "DG Matrix, stage: Series A",
    "Engine Ventures in DG Matrix: Series A, 2026-02, led",
+   "Temasek in Amperesand: Series A, 2025-11 (told by DG Matrix, a rival), co-led",
+   "DG Matrix, raised: Total: over USD 100 million, of which a USD 60 million Series A",
+   "DG Matrix, stage: Series A",
+   "Engine Ventures in DG Matrix: Series A, 2026-02, led",
    "Temasek in Amperesand: Series A, 2025-11 (told by DG Matrix, a rival), co-led"
   ]
  },
@@ -5696,7 +6001,8 @@
   "said": [
    "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor.",
    "This capital will accelerate our energy storage platform while continuing to strengthen our integrated recycling and critical minerals business.",
-   "Today, we announced the final closing of our Series E financing"
+   "Today, we announced the final closing of our Series E financing",
+   "This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor"
   ],
   "claims": [
    "Redwood Materials closed its Series E at USD 425 million, with Google as a new investor.",
@@ -5708,7 +6014,12 @@
    "Redwood Materials, stage: Series C or later",
    "Redwood Materials, raised: Latest round: USD 425 million Series E, final close",
    "Redwood Materials, buys: To speed up its energy storage business and strengthen its recycling and minerals business.",
-   "Redwood Materials, stage: Series C or later"
+   "Redwood Materials, stage: Series C or later",
+   "Redwood Materials, raised: Latest round: USD 425 million Series E, final close",
+   "Redwood Materials, buys: To speed up its energy storage business and strengthen its recycling and minerals business.",
+   "Redwood Materials, stage: Series C or later",
+   "Capricorn in Redwood Materials: Series E, final close, told 2026-01-28 (the company's news list; the page gives no day), took part",
+   "Google in Redwood Materials: Series E, final close, told 2026-01-28 (the company's news list; the page gives no day), took part"
   ]
  },
  "S411": {
@@ -5769,6 +6080,7 @@
    "The utility had joined the investors when it was announced.",
    "TerraPower, status: Private",
    "TerraPower, place: Bellevue, Washington",
+   "TerraPower, place: Bellevue, Washington",
    "TerraPower, place: Bellevue, Washington"
   ]
  },
@@ -5810,6 +6122,7 @@
    "Meta and TerraPower agreed to develop up to 8 Natrium plants of 345 MW each, a comparison above this part's size, with the first units as early as 2032.",
    "Done on that day, as the page tells it.",
    "TerraPower, role: A comparison only, since its Natrium reactor, at 345 MW, is larger than the others here: it has an agreement with Meta for up to 8 plants, the first units as early as 2032 (as of 2026-01-09)",
+   "TerraPower, solution: Natrium, a 345 MW reactor for steady power",
    "TerraPower, solution: Natrium, a 345 MW reactor for steady power",
    "TerraPower, solution: Natrium, a 345 MW reactor for steady power"
   ]
@@ -6028,6 +6341,12 @@
    "Radiant, stage: Series C or later",
    "Founders Fund in Radiant: Series D, 2025-12-17, took part",
    "Chevron Technology Ventures in Radiant: Series D, 2025-12-17, took part",
+   "ARK in Radiant: Series D, 2025-12-17, took part",
+   "Radiant, founders: Doug Bernauer",
+   "Radiant, buys: To get ready to sell, as it prepares to break ground on its R-50 factory in Oak Ridge, Tennessee.",
+   "Radiant, stage: Series C or later",
+   "Founders Fund in Radiant: Series D, 2025-12-17, took part",
+   "Chevron Technology Ventures in Radiant: Series D, 2025-12-17, took part",
    "ARK in Radiant: Series D, 2025-12-17, took part"
   ]
  },
@@ -6063,6 +6382,11 @@
    "Last Energy, status: Private",
    "Last Energy, owner: named investors: Astera Institute (lead of the last round), JAM Fund, Gigafund, The Haskell Company, AE Ventures, Ultranative, Galaxy Interactive and Woori Technology, among others",
    "Last Energy, round: Series C, more than USD 100 million, December 2025, led by the Astera Institute (dated 2025-12-16)",
+   "Last Energy, solution: A 20 MW pressurized-water reactor made in volume and placed in clusters near AI datacenters and factories",
+   "Last Energy, founders: Bret Kugelmass",
+   "Last Energy, raised: Its latest round, a Series C of more than USD 100 million",
+   "Last Energy, buys: To see its pilot reactor for the Department of Energy through, and then to sell power plants.",
+   "Last Energy, stage: Series C or later",
    "Last Energy, solution: A 20 MW pressurized-water reactor made in volume and placed in clusters near AI datacenters and factories",
    "Last Energy, founders: Bret Kugelmass",
    "Last Energy, raised: Its latest round, a Series C of more than USD 100 million",
@@ -6154,6 +6478,14 @@
    "Boom Supersonic, status: Private",
    "Boom Supersonic, owner: named investors: Darsana Capital Partners; Altimeter Capital; ARK Invest; Bessemer Venture Partners; Robinhood Ventures; Y Combinator",
    "Boom Supersonic, round: Series B, USD 300 million, December 2025, from Darsana Capital Partners (lead); Altimeter Capital; ARK Invest; Bessemer Venture Partners; Robinhood Ventures; Y Combinator (dated 2025-12-09)",
+   "Boom Supersonic, raised: Latest round: USD 300 million Series B, led by Darsana Capital Partners",
+   "Boom Supersonic, place: Denver, Colorado",
+   "Boom Supersonic, buys: To deliver both its engine and its airliner, in its chief executive's words.",
+   "Boom Supersonic, stage: Series B",
+   "Bessemer Venture Partners in Boom: Series B, 2025-12-09, took part",
+   "Altimeter Capital in Boom: Series B, 2025-12-09, took part",
+   "ARK in Boom: Series B, 2025-12-09, took part",
+   "Y Combinator in Boom: Series B, 2025-12-09, took part",
    "Boom Supersonic, raised: Latest round: USD 300 million Series B, led by Darsana Capital Partners",
    "Boom Supersonic, place: Denver, Colorado",
    "Boom Supersonic, buys: To deliver both its engine and its airliner, in its chief executive's words.",
@@ -6693,7 +7025,8 @@
    "it has secured $258 Million in a Series F financing round",
    "General Catalyst led the raise, joined by Amazon’s Climate Pledge Fund, DCVC, Temasek",
    "joined by Amazon’s Climate Pledge Fund, DCVC, Temasek, Marunouchi Innovation Partners",
-   "DCVC, Temasek, Marunouchi Innovation Partners, M&G Investments"
+   "DCVC, Temasek, Marunouchi Innovation Partners, M&G Investments",
+   "Global investment and transformation company General Catalyst led the raise"
   ],
   "claims": [
    "Mainspring Energy, status: Private",
@@ -6711,7 +7044,15 @@
    "Mainspring Energy, stage: Series C or later",
    "DCVC in Mainspring: Series F, 2025-04-14, took part",
    "Temasek in Mainspring: Series F, 2025-04-14, took part",
-   "Marunouchi Innovation Partners in Mainspring: Series F, 2025-04-14, took part"
+   "Marunouchi Innovation Partners in Mainspring: Series F, 2025-04-14, took part",
+   "Mainspring Energy, solution: Linear generators that switch among fuels and scale from 250 kW to more than 100 MW.",
+   "Mainspring Energy, raised: In total, more than USD 800 million",
+   "Mainspring Energy, buys: To expand its linear generator business: that is what its page says of the Series F, the last round a page of its own tells.",
+   "Mainspring Energy, stage: Series C or later",
+   "DCVC in Mainspring: Series F, 2025-04-14, took part",
+   "Temasek in Mainspring: Series F, 2025-04-14, took part",
+   "Marunouchi Innovation Partners in Mainspring: Series F, 2025-04-14, took part",
+   "General Catalyst in Mainspring: Series F, 2025-04-14, led"
   ]
  },
  "S289": {
@@ -6726,6 +7067,8 @@
   ],
   "claims": [
    "Mainspring Energy, owner: named investors: Khosla Ventures; General Catalyst; Gates Frontier Fund; Lightrock; Princeville Capital; ClearSky; Amazon Climate Pledge; NextEra Energy; American Electric Power; Chevron; DCVC; Alantra",
+   "Mainspring Energy, founders: Shannon Miller; Adam Simpson",
+   "Chevron in Mainspring: not said, backer, round not said",
    "Mainspring Energy, founders: Shannon Miller; Adam Simpson",
    "Chevron in Mainspring: not said, backer, round not said",
    "Mainspring Energy, founders: Shannon Miller; Adam Simpson",
@@ -6744,6 +7087,7 @@
   "claims": [
    "Arbor Energy, status: Private",
    "Arbor Energy, owner: named investors: Voyager Ventures",
+   "Arbor Energy, now: Its investor Voyager's page, undated, repeats a news summary that GridMarket ordered turbines for up to 5 gigawatts for data centers; no page of either company could be read.",
    "Arbor Energy, now: Its investor Voyager's page, undated, repeats a news summary that GridMarket ordered turbines for up to 5 gigawatts for data centers; no page of either company could be read.",
    "Arbor Energy, now: Its investor Voyager's page, undated, repeats a news summary that GridMarket ordered turbines for up to 5 gigawatts for data centers; no page of either company could be read."
   ]
@@ -6845,6 +7189,7 @@
   "claims": [
    "Teragen Energy, role: Massachusetts startup, with its head office in Southborough, that makes solid oxide fuel cells for AI datacenters and other critical sites; it has shown its technology a first time and holds letters of intent from customers, not orders. (as of 2026-12-24)",
    "Teragen Energy, place: Southborough, Massachusetts",
+   "Teragen Energy, place: Southborough, Massachusetts",
    "Teragen Energy, place: Southborough, Massachusetts"
   ]
  },
@@ -6866,10 +7211,12 @@
   "publisher": "Congruent Ventures (its portfolio page)",
   "read": "2026-12-24",
   "said": [
-   "The Company's data-driven orchestration platform provides grid operators and planners with the tools to anticipate and mitigate distribution grid challenges"
+   "The Company's data-driven orchestration platform provides grid operators and planners with the tools to anticipate and mitigate distribution grid challenges",
+   "TEAM Astrid Atkinson CONGRUENT Abe Yokell Nicholas Adeyi"
   ],
   "claims": [
-   "Camus Energy, owner: named investors: Congruent Ventures"
+   "Camus Energy, owner: named investors: Congruent Ventures",
+   "Congruent Ventures in Camus: round not said (list read 2026-12-24), backer, round not said"
   ]
  },
  "S303": {
@@ -6883,6 +7230,7 @@
   ],
   "claims": [
    "ThinkLabs AI, owner: named investors: Active Impact Investments",
+   "Active Impact Investments in ThinkLabs AI: not said (list read 2026-12-24), backer, round not said",
    "Active Impact Investments in ThinkLabs AI: not said (list read 2026-12-24), backer, round not said"
   ]
  },
@@ -6899,6 +7247,9 @@
   ],
   "claims": [
    "Splight, role: Its software watches the grid in real time so that existing lines serve more generation and larger loads sooner. It says it is deployed on 4 GW of generation in live commercial sites; the example it names, 328 MW of wind, is in Peru. (as of 2026-12-24)",
+   "Splight, problem: Power demand grows faster than new grid equipment can be built.",
+   "Splight, solution: Dynamic Congestion Management, software that watches the grid and regulates generation or load in roughly 140 to 230 milliseconds, so that existing lines carry more.",
+   "Splight, now: It says its software runs on 4 GW of generation in commercial use; the page does not say how much of that is in the United States.",
    "Splight, problem: Power demand grows faster than new grid equipment can be built.",
    "Splight, solution: Dynamic Congestion Management, software that watches the grid and regulates generation or load in roughly 140 to 230 milliseconds, so that existing lines carry more.",
    "Splight, now: It says its software runs on 4 GW of generation in commercial use; the page does not say how much of that is in the United States.",
@@ -6921,6 +7272,7 @@
    "Splight, status: Private",
    "Splight, owner: named investors: Blue Bear Capital",
    "Splight, place: San Francisco, California",
+   "Splight, place: San Francisco, California",
    "Splight, place: San Francisco, California"
   ]
  },
@@ -6936,7 +7288,8 @@
    "Bessemer Venture Partners leads Verse’s $54M Series B ... Published on Jun 16, 2026",
    "We’re excited to lead Verse’s $54 million Series B",
    "as well as NVIDIA, Google Ventures, Coatue, Norrsken VC, and more",
-   "Bessemer Venture Partners leads Verse’s $54M Series B"
+   "Bessemer Venture Partners leads Verse’s $54M Series B",
+   "partner with the entire Verse team for the journey ahead, as well as NVIDIA, Google Ventures, Coatue, Norrsken VC, and more"
   ],
   "claims": [
    "Verse, role: Its software uses batteries at a data center to make the load flexible, so that the connection is approved years sooner, by its investor's account. It works with the battery developer Calibrant Energy. (as of 2026-06-16)",
@@ -6948,7 +7301,12 @@
    "Bessemer Venture Partners in Verse: Series B, 2026-06-16, led",
    "Verse, stage: Series B",
    "NVIDIA in Verse: Series B, 2026-06-16, took part",
-   "Bessemer Venture Partners in Verse: Series B, 2026-06-16, led"
+   "Bessemer Venture Partners in Verse: Series B, 2026-06-16, led",
+   "Verse, stage: Series B",
+   "NVIDIA in Verse: Series B, 2026-06-16, took part",
+   "Bessemer Venture Partners in Verse: Series B, 2026-06-16, led",
+   "Coatue in Verse: Series B, told 2026-06-16, took part",
+   "Google in Verse: Series B, told 2026-06-16, took part"
   ]
  },
  "S307": {
@@ -6962,6 +7320,7 @@
   ],
   "claims": [
    "Paces, role: Its software and reports tell developers which sites can get power, land and permits, in days. Nearly 200 renewable, independent power and data center developers use it. (as of 2026-12-24)",
+   "Paces, place: Brooklyn, New York",
    "Paces, place: Brooklyn, New York",
    "Paces, place: Brooklyn, New York"
   ]
@@ -6984,6 +7343,11 @@
    "Paces, status: Private",
    "Paces, owner: named investors: Navitas Capital, Suffolk Technologies, MCJ Collective, Resolute Ventures, Soma Capital and Y Combinator",
    "Paces, round: Series A, USD 11 million, July 2024, led by Navitas Capital (dated 2024-07-24)",
+   "Paces, raised: USD 11 million in the latest round its newsroom shows, a Series A",
+   "Paces, buys: To widen its permitting software across the United States and better its data.",
+   "Paces, stage: Series A",
+   "MCJ in Paces: Series A, 2024-07-24, took part",
+   "Y Combinator in Paces: Series A, 2024-07-24, took part",
    "Paces, raised: USD 11 million in the latest round its newsroom shows, a Series A",
    "Paces, buys: To widen its permitting software across the United States and better its data.",
    "Paces, stage: Series A",
@@ -7041,6 +7405,9 @@
    "DG Matrix, now: Showed a skid-mounted power unit for modular datacenters, built from one solid-state transformer block; no order is named.",
    "DG Matrix, solution: A solid-state transformer that joins grid, on-site generation, storage and computing load in one unit.",
    "DG Matrix, founded: 2023",
+   "DG Matrix, now: Showed a skid-mounted power unit for modular datacenters, built from one solid-state transformer block; no order is named.",
+   "DG Matrix, solution: A solid-state transformer that joins grid, on-site generation, storage and computing load in one unit.",
+   "DG Matrix, founded: 2023",
    "DG Matrix, now: Showed a skid-mounted power unit for modular datacenters, built from one solid-state transformer block; no order is named."
   ]
  },
@@ -7059,6 +7426,8 @@
    "Amperesand, problem: Usual medium-voltage equipment comes as dozens of parts from separate makers on separate timelines, and every month of delay leaves capacity unused.",
    "Amperesand, solution: A factory-built solid-state transformer for AI datacenters that the firm says brings power 5 times faster in half the space.",
    "Amperesand, problem: Usual medium-voltage equipment comes as dozens of parts from separate makers on separate timelines, and every month of delay leaves capacity unused.",
+   "Amperesand, solution: A factory-built solid-state transformer for AI datacenters that the firm says brings power 5 times faster in half the space.",
+   "Amperesand, problem: Usual medium-voltage equipment comes as dozens of parts from separate makers on separate timelines, and every month of delay leaves capacity unused.",
    "Amperesand, solution: A factory-built solid-state transformer for AI datacenters that the firm says brings power 5 times faster in half the space."
   ]
  },
@@ -7074,6 +7443,7 @@
    "Amperesand, status: Private",
    "Amperesand, owner: named investors: Walden Catalyst, Temasek",
    "Amperesand, stage: Series A",
+   "Amperesand, stage: Series A",
    "Amperesand, stage: Series A"
   ]
  },
@@ -7084,11 +7454,30 @@
   "read": "2026-12-24",
   "said": [
    "announced today a $405 million Series F financing round led by T. Rowe Price. ... Also joining the Series F round is GE Vernova, along with existing investors TPG Rise Climate, Breakthrough Energy Ventures (BEV), Capricorn’s Technology Impact Funds, Coatue, Energy Impact Partners (EIP), MIT’s The Engine Ventures, NGP, Temasek, GIC, Prelude Ventures, Claure Group, Gigascale Capital, Blindspot Ventures, and VamosVentures.",
-   "Temasek, GIC, Prelude Ventures, Claure Group"
+   "Temasek, GIC, Prelude Ventures, Claure Group",
+   "Coatue, Energy Impact Partners (EIP), MIT’s The Engine Ventures, NGP, Temasek, GIC, Prelude Ventures",
+   "NGP, Temasek, GIC, Prelude Ventures, Claure Group, Gigascale Capital, Blindspot Ventures, and VamosVentures",
+   "Also joining the Series F round is GE Vernova, along with existing investors TPG Rise Climate, Breakthrough Energy Ventures (BEV), Capricorn’s Technology Impact Funds, Coatue",
+   "Also joining the Series F round is GE Vernova, along with existing investors TPG Rise Climate",
+   "announced today a $405 million Series F financing round led by T. Rowe Price"
   ],
   "claims": [
    "Form Energy, owner: named investors: T. Rowe Price, GE Vernova, TPG Rise Climate, Breakthrough Energy Ventures, Coatue, Energy Impact Partners, The Engine Ventures, Temasek, GIC and Prelude Ventures, among others, as named at its Series F of October 2024",
-   "Prelude Ventures in Form Energy: Series F, 2024-10-09, took part"
+   "Prelude Ventures in Form Energy: Series F, 2024-10-09, took part",
+   "Prelude Ventures in Form Energy: Series F, 2024-10-09, took part",
+   "Energy Impact Partners in Form Energy: Series F, 2024-10-09, took part",
+   "Gigascale Capital in Form Energy: Series F, 2024-10-09, took part",
+   "Breakthrough Energy Ventures in Form Energy: Series F, 2024-10-09, took part",
+   "Engine Ventures in Form Energy: Series F, 2024-10-09, took part",
+   "GIC in Form Energy: Series F, 2024-10-09, took part",
+   "Temasek in Form Energy: Series F, 2024-10-09, took part",
+   "Capricorn in Form Energy: Series F, 2024-10-09, took part",
+   "Coatue in Form Energy: Series F, 2024-10-09, took part",
+   "GE Vernova in Form Energy: Series F, 2024-10-09, took part",
+   "NGP in Form Energy: Series F, 2024-10-09, took part",
+   "T. Rowe Price in Form Energy: Series F, 2024-10-09, led",
+   "TPG in Form Energy: Series F, 2024-10-09, took part",
+   "VamosVentures in Form Energy: Series F, 2024-10-09, took part"
   ]
  },
  "S315": {
@@ -7103,6 +7492,7 @@
   "claims": [
    "Skeleton Technologies, status: Private",
    "Skeleton Technologies, owner: named investors: Axon Partners Group, SmartCap, Taiwania Capital",
+   "Skeleton Technologies, raised: Total: EUR 392 million of venture capital, before a Siemens-led round whose exact sum is not given",
    "Skeleton Technologies, raised: Total: EUR 392 million of venture capital, before a Siemens-led round whose exact sum is not given",
    "Skeleton Technologies, raised: Total: EUR 392 million of venture capital, before a Siemens-led round whose exact sum is not given"
   ]
@@ -7123,6 +7513,11 @@
    "Critical Loop, status: Private",
    "Critical Loop, owner: named investors: Conifer Infrastructure Partners, Hanover, Better Ventures, Climate Capital, Adapt Nation Capital, Cyrus Ventures",
    "Critical Loop, round: Series A, USD 26 million, April 2026, from Conifer Infrastructure Partners and Hanover, leads (dated 2026-04-13)",
+   "Critical Loop, problem: Businesses wait years for grid upgrades before they can connect or grow.",
+   "Critical Loop, solution: Movable 1 MW battery systems with generation and control software that bridge a site until its grid upgrade.",
+   "Critical Loop, raised: Total: USD 49 million of equity and debt, of which a USD 26 million Series A",
+   "Critical Loop, buys: To speed up its work with partners; the one it names is an airport, in San Diego, and not a datacenter.",
+   "Critical Loop, stage: Series A",
    "Critical Loop, problem: Businesses wait years for grid upgrades before they can connect or grow.",
    "Critical Loop, solution: Movable 1 MW battery systems with generation and control software that bridge a site until its grid upgrade.",
    "Critical Loop, raised: Total: USD 49 million of equity and debt, of which a USD 26 million Series A",
@@ -7171,6 +7566,10 @@
    "Aalo Atomics, problem: The world needs more energy, and needs it faster than ever before",
    "Aalo Atomics, solution: Factory-built nuclear plants of 50 MW, the Aalo Pod, shipped by road and meant to be installed in months, aiming at 3 cents a kWh in the end",
    "Aalo Atomics, raised: More than USD 300 million in total, as its site says",
+   "Aalo Atomics, people: 200, up from 2 three years before",
+   "Aalo Atomics, problem: The world needs more energy, and needs it faster than ever before",
+   "Aalo Atomics, solution: Factory-built nuclear plants of 50 MW, the Aalo Pod, shipped by road and meant to be installed in months, aiming at 3 cents a kWh in the end",
+   "Aalo Atomics, raised: More than USD 300 million in total, as its site says",
    "Aalo Atomics, people: 200, up from 2 three years before"
   ]
  },
@@ -7189,6 +7588,8 @@
    "Radiant, raised: More than USD 575 million in total",
    "Radiant, founded: 2020",
    "Radiant, raised: More than USD 575 million in total",
+   "Radiant, founded: 2020",
+   "Radiant, raised: More than USD 575 million in total",
    "Radiant, founded: 2020"
   ]
  },
@@ -7204,6 +7605,7 @@
   "claims": [
    "Last Energy, role: Builds a 20 MW pressurized-water reactor that it aims to place in clusters near AI datacenters and industrial sites (as of 2026-12-10)",
    "Last Energy, now: Texas chose it for a grant of up to USD 7.87 million toward early work on a plant proposed in Caldwell County.",
+   "Last Energy, now: Texas chose it for a grant of up to USD 7.87 million toward early work on a plant proposed in Caldwell County.",
    "Last Energy, now: Texas chose it for a grant of up to USD 7.87 million toward early work on a plant proposed in Caldwell County."
   ]
  },
@@ -7218,6 +7620,7 @@
   ],
   "claims": [
    "Deployable Energy, role: Builds Unity, a small factory-made reactor, and offers it to industrial sites and datacenters (as of 2026-12-24)",
+   "Deployable Energy, problem: Industrial sites and datacenters need power around the clock and may have to wait for grid upgrades to get it",
    "Deployable Energy, problem: Industrial sites and datacenters need power around the clock and may have to wait for grid upgrades to get it",
    "Deployable Energy, problem: Industrial sites and datacenters need power around the clock and may have to wait for grid upgrades to get it"
   ]
@@ -7237,6 +7640,9 @@
   "claims": [
    "TerraPower, owner: named investors: Bill Gates, HD Hyundai and NVentures",
    "TerraPower, round: equity fundraise, the last its own pages give a sum for, USD 650 million, June 2025, from NVentures, Bill Gates and HD Hyundai among them (dated 2025-06-18)",
+   "TerraPower, raised: USD 650 million, the last round its own pages give a sum for; no total is given",
+   "TerraPower, buys: For its first Natrium plant, and for its plans to build more in the United States and abroad.",
+   "NVIDIA in TerraPower: USD 650 million raise, 2025-06-18, took part",
    "TerraPower, raised: USD 650 million, the last round its own pages give a sum for; no total is given",
    "TerraPower, buys: For its first Natrium plant, and for its plans to build more in the United States and abroad.",
    "NVIDIA in TerraPower: USD 650 million raise, 2025-06-18, took part",
@@ -7367,6 +7773,9 @@
    "Mechademy, now: It says it watches more than 1 gigawatt of machines.",
    "Mechademy, problem: Turbines and engines fail with no spare beside them, and each stop costs dear.",
    "Mechademy, solution: Software and a staffed watch room that read the sensors of gas turbines and engines and say what is failing and what to do. Its page speaks of oil, gas and power plants and names no datacenter.",
+   "Mechademy, now: It says it watches more than 1 gigawatt of machines.",
+   "Mechademy, problem: Turbines and engines fail with no spare beside them, and each stop costs dear.",
+   "Mechademy, solution: Software and a staffed watch room that read the sensors of gas turbines and engines and say what is failing and what to do. Its page speaks of oil, gas and power plants and names no datacenter.",
    "Mechademy, now: It says it watches more than 1 gigawatt of machines."
   ]
  },
@@ -7382,6 +7791,7 @@
   "claims": [
    "Mechademy, status: Private",
    "Mechademy, owner: named investors: Silverton Partners",
+   "Mechademy, place: Houston, Texas, as its investor lists it",
    "Mechademy, place: Houston, Texas, as its investor lists it",
    "Mechademy, place: Houston, Texas, as its investor lists it"
   ]
@@ -7410,7 +7820,13 @@
    "Exowatt, problem: AI needs power that is firm and clean, also where the grid cannot reach.",
    "Exowatt, solution: A factory-built unit that gathers the sun's heat, stores it in a heat battery and gives electricity day and night; software runs thousands of units as one plant.",
    "Exowatt, founders: Hannan Parvizian, with the fund Atomic",
-   "Exowatt, background: Hannan Parvizian worked at Tesla, General Electric and Siemens, and founded and sold Volansi, a maker of delivery drones."
+   "Exowatt, background: Hannan Parvizian worked at Tesla, General Electric and Siemens, and founded and sold Volansi, a maker of delivery drones.",
+   "Exowatt, problem: AI needs power that is firm and clean, also where the grid cannot reach.",
+   "Exowatt, solution: A factory-built unit that gathers the sun's heat, stores it in a heat battery and gives electricity day and night; software runs thousands of units as one plant.",
+   "Exowatt, founders: Hannan Parvizian, with the fund Atomic",
+   "Exowatt, background: Hannan Parvizian worked at Tesla, General Electric and Siemens, and founded and sold Volansi, a maker of delivery drones.",
+   "Andreessen Horowitz in Exowatt: round not said (list read 2026-12-24), backer, round not said",
+   "Felicis in Exowatt: round not said (list read 2026-12-24), backer, round not said"
   ]
  },
  "S438": {
@@ -7434,7 +7850,13 @@
    "Rune, now: Its page says 80 MW or more of power is under contract, and names no customer or site.",
    "Rune, solution: Small data centers placed at solar plants and wired to the plant's own direct current, so that they need no transformer.",
    "Rune, place: Mountain View, California",
-   "Rune, now: Its page says 80 MW or more of power is under contract, and names no customer or site."
+   "Rune, now: Its page says 80 MW or more of power is under contract, and names no customer or site.",
+   "Rune, solution: Small data centers placed at solar plants and wired to the plant's own direct current, so that they need no transformer.",
+   "Rune, place: Mountain View, California",
+   "Rune, now: Its page says 80 MW or more of power is under contract, and names no customer or site.",
+   "Lowercarbon Capital in Rune: round not said (list read 2026-12-24), backer, round not said",
+   "Activate Capital in Rune: round not said (list read 2026-12-24), backer, round not said",
+   "Spark Capital in Rune: round not said (list read 2026-12-24), backer, round not said"
   ]
  },
  "S439": {
@@ -7460,6 +7882,11 @@
    "Equiptra, solution: A resale platform for surplus transformers and circuit breakers: it checks the machine, the papers and both parties, and runs the sale to its close. It does not list turbines or engines.",
    "Equiptra, founders: Evan McCausland and Ben Combs",
    "Equiptra, founded: 2026",
+   "Equiptra, background: Evan McCausland spent 7 years at Ørsted, where he sold surplus transformers; Ben Combs was a vice president at Hexagon Energy and before that at Ørsted.",
+   "Equiptra, problem: New high-voltage transformers and breakers take years to build, while finished ones stand idle in other firms' yards.",
+   "Equiptra, solution: A resale platform for surplus transformers and circuit breakers: it checks the machine, the papers and both parties, and runs the sale to its close. It does not list turbines or engines.",
+   "Equiptra, founders: Evan McCausland and Ben Combs",
+   "Equiptra, founded: 2026",
    "Equiptra, background: Evan McCausland spent 7 years at Ørsted, where he sold surplus transformers; Ben Combs was a vice president at Hexagon Energy and before that at Ørsted."
   ]
  },
@@ -7474,6 +7901,7 @@
   "claims": [
    "Fluxco, role: Runs a marketplace that links buyers of transformers to more than 150 makers around the world. (as of 2026-12-24)",
    "Fluxco, solution: A marketplace that links buyers of transformers to more than 150 makers around the world.",
+   "Fluxco, solution: A marketplace that links buyers of transformers to more than 150 makers around the world.",
    "Fluxco, solution: A marketplace that links buyers of transformers to more than 150 makers around the world."
   ]
  },
@@ -7483,11 +7911,13 @@
   "publisher": "Congruent Ventures (its portfolio page)",
   "read": "2026-12-24",
   "said": [
-   "FluxCo is building a marketplace for power distribution equipment"
+   "FluxCo is building a marketplace for power distribution equipment",
+   "TEAM Brian Tochman CONGRUENT Joshua Posamentier"
   ],
   "claims": [
    "Fluxco, status: Private",
-   "Fluxco, owner: named investors: Congruent Ventures"
+   "Fluxco, owner: named investors: Congruent Ventures",
+   "Congruent Ventures in Fluxco: round not said (list read 2026-12-24), backer, round not said"
   ]
  },
  "S515": {
@@ -7500,6 +7930,7 @@
   ],
   "claims": [
    "Aston Power, owner: named investors: Building Ventures, TDK Ventures, JLL Spark",
+   "Aston Power, stage: Series A, co-led by Building Ventures and TDK Ventures",
    "Aston Power, stage: Series A, co-led by Building Ventures and TDK Ventures",
    "Aston Power, stage: Series A, co-led by Building Ventures and TDK Ventures"
   ]
@@ -7518,6 +7949,8 @@
    "Mavria, solution: Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own.",
    "Mavria, now: Its first unit, a demonstration, is being built in Houston; the page names no customer.",
    "Mavria, solution: Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own.",
+   "Mavria, now: Its first unit, a demonstration, is being built in Houston; the page names no customer.",
+   "Mavria, solution: Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own.",
    "Mavria, now: Its first unit, a demonstration, is being built in Houston; the page names no customer."
   ]
  },
@@ -7532,6 +7965,8 @@
   ],
   "claims": [
    "Critical Energy, role: Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat. (as of 2026-12-24)",
+   "Critical Energy, problem: Turbines, engines and fuel cells throw away much of the energy in their fuel as hot exhaust.",
+   "Critical Energy, solution: Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat.",
    "Critical Energy, problem: Turbines, engines and fuel cells throw away much of the energy in their fuel as hot exhaust.",
    "Critical Energy, solution: Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat.",
    "Critical Energy, problem: Turbines, engines and fuel cells throw away much of the energy in their fuel as hot exhaust.",
@@ -7573,6 +8008,7 @@
   ],
   "claims": [
    "Boom Supersonic, problem: AI data centers cannot get electricity fast enough, and the usual jet-derived turbines are sold out and lose power in the heat.",
+   "Boom Supersonic, problem: AI data centers cannot get electricity fast enough, and the usual jet-derived turbines are sold out and lose power in the heat.",
    "Boom Supersonic, problem: AI data centers cannot get electricity fast enough, and the usual jet-derived turbines are sold out and lose power in the heat."
   ]
  },
@@ -7585,6 +8021,7 @@
    "Superpower: 42 MW. On a trailer. ... Superpower goes from delivery to power in days. ... 2027 First customer deliveries"
   ],
   "claims": [
+   "Boom Supersonic, solution: Superpower, a 42 MW natural gas turbine on trailers, meant to go from delivery to power in days; first deliveries are planned for 2027.",
    "Boom Supersonic, solution: Superpower, a 42 MW natural gas turbine on trailers, meant to go from delivery to power in days; first deliveries are planned for 2027.",
    "Boom Supersonic, solution: Superpower, a 42 MW natural gas turbine on trailers, meant to go from delivery to power in days; first deliveries are planned for 2027."
   ]
@@ -7604,6 +8041,9 @@
    "Critical Energy, background: Spencer Jackson spent seven years at SpaceX, on its Falcon Heavy, Starship and Raptor engine programs.",
    "Critical Energy, founders: Spencer Jackson",
    "Critical Energy, founded: 2024",
+   "Critical Energy, background: Spencer Jackson spent seven years at SpaceX, on its Falcon Heavy, Starship and Raptor engine programs.",
+   "Critical Energy, founders: Spencer Jackson",
+   "Critical Energy, founded: 2024",
    "Critical Energy, background: Spencer Jackson spent seven years at SpaceX, on its Falcon Heavy, Starship and Raptor engine programs."
   ]
  },
@@ -7616,6 +8056,7 @@
    "TechCrunch: SpaceX alum nabs $22M to turn rocket engines into geothermal power plants"
   ],
   "claims": [
+   "Critical Energy, raised: USD 22 million, as a press headline listed on its own page has it; the company's pages do not tell the round themselves",
    "Critical Energy, raised: USD 22 million, as a press headline listed on its own page has it; the company's pages do not tell the round themselves",
    "Critical Energy, raised: USD 22 million, as a press headline listed on its own page has it; the company's pages do not tell the round themselves"
   ]
@@ -7630,6 +8071,7 @@
   ],
   "claims": [
    "Critical Energy, now: A test unit has made over 50 kW; the units it offers are of 2.5 and 5 MW, and the page names no site for one.",
+   "Critical Energy, now: A test unit has made over 50 kW; the units it offers are of 2.5 and 5 MW, and the page names no site for one.",
    "Critical Energy, now: A test unit has made over 50 kW; the units it offers are of 2.5 and 5 MW, and the page names no site for one."
   ]
  },
@@ -7642,6 +8084,7 @@
    "This allows new facilities and expansions to add capacity without waiting for delayed grid interconnections or substation upgrades."
   ],
   "claims": [
+   "Mainspring Energy, problem: Data centers that want to add capacity are held up by delayed grid connections and substation upgrades.",
    "Mainspring Energy, problem: Data centers that want to add capacity are held up by delayed grid connections and substation upgrades.",
    "Mainspring Energy, problem: Data centers that want to add capacity are held up by delayed grid connections and substation upgrades."
   ]
@@ -7656,6 +8099,8 @@
    "former Chairman and CEO of Cummins, Inc."
   ],
   "claims": [
+   "Mainspring Energy, founded: 2010",
+   "Mainspring Energy, background: Tom Linebarger, its chief executive and not a founder, was chairman and chief executive of Cummins, the engine maker.",
    "Mainspring Energy, founded: 2010",
    "Mainspring Energy, background: Tom Linebarger, its chief executive and not a founder, was chairman and chief executive of Cummins, the engine maker.",
    "Mainspring Energy, founded: 2010",
@@ -7675,6 +8120,8 @@
    "Mechademy, founders: Ruzbeh Homji and Manav Bhargava",
    "Mechademy, background: Ruzbeh Homji spent over 14 years at Chevron as a specialist in large turbines and compressors.",
    "Mechademy, founders: Ruzbeh Homji and Manav Bhargava",
+   "Mechademy, background: Ruzbeh Homji spent over 14 years at Chevron as a specialist in large turbines and compressors.",
+   "Mechademy, founders: Ruzbeh Homji and Manav Bhargava",
    "Mechademy, background: Ruzbeh Homji spent over 14 years at Chevron as a specialist in large turbines and compressors."
   ]
  },
@@ -7687,6 +8134,7 @@
    "Nov 2023 ReflowX Established"
   ],
   "claims": [
+   "ReflowX, founded: 2023",
    "ReflowX, founded: 2023",
    "ReflowX, founded: 2023"
   ]
@@ -7701,6 +8149,7 @@
   ],
   "claims": [
    "VoltaGrid, problem: Data centers wait for a grid connection, or are built in phases, and need firm power before the grid can give it.",
+   "VoltaGrid, problem: Data centers wait for a grid connection, or are built in phases, and need firm power before the grid can give it.",
    "VoltaGrid, problem: Data centers wait for a grid connection, or are built in phases, and need firm power before the grid can give it."
   ]
  },
@@ -7714,6 +8163,7 @@
   ],
   "claims": [
    "Amphiform, solution: A fuel cell whose catalyst is grown one atomic layer at a time, to stand beside the racks and run on natural gas, methanol, hydrogen or ethanol. Its page claims it is up to 85% cheaper and shows no test behind the claim.",
+   "Amphiform, solution: A fuel cell whose catalyst is grown one atomic layer at a time, to stand beside the racks and run on natural gas, methanol, hydrogen or ethanol. Its page claims it is up to 85% cheaper and shows no test behind the claim.",
    "Amphiform, solution: A fuel cell whose catalyst is grown one atomic layer at a time, to stand beside the racks and run on natural gas, methanol, hydrogen or ethanol. Its page claims it is up to 85% cheaper and shows no test behind the claim."
   ]
  },
@@ -7726,6 +8176,7 @@
    "Founding Team Stephan Herrmann Co-Founder & CEO Felix Fischer Co-Founder & COO Jeremias Weinrich Co-Founder & CPO Maximilian Hauck Co-Founder & CTO Luis Poblotzki Co-Founder & CDO"
   ],
   "claims": [
+   "Reverion, founders: Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki, co-founders",
    "Reverion, founders: Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki, co-founders",
    "Reverion, founders: Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki, co-founders"
   ]
@@ -7743,6 +8194,8 @@
    "Teragen Energy, founders: Ruofan Wang, Joshua Persky and Emerson Reiter (each named as co-founder)",
    "Teragen Energy, background: Joshua Persky, the technology chief, has over 20 years in product engineering and manufacturing and has built several fuel cell products; the page names no earlier firm.",
    "Teragen Energy, founders: Ruofan Wang, Joshua Persky and Emerson Reiter (each named as co-founder)",
+   "Teragen Energy, background: Joshua Persky, the technology chief, has over 20 years in product engineering and manufacturing and has built several fuel cell products; the page names no earlier firm.",
+   "Teragen Energy, founders: Ruofan Wang, Joshua Persky and Emerson Reiter (each named as co-founder)",
    "Teragen Energy, background: Joshua Persky, the technology chief, has over 20 years in product engineering and manufacturing and has built several fuel cell products; the page names no earlier firm."
   ]
  },
@@ -7755,6 +8208,7 @@
    "Seven Members Join Teragen Energy’s Advisory Board"
   ],
   "claims": [
+   "Teragen Energy, now: Named an advisory board of seven; no customer is named.",
    "Teragen Energy, now: Named an advisory board of seven; no customer is named.",
    "Teragen Energy, now: Named an advisory board of seven; no customer is named."
   ]
@@ -7769,6 +8223,8 @@
    "Brian Dow Chief Executive Officer Led Tesla's Powerpack and Megapack product lines ... Previously SVP Engineering at Generac"
   ],
   "claims": [
+   "Amperesand, raised: Total: more than USD 100 million",
+   "Amperesand, background: Brian Dow, the chief executive, whom the page does not call a founder, led Tesla's large battery products and was engineering chief at Generac.",
    "Amperesand, raised: Total: more than USD 100 million",
    "Amperesand, background: Brian Dow, the chief executive, whom the page does not call a founder, led Tesla's large battery products and was engineering chief at Generac.",
    "Amperesand, raised: Total: more than USD 100 million",
@@ -7791,6 +8247,9 @@
    "Antora Energy, background: Andrew Ponec founded Dragonfly Systems, a solar power electronics firm that SunPower bought in 2014.",
    "Antora Energy, founders: Justin Briggs, Andrew Ponec and David Bierman",
    "Antora Energy, founded: 2018",
+   "Antora Energy, background: Andrew Ponec founded Dragonfly Systems, a solar power electronics firm that SunPower bought in 2014.",
+   "Antora Energy, founders: Justin Briggs, Andrew Ponec and David Bierman",
+   "Antora Energy, founded: 2018",
    "Antora Energy, background: Andrew Ponec founded Dragonfly Systems, a solar power electronics firm that SunPower bought in 2014."
   ]
  },
@@ -7803,6 +8262,7 @@
    "The funding is set to expand Branch’s Arc battery system"
   ],
   "claims": [
+   "Branch Energy, buys: To place more of its battery systems, in the words of the law firm that advised it.",
    "Branch Energy, buys: To place more of its battery systems, in the words of the law firm that advised it.",
    "Branch Energy, buys: To place more of its battery systems, in the words of the law firm that advised it."
   ]
@@ -7817,6 +8277,8 @@
    "Bala served as a key leader at SpaceX, where he led the development of the human-rated Falcon 9 rocket ... Andrew started his career on the deal team at Andreessen Horowitz ... Prior to founding Critical Loop, she led high-impact initiatives at Palantir"
   ],
   "claims": [
+   "Critical Loop, founders: Bala Ramamurthy, Andrew Grinalds and Lydia Maher",
+   "Critical Loop, background: Bala Ramamurthy led development of the crewed Falcon 9 rocket at SpaceX; Andrew Grinalds began at Andreessen Horowitz; Lydia Maher worked at Palantir.",
    "Critical Loop, founders: Bala Ramamurthy, Andrew Grinalds and Lydia Maher",
    "Critical Loop, background: Bala Ramamurthy led development of the crewed Falcon 9 rocket at SpaceX; Andrew Grinalds began at Andreessen Horowitz; Lydia Maher worked at Palantir.",
    "Critical Loop, founders: Bala Ramamurthy, Andrew Grinalds and Lydia Maher",
@@ -7842,6 +8304,10 @@
    "DG Matrix, problem: Utilities and transformers take years, while AI datacenters want power in weeks.",
    "DG Matrix, founders: Haroon Inam and Subhashish Bhattacharya",
    "DG Matrix, people: More than 250 engineers; the whole staff is not given",
+   "DG Matrix, background: Haroon Inam was technology chief of Smart Wires, a grid equipment firm, through its listing.",
+   "DG Matrix, problem: Utilities and transformers take years, while AI datacenters want power in weeks.",
+   "DG Matrix, founders: Haroon Inam and Subhashish Bhattacharya",
+   "DG Matrix, people: More than 250 engineers; the whole staff is not given",
    "DG Matrix, background: Haroon Inam was technology chief of Smart Wires, a grid equipment firm, through its listing."
   ]
  },
@@ -7854,6 +8320,7 @@
    "goes inside our Raleigh HQ to meet the team building the power fabric for the Intelligence Age"
   ],
   "claims": [
+   "DG Matrix, place: Raleigh",
    "DG Matrix, place: Raleigh",
    "DG Matrix, place: Raleigh"
   ]
@@ -7868,6 +8335,7 @@
   ],
   "claims": [
    "Form Energy, founded: 2017",
+   "Form Energy, founded: 2017",
    "Form Energy, founded: 2017"
   ]
  },
@@ -7880,6 +8348,7 @@
    "Heron Link is a 5 megawatt medium-voltage power conversion system for every data center use case, with no MV transformers required."
   ],
   "claims": [
+   "Heron Power, solution: A 5 MW power conversion unit that takes medium-voltage grid power to the racks without a separate medium-voltage transformer.",
    "Heron Power, solution: A 5 MW power conversion unit that takes medium-voltage grid power to the racks without a separate medium-voltage transformer.",
    "Heron Power, solution: A 5 MW power conversion unit that takes medium-voltage grid power to the racks without a separate medium-voltage transformer."
   ]
@@ -7897,6 +8366,8 @@
    "Heron Power, place: Scotts Valley, California",
    "Heron Power, background: Drew Baglino, the founder, spent 18 years at Tesla and ran its powertrain and energy work from 2019 to 2024.",
    "Heron Power, place: Scotts Valley, California",
+   "Heron Power, background: Drew Baglino, the founder, spent 18 years at Tesla and ran its powertrain and energy work from 2019 to 2024.",
+   "Heron Power, place: Scotts Valley, California",
    "Heron Power, background: Drew Baglino, the founder, spent 18 years at Tesla and ran its powertrain and energy work from 2019 to 2024."
   ]
  },
@@ -7909,6 +8380,7 @@
    "Alan Cooper CEO & Co-Founder Ricardo De Azevedo CTO & Co-Founder David Fernandes CIO & Founding Partner"
   ],
   "claims": [
+   "ON.energy, founders: Alan Cooper and Ricardo De Azevedo, co-founders; David Fernandes, founding partner",
    "ON.energy, founders: Alan Cooper and Ricardo De Azevedo, co-founders; David Fernandes, founding partner",
    "ON.energy, founders: Alan Cooper and Ricardo De Azevedo, co-founders; David Fernandes, founding partner"
   ]
@@ -7924,6 +8396,9 @@
    "Landon is Co-Founder and CEO of Peak. He previously spent five years at Northvolt as President of North America and Chief Automation Officer ... Liam O'Connor ... He previously served as COO at Zipline, where he led global operations and scaled the world’s largest autonomous drone delivery network."
   ],
   "claims": [
+   "Peak Energy, founders: Landon Mossburg and Liam O'Connor",
+   "Peak Energy, founded: 2023",
+   "Peak Energy, background: Landon Mossburg ran Northvolt in North America; Liam O'Connor was operations chief at Zipline, the drone delivery firm.",
    "Peak Energy, founders: Landon Mossburg and Liam O'Connor",
    "Peak Energy, founded: 2023",
    "Peak Energy, background: Landon Mossburg ran Northvolt in North America; Liam O'Connor was operations chief at Zipline, the drone delivery firm.",
@@ -7945,6 +8420,8 @@
    "Redwood Materials, founders: JB Straubel",
    "Redwood Materials, founded: 2017",
    "Redwood Materials, founders: JB Straubel",
+   "Redwood Materials, founded: 2017",
+   "Redwood Materials, founders: JB Straubel",
    "Redwood Materials, founded: 2017"
   ]
  },
@@ -7961,6 +8438,8 @@
    "Skeleton Technologies, founders: Taavi Madiberk and Oliver Ahlberg",
    "Skeleton Technologies, founded: 2009",
    "Skeleton Technologies, founders: Taavi Madiberk and Oliver Ahlberg",
+   "Skeleton Technologies, founded: 2009",
+   "Skeleton Technologies, founders: Taavi Madiberk and Oliver Ahlberg",
    "Skeleton Technologies, founded: 2009"
   ]
  },
@@ -7974,6 +8453,7 @@
   ],
   "claims": [
    "TAR, priced: USD 1 billion, by the Series A: a press headline that its own news page lists, not a figure in its own words",
+   "TAR, priced: USD 1 billion, by the Series A: a press headline that its own news page lists, not a figure in its own words",
    "TAR, priced: USD 1 billion, by the Series A: a press headline that its own news page lists, not a figure in its own words"
   ]
  },
@@ -7986,6 +8466,7 @@
    "Our pilot facility in West Texas, built in weeks. Terminal One is our logistics and manufacturing hub near Odessa. The site has our hall, a second building, three tents, the steel frame of the next building and our pilot field of solar arrays. ... The finished hall."
   ],
   "claims": [
+   "TAR, now: Its pilot site near Odessa, West Texas, is a logistics and manufacturing hub with a finished hall and a pilot field of solar arrays; the page claims no running power plant and names no customer.",
    "TAR, now: Its pilot site near Odessa, West Texas, is a logistics and manufacturing hub with a finished hall and a pilot field of solar arrays; the page claims no running power plant and names no customer.",
    "TAR, now: Its pilot site near Odessa, West Texas, is a logistics and manufacturing hub with a finished hall and a pilot field of solar arrays; the page claims no running power plant and names no customer."
   ]
@@ -8006,6 +8487,9 @@
    "Torus, founded: 2021",
    "Torus, raised: USD 767 million in total. Latest round: USD 500 million; the company does not say how much of it is equity.",
    "Torus, people: 400",
+   "Torus, founded: 2021",
+   "Torus, raised: USD 767 million in total. Latest round: USD 500 million; the company does not say how much of it is equity.",
+   "Torus, people: 400",
    "Torus, founded: 2021"
   ]
  },
@@ -8018,6 +8502,7 @@
    "As co-founder of ZincFive, Tim Hysell helped pioneer the development and commercialization of nickel-zinc batteries"
   ],
   "claims": [
+   "ZincFive, founders: Tim Hysell, co-founder; the page names no other",
    "ZincFive, founders: Tim Hysell, co-founder; the page names no other",
    "ZincFive, founders: Tim Hysell, co-founder; the page names no other"
   ]
@@ -8035,6 +8520,8 @@
    "Aalo Atomics, founders: Matt Loszak and Yasir Arafat",
    "Aalo Atomics, background: Matt Loszak founded Humi, a firm he sold; Yasir Arafat led the MARVEL reactor at Idaho National Laboratory and founded Westinghouse's eVinci.",
    "Aalo Atomics, founders: Matt Loszak and Yasir Arafat",
+   "Aalo Atomics, background: Matt Loszak founded Humi, a firm he sold; Yasir Arafat led the MARVEL reactor at Idaho National Laboratory and founded Westinghouse's eVinci.",
+   "Aalo Atomics, founders: Matt Loszak and Yasir Arafat",
    "Aalo Atomics, background: Matt Loszak founded Humi, a firm he sold; Yasir Arafat led the MARVEL reactor at Idaho National Laboratory and founded Westinghouse's eVinci."
   ]
  },
@@ -8047,7 +8534,8 @@
    "We now have the capital to build our first nuclear power plant, the Aalo-X",
    "Aalo has closed a $100M Series B financing led by Valor Equity Partners",
    "Vamos Ventures, Tishman Speyer, Kindred Ventures",
-   "Alumni Ventures, MCJ, Gaingels"
+   "Alumni Ventures, MCJ, Gaingels",
+   "with participation from new and existing investors including Fine Structure Ventures, Hitachi Ventures, Crosscut, NRG Energy, Vamos Ventures"
   ],
   "claims": [
    "Aalo Atomics, buys: What its Series B was for, the last round its pages name: to build its first nuclear power plant, the Aalo-X. Its home page tells of more money raised since, and of no use for it.",
@@ -8057,7 +8545,12 @@
    "Aalo Atomics, buys: What its Series B was for, the last round its pages name: to build its first nuclear power plant, the Aalo-X. Its home page tells of more money raised since, and of no use for it.",
    "Valor Equity Partners in Aalo: Series B, 2025-08-19, led",
    "Tishman Speyer in Aalo: Series B, 2025-08-19, took part",
-   "MCJ in Aalo: Series B, 2025-08-19, took part"
+   "MCJ in Aalo: Series B, 2025-08-19, took part",
+   "Aalo Atomics, buys: What its Series B was for, the last round its pages name: to build its first nuclear power plant, the Aalo-X. Its home page tells of more money raised since, and of no use for it.",
+   "Valor Equity Partners in Aalo: Series B, 2025-08-19, led",
+   "Tishman Speyer in Aalo: Series B, 2025-08-19, took part",
+   "MCJ in Aalo: Series B, 2025-08-19, took part",
+   "VamosVentures in Aalo: Series B, 2025-08-19, took part"
   ]
  },
  "S448": {
@@ -8069,6 +8562,7 @@
    "On July 4, 2026 at 12:20 a.m. MT, we brought a commercial-scale advanced reactor to criticality ... The new reactor will produce 10 MWe of electricity and power an on-site data center in 2027."
   ],
   "claims": [
+   "Aalo Atomics, now: Its test reactor went critical on 4 July 2026; a second one, meant to make 10 MW of electricity for a data center beside it, is due in 2027.",
    "Aalo Atomics, now: Its test reactor went critical on 4 July 2026; a second one, meant to make 10 MW of electricity for a data center beside it, is due in 2027.",
    "Aalo Atomics, now: Its test reactor went critical on 4 July 2026; a second one, meant to make 10 MW of electricity for a data center beside it, is due in 2027."
   ]
@@ -8083,6 +8577,8 @@
    "We manufacture nuclear plants at existing shipyards and fab yards. ... Our plants are delivered on barges in prefabricated megablocks and then assembled at the site in under a year. ... To reach first energization in three years and lower the cost of capital, our first-of-a-kind plants use a strategic gas-to-nuclear bridge. An initial natural gas phase provides immediate energy"
   ],
   "claims": [
+   "Blue Energy, problem: Nuclear plants cost too much: it offers fixed-price contracts at USD 5 thousand a kW, against the 15 thousand it sets beside them",
+   "Blue Energy, solution: Nuclear plants built in large blocks at existing shipyards, brought by barge and put together at the site, which run on gas first and on reactors later; it offers first power in 3 years",
    "Blue Energy, problem: Nuclear plants cost too much: it offers fixed-price contracts at USD 5 thousand a kW, against the 15 thousand it sets beside them",
    "Blue Energy, solution: Nuclear plants built in large blocks at existing shipyards, brought by barge and put together at the site, which run on gas first and on reactors later; it offers first power in 3 years",
    "Blue Energy, problem: Nuclear plants cost too much: it offers fixed-price contracts at USD 5 thousand a kW, against the 15 thousand it sets beside them",
@@ -8102,6 +8598,8 @@
    "Blue Energy, founders: Jake Jurewicz and Matt Slotkin, co-founders",
    "Blue Energy, background: Jake Jurewicz co-founded Entropy Power, a developer of loads placed beside power plants; Matt Slotkin co-founded Vowel, bought by Zapier.",
    "Blue Energy, founders: Jake Jurewicz and Matt Slotkin, co-founders",
+   "Blue Energy, background: Jake Jurewicz co-founded Entropy Power, a developer of loads placed beside power plants; Matt Slotkin co-founded Vowel, bought by Zapier.",
+   "Blue Energy, founders: Jake Jurewicz and Matt Slotkin, co-founders",
    "Blue Energy, background: Jake Jurewicz co-founded Entropy Power, a developer of loads placed beside power plants; Matt Slotkin co-founded Vowel, bought by Zapier."
   ]
  },
@@ -8114,6 +8612,7 @@
    "Each Unity Nuclear Battery is rated for 1 MW and can be daisy-chained"
   ],
   "claims": [
+   "Deployable Energy, solution: Unity, a factory-built 1 MW reactor that can be linked in chains",
    "Deployable Energy, solution: Unity, a factory-built 1 MW reactor that can be linked in chains",
    "Deployable Energy, solution: Unity, a factory-built 1 MW reactor that can be linked in chains"
   ]
@@ -8128,6 +8627,7 @@
   ],
   "claims": [
    "Deployable Energy, founders: Bobby Gallagher and Lance Maul, co-founders",
+   "Deployable Energy, founders: Bobby Gallagher and Lance Maul, co-founders",
    "Deployable Energy, founders: Bobby Gallagher and Lance Maul, co-founders"
   ]
  },
@@ -8140,6 +8640,7 @@
    "Speed to power remains a universal priority. ... leveraging resources that are not just efficient to deploy, but also affordable, reliable, and sustainable."
   ],
   "claims": [
+   "Kairos Power, problem: New energy has to be quick to deploy and also affordable and reliable",
    "Kairos Power, problem: New energy has to be quick to deploy and also affordable and reliable",
    "Kairos Power, problem: New energy has to be quick to deploy and also affordable and reliable"
   ]
@@ -8154,6 +8655,7 @@
   ],
   "claims": [
    "Kairos Power, solution: High-temperature reactors cooled by fluoride salt; the agreement with Google is for 500 MW of them by 2035",
+   "Kairos Power, solution: High-temperature reactors cooled by fluoride salt; the agreement with Google is for 500 MW of them by 2035",
    "Kairos Power, solution: High-temperature reactors cooled by fluoride salt; the agreement with Google is for 500 MW of them by 2035"
   ]
  },
@@ -8167,6 +8669,8 @@
    "Kairos Power Headquarters Location Alameda, California"
   ],
   "claims": [
+   "Kairos Power, people: More than 500",
+   "Kairos Power, place: Alameda, California",
    "Kairos Power, people: More than 500",
    "Kairos Power, place: Alameda, California",
    "Kairos Power, people: More than 500",
@@ -8186,6 +8690,8 @@
    "Last Energy, problem: Nuclear plants take too long and cost too much to build",
    "Last Energy, background: Bret Kugelmass founded the Energy Impact Center, a research institute, in 2017.",
    "Last Energy, problem: Nuclear plants take too long and cost too much to build",
+   "Last Energy, background: Bret Kugelmass founded the Energy Impact Center, a research institute, in 2017.",
+   "Last Energy, problem: Nuclear plants take too long and cost too much to build",
    "Last Energy, background: Bret Kugelmass founded the Energy Impact Center, a research institute, in 2017."
   ]
  },
@@ -8199,6 +8705,7 @@
   ],
   "claims": [
    "Last Energy, founded: 2019",
+   "Last Energy, founded: 2019",
    "Last Energy, founded: 2019"
   ]
  },
@@ -8211,6 +8718,7 @@
    "Last Energy's headquarters and primary manufacturing facility is located in Texas."
   ],
   "claims": [
+   "Last Energy, place: Texas; the page names no city",
    "Last Energy, place: Texas; the page names no city",
    "Last Energy, place: Texas; the page names no city"
   ]
@@ -8226,6 +8734,9 @@
    "a company founded by Bill Gates (chairman), Nathan Myhrvold (vice chairman) and Dr. Gilleland in 2008"
   ],
   "claims": [
+   "TerraPower, problem: Electricity needs are growing, and it says the private sector had to act to develop advanced nuclear energy to meet them",
+   "TerraPower, founders: Bill Gates, Nathan Myhrvold and John Gilleland",
+   "TerraPower, founded: 2008",
    "TerraPower, problem: Electricity needs are growing, and it says the private sector had to act to develop advanced nuclear energy to meet them",
    "TerraPower, founders: Bill Gates, Nathan Myhrvold and John Gilleland",
    "TerraPower, founded: 2008",
@@ -8247,6 +8758,8 @@
    "Valar Atomics, problem: Nuclear plants have been huge, built one at a time, slow and costly",
    "Valar Atomics, solution: Large sites where hundreds of reactors would feed AI datacenters directly, without the grid",
    "Valar Atomics, problem: Nuclear plants have been huge, built one at a time, slow and costly",
+   "Valar Atomics, solution: Large sites where hundreds of reactors would feed AI datacenters directly, without the grid",
+   "Valar Atomics, problem: Nuclear plants have been huge, built one at a time, slow and costly",
    "Valar Atomics, solution: Large sites where hundreds of reactors would feed AI datacenters directly, without the grid"
   ]
  },
@@ -8263,6 +8776,8 @@
    "Valar Atomics, founders: Isaiah Taylor",
    "Valar Atomics, background: Isaiah, its founder, built and sold several industrial and car technology firms before; the page names none.",
    "Valar Atomics, founders: Isaiah Taylor",
+   "Valar Atomics, background: Isaiah, its founder, built and sold several industrial and car technology firms before; the page names none.",
+   "Valar Atomics, founders: Isaiah Taylor",
    "Valar Atomics, background: Isaiah, its founder, built and sold several industrial and car technology firms before; the page names none."
   ]
  },
@@ -8275,6 +8790,7 @@
    "Valar Atomics Inc. (Valar), a Torrance, California company"
   ],
   "claims": [
+   "Valar Atomics, place: Torrance, California",
    "Valar Atomics, place: Torrance, California",
    "Valar Atomics, place: Torrance, California"
   ]
@@ -8292,6 +8808,8 @@
    "AGent Energy, founders: Stephanie Hendricks, Françoise Parker and Todd Krause",
    "AGent Energy, background: Stephanie Hendricks was chief operating officer of Voltus; Françoise Parker led sales at Voltus and EnerNOC, firms in the demand response trade.",
    "AGent Energy, founders: Stephanie Hendricks, Françoise Parker and Todd Krause",
+   "AGent Energy, background: Stephanie Hendricks was chief operating officer of Voltus; Françoise Parker led sales at Voltus and EnerNOC, firms in the demand response trade.",
+   "AGent Energy, founders: Stephanie Hendricks, Françoise Parker and Todd Krause",
    "AGent Energy, background: Stephanie Hendricks was chief operating officer of Voltus; Françoise Parker led sales at Voltus and EnerNOC, firms in the demand response trade."
   ]
  },
@@ -8304,6 +8822,7 @@
    "Today, utilities only approve interconnections if the grid can serve a site's maximum power demand or supply for 100% of the year. A few constrained hours can drive years-long delays."
   ],
   "claims": [
+   "Camus Energy, problem: Utilities approve a connection only if the grid can serve a site's full demand every hour of the year, so a few tight hours delay a data center for years.",
    "Camus Energy, problem: Utilities approve a connection only if the grid can serve a site's full demand every hour of the year, so a few tight hours delay a data center for years.",
    "Camus Energy, problem: Utilities approve a connection only if the grid can serve a site's full demand every hour of the year, so a few tight hours delay a data center for years."
   ]
@@ -8318,6 +8837,7 @@
   ],
   "claims": [
    "Camus Energy, background: Astrid Atkinson was a senior director of software engineering at Google.",
+   "Camus Energy, background: Astrid Atkinson was a senior director of software engineering at Google.",
    "Camus Energy, background: Astrid Atkinson was a senior director of software engineering at Google."
   ]
  },
@@ -8330,6 +8850,7 @@
    "Dr. Varun Sivaram CEO and Founder A former Fortune 500 C-suite energy executive, senior U.S. diplomat, Rhodes Scholar, physicist"
   ],
   "claims": [
+   "Emerald AI, background: Varun Sivaram was an energy executive at a Fortune 500 company and a senior American diplomat; the page names neither post.",
    "Emerald AI, background: Varun Sivaram was an energy executive at a Fortune 500 company and a senior American diplomat; the page names neither post.",
    "Emerald AI, background: Varun Sivaram was an energy executive at a Fortune 500 company and a senior American diplomat; the page names neither post."
   ]
@@ -8344,6 +8865,7 @@
   ],
   "claims": [
    "Equiptra, now: It says it has closed more than USD 100 million of deals in the last 18 months, a span that begins before the year its page gives for its forming.",
+   "Equiptra, now: It says it has closed more than USD 100 million of deals in the last 18 months, a span that begins before the year its page gives for its forming.",
    "Equiptra, now: It says it has closed more than USD 100 million of deals in the last 18 months, a span that begins before the year its page gives for its forming."
   ]
  },
@@ -8356,6 +8878,7 @@
    "Transformer supply is one of the biggest bottlenecks on the grid today, and we help customers get through it."
   ],
   "claims": [
+   "Fluxco, problem: Transformers are one of the biggest bottlenecks of the grid.",
    "Fluxco, problem: Transformers are one of the biggest bottlenecks of the grid.",
    "Fluxco, problem: Transformers are one of the biggest bottlenecks of the grid."
   ]
@@ -8373,6 +8896,8 @@
    "Paces, problem: Grid limits, permits and gaps in infrastructure slow most data center projects down.",
    "Paces, solution: Software, reports and services that find sites with power and check grid, permits and land, most reports in five business days.",
    "Paces, problem: Grid limits, permits and gaps in infrastructure slow most data center projects down.",
+   "Paces, solution: Software, reports and services that find sites with power and check grid, permits and land, most reports in five business days.",
+   "Paces, problem: Grid limits, permits and gaps in infrastructure slow most data center projects down.",
    "Paces, solution: Software, reports and services that find sites with power and check grid, permits and land, most reports in five business days."
   ]
  },
@@ -8386,6 +8911,8 @@
    "Our founders, James McWalter and Charles Bai, have built multiple data-intensive software companies. James was employee #1 at a Google-acquired AI startup, Charles led AI efficiency and sustainability at Meta."
   ],
   "claims": [
+   "Paces, founders: James McWalter and Charles Bai",
+   "Paces, background: James McWalter was the first employee of an AI startup that Google bought; Charles Bai led AI efficiency at Meta.",
    "Paces, founders: James McWalter and Charles Bai",
    "Paces, background: James McWalter was the first employee of an AI startup that Google bought; Charles Bai led AI efficiency at Meta.",
    "Paces, founders: James McWalter and Charles Bai",
@@ -8408,6 +8935,9 @@
    "ThinkLabs AI, background: Josh Wong founded and led Opus One Solutions, a grid software firm, and ran a grid business at GE Vernova.",
    "ThinkLabs AI, solution: A digital twin of a utility's grid with software agents that run connection studies; it claims an automated study in under a minute.",
    "ThinkLabs AI, founders: Josh Wong",
+   "ThinkLabs AI, background: Josh Wong founded and led Opus One Solutions, a grid software firm, and ran a grid business at GE Vernova.",
+   "ThinkLabs AI, solution: A digital twin of a utility's grid with software agents that run connection studies; it claims an automated study in under a minute.",
+   "ThinkLabs AI, founders: Josh Wong",
    "ThinkLabs AI, background: Josh Wong founded and led Opus One Solutions, a grid software firm, and ran a grid business at GE Vernova."
   ]
  },
@@ -8420,6 +8950,7 @@
    "Series A round to help utility providers modernize power grid infrastructure as a wave of electricity-hungry AI data centres comes online."
   ],
   "claims": [
+   "ThinkLabs AI, buys: To help utilities bring their grids up to date as AI data centers come online, as a press summary listed on its own page has it.",
    "ThinkLabs AI, buys: To help utilities bring their grids up to date as AI data centers come online, as a press summary listed on its own page has it.",
    "ThinkLabs AI, buys: To help utilities bring their grids up to date as AI data centers come online, as a press summary listed on its own page has it."
   ]
@@ -8434,6 +8965,7 @@
   ],
   "claims": [
    "Aston Power, problem: The grid cannot answer demand in time, and data centers are being asked to bring their own power.",
+   "Aston Power, problem: The grid cannot answer demand in time, and data centers are being asked to bring their own power.",
    "Aston Power, problem: The grid cannot answer demand in time, and data centers are being asked to bring their own power."
   ]
  },
@@ -8446,6 +8978,7 @@
    "Greg Robinson Co-Founder and Chief Executive Officer Ed McKenzie Co-Founder and Chief Technology Officer ... Kha Dang Co-Founder and General Counsel Michael Marshall Co-Founder and Chief Financial Officer"
   ],
   "claims": [
+   "Aston Power, founders: Greg Robinson, Ed McKenzie, Kha Dang and Michael Marshall",
    "Aston Power, founders: Greg Robinson, Ed McKenzie, Kha Dang and Michael Marshall",
    "Aston Power, founders: Greg Robinson, Ed McKenzie, Kha Dang and Michael Marshall"
   ]
@@ -8462,6 +8995,10 @@
    "CHASE LOCHMILLER CEO & CO-FOUNDER Chase was previously a GP at Polychain Capital ... CULLY CAVNESS PRESIDENT & CO-FOUNDER Cully was previously VP of Finance at an oil exploration and production company."
   ],
   "claims": [
+   "Crusoe, founders: Chase Lochmiller; Cully Cavness",
+   "Crusoe, founded: 2018",
+   "Crusoe, place: Denver, Colorado",
+   "Crusoe, background: Chase Lochmiller was a partner at Polychain Capital, a crypto fund; Cully Cavness was a finance vice president at an oil company.",
    "Crusoe, founders: Chase Lochmiller; Cully Cavness",
    "Crusoe, founded: 2018",
    "Crusoe, place: Denver, Colorado",
@@ -8491,6 +9028,10 @@
    "Rune, problem: Solar and wind farms make power that the grid cannot take, while computing needs more and more of it.",
    "Rune, founders: William Layden and Varun Palivela",
    "Rune, founded: 2023",
+   "Rune, background: William Layden led SoftBank Energy's work on datacenters run on clean power; Varun Palivela designed chips at Qualcomm, Nuvia and Arm.",
+   "Rune, problem: Solar and wind farms make power that the grid cannot take, while computing needs more and more of it.",
+   "Rune, founders: William Layden and Varun Palivela",
+   "Rune, founded: 2023",
    "Rune, background: William Layden led SoftBank Energy's work on datacenters run on clean power; Varun Palivela designed chips at Qualcomm, Nuvia and Arm."
   ]
  },
@@ -8507,7 +9048,8 @@
    "with participation from 137 Ventures, 1789 Capital, Activate Capital",
    "Activate Capital, Altimeter Capital, Atreides Management",
    "M37 Management, MCJ, NVIDIA",
-   "Tiger Global Management, Upper90, Winklevoss Capital"
+   "Tiger Global Management, Upper90, Winklevoss Capital",
+   "Spark Capital, StepStone Group, Supermicro, T. Rowe Price, Tiger Global Management, Upper90, Winklevoss Capital, and Zigg Capital"
   ],
   "claims": [
    "Valor Equity Partners in Crusoe: Series E, initial closing, 2025-10-24, co-led",
@@ -8529,7 +9071,18 @@
    "StepStone Group in Crusoe: Series E, initial closing, 2025-10-24, took part",
    "Altimeter Capital in Crusoe: Series E, initial closing, 2025-10-24, took part",
    "MCJ in Crusoe: Series E, initial closing, 2025-10-24, took part",
-   "Upper90 in Crusoe: Series E, initial closing, 2025-10-24, took part"
+   "Upper90 in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "Valor Equity Partners in Crusoe: Series E, initial closing, 2025-10-24, co-led",
+   "Lowercarbon Capital in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "Spark Capital in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "Salesforce Ventures in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "Ribbit Capital in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "Activate Capital in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "StepStone Group in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "Altimeter Capital in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "MCJ in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "Upper90 in Crusoe: Series E, initial closing, 2025-10-24, took part",
+   "T. Rowe Price in Crusoe: Series E, 2025-10-24, took part"
   ]
  },
  "S376": {
@@ -8548,7 +9101,11 @@
    "Andreessen Horowitz in Radiant: Series B, day not given, led",
    "DCVC in Radiant: Series C, 2024-11-14, led",
    "Chevron Technology Ventures in Radiant: Series C, 2024-11-14, took part",
-   "Andreessen Horowitz in Radiant: Series B, day not given, led"
+   "Andreessen Horowitz in Radiant: Series B, day not given, led",
+   "DCVC in Radiant: Series C, 2024-11-14, led",
+   "Chevron Technology Ventures in Radiant: Series C, 2024-11-14, took part",
+   "Andreessen Horowitz in Radiant: Series B, day not given, led",
+   "Felicis in Radiant: Series C, 2024-11-14, took part"
   ]
  },
  "S377": {
@@ -8560,6 +9117,7 @@
    "Series D (in which we participated)"
   ],
   "claims": [
+   "DCVC in Radiant: Series D, 2025-12-17, took part",
    "DCVC in Radiant: Series D, 2025-12-17, took part",
    "DCVC in Radiant: Series D, 2025-12-17, took part"
   ]
@@ -8574,6 +9132,7 @@
   ],
   "claims": [
    "Eclipse in Peak Energy: Series B, 2026-10-21, expanded 2026-11-24, took part",
+   "Eclipse in Peak Energy: Series B, 2026-10-21, expanded 2026-11-24, took part",
    "Eclipse in Peak Energy: Series B, 2026-10-21, expanded 2026-11-24, took part"
   ]
  },
@@ -8584,13 +9143,17 @@
   "read": "2026-12-24",
   "said": [
    "Eclipse was also a significant participant after leading the company’s seed round",
-   "new investors Lachy Groom, Tishman Speyer, Doral, and TechEnergy Ventures"
+   "new investors Lachy Groom, Tishman Speyer, Doral, and TechEnergy Ventures",
+   "Eclipse was also a significant participant after leading the company’s seed round, along with strategic partner TDK Ventures and new investors Lachy Groom"
   ],
   "claims": [
    "Eclipse in Peak Energy: seed, day not given (before the Series A of 2024-07), led",
    "Tishman Speyer in Peak Energy: Series A, 2024-07, took part",
    "Eclipse in Peak Energy: seed, day not given (before the Series A of 2024-07), led",
-   "Tishman Speyer in Peak Energy: Series A, 2024-07, took part"
+   "Tishman Speyer in Peak Energy: Series A, 2024-07, took part",
+   "Eclipse in Peak Energy: seed, day not given (before the Series A of 2024-07), led",
+   "Tishman Speyer in Peak Energy: Series A, 2024-07, took part",
+   "TDK Ventures in Peak Energy: Series A, 2024-07-17, took part"
   ]
  },
  "S380": {
@@ -8602,6 +9165,7 @@
    "The investment was led by Founders Fund"
   ],
   "claims": [
+   "Founders Fund in Crusoe: Series D, 2024-12-12, led",
    "Founders Fund in Crusoe: Series D, 2024-12-12, led",
    "Founders Fund in Crusoe: Series D, 2024-12-12, led"
   ]
@@ -8616,6 +9180,8 @@
    "The round was co-led by Lowercarbon Capital and Voyager Ventures"
   ],
   "claims": [
+   "Gigascale Capital in Arbor: Series A, 2025-10, took part",
+   "Lowercarbon Capital in Arbor: Series A, 2025-10, co-led",
    "Gigascale Capital in Arbor: Series A, 2025-10, took part",
    "Lowercarbon Capital in Arbor: Series A, 2025-10, co-led",
    "Gigascale Capital in Arbor: Series A, 2025-10, took part",
@@ -8635,6 +9201,8 @@
    "Valor Equity Partners in Heron Power: not said (list of 2026-01), backer, round not said",
    "Valor Equity Partners in Redwood Materials: not said (list of 2026-01), backer, round not said",
    "Valor Equity Partners in Heron Power: not said (list of 2026-01), backer, round not said",
+   "Valor Equity Partners in Redwood Materials: not said (list of 2026-01), backer, round not said",
+   "Valor Equity Partners in Heron Power: not said (list of 2026-01), backer, round not said",
    "Valor Equity Partners in Redwood Materials: not said (list of 2026-01), backer, round not said"
   ]
  },
@@ -8648,6 +9216,7 @@
   ],
   "claims": [
    "Xora in Peak Energy: Series A, 2024-07, led",
+   "Xora in Peak Energy: Series A, 2024-07, led",
    "Xora in Peak Energy: Series A, 2024-07, led"
   ]
  },
@@ -8660,6 +9229,7 @@
    "Emerson Collective, GS Futures, The Nature Conservancy"
   ],
   "claims": [
+   "Emerson Collective in Antora: Series B, 2024-02-22, took part",
    "Emerson Collective in Antora: Series B, 2024-02-22, took part",
    "Emerson Collective in Antora: Series B, 2024-02-22, took part"
   ]
