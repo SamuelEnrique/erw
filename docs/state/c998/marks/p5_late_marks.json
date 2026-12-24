@@ -1,0 +1,383 @@
+{
+ "by": "second reader, p5_late",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "wrong",
+   "why": "One word only: the release says 'a July 29 inspection' and gives no year; the claim supplies 2026 without saying so. All else is on the page.",
+   "right_claim": "New Jersey fined DataOne, the developer of Nebius' site in Vineland, USD 1.07 million on 22 September 2026: at an inspection on 29 July (the release gives no year; it is of September 2026) the state saw 62 large natural-gas generators installed and running without the permits it requires. The governor called it the largest fine on a datacenter in the state's history."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The release of 21 December says both sums, 'nearly $2 million', 'finalized Administrative Consent Order', and that the settlement 'concludes the administrative notice that assessed an initial penalty of $1.07 million'. The order itself could not be opened (the department's pages come back without text)."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Word for word: 16 of 58 by January 1, 2027; 'By April 16, all 58 generators must stop operations and be removed from the site'. The page gives no year for April 16 and the claim says so. Beside it belongs the sentence between the two: the other 42 may run on into April and collect up to USD 672,000 (see add_cells)."
+  },
+  "e4": {
+   "mark": "wrong",
+   "why": "The page says 'By April 16 ... After this date' without a year, and this claim gives 2027 without saying it was supplied (e3 says so). It also leaves out the other 42 generators, on which the release says fines may collect before April.",
+   "right_claim": "By the consent order a generator among the first 16 that still runs after 1 January 2027 costs DataOne USD 4,000 a day; the other 42 could collect up to USD 672,000 together if they run through April; after 16 April (the release gives no year, it follows from the first date) the fine is up to USD 10,000 a day for each generator."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "The letter says it, in those words; a search of the whole letter finds no fine, no penalty and no missing permit ('permitting' occurs once, on Nebius' own sites)."
+  },
+  "e6": {
+   "mark": "right",
+   "why": "Said so, with 2Q27 for the remaining tranches. An expectation of 12 November, not a delivery."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "'Bloom generation is already online and we are now scaling this capacity'; 'as the main power source'. No megawatts anywhere in the letter."
+  },
+  "e8": {
+   "mark": "right",
+   "why": "SEEN, not estimated: thermal drone footage by RAAD of 1 December 2026, 3 Titan 130 and 1 Titan 250 running, about 73 MW by nameplate, about 36 percent of 200 MW. Epoch projects the whole for 28 February 2027 and cites Williams' 10-Q for later in the fourth quarter. The 200 MW is Epoch's rating; Williams' 10-Q gives 556 MW for the two Socrates plants together (see add_cells)."
+  },
+  "e9": {
+   "mark": "right",
+   "why": "SEEN on infrared drone video of 31 August 2026, with 'suggests'; the claim says it is Epoch's reading. The late July start is cited from Williams' filing, and Williams' 10-Q of 2 November says it too."
+  },
+  "e10": {
+   "mark": "right",
+   "why": "ESTIMATED: 'We estimate Socrates South is fully operational'. No picture is named for it."
+  },
+  "e11": {
+   "mark": "right",
+   "why": "ESTIMATED from the schedule: 'based on the plant's first engine set being scheduled for September 2026'; all engines not until February 2027. The claim keeps that."
+  },
+  "e12": {
+   "mark": "right",
+   "why": "PROJECTED from the announced schedule. The page puts the second phase at work by 30 September 2027 and the engines by June 2027."
+  },
+  "e13": {
+   "mark": "right",
+   "why": "Both sights are on the page (26 September 2025, 24 March 2026: 'looks complete'). The page says nowhere that the turbines run."
+  },
+  "e14": {
+   "mark": "right",
+   "why": "Kept at 50 MW on the picture of 12 July 2026; page updated 4 August; no word of generators or fuel cells. The 50 MW itself was first taken from DataOne's own disclosure and then borne out by the chillers."
+  },
+  "e15": {
+   "mark": "right",
+   "why": "Said three times in the S-1/A of 12 November 2026; 'within a specified period', no length given. No later filing on the SEC's list on 24 December."
+  },
+  "e16": {
+   "mark": "right",
+   "why": "USD 10 to 10.5 billion, 'approximately $1 billion had been incurred as of September 30, 2026', and USD 21 to 22 billion for computers. 'Incurred' is the filing's word for 'spent'; the computers are given for the Monarch campus."
+  },
+  "e17": {
+   "mark": "right",
+   "why": "The page read today says so and has no word of a pause. That there is a pause is known only from the press."
+  },
+  "e18": {
+   "mark": "right",
+   "why": "Preliminary finding, not a decision: six show cause orders (E-7 to E-12), voted that day; 'preliminarily find that these grid operators existing tariffs appear to be unjust and unreasonable'."
+  },
+  "e19": {
+   "mark": "right",
+   "why": "The chairman's words: 'requiring the markets to either demonstrate or create clear rules'; staff: one operator's co-location rules are in a separate case, for the other five the findings are preliminary. The word 'preliminary' should stand beside this wherever it is printed; an operator may also answer that its rules are just as they are."
+  },
+  "e20": {
+   "mark": "wrong",
+   "why": "The page speaks of a path for the generating plant that will serve the load ('a pathway for generating facilities ... to be studied on a more limited basis'), and says each operator 'may need to' create it. That a site could use it 'when it asks for the grid' is the gatherer's addition.",
+   "right_claim": "The June orders find, preliminarily, that each regional operator may need to give a new plant that will serve a large load beside it or electrically close by a path to a more limited grid study. It is the plant's study, not the load's, and it is to be settled region by region."
+  },
+  "e21": {
+   "mark": "right",
+   "why": "60 days and 45 days are said; 18 June plus 60 days is 17 August (sum done again). That was the date of June: California's operator then asked for 90 days more, to 16 November, and filed on that day (see add_cells). Do not print 17 August as the day the answers came."
+  },
+  "e22": {
+   "mark": "right",
+   "why": "Staff: 'nearly two-thirds of electricity loads served pursuant to Commission jurisdictional rates'; docket left open; utilities elsewhere encouraged to file. It is the commission's figure, not a grid operator's."
+  },
+  "e23": {
+   "mark": "wrong",
+   "why": "'Still lists' has no day: the list is of 14 August 2026. It also has a next step that the claim leaves out: 'Next Action Undetermined, 11/00/26', in the stage of proposed rules.",
+   "right_claim": "In its list of 14 August 2026 the commission kept a national rule on connecting large loads, docket RM26-4, among its proposed rules, with the next action 'undetermined' and the month November 2026 beside it; it says of every date in the list that it is a goal, not a commitment. No date of a final rule is given."
+  },
+  "e24": {
+   "mark": "right",
+   "why": "The notice of 19 November lists it: filed 16 November, to be effective 2/16/2027, comments until 7 December. Filed, not approved."
+  },
+  "e25": {
+   "mark": "right",
+   "why": "Order issuing certificate, 17 December 2026: 17.77 miles, 24 inches, 400,000 Dth a day, for Project Jupiter by name. Approved with conditions; building may start only after firm contracts are filed."
+  },
+  "e26": {
+   "mark": "right",
+   "why": "Ordering paragraph B(1), within one year of the order; 17 December 2027 is computed and said to be."
+  },
+  "e27": {
+   "mark": "wrong",
+   "why": "'Has taken all of its capacity' is more than the order says: there is a binding precedent agreement of 12 September 2025 for all of it, under which the buyer 'will enter into' the 17.5 year contract; the firm contract must be filed before building starts.",
+   "right_claim": "Transwestern puts the cost of Jupiter's gas line at about USD 60.2 million; the project's own gas buyer, Green Chile Ventures, is bound by a preliminary agreement of September 2025 to take all of its capacity for 17.5 years, and the firm contract must be signed before building starts."
+  },
+  "e28": {
+   "mark": "wrong",
+   "why": "The dates and the eleven months are right (322 days), and so are the protests. But the order does not itself say that the state's land office denied the way: it reports that as a concern in Public Citizen's protest. And it does not say that the line was re-routed for that reason, only that the new route avoids state land. The staff's own protest was over a missing finding on historic sites.",
+   "right_claim": "The line was asked for on 29 January 2026 and approved on 17 December, nearly eleven months later (computed). Protests took it off the automatic path, one of them by the commission's own staff, over a missing finding on historic sites. A protester said that the state's land office had refused a way across state land; the company has since moved the route off state land."
+  },
+  "e29": {
+   "mark": "wrong",
+   "why": "The host is on the closed list (stlpartners.com, personal use only, read strictly). For the lead and Samuel; not opened again."
+  },
+  "e30": {
+   "mark": "wrong",
+   "why": "The host is on the closed list (stlpartners.com, personal use only, read strictly). Not opened again."
+  },
+  "e31": {
+   "mark": "wrong",
+   "why": "The host is on the closed list (stlpartners.com, personal use only, read strictly). Not opened again."
+  },
+  "e32": {
+   "mark": "wrong",
+   "why": "The host is on the closed list (stlpartners.com, personal use only, read strictly). Not opened again."
+  },
+  "e33": {
+   "mark": "wrong",
+   "why": "The first sentence is right. Exact words, slide 12, Anders Lindberg, president of Energy, 3 November 2026: 'New customers are currently facing delivery availability in 2030 and beyond'; the slide's heading: 'lead times have extended new deliveries to 2030 and beyond'. It is said of new customers, and of the Energy division's equipment as a whole: no engine type is named, and no datacenter. The second sentence is not on the page and is wrong: the order book on the same slide runs to '2029+', and Liberty's order of June 2026 (e35) is for 2029 through 2030.",
+   "right_claim": "Wärtsilä, a maker of large gas engines, told investors on 3 November 2026: 'New customers are currently facing delivery availability in 2030 and beyond.' It says this of its energy equipment as a whole and names no engine type."
+  },
+  "e34": {
+   "mark": "wrong",
+   "why": "The slide says that the 2028 to 2029 order book 'does not FULLY reflect' committed and reserved capacity; 'leaves out' says more. The committed part is 'signed orders pending down payment or notice to proceed'.",
+   "right_claim": "Wärtsilä says that its published order book for 2028 and 2029 does not fully show the capacity already spoken for: orders signed that still wait for a down payment or the word to proceed, and capacity held for live offers, which usually stand for 60 to 90 days."
+  },
+  "e35": {
+   "mark": "right",
+   "why": "Filed 25 June 2026: signed 22 June, about USD 332.6 million before duties, delivery, tests and takeover 'expected to occur beginning in 2029 through 2030'. It is Liberty's word, not the maker's."
+  },
+  "e36": {
+   "mark": "right",
+   "why": "Exact: 'selling a number of slots for really '30 and '31 and multiple slots into '32'; 'we'll be sold out through '32 by the end of next year'. The second is an expectation. He does not say whether a new customer can have 2030."
+  },
+  "e37": {
+   "mark": "right",
+   "why": "Said by the chief executive in the answer on slots for 2032 and 2033: 'customers paying on average 20% of the Gas contract 6 years before delivery is a lot'."
+  },
+  "e38": {
+   "mark": "right",
+   "why": "Said 28 October 2026 on aeroderivatives, no year. He adds 'We continue to have supply', which should stand beside it (table_fixes)."
+  },
+  "e39": {
+   "mark": "right",
+   "why": "A little less than 8 GW, one site in Ohio, north of 50 percent of the cash collected, shipments not materially until 2028 and 2029."
+  },
+  "e40": {
+   "mark": "right",
+   "why": "The 10-Q says both sums and that the largest rise was in Power & Energy. No delivery date for an engine or a turbine in it."
+  },
+  "e41": {
+   "mark": "right",
+   "why": "18 Frame 5 packages, about 500 MW, third quarter 2026, a US energy company; no date. The same release has a larger order (see add_cells)."
+  },
+  "e42": {
+   "mark": "right",
+   "why": "The 10-Q says it, to the word; 'Jupiter' and 'New Mexico' do not occur."
+  },
+  "e43": {
+   "mark": "right",
+   "why": "Said on 21 October 2026: a strategic development agreement, prepayment without a sum, first contract of about 500 MW targeted by December 2026. No SEC filing of that contract by 24 December."
+  },
+  "e44": {
+   "mark": "wrong",
+   "why": "The schedule is right. 'Not ordered' is not on the page: the release does not say what equipment is or is not ordered (and Liberty has engines on order for such projects, e35).",
+   "right_claim": "The 1.2 GW Liberty has agreed for an AI lab is to start in steps from the fourth quarter of 2027 to the first quarter of 2029, by the agreement's schedule; none of it is said to run."
+  },
+  "e45": {
+   "mark": "right",
+   "why": "The release says approximately USD 17 billion for over 5 GW and gives no cost for Argo."
+  },
+  "e46": {
+   "mark": "wrong",
+   "why": "TOO WEAK TO PRINT. The sum is done rightly: 4.4 / 0.49 = 8.98; 17 less 8.98 = 8.02; over 2,500 MW = USD 3.2 million a MW. Its assumptions: (1) the five projects still cost in December what they did in July; (2) 'growth capital expenditures' of July and 'investing approximately $17 billion' of December count the same things (interest during building, gas lines, equipment the customer repays); (3) the 17 holds nothing but these five and Argo; (4) 'approximately' 17 is 17.0: from 16.5 to 17.5 alone the answer runs from USD 7.5 to 8.5 billion, 3.0 to 3.4 million a MW. And (1) or (2) looks false: a bank's analysts, working from Williams' disclosures, put Argo at about USD 7.4 billion (Oil and Gas Journal, read; its publisher's sister site is on the closed list, so a lead, not a source), and a search result gives about USD 9.6 billion for the earlier projects on Williams' August slides (its investor host refuses the reader, so not seen); 17 less 9.6 is 7.4. Two honest routes differ by USD 0.6 billion.",
+   "right_claim": "Williams gives no cost for Argo, and none should be printed as a figure. What it does give is the cost of an earlier project of the same kind: Neo, USD 2.3 billion for 682 MW installed, about USD 3.4 million a megawatt (computed; see add_cells)."
+  },
+  "e47": {
+   "mark": "right",
+   "why": "Slide note 1: 59 percent of expected project capital, capitalized interest left out, for 49 percent."
+  },
+  "e48": {
+   "mark": "right",
+   "why": "The slide: '10% promote'; '~6.35% cost of equity'; 'Partner has a target return of 6.35% with no participation in long-term upside'. That the promote is 59 less 49 is the reader's sum, not the slide's sentence."
+  },
+  "e49": {
+   "mark": "right",
+   "why": "The release says each part: 51 and 49, the excess over the target return lowers the balance, a buyout right between years 7 and 14 at the balance outstanding."
+  },
+  "e50": {
+   "mark": "right",
+   "why": "Brookfield's second quarter release, under this year's partnerships, in one sentence. 'A framework, not money spent' is a fair reading of 'partnership to finance'."
+  },
+  "e51": {
+   "mark": "right",
+   "why": "The 10-Q says each step: USD 50.0 million in May 2026, assigned in July, 'original holder, Oracle', USD 50.0 million received from Brookfield in the third quarter. No name of the project."
+  },
+  "e52": {
+   "mark": "right",
+   "why": "Price and number of shares are blank in the S-1/A of 19 November 2026. The SEC's own list, read again on 24 December, has nothing later."
+  },
+  "e53": {
+   "mark": "wrong",
+   "why": "The satellite picture is of 22 June 2026, which the claim leaves out; and 'Oracle's notice' is not on this or any open page, only in the press.",
+   "right_claim": "Project Jupiter was under construction, with no building at work, by Epoch AI's reading of a satellite picture of 22 June 2026 (page updated 31 July); Epoch projects completion at the end of 2028. The page is older than the approval of the gas line."
+  },
+  "e54": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e55": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e56": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e57": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e58": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e59": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e60": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e61": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  },
+  "e62": {
+   "mark": "right",
+   "why": "found and read by the second reader himself (his key 'add_cells')"
+  }
+ },
+ "table_fixes": [
+  {
+   "maker": "Wärtsilä",
+   "column": "machine",
+   "words": "energy equipment as a whole (it names no engine type; its engines are medium-speed)",
+   "why": "The slide speaks of the Energy division's new deliveries, not of one kind of engine."
+  },
+  {
+   "maker": "Wärtsilä",
+   "column": "what it says of the next free slot",
+   "words": "'New customers are currently facing delivery availability in 2030 and beyond'",
+   "why": "The words themselves, since the row will lead: it is said of new customers."
+  },
+  {
+   "maker": "Wärtsilä, an order signed",
+   "column": "maker",
+   "words": "Liberty Energy, a buyer, on its order with Wärtsilä",
+   "why": "It is the buyer's filing, not the maker's word, and it tells of a signed order, not of a free slot."
+  },
+  {
+   "maker": "Wärtsilä, an order signed",
+   "column": "what it says of the next free slot",
+   "words": "signed 22 June 2026; delivery and takeover expected from 2029 through 2030",
+   "why": "The filing says 'expected'."
+  },
+  {
+   "maker": "GE Vernova",
+   "column": "what it says of the next free slot",
+   "words": "is selling slots for 2030 and 2031 and several for 2032; expects to be sold out through 2032 by the end of 2027; customers pay on average 20 percent six years ahead",
+   "why": "The 20 percent is an average; the row's words read as a rule. It does not say what a new customer can have. (The row of gas turbines, 3 December 2026.)"
+  },
+  {
+   "maker": "GE Vernova",
+   "column": "what it says of the next free slot",
+   "words": "aeroderivative row: 'sold out so far' ahead, no year given; 'We continue to have supply', partly kept for customers who also buy large turbines and grid equipment",
+   "why": "The next sentences of the same answer soften 'sold out'."
+  },
+  {
+   "maker": "Caterpillar",
+   "column": "machine",
+   "words": "reciprocating engines and turbines, within all its businesses",
+   "why": "The 10-Q's order figures are not split, and Solar is not named beside them."
+  }
+ ],
+ "add_cells": [
+  {
+   "claim": "Oracle, which the federal commission calls the sponsor of Project Jupiter, asked it on 13 October 2026 to approve the project's gas line quickly; the pipeline company said the same day that its contract with the project's gas buyer was still in full force.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Order issuing certificate, Transwestern Pipeline Company, Green Chile Project, CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "Oracle, the sponsor of the SI data center campus, filed a request for expedited issuance of authorization for the project on October 13, 2026"
+  },
+  {
+   "claim": "The federal order of 17 December 2026 on Jupiter's gas line says that the gas is for gas-fired turbines at the campus; it does not speak of fuel cells there.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Order issuing certificate, Transwestern Pipeline Company, Green Chile Project, CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "Green Chile Ventures will use the natural gas to supply natural gas-fired turbines to generate electricity for the operation of a new SI data center campus"
+  },
+  {
+   "claim": "Under the consent order the other 42 generators at Vineland may run on after 1 January 2027 at a price: fines of up to USD 672,000 in all if they run through April.",
+   "url": "https://www.nj.gov/governor/news/2026/20261221b.shtml",
+   "title": "Governor Sherrill: nearly USD 2 million from DataOne for violations at its Vineland data center",
+   "publisher": "Governor of New Jersey",
+   "date": "2026-12-21",
+   "said": "The remaining 42 generators could potentially accrue to up to $672,000 if they run through April."
+  },
+  {
+   "claim": "California's grid operator asked the federal commission on 3 August 2026 to hold its large-load case for 90 days, to 16 November 2026, the day on which it then filed its new rules.",
+   "url": "https://www.caiso.com/documents/aug-3-2026-caiso-s-motion-for-abeyance-regarding-lard-loads-el26-71.pdf",
+   "title": "Motion for abeyance, docket EL26-71",
+   "publisher": "California Independent System Operator",
+   "date": "2026-08-03",
+   "said": "respectfully submits this motion to hold the instant proceeding in abeyance for 90 days from the deadline to respond"
+  },
+  {
+   "claim": "Williams put its project Neo in Ohio at USD 2.3 billion for 682 MW of installed capacity, about USD 3.4 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000015/wmb_20260331xer.htm",
+   "title": "Williams' results for the first quarter of 2026",
+   "publisher": "Williams, filed with the SEC",
+   "date": "2026-05-04",
+   "said": "Signed customer agreement on Neo, a $2.3 billion behind-the-meter power innovation project with 682 megawatts of installed capacity"
+  },
+  {
+   "claim": "Williams said on 2 November 2026 that Socrates' second plant in New Albany was on track for service by mid-November; on 1 December Epoch AI's reading of drone pictures had about 36 percent of it running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000035/wmb_20260930xer.htm",
+   "title": "Williams' results for the third quarter of 2026",
+   "publisher": "Williams, filed with the SEC",
+   "date": "2026-11-02",
+   "said": "Socrates' Plato North Power project on track for in-service by mid-November"
+  },
+  {
+   "claim": "Williams gives 556 MW for the two Socrates plants in New Albany together, where Epoch AI rates each at 200 MW: Epoch's shares of 36 and 69 percent are of its own rating.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "title": "Williams' 10-Q for the third quarter of 2026",
+   "publisher": "Williams, filed with the SEC",
+   "date": "2026-11-02",
+   "said": "Socrates North and South power generation facilities and associated gas pipeline infrastructure in New Albany, Ohio, which together have an expected 556 MW of capacity"
+  },
+  {
+   "claim": "Wärtsilä said on 27 October 2026 that the lead times for its engines continue to grow, because of the orders for energy.",
+   "url": "https://www.wartsila.com/media/news/27-10-2026-wartsila-s-interim-report-january-september-2026-3806530",
+   "title": "Wärtsilä's interim report, January to September 2026",
+   "publisher": "Wärtsilä",
+   "date": "2026-10-27",
+   "said": "Considering the strong Energy order intake, lead times for our engines continue to increase."
+  },
+  {
+   "claim": "Baker Hughes took an order in the third quarter of 2026 for 43 gas turbine sets (NovaLT and Frame 5), 1.1 GW, for the computing of a large US technology company, which it does not name; no delivery date is given.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/earningsreleaseex991093020.htm",
+   "title": "Baker Hughes' results for the third quarter of 2026",
+   "publisher": "Baker Hughes, filed with the SEC",
+   "date": "2026-10-27",
+   "said": "Secured a major integrated power generation order to supply 1.1 gigawatt (GW) of power for a major U.S. technology company."
+  }
+ ]
+}

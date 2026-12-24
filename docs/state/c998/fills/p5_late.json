@@ -479,13 +479,94 @@
    "publisher": "Epoch AI (Creative Commons Attribution)",
    "date": "2026-07-31, the page's last update",
    "said": "No buildings appear operational yet (no completed roofs or signs of active cooling), consistent with the projected 2028 completion."
+  },
+  {
+   "id": "e54",
+   "claim": "Oracle, which the federal commission calls the sponsor of Project Jupiter, asked it on 13 October 2026 to approve the project's gas line quickly; the pipeline company said the same day that its contract with the project's gas buyer was still in full force.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Order issuing certificate, Transwestern Pipeline Company, Green Chile Project, CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "Oracle, the sponsor of the SI data center campus, filed a request for expedited issuance of authorization for the project on October 13, 2026"
+  },
+  {
+   "id": "e55",
+   "claim": "The federal order of 17 December 2026 on Jupiter's gas line says that the gas is for gas-fired turbines at the campus; it does not speak of fuel cells there.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "title": "Order issuing certificate, Transwestern Pipeline Company, Green Chile Project, CP26-80-000",
+   "publisher": "Federal Energy Regulatory Commission",
+   "date": "2026-12-17",
+   "said": "Green Chile Ventures will use the natural gas to supply natural gas-fired turbines to generate electricity for the operation of a new SI data center campus"
+  },
+  {
+   "id": "e56",
+   "claim": "Under the consent order the other 42 generators at Vineland may run on after 1 January 2027 at a price: fines of up to USD 672,000 in all if they run through April.",
+   "url": "https://www.nj.gov/governor/news/2026/20261221b.shtml",
+   "title": "Governor Sherrill: nearly USD 2 million from DataOne for violations at its Vineland data center",
+   "publisher": "Governor of New Jersey",
+   "date": "2026-12-21",
+   "said": "The remaining 42 generators could potentially accrue to up to $672,000 if they run through April."
+  },
+  {
+   "id": "e57",
+   "claim": "California's grid operator asked the federal commission on 3 August 2026 to hold its large-load case for 90 days, to 16 November 2026, the day on which it then filed its new rules.",
+   "url": "https://www.caiso.com/documents/aug-3-2026-caiso-s-motion-for-abeyance-regarding-lard-loads-el26-71.pdf",
+   "title": "Motion for abeyance, docket EL26-71",
+   "publisher": "California Independent System Operator",
+   "date": "2026-08-03",
+   "said": "respectfully submits this motion to hold the instant proceeding in abeyance for 90 days from the deadline to respond"
+  },
+  {
+   "id": "e58",
+   "claim": "Williams put its project Neo in Ohio at USD 2.3 billion for 682 MW of installed capacity, about USD 3.4 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000015/wmb_20260331xer.htm",
+   "title": "Williams' results for the first quarter of 2026",
+   "publisher": "Williams, filed with the SEC",
+   "date": "2026-05-04",
+   "said": "Signed customer agreement on Neo, a $2.3 billion behind-the-meter power innovation project with 682 megawatts of installed capacity"
+  },
+  {
+   "id": "e59",
+   "claim": "Williams said on 2 November 2026 that Socrates' second plant in New Albany was on track for service by mid-November; on 1 December Epoch AI's reading of drone pictures had about 36 percent of it running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000035/wmb_20260930xer.htm",
+   "title": "Williams' results for the third quarter of 2026",
+   "publisher": "Williams, filed with the SEC",
+   "date": "2026-11-02",
+   "said": "Socrates' Plato North Power project on track for in-service by mid-November"
+  },
+  {
+   "id": "e60",
+   "claim": "Williams gives 556 MW for the two Socrates plants in New Albany together, where Epoch AI rates each at 200 MW: Epoch's shares of 36 and 69 percent are of its own rating.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "title": "Williams' 10-Q for the third quarter of 2026",
+   "publisher": "Williams, filed with the SEC",
+   "date": "2026-11-02",
+   "said": "Socrates North and South power generation facilities and associated gas pipeline infrastructure in New Albany, Ohio, which together have an expected 556 MW of capacity"
+  },
+  {
+   "id": "e61",
+   "claim": "Wärtsilä said on 27 October 2026 that the lead times for its engines continue to grow, because of the orders for energy.",
+   "url": "https://www.wartsila.com/media/news/27-10-2026-wartsila-s-interim-report-january-september-2026-3806530",
+   "title": "Wärtsilä's interim report, January to September 2026",
+   "publisher": "Wärtsilä",
+   "date": "2026-10-27",
+   "said": "Considering the strong Energy order intake, lead times for our engines continue to increase."
+  },
+  {
+   "id": "e62",
+   "claim": "Baker Hughes took an order in the third quarter of 2026 for 43 gas turbine sets (NovaLT and Frame 5), 1.1 GW, for the computing of a large US technology company, which it does not name; no delivery date is given.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000033/earningsreleaseex991093020.htm",
+   "title": "Baker Hughes' results for the third quarter of 2026",
+   "publisher": "Baker Hughes, filed with the SEC",
+   "date": "2026-10-27",
+   "said": "Secured a major integrated power generation order to supply 1.1 gigawatt (GW) of power for a major U.S. technology company."
   }
  ],
  "table": [
   {
    "maker": "Wärtsilä",
-   "machine": "medium-speed gas engines",
-   "what it says of the next free slot": "new customers face delivery in 2030 and beyond",
+   "machine": "energy equipment as a whole (it names no engine type; its engines are medium-speed)",
+   "what it says of the next free slot": "'New customers are currently facing delivery availability in 2030 and beyond'",
    "said on": "2026-11-03",
    "cells": [
     "e33",
@@ -493,9 +574,9 @@
    ]
   },
   {
-   "maker": "Wärtsilä, an order signed",
+   "maker": "Liberty Energy, a buyer, on its order with Wärtsilä",
    "machine": "gas engines for Liberty Energy, about USD 332.6 million",
-   "what it says of the next free slot": "ordered June 2026, delivered and taken over from 2029 through 2030",
+   "what it says of the next free slot": "signed 22 June 2026; delivery and takeover expected from 2029 through 2030",
    "said on": "2026-06-25",
    "cells": [
     "e35"
@@ -504,7 +585,7 @@
   {
    "maker": "GE Vernova",
    "machine": "gas turbines (it does not split them by size)",
-   "what it says of the next free slot": "sells slots for 2030 and 2031, several for 2032; expects to be sold out through 2032 by the end of 2027; about 20 percent paid six years ahead",
+   "what it says of the next free slot": "is selling slots for 2030 and 2031 and several for 2032; expects to be sold out through 2032 by the end of 2027; customers pay on average 20 percent six years ahead",
    "said on": "2026-12-03",
    "cells": [
     "e36",
@@ -514,7 +595,7 @@
   {
    "maker": "GE Vernova",
    "machine": "aeroderivative (smaller) turbines",
-   "what it says of the next free slot": "sold out far ahead, no year given",
+   "what it says of the next free slot": "'sold out so far' ahead, no year given; 'We continue to have supply', partly kept for customers who also buy large turbines and grid equipment",
    "said on": "2026-10-28",
    "cells": [
     "e38"
@@ -522,7 +603,7 @@
   },
   {
    "maker": "Caterpillar",
-   "machine": "gas engines; turbines of its firm Solar",
+   "machine": "reciprocating engines and turbines, within all its businesses",
    "what it says of the next free slot": "no date in its filing; USD 32.6 billion of USD 78.1 billion of orders, all businesses, fall later than twelve months",
    "said on": "2026-11-04",
    "cells": [
@@ -689,5 +770,6 @@
   "Reuters, by The Star, September 2026 (by the third reader of the report, not opened here): SB Energy's public offering was put off.",
   "Trade press, July 2026: Brookfield and Bloom announced the larger framework on 30 June 2026.",
   "Oil and Gas Journal, December 2026 (by the third reader, not opened here): a bank's analysts have put a cost on Argo alone."
- ]
+ ],
+ "table_done": "the second reader's seven fixes are put in (session 42104)"
 }
