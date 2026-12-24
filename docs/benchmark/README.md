@@ -1,10 +1,21 @@
-# The context benchmark: 145 questions and their keys
+# The context benchmark: 144 questions and their keys
 
-Chain 980 parts F and K, 22 December 2026. No model has been asked anything yet. This is the question set and its keys, for the paid runs of January.
+Chain 980 parts F and K wrote it on 22 December 2026. Chain 997 asked it for the first time on 24 December.
 
-**What it is for.** Ask's evaluation (`docs/reviews/ask-eval-2026-11-13.md`) has 134 questions, 80 of them with a keyed figure. These 145 are the harder half. A model working from memory should fail most of them. A model with the ERW behind it should not. The gap between the two is what the context layer is worth.
+**What came out** (`run/round2.json`, `run/fresh.json`; the rule is `run/RULE.md`, the reading of it `docs/reviews/review-2026-12-24-labs.md`):
 
-**Before the January run, work the keys again.** The live set moves every day: 139 of the 145 keys rest on rows that leave it on a known date (`stands_until`), 20 of them before 1 February and the first on 10 January. The other six rest on lists that are replaced every day, such as the grid queues. Two commands do it, in a few minutes:
+| What Claude could use | These 144, right | An outsider's 40, right |
+|---|---|---|
+| Nothing | 1 and 1 | 0 |
+| Web search, no code | 71 | not run |
+| Web search and its own code | 134 | 33 and 37 |
+| The ERW connector only | 139 and 139 | 12 and 12 |
+
+**Never quote the first column alone.** These questions were written from the tables the connector serves, and their keys come from the same rows. The outsider's questions were not, and are kept private.
+
+**What it is for.** Ask's evaluation (`docs/reviews/ask-eval-2026-11-13.md`) has 134 questions, 80 of them with a keyed figure. These 144 are the harder half: a model working from memory should fail most of them. They measure how reliably a model gets back what the ERW holds, not whether the ERW is right.
+
+**Before another run, work the keys again.** The live set moves every day: nearly all of the keys rest on rows that leave it on a known date (`stands_until`), 20 of them before 1 February and the first on 10 January. The other six rest on lists that are replaced every day, such as the grid queues. Two commands do it, in a few minutes:
 
 ```bash
 python docs/benchmark/build.py --pull <folder>
@@ -17,7 +28,7 @@ A question whose rows have gone stops the build and names itself. Give it new da
 
 | Ids | What is hard | Example |
 |---|---|---|
-| r01 to r50, 50 questions | **Recent.** Data dated 23 October to 22 December 2026, after a model's training | California's highest evening hour against its midday average, 1 to 13 December |
+| r01 to r50, 49 questions | **Recent.** Data dated 23 October to 22 December 2026, after a model's training | California's highest evening hour against its midday average, 1 to 13 December |
 | j01 to j50, 47 questions | **Two tables.** No single table holds the answer | The share of ERCOT's electricity on 15 December that came out of batteries |
 | v01 to v50, 48 questions | **Later revised.** The figure changed after it was first published | Electricity sold in Texas in 2025: 533.3 TWh now, 519.7 TWh before |
 
@@ -53,6 +64,10 @@ Two fresh readers, a grid expert and a statistics expert (subagents, not people)
 - 45 questions were then changed, in wording or in key, and a fourth reader worked all 45. **44 agreed.** The last was j30: its key had not yet been mended, and two readers now agreed against it. It was mended then.
 - All 150 keys then agreed with the last reading (`second_reader.csv`, which keeps the keys as they were before the third reader). Four wordings (r26, r41, j38, j39) were made plainer after it, to say what the reader had taken them to mean. No key moved.
 
+## After the first asking
+
+`run/keys_changed.csv` lists the six keys that were wrong, each with its second reader. r49 was dropped; 21 questions got new words. A second reader worked 43 keys from the publishers' own files: 34 agreed, three did not, six could not be reached.
+
 ## Cautions
 
 - **Fewer facts than questions.** Several questions turn on one correction: Maryland's prices of March 2026 (v14, v15, v25), Texas's electricity sales (v01, v05, v07 to v09, v11), and Texas's solar (v28, v43, v44, v46). Report the score by group, and do not read v's 48 as 48 separate skills.
@@ -74,4 +89,5 @@ Two fresh readers, a grid expert and a statistics expert (subagents, not people)
 | `revised.py` | Finds figures the archive holds with more than one value (data machine only) |
 | `second_reader.csv` | Every answer of the first four readers beside the key of that day |
 | `third_reader.csv` | The twenty questions charged as unfair, the charge, what was done, and the blind answer after it |
+| `run/` | The rule, the harness, and the results of the first asking |
 | `connector_ten.json` | Ten questions answered through [the ERW connector](../../connector/METHOD.md) |

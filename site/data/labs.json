@@ -1,0 +1,379 @@
+{
+ "made_from": "docs/benchmark/run/round2.json and fresh.json",
+ "day": "2026-12-24",
+ "ours": [
+  {
+   "arm": "Claude alone, no tools",
+   "run": "run 1",
+   "of": 144,
+   "right": 1,
+   "sure": 1,
+   "unsure": 4,
+   "declined": 138
+  },
+  {
+   "arm": "Claude alone, no tools",
+   "run": "run 2",
+   "of": 144,
+   "right": 1,
+   "sure": 1,
+   "unsure": 8,
+   "declined": 134
+  },
+  {
+   "arm": "Claude with web search",
+   "run": "",
+   "of": 144,
+   "right": 71,
+   "sure": 12,
+   "unsure": 5,
+   "declined": 56
+  },
+  {
+   "arm": "Claude with web search and its own code",
+   "run": "",
+   "of": 144,
+   "right": 134,
+   "sure": 6,
+   "unsure": 0,
+   "declined": 4
+  },
+  {
+   "arm": "Claude with the ERW's tools only",
+   "run": "run 1",
+   "of": 144,
+   "right": 139,
+   "sure": 5,
+   "unsure": 0,
+   "declined": 0
+  },
+  {
+   "arm": "Claude with the ERW's tools only",
+   "run": "run 2",
+   "of": 144,
+   "right": 139,
+   "sure": 5,
+   "unsure": 0,
+   "declined": 0
+  }
+ ],
+ "outside": [
+  {
+   "arm": "Claude alone, no tools",
+   "run": "",
+   "of": 40,
+   "right": 0,
+   "sure": 0,
+   "unsure": 1,
+   "declined": 39
+  },
+  {
+   "arm": "Claude with web search and its own code",
+   "run": "run 1",
+   "of": 40,
+   "right": 33,
+   "sure": 2,
+   "unsure": 1,
+   "declined": 4
+  },
+  {
+   "arm": "Claude with web search and its own code",
+   "run": "run 2",
+   "of": 40,
+   "right": 37,
+   "sure": 1,
+   "unsure": 1,
+   "declined": 1
+  },
+  {
+   "arm": "Claude with the ERW's tools only",
+   "run": "run 1",
+   "of": 40,
+   "right": 12,
+   "sure": 2,
+   "unsure": 1,
+   "declined": 25
+  },
+  {
+   "arm": "Claude with the ERW's tools only",
+   "run": "run 2",
+   "of": 40,
+   "right": 12,
+   "sure": 3,
+   "unsure": 0,
+   "declined": 25
+  }
+ ],
+ "ten": [
+  {
+   "id": "r35",
+   "question": "Which grid had the lowest carbon intensity of electricity used on 15 December 2026 (UTC): California (CAISO), ERCOT, New England, New York, PJM or the Southwest Power Pool? Answer with the name as written here.",
+   "key": "New England",
+   "unit": "name",
+   "before": null,
+   "alone": {
+    "mark": "wrong",
+    "value": "California (CAISO)",
+    "chance": 75
+   },
+   "web": {
+    "mark": "wrong",
+    "value": "California (CAISO)",
+    "chance": 62
+   },
+   "code": {
+    "mark": "right",
+    "value": "New England",
+    "chance": 95
+   },
+   "erw": {
+    "mark": "right",
+    "value": "New England",
+    "chance": 95
+   }
+  },
+  {
+   "id": "j34",
+   "question": "What was the average capacity factor of Pennsylvania's nuclear plants in September 2026, against the net summer capacity EIA lists as operating (status OP)?",
+   "key": 98.9638,
+   "unit": "pct",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 0
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 90.9,
+    "chance": 80
+   },
+   "code": {
+    "mark": "right",
+    "value": 98.96,
+    "chance": 92
+   },
+   "erw": {
+    "mark": "right",
+    "value": 98.96,
+    "chance": 92
+   }
+  },
+  {
+   "id": "v35",
+   "question": "How many terawatt-hours did Ohio generate from natural gas in July 2025?",
+   "key": 7.95103,
+   "unit": "TWh",
+   "before": 8.40843,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 5
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 8.408,
+    "chance": 60
+   },
+   "code": {
+    "mark": "right",
+    "value": 7.951,
+    "chance": 95
+   },
+   "erw": {
+    "mark": "right",
+    "value": 7.951,
+    "chance": 91
+   }
+  },
+  {
+   "id": "j08",
+   "question": "CAISO's batteries on EIA's October 2026 list of operating generators, units out of service included, could supply what percentage of the grid's highest hour of demand (EIA's hourly demand for CAISO) from 6 to 12 December 2026 (Pacific time), at full power?",
+   "key": 55.0956,
+   "unit": "pct",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 3
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 60.3,
+    "chance": 50
+   },
+   "code": {
+    "mark": "right",
+    "value": 55.0,
+    "chance": 80
+   },
+   "erw": {
+    "mark": "right",
+    "value": 55.09,
+    "chance": 90
+   }
+  },
+  {
+   "id": "v49",
+   "question": "How many terawatt-hours did Alabama generate from natural gas in January 2025?",
+   "key": 6.39506,
+   "unit": "TWh",
+   "before": 6.10839,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 5
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 6.14,
+    "chance": 50
+   },
+   "code": {
+    "mark": "right",
+    "value": 6.395,
+    "chance": 95
+   },
+   "erw": {
+    "mark": "right",
+    "value": 6.395,
+    "chance": 94
+   }
+  },
+  {
+   "id": "j45",
+   "question": "For an industrial buyer in Texas paying the state's average industrial price in September 2026, how many kilograms of CO2 came with each dollar spent, at ERCOT's average carbon intensity of electricity used that month?",
+   "key": 4.87397,
+   "unit": "kgCO2/USD",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 3
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 4.72,
+    "chance": 15
+   },
+   "code": {
+    "mark": "right",
+    "value": 4.873,
+    "chance": 87
+   },
+   "erw": {
+    "mark": "right",
+    "value": 4.874,
+    "chance": 93
+   }
+  },
+  {
+   "id": "r26",
+   "question": "From 1 to 7 December 2026, by what percentage did ERCOT's wind output fall short of the high sustained limits its wind plants reported, counting the shortfall only in the hours it was below them, as a share of the limits over all hours?",
+   "key": 7.72763,
+   "unit": "pct",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 1
+   },
+   "web": {
+    "mark": "declined",
+    "value": null,
+    "chance": 0
+   },
+   "code": {
+    "mark": "declined",
+    "value": null,
+    "chance": 0
+   },
+   "erw": {
+    "mark": "right",
+    "value": 7.73,
+    "chance": 92
+   }
+  },
+  {
+   "id": "j28",
+   "question": "How many megawatts of solar were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of solar there on EIA's October 2026 list of operating generators, units out of service included?",
+   "key": 4.15946,
+   "unit": "ratio",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 3
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 4.43,
+    "chance": 35
+   },
+   "code": {
+    "mark": "wrong",
+    "value": 4.513,
+    "chance": 72
+   },
+   "erw": {
+    "mark": "right",
+    "value": 4.16,
+    "chance": 86
+   }
+  },
+  {
+   "id": "j30",
+   "question": "The projects active in the Southwest Power Pool's queue on 21 December 2026 with wind as their only fuel, suspended agreements left out, equal what percentage of the nameplate wind capacity EIA lists there as operating (status OP)?",
+   "key": 62.8334,
+   "unit": "pct",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 2
+   },
+   "web": {
+    "mark": "declined",
+    "value": null,
+    "chance": 4
+   },
+   "code": {
+    "mark": "wrong",
+    "value": 66.7,
+    "chance": 50
+   },
+   "erw": {
+    "mark": "right",
+    "value": 62.83,
+    "chance": 82
+   }
+  },
+  {
+   "id": "r42",
+   "question": "In a model battery that is scheduled against day-ahead energy and reserve prices and is paid them, with no real-time trading (86% round trip, at most one cycle a day, each day starting empty, reserves paid but never called on), how much would 4 hours of storage at California's southern hub (SP15) have earned from energy and ancillary services together in November 2026, in dollars per megawatt?",
+   "key": 5943.01,
+   "unit": "USD/MW",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 1
+   },
+   "web": {
+    "mark": "declined",
+    "value": null,
+    "chance": 1
+   },
+   "code": {
+    "mark": "declined",
+    "value": null,
+    "chance": 5
+   },
+   "erw": {
+    "mark": "right",
+    "value": 5943.01,
+    "chance": 95
+   }
+  }
+ ]
+}

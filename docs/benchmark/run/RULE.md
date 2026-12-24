@@ -77,3 +77,10 @@ What cannot be mended here: every reader is a subagent of Claude Code, so it sta
 - **Four questions whose key alone moved were not asked again** (r23, r24, r25, j40): the answers of round 1 stand and are marked by the mended key.
 - **A second reader worked 43 keys at the publishers.** 34 agreed, 3 did not (the curtailment double count, which also moved j40), 6 could not be reached under ERCOT's robots file (r26, r45, r46, j28, j29, j31).
 - **Seven questions got a few words more after round 2** (r28, r31, r32, r37, j04, j30, j38: the time zone, and what is counted). No key moved. The answers in `round2.json` are to the words before.
+
+## The outside set, as it was asked (24 December)
+
+- **Right, of 40:** no tools 0; connector 12 and 12; web and code 33 and 37. `fresh.json` has the counts, the hashes, and why the connector missed the 27 it missed in both runs. The questions, keys and answers are kept out of the repository, in `runs/c997/held_out` on the data machine.
+- **The marker and the script agreed on all 200 answers,** and on all 294 of round 2.
+- **One reader** sent one request to a path zenodo.org's robots file disallows, which returned nothing, and opened one page of usnuclearpowerplants.com whose robots file may bar it. It said so itself.
+- **Do not ask these 40 again after mending the connector.** Where it failed is now known, so a second score would be tuned to the set. Have a new outsider write new ones.
