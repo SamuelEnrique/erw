@@ -1,6 +1,6 @@
 # Five more passes on the geothermal thesis
 
-Chain 996, second window, 24 December 2026 (last written 20:52 UTC; **the chain is still running**, and this
+Chain 996, second window, 24 December 2026 (last written 23:33 UTC; **the chain is still running**, and this
 page is kept current as each pass ends). Internal. Nothing is landed: every file is on the branch
 `wip/c996-thesis-best`. No file under `site/` or `warehouse/` was changed. Model spend USD 0.
 
@@ -8,19 +8,24 @@ The page before this one is `docs/reviews/review-2026-12-23-thesis-best.md` (ver
 
 ## Where it stands
 
-**Pass 1 of five is read: no 8. Pass 2 (version 5) is being made.** All three readers of version 4 would pay; none would forward it without a note of caution. Every sum each rebuilt was right. The verdicts are `docs/state/c996/readers/p4_seed.md`, `p4_growth.md` and `p4_map.md`; what version 5 must do is `docs/state/c996/v5_directions.md`.
+**Passes 1 and 2 of five are read: no 8. Pass 3 (version 6) is being made.** All three readers of version 5 would pay; none would forward it without a note of caution. Every sum each rebuilt agreed with `sums.py`, and every filing read the growth reader tested stood. What holds each at 6.5 is on its own ground: a named run and a unit of sale in one press article the gather missed (seed); the cover worked on the smaller debt, and comparables that each hold more than one thing (growth); a headline total that is a floor, and a scope sentence that admits names the list omits (map). The verdicts are `docs/state/c996/readers/p4_*.md` and `p5_*.md`; what version 6 must do is `docs/state/c996/v6_directions.md`.
 
 | Pass | Version | Seed climate investor | Growth infrastructure investor | Market-map analyst |
 |---|---|---|---|---|
 | (first window) | 3 | 6.0 | 7.0 | 7.0 |
 | 1 | 4 | 6.0 | 6.5 | 7 |
+| 2 | 5 | 6.5 | 6.5 | 6.5 |
+
+The readers of a pass are new each time and read alone, so a score moves with the reader as well as with the
+text: version 5's map reader rebuilt every count (61 names, 27 in scope, 58 rows, each year and box) and found
+them right, and still scored under version 4's, on faults version 4 also had.
 
 The scale is the first window's: 8 means "I would pay, and forward it with no note of caution". The chain stops
 when all three give 8 or more on two versions running, or after version 8.
 
-**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v4.md` (20 pages, 16,979 words before the references,
-18 figures under `thesis/figures/`). The same version in chain 1002's pages format:
-`docs/state/c996/pages/geothermal_thesis_v4.pages.json`.
+**Read this one:** `docs/state/c996/thesis/geothermal_thesis_v5.md` (22 pages in five parts, 19,359 words before
+the references, 20 figures under `thesis/figures/`). The same version in chain 1002's pages format:
+`docs/state/c996/pages/geothermal_thesis_v5.pages.json`. Version 4 and its pages file stay beside them.
 
 ## Not meant, and reported first
 

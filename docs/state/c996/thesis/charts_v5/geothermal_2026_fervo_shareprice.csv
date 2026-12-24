@@ -1,0 +1,20 @@
+# Fervo Energy: the price a share of each series of preferred stock, set on the basis of the listed share, and the share's price since the offering.
+# The listed-share basis divides the issue price by 0.7194, the reverse stock split effected on 14 May 2026 in connection with the offering (S201, S202); each preferred share converted into one share before the split.
+# Closing prices are from Stock Analysis, a data vendor (S106), whose page shows only 14 October to 23 December 2026.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+series_or_price,when,issue_price_usd,price_on_listed_share_basis_usd,carrying_value_usd_thousand,shares_thousand_before_the_split,source
+Series A,not given in the passage read,0.77,1.07,11250,14542,S201
+Series A-1,not given in the passage read,0.05,0.07,1897,2453,S201
+Series B,not given in the passage read,1.15,1.6,28324,24596,S201
+Series C-1,not given in the passage read,2.53,3.52,110100,43482,S201
+Series C-2,not given in the passage read,2.03,2.82,12665,5018,S201
+Series C-3,not given in the passage read,1.69,2.35,18021,10676,S201
+Series D-1,February 2024,2.53,3.52,232753,92344,S201
+Series D-2,February 2024,2.15,2.99,12025,4767,S201
+Series D-3,December 2024,5.28,7.34,133873,25468,S201
+Series D-4,not given in the passage read,4.49,6.24,592,112,S201
+Series E-1,December 2025,8.17,11.36,461442,56537,S201
+"offering price, completed 14 May 2026",2026-05-14,,27.0,,,S202
+lowest close of the period the data vendor's page shows (14 October to 23 December 2026),2026-11-05,,7.79,,,S106
+close on the day the lock-up ended,2026-11-09,,11.38,,,S106
+close,2026-12-23,,17.64,,,S106

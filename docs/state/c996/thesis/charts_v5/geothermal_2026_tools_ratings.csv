@@ -1,0 +1,19 @@
+# Ratings and measured temperatures side by side: the level standard tools reach, what incumbents stated, what the federal test site asked for, what the toolmakers of this thesis state, and what wells have measured.
+# A rating is its maker's statement of a ceiling; none of the startups' rows has a run in a geothermal well on a page read. Sources by id in geothermal_2026_sources_list.csv.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+kind,who,item,temperature_c,as_the_page_words_it,what_the_figure_is,field_record_on_a_page_read,source,in_the_page_table
+benchmark,"Sandia National Laboratories, 2017",commercial off-the-shelf electronics,175,relatively few products rated for use above 175 C,the level above which few standard products are rated,,S361,yes
+benchmark,"Oak Ridge National Laboratory, 2023",downhole logging and monitoring tools,175,"few tools suit any but the coolest geothermal environments, below 175 C","the same level, six years later",,S362,no
+incumbent,"Schlumberger, as Sandia reported in 2017",a downhole reservoir testing system,210,rated to 210 C,a maker's rating,not given in the passage,S361,no
+incumbent,"Halliburton, as Sandia reported in 2017","a system with directional, dynamics, pressure and gamma data",230,"a 230 C system, as the maker stated",a maker's rating,not given in the passage,S361,yes
+incumbent,"open-hole logging tools, as Sandia reported in 2017",high-temperature versions,260,up to 260 C,a ceiling,not given in the passage,S361,no
+incumbent,"Baker Hughes, for the Department of Energy",a prototype directional drilling system,300,a prototype of 2015 for 50 hours at 300 C,a design aim of a prototype,status not clear in 2017,S361,yes
+federal ask,"Utah FORGE, first research portfolio, 2021",zonal isolation devices,225,devices that work at up to 225 C,what the test site asked makers for,,S369,no
+startup,Hephae Energy Technology,measurement while drilling,210,its investor's page: works above 210 C; roadmap toward 300 C,a maker's claim through an investor; a paper words it 'up to 210 C' (reported) [R4],"no well, customer or run: not readable by us (its own site)",S241,yes
+startup,TerraFerno,completion and well integrity tools,500,packers for 500 C being developed,a design aim,"no customer, field test or price",S310,yes
+startup,400C Energy,a fracturing system,600,rated to 600 C,a maker's rating,"no customer, price or unit of sale on its page",S261,yes
+startup,GA Drilling,"NexTitan, a downhole drive tool",,takes pre-orders ahead of commercial deployment; no price,no temperature on the page read,"a development with Petrobras, offshore; partner of 400C Energy at Salt Cove","S371, S372, S243",yes
+startup,Ozark Integrated Circuits,XNode electronics,200,built for 200 C and beyond; its older page: from -180 to 800 C,"a maker's rating; readiness level 9 earned in orbit, not in a well",no geothermal customer or well named,"S373, S256",yes
+well,Utah FORGE,a deviated well of 2020 to 2021,228,about 228 C at its toe,measured in a well,drilled in 74 days against 136 planned,S370,yes
+well,Fervo Energy,"Cape Station, 15 wells of June 2023 to September 2024",229,highest temperature met downhole 444 F (229 C),measured in wells,drilled with mud coolers,"S365, S364",yes
+well,Fervo Energy,"Sawtooth 7, its newest design",238,460 F,measured in a well,drilled in 21 days,S38,yes

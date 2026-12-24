@@ -1,0 +1,9 @@
+# What other plant costs to build, by the Energy Information Administration's assumptions for its Annual Energy Outlook 2026: overnight costs with contingency, without interest, for plants that would come online in 2026.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+technology,base_overnight_cost_usd_per_kw_2025_dollars,note,source
+"Geothermal, a 50 MW plant, the least expensive that could be built in the Great Basin; from a supply curve of 2010",3282,fixed operating cost USD 167.86 per kW a year; before investment tax credits,S400
+"Combined-cycle gas, single-shaft, 627 MW",1086,fixed operating cost USD 16.23 per kW a year; fuel not in it,S400
+"Combined-cycle gas, multi-shaft, 1,227 MW",1032,fixed operating cost USD 12.69 per kW a year; fuel not in it,S400
+Solar photovoltaic with storage,1903,,S400
+Light water reactor,7862,"total overnight cost USD 8,255; first available 2031",S400
+Small modular reactor,8937,"total overnight cost USD 9,831; first available 2031",S400

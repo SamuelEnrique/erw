@@ -1,0 +1,7 @@
+# Known gaps, each in its tier: 'no page says' where the open pages were read and are silent, 'not readable by us' where the page that would say it is on a host our reader may not open.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+company,what_is_missing,what_a_page_read_gives,what_a_paper_reported,which_blank
+Mazama Energy,its rounds before September 2026,"its investor says it incubated the company and backs it with Gates Frontier, and names no round, series or sum [S215]",a paper on the Series B gives no earlier round and no total (reported [R30]),not readable by us: its own site and the trade paper
+Zanskar,its total of equity raised,USD 157.0 million in the first tier; an investor's page says the Series C was later enlarged and gives no sum [S237],"USD 180 million of equity in all, USD 23.0 million above the first tier (reported [R29])",not readable by us: its own site
+Critical Energy,the sum and the split of its raise of June 2026,"its own page lists an investment by one named firm on 18 June 2026, with no sum and no round [S381]","USD 22 million, by one line of a roundup (reported [R24])",no page says
+XGS Energy,"its Series A, and the sum of its Series B","USD 20 million and USD 13 million by headlines on an investor's page; a Series B of 2026 with no sum [S214, S212]","a Series A of USD 20 million led by two named firms, on top of USD 9.7 million and USD 14 million earlier (reported [R7])",not readable by us: its own site

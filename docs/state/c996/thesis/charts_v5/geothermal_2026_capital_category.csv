@@ -1,0 +1,22 @@
+# in_the_page_table is yes for the 11 rows of page 7's table: the ten rows in the in-scope total and the federal commitment; it is no for the five rows the file holds beside them: Bedrock Energy's financing and Controlled Thermal Resources' notes, which the page names in a sentence as outside the total, the Department of Energy's selections and the incumbent's two issues.
+# Money raised or committed in the twelve months from 24 December 2025 to 24 December 2026, by category.
+# in_niche_total is yes for money raised or committed by one of the companies with a sum in USD on an open page; a commitment not closed, a selection and the incumbent's issues are shown and not added.
+# Version 5: in_scope_total_v5 is yes for money raised or committed, with a sum in USD on an open page, by a company in scope; a company of the annex, a commitment not closed and the incumbent's issues are outside.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+category,who,usd_million,date,where_it_stands,source,in_niche_total,in_the_page_table,in_scope_total_v5
+listed shares,"Fervo Energy, initial public offering",2173.5,2026-05-14,completed; gross,S202,yes,yes,yes
+project debt,"Fervo Energy, credit facility for Cape Station Phase I",421.4,2026-03-06,at its commitment; USD 287.5 million of loans outstanding on 30 September 2026,"S201, S202",yes,yes,yes
+project debt,"Zanskar, development capital facility",40.0,2026-04-16,closed; structured to grow to USD 100 million,S237,yes,yes,yes
+private rounds and offerings,"Quaise Energy, Form D offering (equity)",179.3,2026-06-30,first sale; USD 179.3 million sold at the amendment signed 2 September 2026,"S336, S337",yes,yes,yes
+private rounds and offerings,"Mazama Energy, new capital with a Series B",135.0,2026-09-17,the Series B alone is not stated,S216,yes,yes,yes
+private rounds and offerings,"Zanskar, Series C",115.0,2026-01,closed,S237,yes,yes,yes
+private rounds and offerings,"Sage Geosystems, Series B",97.0,2026-01-21,the page says over USD 97 million,S210,yes,yes,yes
+private rounds and offerings,"Bedrock Energy, financing (heat for buildings)",24.0,2026-11-16,closed,S267,yes,no,no
+private rounds and offerings,"TerraWave Energy, a raise by its newsroom's headlines",22.0,2026-12,kind not stated,S339,yes,yes,yes
+private rounds and offerings,"Hephae Energy Technology, Form D offering less converted SAFEs",11.5,2026-06-30,"first sale; USD 17.8 million sold, USD 6.3 million of it converted SAFEs",S263,yes,yes,yes
+private rounds and offerings,"GTO Technologies, final close of its seed round",2.7,2026-01-14,closed; the last part of a seed round of USD 5 million,S347,yes,yes,yes
+"federal commitment, not closed","Department of Energy to Fervo Energy, a loan of up to this sum",4800.0,2026-12-16,"conditional; USD 4,300 million for eligible project costs and up to USD 500 million of capitalised interest","S1, S2",no,yes,no
+grants and awards,"Department of Energy, 21 projects selected, up to this sum for the first budget period",99.0,2026-09-21,"selections, not awards",S27,no,no,no
+convertible debt,"Controlled Thermal Resources, notes held by strategic investors",245.0,2026-10-01,the date is the release's; expected to convert when its merger closes,S284,no,no,no
+"incumbent, outside the niche","Ormat Technologies, convertible notes due 2031",1000.0,2026-03-20,completed,S47,no,no,no
+"incumbent, outside the niche","Ormat Technologies, 7,117,438 shares at USD 84.30",600.0,2026-12-08,priced,S3,no,no,no

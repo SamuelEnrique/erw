@@ -1,0 +1,9 @@
+# The two project preferred interests of Cape Station Phase I: the sums are the prospectus's (S201); yield_percent is our example at named terms and not the interest's yield: the total paid in level yearly payments over the years shown. The prospectus says quarterly payments, an amortizing profile to 31 December 2041 and amounts subject to change; the royalty and the warrants are left out.
+# Centaurus's waterfall names a hurdle of 12.5% a year (S202).
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+holder,paid_in_usd_million,owed_usd_million,years_of_level_payment_assumed,yield_percent
+Catalyst,100.0,139.0,15,4.4
+Catalyst,100.0,139.0,10,6.5
+Centaurus,75.0,122.0,5,18.8
+Centaurus,75.0,122.0,8,12.3
+Centaurus,75.0,122.0,10,10.0
