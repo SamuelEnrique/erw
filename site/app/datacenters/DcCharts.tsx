@@ -52,7 +52,7 @@ export function DcCharts({ rows }: { rows: EntityRow[] }) {
             <ul className="mb-2 flex flex-wrap gap-x-4 gap-y-1 text-xs" aria-label="Legend">
               {grids.map((g, i) => <li key={g} className="flex items-center gap-1"><span aria-hidden="true" className="inline-block h-3 w-3" style={{ background: COLORS[i] }} />{g === "other" ? "Other grids or none" : g}</li>)}
             </ul>
-            <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Planned and building MW by quarter first reported, stacked by grid" data-chart="planned">
+            <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" data-time-axis="bare" aria-label="Planned and building MW by quarter first reported, stacked by grid" data-chart="planned">
               {qs.map((q, i) => {
                 let base = 0;
                 const x = L + i * bw + bw * 0.15, w = bw * 0.7;

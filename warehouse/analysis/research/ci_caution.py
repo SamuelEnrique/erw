@@ -22,6 +22,11 @@ is at or below 0.43 metric tons per MWh, and on all 307 days from 17 December 20
 EIA's own gas generation is held (26 August to 4 November 2026) it equals CAISO's within 1.5% by month. So it is the rows from 12
 December 2023 to 15 December 2025 that stand apart from CAISO's own; why is not known (EIA's gas generation for those months is not
 held on the machine that counted). The evidence: docs/state/c910/modules/caiso_rate_caution/find_f9_gas_ratio.txt.
+
+Session 30078 (Samuel's yes of 22 December 2026): the cause was found and those rows were rebuilt (docs/methods/eia930_caiso_break.md). EIA's
+file counted geothermal and biomass plants and battery charging as natural gas from 12 December 2023 to 15 December 2025; the rate of those
+days is now the ERW's own computation, CAISO's own gas at EIA's CO2 per MWh of gas. So the caution is now how the rate is made, and where the
+hours read lie. EIA's tons (eia930_all_emissions) are kept as EIA prints them: APART says of them that they read too high in those days.
 """
 import os
 import sys
@@ -30,20 +35,25 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import caiso_join as cj  # noqa: E402  (chain 900, session 21035: the join's date is one constant, test_session78)
 
 GRID = "CAISO"
-STEP_DAY = cj.JOIN_DAY      # the UTC day the change falls on: the day of the join of CAISO's own series
+FROM_DAY, STEP_DAY = cj.REBUILT_FROM[:10], cj.JOIN_DAY      # the UTC days that hold the first rebuilt hour and the join
+LAST_DAY = "2025-12-15"                                   # the last Pacific day rebuilt, the day before the join
 MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
-STEP_WORDS = f"{int(STEP_DAY[8:10])} {MONTHS[int(STEP_DAY[5:7]) - 1]} {STEP_DAY[:4]}"
-COUNTED = "14 December 2026"
-SHORT = "CAISO's CO2 rate carries a caution, given below"
-APART_COUNTED = "15 December 2026"
-APART = ("Set beside the gas generation CAISO itself publishes, it is the rows from 12 December 2023 to 15 December 2025 that stand apart: on "
-         "722 of those 723 days the CO2 that EIA gives for California's gas plants is above 0.43 metric tons for each MWh of that generation "
-         "(0.46 to 0.82 by month, the excess in the daylight hours), and it is at or below 0.43 on 1,948 of the 1,955 days held before them and "
-         f"on all 307 days from 17 December 2025 (counted on {APART_COUNTED}).")
-SIDES = {"before": "The hours read here all lie before that day",
-         "after": "The hours read here all lie after that day",
-         "across": "The hours read here lie on both sides of that day, so the figure mixes the two",
-         "unknown": "Which side of that day the hours read here lie on is not said by this card"}
+
+
+def _words(day):
+    return f"{int(day[8:10])} {MONTHS[int(day[5:7]) - 1]} {day[:4]}"
+
+
+SPAN = f"from {_words(FROM_DAY)} to {_words(LAST_DAY)}"
+SHORT = "How CAISO's CO2 rate is made is said below"
+CAUSE = "EIA's file counted geothermal and biomass plants and the charging of batteries as natural gas"
+APART = (f"{SPAN[0].upper()}{SPAN[1:]} {CAUSE}, so the CO2 it gives for California's gas plants reads too high: by about 7.8 million metric tons in "
+         "2024 and 9.8 million in 2025, set beside the gas generation CAISO itself publishes.")
+SIDES = {"before": "The hours read here all lie before those days",
+         "within": "The hours read here all lie in those days",
+         "after": "The hours read here all lie after those days",
+         "across": "The hours read here lie partly in those days",
+         "unknown": "Whether the hours read here lie in those days is not said by this card"}
 _DAY = __import__("re").compile(r"(?:19|20)\d\d-\d\d(?:-\d\d)?")
 
 
@@ -58,12 +68,15 @@ def _day(x, last):
 
 
 def side(first, last):
-    """Where the hours from first to last lie: before the day of the change, after it, or across it (that day itself is across)."""
+    """Where the hours from first to last lie: before the days rebuilt, within them, after them, or across an end of them (each end's own UTC day,
+    which holds hours of both kinds, is across)."""
     a, b = _day(first, False), _day(last, True)
     if a is None or b is None:
         return "unknown"
-    if b < STEP_DAY:
+    if b < FROM_DAY:
         return "before"
+    if a > FROM_DAY and b < STEP_DAY:
+        return "within"
     if a > STEP_DAY:
         return "after"
     return "across"
@@ -75,7 +88,5 @@ def applies(grids):
 
 def caution(first, last):
     """The paragraph's sentences, ending in a full stop and a space, for a card whose CAISO hours run from first to last."""
-    return (f"A caution on CAISO's rate: in the table held, CAISO's hourly rate changes on {STEP_WORDS}. From that day it dips in the daylight "
-            "hours of every day, and the months after it are far lower than the same months a year before (April: 146.8 kg per MWh in 2025 and "
-            f"73.7 in 2026, counted on {COUNTED}); ERCOT's rows show no such change. {APART} The cause is not known, and which rows are right is not "
-            f"settled. {SIDES[side(first, last)]}; a CAISO figure from one side of it is not comparable with one from the other. ")
+    return (f"How CAISO's rate is made: {SPAN} it is ERW's own computation, not a figure EIA printed: the gas generation CAISO itself publishes, at "
+            f"EIA's CO2 per MWh of gas, because in those days {CAUSE}. {SIDES[side(first, last)]}. ")

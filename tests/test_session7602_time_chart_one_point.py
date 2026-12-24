@@ -24,8 +24,9 @@ def src(*parts):
 def bounds_js():
     """STEPS, nice and bounds as the file holds them, their type notes taken out so that node runs them."""
     s = src("site", "components", "TimeChart.tsx")
-    steps = re.search(r"const STEPS = \[[^\]]*\];", s).group(0)
-    nice = re.search(r"const nice = \(span: number\) => [^\n]*", s).group(0).replace("(span: number)", "(span)")
+    lib = src("site", "lib", "stacking.ts")   # session 30029: the step of an axis moved there
+    steps = re.search(r"const STEPS = \[[^\]]*\];", lib).group(0)
+    nice = re.search(r"export function niceStep\(span: number\): number \{.*?\n\}", lib, re.S).group(0).replace("export ", "").replace("(span: number): number", "(span)") + "\nconst nice = niceStep;"
     body = re.search(r"function bounds\(vs: number\[\], fromZero: boolean\): Bounds \{.*?\n\}", s, re.S).group(0)
     body = body.replace("function bounds(vs: number[], fromZero: boolean): Bounds", "function bounds(vs, fromZero)")
     return "\n".join([steps, nice, body])

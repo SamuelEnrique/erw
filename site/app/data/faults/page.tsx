@@ -83,9 +83,8 @@ export default function Faults() {
           ))}
         </ul>
         <p className="mt-3 max-w-3xl text-sm text-muted">
-          A fix that would change a number on a page open to visitors is built, measured in a trial build beside the table as
-          it stands, and held until a person has read the numbers before and after. Until then the pages in review that read
-          such a table leave the affected figures out and say so.
+          A fix that would change a number on a page open to visitors is first built beside the table as it stands, and a
+          person reads the numbers before and after. {file.by_resolution.held_for_approval ? "Until then the pages that read such a table leave the affected figures out and say so." : "No fix is waiting for that today."}
         </p>
       </Section>
 

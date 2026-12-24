@@ -8,17 +8,17 @@ From the hour starting **2025-12-16T08:00:00Z** (midnight Pacific; the constant 
 
 **What changes in the tables: California's carbon intensity of generation** (`intensity_generation` of `eia930:CISO` in `carbon_intensity_hourly`, `_daily` and `_monthly`).
 
-| | Before the join | From the join |
-|---|---|---|
-| CO2 generated | EIA's estimate | EIA's estimate |
-| Net generation | EIA-930's | CAISO's own: every source of its supply but imports, storage net |
-| The row's `source` | `erw:carbon_intensity` | `erw:carbon_intensity_caiso` |
+| | Before 12 December 2023 | 12 December 2023 to the join | From the join |
+|---|---|---|---|
+| CO2 generated | EIA's estimate | **the ERW's own computation**: EIA's less its gas CO2, plus CAISO's own gas at EIA's factor ("The rebuild", below) | EIA's estimate |
+| Net generation | EIA-930's | CAISO's own: every source of its supply but imports, storage net | CAISO's own, the same |
+| The row's `source` | `erw:carbon_intensity` | `erw:carbon_intensity_caiso` | `erw:carbon_intensity_caiso` |
 
 - **Why the CO2 stays EIA's.** CAISO's supply carries no emissions. And from the join EIA's California gas series is CAISO's own: EIA's gas CO2 over CAISO's gas MWh is 0.4049 tCO2/MWh over the 6,609 hours from the join to 2026-09-30, against EIA's own factor of 0.4051 (EIA's gas CO2 over EIA's gas generation, the 864 hours both tables held on 2026-10-03). What was wrong after the break is the denominator. The build repeats that check every run and stops if the ratio leaves the factor by more than 2 percent.
 - **What was wrong with the denominator.** On the 888 hours both tables hold from the join (2026-08-26 to 2026-10-02), EIA's gas, geothermal, hydro, nuclear and coal equal CAISO's own to within 1 MW on average; EIA's solar is 944 MW lower (7,029 against 7,973), its wind 473 MW lower (2,719 against 3,192), and its total 1,740 MW lower (22,618 against 24,358).
 - **What it does to the figure.** Over the 6,657 hours from the join that both hold, California's intensity of generation is 110.80 kgCO2/MWh on EIA's generation and 100.91 on CAISO's own. By month the change is 7 to 11 percent down.
 - **Never mixed.** A period is written from one source or not at all. An hour from the join rests on CAISO's generation or is absent, never on EIA's. The UTC day 2025-12-16 and the month 2025-12 lie on both sides and are not written. A day needs its 24 hours and a month every day, so a day CAISO's supply does not hold completely costs that day and its month: CAISO's file was empty or short on 2026-08-21 and 2026-09-22, and the connector could not place the clock-change day 2026-03-08, so March, August and September 2026 have no monthly figure.
-- **What does not change: the consumed intensity** (`intensity_demand`, CO2 consumed over demand). Its numerator is EIA's CO2 generated plus imported less exported, and its denominator EIA's demand; neither is a generation series, so it keeps EIA's rows on both sides. Its fall across the date (201 to 115 kgCO2/MWh in session 73's periods) is still partly the reporting change, and the pages say so.
+- **What the join itself does not change: the consumed intensity** (`intensity_demand`, CO2 consumed over demand). Its numerator is EIA's CO2 generated plus imported less exported, and its denominator EIA's demand; neither is a generation series, so the join keeps EIA's rows on both sides. Its fall across the date (201 to 115 kgCO2/MWh in session 73's periods) was partly the reporting change. Since session 30078 its CO2 in the days before the join is rebuilt too ("The rebuild", below).
 - **In the daily run from session 82:** `caiso_fuel_supply` is pulled each day (the last three Pacific days, merged), `carbon_intensity.py` no longer writes California's `intensity_generation` from the join, and `caiso_join.py --apply` writes it. `cost_of_power.py` builds `cost_of_power_carbon`'s California figure the same way.
 - **Not built yet: the mix pages.** `/mix`, `/grid` and the California grid page still read EIA-930's generation by fuel for California. Their sentence says that plainly. Switching them needs `caiso_fuel_supply` in the daily run and in the live set.
 
@@ -63,7 +63,37 @@ The step of 16 December 2025 is the end of a fault, not its start. EIA's half-ye
 - **What the extra gas was.** Two things that burn no gas account for nearly all of it, on average: CAISO's geothermal, biomass and biogas (1,200 MW in 2024, 1,119 in 2025) and the power its batteries took in to charge (1,078 MW in 2024, 1,629 in 2025). Together they are 2,278 of 2,235 MW in 2024 and 2,748 of 2,913 in 2025. In hours when the batteries were not charging, the extra gas was 1,025 and 1,060 MW, close to the geothermal and biomass alone.
 - **By the hour the match is looser:** the sum misses the extra gas by 540 MW on average in 2024 and 614 in 2025, more in sunny hours. EIA's solar, wind and water series also run an hour late in that period, as said below.
 - **What it does to the CO2.** EIA estimates CO2 as generation times a factor (0.4051 tCO2 per MWh of gas), so it counted CO2 for power that came from geothermal plants and for charging. That is about 7.8 million tons too much in 2024 (30 percent over CAISO's gas) and 9.8 million in 2025 to the break (46 percent).
-- **This is read from the numbers.** EIA has not said it, in the files read. California's average CO2 rate for those two years is not yet corrected in the ERW: read it as too high.
+- **This is read from the numbers.** EIA has not said it, in the files read.
+
+## The rebuild (session 30078, 22 December 2026)
+
+Samuel's ruling of 22 December 2026: California's CO2 rate is rebuilt for 12 December 2023 to 15 December 2025, and the pages say that the figure is the ERW's own computation. It covers the 17,640 hours from **2023-12-12T08:00:00Z** (midnight Pacific; `REBUILT_FROM` in `warehouse/derived/caiso_join.py`) to the join. No figure of it is one EIA printed.
+
+For each hour, with EIA's hours set right first ("The late hours", below):
+
+| Quantity | How it is made |
+|---|---|
+| CO2 generated | EIA's CO2 generated, less EIA's CO2 for natural gas, plus CAISO's own gas MWh x 0.4051 tCO2 per MWh (EIA's own factor for gas) |
+| CO2 consumed | that, plus EIA's CO2 imported, less EIA's CO2 exported, scaled as the pool it is drawn from (generated plus imported) changed |
+| `intensity_generation` | CO2 generated over CAISO's own net generation |
+| `intensity_demand` | CO2 consumed over EIA's demand |
+
+- **EIA's identity holds.** CO2 consumed is generated plus imported less exported, exactly, in each of the 72,360 hours of EIA's file for California. So the rebuilt consumed figure keeps EIA's own arithmetic and changes one input.
+- **CAISO's hours** are in `warehouse/metadata/caiso_gas_window.csv`, from CAISO's supply by fuel (`caiso_fuel_supply_history`): 17,424 of the 17,640. An hour CAISO's file does not hold whole is left out, never EIA's and never filled, so a day short of an hour and its month have no figure. The monthly table's "over held hours" rows still give a month with at least 90 percent of its hours.
+- **What it does**, kg CO2 per MWh, as held on 22 December 2026 and as rebuilt:
+
+| Month | Of generation, before | Of generation, rebuilt | Of demand, before | Of demand, rebuilt |
+|---|---|---|---|---|
+| February 2024 | 198.1 | 160.4 | 215.0 | 186.8 |
+| July 2024 | 202.8 | 170.1 | 210.1 | 180.4 |
+| December 2024 | 221.0 | 177.3 | 236.8 | 201.4 |
+| May 2025 | 138.1 | 79.6 | 152.3 | 100.7 |
+| August 2025 | 195.2 | 152.2 | 205.4 | 164.1 |
+
+- **Outside those hours nothing moved.** The builder before and after the change, on the same files, gives the same rows for California in every period outside the window: 86,627 hourly, 3,588 daily and 321 monthly.
+- **Which rows.** The rebuilt rows carry the source `erw:carbon_intensity_caiso`. The UTC day 2023-12-12 and the month 2023-12 of `intensity_generation` divide by two generation series and are not written; `intensity_demand` has one denominator throughout and keeps them, marked.
+- **What stays wrong in EIA's own tables.** `eia930_all_emissions` and the tables of California's generation by fuel are EIA's rows as EIA prints them: their natural gas and its CO2 still read too high in those days.
+- **How good it is.** The factor is EIA's average for California's gas, so which plant ran does not enter, as in EIA's own estimate. EIA's CO2 for imports is EIA's estimate and was not checked here.
 
 ## What the evidence supports, and no more
 
@@ -111,7 +141,7 @@ Session 80 saw that California's average day from EIA-930 sat one hour later tha
 |---|---|---|
 | `warehouse/derived/cost_of_power.py` | `cost_of_power_monthly`, `cost_of_power_carbon` | California's load weights, November 2023 to December 2025 |
 
-**Not corrected, and why:** `eia930_all_emissions` and the hourly carbon tables keep EIA's stamps for those months. They are EIA's rows as EIA dates them, and each intensity is a ratio within one EIA row, so its value does not change; only its hour is one late. Daily and monthly sums by Eastern or UTC day (`ba_supply_monthly`, `ai_power_regions`, `event_window_daily`) move by one hour at a day's edge and were left.
+**Not corrected, and why:** `eia930_all_emissions` keeps EIA's stamps for those months (the carbon tables, which kept them too at first, now read California's hours of that period one hour earlier). They are EIA's rows as EIA dates them, and each intensity is a ratio within one EIA row, so its value does not change; only its hour is one late. Daily and monthly sums by Eastern or UTC day (`ba_supply_monthly`, `ai_power_regions`, `event_window_daily`) move by one hour at a day's edge and were left.
 
 ## The ruling
 

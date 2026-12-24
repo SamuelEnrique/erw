@@ -2,7 +2,7 @@
 
 Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`; never written by hand. The column names many tables share (`ts_utc`, `value`, `entity` and the others) are defined once in [`_shared.yaml`](../../warehouse/metadata/variables/_shared.yaml) and in the [index](README.md).
 
-**What the family holds.** 121 public tables (10 entities, 7 events, 104 series; tiers: 10 derived, 111 source); 121 documented in full.
+**What the family holds.** 122 public tables (10 entities, 7 events, 105 series; tiers: 11 derived, 111 source); 122 documented in full.
 
 - [`abs_suriname_electricity_annual`](#abs_suriname_electricity_annual): One year's value of one Suriname electricity measure (EBS's demand by category, net generation, net consumption or capacity, or a Staatsolie plant's generation), from the statistics office's Environment Statistics Publication.
 - [`aedg_alaska_generation_monthly`](#aedg_alaska_generation_monthly): One Alaska service area's electricity generation from one fuel in one month, from the Alaska Energy Data Gateway.
@@ -65,6 +65,7 @@ Drawn from `warehouse/metadata/variables/` by `warehouse/codebook/build_docs.py`
 - [`frb_treasury_yields`](#frb_treasury_yields): One US Treasury maturity's market yield at constant maturity for one business day.
 - [`frb_utility_output_monthly`](#frb_utility_output_monthly): One month's seasonally adjusted industrial production index or capacity utilization of one G.17 series (electric and gas utilities and their parts, with total industry and energy for comparison), from the Federal Reserve's G.17 release.
 - [`generation_outages_hourly`](#generation_outages_hourly): Megawatts of generation out of service in one hour, for one SPP area by fuel or for CAISO by planned and forced, as each operator publishes it.
+- [`geothermal_additions_annual`](#geothermal_additions_annual): The US geothermal generating units that started in one year: their capacity, or their number.
 - [`gfz_kp_index_3h`](#gfz_kp_index_3h): The planetary geomagnetic index Kp for one three-hour interval, from GFZ's file since 1932.
 - [`grid_all_alerts`](#grid_all_alerts): One grid alert, watch, emergency or disturbance report, from CAISO's emergencies, ERCOT's notices or DOE's OE-417 reports; derived.
 - [`hagstofa_iceland_power_annual`](#hagstofa_iceland_power_annual): Iceland's installed capacity or generation in public power plants in one year, from Statistics Iceland's table IDN02101.
@@ -2650,6 +2651,42 @@ Variables (13):
 | `outage_mw_waste_disposal` | SPP, waste disposal megawatts out of service, MW | MW | 93123 | 2017-07-22T05:00:00Z | 2026-11-21T05:00:00Z |
 | `outage_mw_waste_heat` | SPP, waste heat megawatts out of service, MW | MW | 93123 | 2017-07-22T05:00:00Z | 2026-11-21T05:00:00Z |
 | `outage_mw_wind` | SPP, wind megawatts out of service, MW | MW | 93123 | 2017-07-22T05:00:00Z | 2026-11-21T05:00:00Z |
+
+### `geothermal_additions_annual`
+
+The US geothermal generating units that started in one year: their capacity, or their number.
+
+Shape: series. Keys: `entity`, `variable`, `ts_utc`. License: public; tier: derived. Rows read on 2026-12-22: 50.
+
+- **Time:** ts_utc is 1 January of the year at 00:00:00Z (freq P1Y): the year the units started.
+- **Revisions:** Rewritten whole by each run (write_snapshot). vintage is the month of EIA's list.
+- **Source:** erw:geothermal_additions_annual ERW derived table (docs/methods/geothermal_additions_annual.md) (https://github.com/SamuelEnrique/erw/blob/main/docs/methods/geothermal_additions_annual.md)
+- **Source:** eia:860m U.S. Energy Information Administration, Preliminary Monthly Electric Generator Inventory (Form EIA-860M), list of 2026-10; retired units from the list of 2026-08 (https://www.eia.gov/electricity/data/eia860m/)
+- **Method note:** [`docs/methods/geothermal_additions_annual.md`](../methods/geothermal_additions_annual.md)
+- **Cite as:** EIA. Via the Energy Research Warehouse (ERW), table `geothermal_additions_annual`.
+
+| Column | Label | Unit | Type | Values | Empty cells |
+|---|---|---|---|---|---|
+| `entity` | The thing observed (a price node, a balancing authority, a plant, a country, a station). Here: geothermal_additions:US on every row | none | text | geothermal_additions:US | 0 |
+| `variable` | What was measured (a price, a load, a count), in snake_case | none | text | see the variables below | 0 |
+| `ts_utc` | The time of the observation, in UTC | none | utc time | 2001-01-01T00:00:00Z, 2002-01-01T00:00:00Z, 2003-01-01T00:00:00Z, 2004-01-01T00:00:00Z, 2005-01-01T00:00:00Z, 2006-01-01T00:00:00Z, 2007-01-01T00:00:00Z, 2008-01-01T00:00:00Z, 2009-01-01T00:00:00Z, 2010-01-01T00:00:00Z, 2011-01-01T00:00:00Z, 2012-01-01T00:00:00Z, 2013-01-01T00:00:00Z, 2014-01-01T00:00:00Z, 2015-01-01T00:00:00Z, 2016-01-01T00:00:00Z, 2017-01-01T00:00:00Z, 2018-01-01T00:00:00Z, 2019-01-01T00:00:00Z, 2020-01-01T00:00:00Z, 2021-01-01T00:00:00Z, 2022-01-01T00:00:00Z, 2023-01-01T00:00:00Z, 2024-01-01T00:00:00Z, 2025-01-01T00:00:00Z | 0 |
+| `value` | The number observed, in the row's unit | the row's unit column | number | 0.0 to 209.8; 32 distinct | 0 |
+| `unit` | The unit of the row's value | none | text | MW, count | 0 |
+| `freq` | How long the interval of the row is | none | text | P1Y | 0 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX) | none | text | US | 0 |
+| `market` | The market the value belongs to, lowercase (ercot_dam, ercot_rtm). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 50 |
+| `node` | The pricing node, hub or zone, written exactly as the publisher writes it (HB_NORTH). Here: Not filled: no cell holds a value | none | empty | no cell holds a value | 50 |
+| `source` | The publisher and its report or product, as organization:report_id (ercot:NP4-190-CD) | none | text | erw:geothermal_additions_annual | 0 |
+| `source_url` | The address of the exact document the row was read from | none | text | https://github.com/SamuelEnrique/erw/blob/main/docs/methods/geothermal_additions_annual.md | 0 |
+| `retrieved_at` | When the ERW fetched the document, in UTC | none | utc time | 2026-11-25T15:07:17Z | 0 |
+| `vintage` | When the publisher published the document the value came from, in UTC. Here: The month of EIA's list of operating generators | none | text | 2026-10 | 0 |
+
+Variables (2):
+
+| Variable | Label | Unit | Rows | First | Last |
+|---|---|---|---|---|---|
+| `added_mw` | Nameplate capacity of the geothermal units that started in the year, units since retired included, MW | MW | 25 | 2001-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
+| `units` | How many units that is | count | 25 | 2001-01-01T00:00:00Z | 2025-01-01T00:00:00Z |
 
 ### `gfz_kp_index_3h`
 

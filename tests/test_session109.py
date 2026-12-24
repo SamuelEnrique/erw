@@ -10,6 +10,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
@@ -127,7 +129,7 @@ class ThePage(unittest.TestCase):
         self.assertIn('"eia930_daily_demand"', page)
         live = src("site", "app", "_retired", "network-original", "page.tsx")
         self.assertNotIn("v3=", live)                                                   # the page that stood at /network passed no version 3: no replay, no day view
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/network/v3":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/network/v3", r"\s*"))
 
     def test_no_em_dash(self):
         for rel in ("warehouse/connectors/eia930_daily_demand.py", "warehouse/derived/network_daily.py", "site/scripts/check-network-v3.mjs", "tests/test_session109.py"):

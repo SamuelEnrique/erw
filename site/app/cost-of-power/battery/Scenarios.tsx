@@ -181,6 +181,8 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
   // "not held times" until then
   const noDebt = total !== null && cover === null;
   const contractWords = contracted ? <span data-headline-contract="1"> with {plain(a.cshare)} percent of its power contracted at USD {plain(a.cprice)} per kW-month,</span> : null;
+  // session 30047 (row C990-49): the figures are a model's run, not a battery's account, and the first sentence says so
+  const ran = x.strat === "foresight" ? "with perfect foresight of prices" : "on a schedule set by the day-ahead prices";
   const money = (perKw: number) => (v.units === "kw" ? <>USD {num(perKw)}<span className="ml-1 font-sans text-sm text-muted">per kW</span></> : <>{usd(perKw * scale)}</>);
   const none = <span className="text-muted">not held</span>;
   const payback = fl ? paybackYear(fl) : null;
@@ -211,11 +213,11 @@ export function BatteryHeadline({ ms, x, gridName, gridFrom }: { ms: Month[]; x:
         {!l12 ? (
           <>A {size} battery in {gridName}: no twelve consecutive months are held, so there is no last-twelve-months figure.</>
         ) : model ? (
-          <>Over the last twelve months a {size} battery in {gridName} earned USD <V pre={key} s="l12_kw:total" v={kw} /> per kW, <V pre={key} s="l12_share:ancillary" v={share} /> percent
-            of it from ancillary services, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">did not earn its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={keyed} /> times).</span> : <>covered its debt <V pre={key} s="cover" v={cover} keyed={keyed} /> times.</>}</>
+          <>Over the last twelve months a {size} battery in {gridName} would have earned USD <V pre={key} s="l12_kw:total" v={kw} /> per kW {ran}, <V pre={key} s="l12_share:ancillary" v={share} /> percent
+            of it from ancillary services, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">would not have earned its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={keyed} /> times).</span> : <>would have covered its debt <V pre={key} s="cover" v={cover} keyed={keyed} /> times.</>}</>
         ) : (
-          <>Over the last twelve months a {size} battery in {gridName} earned USD <V pre={key} s="l12_kw:total" v={kw} keyed={false} /> per kW at a round-trip efficiency
-            of {plain(a.rte)} percent and at most {cycles}, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">did not earn its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={false} /> times).</span> : <>covered its debt <V pre={key} s="cover" v={cover} keyed={false} /> times.</>}</>
+          <>Over the last twelve months a {size} battery in {gridName} would have earned USD <V pre={key} s="l12_kw:total" v={kw} keyed={false} /> per kW {ran}, at a round-trip efficiency
+            of {plain(a.rte)} percent and at most {cycles}, and{contractWords} {noDebt ? <span data-no-debt="1">has no debt to cover.</span> : cover !== null && cover < 0 ? <span data-cover-negative="1">would not have earned its fixed O&amp;M, so nothing was left for its debt (coverage <V pre={key} s="cover" v={cover} keyed={false} /> times).</span> : <>would have covered its debt <V pre={key} s="cover" v={cover} keyed={false} /> times.</>}</>
         )}
       </p>
 
@@ -389,7 +391,7 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
   const row = (key: string, label: string, note: string, cell: (c: Col) => Cell): Row => ({ key, label, note, cell: (p) => cell(cols[p]) });
   const contractNote = (c: Col) => (c.y.cshare > 0 ? `contract ${plain(c.y.cshare)} percent at USD ${plain(c.y.cprice)} per kW-month; ` : "");
   const rows: Row[] = [
-    row("revenue", win ? `Revenue, ${windowWords(win).label.toLowerCase()}` : "Revenue, last twelve months", win ? "USD per kW a year, the market's, price_years_by_window" : "USD per kW, the market's",
+    row("revenue", win ? `Revenue, ${windowWords(win).label.replace(/^The/, "the").replace(/^Every/, "every")}` : "Revenue, last twelve months", win ? "USD per kW a year, the market's, price_years_by_window" : "USD per kW, the market's",
       (c) => (c.rev && c.rev.l12 !== null ? { v: `USD ${num(c.rev.l12)}`, raw: c.rev.l12, note: `${monthName(c.rev.first!)} to ${monthName(c.rev.last!)}` } : none)),
     row("p10", "The 10th-percentile month", `for ${size}, last 36 months`,
       (c) => (c.rev?.bad ? { v: usd(c.rev.bad.total! * x.mw), raw: Math.round(c.rev.bad.total! * x.mw), note: `${monthName(c.rev.bad.m)}, of ${c.rev.n36} months` } : none)),
@@ -448,7 +450,7 @@ export function Scenarios({ x, carbon = null, carbonMarginal = null, carbonOn = 
       ) : null}
       {carbonMarginal ? (
         <p className="mt-1 text-xs text-muted" data-carbon-marginal-method="1">
-          Marginal CO2 method<Tip id="carbon-marginal-method" label="the marginal CO2 method">The same dispatch and days as the row above, with each hour&apos;s rate the marginal CO2 rate of the fossil units that answer a small change in load: EPA AVERT v4.3&apos;s displacement on its 2023 regional data files ({carbonMarginal.intensity.table}, {carbonMarginal.intensity.entity}), checked against EPA&apos;s published 2023 rate to within 0.2 percent. The rate is the mean of 2023&apos;s hours with the same month and hour of day, not the rate of each hour of the battery&apos;s twelve months. AVERT models fossil units only, so an hour when curtailed solar or hydro is on the margin still gets a fossil rate. Built {carbonMarginal.built.slice(0, 10)}.</Tip>
+          Marginal CO2 method<Tip id="carbon-marginal-method" label="the marginal CO2 method">The same dispatch and days as the row above, with each hour&apos;s rate the marginal CO2 rate of the fossil units that answer a small change in load: EPA AVERT v4.3&apos;s displacement on its 2023 regional data files ({carbonMarginal.intensity.table}, {carbonMarginal.intensity.entity}), checked against EPA&apos;s published 2023 rate to within 0.2 percent. The rate is the mean of 2023&apos;s hours with the same month and hour of day, not the rate of each hour of the battery&apos;s twelve months. AVERT models fossil units only, so an hour when wind or solar that would otherwise be curtailed is on the margin still gets a fossil rate. Built {carbonMarginal.built.slice(0, 10)}.</Tip>
           {" "}<a href={CARBON_M_HOURS} download>both rates hour by hour, CSV</a>, with a <a href={CARBON_M_DO} download>Stata do-file</a> and its <a href={CARBON_M_PY} download>Python mirror</a>
         </p>
       ) : null}

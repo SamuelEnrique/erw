@@ -20,6 +20,8 @@ from decimal import Decimal
 import pandas as pd
 import yaml
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("ERW_LOCK_EXEMPT", "1")
 for p in ("warehouse/connectors", "warehouse/derived"):
@@ -327,10 +329,10 @@ class TheMonthlyTable(unittest.TestCase):
 class ThePageAndTheHolds(unittest.TestCase):
     def test_the_page_stays_in_review_and_the_live_battery_page_is_not_this_sessions(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/cost-of-power/battery/awards": "review"', rel)
+        self.assertIn(release_line("/cost-of-power/battery/awards"), rel)
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
-        self.assertIn('"/cost-of-power/battery": "review"', rel)
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertIn(release_line("/cost-of-power/battery"), rel)
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
         page = src("site", "app", "cost-of-power", "battery", "awards", "RealTime.tsx")
         self.assertIn("data-rt-not", page)
         self.assertLess(page.index("data-rt-not"), page.index("data-rt-table"), "what it leaves out is stated first")

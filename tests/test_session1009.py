@@ -71,8 +71,9 @@ class Filters(unittest.TestCase):
 
 
 class Route(unittest.TestCase):
-    def test_the_internal_view_only_before_anything_else(self):
-        gate = "if (!(await cookieOpens(cookie, process.env.INTERNAL_COSTS_TOKEN))) {"
+    def test_the_internal_view_only_before_anything_else_until_the_site_is_open(self):
+        # session 30076 (the owner's yes of 22 December 2026): a visitor may download once the site is open
+        gate = "if (!siteOpen() && !(await cookieOpens(cookie, process.env.INTERNAL_COSTS_TOKEN))) {"
         self.assertIn(gate, ROUTE)
         self.assertLess(ROUTE.index(gate), ROUTE.index("if (licenseNeeded(table)) return text("))
         self.assertLess(ROUTE.index(gate), ROUTE.index('const lim = await limited(req, "download", PER_HOUR, 3600);'))

@@ -4,6 +4,7 @@
 // explanation or a source is a hover tip, never grey text; a held row or a withheld field is drawn blank with "license
 // needed" on hover; the tool states the document's words and takes no view.
 import { useId, type ReactNode } from "react";
+import { publicText } from "@/lib/publicwords";
 import { FIELDS, FIELD_HEAD, FIELD_TIP, GRID_WORDS, LICENSE_NEEDED, RULES_TABLE, UPGRADES_TIP, UPGRADES_WORDS, drawn, statusTip, statusWords,
   type FieldId, type HeldRule, type Rule } from "@/lib/largeloadrules";
 
@@ -72,7 +73,7 @@ export function RuleCard({ rule, onSee, lawsHref, actions }: { rule: Rule; onSee
       {lawsHref || rule.notes ? (
         <p className="mt-0.5" data-rule-more={rule.id}>
           {lawsHref}{lawsHref && rule.notes ? ". " : null}
-          {rule.notes ? <Tip tip={rule.notes} data={{ "llr-notes": "1" }}>The ERW&apos;s notes</Tip> : null}
+          {rule.notes ? <Tip tip={publicText(rule.notes)} data={{ "llr-notes": "1" }}>The ERW&apos;s notes</Tip> : null}
         </p>
       ) : null}
       <table className="mt-2 w-full border-collapse text-sm" data-rule-fields={rule.id}>

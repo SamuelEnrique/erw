@@ -14,6 +14,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
@@ -168,8 +170,8 @@ class TheRouteTheLedgerAndTheDatabase(unittest.TestCase):
 
     def test_ask_ercot_is_still_in_review(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/ask/ercot": "review"', rel)
-        self.assertIn('"/ask": "review"', rel)
+        self.assertIn(release_line("/ask/ercot"), rel)
+        self.assertIn(release_line("/ask"), rel)
 
     def test_no_em_dash_in_what_the_session_wrote(self):
         for p in (("site", "lib", "chat", "limits.ts"), ("site", "lib", "chat", "limits.json"), ("site", "app", "internal", "ask", "page.tsx"),

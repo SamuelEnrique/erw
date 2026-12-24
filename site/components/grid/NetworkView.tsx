@@ -5,12 +5,13 @@ import { SourceLine, Tip } from "@/components/tool/ToolPage";
 import snapJson from "@/data/grid_network.json";
 import indexJson from "@/public/network/daily_index.json";
 import { TABLE as SUPPLY_TABLE, supplyOf, type Supply } from "@/lib/basupply";
-import { fetchHourly, pickSnapshot } from "@/lib/network";
+import { fetchHourly, pickSnapshot, tiesAt } from "@/lib/network";
 import { completeHour, type DailyIndex } from "@/lib/networkV3";
 import type { Shape } from "@/lib/networkMap";
 import { HOURLY, attempt } from "@/lib/supabase";
 import { Network, type Snapshot } from "@/app/network/Network";
 import { ISO_BA, liveExtras, supplyRows } from "@/app/network/data";
+import { GRAVITY_GRIDS } from "@/lib/networkGravity";
 import { GravityFigures, NetworkFigures } from "@/components/grid/NetworkFigures";
 import type { GridChoice } from "@/lib/gridtool";
 import { shownHour } from "@/lib/gridKeys";
@@ -83,12 +84,31 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
   const newest = snap.hours[snap.hours.length - 1];
   const demandTs = snap.nodes.filter((n) => n.iso && n.demand_ts).map((n) => n.demand_ts as string).reduce((a, b) => (b > a ? b : a), "");
   const hourName = (t: string) => `${t.slice(0, 13).replace("T", " ")}:00 UTC`;
+  // session 30060 (the launch audit: the exchange view's answer stood under its controls and caveats): the grid's own figure
+  // first, the sum the section under the picture draws, in the same hour and with the same key
+  const at = shownHour(snap, complete);
+  const ties = grid && grid.slug !== "us48" ? tiesAt(snap, grid.ba, at) : [];
+  const net = ties.reduce((a, t) => a + (t.mw || 0), 0) || 0;
+  // session 30068 (row C990-56): the Lower 48's sentence, of the seven big grids: which took in the most and which sent out the most
+  const seven = GRAVITY_GRIDS.map((g) => ({ ...g, ties: tiesAt(snap, g.id, at) })).filter((g) => g.ties.length).map((g) => ({ ...g, net: g.ties.reduce((a, t) => a + t.mw, 0) }))
+    .sort((a, b) => a.net - b.net);
+  const [taker, sender] = [seven[0], seven[seven.length - 1]];
+  const lead = grid?.slug === "us48" && seven.length === GRAVITY_GRIDS.length && taker.net < 0 ? (
+    <p className="mb-2 max-w-3xl text-base leading-relaxed" data-network-lead="US48">
+      Of the seven big grids, <strong>{taker.label} took in the most: <Num check={`net|import|${taker.id}|${at}`} raw={-taker.net}>{shown(-taker.net)}</Num> MW more than it sent out</strong>
+      {sender.net > 0 ? <>, and {sender.label} sent out the most, <Num check={`net|export|${sender.id}|${at}`} raw={sender.net}>{shown(sender.net)}</Num> MW more than it took in</> : null}, in the hour starting {hourName(at)}, the newest that every reporting pair holds.
+    </p>) : grid && ties.length ? (
+    <p className="mb-2 max-w-3xl text-base leading-relaxed" data-network-lead={grid.ba}>
+      {net === 0 ? <>{grid.label} sent out as much power as it took in in the hour starting {hourName(at)}.</>
+        : <><strong>{grid.label} {net > 0 ? "sent out" : "took in"} <Num check={`net|${net > 0 ? "export" : "import"}|${grid.ba}|${at}`} raw={Math.abs(net)}>{shown(Math.abs(net))}</Num> MW more than it {net > 0 ? "took in" : "sent out"}</strong> in the hour starting {hourName(at)}, the newest that every reporting pair holds.</>}
+    </p>) : null;
   return (
     <div data-grid-network="1">
       {/* session 12205 (chain 800, part C 4): what the view does is a hover tip; the one line names what is drawn */}
       {/* chain 800, hostile read G10, Samuel's word of 4 December 2026: not every node files EIA-930 (the operators in
           Canada and Mexico appear only as the other side of a US authority's ties), and the snapshot does not mark which,
           so the count is of the network's nodes and the words say both kinds are in it */}
+      {lead}
       <p className="mb-4 max-w-3xl text-base leading-relaxed">The {snap.nodes.length} balancing authorities of EIA-930&apos;s network, the US ones that file the form and the operators in Canada and Mexico they trade with, and the power they exchange.<Tip label="this view" id="net-intro">Watch a story, replay any day since {index.first.slice(0, 4)}, or
           click a grid to see who supplies it and trace the power two steps back. The address holds what you are looking at: copy it to share the view.</Tip></p>
       <BaRegions value={regions}>
@@ -98,8 +118,8 @@ export async function NetworkView({ keep, node, shape, grid }: { /** the page's 
       {(() => { const shownHour = complete.hour ?? newest; const lag = Math.round((Date.parse(snap.built) - Date.parse(shownHour)) / 3_600_000);
         // session 299 (the owner's ruling 3c of 18 October 2026): both ages: against the snapshot's refresh (checkable, the key) and against the clock when this page was drawn (not a key: the clock is not a table)
         const drawn = new Date(); const clockLag = Math.round((drawn.getTime() - Date.parse(shownHour)) / 3_600_000); return (<>
-        <p className="mt-3 max-w-3xl text-sm" data-network-lag={lag} data-network-clock-lag={clockLag}>The newest hour shown, {hourName(shownHour)}, began <Num check={`net|lag|${shownHour}|${snap.built}`} raw={lag}>{shown(lag)}</Num> hours before
-          this week&apos;s latest hourly refresh ({utc(snap.built)}), and {shown(clockLag)} hours before this page was drawn ({utc(drawn.toISOString())}).<Tip label="why the network runs behind" id="net-lag">EIA-930 publishes a balancing authority&apos;s interchange for a local day on the second morning after it, so the network runs about two days behind the clock.</Tip></p>
+        <p className="mt-3 max-w-3xl text-sm" data-network-lag={lag} data-network-clock-lag={clockLag}>The newest hour shown, {hourName(shownHour)}, began {shown(clockLag)} hours before this page was drawn ({utc(drawn.toISOString())}),
+          and <Num check={`net|lag|${shownHour}|${snap.built}`} raw={lag}>{shown(lag)}</Num> hours before EIA was last read ({utc(snap.built)}).<Tip label="why the network runs behind" id="net-lag">EIA-930 publishes a balancing authority&apos;s interchange for a local day on the second morning after it, so the network runs about two days behind the clock.</Tip></p>
         {/* session 12205 (chain 800, part C 3): when EIA's API is down (26 to 27 November and 2 to 3 December 2026, queue/summary/2026-12-04-hourly-network-failures.md)
             the view keeps the last good hour; past three days behind the clock, or from the daily copy, the page says so in plain sight */}
         {clockLag > 72 || from !== "storage" ? <p className="mt-1 max-w-3xl text-sm" role="status" data-network-stale={from}>

@@ -17,6 +17,8 @@ import numpy as np
 import pandas as pd
 import yaml
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 for p in ("warehouse/derived", "warehouse/connectors", "warehouse/supabase", "warehouse/chat", "warehouse"):
     sys.path.insert(0, os.path.join(ROOT, *p.split("/")))
@@ -147,7 +149,7 @@ class TheRegister(unittest.TestCase):
         self.assertIn('import faultsJson from "@/data/data_faults.json"', page)
         for word in ("Evidence", "Tables it touches", "What the ERW does", "Still open", "Recorded in"):
             self.assertIn(word, page)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/data/faults":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/data/faults", r"\s*"))
         import load
         self.assertIn(df.NAME, load.LIVE["review_hold"])
         self.assertIn(df.SOURCE, load.LIVE["sources_hold"])

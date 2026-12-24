@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteLink } from "@/components/SiteLink";
@@ -7,7 +8,9 @@ import fileJson from "@/data/price_compare.json";
 import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { COMPARE_DECISIONS } from "@/lib/decisions";
 import { MARKETS, MEASURES, NAME_WORDS, TABLE, choices, gridCarbons, heldGrids, hold, href, label, lacking, monthName, ordered, pairOf, periodName, two, valueOf, type CompareFile, type HeldRow, type Row } from "@/lib/pricecompare";
+import { caisoRebuiltWords } from "@/lib/caisoJoin";  // session 30078
 import { LICENSE_FROM, LICENSE_TITLE_SUFFIX, licenseHeldRow, licensePublishers, licenseTitle } from "@/lib/license";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 96: "Where power is cheap", in review (lib/release.ts), in the battery page's layout: every public hub and
 // zone price the warehouse holds, over the last twelve months (the hubs with a year of history) or over the last whole
@@ -16,7 +19,7 @@ import { LICENSE_FROM, LICENSE_TITLE_SUFFIX, licenseHeldRow, licensePublishers, 
 // the hub's grid. Sortable from the address, one chart, a sentence. Every number is a row of hub_price_comparison
 // (warehouse/derived/price_compare.py; docs/methods/hub_price_comparison.md), read from the site's own copy. A hub is
 // not a site, and the page says so. Hubs whose publisher's terms do not allow it are named and carry no number.
-export const metadata: Metadata = { title: "Where power is cheap", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/prices/compare", { title: "Where power is cheap", robots: { index: false, follow: false } });
 
 const file = fileJson as unknown as CompareFile;
 const METHOD = "/data/methods/hub_price_comparison";
@@ -252,7 +255,7 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
                 <ToolTable minWidth={700} caption={`Hub and zone prices compared, ${market.name.toLowerCase()}, ${when}`}
                   head={["Hub or zone", ...MEASURES.map((m) => (
                     <Link key={m.slug} href={`${href({ ...c, ...keep, sort: m.slug, dir: m.slug === c.sort.slug ? (c.dir === "asc" ? "desc" : "asc") : undefined })}#table`} className="underline" data-sort={m.slug}>
-                      {m.slug === "spread" ? "Spread, 4 hours" : m.slug === "carbon" ? "Grid carbon" : m.slug === "high" ? "Hours above 200" : m.name}{m.slug === c.sort.slug ? (c.dir === "asc" ? " ↑" : " ↓") : ""}
+                      {m.slug === "spread" ? "Spread, 4 hours" : m.slug === "carbon" ? "Grid carbon" : m.slug === "high" ? "Hours above 200, %" : m.slug === "neg" ? `${m.name}, %` : m.name}{m.slug === c.sort.slug ? (c.dir === "asc" ? " ↑" : " ↓") : ""}
                     </Link>)), "Hours held"]}
                   rows={[...rows.map((r) => ({ key: r.entity, cells: [nameCell(r), ...MEASURES.map((m) => cell(r, m)),
                     <span key="h"><N k={`${r.entity}|hours`}>{(c.market === "dam" ? r.dam_hours_held! : r.rtm_hours_held!).toLocaleString("en-US")}</N> of {(c.market === "dam" ? r.dam_hours_in_window! : r.rtm_hours_in_window!).toLocaleString("en-US")}</span>] })),
@@ -289,14 +292,14 @@ export default async function Compare({ searchParams }: { searchParams: Promise<
               <li>The price at a site. Nodal prices inside a hub or zone differ from its average, and the gap is the thing a developer most needs to know.</li>
               <li>A delivered price: transmission, distribution, capacity, ancillary services and retail charges are not in a hub price.</li>
               <li>Next year. Twelve months hold one winter and one summer; a cold snap or a mild season moves every figure here.</li>
-              <li>The carbon of the power a site would take. The intensity is the grid&apos;s average generation, not the marginal plant and not a hub&apos;s.</li>
+              <li>The carbon of the power a site would take. The intensity is the grid&apos;s average generation, not the marginal plant and not a hub&apos;s. {caisoRebuiltWords()}.</li>
               <li>Whether power can be had there at all: an interconnection or a large-load request is its own queue.</li>
               <li data-zones-said="1">The price where a load settles outside ERCOT. ERCOT&apos;s eight load zones are compared here, in both periods, beside its hubs; CAISO&apos;s and SPP&apos;s rows are hubs only, and a load there settles at its own load point, which is not held.</li>
             </ul>
           </Fold>
           <DecisionsBlock id="7018-compare" title="Decisions on this page (each with its default and its source on hover)" items={COMPARE_DECISIONS} />
           <SourceLine tables={[TABLE, "iso_hub_prices_history", "ercot_all_hub_prices_history", "iso_dam_hub_prices", "iso_rtm_hub_prices", "isone_dam_zone_prices", "isone_rtm_zone_prices_hourly", "nyiso_dam_zone_prices", "nyiso_rtm_zone_prices", "carbon_intensity_daily"]}
-            note={<>Built {file.built.slice(0, 10)}. This page is in review and reads the site&apos;s own copy of the comparison.</>} />
+            note={<>Built {file.built.slice(0, 10)}.<InReview page="/prices/compare" copy="the comparison" /></>} />
         </div>
       </div>
     </ToolPage>

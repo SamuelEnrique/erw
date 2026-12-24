@@ -29,6 +29,8 @@ import subprocess
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -241,7 +243,7 @@ class TheAudit(unittest.TestCase):
 
 class ThePage(unittest.TestCase):
     def test_in_review(self):
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/policy": "review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/policy"))
 
     def test_no_method_sentence_on_the_first_views_face(self):
         page, lib = src("site", "app", "policy", "page.tsx"), src("site", "lib", "policyweek.ts")

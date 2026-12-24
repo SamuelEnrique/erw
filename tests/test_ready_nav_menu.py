@@ -10,6 +10,7 @@ import re
 import shutil
 import subprocess
 import unittest
+from open_pages import OPEN, status_of  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -37,7 +38,7 @@ def own_title(href):
         parts, rx = TITLE_AT[href]
         return re.search(rx, src(*parts)).group(1)
     page = src("site", "app", *href.strip("/").split("/"), "page.tsx")
-    return re.search(r'export const metadata: Metadata = \{ title: "([^"]+)"', page).group(1)
+    return re.search(r'export const metadata: Metadata = (?:untilLive\("[^"]+", )?\{ title: "([^"]+)"', page).group(1)
 
 
 @unittest.skipUnless(NODE, "node is not installed")
@@ -94,8 +95,9 @@ class TheGate(unittest.TestCase):
             k = href
             while k not in rel and "/" in k[1:]:
                 k = k[:k.rfind("/")]
-            self.assertEqual(rel.get(k, "review"), "review", href)
-            self.assertNotIn(href, rel)
+            self.assertEqual(rel.get(k, "review"), status_of(href), href)
+            if href not in OPEN:
+                self.assertNotIn(href, rel)
 
     def test_the_inventory_names_each(self):
         tools = src("docs", "tools.md")

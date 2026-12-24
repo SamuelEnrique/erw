@@ -72,7 +72,7 @@ export const RULED_STOPS: Stop[] = [
 export const NEW_STOPS: Stop[] = [
   {
     href: "/grid", title: "Every region of the grid", seconds: 40, landed: true,
-    line: "The Grid tool beyond the seven grids: the thirteen regions EIA reports, six of them new to the site, each with its mix, its trade and the balancing authorities inside it, and the map of every balancing authority under the network view.",
+    line: "The Grid tool beyond the seven grids: the thirteen regions EIA reports, each with its mix, its trade and the balancing authorities inside it, and the map of every balancing authority under the network view.",
     // session 9203 (chain 620, the desktop's second window): the Network tab opens on the 3D network (the standing
     // ruling), and the map is one press further, on Map; "Ask" stands beside the tool on a wide screen, under it on a phone
     look: "Pick Tennessee, or any of the thirteen regions, in the region list at the top; open its Network tab, then press Map for the map; then read \"Ask\", beside the tool on a wide screen and under it on a phone.",
@@ -126,7 +126,7 @@ export const NEW_STOPS: Stop[] = [
   {
     href: "/conditions", title: "Grid conditions", seconds: 35, landed: true,
     line: "Is a grid tight, and is it congested: demand against the forecast, the megawatts out of service, the constraints binding and the alerts in force, on one time axis, for any day or for one of the nine events.",
-    look: "Read \"The strips\" for ERCOT, then choose Winter Storm Uri under Event; then read \"What is held for each grid\".",
+    look: "Read \"The strips\" for California, then choose ERCOT and Winter Storm Uri under Event; then read \"What is held for each grid\".",
     headings: ["The strips", "What is held for each grid"],
   },
 ];

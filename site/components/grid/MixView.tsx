@@ -135,12 +135,12 @@ async function NowView({ c }: { c: Choice }) {
               {/* session 5501 (Grid faults row 6): the heading said "today so far" over 2026-11-13 on 14 November; EIA publishes
                   fuel data a day or more after the hour, so the day shown is the latest EIA has published, its date in the line */}
               <h2 className={h2}>{b.label}: the latest day EIA has published, so far</h2>
-              {withheld ? <Missing why={caiso} /> : latest.ok ? <Today rows={latest.data} label={b.label} reviewer={reviewer} /> : failed(latest.reason)}
+              {withheld ? <Missing why={caiso} words="not drawn" /> : latest.ok ? <Today rows={latest.data} label={b.label} reviewer={reviewer} /> : failed(latest.reason)}
             </section>
             <section id={i ? `hourly-${b.code}` : "hourly"} className="mb-8">
               <h2 className={h2}>{b.label}: hourly mix, last 7 days</h2>
               <Legend items={groupsFor(HOURLY_FUELS, reviewer).map((f) => ({ key: f.key, label: f.label, color: `var(--color-fuel-${f.key})` }))} />
-              {withheld ? <Missing why={caiso} /> : hourly.ok ? <Hourly rows={hourly.data} table={table} label={b.label} reviewer={reviewer} /> : failed(hourly.reason)}
+              {withheld ? <Missing why={caiso} words="not drawn" /> : hourly.ok ? <Hourly rows={hourly.data} table={table} label={b.label} reviewer={reviewer} /> : failed(hourly.reason)}
             </section>
           </div>
         );

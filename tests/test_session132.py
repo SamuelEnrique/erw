@@ -16,6 +16,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -398,7 +400,7 @@ class ThePage(unittest.TestCase):
         cfg = src("site", "next.config.ts")
         for old in ("/markets", "/board/v3", "/board/v4"):
             self.assertIn(f'{{ source: "{old}", destination: "/board", permanent: true }}', cfg)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/board":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/board", r"\s*"))
         self.assertTrue(os.path.exists(os.path.join(SITE, "app", "board", "page.tsx")))
         for gone in (("board", "v3"), ("board", "v4"), ("markets",)):
             self.assertFalse(os.path.exists(os.path.join(SITE, "app", *gone)), gone)
@@ -410,6 +412,10 @@ class ThePage(unittest.TestCase):
     def test_the_page_face_carries_no_method(self):
         face = src("site", "components", "board", "BoardView.tsx") + src("site", "components", "board", "Workbench.tsx") + src("site", "app", "board", "page.tsx")
         shown = re.sub(r"(?m)^\s*//.*$", "", face)                 # the code's own comments are not on the page
+        # session 30037 (row C990-8): one fold is allowed, the tables and their licenses, which stood open above the first price
+        licenses = '<Fold label="Tables and licenses" value={`${new Set(TABLES).size} tables`}><TableLicenses tables={TABLES} /></Fold>'
+        self.assertEqual(shown.count(licenses), 1)
+        shown = shown.replace(licenses, "")
         for word in ("methodology", "limitation", "disputed", "What is on this board", "<Fold", "SourceLine"):
             self.assertNotIn(word, shown, word)
         self.assertIn('"/data/methods/price_board"', shown)

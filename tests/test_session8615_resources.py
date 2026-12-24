@@ -66,8 +66,9 @@ class MarkupOnlyThroughTheRenderer(unittest.TestCase):
         v = src("site", "app", "resources", "view.tsx")
         # session 9001 (chain 601's desk): window 3's session 9818 renders the note's headings under the page's own
         # (one h1 a page, no level skipped), so the call carries { under: true }
-        self.assertIn('<article className="prose-erw" dangerouslySetInnerHTML={{ __html: render(doc, "docs/methods/resources.md", { under: true }) }} />', v)
-        self.assertEqual(re.findall(r"dangerouslySetInnerHTML=\{\{ __html: (\w+)", v), ["render"])
+        # session 30058: the document is linked, not printed a second time, so no markup reaches this page at all
+        self.assertIn('href="/data/methods/resources"', v)
+        self.assertEqual(re.findall(r"dangerouslySetInnerHTML=\{\{ __html: (\w+)", v), [])
 
     def test_no_function_that_rewrites_markup_is_left_behind(self):
         self.assertNotIn("headingsUnder", src("site", "lib", "resources.ts"))

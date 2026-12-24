@@ -49,7 +49,7 @@ class TheBlock(unittest.TestCase):
     def test_the_page_draws_one_block_at_its_foot_before_the_source_line(self):
         page = src(*PAGE)
         self.assertEqual(page.count("<DecisionsBlock "), 1)
-        self.assertIn('<DecisionsBlock id="462" title="Decisions on this page (each with the session that made it, and the ruling where one exists)" items={DATACENTER_DECISIONS} />', page)
+        self.assertIn('<DecisionsBlock id="462" title="Decisions on this page" items={DATACENTER_DECISIONS} />', page)
         self.assertLess(page.index("<DecisionsBlock "), page.index("<SourceLine tables={[...INDEX.tables,"))
         self.assertGreater(page.index("<DecisionsBlock "), page.index('<ToolSection title="What matters most" id="matters">'))
         self.assertIn('import { DATACENTER_DECISIONS } from "@/lib/decisions";', page)

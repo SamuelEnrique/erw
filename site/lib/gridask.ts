@@ -74,3 +74,6 @@ export function examplesLine(n: number, label: string, max: number = ASK_EXAMPLE
   const word = NUMBER_WORDS[n] ?? String(n);
   return `${word} stored answer${n === 1 ? "" : "s"} for ${who} so far, asked of the warehouse and graded right.`;
 }
+
+/** The recorded run a stored answer came from, in a visitor's words: without the number of the session that asked it (session 30051). */
+export const runWords = (run: string) => run.replace(/^session \d+'s /, "the site's recorded ");

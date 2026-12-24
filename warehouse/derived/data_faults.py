@@ -139,10 +139,24 @@ def site_copy(t, built):
             "tables_touched": len(tables), "with_open": int((t["x_open"] != "").sum()), "rows": rows}
 
 
+def same_as_site(t, path=None):
+    """Whether the site's copy says of every fault what the register says now (its build time and its order apart)."""
+    try:
+        with open(path or SITE_FILE, encoding="utf-8") as f:
+            held = json.load(f)
+    except (OSError, ValueError):
+        return False
+    new = json.loads(json.dumps(site_copy(t, None)))
+    # the order apart: a fault with no first day stands at the day of the build
+    said = lambda d: {**{k: v for k, v in d.items() if k != "built"}, "rows": sorted(d.get("rows", []), key=lambda r: r["id"])}
+    return said(held) == said(new)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="ERW known data faults: the register as a table")
     ap.add_argument("--out-dir", help="a trial run: the table and its log under this directory; nothing in warehouse/output")
     ap.add_argument("--snapshot", action="store_true", help="also write the site's copy (site/data/data_faults.json)")
+    ap.add_argument("--if-changed", action="store_true", help="write nothing where the site's copy already says what the register says")
     a = ap.parse_args(argv)
     faults = read_register()
     tables = set(pd.read_csv(COVERAGE, dtype=str, keep_default_na=False)["table"])
@@ -154,6 +168,9 @@ def main(argv=None):
     now = pd.Timestamp.now(tz="UTC")
     run_id, retrieved = now.strftime("%Y%m%dT%H%M%SZ"), ip.utc_iso(now)
     t = rows_of(faults, retrieved, now.strftime("%Y-%m-%d"))
+    if a.if_changed and same_as_site(t):
+        print(f"data_faults: the site's copy already holds the register's {len(t)} faults as they stand; nothing written")
+        return 0
     if a.out_dir:
         ip.set_out_dir(a.out_dir)
     log_dir = os.path.join(ip.OUT_DIR, "logs")

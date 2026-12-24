@@ -76,6 +76,7 @@ const HUBS: Record<string, string> = {
   "caiso:TH_NP15_GEN-APND": "CAISO NP15", "caiso:TH_SP15_GEN-APND": "CAISO SP15", "ercot:HB_HUBAVG": "ERCOT hub average",
   "isone:.H.INTERNAL_HUB": "ISO-NE internal hub", "miso:INDIANA.HUB": "MISO Indiana hub", "nyiso:N.Y.C.": "NYISO New York City",
   "spp:SPPNORTH_HUB": "SPP North hub",
+  "ercot:LZ_HOUSTON": "ERCOT Houston load zone", "ercot:LZ_NORTH": "ERCOT North load zone",   // session 30031: in the table since session 7052
 };
 const hubName = (e: string) => HUBS[e] ?? e;
 const NEAR_FULL = 0.95;  // set B question 2: the share of a month's hours every hub must hold

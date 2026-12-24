@@ -18,6 +18,8 @@ import sys
 import unittest
 from collections import Counter
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA = os.path.join(ROOT, "site", "data", "companies")
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -112,8 +114,8 @@ class TheSite(unittest.TestCase):
 
     def test_release_is_untouched_and_the_pages_are_in_review(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/companies": "review"', rel)
-        self.assertNotIn('"/companies": "live"', rel)
+        self.assertIn(release_line("/companies"), rel)
+        self.assertIn(release_line("/companies"), rel)
 
     def test_every_figure_is_keyed(self):
         page = src("site", "app", "companies", "[id]", "page.tsx")

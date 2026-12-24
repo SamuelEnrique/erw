@@ -22,6 +22,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 REP = os.path.join(ROOT, "replication", "battery_customer")
@@ -102,7 +104,7 @@ class ThePromise(unittest.TestCase):
         for words in ("This page uses your own numbers, not ERW data.", "Nothing you type is sent or stored.", "Source: none.", "<Brand noUsage>",
                       'export const dynamic = "force-static"', "<CustomerBatteryDecisions />", "What this assumes", "What it leaves out"):
             self.assertIn(words, flat)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/battery/customer":\s*"review"')     # no page opens to visitors
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/battery/customer", r"\s*"))     # no page opens to visitors
         m = re.search(r"export const NO_PREFETCH = \[(.*?)\];", src("site", "components", "SiteLink.tsx"))
         self.assertIn('"/battery/customer"', m.group(1))
 

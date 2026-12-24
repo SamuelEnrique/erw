@@ -1,15 +1,16 @@
+import { QUEUE_ADDRESS } from "@/lib/queueaddress";
 import { AskErcotLink } from "@/components/AskErcotLink";
 import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every link passes the release gate
 import { Cite } from "@/components/Cite";
 import { InlineSpark } from "@/components/InlineSpark";
 import { LineChart, type Line } from "@/components/LineChart";
 import { Num, heldBy } from "@/components/Num";   // session 1898: heldBy, the news section held whole
-import { LICENSE_NEEDED, licenseHeldRow, licenseTitle } from "@/lib/license";   // session 9811
+import { LICENSE_NEEDED, licenseGridTitle, licenseHeldGrid, licenseHeldRow, licenseTitle } from "@/lib/license";   // session 9811
 import { Section } from "@/components/Section";
 import { ShareBar } from "@/components/ShareBar";
 import { StackedArea } from "@/components/StackedArea";
 import type { SeriesRow, StorageUnit } from "@/lib/data";
-import { count, shown } from "@/lib/format";
+import { amount, count, shown } from "@/lib/format";
 import { FUELS, fuelName, fuelOf, type GridData } from "@/lib/grid";
 import { gridHref, zoneWords } from "@/lib/gridtool";
 import { holidayOf } from "@/lib/holidays";   // chain 800, hostile read G9
@@ -162,7 +163,7 @@ function Power({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
       <p className="mb-1 text-xs text-muted">The last 24 hours EIA has published, by fuel, MW (hour starts, to {local(isoTs(lastT), g.tz)})</p>
       <StackedArea x={x} layers={layers} unit="MW" ariaLabel={`${g.iso} generation by fuel, the last 24 hours`} height={220} />
       <div className="mt-4 text-xs text-muted">
-        The mix over 30 UTC days, {s0.slice(0, 10)} to {isoTs(end - 24 * H).slice(0, 10)}: <Num check={`series_sum|${T}|net_generation_mw|${s0}|${s1}|${g.entity}`} raw={total}>{shown(total)}</Num> MWh net
+        The mix over 30 UTC days, {s0.slice(0, 10)} to {isoTs(end - 24 * H).slice(0, 10)}: <Num check={`series_sum|${T}|net_generation_mw|${s0}|${s1}|${g.entity}`} raw={total}>{amount(total)}</Num> MWh net
       </div>
       <ShareBar parts={groupsFor(FUELS, reviewer).map((f) => ({ name: f.label, value: sums.filter((s) => groupOf(s.v) === f.key).reduce((a, s) => a + s.mwh, 0), color: `var(--color-fuel-${f.key})` }))}
         unit="MWh" ariaLabel={`${g.iso} generation by fuel, 30 days`} file={`erw-${g.slug}-mix-30d`} />
@@ -173,7 +174,7 @@ function Power({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
             {shownSums.map(({ variable, value, folded, s }) => (
               <tr key={variable} className="border-b border-rule">
                 <td className="py-0.5 pr-2">{fuelName(variable)}</td>
-                <td className="pr-2 text-right">{s && !folded ? <Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{shown(s.mwh)}</Num> : <span data-folded="other">{shown(value)}</span>}</td>
+                <td className="pr-2 text-right">{s && !folded ? <Num check={`series_sum|${T}|${s.v}|${s0}|${s1}|${g.entity}`} raw={s.mwh}>{amount(s.mwh)}</Num> : <span data-folded="other">{amount(value)}</span>}</td>
                 <td className="pr-2 text-right">{s && !folded ? count(s.n) : ""}</td>
               </tr>
             ))}
@@ -226,9 +227,9 @@ function Batteries({ g, d }: { g: GridConfig; d: GridData }) {
         <div className="text-sm tabular-nums">
           <div className="text-xs text-muted">Battery units in {g.iso}&apos;s footprint (EIA-860M, the unit&apos;s balancing authority)</div>
           <div className="flex flex-wrap gap-x-6">
-            <span>Operating: <Num check={`storage|iso_mw|${g.iso}|operating`} raw={mw(op)}>{shown(mw(op))}</Num> MW, <Num check={`storage|iso_mwh|${g.iso}|operating`} raw={mwh(op)}>{shown(mwh(op))}</Num> MWh</span>
-            <span>Under construction: <Num check={`storage|iso_mw|${g.iso}|under_construction`} raw={mw(by(["under_construction"]))}>{shown(mw(by(["under_construction"])))}</Num> MW</span>
-            <span>Planned: <Num check={`storage|iso_mw|${g.iso}|planned`} raw={mw(by(["planned"]))}>{shown(mw(by(["planned"])))}</Num> MW</span>
+            <span>Operating: <Num check={`storage|iso_mw|${g.iso}|operating`} raw={mw(op)}>{amount(mw(op))}</Num> MW, <Num check={`storage|iso_mwh|${g.iso}|operating`} raw={mwh(op)}>{amount(mwh(op))}</Num> MWh</span>
+            <span>Under construction: <Num check={`storage|iso_mw|${g.iso}|under_construction`} raw={mw(by(["under_construction"]))}>{amount(mw(by(["under_construction"])))}</Num> MW</span>
+            <span>Planned: <Num check={`storage|iso_mw|${g.iso}|planned`} raw={mw(by(["planned"]))}>{amount(mw(by(["planned"])))}</Num> MW</span>
           </div>
           <p className="mt-1 text-xs text-muted">MW is how fast a battery can deliver power; MWh is how much energy it holds. EIA-860M gives MWh for operating units, not planned ones.</p>
           <Cite tables={["storage_capacity"]} note="Sums of the battery units whose balancing authority is this grid" />
@@ -260,7 +261,10 @@ function Clean({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
           <div className="text-xs text-muted">The latest hour EIA has estimated ({local(last.ts_utc, g.tz)})</div>
           <div className="text-3xl tabular-nums"><N t={T} r={last} /></div>
           <div className="mb-2 text-xs text-muted">kg of CO2 per MWh generated here, an average over all the power made</div>
-          <div className="tabular-nums"><N t={T} r={dem} /> <span className="text-xs text-muted">kg CO2 per MWh used here (imports counted at EIA&apos;s estimate)</span></div>
+          {/* session 30033 (row C990-18): a grid with no estimate for the hour read "none kg CO2 per MWh used here" */}
+          {dem
+            ? <div className="tabular-nums"><N t={T} r={dem} /> <span className="text-xs text-muted">kg CO2 per MWh used here (imports counted at EIA&apos;s estimate)</span></div>
+            : <div className="text-xs text-muted" data-no-demand-intensity="1">EIA has no estimate yet for the power used here in that hour, imports counted.</div>}
         </div>
         <div className="min-w-0">
           <LineChart lines={[{ label: "Of generation", color: "accent", points: gen.filter((r) => Date.parse(r.ts_utc) > lt - 24 * H).map((r) => ({ t: Date.parse(r.ts_utc) / 1000, v: r.value })) }]}
@@ -305,6 +309,12 @@ function Clean({ g, d, reviewer }: { g: GridConfig; d: GridData; reviewer: boole
 function Cost({ g, d }: { g: GridConfig; d: GridData }) {
   const T = "price_board_latest", TP = "price_board_peak_offpeak";
   if (!g.prices_public) return <NotYet what={`${g.iso}'s prices: ${(g.prices_note ?? "not public here").replace(/[.]$/, "")}`} where={`${g.iso} publishes them`} href={g.prices_url ?? "https://www.eia.gov/electricity/wholesale/"} />;
+  // session 30027: ISO-NE's, NYISO's and MISO's prices are held and not shown; the line said they were not in the warehouse
+  if (!d.prices.length && licenseHeldGrid(g.iso)) return (
+    <p className="border border-dashed border-rule bg-panel px-3 py-2 text-sm text-muted" role="status" data-license-held={`${g.iso}'s hub prices`} title={g.iso === "MISO" ? undefined : licenseGridTitle(g.iso)}>
+      {g.iso}&apos;s hub prices: {g.iso === "MISO" ? "paused while terms are reviewed" : LICENSE_NEEDED}.
+    </p>
+  );
   if (!g.hub || !d.prices.length) return <NotYet what={`${g.iso}'s hub prices`} where="EIA summarizes wholesale prices" href="https://www.eia.gov/electricity/wholesale/" />;
   const daMean = latestOf(d.prices, "da_latest_day_mean"), rtMean = latestOf(d.prices, "rt_latest_day_mean"), avg30 = latestOf(d.prices, "da_avg_30d");
   const daily = d.prices.filter((r) => r.variable === "da_daily_mean").sort((a, b) => a.ts_utc.localeCompare(b.ts_utc));
@@ -347,7 +357,13 @@ function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; revi
     // session 9811: a held grid's queue positions never reach the page (lib/supabase.ts heldRowId); its cell says why
     queue = <span className="text-muted" role="status" data-license-held={`${g.iso}'s interconnection queue`} title={licenseTitle("energy_projects")}>{LICENSE_NEEDED}</span>;
   } else if (!d.queue.length) {
-    queue = <NotYet what={`${g.iso}'s interconnection queue in the live set`} where={`${g.iso} publishes it`} href="https://www.eia.gov/electricity/data/eia860m/" />;
+    // session 30026: the queue is held, so an empty read is not "not in the warehouse yet"; the address is the queue's own
+    const at = QUEUE_ADDRESS[g.queue_table.split("_")[0]];
+    queue = (
+      <p className="border border-dashed border-rule bg-panel px-3 py-2 text-sm text-muted" role="status">
+        No position of {g.iso}&apos;s interconnection queue could be read for this page.{at ? <> {g.iso} publishes the queue: <a href={at} className="break-all">{at}</a>.</> : null}
+      </p>
+    );
   } else {
     const techs = Array.from(new Set(d.queue.map((q) => q.tech ?? "unknown")));
     const rows = techs.map((t) => {
@@ -365,7 +381,7 @@ function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; revi
                 <tr key={r.t} className="border-b border-rule">
                   <td className="py-0.5 pr-2">{r.t.replace(/_/g, " ")}</td>
                   <td className="pr-2 text-right"><Num check={k("active", r.t, "n")} raw={r.n}>{count(r.n)}</Num></td>
-                  <td className="pr-2 text-right"><Num check={k("active", r.t, "mw")} raw={r.mw}>{shown(r.mw)}</Num></td>
+                  <td className="pr-2 text-right"><Num check={k("active", r.t, "mw")} raw={r.mw}>{amount(r.mw)}</Num></td>
                   <td className="pr-2 text-right"><Num check={k("completed", r.t, "n")} raw={r.done}>{count(r.done)}</Num></td>
                 </tr>
               ))}
@@ -386,7 +402,8 @@ function Building({ g, d, reviewer = false }: { g: GridConfig; d: GridData; revi
       <div className="mt-4 text-sm">
         <div className="text-xs text-muted">Datacenter facilities mapped to {g.iso}<Chip tier="model_extracted" /></div>
         <div className="tabular-nums">
-          <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num> facilities; <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{shown(dcMw)}</Num> MW where a source states it.{" "}
+          {/* session 30054: the words read the same with a figure and with "license needed" (it said "license needed facilities; license needed MW") */}
+          Facilities: <Num check={`griddc|${g.slug}|n`} raw={dcN}>{count(dcN)}</Num>. MW where a source states it: <Num check={`griddc|${g.slug}|mw`} raw={dcMw}>{amount(dcMw)}</Num>.{" "}
           {/* chain 800, hostile read G13, Samuel's word of 4 December 2026: /datacenters is closed to a reviewer, for whom the link would be plain text pointing at nothing */}
           <InternalOnly><Link href="/datacenters" className="underline">All datacenters</Link>.</InternalOnly>
         </div>

@@ -16,6 +16,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 for p in ("warehouse", "warehouse/connectors", "warehouse/derived", "warehouse/supabase"):
@@ -183,13 +185,13 @@ class Page(unittest.TestCase):
             return f.read()
 
     def test_in_review_reads_the_snapshot_and_states_what_an_owner_is(self):
-        self.assertRegex(self.src("site", "lib", "release.ts"), r'"/storage/owners":\s*"review"')
+        self.assertRegex(self.src("site", "lib", "release.ts"), release_line("/storage/owners", r"\s*"))
         page = self.src("site", "app", "storage", "owners", "view.tsx")   # session 239: the view of the owners tab of /storage
         self.assertIn('import data from "@/data/storage_owners.json"', page)
         self.assertNotIn("@/lib/supabase", page)
         # session 239: the view has no metadata of its own (the page is /storage, in review: a visitor is answered the
         # in-review page, which the proxy marks noindex)
-        self.assertRegex(self.src("site", "lib", "release.ts"), r'"/storage": "review"')
+        self.assertRegex(self.src("site", "lib", "release.ts"), release_line("/storage"))
         self.assertIn('res.headers.set("X-Robots-Tag", "noindex");', self.src("site", "proxy.ts"))
         self.assertIn("<ToolPage>", self.src("site", "app", "storage", "page.tsx"))   # session 239: the sheet is the page's, around the tabs
         for piece in ("ToolHeader", "InputPanel", "HeadlineRow", "ChartFrame", "ToolSection", "Fold", "SourceLine"):

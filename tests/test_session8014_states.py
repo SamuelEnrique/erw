@@ -3,6 +3,7 @@ import json
 import os
 import re
 import unittest
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DIR = os.path.join(ROOT, "site", "data", "states")
@@ -105,7 +106,7 @@ class ThePage(unittest.TestCase):
 
     def test_in_no_menu_and_in_review(self):
         self.assertIn('{ href: "/states", label: "Every state"', src("site", "lib", "pages.ts"))   # session 11405 and chain 795: in the menu
-        self.assertNotIn('"/states"', src("site", "lib", "release.ts"))   # in review without a line of its own
+        self.assertEqual('"/states"' in src("site", "lib", "release.ts"), "/states" in OPEN)   # in review without a line of its own; its line comes when it opens
 
     def test_two_side_by_side_and_monthly_said_once(self):
         self.assertIn('name="a"', self.page)

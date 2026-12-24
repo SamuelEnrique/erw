@@ -22,6 +22,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 import eia_ba_boundaries as BA  # noqa: E402
@@ -255,7 +257,7 @@ class WhatTheSiteHolds(unittest.TestCase):
         self.assertNotIn("What the colors are not", page)
 
     def test_the_page_stays_in_review(self):
-        self.assertIn('"/network": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/network"), src("site", "lib", "release.ts"))
 
     def test_no_em_dash(self):
         for parts in (("warehouse", "connectors", "eia_ba_boundaries.py"), ("site", "app", "network", "NetworkMap.tsx"), ("site", "app", "network", "Network.tsx"),

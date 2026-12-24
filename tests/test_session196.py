@@ -15,6 +15,8 @@ import os
 import re
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 EM = chr(0x2014)
 NOTES = {
@@ -125,7 +127,7 @@ class TheCrossChecks(unittest.TestCase):
     def test_the_three_pages_stay_in_review(self):
         rel = src("site/lib/release.ts")
         for page in ("/cost-of-power/battery", "/cost-of-power/seller", "/cost-of-power"):
-            self.assertIn(f'"{page}": "review",', rel, page)
+            self.assertIn(release_line(page) + ",", rel, page)
 
 
 class House(unittest.TestCase):

@@ -9,8 +9,10 @@ import { LineChart, type Line } from "@/components/LineChart";
 import { ChartFrame, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import { ALL, MONTHS, maxAbs, monthT, yearOf, type Congestion, type Constraint, type Place } from "@/lib/congestion";
+import { constraintNoun, constraintWords, identifies } from "@/lib/constraintwords";  // session 30059: what the element is, in the operator's own names
 import raw from "@/data/conditions/congestion.json";
 import { CongestionDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 9000 (chain 601, part C): "Congestion", a new page. The binding transmission constraints that the grid
 // operators publish, with their day-ahead shadow prices: which bound most and cost most, by operator and year; when in
@@ -18,7 +20,7 @@ import { CongestionDecisions } from "./Decisions";
 // most off it; two places side by side. A constraint is named as the operator names it, with no guess at where it is.
 // Reads data/conditions/congestion.json (warehouse/derived/congestion_page.py, contract
 // docs/state/page_files_conditions.md, method docs/methods/grid_congestion.md). In review, in no menu.
-export const metadata: Metadata = { title: "Congestion", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/congestion", { title: "Congestion", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const F = raw as unknown as Congestion;
@@ -32,6 +34,7 @@ const pct = (v: number) => `${v.toFixed(1)}%`;
 // stamps are UTC; an SPP hour from 18:00 Central standard time is the next day in UTC).
 const TZ: Record<string, string> = { spp: "America/Chicago", caiso: "America/Los_Angeles" };
 const localDay = (ts: string, op: string) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ[op] ?? "UTC", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(ts));
+const dayOf = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
 const SHOWN = F.operators.filter((o) => o.status === "shown" && F.constraints[o.id]);
 const PLACES: Place[] = Object.values(F.places).flat();
 const placeOf = (id: string) => PLACES.find((p) => p.id === id) ?? null;
@@ -102,7 +105,7 @@ function constraintLabel(c: Constraint) {
 // (warehouse/supabase/live_set.yaml, catalogue_hold) and out of Redivis version 1 (warehouse/redivis/release_v1.py), so
 // the downloads line sent a reader to Redivis for tables it does not hold. The page file is where the figures are.
 const PAGE_FILE_URL = "https://github.com/SamuelEnrique/erw/blob/main/site/data/conditions/congestion.json";
-const DOWNLOAD_WORDS = <>none yet. This page&apos;s four tables are in neither the site&apos;s live set nor Redivis: they were first written on 20 November 2026, after Redivis version 1 was prepared. Every figure the page draws is in its page file, <a href={PAGE_FILE_URL}>site/data/conditions/congestion.json</a>, in the ERW&apos;s public repository: each constraint&apos;s year and month figures for every constraint in any list (so each list can be ranked again from the file), and each place&apos;s months and years, but not the hours they are counted and averaged from</>;
+const DOWNLOAD_WORDS = <>this page&apos;s four tables are not offered one by one yet. Every figure the page draws is in its page file, <a href={PAGE_FILE_URL}>site/data/conditions/congestion.json</a>, in the ERW&apos;s public repository: each constraint&apos;s year and month figures for every constraint in any list (so each list can be ranked again from the file), and each place&apos;s months and years, but not the hours they are counted and averaged from</>;
 const ELEMENT_WORDS = "A constraint here is one element (a line, a transformer, a flowgate, a nomogram) under one contingency, as the operator lists it: an element bound under two contingencies is two constraints and two rows, and an hour it bound under both counts as two constraint-hours. SPP's files until November 2021 name no contingency (they name one from the operating day 10 November 2021). An element SPP listed with no contingency until then and under BASE after is one row, so marked: the two listings share no hour, so no two shadow prices are summed in one hour. An element SPP listed under another contingency after then still stands on two rows of every year held, the earlier marked \"no contingency named\".";
 
 export default async function CongestionPage({ searchParams }: { searchParams: Promise<Query> }) {
@@ -127,20 +130,43 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
   const py = pyears.includes(one(q, "py") ?? "") ? (one(q, "py") as string) : (pyears[pyears.length - 1] ?? "");
   const src = F.sources[op];
   const yearWords = year === ALL ? `every year held (${years[0]} to ${years[years.length - 1]})` : year;
-  const rowOf = (k: string, i: number) => {
+  // session 30067 (row C990-57 of the launch audit): what the element is, in words, leads its row and its code stands under it
+  // (the code led, and the words were small and grey); the figure a table ranks by is its second column, in sight on a phone
+  const rowOf = (by: "hours" | "cost") => (k: string, i: number) => {
     const c = O.constraints[k];
     const y = yearOf(c, year);
     const s = `${src.constraints}. ${F.sign_rule}`;
     const at = (f: string) => pfKey(PF, ["constraints", op, "constraints", k, ...(year === ALL ? [] : ["by_year", year]), f] as Segment[]);
-    return { key: k, highlight: k === ck, cells: [
-      <a key="n" className="break-all underline" href={`/congestion?op=${op}&year=${year}&c=${encodeURIComponent(k)}#when`} data-rank={i + 1}>{i + 1}. {constraintLabel(c)}</a>,
+    const words = constraintWords(c.name, c.monitored);
+    const cells = [
+      <span key="n"><a className="break-all underline" href={`/congestion?op=${op}&year=${year}&c=${encodeURIComponent(k)}#when`} data-rank={i + 1}>{i + 1}. {words && identifies(words) ? <span data-constraint-words="1">{words}</span> : constraintLabel(c)}</a>
+        {words ? <span className="block break-all text-xs text-muted" data-constraint-under="1">{identifies(words) ? constraintLabel(c) : words}</span> : null}</span>,
       <Fig key="h" v={y?.hours} src={`Hours it bound in the day-ahead market, ${yearWords}. ${s}`} k={`h-${i}`} check={at("hours")} fmt={whole} />,
       <Fig key="m" v={y?.abs_mean} src={`Mean size of its shadow price over the hours it bound. ${s}`} k={`m-${i}`} check={at("abs_mean")} fmt={usd} />,
       <Fig key="x" v={y?.abs_max} src={`Highest size of its shadow price. ${s}`} k={`x-${i}`} check={at("abs_max")} fmt={usd} />,
       <Fig key="c" v={y?.cost} src={`${F.cost_rule} ${s}`} k={`c-${i}`} check={at("cost")} fmt={whole} />,
-    ] };
+    ];
+    return { key: k, highlight: k === ck, cells: by === "cost" ? [cells[0], cells[4], cells[1], cells[2], cells[3]] : cells };
   };
-  const head = ["Constraint, as the operator names it", "Hours bound", "Mean shadow price", "Highest", "Summed (USD/MWh x hours)"];
+  const head = ["Constraint, and the operator's code for it", "Hours bound", "Mean shadow price", "Highest", "Summed (USD/MWh x hours)"];
+  const headCost = [head[0], head[4], head[1], head[2], head[3]];
+  // the answer first, from the two lists' own first rows
+  const lead = (() => {
+    const [k1, k2] = [top.by_cost[0], top.by_hours[0]];
+    if (!O || !k1 || !k2) return null;
+    const [c1, c2] = [O.constraints[k1], O.constraints[k2]], [y1, y2] = [yearOf(c1, year), yearOf(c2, year)];
+    if (!y1 || !y2 || y1.cost === null) return null;
+    const at = (k: string, f: string) => pfKey(PF, ["constraints", op, "constraints", k, ...(year === ALL ? [] : ["by_year", year]), f] as Segment[]);
+    const s = `${src.constraints}. ${F.sign_rule}`;
+    return (
+      <p className="mb-3 max-w-3xl font-serif text-xl leading-snug" data-congestion-lead={k1}>
+        In {F.operators.find((o) => o.id === op)?.name ?? op}&apos;s day-ahead market, {year === ALL ? `${years[0]} to ${years[years.length - 1]}` : year === years[years.length - 1] ? `${year} to ${dayOf(localDay(O.last, op))}` : year}, the costliest limit
+        was {constraintNoun(c1.name, c1.monitored)}: its shadow price summed to <Fig v={y1.cost} src={`${F.cost_rule} ${s}`} k="lead-c" check={at(k1, "cost")} fmt={whole} /> USD per MWh over
+        the <Fig v={y1.hours} src={`Hours it bound in the day-ahead market, ${yearWords}. ${s}`} k="lead-h" check={at(k1, "hours")} fmt={whole} /> hours it bound.{" "}
+        {k1 === k2 ? "It was also the limit that bound most." : <>The limit that bound most was {constraintNoun(c2.name, c2.monitored)}, in <Fig v={y2.hours} src={`Hours it bound in the day-ahead market, ${yearWords}. ${s}`} k="lead-m" check={at(k2, "hours")} fmt={whole} /> hours.</>}
+      </p>
+    );
+  })();
   // Chain 795 (the congestion audit's finding 1, decided on 29 November 2026): each operator's places are ranked in a
   // table of their own, the chosen operator's first, since each congestion part is measured against its own operator's
   // reference. No place is dropped.
@@ -189,14 +215,15 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
       <ToolSection title="The constraints that bound most and cost most" id="top">
         {O ? (
           <>
+            {lead}
             <p className="mb-2 text-sm" data-held-line="1">{O.constraints_by_year[year] !== undefined ? <>{whole(O.constraints_by_year[year])} constraints bound in {whole(O.hours_by_year[year])} constraint-hours over {O.days_held[year]} days held in {year}{year === years[years.length - 1] ? <span data-window-line="1">, to {localDay(O.last, op)}, the newest day held; the year is not whole</span> : null}.</> : <>Every year held: {years.join(", ")}, the newest day held {localDay(O.last, op)}.</>} {" "}
               <Hint words="(what a constraint is)" why={ELEMENT_WORDS} /> {" "}
               <Hint words="(source)" why={`${src.constraints}. Hours in ${O.time}. ${F.sign_rule}`} /></p>
             {/* Session 9001, row H1: each list has a visible heading, so a reader can tell the two apart. */}
             <h3 className="mb-1 mt-4 font-serif text-base text-accent" data-list-heading="hours">Bound most: ranked by hours bound</h3>
-            <ToolTable minWidth={720} caption={`${F.operators.find((o) => o.id === op)?.name}: the constraints that bound most hours, ${yearWords}`} head={head} rows={top.by_hours.map(rowOf)} />
+            <ToolTable minWidth={720} caption={`${F.operators.find((o) => o.id === op)?.name}: the constraints that bound most hours, ${yearWords}`} head={head} rows={top.by_hours.map(rowOf("hours"))} />
             <h3 className="mb-1 mt-5 font-serif text-base text-accent" data-list-heading="cost">Cost most: ranked by shadow price summed over the hours bound</h3>
-            <ToolTable minWidth={720} caption={`${F.operators.find((o) => o.id === op)?.name}: the constraints whose shadow price summed highest, ${yearWords}`} head={head} rows={top.by_cost.map(rowOf)} />
+            <ToolTable minWidth={720} caption={`${F.operators.find((o) => o.id === op)?.name}: the constraints whose shadow price summed highest, ${yearWords}`} head={headCost} rows={top.by_cost.map(rowOf("cost"))} />
           </>
         ) : <p className="text-sm text-muted">No constraint of this operator is held.</p>}
         {/* Session 10220 (congestion audit, finding 4): SPP's market changed on 1 April 2026. */}
@@ -207,7 +234,7 @@ export default async function CongestionPage({ searchParams }: { searchParams: P
       <ToolSection title="When a constraint binds" id="when">
         {C ? (
           <>
-            <p className="mb-1 text-sm" data-constraint={ck}><span className="font-medium break-all">{constraintLabel(C)}</span>{C.monitored ? <>: monitored element {C.monitored}</> : null}{C.type ? <>, type {C.type}</> : null}{C.nerc_id ? <>, NERC flowgate {C.nerc_id}</> : null}. Bound {whole(C.hours)} hours from {localDay(C.first, op)} to {localDay(C.last, op)} <span data-local-days="1">(days on the operator&apos;s clock)</span>. {" "}
+            <p className="mb-1 text-sm" data-constraint={ck}><span className="font-medium break-all">{constraintLabel(C)}</span>{constraintWords(C.name, C.monitored) ? <>: {constraintWords(C.name, C.monitored)}</> : C.monitored ? <>: monitored element {C.monitored}</> : null}{C.type ? <>, type {C.type}</> : null}{C.nerc_id ? <>, NERC flowgate {C.nerc_id}</> : null}. Bound {whole(C.hours)} hours from {localDay(C.first, op)} to {localDay(C.last, op)} <span data-local-days="1">(days on the operator&apos;s clock)</span>. {" "}
               <Hint words="(source)" why={`${src.constraints}. ${F.sign_rule}`} /></p>
             <Heat cells={C.hod_month} k="c" label={`${constraintLabel(C)}: hours bound, by month and hour of the day, every year held`} src={() => `Hours it bound in that hour of the day in that month, every year held summed. ${src.constraints}.`} fmt={whole} note={<>Hours of the day in {O.time}. {HOUR_WORDS}</>} />
             <ChartFrame title="Hours bound, by month" tip={<Hint words=" (source)" why={`${src.constraints}. A month with no point is a month it did not bind in the day-ahead market.`} />}>

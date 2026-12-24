@@ -112,7 +112,7 @@ class TheIntensityFollows(unittest.TestCase):
             c = f.read()
         self.assertIn('"intensity_generation": ("co2_emissions_generated", "net_generation_mwh"', c)
         self.assertIn('e = emis[(emis["ba"] == code) & (emis["variable"] == co2)]', c)
-        self.assertIn('g = g[g["n"] == 24]', c)
+        self.assertIn('g = g[(g["n"] == 24) & ~cut(g["day"], var)]', c)      # session 30078: a whole day, and not one of two sources
 
     def test_the_status_page_rechecks_a_named_variable_alone(self):
         with open(os.path.join(ROOT, "warehouse", "metadata", "build_status.py"), encoding="utf-8") as f:

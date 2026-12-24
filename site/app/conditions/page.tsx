@@ -10,6 +10,7 @@ import { ChartFrame, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } 
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import { FILES, INDEX, OP_IDS, col, toMs, windowOf, type OperatorFile, type Strip } from "@/lib/conditions";
 import { ConditionsDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 9000 (chain 601, part G): "Grid conditions", a new page. For a chosen operator, now and through its history:
 // demand against the day-ahead forecast, megawatts out of service, the constraints binding, the scarcity adder, the
@@ -17,7 +18,7 @@ import { ConditionsDecisions } from "./Decisions";
 // the nine events of /events; two operators side by side. A strip an operator's terms hold, or that no open source
 // publishes, is drawn blank with its reason on hover. Reads data/conditions/*.json (warehouse/derived/conditions_page.py,
 // contract docs/state/page_files_conditions.md, method docs/methods/grid_conditions.md). In review, in no menu.
-export const metadata: Metadata = { title: "Grid conditions", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/conditions", { title: "Grid conditions", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Query = Record<string, string | string[] | undefined>;
@@ -29,7 +30,7 @@ const TABLES = ["eia930_ba_demand_hourly", "generation_outages_hourly", "constra
 // the fifth, ercot_rtm_price_adders, is under review and in version 1, not yet released; the downloads line sent a
 // reader to Redivis for tables it does not hold. The page files are where the figures are.
 const PAGE_FILES_URL = "https://github.com/SamuelEnrique/erw/tree/main/site/data/conditions";
-const DOWNLOAD_WORDS = <>none yet. Four of this page&apos;s five tables (EIA-930 demand, outages, constraints and alerts) are in neither the site&apos;s live set nor Redivis: they were first written after Redivis version 1 was prepared. The fifth, ERCOT&apos;s adders (ercot_rtm_price_adders), is in Redivis version 1, not yet released. Every figure the page draws is in its page files, <a href={PAGE_FILES_URL}>site/data/conditions</a>, one a grid, in the ERW&apos;s public repository: each day&apos;s figures since July 2018 and the hours of the windows kept hour by hour, but not every hour they are taken from</>;
+const DOWNLOAD_WORDS = <>this page&apos;s five tables are not offered one by one yet. Every figure the page draws is in its page files, <a href={PAGE_FILES_URL}>site/data/conditions</a>, one a grid, in the ERW&apos;s public repository: each day&apos;s figures since July 2018 and the hours of the windows kept hour by hour, but not every hour they are taken from</>;
 // Session 10219 (the conditions audit, finding 2): the count under the alerts heading is of rows, and a row is not a
 // separate notice. Said beside the count, as the connectors' own notes say it.
 const ALERT_ROW_WORDS = "Each row is one notice, region and day it covers, as the operator lists it: a notice over three days is three rows, a notice the operator reissued is listed again, the region is not shown, and ERCOT's rows include its releases that end a notice or announce none. So the count is of rows, not of separate notices.";
@@ -47,6 +48,9 @@ const CONS_COUNT_WORDS = "The count is of (constraint, contingency) pairs as the
 const CAISO_OUT_WORDS = "CAISO's figure is every curtailment its report lists, planned and forced: outages, and also derates the operator files as forced (ambient conditions, transmission induced, fuel). So it is megawatts unavailable, not only plants out of service, and not the same measure as SPP's generation on outage.";
 const STRIP_NAMES: Record<string, string> = { demand: "Demand and forecast", out: "Out of service", constraints: "Constraints binding", scarcity: "Scarcity adder", alerts: "Alerts", reserves: "Reserves against the requirement" };
 
+const ANY_HOLDS = (strip: string) => INDEX.operators.some((o) => FILES[o.op].strips[strip]?.status === "shown");
+const STRIPS_HELD = Object.keys(STRIP_NAMES).filter(ANY_HOLDS);
+
 /** Session 11000 (chain 750): the clock a file's days and hours run on, said once. The files write `time` as a whole
  *  phrase ("America/Chicago clock time for days and hours"); a file that gave the zone alone would still read right. */
 function clockWords(time: string): string {
@@ -55,9 +59,10 @@ function clockWords(time: string): string {
 
 function Blank({ s, name, k }: { s: Strip; name: string; k: string }) {
   return (
-    <div className="my-2 flex h-16 cursor-help items-center justify-center border border-dashed border-rule bg-panel text-sm text-muted" title={`${s.status}: ${s.why ?? ""}`} data-blank-strip={k}>
+    // session 30041: one line, no longer a dashed block the height of a chart
+    <p className="my-2 cursor-help text-sm text-muted" title={`${s.status}: ${s.why ?? ""}`} data-blank-strip={k}>
       {name}: {s.status}
-    </div>
+    </p>
   );
 }
 
@@ -245,14 +250,15 @@ function Operator({ f, event, day, tag }: { f: OperatorFile; event?: string; day
           )}
         </>
       ) : <Blank s={st.alerts} name={STRIP_NAMES.alerts} k={`${tag}-alerts`} />}
-      <Blank s={st.reserves} name={STRIP_NAMES.reserves} k={`${tag}-reserves`} />
+      {/* session 30041: a strip no grid has a source for (the reserves) is not drawn for any; it comes back with its first source */}
+      {ANY_HOLDS("reserves") ? <Blank s={st.reserves} name={STRIP_NAMES.reserves} k={`${tag}-reserves`} /> : null}
     </div>
   );
 }
 
 export default async function ConditionsPage({ searchParams }: { searchParams: Promise<Query> }) {
   const q = await searchParams;
-  const a = OP_IDS.includes(one(q, "a") ?? "") ? (one(q, "a") as string) : "ercot";
+  const a = OP_IDS.includes(one(q, "a") ?? "") ? (one(q, "a") as string) : "caiso";  // session 30041 (row C990-47): the grid with the most strips held; ERCOT, which has two blank, stood here
   const bRaw = one(q, "b");
   const b = bRaw && bRaw !== NONE && OP_IDS.includes(bRaw) && bRaw !== a ? bRaw : NONE;
   const event = INDEX.events.some((e) => e.id === one(q, "event")) ? (one(q, "event") as string) : undefined;
@@ -260,7 +266,7 @@ export default async function ConditionsPage({ searchParams }: { searchParams: P
   const day = !event && dayRaw && /^\d{4}-\d{2}-\d{2}$/.test(dayRaw) ? dayRaw : undefined;
   const ops = [FILES[a], ...(b !== NONE ? [FILES[b]] : [])];
   const opOptions = INDEX.operators.map((o) => ({ value: o.op, label: o.name }));
-  const statusRows = INDEX.operators.map((o) => ({ key: o.op, highlight: o.op === a || o.op === b, cells: [o.name, ...Object.keys(STRIP_NAMES).map((k) => {
+  const statusRows = INDEX.operators.map((o) => ({ key: o.op, highlight: o.op === a || o.op === b, cells: [o.name, ...STRIPS_HELD.map((k) => {
     const s = FILES[o.op].strips[k];
     return <span key={k} className={s.status === "shown" ? "" : "cursor-help text-muted"} title={s.status === "shown" ? s.source : s.why} data-status={`${o.op}-${k}`}>{s.status}</span>;
   })] }));
@@ -295,7 +301,7 @@ export default async function ConditionsPage({ searchParams }: { searchParams: P
       </ToolSection>
 
       <ToolSection title="What is held for each grid" id="held">
-        <ToolTable minWidth={720} caption="Each strip's state for each grid: shown, or the reason it is blank (on hover)" head={["Grid", ...Object.values(STRIP_NAMES)]} rows={statusRows} />
+        <ToolTable minWidth={720} caption="Each strip's state for each grid: shown, or the reason it is blank (on hover)" head={["Grid", ...STRIPS_HELD.map((k) => STRIP_NAMES[k])]} rows={statusRows} />
       </ToolSection>
 
       <ConditionsDecisions />

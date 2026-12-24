@@ -224,9 +224,9 @@ export function ProjectMap({ file: f, statesGeo, serverSearch = "" }: { file: Ma
     <div className="grid gap-8 lg:grid-cols-[260px_minmax(0,1fr)]">
       <aside>
         <InputPanel title="Choose" note={<>The map, the totals and the table follow these choices, and the address keeps them, so a view can be shared. Nothing you choose leaves this page.</>}>
-          <Multi which="kind" label="Kind" names={f.kinds.map((k) => k.name)} list={choice.kind} set={set} open />
+          <Multi which="kind" label="Kind" names={f.kinds.map((k) => k.name)} list={choice.kind} set={set} open shown={f.kinds.map((k) => k.rows > 0)} />
           <Multi which="grid" label="Grid" names={f.grids.map((g) => g.name)} list={choice.grid} set={set} />
-          <Multi which="tech" label="Technology" names={f.techs.map((t) => t.name)} list={choice.tech} set={set} />
+          <Multi which="tech" label="Technology" names={f.techs.map((t) => t.name)} list={choice.tech} set={set} shown={f.techs.map((t) => t.slug !== "datacenter" || f.kinds[KIND.datacenter].rows > 0)} />
           <Multi which="status" label="Status" names={f.statuses.map((s) => s.name)} list={choice.status} set={set}
             shown={f.statuses.map((s) => kindOn(s.kind))} groups={f.statuses.map((s) => KIND_WORD[s.kind])} />
           <Multi which="state" label="State (or click one on the map)" names={f.states.map((s) => s || "Not stated")} list={choice.state} set={set} columns
@@ -300,8 +300,8 @@ export function ProjectMap({ file: f, statesGeo, serverSearch = "" }: { file: Ma
                   {group === 0 ? "Generating units, by EIA's status" : group === KIND.queue ? "Queue positions, by status (MW requested)" : "Datacenters, by status (MW where stated)"}
                   <Tip id={`map-totals-${group}`} label={`the totals of ${KIND_WORD[group].toLowerCase()}`}>
                     {sourceWords(f, SOURCE_KIND[group], SOURCE_RULE.chosen)} {group === KIND.datacenter ? "The MW is summed over the facilities that state one; the count under it says how many do." : group === KIND.queue ? `The MW is what each position asks to connect, not a load. ${ercotCompletedIsSigned(f)
-                      ? "For ERCOT's positions, \"Completed\" is a signed interconnection agreement, built or not: ERCOT's report has no status column, and this copy of the queue predates the connector's reading of ERCOT's own milestones (session 7537; docs/methods/energy_projects.md)."
-                      : "For ERCOT's positions, \"Completed\" is a position ERCOT approved to synchronize, and a signed agreement alone is \"Active\": the connector reads ERCOT's own milestones since session 7022 (docs/methods/energy_projects.md)."}` : "The MW is nameplate capacity, summed over the units of the status. \"Operating\" is EIA's operating inventory: it also holds units on standby and units out of service, some not expected back within the next calendar year (EIA's codes SB, OA and OS; a unit's card names its code)."}
+                      ? "For ERCOT's positions, \"Completed\" is a signed interconnection agreement, built or not: ERCOT's report has no status column, and this copy of the queue predates the connector's reading of ERCOT's own milestones (docs/methods/energy_projects.md)."
+                      : "For ERCOT's positions, \"Completed\" is a position ERCOT approved to synchronize, and a signed agreement alone is \"Active\": the connector reads ERCOT's own milestones (docs/methods/energy_projects.md)."}` : "The MW is nameplate capacity, summed over the units of the status. \"Operating\" is EIA's operating inventory: it also holds units on standby and units out of service, some not expected back within the next calendar year (EIA's codes SB, OA and OS; a unit's card names its code)."}
                   </Tip>
                 </h3>
                 <div className="grid grid-cols-2 gap-x-5 gap-y-4 sm:grid-cols-3 xl:grid-cols-4">
@@ -321,11 +321,12 @@ export function ProjectMap({ file: f, statesGeo, serverSearch = "" }: { file: Ma
           <div ref={box} role="img" aria-label={`Map of ${whole(drawn.length)} rows chosen`} className="w-full border border-rule bg-panel"
             style={{ aspectRatio: "975 / 640", minHeight: 240 }} data-map-drawn={drawn.length} />
           <Key f={f} picked={picked} />
-          {queueOn && f.held.length ? (
+          {/* session 30042: a held table's layer (the datacenters) is a line here as a held queue is; it is named whatever kind is chosen */}
+          {f.held.some((h) => queueOn || h.grid === "datacenter") ? (
             <ul className="mt-1 text-xs text-muted" data-map-held="1">
-              {f.held.map((h) => (
-                <li key={h.grid} title={`${h.name}'s queue positions are not drawn or counted on this map: ${h.words}. The Method note says why.`}>
-                  <span className="border-b border-dotted border-muted">{h.name} queue positions: {h.words}</span>
+              {f.held.filter((h) => queueOn || h.grid === "datacenter").map((h) => (
+                <li key={h.grid} title={h.grid === "datacenter" ? `The datacenter tracker's rows are not drawn or counted on this map: ${h.words}. Its sources are news publishers and operators whose permission is not recorded yet.` : `${h.name}'s queue positions are not drawn or counted on this map: ${h.words}. The Method note says why.`}>
+                  <span className="border-b border-dotted border-muted">{h.grid === "datacenter" ? h.name : `${h.name} queue positions`}: {h.words}</span>
                 </li>
               ))}
             </ul>
@@ -438,7 +439,7 @@ function Key({ f, picked }: { f: MapFace; picked: number[] }) {
         {kinds.has(KIND.planned) ? <li className="inline-flex items-center gap-1.5">{mark("heavy")}planned, under construction or built and not yet operating</li> : null}
         {kinds.has(KIND.queue) ? <li className="inline-flex items-center gap-1.5">{mark("triangle")}queue position, at its county&apos;s, city&apos;s or town&apos;s point</li> : null}
         {kinds.has(KIND.datacenter) ? <li className="inline-flex items-center gap-1.5">{mark("diamond")}datacenter</li> : null}
-        <li className="text-muted">size: MW, above 25 MW (smaller rows and every datacenter at one size)</li>
+        <li className="text-muted">size: MW, above 25 MW (smaller rows{f.kinds[KIND.datacenter].rows ? " and every datacenter" : ""} at one size)</li>
       </ul>
       <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1">
         {COLOR_KEY.filter((c) => hues.has(c.color)).map((c) => (

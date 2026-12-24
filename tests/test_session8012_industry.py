@@ -5,6 +5,7 @@ import re
 import shutil
 import subprocess
 import unittest
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -32,7 +33,7 @@ class ThePage(unittest.TestCase):
 
     def test_it_is_in_no_menu_and_in_review(self):
         self.assertIn('{ href: "/industry", label: "Energy use by industry"', src("site", "lib", "pages.ts"))   # session 11405 and chain 795: in the menu
-        self.assertNotIn('"/industry"', src("site", "lib", "release.ts"))   # a path with no line is in review
+        self.assertEqual('"/industry"' in src("site", "lib", "release.ts"), "/industry" in OPEN)   # in review without a line of its own; its line comes when it opens
 
     def test_two_of_each_side_by_side(self):
         for name in ('name="a"', 'name="b"', 'name="sa"', 'name="sb"', 'name="ca"', 'name="cb"'):

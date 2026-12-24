@@ -57,7 +57,7 @@ const NotBuilt = ({ file, what }: { file: string; what: string }) => (
   <p className="text-sm" data-wc-not-built={file}><Hint words="not built yet" why={`${what} Its file (site/data/regions/${file}) is written by the data machine from EIA's Form EIA-930 and is not on the site yet; until it is, no figure is drawn here.`} /></p>
 );
 
-const GAP_RULE = `A gap of ${LARGE_GAP_PCT} percent or more of the mean size of the two reports is marked as large. Default: ${LARGE_GAP_PCT} percent, this page's own choice (session 8430); no publisher's threshold stands behind it.`;
+const GAP_RULE = `A gap of ${LARGE_GAP_PCT} percent or more of the mean size of the two reports is marked as large. Default: ${LARGE_GAP_PCT} percent, this page's own choice; no publisher's threshold stands behind it.`;
 const SOURCE_WORDS = "Source: EIA Form EIA-930, interchange as each side filed it.";
 /** MWh as GWh to one decimal, and with its sign above zero. Session 8490, on the real files: a flow under 50 MWh read
  *  "-0.0" or "+0.0" (Southwest and Central, December 2024); a figure that rounds to zero now reads "0.0". The shared
@@ -99,7 +99,7 @@ function regionWords(code: string): string {
 /** The gap's percent, marked and said in words where it is large. */
 function GapPct({ k, pct, large, words, after = "" }: { k: string; pct: number; large: boolean; words: string; after?: string }) {
   return large
-    ? <span className="cursor-help border-b border-dotted border-ink font-semibold" data-gap-large="1" title={`${words} That is large by this page's rule: ${LARGE_GAP_PCT} percent or more. Default: ${LARGE_GAP_PCT} percent, this page's own choice (session 8430); no publisher's threshold stands behind it. ${SOURCE_WORDS}${after}`}><N k={k}>{pct1(pct)}</N></span>
+    ? <span className="cursor-help border-b border-dotted border-ink font-semibold" data-gap-large="1" title={`${words} That is large by this page's rule: ${LARGE_GAP_PCT} percent or more. Default: ${LARGE_GAP_PCT} percent, this page's own choice; no publisher's threshold stands behind it. ${SOURCE_WORDS}${after}`}><N k={k}>{pct1(pct)}</N></span>
     : <span className="cursor-help" title={`${words} ${GAP_RULE} ${SOURCE_WORDS}${after}`}><N k={k}>{pct1(pct)}</N></span>;
 }
 
@@ -170,7 +170,7 @@ function Trade({ code, file, year, mark }: { code: string; file: TradeFile | nul
           const inMonth = file.hours_in_month?.[i];
           const words = `${name} reported ${signedGwh(c.own)} GWh of net imports from ${nbName} in ${monthWords(m)}${c.hoursOwn !== null ? ` (${whole(c.hoursOwn)}${typeof inMonth === "number" ? ` of the month's ${whole(inMonth)}` : ""} hours)` : ""}. ${c.their !== null ? `${nbName} reported the same flow as ${signedGwh(c.their)} GWh${c.hoursTheir !== null ? ` (${whole(c.hoursTheir)} hours)` : ""}.` : `${poss(nbName)} report of the same flow is not held.${abroadWhy(nb)}`}${c.gap !== null ? ` Over the ${c.hoursBoth !== null ? `${whole(c.hoursBoth)} ` : ""}hours both reported, the gap is ${signedGwh(c.gap)} GWh${c.pct !== null ? `, ${pct1(c.pct)} percent of the mean size of the two reports` : ""}.` : ""}`;
           return cell(nb, c.large
-            ? <span className="cursor-help border-b border-dotted border-ink font-semibold" data-gap-large="1" title={`${words} That is large by this page's rule: ${LARGE_GAP_PCT} percent or more. Default: ${LARGE_GAP_PCT} percent, this page's own choice (session 8430); no publisher's threshold stands behind it. ${SOURCE_WORDS}`}><N k={`trade|${code}|${m}|${nb}`}>{signedGwh(c.own)}</N></span>
+            ? <span className="cursor-help border-b border-dotted border-ink font-semibold" data-gap-large="1" title={`${words} That is large by this page's rule: ${LARGE_GAP_PCT} percent or more. Default: ${LARGE_GAP_PCT} percent, this page's own choice; no publisher's threshold stands behind it. ${SOURCE_WORDS}`}><N k={`trade|${code}|${m}|${nb}`}>{signedGwh(c.own)}</N></span>
             : <span className="cursor-help" title={`${words} ${SOURCE_WORDS}`}><N k={`trade|${code}|${m}|${nb}`}>{signedGwh(c.own)}</N></span>, "");
         }),
       ],
@@ -444,7 +444,7 @@ export function Country({ q, keep = {}, read = READERS }: { q: { region?: string
         <AutoSubmitSelect name="b" value={b ? b.toLowerCase() : "none"} options={[{ value: "none", label: "None" }, ...options]} label="Region B" />
         <AutoSubmitSelect name="year" value={year} options={[...years].reverse().map((y) => ({ value: y, label: y }))} label="Year" />
         <button type="submit" className="border border-rule bg-white px-3 py-1 text-sm">Show</button>
-        <Hint words="The regions and the year drawn first" why={`Region A is ${REGION_NAME[FIRST_A]} and Region B is ${REGION_NAME[FIRST_B]}: the first two of EIA's thirteen regions in EIA's own order of codes.${first ? ` The year is ${first}: the last calendar year that had ended when the files were built, the newest they can hold whole (the newest year held when they hold no such year).` : ""} Defaults: this page's own choices (session 8430); no publisher's rule stands behind them. The charts run over every month held whatever the year; the year sets the tables.`} />
+        <Hint words="The regions and the year drawn first" why={`Region A is ${REGION_NAME[FIRST_A]} and Region B is ${REGION_NAME[FIRST_B]}: the first two of EIA's thirteen regions in EIA's own order of codes.${first ? ` The year is ${first}: the last calendar year that had ended when the files were built, the newest they can hold whole (the newest year held when they hold no such year).` : ""} Defaults: this page's own choices; no publisher's rule stands behind them. The charts run over every month held whatever the year; the year sets the tables.`} />
       </form>
 
       <h3 className="mb-1 mt-4 font-serif text-base text-accent" id="wc-trade">Net imports by month and by neighbour</h3>

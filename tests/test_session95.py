@@ -21,6 +21,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 import queue_summary as qs  # noqa: E402
+from open_pages import status_of  # noqa: E402  (session 30079: the one list)
 
 OUT = os.path.join(ROOT, "warehouse", "output")
 
@@ -198,7 +199,7 @@ class ThePage(unittest.TestCase):
 
     def test_the_page_is_in_review_and_reads_its_own_copy(self):
         d = node("import { statusOf } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/queues'), statusOf('/data/methods/interconnection_queue_summary')]));")
-        self.assertEqual(d, ["review", "review"])
+        self.assertEqual(d, [status_of("/queues"), status_of("/data/methods/interconnection_queue_summary")])
         page = src("site", "app", "queues", "page.tsx")
         self.assertNotIn("supabase", page)
         self.assertIn("robots: { index: false, follow: false }", page)

@@ -10,6 +10,8 @@ import { TourBar } from "./TourBar";
 // bar): the seven stops in a list and one action, "Start the tour", which opens /tour/1; each stop then has the bar,
 // Back and Next (app/tour/[stop]/page.tsx).
 export const metadata: Metadata = { title: "The tour" };
+// session 30035 (row C990-28): the list was typed out and promised two stops that wait (the ERW forecast, energy equities)
+const listWords = (w: string[]) => (w.length < 2 ? w.join("") : `${w.slice(0, -1).join(", ")} and ${w[w.length - 1]}`);
 
 export default function Tour() {
   return (
@@ -18,7 +20,7 @@ export default function Tour() {
       <h1 className="mb-1 text-3xl">The tour</h1>
       <p className="mb-5 max-w-3xl text-base">
         {STOPS.length} stops through the Energy Research Warehouse for a first visit, about {MINUTES} minutes in all: the three tools, the grid, research,
-        the price board and the daily digest{STOPS.length > RULED_STOPS.length ? ", then the whole country: its regions, a storm across it, demand, trade, the resource map, where energy goes, the energy of AI, every state, grid conditions, the ERW forecast and energy equities" : ""}. Each stop says what to look at and opens the page.
+        the price board and the daily digest{STOPS.length > RULED_STOPS.length ? `, then the whole country: ${listWords(STOPS.slice(RULED_STOPS.length).map((s) => s.title.charAt(0).toLowerCase() + s.title.slice(1)))}` : ""}. Each stop says what to look at and opens the page.
       </p>
       <TourBar at={0} />
       <ol className="mb-6 max-w-3xl">

@@ -13,6 +13,8 @@ import os
 import re
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EM = chr(0x2014)
 
@@ -36,7 +38,7 @@ class OneTracker(unittest.TestCase):
         self.assertFalse(os.path.exists(os.path.join(ROOT, "site", "app", "datacenters", "v2")))
         old = src("site", "app", "_retired", "datacenters-v2", "page.tsx")
         self.assertIn("export default async function TrackerTwo()", old)                # the page as it was, not deleted
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/datacenters/v2":\s*"review"')   # an address typed by hand never reads as a page with no status
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/datacenters/v2", r"\s*"))   # an address typed by hand never reads as a page with no status
         self.assertNotIn('href: "/datacenters/v2"', src("site", "lib", "audience.ts"))
 
     def test_the_tracker_draws_the_block_in_every_state_of_its_read(self):
@@ -53,6 +55,8 @@ class OneTracker(unittest.TestCase):
         for attr in ("title", "label", "caption"):
             for value in re.findall(attr + r'="([^"]+)"', old):
                 if value == "The datacenter tracker":                                    # the old page's own title: the page is the tracker now
+                    continue
+                if value.startswith("No source the ERW reads states a country. A site with"):     # no longer true: since session 30056 a story's country is kept
                     continue
                 self.assertIn(f'{attr}="{value}"', new, value)
         for head in re.findall(r"head=\{(\[[^\]]+\])\}", old):

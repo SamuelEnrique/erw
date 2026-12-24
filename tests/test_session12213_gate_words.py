@@ -27,6 +27,7 @@ import re
 import shutil
 import subprocess
 import unittest
+from open_pages import visitor_gets  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -233,7 +234,10 @@ class TheHeldFiles(unittest.TestCase):
                 if isinstance(c, dict) and c.get("downloads"):
                     cards[c.get("card_id", f[:-5])] = sorted(v for v in c["downloads"].values() if v)
         cls.battery_downloads = ["/findings/" + x for k, v in cards.items() if WORDS.search(k) for x in v]
-        cls.open_downloads = ["/findings/" + x for k, v in cards.items() if not WORDS.search(k) for x in v]
+        # session 30080: the two cards that hold the Texas commission's transmission charge are shut too, with their files
+        shut = [k for k in cards if k in ("siting_gigawatt", "siting_flexible")]
+        cls.battery_downloads += ["/findings/" + x for k in shut for x in cards[k]]
+        cls.open_downloads = ["/findings/" + x for k, v in cards.items() if not WORDS.search(k) and k not in shut for x in v]
 
     def test_c_the_rule_and_the_matcher(self):
         self.assertIn("export const HELD_FILES = /", self.p)
@@ -298,7 +302,7 @@ class TheHeldFiles(unittest.TestCase):
             self.assertEqual(visitor, "open", p)
         # pages keep the curtain, not a 404
         for p, visitor in out["pages"]:
-            self.assertEqual(visitor, "curtain", p)
+            self.assertEqual(visitor, visitor_gets(p), p)
 
     def test_c_the_internal_cookie_still_opens_them(self):
         body = self.p[self.p.index("export async function proxy"):]

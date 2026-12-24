@@ -14,6 +14,7 @@ import {
 } from "@/lib/industry";
 import raw from "@/data/industry.json";
 import { IndustryDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8012 (chain 505, part B1): "Energy use by industry", Samuel's idea of September: energy consumption by
 // industry, kept current. The page reads data/industry.json (the data machine's file: warehouse/derived/industry_page.py,
@@ -24,7 +25,7 @@ import { IndustryDecisions } from "./Decisions";
 // stand side by side. Every figure says its source on hover. Facts and no view: no figure of the ERW's own, nothing
 // filled; a cell EIA prints no figure for is drawn as "not held" with EIA's four codes on hover. In review (a path with no line in
 // lib/release.ts is in review); in no menu (chain 505).
-export const metadata: Metadata = { title: "Energy use by industry", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/industry", { title: "Energy use by industry", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const F = readIndustry(raw) as IndustryFile;
@@ -141,7 +142,7 @@ export default async function IndustryPage({ searchParams }: { searchParams: Pro
       />
 
       <HeadlineRow>
-        <HeadlineNumber label="Industrial sector, latest month" value={last ? <Fig v={monthValue(F, "total", last)} src={SRC.monthly} k="h-month" /> : <Fig v={null} src={SRC.monthly} k="h-month" />} unit={F.monthly.unit} note={last ? `${monthWords(last)}: ${F.monthly.labels.total}` : undefined} />
+        <HeadlineNumber label="Industrial sector, latest month" value={last ? <Fig v={monthValue(F, "total", last)} src={SRC.monthly} k="h-month" /> : <Fig v={null} src={SRC.monthly} k="h-month" />} unit={F.monthly.unit} note={last ? `${monthWords(last)}: ${F.monthly.labels.total}. TBtu: trillion British thermal units` : undefined} />
         <HeadlineNumber label={`Industrial sector, ${lastYear ?? "latest whole year"}`} value={<Fig v={lastYear ? yearSum(F, "total", lastYear) : null} src={`The sum of the year's twelve months. ${SRC.monthly}`} k="h-year" />} unit={F.monthly.unit} note="the twelve months summed" />
         <HeadlineNumber label={`Largest manufacturing industry by fuel, ${F.industries.survey_year}`} value={<Fig v={top.total} src={SRC.mecs} k="h-top" />} unit={F.industries.unit.split(" ")[0]} note={`${top.name} (NAICS ${top.naics}), United States: fuel consumption, feedstocks not counted`} />
       </HeadlineRow>
@@ -191,7 +192,7 @@ export default async function IndustryPage({ searchParams }: { searchParams: Pro
         <Form anchor="two-industries" keep={keep(["a", "b"])}>
           <AutoSubmitSelect name="a" value={ia} options={choices} label="Industry A" />
           <AutoSubmitSelect name="b" value={ib} options={choices} label="Industry B" />
-          <Hint words="The industries drawn first" why={`Industry A is ${name(usRanked[0].naics)} and Industry B is ${name(usRanked[1].naics)}: the two largest three-digit industries in the nation in ${F.industries.survey_year}. The page's own choice.`} />
+          <Hint words="Why these two first" why={`Industry A is ${name(usRanked[0].naics)} and Industry B is ${name(usRanked[1].naics)}: the two largest three-digit industries in the nation in ${F.industries.survey_year}. The page's own choice.`} />
         </Form>
         <ToolTable
           caption={`Fuel consumption of ${name(ia)} and ${name(ib)}, ${F.industries.survey_year}, ${MECS_REGIONS.find((r) => r.key === region)?.label}`}

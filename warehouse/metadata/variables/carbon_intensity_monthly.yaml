@@ -156,7 +156,7 @@ columns:
   missing_cells: 0
 variables:
 - name: intensity_demand
-  label: 'kg of CO2 per MWh of demand over a UTC month whose every day is complete: the month''s CO2 consumed over its demand'
+  label: 'kg of CO2 per MWh of demand over a UTC month whose every day is complete: the month''s CO2 consumed over its demand; California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW''s own computation from CAISO''s own gas, not a figure EIA printed'
   unit: kgCO2/MWh
   rows: 644
   first: '2018-08-01T00:00:00Z'
@@ -175,8 +175,7 @@ variables:
   first: '2018-07-01T00:00:00Z'
   last: '2026-10-01T00:00:00Z'
 - name: intensity_generation
-  label: 'kg of CO2 per MWh generated over a UTC month whose every day is complete: the month''s CO2 generated over its net
-    generation'
+  label: 'kg of CO2 per MWh generated over a UTC month whose every day is complete: the month''s CO2 generated over its net generation; California from 2023-12-12T08:00Z to 2025-12-16T08:00Z is the ERW''s own computation from CAISO''s own gas, not a figure EIA printed'
   unit: kgCO2/MWh
   rows: 641
   first: '2018-08-01T00:00:00Z'

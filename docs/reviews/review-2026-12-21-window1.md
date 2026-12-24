@@ -4,7 +4,10 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 
 ## What waits for you
 
-**1. Rows of the large-load table are already public. Leave them?**
+**Answered on 22 December: 1 yes, 2 yes, 3 yes (the pages say the figure is ERW's own computation), 4 yes, before 4 January.** Recorded in
+[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5, 6, 7, 8 and 9 are still open.** 9 decides what a visitor finds on 4 January.
+
+**1. Answered: yes. Rows of the large-load table are already public. Leave them?**
 
 - 592 files on GitHub carry rows of the table of utilities' filings, which was marked internal. 583 are chain 940's
   reading sheets, 6 chain 925's, 3 are in `docs/state/c940/`. They came with the landing of 18 December.
@@ -12,13 +15,13 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - The check missed them because it never compared this folder of tables. It does now.
 - **My default: yes, leave them.** Taking them out would not take them out of the history.
 
-**2. May a reader quote a finding and reprint its chart, with credit?**
+**2. Answered: yes. May a reader quote a finding and reprint its chart, with credit?**
 
 - Row AF7 asks for one line under each finding saying so. The terms page says nothing on it today, so the line would set terms.
 - It would read: "You may quote this and reprint the chart. Credit: Energy Research Warehouse, from" and the publisher's name.
 - **My default: no line until you say yes.** With your yes it is one landing.
 
-**3. Rebuild California's CO2 rate for 12 December 2023 to 15 December 2025?** (Part 1, item 5: the cause is found.)
+**3. Answered: yes. Rebuild California's CO2 rate for 12 December 2023 to 15 December 2025?** (Part 1, item 5: the cause is found.)
 
 - EIA's hourly figures counted geothermal and biomass plants, and the charging of batteries, as natural gas. So they counted
   CO2 for power that burned no gas: about 7.8 million tons too much in 2024 and 9.8 million in 2025.
@@ -26,6 +29,67 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
   of every 100 of those hours, and matched EIA's before and after.
 - Against: the new figure would be CAISO's gas times EIA's factor, so it is ours, not one EIA printed. The pages must say so.
 - **My default: yes, after your word.** Nothing is rebuilt until then. The pages it shows on are in review, not open to visitors.
+
+**4. Answered: yes. Add a `robots.txt` and a site map for the opening on 4 January?**
+
+- Both addresses answer "not found" today. `docs/security.md` says a `robots.txt` comes with the first live page; four demo
+  pages have been open since 30 November.
+- They would name the open pages only, read from the one list (`site/lib/release.ts`), so opening a tool adds it by itself.
+  Search engines find a new site faster with them; without them nothing breaks.
+- The launch audit found the other half (row C990-4): 38 pages, the four open demos among them, carry a tag that tells search engines
+  to stay away, and opening a page does not take it off. The same landing would tie the tag to the one list; that
+  half is written, on `wip/c970-search-tag`, and waits.
+- **My default: yes, built and gated before 4 January, after your word.** It is one landing.
+
+**5. Change the four open demo pages?** (The launch audit's row C990-39; built on `wip/c970-demos`.)
+
+- Each film gets a Pause button, the words "A recording of the page" and its finding in one sentence, with the film's own figures. For
+  the datacenter: a steady 100 MW load in North Texas would have paid USD 34.07 per MWh; off in the 100 most expensive hours, 31.80.
+- A film that starts by itself and cannot be stopped fails an accessibility rule (WCAG 2.2.2). No film is made again.
+- These four are the only pages open to visitors, and your rule for a landing is that no open page moves.
+- **My default: yes, one landing before 4 January, after your word,** with those pages' differences listed.
+
+**6. May the Research card on gas say this in its headline?** (The launch audit's row C990-54.)
+
+- It said "In ERCOT the share barely moved". Its own bars run from 33 to 52 percent.
+- It now says "In ERCOT the share rose to 52 percent in 2021, fell to 33 in 2024 and stood at 41 in 2025", worked out from the bars each night.
+- It is a finding, so the words are yours to approve. The page is in review: no visitor reads it before you answer.
+- **My default: yes, keep the new line.** With your no, session 30050 is reverted and the card is held.
+
+**7. Which of window 3's thirty findings may go on the Research page?** (`docs/reviews/review-2026-12-22-findings.md`, row C980-8.)
+
+- Window 3 says the approved findings ran out on 17 December. Sixteen would carry the page from 4 to 19 January, one a day.
+- Each has its picture, its caution and the marks of three readers. I landed the page; I did not judge the findings again.
+- **Default, as that page advises: 1 to 16. Nothing goes on the site before you write the numbers.**
+
+**8. May the site show the Texas commission's transmission charge?** (USD 8.62 per MWh for a flat load. Needed before Datacenters opens.)
+
+- The commission's site says to ask it before copying its content, so our table of the charge is marked internal. The charge itself is a rate
+  set by a public order, printed in a public filing.
+- It is part of every all-in cost on Datacenters, and of two Research cards. An open demo film has shown it since 30 November.
+- The two cards and their files are now shut to visitors (decision 60). Until then, both files could be downloaded by anyone who knew the address.
+- **My advice: yes, show it with its docket named,** as you ruled on 30 November for tariffs, "which are public filings". One line to the
+  commission would settle it for good. **With no answer it stays held,** the cards stay shut, and Datacenters needs its figures blanked before it opens.
+
+**9. Which pages open on 4 January besides Batteries and Generators?** You have said yes to those two only, so the front page itself would still say "in review".
+
+- **My advice: yes to these 38,** the ones the launch audit calls ready. Each row it wrote for them is built, and landed or in line to land:
+  - Home, Terms, Privacy, the Tour, Data, Data faults.
+  - Grid (the Lower 48, ERCOT, California), Prices, Price board, Where power is cheap, Supply, Demand, Congestion, Conditions, Forecast, Curtailment, Queues,
+    and the three explorers.
+  - Storage, what Texas's batteries were awarded, what a battery saves a customer.
+  - Map, Companies, Policy, Events, States, Industry, Energy per AI query, Severance tax, Local impact.
+  - The bill, the problem sets, the two games.
+- **Four wait for something of yours:** Research (question 7), Datacenters (question 8), Ask (its ceiling), About (your paragraph).
+- **The rest stay shut,** as the audit advises: Thesis Builder, the datacenter tracker, Deals, Equities, Contracts, the shoulder hours, Digest, Roundup, Email,
+  the method notes, Licenses and Data standard.
+- I tried it with 48 pages set open: every test that reads the list of open pages passes. A page opens or shuts again with two lines.
+- **With no answer: only Batteries and Generators open, on your word that day.**
+
+## Part B: the health gate is open
+
+- Since GitHub's daily run of 22 December: 0 failed tables, five days before your date of 27 December. All four tables you named are green.
+- It is read again after each daily run. Command: `python warehouse/metadata/build_status.py --gate`.
 
 ## Part A: the two branches, and what the other two hold
 
@@ -86,3 +150,90 @@ Each can be undone with one commit, or as said.
     The credit prices are read from EPA's public dashboard as any visitor sees it: EPA publishes them nowhere else, offers them
     for export there, and the host has no robots file. Undo: revert session 30023.
 18. **The nightly run may take 20 hours and waits 4 hours for its turn** (your ruling 24). It still starts at 09:00.
+19. **One more table for the Thesis Builder:** geothermal units by the year they started, from EIA lists the warehouse holds. Undo:
+    revert session 30024.
+20. **What a generator earns, "your plant's profile", works again** for a signed-in reader. It had failed on every grid since
+    4 December, when its price files were closed to requests without the sign-in. Undo: revert session 30025.
+21. **The stale IEA source is deleted from the live database**, as you asked. It had held the nightly load since 7 December. The full
+    prune would also have loaded older tables from this machine, so the loader got an option that deletes one named source. The row
+    is saved. Undo: put it back.
+22. **The project map's table leaves out the queues of MISO and NYISO on every machine,** as GitHub's runner already did: requests to MISO
+    are paused, and NYISO grants no reuse. SPP's and ISO-NE's are back in it, after eight days without. Undo: `LEFT_OUT` in
+    `warehouse/derived/energy_projects.py`.
+23. **Fourteen more finished folders on the data machine were thinned**, since the drive ran short (your ruling 23): 22 GB freed, nothing
+    lost. `git sparse-checkout disable` in a folder brings its files back.
+24. **Three pages no longer say we lack what we hold:** prices of three grids and two policy tables now read "license needed" (MISO: "paused
+    while terms are reviewed"). Undo: revert session 30027.
+25. **The launch audit's rows are landed by page or by kind of fault, not one row a landing.** Fifty rows at 70 minutes each would not end
+    by 4 January. Each landing keeps its own gate and its own revert.
+26. **Event pages leave out 47 region hours EIA published that cannot be true** (listed in `docs/methods/impossible_hours.md`), and the
+    hubs of grids we may not show. EIA's own figures of those grids are shown, as you answered on 30 November. Undo: revert session 30030.
+27. **`/supply` and the list of data faults are now rebuilt by the nightly run**: the first every week, the second when it changes. Undo:
+    revert session 30034.
+28. **The Flex Alert page now opens by saying it cannot tell whether the alerts lowered demand**, from its own five models. The sentence
+    is drawn only while the table bears it out. Undo: revert session 30035.
+29. **`/policy` opens on the monitor while the list of scored actions is held for a license.** The list keeps an address, `?view=all`. Undo: revert
+    session 30038.
+30. **`/states` says "a law is not ruled out" where a search found none.** The full search log stays in the file. Undo: revert session 30038.
+31. **The tag that keeps pages out of search engines is left on every page** (audit row C990-4), the four open demos included. Once a search
+    engine has listed a page no commit takes it back, so it goes with question 4.
+32. **The project map shows no datacenter until the tracker's license is settled.** 278 rows were in the page's own file though the table is
+    held whole. The page says "Datacenters: license needed". They return by themselves when the record is cleared. Undo: revert session 30042.
+33. **The customer battery page opens on an example,** Seattle City Light's published rates and a made-up customer, not on empty boxes.
+    Undo: revert session 30044.
+34. **`/conditions` opens on California and the queue explorer on a year with 50 positions or more.** ERCOT and every year are one choice
+    away. Undo: revert session 30041.
+35. **A visitor no longer reads which session or ruling made a choice.** You still do, signed in. Undo: revert session 30045.
+36. **The price years menu opens on the page's own twelve months** (the seller page), so the menu and the headline are one figure. Undo: revert session 30046.
+37. **A queue's headline wait is the newest year with 30 dated agreements or more,** and a region of an event is ranked only when nine tenths of its
+    hours are held. Undo: revert session 30047.
+38. **The nightly run joins its two copies of the price board row by row.** GitHub's later copy, which has no Texas history, used to replace the whole
+    page, so Texas stood still from 24 November. Undo: revert session 30048.
+39. **`/datacenters` opens grid by grid;** the facilities, held for a license, are the second tab, and what is held is said once. Undo: revert session 30049.
+40. **Session and ruling numbers are out of the sources and notes a visitor reads too.** Documents drawn whole (licenses, the standard, method
+    notes, the faults register) keep them. Undo: revert session 30051.
+41. **The queue owners' names on `/queues/places` are paired with their codes by the ERW,** by the letters, from Berkeley Lab's sheet of balancing areas,
+    which does not print the pairs itself. The method note says so. Undo: revert session 30052.
+42. **A datacenter outside the US names its country in the tracker's table** (16 rows) and stays out of every US total. Undo: revert session 30056.
+43. **Megawatts and megawatt-hours are written whole from 100 up** on the home, storage, grid and battery game pages. Undo: revert session 30057.
+44. **The resource map links to its method note** and no longer prints it whole. Undo: revert session 30058.
+45. **`/congestion` says what each constraint is, in words unpacked from the operator's own name for it.** The code stays beside them. Undo: revert
+    session 30059.
+46. **The seven big grids are named in the network picture;** the smaller ones are named when pointed at. Undo: revert session 30060.
+47. **`/companies` draws no "Policy actions" column while that table is held,** since every cell was 0, and the deals tracker draws no form while
+    its table is held. Both return by themselves. Undo: revert sessions 30061 and 30063.
+48. **The car game opens with "Yes" or "No",** from its own net present value, and says what it does not count. Undo: revert session 30065.
+49. **"(passed)" is added to a date in a policy summary** when the date came after the document and is before today. A date something starts on is
+    left alone. The CSV keeps the summary as the model wrote it. Undo: revert session 30066.
+50. **The oil reserve is not fetched by hand** (Part 1, item 1). The table is asked every day by itself: it was read on 22 December and ends
+    on 11 December, at 263.1 million barrels. EIA's next weeks come the same way, in time for the post of 30 December. The post's own
+    figures and stills are not touched by this window.
+51. **The landings run one after another by a script** (`runs/c970/drive.sh`, on the data machine). It takes the same steps with the same
+    checks, stops at the first thing not clean, and starts none after 13:10 UTC, so none can finish inside the closed hours.
+52. **Fourteen older tests that fail on this machine are left as they are.** They compare a page with a copy kept on the day it was built, and
+    the data has moved since. The gate does not run them. None of them shows a fault on a page.
+53. **Downloads, the short menu and Home's shorter text switch by themselves with the first page you open beyond the demos.** One switch
+    (`siteOpen` in `site/lib/openpages.ts`), so the day needs no second step. Until then nothing changes for a visitor. Undo: revert sessions
+    30075 to 30077.
+54. **The four open demos lose the tag that kept them out of search engines** (this replaces item 31, after your fourth answer). Every page in
+    review keeps it. A search engine that lists a page cannot be made to forget it at once. Undo: revert session 30075.
+55. **The reuse line is left off a card that names no publisher, and off a card that rests on a grid we may not show.** It would have been
+    empty in the first case and untrue in the second. Undo: revert session 30074.
+56. **`attention_story_links` is among the 52 live tables a visitor may download:** headlines of news stories with their links. It is recorded as public;
+    say so if you want it held. Undo: its line in the license record.
+57. **California's CO2 rate is rebuilt from the publishers' own numbers,** CAISO's gas at EIA's CO2 per MWh, for the generation and the use of power
+    alike. CAISO's file lacks nine days of those two years. They are left blank, so 13 of the 24 months of 2024 and 2025 have no whole-month
+    figure (7 before); all but two or three of those have one over the hours held. The load tool's figure for a year now counts such months. Undo: revert session 30078.
+58. **EIA's own California rows are not corrected:** its CO2 in tons and its gas generation stay as EIA prints them, and Research says they read too high
+    in those days.
+59. **The list of open pages is kept in two places, the site's and the tests', and nowhere else.** About 130 test files each held a copy of today's list, so
+    opening a page would have failed them all on the day. A rehearsal with 48 pages open now passes them, and today's list passes them too. The snapshot
+    that guards the open pages reads a page from the day it opens. No page's status changes. Undo: revert session 30079.
+60. **Two Research cards are shut, with their files: where a gigawatt pays least in Texas, and what stepping off saves.** Their figures hold the Texas
+    commission's transmission charge, which our record marks as needing permission (question 8). A test kept Home and Research from opening while they
+    waited; now the two cards alone stay shut. Undo: revert session 30080.
+61. **The LNG export report has a page, for your internal view only** (the old laptop's row C985-1): `/thesis/us-lng-export-terminals`. A visitor is told it does not
+    exist, and nothing links to it. Whether visitors see it is still yours to say. I changed two lines so that the site builds. Undo: revert landing 72.
+62. **Two things that would have opened by themselves with other pages are shut or blanked.** The licensing record would have opened with Data. One question of
+    the problem set of 15 October printed price figures of ISO-NE, MISO and NYISO, and would have opened with the problem sets; it now reads "license
+    needed" there. EIA's public figures stay. Undo: revert sessions 30082 and 30083.

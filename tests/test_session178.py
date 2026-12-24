@@ -28,6 +28,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DERIVED = os.path.join(ROOT, "warehouse", "derived")
 PUBLIC = os.path.join(ROOT, "site", "public", "battery")
@@ -478,7 +480,7 @@ class ThePage(unittest.TestCase):
         for f in ("erw_2026_battery_dispatch.csv", "erw_2026_battery_replication.do", "erw_2026_battery_replication.py"):
             self.assertIn(f'"/battery/{f}"', self.page)
             self.assertTrue(os.path.exists(os.path.join(PUBLIC, f)), f)
-        self.assertIn('"/data/methods/battery_earns_algorithm": "review",', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/data/methods/battery_earns_algorithm") + ",", src("site", "lib", "release.ts"))
         self.assertIn('"/data/methods/battery_earns_algorithm",', src("site", "scripts", "check-routes.mjs"))
 
     def test_the_page_still_names_nothing_of_the_awards_page(self):

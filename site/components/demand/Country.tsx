@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { AutoSubmitSelect } from "@/components/AutoSubmit";
@@ -356,7 +357,7 @@ export function Country({ q, index, fileOf, forecast = false }: { q: Q; index: I
         <>
           <ToolSection title="Demand by day" id="by-day"
             note={<><Hint words="What is drawn" why="For each local day of the place: the highest hour of the day's used hours, and the day's average, which is the day's demand in MWh over the hours used (a day of 23 or 25 hours when the clocks change). A day's demand is held only when all its hours are used; a day that is not held is a break in the line, never a filled point. Demand is the load the grid served: during rotating outages, what customers could not draw is not in it, so a day of load shed reads below what was wanted (docs/methods/events.md). Point at a chart for a day's figures, or switch it to a table." />{" "}
-              <Hint words="Days drawn" why={`Every day the files hold, or the days of one year: the list "Days drawn" above. Default: every day held, this page's own choice (session 8420). The table under the charts counts the days drawn. Shown now: ${days === "all" ? "every day held" : days}.`} /></>}>
+              <Hint words="Days drawn" why={`Every day the files hold, or the days of one year: the list "Days drawn" above. Default: every day held, this page's own choice. The table under the charts counts the days drawn. Shown now: ${days === "all" ? "every day held" : days}.`} /></>}>
             <div className={cols}>
               {slots.map((s) => {
                 const peak = s.state === "drawn" ? dailyPoints(s.file!.daily, "peak", days, s.file!.tz) : [], avg = s.state === "drawn" ? dailyPoints(s.file!.daily, "average", days, s.file!.tz) : [];
@@ -388,7 +389,7 @@ export function Country({ q, index, fileOf, forecast = false }: { q: Q; index: I
               <div className="mt-6" data-cd-newest="1">
                 <h3 className="mb-1 text-base">The newest days</h3>
                 <ToolTable minWidth={slots.length > 1 ? 620 : 420} caption={`The newest ${NEWEST_DAYS} days the files hold, for each place`}
-                  head={[<Head key="d" mark="newday" words="Day" why={`The newest ${NEWEST_DAYS} local days the files hold, newest first. Default: ${NEWEST_DAYS} days, this page's own choice (session 8420); every day is in the chart above and in the file. EIA's hourly values are revised after they are first filed, and the file holds them as they stood when it was built (docs/methods/eia930_all_demand.md).`} />,
+                  head={[<Head key="d" mark="newday" words="Day" why={`The newest ${NEWEST_DAYS} local days the files hold, newest first. Default: ${NEWEST_DAYS} days, this page's own choice; every day is in the chart above and in the file. EIA's hourly values are revised after they are first filed, and the file holds them as they stood when it was built (docs/methods/eia930_all_demand.md).`} />,
                     ...slots.flatMap((s) => [
                       <Head key={`${s.mark}g`} mark={`new-${s.mark}-gwh`} words={`${s.name}: demand, GWh`} why={`${s.name}: the day's demand, held only when every hour of the day is used.`} />,
                       <Head key={`${s.mark}m`} mark={`new-${s.mark}-mw`} words={`${s.name}: highest hour, MW`} why={`${s.name}: the highest of the day's used hours. Hover a figure for when it was.`} />])]}
@@ -399,7 +400,7 @@ export function Country({ q, index, fileOf, forecast = false }: { q: Q; index: I
 
           <ToolSection title="Year by year" id="years"
             note={<>{grown.filter(counted).map((s) =><span key={s.mark} data-cd-screened={s.mark}>Hours left out for {s.name}: <N k={`cd|${s.mark}|screen|jumps`}>{whole(s.file!.screened!.jumps)}</N> that stand apart from their neighbours, <N k={`cd|${s.mark}|screen|zero`}>{whole(s.file!.screened!.not_positive)}</N> at or below zero, <N k={`cd|${s.mark}|screen|blank`}>{whole(s.file!.screened!.blank)}</N> blank.{" "}</span>)}
-              <Hint words="Which hours are used" why="From EIA-930's hourly demand, by the screen of the as-metered view (docs/methods/demand_growth.md): an hour is used when its demand is above zero and does not stand apart from the hours around it, because EIA's file holds faulty hours and a faulty high hour would otherwise be a year's peak. A region's hour needs every one of its balancing authorities that file demand. A year is written when nearly all its hours are used; its average is the mean of those hours. Nothing is filled. The hours left out are counted from 1 January of the base year to the file's last hour. Default: within 25 percent of the median of the two hours before and the two after, and from a third of to three times the place's median hour, the as-metered view's rule (session 97, docs/methods/demand_growth.md)." />{" "}
+              <Hint words="Which hours are used" why="From EIA-930's hourly demand, by the screen of the as-metered view (docs/methods/demand_growth.md): an hour is used when its demand is above zero and does not stand apart from the hours around it, because EIA's file holds faulty hours and a faulty high hour would otherwise be a year's peak. A region's hour needs every one of its balancing authorities that file demand. A year is written when nearly all its hours are used; its average is the mean of those hours. Nothing is filled. The hours left out are counted from 1 January of the base year to the file's last hour. Default: within 25 percent of the median of the two hours before and the two after, and from a third of to three times the place's median hour, the as-metered view's rule (docs/methods/demand_growth.md)." />{" "}
               <Hint words="The last row of a place" why="The last row of each place compares January to the last whole month of the newest year with the same months of the base year: its growth is against those months, not against the whole base year." /></>}>
             <div className={cols}>
               {slots.map((s) => (
@@ -574,7 +575,7 @@ export function Country({ q, index, fileOf, forecast = false }: { q: Q; index: I
         Source: EIA Form EIA-930, hourly demand by balancing authority and region (public domain){wSlots.length ? `; the weather view also from the weather record the files name${wSlots[0].file!.weather!.weather_table ? ` (table ${wSlots[0].file!.weather!.weather_table})` : ""}` : ""}
         {tables.length ? <>; ERW table{tables.length > 1 ? "s" : ""} {tables.map((t, i) => <span key={t}>{i ? ", " : ""}<SiteLink href={`/data#${t}`} className="font-mono" gate="plain">{t}</SiteLink></span>)}</> : null}
         {withFile.map((s) => (s.file!.built ? <span key={s.mark}>; the file of {s.name} built {s.file!.built.slice(0, 10)}</span> : null))}
-        {index?.built ? <>; the index built {index.built.slice(0, 10)}</> : null}. This page is in review and reads the site&apos;s own copies of the files.
+        {index?.built ? <>; the index built {index.built.slice(0, 10)}</> : null}.<InReview page="/demand" copy="the files" />
         {notes.map((m) => <span key={m}>{" "}<SiteLink href={`/data/methods/${m.replace(/^docs\/methods\//, "").replace(/\.md$/, "")}`}>The files&apos; method</SiteLink>.</span>)}
       </p>
     </div>

@@ -26,6 +26,7 @@ export default function Privacy() {
       <p className="mb-6 text-sm">
         This site sets no tracking cookies, runs no advertising or analytics service, and keeps no profile of anyone. It counts how its
         tools are used, in a way that cannot follow a person; the one exception is a visit made with a reviewer link, below. This page says exactly what is recorded.
+        It last changed on <span data-privacy-changed="2026-12-22">22 December 2026</span>.
       </p>
 
       <Section title="Usage counts" id="usage">
@@ -71,7 +72,8 @@ export default function Privacy() {
         <p className="mb-3 text-sm" data-privacy-reviewer="cookie">
           The third, <code className="font-mono">{REVIEWER_COOKIE}</code>, is set only when someone opens a reviewer link (an address
           beginning <code className="font-mono">/r/</code>) that the site&apos;s owner gave them. It holds a code that stands for the link, not
-          the link itself, cannot be read by a script in the page, and lasts until {REVIEWER_END}. It is used for three things: to open the
+          the link itself, cannot be read by a script in the page. Every reviewer link ended on {REVIEWER_END}, and the cookies with them; a new
+          one would be described here first. It was used for three things: to open the
           pages listed for review and nothing else, to count that reviewer&apos;s visits under the link&apos;s label (see Usage counts), and to
           count that reviewer&apos;s questions on Ask and reports on Thesis Builder against the limits each link has. No name is stored with it.
         </p>

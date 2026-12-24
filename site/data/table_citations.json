@@ -412,6 +412,7 @@
  "generation_mix_records": "Energy Research Warehouse (ERW), derived. The energy mix by hour: the average day of each month and the records, from EIA-930 (docs/methods/generation_mix_hourly.md); The same for California from 2025-12-16, from CAISO's own supply by fuel (docs/methods/eia930_caiso_break.md).",
  "generation_outages_hourly": "California Independent System Operator (CAISO); Southwest Power Pool (SPP). Capacity of Generation on Outage; Curtailed and Non-Operational Generator Prior Trade Date Report.",
  "generator_pipeline_by_grid": "Energy Research Warehouse (ERW), derived. EIA-860M's generator pipeline by grid and its monthly moves (docs/methods/generator_pipeline_by_grid.md).",
+ "geothermal_additions_annual": "Energy Research Warehouse (ERW), derived. Geothermal units started, by year (docs/methods/geothermal_additions_annual.md).",
  "gfz_kp_index_3h": "GFZ Helmholtz Centre for Geosciences (Potsdam). Geomagnetic Kp index (Kp and ap since 1932).",
  "grid_all_alerts": "Energy Research Warehouse (ERW), derived. Grid alerts, watches and emergency notices in one table, from CAISO's emergencies history, ERCOT's notices and the federal OE-417 reports.",
  "grid_network_links": "Energy Research Warehouse (ERW), derived. The grid network (warehouse/derived/grid_network.py).",

@@ -1,5 +1,5 @@
 // Session 67: the release gate. One list: every page of the site and its status. A tool is open to visitors only once
-// Samuel has approved it. To open or lock a tool, change its one line here.
+// Samuel has approved it. To open or lock a tool, change its one line here. The tests hold this list to tests/open_pages.py (session 30079).
 //
 //   live    open to every visitor
 //   review  listed in the menu, greyed and not clickable; its address answers the short "in review" page
@@ -114,11 +114,15 @@ export const RELEASE: Record<string, Status> = {
   "/subscribe": "review",
   "/data": "review",
   "/data/standard": "review",
+  "/data/licenses": "review",  // session 30082: its own line, so that it stays shut when /data opens (the launch audit: a working log, not a page)
   "/data/methods": "review",
   "/data/faults": "review",  // session 103: known faults in source data
   // session 238: Automated Analysis is Research, at /research; /analysis and the addresses under it are retired and redirect there (next.config.ts); its line stays so that an address typed by hand never reads as a page with no status
   "/analysis": "review",
   "/research": "review",
+  // session 30080: two cards whose figures hold the Texas commission's transmission charge; each has its own line so that it stays shut when /research opens
+  "/research/card/siting_gigawatt": "review",
+  "/research/card/siting_flexible": "review",
   "/ask": "review",
   "/ask/ercot": "review",  // session 92: Ask ERCOT, the reference version
   "/reports": "review",
@@ -177,4 +181,15 @@ export async function cookieOpens(have: string | undefined, token: string | unde
   let d = 0;
   for (let i = 0; i < want.length; i += 1) d |= have.charCodeAt(i) ^ want.charCodeAt(i);
   return d === 0;
+}
+
+/** Session 30064 (row C990-4 of the launch audit): a page's metadata, with its tag that asks search engines to stay away only while
+ *  the page is not open: 22 pages carried it in their own file, so a page opened by its line above alone would still have sent them
+ *  away. The page a visitor meets in review (/in-review) carries its own tag. The four demo pages, open since 30 November, follow
+ *  their lines too since session 30075 (the owner's yes of 22 December 2026 to a site map that names the open pages). */
+export function untilLive<T extends { robots?: unknown }>(path: string, meta: T): T {
+  if (statusOf(path) !== "live") return meta;
+  const open = { ...meta };
+  delete open.robots;
+  return open;
 }

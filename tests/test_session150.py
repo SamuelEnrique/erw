@@ -28,6 +28,8 @@ import re
 import sys
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 FIX = os.path.join(ROOT, "tests", "fixtures", "session150")
 PENDING_RUN = "20261006T193517Z-50a8be"
@@ -443,7 +445,7 @@ class Walls(unittest.TestCase):
         self.assertNotIn("fetch(", src("site", "components", "thesis", "ProviderBlock.tsx"))
 
     def test_the_page_stays_in_review_and_the_new_route_answers_only_the_internal_view(self):
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/thesis": "review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/thesis"))
         route = src("site", "app", "api", "thesis", "provider", "route.ts")
         self.assertIn("if (!(await internalOk(req.cookies.get(COOKIE)?.value))) return hidden();", route)
         self.assertLess(route.index("internalOk(req.cookies"), route.index("req.text()"))      # before anything of the request is read

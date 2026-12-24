@@ -27,6 +27,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SELLER = os.path.join(ROOT, "site", "app", "cost-of-power", "seller")
 PRICES = os.path.join(ROOT, "site", "public", "seller", "prices")
@@ -269,10 +271,10 @@ class ThePage(unittest.TestCase):
         self.assertIn("export function ContractResult", src("site", "app", "cost-of-power", "seller", "SellerContract.tsx"))   # on disk, undrawn
         self.assertNotIn("<ContractResult", page)
         rel = src("site", "lib", "release.ts")
-        self.assertRegex(rel, r'"/cost-of-power/seller":\s*"review"')
+        self.assertRegex(rel, release_line("/cost-of-power/seller", r"\s*"))
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
-        self.assertRegex(rel, r'"/cost-of-power/battery":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertRegex(rel, release_line("/cost-of-power/battery", r"\s*"))
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', rel), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_the_profile_box_has_no_way_to_send_or_store(self):
         box = src("site", "app", "cost-of-power", "seller", "SellerProfile.tsx")
@@ -284,7 +286,9 @@ class ThePage(unittest.TestCase):
         fetches = re.findall(r"fetch\(([^)]*)\)", code)
         self.assertEqual(len(fetches), 1)                                  # one request: the static price file, by grid and year
         self.assertIn("`/seller/prices/${grid}_${year}.json`", fetches[0])
-        self.assertIn('credentials: "omit"', fetches[0])
+        # session 30025: the files under /seller/ are closed without the site's sign-in (proxy.ts, session 12210), so the request
+        # carries it; the profile is in no request either way (the words above, and the one address below holds a grid and a year)
+        self.assertIn('credentials: "same-origin"', fetches[0])
         self.assertIn("new FileReader()", code)                            # a file is read on the device
 
     def test_no_method_prose_on_the_new_faces(self):

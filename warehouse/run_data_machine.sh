@@ -114,6 +114,7 @@ PAGE_PATHS+=(site/data/states)   # session 8014 (chain 581, part B): every state
 PAGE_PATHS+=(site/data/curtailment/where_when.json)   # session 8014 (chain 581, part C): where and when power is spare
 PAGE_PATHS+=(site/data/conditions)   # session 9000 (chain 601, parts C and G): congestion and grid conditions (docs/state/page_files_conditions.md)
 PAGE_PATHS+=(site/data/storage/places.json)   # session 8014 (chain 581, part F1): batteries by authority and state
+PAGE_PATHS+=(site/data/supply.json site/data/data_faults.json)   # session 30034 (chain 970): dm_supply_page, dm_data_faults
 PAGE_PATHS+=(site/data/queue_places.json)   # session 8014 (chain 581, part F2): the queues outside the seven grids
 PAGE_PATHS+=(site/data/equities)   # session 10000 (chain 701, part D4): the equities page files (dm_equity_pages)
 PAGE_PATHS+=(site/data/predict)    # session 10000 (chain 701, data request 1 of chain 730): the ERW forecast (dm_predict)
@@ -402,6 +403,14 @@ for t in constraints_binding_hourly price_congestion_hourly constraints_binding_
 soft_step dm_storage_places "$PYTHON" warehouse/derived/storage_places.py
 # Session 8014 (chain 581, part F2): the queues outside the seven grids by owner and state (site/data/queue_places.json), after the states' files
 soft_step dm_queue_places "$PYTHON" warehouse/derived/queue_places.py
+# Session 30034 (chain 970, rows C990-24 and C990-36): Supply and trade's page file whole (site/data/supply.json), the fuel
+# burned for power with it, which the runner's Saturday build leaves out: on Sundays, and on any day its copy is more
+# than a week old. And the known faults' table with the site's copy (site/data/data_faults.json), only on a day the
+# register (warehouse/faults/faults.yaml) says something else than the copy does: until now a person ran it, and the page
+# said eight fixes were waiting for approval three weeks after the last was approved
+if "$PYTHON" warehouse/predict/weekly_due.py site/data/supply.json "$RUN_WEEKDAY"; then soft_step dm_supply_page "$PYTHON" warehouse/derived/page_keep.py supply; fi
+soft_step dm_data_faults "$PYTHON" warehouse/derived/data_faults.py --snapshot --if-changed
+soft_step dm_stores_known_data_faults "$PYTHON" warehouse/table_stores.py known_data_faults --no-redivis
 for t in eia930_forecast_error_hourly eia930_forecast_error_daily; do soft_step "dm_stores_$t" "$PYTHON" warehouse/table_stores.py "$t" --no-redivis; done
 
 # ---- 2. ERCOT's load zones --------------------------------------------------------------------------------------------
@@ -627,6 +636,7 @@ soft_step dm_seller_hybrid "$PYTHON" warehouse/scheduled.py seller_hybrid
 # Session 30001 (chain 970): the page files both daily runs build (the board, the data center years) are resolved by the
 # same script, and commits left here by earlier nights are replayed one after another, each with conflicts of its own, so
 # the resolver is asked again at each stop (it was asked once, and three nights' commits stayed here from 18 December).
+mains_kept=""
 resolve_stops() {
   local n
   for n in $(seq 1 20); do
@@ -636,6 +646,8 @@ resolve_stops() {
       echo "a conflict outside the generated files: $(tail -1 runs/data_machine_resolve_metadata.out | cut -c1-400)"
       return 1
     fi
+    # session 30091: the page sets a landing of the night rebuilt are main's; the record of the push names them
+    mains_kept="$mains_kept$(sed -n "s/^kept from main, the next run builds it again: / /p" runs/data_machine_resolve_metadata.out | tr -d '\r\n')"
     if GIT_EDITOR=true git rebase --continue > /dev/null 2>&1; then
       echo "the generated files' conflicts resolved (scripts/resolve_metadata.py), $n stops: rebase exit=0"
       return 0
@@ -829,6 +841,6 @@ done
 if [ "$rc" -ne 0 ]; then
   "$PYTHON" warehouse/health.py record --step "dm_commit" --status failed --reason "git push exit $rc"
 else
-  "$PYTHON" warehouse/health.py record --step "dm_commit" --status ok --reason "page files $day pushed to main"
+  "$PYTHON" warehouse/health.py record --step "dm_commit" --status ok --reason "page files $day pushed to main${mains_kept:+; kept from main:$mains_kept}"
 fi
 exit 0

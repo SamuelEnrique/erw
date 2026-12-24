@@ -35,11 +35,16 @@ check(/>4\.0<\/span> years/.test(draw({ code: "GA" })), "fault 1: Georgia reads 
 const hi = draw({ code: "HI" });
 check(/-\$<span data-check="ev\|HI\|npv" data-raw="-2720">2,720</.test(hi), "fault 2: Hawaii's net present value at the defaults reads -$2,720 and keeps its key");  // session 7052: the 17 November prices
 
+// session 30065: the answer first, as a sentence, of the same figure as the net present value under it
+check(open.indexOf('data-ev-answer="yes"') > 0 && open.indexOf("data-ev-answer") < open.indexOf("data-ev-inputs") && /Yes, on the cars' prices and their fuel alone\. Over 8 years the EV leaves you \$3,887 better off/.test(text(open)), "the answer comes first and says yes, $3,887 better off");
+check(/data-ev-answer="no"/.test(hi) && /No, on the cars' prices and their fuel alone\. Over 8 years the EV leaves you \$2,720 worse off/.test(text(hi)), "in Hawaii the answer is no, $2,720 worse off");
+check(!/data-ev-answer/.test(draw({ code: "US", v: { homeShare: 50 } })), "no answer while a price is missing");
+
 // fault 4: a state without a held price says which price is missing, not that a public charger's price is wanted
 const noPower = D.states.map((s) => (s.code === "VT" ? { ...s, power: null } : s));
 const vt = text(draw({ code: "VT" }, noPower));
-check(/The warehouse holds no electricity price for Vermont, so the game has no results to show there\./.test(vt) && !/public charger's price on the left/.test(vt), "fault 4: a state without an electricity price says so in place of the results");
-check(/Type a public charger's price on the left to see the results\./.test(text(draw({ code: "US", v: { homeShare: 50 } }))), "half charged away from home and no public price: the results wait for that price");
+check(/The warehouse holds no electricity price for Vermont, so the game has no results to show there\./.test(vt) && !/public charger's price to see/.test(vt), "fault 4: a state without an electricity price says so in place of the results");
+check(/Type a public charger's price to see the results\./.test(text(draw({ code: "US", v: { homeShare: 50 } }))), "half charged away from home and no public price: the results wait for that price");
 
 // the start prop is for drawing only: the page passes none
 const page = fs.readFileSync(new URL("../app/play/ev/page.tsx", import.meta.url), "utf-8");

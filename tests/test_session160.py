@@ -20,6 +20,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 _LEDGER_BEFORE = []
 
@@ -645,7 +647,7 @@ class Files(unittest.TestCase):
                 self.assertNotIn(chr(0x2014), src(*parts), parts)
 
     def test_thesis_stays_in_review(self):
-        self.assertIn('"/thesis": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/thesis"), src("site", "lib", "release.ts"))
 
     def test_the_rulings_are_not_in_the_published_methods(self):
         for name in os.listdir(os.path.join(ROOT, "docs", "methods")):

@@ -9,10 +9,11 @@ import {
   type Filters, type MonitorRow, type Option, type SortKey,
   figureKey, pythonReader, stataReader,
   // session 1876 (policy faults rows 3, 4, 6, 14, 16, 17, 22, 23)
-  KIND_WORDS, MONITOR_PAGE, floorHidden, historyOf, impactText, lastDateOf, nextOf, proceedingOf, sectorWords, stepKey,
+  KIND_WORDS, MONITOR_PAGE, floorHidden, historyOf, lastDateOf, nextOf, proceedingOf, sectorWords, stepKey, summaryOf,
 } from "@/lib/policymonitor";
 import { MonitorCalendar } from "./MonitorCalendar";
 import { MonitorCharts } from "./MonitorCharts";
+import { stateName } from "@/lib/impact";
 // chain 302 (session 7201): the states' laws on large loads, under the records, following the State filter
 import { StateLaws, type LawsProp } from "./StateLaws";
 
@@ -103,6 +104,7 @@ export function MonitorView({ rows, built, held, opened, today, laws }: { rows: 
           title="Every body, instrument, status, sector, grid and state, any date, significance 5 or more. A record not scored (the newest documents, and the grid operators' and FERC's large-load orders, which are never scored) is below every floor: it is shown only with Significance set to All.">Reset the filters</button>
       </aside>
       <section aria-label="Records" className="min-w-0">
+        {f.states.length ? <h2 className="mb-2 text-xl" data-monitor-state={f.states.join(" ")}>{f.states.map((k) => stateName(k.toLowerCase())).join(", ")}</h2> : null}
         {/* session 3061: the calendar of the records the filters leave; session 1876 (rows 4 and 6): the file's last
             document date, and the month ahead's steps the significance floor hides, with a click that lifts it */}
         <MonitorCalendar rows={filterRows(rows, { ...f, from: "", to: "" })} today={today} last={last} built={built}
@@ -119,7 +121,7 @@ export function MonitorView({ rows, built, held, opened, today, laws }: { rows: 
             <caption className="sr-only">The policy actions the filters leave, one row a proceeding: date, body, instrument, action, status, sector, significance, next step, figure and documents; a row opens to its history and sources</caption>
             <thead><tr className="border-b border-rule text-left text-xs text-muted">{SORT_KEYS.map(head)}</tr></thead>
             <tbody>
-              {shown.slice(0, limit).map((r, i) => { const nx = nextOf(r, today); const openId = `monitor-open-${i}`; return (
+              {shown.slice(0, limit).map((r, i) => { const nx = nextOf(r, today); const sum = summaryOf(r, today); const openId = `monitor-open-${i}`; return (
                 <Fragment key={r.id}>
                   <tr className="cursor-pointer border-b border-rule/60 align-top hover:bg-panel" onClick={() => setOpen(open === r.id ? null : r.id)} data-record={r.id}>
                     <td className="whitespace-nowrap py-1 pr-3 tabular-nums" data-monitor-date="1">{r.date}</td>
@@ -127,8 +129,8 @@ export function MonitorView({ rows, built, held, opened, today, laws }: { rows: 
                     <td className="py-1 pr-3">{INSTRUMENT_WORDS[r.instrument] ?? r.instrument}</td>
                     <td className="py-1 pr-3">
                       <a href={r.sources?.[0]} onClick={(e) => e.stopPropagation()} title={`The newest document's own page; ${r.sources?.length ?? 0} source${r.sources?.length === 1 ? "" : "s"} in all`}>{r.title}</a>
-                      {r.impact ? <div className="mt-0.5 text-xs text-muted"><span className={tip} title={`Its words in the document: "${r.impact.quote}" (${r.impact.event_id}; the clause is ${r.impact.model}'s, kept only because these words stand in the text; it bears on ${r.bears_on.table}, by a written rule)`}>{impactText(r.impact.text)}</span></div>
-                        : r.plain ? <div className="mt-0.5 text-xs text-muted"><span className={tip} title="The impact read of policy_reads, a model's, each field kept only when its words stand in the action's text.">{r.plain}</span></div> : null}
+                      {r.impact ? <div className="mt-0.5 text-xs text-muted"><span className={tip} title={`Its words in the document: "${r.impact.quote}" (${r.impact.event_id}; the clause is ${r.impact.model}'s, kept only because these words stand in the text; it bears on ${r.bears_on.table}, by a written rule)`}>{sum!.of}{sum!.text}</span></div>
+                        : r.plain ? <div className="mt-0.5 text-xs text-muted"><span className={tip} title="The impact read of policy_reads, a model's, each field kept only when its words stand in the action's text.">{sum!.of}{sum!.text}</span></div> : null}
                     </td>
                     <td className="py-1 pr-3">{STATUS_WORDS[r.status] ?? r.status}{r.scope ? <div className={`text-xs italic text-muted ${tip}`} title="A document the connector keeps that is no energy action, by a written list (warehouse/policy/fields.py, OUT_OF_SCOPE): marked, never dropped." data-scope="1">{r.scope}</div> : null}</td>
                     <td className="py-1 pr-3">{sectorWords(r.sector)}</td>
@@ -170,7 +172,7 @@ export function MonitorView({ rows, built, held, opened, today, laws }: { rows: 
             Next {Math.min(MONITOR_PAGE, shown.length - limit)} <span className="tabular-nums" data-monitor-drawn={limit}>({limit} of {shown.length} drawn)</span>
           </button>
         ) : null}
-        <MonitorCharts rows={rows} last={last} />
+        <MonitorCharts rows={rows} last={last} states={f.states} />
         {laws ? <StateLaws file={laws} states={f.states} clearStates={() => put({ ...f, states: [] })} /> : null}
       </section>
     </div>

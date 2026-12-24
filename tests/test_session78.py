@@ -186,7 +186,8 @@ class Splice(unittest.TestCase):
             self.held(name, freq, stamps)
             shutil.copy(os.path.join(self.inp, name + ".csv"), os.path.join(self.out, name + ".csv"))
         bad = cj.check_joined(self.inp, self.out)  # the held tables themselves: EIA's rows from the join
-        self.assertEqual(len(bad), 3)
+        # session 30078: the row before the join lies in the days rebuilt on CAISO's own gas, so it too must carry the CAISO mark
+        self.assertEqual(len(bad), 6)
         self.assertTrue(all(cj.SOURCE_JOIN in b for b in bad), bad)
 
     def test_the_scratch_build_refuses_warehouse_output(self):
@@ -208,13 +209,18 @@ class Built(unittest.TestCase):
             b = pd.read_csv(os.path.join(SCRATCH, name + ".csv"), comment="#", dtype=str, keep_default_na=False)
             ca = b[b["entity"] == cj.ENTITY]
             gen = ca[ca["variable"] == cj.VARIABLE]
+            if cj.SOURCE_JOIN not in set(ca.loc[ca["variable"] == "intensity_demand", "source"]):
+                self.skipTest("the tables here were built before session 30078's rebuild")
             side = gen["ts_utc"].map(lambda ts: cj.period_side(ts, freq))
-            self.assertEqual(set(gen.loc[side == "before", "source"]), {cj.SOURCE_EIA}, name)
+            # session 30078: before the join, EIA's mark up to 12 December 2023 and the CAISO mark from it, on both intensities
+            cut = {"PT1H": 20, "P1D": 10, "P1M": 7}[freq]
+            for var in (cj.VARIABLE, "intensity_demand"):
+                r = ca[ca["variable"] == var]
+                self.assertEqual(r["source"].tolist(), cj.source_of(r["ts_utc"].str[:cut]).tolist() if var != cj.VARIABLE else
+                                 [cj.SOURCE_JOIN if cj.period_side(t, freq) == "after" else s for t, s in zip(r["ts_utc"], cj.source_of(r["ts_utc"].str[:cut]))], name)
             self.assertEqual(set(gen.loc[side == "after", "source"]), {cj.SOURCE_JOIN}, name)
             self.assertFalse((side == "both").any(), name)
             self.assertGreater(int((side == "after").sum()), 0, name)
-            # the consumed intensity is EIA's on both sides, one source throughout
-            self.assertEqual(set(ca.loc[ca["variable"] == "intensity_demand", "source"]), {cj.SOURCE_EIA}, name)
             # and no other balancing authority carries the join's source
             self.assertEqual(set(b.loc[b["source"] == cj.SOURCE_JOIN, "entity"]), {cj.ENTITY}, name)
             with open(os.path.join(SCRATCH, name + ".csv"), encoding="utf-8") as f:

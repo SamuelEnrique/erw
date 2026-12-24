@@ -52,7 +52,7 @@ const GLOSSARY: [string, string, string][] = [
   ["Distribution", "The local wires, poles and transformers that reach each home.", "PG&E E-TOU-C, Sheet 3; Oncor Residential Service"],
   ["Retail electric provider", "In most of ERCOT, the company that sells the power and sends the bill; the customer chooses it.", "Oncor Tariff for Retail Delivery Service (Competitive Retailer)"],
   ["Rider", "A separate charge added to a tariff to recover one cost, such as transmission or a rate case.", "Oncor Tariff, Riders TCRF, EECRF, DCRF, RCE, MG, IS"],
-  ["Wholesale price", "What power costs between generators and buyers on the grid, before wires and programs: the ERW's cost of power.", "ERW, docs/methods/cost_of_power.md"],
+  ["Wholesale price", "What power costs between generators and buyers on the grid, before wires and programs: the ERW's cost of power.", "ERW, how the cost of power is worked out"],
 ];
 
 export default async function LearnBill() {
@@ -106,7 +106,7 @@ export default async function LearnBill() {
             );
           })}
         </div>
-        <Cite tables={[M]} note="Bills: site/data/bill_rules.json, each rate with its tariff passage (PG&E Electric Schedule E-TOU-C; SCE Schedule TOU-D; SDG&E Schedule TOU-DR1; Oncor and CenterPoint Tariffs for Retail Delivery Service). Wholesale: the load-weighted real-time price of the ISO's zone" />
+        <Cite tables={[M]} note="Bills: each rate as its tariff states it (PG&E Electric Schedule E-TOU-C; SCE Schedule TOU-D; SDG&E Schedule TOU-DR1; Oncor and CenterPoint Tariffs for Retail Delivery Service). Wholesale: the load-weighted real-time price of the ISO's zone" />
         {/* session 335: the page's note (docs/methods/bill.md) */}
         <p className="mt-1 text-xs text-muted" data-method="1"><Link href="/data/methods/bill">Method</Link></p>
       </Section>
@@ -124,7 +124,7 @@ export default async function LearnBill() {
       <Section title="Ten terms" aside={<Chip />}>
         <dl className="grid gap-x-6 gap-y-2 text-sm md:grid-cols-2">
           {GLOSSARY.map(([t, d, s]) => (
-            <div key={t}><dt className="font-semibold">{t}</dt><dd>{d} <span className="text-xs text-muted">({s})</span></dd></div>
+            <div key={t}><dt className="font-semibold">{t}</dt><dd>{d} <span className="text-xs text-muted">({s.startsWith("ERW, ") ? <a href="/data/methods/cost_of_power">{s}</a> : s})</span></dd></div>
           ))}
         </dl>
       </Section>

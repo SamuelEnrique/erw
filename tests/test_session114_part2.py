@@ -24,6 +24,8 @@ from unittest import mock
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse"))
@@ -441,7 +443,7 @@ class BuiltDate(unittest.TestCase):
     def test_the_seven_pages_stay_in_review(self):
         release = text("site", "lib", "release.ts")
         for page in self.PAGES:
-            self.assertRegex(release, rf'"{re.escape(page)}": "review"', page)
+            self.assertRegex(release, release_line(page), page)
 
 
 if __name__ == "__main__":

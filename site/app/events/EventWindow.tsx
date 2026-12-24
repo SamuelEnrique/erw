@@ -7,6 +7,7 @@ import { Num } from "@/components/Num";
 import { Section } from "@/components/Section";
 import { series, type SeriesRow } from "@/lib/data";
 import { shown } from "@/lib/format";
+import { licenseHeldRow } from "@/lib/license";
 import { attempt } from "@/lib/supabase";
 import { TIER_LABEL, TIER_TITLE } from "@/lib/tiers";
 
@@ -47,6 +48,9 @@ export async function EventWindow({ event, title, crumb, framing, caveat, grids,
   event: string; title: string; crumb: string; framing: ReactNode; caveat: ReactNode; grids: Grid[]; start: string; end: string;
   hub?: string; hubs?: Hub[]; peakWord?: string; after?: (rows: SeriesRow[]) => ReactNode;
 }) {
+  // session 30030 (row C990-33): a hub whose own price is held is left out of the price section, its legend and its list. Its
+  // rows never reach the page, so each stood there as "the highest real-time price not held on ;", three on one page
+  const openHubs = (hubs ?? []).filter((h) => !licenseHeldRow(T, h.entity));
   const got = await attempt(() => series(T, { event }));
   const rows = got.ok ? got.data : [];
   const inWin = (d: string) => d >= start && d <= end;
@@ -145,10 +149,10 @@ export async function EventWindow({ event, title, crumb, framing, caveat, grids,
             </Section>
           ) : null}
 
-          {hubs && hubs.length ? (
-            <Section title={`Price: ${hubs.map((h) => h.name).join(", ")}`} aside={<Tier />}>
+          {openHubs.length ? (
+            <Section title={`Price: ${openHubs.map((h) => h.name).join(", ")}`} aside={<Tier />}>
               <LineChart
-                lines={hubs.map((h, i) => ({ label: h.name, color: COLORS[i % COLORS.length], points: pts(h.entity, "rt_mean", inWin) }))}
+                lines={openHubs.map((h, i) => ({ label: h.name, color: COLORS[i % COLORS.length], points: pts(h.entity, "rt_mean", inWin) }))}
                 unit="USD/MWh" height={260} ariaLabel={`Each hub's daily mean real-time price, ${start} to ${end}`}
               />
               <p className="mt-1 text-sm text-muted">
@@ -156,7 +160,7 @@ export async function EventWindow({ event, title, crumb, framing, caveat, grids,
                 baseline days to draw against: the price lines are the event days only.
               </p>
               <ul className="mt-2 max-w-3xl list-disc space-y-1 pl-5 text-sm">
-                {hubs.map((h) => {
+                {openHubs.map((h) => {
                   const rt = pickOf(rows, h.entity, "rt_max", "max", inWin), rm = pickOf(rows, h.entity, "rt_mean", "max", inWin), da = pickOf(rows, h.entity, "da_max", "max", inWin);
                   return (
                     <li key={h.entity}>
@@ -166,7 +170,7 @@ export async function EventWindow({ event, title, crumb, framing, caveat, grids,
                   );
                 })}
               </ul>
-              <Cite tables={[T, "iso_hub_prices_history"]} note="each ISO's own day-ahead and real-time prices at its main hub (the history table, session 49; its second year, session 64), per local day" />
+              <Cite tables={[T, "iso_hub_prices_history"]} note="each ISO's own day-ahead and real-time prices at its main hub (the history table), per local day" />
             </Section>
           ) : null}
         </>

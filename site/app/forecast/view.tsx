@@ -327,6 +327,35 @@ function ScoreCell({ c, metric, unit, mcol, what }: { c: Score | undefined; metr
   return <Num check={pfKey("predict/scores.json", ["rows", c.i, mcol])} raw={v} source={`${what}: ${METRIC_WORDS[metric].toLowerCase()}, ${metricUnit(metric, unit)}${c.hours !== null ? `, over ${c.hours.toLocaleString("en-US")} hours` : ""}. Every method of this row is scored on the same hours. site/data/predict/scores.json, row ${c.i}, column ${metric}.`}>{scoreWords(v, metric, unit)}</Num>;
 }
 
+/** Session 30033 (row C990-19): which forecast did better, in one sentence above the charts. The page held the answer in
+ *  its report card and never said it. The two figures are that table's own cells, the last 30 days on the same hours, and
+ *  the sentence is as plain when the ERW's forecast is the worse. Where no operator files a forecast (every price) the
+ *  rival is the better of the two simplest guesses, the same hour yesterday or a week ago. */
+function Verdict({ slots, s, metric }: { slots: Slot[]; s: SeriesKey; metric: Metric }) {
+  const lines = slots.flatMap((slot) => {
+    const ser = slot.file?.series?.[s];
+    if (!ser || !isShown(slot.file, ser)) return [];
+    const got = ser.summary?.last_30_days?.[metric];
+    const num = (m: string) => { const v = got?.[m]; return typeof v === "number" ? v : null; };
+    const y = num("yesterday"), w = num("week_ago");
+    const simple = y !== null && (w === null || y <= w) ? "yesterday" : w !== null ? "week_ago" : null;
+    const rival = num("operator") !== null ? "operator" : simple;
+    const erw = num("erw");
+    if (erw === null || !rival) return [];
+    const words = (v: number) => scoreWords(v, metric, ser.unit);
+    const cell = (m: string, v: number) => <Num check={pfKey(fileOf(slot), ["series", s, "summary", "last_30_days", metric, m])} raw={v} source={`${methodWords(m)}, ${placeWords(slot.place)}: ${METRIC_WORDS[metric].toLowerCase()} over the last 30 days. site/data/${fileOf(slot)}.`}>{words(v)}</Num>;
+    const name = rival === "operator" ? "the operator's own" : rival === "yesterday" ? "simply repeating the day before" : "simply repeating the week before";
+    const other = num(rival)!, u = metricUnit(metric, ser.unit);
+    const end = words(erw) === words(other) ? "The two did equally well." : erw < other ? "The ERW's was closer." : rival === "operator" ? "The operator's was closer." : "The simple guess was closer.";
+    return [
+      <p key={slot.mark} className="mb-2 max-w-3xl text-base" data-fc-verdict={slot.mark} data-fc-closer={words(erw) === words(other) ? "neither" : erw < other ? "erw" : rival}>
+        Over the last 30 days the ERW&apos;s forecast of {SERIES_WORDS[s].toLowerCase()} for {placeWords(slot.place)} missed by {cell("erw", erw)} {u} on average, and {name} by {cell(rival, other)} {u}. {end}
+      </p>,
+    ];
+  });
+  return lines.length ? <div data-fc-verdicts={lines.length}>{lines}</div> : null;
+}
+
 // ---- A score table whose columns are the places chosen, each with its hours and its methods -------------------------
 type Group = { key: string; name: string; heads: ReactNode[]; held?: { words: string; why: string } };
 type GroupRow = { key: string; name: ReactNode; cells: (ReactNode[] | null)[] };
@@ -651,6 +680,7 @@ export function ForecastView({ query }: { query: Raw }) {
         </div>
         <div className="min-w-0">
           <ToolTabs label="Forecast of" items={SERIES.map((x) => ({ key: x, label: SERIES_WORDS[x], href: hrefOf(q, { s: x, m: null, day: null }), on: q.s === x }))} />
+          <Verdict slots={slots} s={q.s} metric={metric} />
           <ToolSection title={dayTitle} id="tomorrow">
             <div className={two}>{slots.map((x) => <Tomorrow key={x.mark} slot={x} s={q.s} index={index} scores={scores} />)}</div>
             {/* session 10405: the days after tomorrow, demand only, once the file of them is on the site */}

@@ -91,6 +91,27 @@ Held hours the rule does not use, from the extracts of the workbooks retrieved 2
 The list is `runs/session118/left_out.csv` on the data machine (not in git). On the Adjusted demand the counts are
 those of session 103: PJM 7, California 38, New York 12, SPP 2, Lower 48 1, and the range test adds none.
 
+**Regions, in the files of the nine events** (session 30030, 22 December 2026). A region's demand is the sum of its
+balancing authorities. The event files were built from the hours as printed until then, so a page named an impossible
+hour as a region's highest. Tests 1 to 4 now leave out 47 region hours of the events and of the days they are compared
+with, and each file lists its own (`left_out`). Generation by source is left out at the hours the region's net generation
+fails.
+
+| Region | Column | Hours left out |
+|---|---|---|
+| California | demand | 2019-02-13T17:00Z, 2019-02-13T21:00Z, 2019-02-14T19:00Z, 2019-02-14T20:00Z, 2019-02-19T17:00Z, 2019-02-19T23:00Z, 2019-04-10T22:00Z, 2019-04-11T18:00Z, 2019-04-11T20:00Z, 2019-04-16T16:00Z, 2019-04-16T21:00Z, 2019-04-16T22:00Z, 2019-05-08T20:00Z, 2019-05-09T17:00Z, 2019-05-09T20:00Z, 2019-05-10T00:00Z, 2019-05-10T01:00Z, 2019-05-10T02:00Z, 2026-01-25T20:00Z |
+| California | net generation | 2019-08-25T20:00Z, 2020-03-12T16:00Z |
+| Carolinas | demand | 2019-05-14T20:00Z |
+| Central | demand | 2025-06-21T09:00Z |
+| Florida | demand | 2021-08-29T01:00Z, 2021-12-30T04:00Z, 2024-02-01T04:00Z |
+| Florida | net generation | 2020-03-14T23:00Z, 2021-08-29T01:00Z, 2021-12-30T04:00Z, 2024-02-01T04:00Z |
+| Mid-Atlantic | demand | 2020-04-10T03:00Z, 2020-08-13T12:00Z |
+| New York | demand | 2019-04-18T03:00Z |
+| Southwest | demand | 2019-04-18T02:00Z, 2019-04-18T04:00Z, 2019-05-30T22:00Z, 2021-09-01T17:00Z, 2022-08-29T15:00Z, 2024-01-23T16:00Z, 2024-01-23T18:00Z, 2024-01-23T19:00Z, 2024-01-25T17:00Z |
+| Southwest | net generation | 2019-05-30T22:00Z, 2021-09-01T17:00Z, 2024-01-23T18:00Z |
+| Tennessee | demand | 2020-04-21T14:00Z |
+| Tennessee | net generation | 2020-04-21T14:00Z |
+
 **Rule C**, on `eia930_daily_interchange` (to 2026-09-30): 2,732 of 945,130 reports are left out. The largest is
 429,515,551 MWh from SEC to FPL on 2026-05-14; SPP to MISO on 2026-07-21 is 2,159,056 MWh. The supply table states
 2,732 and the network's replay 1,072, and session 103 recorded that nobody knew why they differ. Measured in session

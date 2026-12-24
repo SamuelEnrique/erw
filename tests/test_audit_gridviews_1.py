@@ -48,7 +48,7 @@ class TheTablesAreNotOnRedivis(unittest.TestCase):
 
     def test_the_shared_line_still_sends_other_pages_to_redivis(self):
         c = src("site", "components", "tool", "TableDownloads.tsx")
-        self.assertIn("every table is on <a href={site.redivis.url}>Redivis</a> (version 1 pending release)", c)
+        self.assertIn("tables are not offered as downloads yet", c)
 
 
 class TheLineSaysWhereTheFiguresAre(unittest.TestCase):
@@ -62,15 +62,14 @@ class TheLineSaysWhereTheFiguresAre(unittest.TestCase):
     def test_congestion(self):
         p = src("site", "app", "congestion", "page.tsx")
         self.assertIn("<TableDownloads tables={F.tables} missing={DOWNLOAD_WORDS} />", p)
-        self.assertIn("are in neither the site&apos;s live set nor Redivis", p)
+        self.assertIn("this page&apos;s four tables are not offered one by one yet", p)   # session 30053: in a visitor's words
         self.assertIn("https://github.com/SamuelEnrique/erw/blob/main/site/data/conditions/congestion.json", p)
         self.assertIn("so each list can be ranked again from the file", p)
 
     def test_conditions(self):
         p = src("site", "app", "conditions", "page.tsx")
         self.assertIn("<TableDownloads tables={TABLES} missing={DOWNLOAD_WORDS} />", p)
-        self.assertIn("Four of this page&apos;s five tables", p)
-        self.assertIn("is in Redivis version 1, not yet released", p)
+        self.assertIn("this page&apos;s five tables are not offered one by one yet", p)   # session 30053
         self.assertIn("https://github.com/SamuelEnrique/erw/tree/main/site/data/conditions", p)
 
 

@@ -25,7 +25,7 @@ Shape: entities. Keys: `entity_id`. License: public; tier: model_extracted. Rows
 | `entity_id` | The identifier of the thing, as namespace:native_id | none | text | for example datacenter:0403e02384dfcae9, datacenter:04a5a4836e54f365, datacenter:05e72e9231b9523b; 458 distinct | 0 |
 | `entity_type` | What kind of thing the row is (plant, generator, project, datacenter, utility, company and the others the standard lists). Here: Always datacenter | none | text | datacenter | 0 |
 | `name` | The thing's name, as the publisher writes it | none | text | for example AI Gigafactory, AWS GovCloud (US), AWS GovCloud (US-East); 303 distinct | 155 |
-| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> where a source states a US state; empty otherwise (no source records a country) | none | text | for example US-AK, US-AL, US-AR; 38 distinct | 180 |
+| `geo` | Where the thing is, as an ISO 3166-2 code (US-TX). Here: US-<state> where a source states a US state; empty otherwise | none | text | for example US-AK, US-AL, US-AR; 38 distinct | 180 |
 | `lat` | Latitude, in decimal degrees (WGS84) | degree | number | 25.775163 to 47.619335; 191 distinct | 227 |
 | `lon` | Longitude, in decimal degrees (WGS84) | degree | number | -122.935395 to -71.219029; 189 distinct | 227 |
 | `capacity_mw` | Nameplate capacity, in megawatts, as the publisher states it. Here: mw, as a source states it (mw_from names the member) | MW | number | 1.0 to 10400.0; 46 distinct | 400 |
@@ -43,7 +43,7 @@ Shape: entities. Keys: `entity_id`. License: public; tier: model_extracted. Rows
 | `state` | The US state, two-letter postal code, where a source names it | none | text | for example AK, AL, AR; 38 distinct | 180: No source names a US state |
 | `county` | The county, as a source names it | none | text | for example Ada County, Armstrong County, Berkeley County; 30 distinct | 427: No source names a county |
 | `city` | The city or place, as a source names it | none | text | for example (Bldg D) Ashburn, (Bldg M) Ashburn, Aiken; 163 distinct | 207: No source names a city |
-| `country` | US where a row states a US state (or the District of Columbia); no source records a country | none | text | US | 180: No US state is stated |
+| `country` | US where a row states a US state (or the District of Columbia); otherwise the country outside the US that the row's news story states | none | text | US | 180: No US state is stated and no story states another country |
 | `mw` | The capacity involved, in megawatts | MW | number | 1.0 to 10400.0; 46 distinct | 400 |
 | `mw_span` | The operator page's exact words for the MW (for example 'up to 495 MW of power') | none | text | up to 150 MW of power, up to 237 MW of power, up to 495 MW of power | 455: The MW is not from an operator's page, or no MW is stated |
 | `mw_from` | The member the MW comes from, as <kind>:<member id> | none | text | for example news:datacenter:0403e02384dfcae9, news:datacenter:05e72e9231b9523b, news:datacenter:0b769e9a81932dac; 58 distinct | 400: No member states a MW |

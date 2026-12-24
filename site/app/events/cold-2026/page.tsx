@@ -48,11 +48,11 @@ export default function Cold2026({ searchParams }: PageProps = {}) {
             In the winter of 2025 to 2026 (November to March in EIA&apos;s hourly data), five of the six grids served their highest winter hour of demand inside
             this window: ERCOT and SPP on 26 January 2026, ISO-NE on 25 January, MISO on 27 January and PJM on 29 January; NYISO&apos;s came on 7 February,
             outside it. The window opens on 23 January, when MISO&apos;s and SPP&apos;s demand rose, and closes on 2 February, PJM&apos;s and ERCOT&apos;s
-            last high day. It was chosen from that data on the data machine (session 308), not from a news account, and it sets the demand served by the six
+            last high day. It was chosen from that data, not from a news account, and it sets the demand served by the six
             grids, their peak hour each day and the carbon intensity of their generation against the same weekdays 364 and 728 days earlier.
           </p>
           <p>
-            The prices are ERCOT&apos;s hub in full and the MISO, NYISO, ISO-NE and SPP hubs of the hub price history (session 64). PJM&apos;s prices are not
+            The prices are ERCOT&apos;s hub in full and the MISO, NYISO, ISO-NE and SPP hubs of the hub price history. PJM&apos;s prices are not
             public in the warehouse.
           </p>
         </>

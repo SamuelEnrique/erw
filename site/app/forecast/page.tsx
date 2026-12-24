@@ -3,6 +3,7 @@ import { Brand } from "@/components/Brand";
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import { ToolPage } from "@/components/tool/ToolPage";
 import { ForecastView, tablesOf } from "./view";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 10401 (chain 720, part C): "ERW forecast", a new page. The ERW's own day-ahead forecast of demand and price
 // for a place, with its band and the operator's own forecast beside it; any past day beside what happened; and the
@@ -12,7 +13,7 @@ import { ForecastView, tablesOf } from "./view";
 // predict_price.md) when a request names a place, so the files land with no change of code. The word "forecast" in the
 // code is the Economic impact tool's: nothing of /impact is imported here. In review (no line in lib/release.ts), in no
 // menu.
-export const metadata: Metadata = { title: "ERW forecast", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/forecast", { title: "ERW forecast", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Query = Record<string, string | string[] | undefined>;

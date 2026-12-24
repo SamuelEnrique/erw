@@ -47,7 +47,7 @@ ok(C.placeOf("../etc", null) === null && C.placeOf("a/b", null) === null && C.pl
 ok(C.placeFilePath(reg("TEN")) === "demand/ten.json" && C.placeFilePath(ba("TVA")) === "demand/ba/tva.json" && C.placeKey(reg("TEN")) === "ten" && C.placeKey(ba("TVA")) === "ba-tva", "the files of the contract: demand/<region>.json and demand/ba/<code>.json");
 ok(C.countryHref({ a: reg("TEN"), b: ba("TVA") }) === "/demand?view=country&a=ten&b=ba-tva" && C.countryHref({ a: reg("SE"), b: "none", days: "2025", figure: "summer", year: "2024" }, "weather") === "/demand?view=country&a=se&b=none&days=2025&figure=summer&year=2024#weather" && C.countryHref({ a: reg("SE"), days: "all" }) === "/demand?view=country&a=se",
   "the view's address carries its choices: the two places, the days drawn, the figure and the year");
-ok(C.FIRST_A.code === "TEN" && C.FIRST_B.code === "CAR" && /This page's own choice \(session 8420\); no publisher's default stands behind it/.test(C.FIRST_WHY), "the places drawn first are Tennessee and the Carolinas, and the hover says whose choice that is");
+ok(C.FIRST_A.code === "TEN" && C.FIRST_B.code === "CAR" && /This page's own choice; no publisher's default stands behind it/.test(C.FIRST_WHY), "the places drawn first are Tennessee and the Carolinas, and the hover says whose choice that is");
 ok(C.regionRows(null).length === 13 && C.regionRows(null).map((r) => r.code).join() === CODES.join() && C.regionRows(null).every((r) => r.name === NAMES[r.code]) && C.regionRows(index)[11].tz === "America/Chicago", "the thirteen regions in EIA's order, from the contract's names without an index and from the index with one");
 ok(F.NEW_REGIONS.map((c) => F.REGION_NAME[c]).join(", ") === "Southeast, Florida, Carolinas, Tennessee, Northwest, Southwest" && CODES.filter((c) => C.isNewRegion(c)).length === 6, "the six regions new to the site, by name");
 ok(C.placeName(reg("TEN"), null) === "Tennessee" && C.placeName(ba("TVA"), index) === "Tennessee Valley Authority" && C.placeName(ba("TVA"), null) === "TVA" && C.placeName(ba("TVA"), null, files["ba-tva"]) === "Tennessee Valley Authority", "a place's name: the file's, else the index's, else EIA's name of a region, else its code");
@@ -112,7 +112,7 @@ ok(/<option value="ten" selected="">Tennessee \(region\)<\/option>/.test(html) &
 ok(count(html, 'data-cd-daily="') === 2 && html.includes(`data-cd-daily="a" data-cd-points="${N}"`) && count(html, "Highest hour</text>") + count(html, ">Highest hour<") >= 2 && /Tennessee: the highest hour and the average of each day, MW, every day held/.test(html), "demand by day: a chart for each place, the day's highest hour and its average");
 ok(f["cd|a|day|held"] === "16" && f["cd|a|day|days"] === "17" && f["cd|a|day|top_gwh"] === F.gwh(24 * (12000 + 160)) && f["cd|a|day|low_gwh"] === "288.0" && f["cd|a|day|top_mw"] === "12,660" && text.includes("10 January 2025, 16:00") && text.includes("10 January 2025, 17:00"),
   "the days drawn, for each place: the counts, the days of most and least demand, the highest hour in the place's own time");
-ok(f["cd|a|new|2025-01-10|gwh"] === "291.8" && f["cd|b|new|2025-01-10|mw"] === "2,660" && count(html, "cd|a|new|") === 14 && text.includes("Default: 7 days, this page's own choice (session 8420)"), "the newest seven days, both places on one line a day, with the default said on hover");
+ok(f["cd|a|new|2025-01-10|gwh"] === "291.8" && f["cd|b|new|2025-01-10|mw"] === "2,660" && count(html, "cd|a|new|") === 14 && text.includes("Default: 7 days, this page's own choice"), "the newest seven days, both places on one line a day, with the default said on hover");
 const one24 = draw({ days: "2024" }), f24 = figs(one24);
 ok(one24.includes('data-cd-days="2024"') && one24.includes('data-cd-daily="a" data-cd-points="7"') && f24["cd|a|day|held"] === "6" && f24["cd|a|day|days"] === "7" && f24["cd|a|day|top_mw"] === "12,560" && /<option value="2024" selected="">2024<\/option>/.test(one24) && f24["cd|a|y|2025|avg"] === "12,600",
   "the days of one year, when a year is chosen: the chart and its table follow, the years do not move");
@@ -183,7 +183,7 @@ ok(/data-cd-source="1"[\s\S]*EIA Form EIA-930, hourly demand by balancing author
 ok(!dash.some((c) => html.includes(c)) && !/\b(should|recommend|we advise|must)\b/i.test(text) && !/NaN|undefined|Infinity/.test(text) && !/NaN|undefined|Infinity/.test(html.replace(/<svg[\s\S]*?<\/svg>/g, "")), "no dash, no advice, no NaN or undefined in the view");
 ok(!/donor|taker|covered by imports/i.test(text), "no ledger of regions that gave and took, no share covered by imports");
 ok(!/min-w-\[|w-\[\d{3,}px\]/.test(html) && count(html, 'class="overflow-x-auto"') === 7 && count(html, "<table") === 7, "every table scrolls inside its own frame (no sideways scroll of the page at 390 px)");
-ok(count(html, "md:grid-cols-2") >= 4 && /Default: every day held, this page's own choice \(session 8420\)/.test(text) && /Defaults: the year's energy, in the last whole year held/.test(text), "A and B stand in two columns from the middle width up, one under the other on a phone; each default is said on hover");
+ok(count(html, "md:grid-cols-2") >= 4 && /Default: every day held, this page's own choice/.test(text) && /Defaults: the year's energy, in the last whole year held/.test(text), "A and B stand in two columns from the middle width up, one under the other on a phone; each default is said on hover");
 
 // ---- held, and not built
 const heldFiles = { ...files, ten: demandFixture("TEN", { license: "internal" }) };
@@ -287,7 +287,7 @@ ok(c19 && c19.days === 3 && c19.whole === 1 && C.wholeDaysOfYear(d0, "2019", fil
 // row 21 (the decisions, part E step 5): the two rules a reader could set another way say their default and whose rule it is
 const dec = ent(draw());
 ok(dec.includes("Default: an hour only when every authority active that hour holds it, the data machine's rule (docs/methods/regions_pages.md); nothing is filled.")
-  && dec.includes("Default: within 25 percent of the median of the two hours before and the two after, and from a third of to three times the place's median hour, the as-metered view's rule (session 97, docs/methods/demand_growth.md)."),
+  && dec.includes("Default: within 25 percent of the median of the two hours before and the two after, and from a third of to three times the place's median hour, the as-metered view's rule (docs/methods/demand_growth.md)."),
   "row 21: the region's hour rule and the screen of hours say their default and whose rule it is");
 
 // ---- the reader: a fixture is never read from the site's own folder; the whole page

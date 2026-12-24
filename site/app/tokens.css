@@ -410,7 +410,7 @@ body:has(.brand-a) > footer :focus-visible {
   .brand-a figure:not([data-chart-width]) > svg[role="img"] {
     min-width: 600px;
   }
-  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg) {
+  .brand-a figure:not([data-chart-width]):has(> svg[role="img"]) > :not(svg, .sr-only) {
     position: sticky;
     left: 0;
   }
@@ -425,9 +425,35 @@ body:has(.brand-a) > footer :focus-visible {
   .brand-a figure:not([data-chart-width]) > [data-bars-hover]:has(> svg[role="img"]) {
     min-width: 600px;
   }
-  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover]) {
+  .brand-a figure:not([data-chart-width]):has(> [data-bars-hover] > svg[role="img"]) > :not([data-bars-hover], .sr-only) {
     position: sticky;
     left: 0;
+  }
+}
+/* session 30036 (row C990-3): a chart whose axis is time opens at its newest end on a phone (components/ScrollRegions.tsx),
+   and what stands at the left of its drawing comes with it: the scale into a margin of 44 px right of the plot, the unit
+   and the series' names to the plot's right end (lib/timeaxis.ts has the distances). Two charts of /storage stood in a box
+   of their own and were shrunk to the screen, their text about 6 px: marked, they keep the readable width too */
+@media (max-width: 639px) {
+  .brand-a svg[role="img"][data-time-axis] {
+    overflow: visible;
+  }
+  .brand-a figure:not([data-chart-width]) :not([data-bars-hover]) > svg[role="img"][data-time-axis="1"],
+  .brand-a figure:not([data-chart-width]) > svg[role="img"][data-time-axis="1"],
+  .brand-a figure:not([data-chart-width]) > [data-bars-hover]:has(> svg[data-time-axis="1"]) {
+    min-width: 644px;
+    padding-right: 44px;
+  }
+  .brand-a svg[data-time-axis] text[data-scale] {
+    text-anchor: start;
+    transform: translateX(var(--scale-right));
+  }
+  .brand-a svg[data-time-axis] text[data-corner] {
+    text-anchor: end;
+    transform: translateX(var(--corner-right));
+  }
+  .brand-a svg[data-time-axis] [data-names] {
+    transform: translateX(var(--names-right));
   }
 }
 .brand-a svg[role="img"] text {

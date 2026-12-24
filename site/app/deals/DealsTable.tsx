@@ -202,7 +202,7 @@ export function DealsTable({ rows, companies = [] }: { rows: Row[]; companies?: 
                       <td className="py-1 pr-3 text-right tabular-nums whitespace-nowrap">
                         {d.usdPerMwh !== null ? `${n(d.usdPerMwh)}/MWh` : d.priceValue !== null && priceDisclosed(d) ? `${n(d.priceValue)} ${d.priceUnit}` : NS}
                       </td>
-                      <td className="py-1 pr-3 whitespace-nowrap" title={d.statusHistory || (d.stage ? "" : "the status as extracted before session 2232")}>
+                      <td className="py-1 pr-3 whitespace-nowrap" title={d.statusHistory || (d.stage ? "" : "the status as first extracted")}>
                         {STAGE_LABEL[stageOf(d)] ?? (stageOf(d) || NS)}
                       </td>
                       <td className="py-1 pr-3" title={d.aiBasis}>{d.aiPower ? "yes" : "no"}</td>

@@ -17,6 +17,8 @@ import unittest
 import numpy as np
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -202,7 +204,7 @@ class Repository(unittest.TestCase):
         for words in ("Census Bureau", "New England under two rules", "Which rule stands is a ruling still to be made", "People, 2020"):
             self.assertIn(words, page)
         self.assertNotIn("The populations were not retrieved", page)
-        self.assertIn('"/demand/weather": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/demand/weather"), src("site", "lib", "release.ts"))
 
     def test_the_new_tables_are_held_out_of_the_catalogue(self):
         sys.path.insert(0, os.path.join(ROOT, "warehouse", "supabase"))

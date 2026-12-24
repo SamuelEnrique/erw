@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import Link from "next/link";
 import { ChartFrame, Fold, InputPanel, SourceLine, ToolSection, ToolTable } from "@/components/tool/ToolPage";
 import fileJson from "@/data/demand_weather.json";
@@ -188,7 +189,7 @@ export function WeatherView({ q }: { q: Record<string, string | undefined> }) {
               rows={file.california.windows.map((x, i) => ({ key: String(i), cells: [<span key="l" className="block text-left">{x.label}{x.a_year_earlier ? ", a year earlier" : ""}</span>, day(x.start),
                 ...["-1", "0", "1"].map((s) => (x.shifts[s].mape_pct === null ? NOT : <N key={s} k={`ca|${i}|${s}`}>{one(x.shifts[s].mape_pct!)}</N>)), x.shifts["0"].bias_pct === null ? NOT : <N key="b" k={`ca|${i}|b`}>{signed(x.shifts["0"].bias_pct!)}</N>] }))} />
           </Fold>
-          <SourceLine tables={[TABLE, "noaa_grid_weather_hourly", "noaa_grid_weather_stations"]} note={<>Derived from EIA Form EIA-930 hourly demand and NOAA NCEI station observations (ISD-Lite; Local Climatological Data, version 2); built {file.built_at.slice(0, 10)}. This page is in review and reads the site&apos;s own copy of the table.</>} />
+          <SourceLine tables={[TABLE, "noaa_grid_weather_hourly", "noaa_grid_weather_stations"]} note={<>Derived from EIA Form EIA-930 hourly demand and NOAA NCEI station observations (ISD-Lite; Local Climatological Data, version 2); built {file.built_at.slice(0, 10)}.<InReview page="/demand" copy="the table" /></>} />
         </div>
       </div>
     </div>

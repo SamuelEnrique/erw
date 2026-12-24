@@ -85,11 +85,11 @@ console.log(JSON.stringify(res));
 
 class TheView(unittest.TestCase):
     def test_the_tab_and_the_page(self):
-        self.assertIn('"/datacenters": { param: "view", name: "Datacenter tracker", tabs: [["facilities", "Facilities"], ["grids", "By grid"]] }', read("site", "lib", "tabs.ts"))
+        self.assertIn('"/datacenters": { param: "view", name: "Datacenter tracker", tabs: [["grids", "By grid"], ["facilities", "Facilities"]] }', read("site", "lib", "tabs.ts"))
         page = read("site", "app", "datacenters", "page.tsx")
         self.assertIn('<Tabs page="/datacenters" active="grids" />', page)
         self.assertIn('<Tabs page="/datacenters" active="facilities" />', page)
-        self.assertIn('one(await searchParams).view === "grids"', page)
+        self.assertIn('one(await searchParams).view === "facilities" ? "facilities" : "grids"', page)   # session 30049: by grid first
         self.assertIn("<GridsView sites={queues} active={active} />", page)
         self.assertNotIn("release.ts", page)
 

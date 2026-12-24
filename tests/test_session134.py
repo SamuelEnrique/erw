@@ -17,6 +17,8 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -313,7 +315,7 @@ class ThePage(unittest.TestCase):
         pages = src("site", "lib", "pages.ts")
         prices = pages[pages.index('label: "Prices"'):pages.index('label: "Grid"')]
         self.assertIn('{ href: "/supply", label: "Supply and trade"', prices)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/supply":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/supply", r"\s*"))
         page = src("site", "app", "supply", "page.tsx")
         self.assertIn('title: "Supply and trade"', page)
         self.assertIn("robots: { index: false, follow: false }", page)

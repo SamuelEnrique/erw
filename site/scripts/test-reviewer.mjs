@@ -10,6 +10,9 @@ import assert from "node:assert/strict";
 
 const proxy = await import("../proxy.ts");
 const rv = await import("../lib/reviewer.ts");
+// session 30079: what these tests hold is what a reviewer link opens among pages in review, whichever those are today
+const { RELEASE } = await import("../lib/release.ts");
+for (const p of Object.keys(RELEASE)) if (!p.startsWith("/demos")) RELEASE[p] = "review";
 const route = await import("../app/api/reviewer/route.ts");
 
 let n = 0;

@@ -4,6 +4,7 @@ import { SiteLink as Link } from "@/components/SiteLink";  // session 67: every 
 import { Section } from "@/components/Section";
 import site from "@/data/site.json";
 import { DOCS } from "@/lib/markdown";
+import { publicText } from "@/lib/publicwords";  // session 30058: an import-free module (test 408)
 import { sourceLicense } from "./sourceLicense";
 import { registryListed } from "@/lib/toolheld";  // chain 800: its own module (test 408: /terms reads no live set); session 13516 (LB35): the one rule with /data
 import { fullView } from "@/lib/fullview";   // chain 800, session 13012 (P8): the internal view's form alone (lib/fullpaths.ts)
@@ -29,7 +30,8 @@ export default function Terms() {
   // chain 805, session 13512 (laptop audit LB7, LB10): nor a battery, storage or shoulder-hours source, nor the seller's
   // (lib/toolheld.ts heldRegistryRow); session 13516 (LB35): nor the ERW's own model usage, by the one rule /data reads
   // (lib/toolheld.ts registryListed), so that the two pages count the same rows
-  const data = DOCS.sources.filter(registryListed).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source));
+  const data = DOCS.sources.filter(registryListed).sort((a, b) => a.publisher.localeCompare(b.publisher) || a.source.localeCompare(b.source))
+    .map((s) => ({ ...s, report: publicText(s.report) }));  // session 30058: no session number in a report's words
   // session 12410 (window 3's hostile read P3): the license printed is the publisher's verdict where it asks for permission
   const verdicts = DOCS.license_verdicts ?? [];
   // chain 800, session 13012 (Samuel's word of 5 December 2026, P8: no repository link in a reviewer's view): the page is
@@ -76,9 +78,12 @@ export default function Terms() {
           (<code className="font-mono">warehouse/metadata/license_verdicts.csv</code>): the site does not show its figures
           until that permission is recorded. The {data.length} data sources this site lists from the registry
           (<code className="font-mono">warehouse/metadata/sources.csv</code>), the ERW&apos;s own derived tables among
-          them; the news outlets are counted below:
+          them; the news outlets are counted below.
         </p>
-        <div className="overflow-x-auto">
+        {/* session 30039 (row C990-29): the whole list stood open between the terms and the privacy part */}
+        <details data-terms-sources={data.length}>
+        <summary className="cursor-pointer text-sm underline decoration-rule underline-offset-2">Every source: its publisher, its report and its license ({data.length})</summary>
+        <div className="mt-2 overflow-x-auto">
           <table className="w-full border-collapse text-sm">
             <thead>
               <tr className="border-b border-rule text-left text-xs text-muted">
@@ -98,6 +103,7 @@ export default function Terms() {
             </tbody>
           </table>
         </div>
+        </details>
         <p className="mt-3 max-w-[68ch] text-sm">
           News: {news.length} outlets. Their titles and summaries are kept only for scoring and linking and are licensed internal: this site shows
           the ERW&apos;s own headlines and reasons, and links to each story at its outlet.

@@ -4,7 +4,9 @@
 // the same functions the page's own figures use). The profile is this component's state and nothing else: it is in no
 // request, no address, no cookie and no storage, and a file chosen is read here by the browser's own FileReader. The
 // only thing the box ever asks the server for is the static file of the hub's hourly day-ahead prices for the year
-// chosen (public/seller/prices/<grid>_<year>.json), a plain GET that carries nothing of the reader's.
+// chosen (public/seller/prices/<grid>_<year>.json), a GET that carries nothing of the profile. It carries the site's own
+// sign-in (session 30025): proxy.ts closes the files under /seller/ while the tool is in review (session 12210), and a
+// request without it was answered 404, so no signed-in reader got a result.
 // scripts/check-seller-deeper.mjs proves it in a real browser. docs/methods/cost_of_power.md, "Session 162".
 import { useEffect, useMemo, useRef, useState } from "react";
 import { hoursOfYear, parseProfile, profileResult, type PriceYear, type YearFile } from "@/lib/sellerhybrid";
@@ -36,7 +38,7 @@ export function SellerProfile({ grid, gridName, hub, zone, years, battery, hybri
     if (year === null) return;
     let live = true;
     const key = `${grid}|${year}`;
-    fetch(`/seller/prices/${grid}_${year}.json`, { credentials: "omit", cache: "force-cache" })
+    fetch(`/seller/prices/${grid}_${year}.json`, { credentials: "same-origin", cache: "force-cache" })
       .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
       .then((j: PriceYear) => { if (live) setRead({ key, prices: j, failed: null }); })
       .catch((e: Error) => { if (live) setRead({ key, prices: null, failed: e.message }); });

@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Hint } from "@/components/demand/Hint";
@@ -23,14 +24,16 @@ import { DEMAND_DECISIONS } from "@/lib/decisions";
 import { ConsumptionView } from "../consumption/view";
 import { DEMAND_GROWTH_DECISIONS } from "../explore/demand-growth/Decisions";
 import faultsJson from "@/data/data_faults.json";
+import { publicSource, publicText } from "@/lib/publicwords";
 import { demandGrowth } from "@/lib/siting";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 7543 (chain 304, part C: the read of /demand as a utility planner reads it,
 // docs/reviews/demand-read-2026-11-16.md). Three hovers the reader needed, each read from the file that holds the words
 // on another page, so the two pages cannot say different things: the explorer's line on demand against retail sales
 // (app/explore/demand-growth/Decisions.tsx, "against-sales"), the register's entry on California's early 2019
 // (data/data_faults.json), and how an hour is named (the explorer's "local-time" line, in this page's words).
-const AGAINST_SALES = (() => { const d = DEMAND_GROWTH_DECISIONS.find((x) => x.key === "against-sales")!; return `${d.text} ${d.def} Source: ${d.source}`; })();
+const AGAINST_SALES = (() => { const d = DEMAND_GROWTH_DECISIONS.find((x) => x.key === "against-sales")!; return `${publicText(d.text)} ${publicText(d.def)} Source: ${publicSource(d.source)}`; })();
 const faults = faultsJson as unknown as { rows: Fault[]; status_words: Record<string, string> };
 /** Session 7543 (the read, row 12): the All grids tab of the datacenter cost page computes its own demand growth from
  *  this file (lib/siting.ts, demandGrowth: the last twelve months over the twelve before), another period from this
@@ -55,7 +58,7 @@ const CA_2019 = faults.rows.find((f) => f.id === CA_BASE_FAULT);
 // chart answers the mouse (components/demand/Hover.tsx). No method or limitations prose stands on the face: a short
 // placeholder carries it as a hover (components/demand/Hint.tsx) and the method is in the two Method notes
 // (docs/methods/demand_growth.md, docs/methods/demand_weather.md).
-export const metadata: Metadata = { title: "Demand growth", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/demand", { title: "Demand growth", robots: { index: false, follow: false } });
 
 const file = fileJson as unknown as DemandFile;
 const N = ({ k, children }: { k: string; children: string }) => <span data-n={k}>{children}</span>;
@@ -168,7 +171,7 @@ function MeteredView({ q }: { q: Record<string, string | undefined> }) {
           ) : null}
 
           <DecisionsBlock id="7018-demand" title="Decisions on this page (each with its default and its source on hover)" items={DEMAND_DECISIONS} />
-          <SourceLine tables={[TABLE]} note={<>Derived from EIA Form EIA-930, hourly demand (public domain); built {file.built.slice(0, 10)}. This page is in review and reads the site&apos;s own copy of the table.</>} />
+          <SourceLine tables={[TABLE]} note={<>Derived from EIA Form EIA-930, hourly demand (public domain); built {file.built.slice(0, 10)}.<InReview page="/demand" copy="the table" /></>} />
         </div>
       </div>
     </div>

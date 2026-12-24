@@ -65,7 +65,7 @@ columns:
   missing_cells: 155
 - name: geo
   shared: true
-  particular: US-<state> where a source states a US state; empty otherwise (no source records a country)
+  particular: US-<state> where a source states a US state; empty otherwise
   type: text
   values:
     distinct: 38
@@ -278,14 +278,14 @@ columns:
   source_name: null
   documented_by: method datacenter_facilities.md
 - name: country
-  label: US where a row states a US state (or the District of Columbia); no source records a country
+  label: US where a row states a US state (or the District of Columbia); otherwise the country outside the US that the row's news story states
   unit: none
   type: text
   values:
     list:
       US: 278
   missing_cells: 180
-  missing_meaning: No US state is stated
+  missing_meaning: No US state is stated and no story states another country
   source_name: null
   documented_by: connector datacenter_facilities.py; method datacenter_facilities.md
 - name: mw

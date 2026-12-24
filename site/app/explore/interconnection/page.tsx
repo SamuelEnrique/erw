@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import { LineChart, type Line } from "@/components/LineChart";
 import { NoData } from "@/components/NoData";
@@ -50,6 +51,8 @@ export const dynamic = "force-dynamic";
 
 const PATH = "/explore/interconnection";
 const SELECT = "entity,variable,ts_utc,value";
+// session 30041: the fewest positions an entry year holds for the page to open on it
+const ENOUGH = 50;
 
 export default async function InterconnectionExplorer({ searchParams }: { searchParams: Promise<Params> }) {
   const sp = await searchParams;
@@ -99,7 +102,7 @@ export default async function InterconnectionExplorer({ searchParams }: { search
       filters={filters}
       method={{ href: METHOD, label: "Energy projects, Queue statistics" }}
       tables={[TABLE]}
-      sourceNote={<>Derived by the ERW from the six ISOs&apos; queue tables (<code className="font-mono">{iso}_interconnection_queue</code> for this one), as the ERW held them when this table was built{retrieved ? <>: {name}&apos;s as pulled on {longDay(retrieved)}</> : null}. This page is in review.</>}
+      sourceNote={<>Derived by the ERW from the six ISOs&apos; queue tables (<code className="font-mono">{iso}_interconnection_queue</code> for this one), as the ERW held them when this table was built{retrieved ? <>: {name}&apos;s as pulled on {longDay(retrieved)}</> : null}.<InReview page="/explore/interconnection" /></>}
     >
       {body}
       {decisions ? <InterconnectionDecisions /> : null}
@@ -112,7 +115,12 @@ export default async function InterconnectionExplorer({ searchParams }: { search
   const complete = years.filter((y) => !partial(y));
   const ys = years.map(String);
   const [fromS, badFrom] = choose(sp, "from", ys, String(years[0] ?? ""));
-  const [toS, badTo] = choose(sp, "to", ys, String(complete[complete.length - 1] ?? years[years.length - 1] ?? ""));
+  // session 30041 (row C990-48): the page opens on the newest complete entry year with enough positions to read. CAISO's of 2023
+  // holds 4 (it lists far fewer than the requests made), so the first figures read "4 entered, 1.00 withdrawn"
+  const readable = complete.filter((y) => (valueOf(rows, iso, y, "positions_entered") ?? 0) >= ENOUGH);
+  const opensOn = readable[readable.length - 1] ?? complete[complete.length - 1] ?? years[years.length - 1];
+  const passedOver = complete.filter((y) => opensOn !== undefined && y > opensOn);
+  const [toS, badTo] = choose(sp, "to", ys, String(opensOn ?? ""));
   const [lo, hi] = [Number(fromS), Number(toS)].sort((a, b) => a - b);
   const span = years.filter((y) => y >= lo && y <= hi);
   const asked = [badIso && "queue", badMeasure && "measure", badFrom && "first year", badTo && "last year"].filter(Boolean);
@@ -129,7 +137,7 @@ export default async function InterconnectionExplorer({ searchParams }: { search
           { name: "to", label: "Last entry year", value: String(hi), options: years.map(yearOpt) },
         ] : []),
       ]}
-      reset={{ href: PATH, defaults: `${QUEUES[0][1]}'s queue, in positions, every entry year it holds to the newest complete one` }}
+      reset={{ href: PATH, defaults: `${QUEUES[0][1]}'s queue, in positions, every entry year it holds to the newest complete one with ${ENOUGH} positions or more` }}
       note={asked.length ? <>
         <span data-asked-unknown="1">The address asked for a {asked.join(" and a ")} the table does not hold; the page shows the default in its place.</span>
         {/* session 7518: the reader who asks for PJM is told where it is counted (the words stay outside the span above,
@@ -188,6 +196,11 @@ export default async function InterconnectionExplorer({ searchParams }: { search
   const body = (
     <>
       {notHeld}
+      {passedOver.length && hi === opensOn ? (
+        <p className="mb-4 max-w-3xl text-sm" data-years-passed-over={passedOver.join(" ")}>
+          Opened to {opensOn}. {name}&apos;s queue lists fewer than {ENOUGH} positions for {passedOver.length === 1 ? passedOver[0] : `each of ${passedOver[0]} to ${passedOver[passedOver.length - 1]}`}, too few for a share to mean much; choose a later year under &ldquo;Last entry year&rdquo; to see them.
+        </p>
+      ) : null}
       <HeadlineRow>
         {([[`${prefix}_entered`, `Entered, ${unit}`], [`${prefix}_operating`, `${words("operating").label}, ${unit}`], third] as [string, string][]).map(([v, label]) => (
           <HeadlineNumber key={v} label={`${label}, ${name}, entered ${hi}`} value={<N y={hi} v={v} />} tip={tipOf(v, label)}

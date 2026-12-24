@@ -6,14 +6,19 @@
 // Session 7504: a typed number is printed back as typed (typed, rate), and a refused one is told its range in words.
 import { useState } from "react";
 // Session 7513: a refused rate is told that the field takes dollars (inDollars), not its range alone.
-import { FIELDS, SEASON_FIELDS, inDollars, qty, range, rate, readAll, readSeason, saving, shaveWords, typed, usd, yearBySeasons, type Season } from "@/lib/customerbattery";
+import { FIELDS, SEASON_FIELDS, inDollars, qty, range, rate, readAll, readSeason, saving, shaveWords, typed, usd, yearBySeasons, type Example, type Season } from "@/lib/customerbattery";
 
 const field = "w-full border border-rule bg-white px-2 py-1 text-sm";
 
-export function Calc() {
-  const [text, setText] = useState<Record<string, string>>(() => Object.fromEntries(FIELDS.map((f) => [f.key, f.start ?? ""])));
+/** `opensWith` (session 30044): an example the fields open on, said to be one until none of it is left; without it they open as FIELDS says. */
+export function Calc({ opensWith }: { opensWith?: Example } = {}) {
+  const blank = () => Object.fromEntries(FIELDS.map((f) => [f.key, f.start ?? ""]));
+  const [text, setText] = useState<Record<string, string>>(() => (opensWith ? { ...opensWith.typed } : blank()));
   // entry 19, decided by chain 795 on 29 November 2026: up to two more seasons, four values each
   const [seasons, setSeasons] = useState<string[][]>(() => [["", "", "", ""], ["", "", "", ""]]);
+  // the fields with no starting value of their own (the bill and the battery) that still hold the example
+  const left = opensWith ? FIELDS.filter((f) => f.start === undefined && text[f.key] === opensWith.typed[f.key]).length : 0;
+  const whole9 = opensWith !== undefined && FIELDS.every((f) => text[f.key] === opensWith.typed[f.key]);
   const r = readAll(text);
   const s = r.ok ? saving(r.x) : null;
   const x = r.ok ? r.x : null;
@@ -29,6 +34,13 @@ export function Calc() {
         <section className="mb-4 bg-paper px-4 py-4" aria-label="Your numbers">
           <h2 className="mb-1 font-serif text-lg text-accent">Your numbers</h2>
           <p className="mb-3 text-xs text-muted">From your own bill and your own battery quote. Nothing here leaves this page.</p>
+          {opensWith && left > 0 ? (
+            <div className="mb-3 border-l-2 border-accent bg-white px-3 py-2 text-sm" data-example={left}>
+              <p>{whole9 ? <><strong>An example, not your bill:</strong> a 400 kW customer and a 4 hour battery, at {opensWith.tariff}.</>
+                : <><strong>Part of this is still the example:</strong> {left} of the {FIELDS.filter((f) => f.start === undefined).length} numbers of your bill and battery.</>}</p>
+              <button type="button" className="mt-2 border border-rule bg-white px-3 py-1 text-sm" data-example-clear="1" onClick={() => setText(blank())}>Clear it and type mine</button>
+            </div>
+          ) : null}
           <div className="space-y-3 text-sm">
             {FIELDS.map((f) => (
               <label key={f.key} className="block">
@@ -69,7 +81,7 @@ export function Calc() {
         ) : (
           <>
             <p className="mb-6 max-w-3xl font-serif text-xl leading-snug" data-result="summary">
-              On your numbers, a {typed(x.batteryKw)} kW battery holding {typed(x.batteryKwh)} kWh ({qty(s.hours, 1)} hours) lowers the bill by{" "}
+              {left > 0 ? "In this example" : "On your numbers"}, a {typed(x.batteryKw)} kW battery holding {typed(x.batteryKwh)} kWh ({qty(s.hours, 1)} hours) lowers the bill by{" "}
               <span data-n="month">{usd(s.monthSaved)}</span> a month, <span data-n="year">{usd(year)}</span> a year{by ? " by your seasons" : ""}:{" "}
               <span data-n="demand">{usd(s.demandSaved)}</span> a month from a lower peak and <span data-n="energy">{usd(s.energySaved)}</span> a month from moving energy.
             </p>

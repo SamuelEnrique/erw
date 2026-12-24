@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import { SiteLink as Link } from "@/components/SiteLink";
 import { ChartFrame, Fold, HeadlineNumber, HeadlineRow, InputPanel, SourceLine, ToolHeader, ToolSection } from "@/components/tool/ToolPage";
 import duplicates from "@/data/deal_duplicates.json";
@@ -117,7 +118,7 @@ function Choices({ x, all, held = false }: { x: Inputs; all: Deal[]; held?: bool
         </select>
       </label>
       {/* session 465: the kinds of master plan tool 6 that the groups above gather under Other */}
-      <label className="block"><span className="mb-1 block font-semibold">Kind (master plan tool 6)</span>
+      <label className="block"><span className="mb-1 block font-semibold">Kind of deal</span>
         <select name="kind" defaultValue={x.kind} className={field}>
           <option value="">Every kind</option>
           {KINDS.map((k) => <option key={k.id} value={k.id}>{k.label}{br(n((d) => d.kinds.includes(k.id)))}</option>)}
@@ -177,12 +178,13 @@ export async function TrackerView({ sp }: { sp: Record<string, string | undefine
     <>
       <ToolHeader title="The deals tracker" crumb={<>The deals as a sortable table: <Link href="/deals" className="underline">Deals</Link>. The companies they name: <Link href="/deals?tab=companies" className="underline">Companies</Link>. Their disclosed figures side by side: <Link href="/deals?view=comparables" className="underline">Comparables</Link></>}
         lead={<>Power purchases, offtakes, financings and acquisitions in energy, as the news reported them: who, what technology, how large and at what price, where a story says so, each with a link to the story. <strong>These are deals reported in the news the ERW reads, not a complete record of the market.</strong></>} />
-      <div className="grid gap-8 lg:grid-cols-[290px_minmax(0,1fr)]">
-        <aside>
+      <div className={!read.ok && isLicenseReason(read.reason) ? "" : "grid gap-8 lg:grid-cols-[290px_minmax(0,1fr)]"}>
+        {/* session 30063 (the launch audit): while the whole table is held the choices choose among nothing, so they are not drawn */}
+        {!read.ok && isLicenseReason(read.reason) ? null : <aside>
           <InputPanel title="Your selection" reset={{ href: "/deals?tab=tracker", defaults: "all deals, of every type, kind, technology, grid, party, year and status." }} note={read.ok ? <>The counts in brackets are of every deal held. Grid is the grid operator that serves most of the state a story names; {whole(withState)} of the {whole(ca.deals)} deals name a US state, and {whole(withGrid)} of those states have one grid.</> : <>The selection applies once the table&apos;s hold is lifted; no count is shown while every row is held. Grid is the grid operator that serves most of the state a story names.</>}>
             <Choices key={hrefOf(x)} x={x} all={all} held={!read.ok} />
           </InputPanel>
-        </aside>
+        </aside>}
 
         <div className="min-w-0">
           {!read.ok && isLicenseReason(read.reason) ? (
@@ -212,7 +214,7 @@ export async function TrackerView({ sp }: { sp: Record<string, string | undefine
                 <HeadlineNumber label="Disclosed megawatts" value={c.withMw ? <span data-deals="mw">{whole(c.mw)}</span> : <span className="text-muted" data-deals="mw">{NOT_STATED}</span>} unit={c.withMw ? "MW" : undefined}
                   note={<>the sum over the <span data-deals="with_mw">{whole(c.withMw)}</span> {c.withMw === 1 ? "deal that states" : "deals that state"} a size; the other {whole(c.deals - c.withMw)} are not counted as zero, they are not known</>} />
                 <HeadlineNumber label="State a price" value={<span data-deals="with_price">{whole(c.withPrice)}</span>} unit={`of ${whole(c.deals)}`}
-                  note={<>in US dollars per MWh. <span data-deals="with_dollars">{whole(c.withDollars)}</span> state a value in US dollars: a purchase price, a financing or a contract&apos;s value, each as stated (a valuation is not kept) and not summed here (session 1852; the sums by kind are on the AI-power view).</>} />
+                  note={<>in US dollars per MWh. <span data-deals="with_dollars">{whole(c.withDollars)}</span> state a value in US dollars: a purchase price, a financing or a contract&apos;s value, each as stated (a valuation is not kept) and not summed here (the sums by kind are on the AI-power view).</>} />
               </HeadlineRow>
 
               <ChartFrame title="Deals by month"
@@ -293,7 +295,7 @@ export async function TrackerView({ sp }: { sp: Record<string, string | undefine
           )}
         </div>
       </div>
-      <SourceLine tables={["energy_deals"]} note={<>Extracted by <code className="font-mono">warehouse/deals/extract.py</code> from the stories of <code className="font-mono">news_stories</code>; the sentence each deal was read from is outlet text and stays in the internal table. Duplicates: <code className="font-mono">warehouse/deals/duplicates.csv</code>. <Link href="/data/methods/energy_deals">Method</Link>. This page is in review.</>} />
+      <SourceLine tables={["energy_deals"]} note={<>Extracted by <code className="font-mono">warehouse/deals/extract.py</code> from the stories of <code className="font-mono">news_stories</code>; the sentence each deal was read from is outlet text and stays in the internal table. Duplicates: <code className="font-mono">warehouse/deals/duplicates.csv</code>. <Link href="/data/methods/energy_deals">Method</Link>.<InReview page="/deals" /></>} />
     </>
   );
 }

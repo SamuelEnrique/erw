@@ -80,7 +80,7 @@ class TheView(unittest.TestCase):
     def test_rows_4_and_6_the_calendar_reads_the_files_last_date_and_the_hidden_steps(self):
         self.assertIn("calendarOf(rows, today, last)", self.cal)
         self.assertIn("{c.weekFrom} to {c.weekTo}", self.cal)
-        self.assertIn("The file's last week", self.cal)
+        self.assertIn("The last week held", self.cal)
         self.assertIn("None at significance {floor} or more;", self.cal)
         self.assertIn("data-monitor-lift={n}", self.cal)
         self.assertIn("floorHidden(rows, f, today)", self.view)
@@ -91,7 +91,7 @@ class TheView(unittest.TestCase):
         self.assertIn('<span className="whitespace-nowrap">{nx.date}</span>', self.view)
 
     def test_row_14_the_cell_and_the_csv_cut_the_clause(self):
-        self.assertIn("{impactText(r.impact.text)}", self.view)
+        self.assertIn("const text = r.impact ? impactText(r.impact.text) : r.plain;", self.lib)   # session 30066: summaryOf cuts it for the cell
         self.assertIn("r.impact ? impactText(r.impact.text) : undefined", self.lib)
 
     def test_rows_16_and_17_the_next_step_as_of_today_keyed_to_its_document(self):
@@ -124,7 +124,7 @@ class TheView(unittest.TestCase):
 
     def test_row_26_the_part_month_is_labelled(self):
         self.assertIn("x={monthLabels(bm.months, last)}", self.charts)
-        self.assertIn("<MonitorCharts rows={rows} last={last} />", self.view)
+        self.assertIn("<MonitorCharts rows={rows} last={last} states={f.states} />", self.view)
 
     def test_row_28_no_sum_and_the_largest_keyed(self):
         self.assertNotIn("figureSums", self.charts + self.lib)

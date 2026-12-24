@@ -45,6 +45,7 @@ import { fileURLToPath } from "node:url";
 import { unlockPost } from "./browser.mjs";   // session 301: the internal view by the form's door, no token in an address
 import * as ED from "./event-dates.mjs";   // session 369: the date of every event-page figure (todo 008)
 import * as RUN from "./check-values-run.mjs";   // session 430: the pages in batches, each under its own timeout
+import { fromNetFile, netFigure, netHour, readAgain } from "./net-hour.mjs";   // sessions 30088, 30089, 30093: the hourly network file rebuilt during a run
 import { floorVerdict, heldMarks, noIssueToday } from "./held-marks.mjs";   // session 2702 (rulings item 19): a held figure counts toward the floor
 
 const REQUEST_MS = Number(process.env.CHECK_VALUES_REQUEST_S ?? 60) * 1000;
@@ -78,7 +79,7 @@ const FLOOR = fs.existsSync(FLOOR_FILE) ? JSON.parse(fs.readFileSync(FLOOR_FILE,
 // gate of a landing is the full run, with the variable unset.
 const ONLY = (process.env.CHECK_VALUES_PAGES ?? "").split(",").map((v) => v.trim()).filter(Boolean);
 const wanted = (page) => !ONLY.length || ONLY.some((pre) => page.startsWith(pre));
-const PAGES = ["/", "/board", "/emissions", "/storage", "/prices", "/prices/ercot%3AHB_HUBAVG", "/data", "/prices?tab=ercot", "/deals", "/deals?tab=tracker", "/deals?view=comparables", "/deals?tab=companies", "/grid", "/map", "/datacenters", "/datacenters?view=grids", "/roundup",
+const PAGES = ["/", "/board", "/emissions", "/storage", "/prices", "/prices/ercot%3AHB_HUBAVG", "/data", "/prices?tab=ercot", "/deals", "/deals?tab=tracker", "/deals?view=comparables", "/deals?tab=companies", "/grid", "/map", "/datacenters", "/datacenters?view=grids", "/roundup", "/datacenters?view=facilities",
   // session 3405 (chain 202): the Attention page's headline numbers (series keys of attention_index_weekly and friction_index_weekly)
   "/attention",
   // session 18
@@ -324,6 +325,17 @@ function licCsv(text) {
 }
 
 /** The value Supabase holds for one data-check key. */
+// session 30089: the hourly network file, and the same file once the store's 60-second cache has passed
+let netFixed = null;   // session 30093: while set, the file's build the run began with, in place of the one in Storage now
+let netFirst = null;
+async function netFile() {
+  if (netFixed) return netFixed;
+  const res = await fetch(`${origin}/storage/v1/object/public/erw-public/network/grid_network.json`, { cache: "no-store" });
+  if (!res.ok) throw new Error(`network snapshot in Storage: HTTP ${res.status}`);
+  return res.json();
+}
+const netFileAgain = readAgain(netFile, () => new Promise((r) => setTimeout(r, 65_000)));
+
 async function truth(check) {
   if (R_statOf === null) R_statOf = (await import("../lib/datacenter/answers.ts")).statOf;
   const p = check.split("|");
@@ -352,17 +364,17 @@ async function truth(check) {
   // never writes it), so it is read from the hourly snapshot itself, the public Storage object, whose demand_recent keeps
   // each ISO BA's last 48 hours (a page cached an hour ago still finds its hour)
   if (p[0] === "netsnap") {
-    const res = await fetch(`${origin}/storage/v1/object/public/erw-public/network/grid_network.json`, { cache: "no-store" });
-    if (!res.ok) throw new Error(`network snapshot in Storage: HTTP ${res.status}`);
-    return (await res.json()).nodes.find((n) => n.id === p[1])?.demand_recent?.[p[3]];
+    const recentOf = (file) => file.nodes.find((n) => n.id === p[1])?.demand_recent;
+    return netHour(recentOf(await netFile()), p[3], async (hour) => (await q("series", { select: "value", table_name: "eq.eia930_all_demand",
+      entity: `eq.eia930:${p[1]}`, variable: `eq.${p[2]}`, ts_utc: `eq.${hour}` }))[0]?.value, async () => (netFixed ? undefined : recentOf(await netFileAgain())));
   }
   // session 55: problem set E's network answers, net|ties|<BA>|<hour>, net|maxflow|<BA>|<hour>, net|topexport|<hour>:
   // recomputed by lib/network.ts on the snapshot that holds the hour, the hourly one in Storage first, else the committed
   // data/grid_network.json (the page draws the Storage one unless it is unreachable or older)
   if (p[0] === "net") {
     const N = await import("../lib/network.ts");
-    const res = await fetch(`${origin}/${N.NETWORK_OBJECT}`, { cache: "no-store" });
-    const stored = res.ok ? await res.json() : null;
+    const res = netFixed ? null : await fetch(`${origin}/${N.NETWORK_OBJECT}`, { cache: "no-store" });
+    const stored = netFixed ?? (res.ok ? await res.json() : null);
     if (stored && N.isSnapshot(stored)) {
       const v = N.netValue(stored, check);
       if (v !== undefined) return v;
@@ -1482,6 +1494,15 @@ async function main() {
         }
         truths.set(check, t);
       }
+      let build = "";
+      if (netFirst && fromNetFile(check)) {
+        const f = await netFigure(raw, t, async () => {
+          netFixed = netFirst;
+          try { return await truth(check); } finally { netFixed = null; }
+        });
+        t = f.t;
+        if (f.atStart) build = ` (the network file built ${netFirst.built}, which the run began with)`;
+      }
       if (t && t.latest) {
         const lag = (new Date(t.ts).getTime() - new Date(t.pageTs).getTime()) / 60000;
         if (lag !== 0 && !first) continue;   // a latest price not comparable by value is reported once, on its first page
@@ -1545,6 +1566,10 @@ async function main() {
       const condOk = /^pf\|conditions\//.test(check) && (text === `${Number(raw).toFixed(2)} USD/MWh` || text === `${Number(raw).toFixed(1)}%` || text === Math.round(Number(raw)).toLocaleString("en-US"));
       const textOk = hourText || pText || text === raw || text.startsWith(usdFormat ? usd(Number(raw)) : whole ? Math.round(Number(raw)).toLocaleString("en-US") : shown(raw)) || storyOk || usdWhole || chartOk || dcWhole || dcOne || forecastOk || dcimpactOk;
       let pass = t !== undefined && t !== null && same && textOk;
+      // session 30057: an amount of power or energy written whole from 100 up (lib/format.ts amount): battery capacity, a grid's
+      // 30-day sums, its queue and its datacenters. Under 100 the general rule above holds it to two decimals
+      const amountOk = /^(storage\|(?!n)|series_sum\||griddc\||gridq\|)/.test(check) && Math.abs(Number(raw)) >= 100 && text === Math.round(Number(raw)).toLocaleString("en-US");
+      if (!pass && amountOk && t !== undefined && t !== null && same) pass = true;
       // session 9001: the conditions pages' forms join the text test on their own line (tests 315 and 1903 pin both ends of textOk)
       if (!pass && condOk && t !== undefined && t !== null && same) pass = true;
       // chain 720 (session 10404): /forecast writes a megawatt of demand whole with commas (lib/predict.ts valueWords): an
@@ -1628,7 +1653,7 @@ async function main() {
       }
       pass ? out.ok++ : out.bad++;
       out.n++;
-      out.lines.push(`${pass ? "ok  " : "FAIL"} | ${page} | ${check} |${of} page shows "${text}" | page read ${raw} | Supabase ${t}`);
+      out.lines.push(`${pass ? "ok  " : "FAIL"} | ${page} | ${check} |${of} page shows "${text}" | page read ${raw} | Supabase ${t}${build}`);
     }
     const floor = FLOOR[page];
     // session 2702 (rulings item 19, the 24-hour default): each "license needed" mark counts toward the floor (held-marks.mjs)
@@ -1678,6 +1703,7 @@ async function main() {
       console.log(`the state file could not be written (${e.message}); a second run cannot resume this one`);
     }
   }
+  try { netFirst = await netFile(); } catch { netFirst = null; }   // without it every figure is held against the file as it is now
   const { results, notRead } = await RUN.runPages({
     pages: ids, readPage, pageMs: PAGE_S * 1000, deadline: RUN_START + RUN_MIN * 60 * 1000, batch: BATCH,
     done: new Set(Object.keys(state.pages)),

@@ -19,9 +19,9 @@ class NegativeCoverage(unittest.TestCase):
             cls.src = f.read()
 
     def test_both_sentences_say_a_negative_coverage_in_words(self):
-        branches = re.findall(r'cover !== null && cover < 0 \? <span data-cover-negative="1">did not earn its fixed O&amp;M, so nothing '
+        branches = re.findall(r'cover !== null && cover < 0 \? <span data-cover-negative="1">would not have earned its fixed O&amp;M, so nothing '
                               r'was left for its debt \(coverage <V pre=\{key\} s="cover" v=\{cover\} keyed=\{(keyed|false)\} /> times\)\.</span> '
-                              r': <>covered its debt <V pre=\{key\} s="cover" v=\{cover\} keyed=\{(keyed|false)\} /> times\.</>', self.src)
+                              r': <>would have covered its debt <V pre=\{key\} s="cover" v=\{cover\} keyed=\{(keyed|false)\} /> times\.</>', self.src)
         self.assertEqual(sorted(b[0] for b in branches), ["false", "keyed"])
         for a, b in branches:
             self.assertEqual(a, b)                      # the same key setting in both words

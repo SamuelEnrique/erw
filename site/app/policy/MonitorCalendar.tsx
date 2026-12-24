@@ -20,7 +20,7 @@ export function MonitorCalendar({ rows, today, last = "", built = "", hidden = 0
   return (
     <div className="mb-4 grid gap-4 md:grid-cols-2" data-monitor-calendar="1">
       <div>
-        <h3 className="mb-1 text-sm">{c.stale ? "The file's last week" : "The past week"} <span className={`text-xs text-muted ${tip}`} data-monitor-week-to={c.weekTo}
+        <h3 className="mb-1 text-sm">{c.stale ? "The last week held" : "The past week"} <span className={`text-xs text-muted ${tip}`} data-monitor-week-to={c.weekTo}
           title={c.stale ? `Records whose newest document is dated from ${c.weekFrom} to ${c.weekTo}, both days counted (eight calendar days, ending on the day of the file's newest document; data/policy/monitor.json, built ${built}); this page's day is ${c.today}.`
             : "Records whose newest document is dated from seven days before this page's day to its day, both days counted (eight calendar days)."}>{c.weekFrom} to {c.weekTo}</span></h3>
         {c.week.length === 0 ? <p className="text-xs text-muted">No action in these eight days.</p> : (

@@ -1,3 +1,4 @@
+import { InReview } from "@/components/tool/InReview";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -67,7 +68,7 @@ const METHOD = "/data/methods/curtailment";
 const D = 86_400_000;
 // session 10210 (the curtailment audit, finding 6): California's hours are Pacific clock time, as CAISO's record keeps
 // them, while "Where free energy is" counts its hours in Pacific standard time; from March to November the two are an hour
-// apart (on standard time 2026's hour with the most is 14:00, not 15:00)
+// apart (January to October 2026: the hour with the most is 14:00 on standard time, 15:00 on the clock)
 const CLOCK_WORDS = "Pacific clock time, with daylight saving time from March to November, so an hour later than the standard time of the prices below in those months; each bar is the period's total in that hour of the day.";
 const exact = (v: number) => (Number.isInteger(v) ? count(v) : price(v));
 const iso = (t: number) => new Date(t).toISOString().replace(/\.\d{3}Z$/, "Z");
@@ -132,7 +133,7 @@ function DaysAndMonths({ g, monthly, daily, sg }: { g: GridRow; monthly: SeriesR
       <ToolSection title="By month" id="months">
         {months.length >= 2 ? (
           <ChartFrame title={`${g.name}, by month, MWh${sg ? ", and the share of available output" : ""}`} legend={[...parts.map(([, label, color]) => ({ label, color })), ...(sg ? [{ label: "Share of available output, percent", color: "var(--color-ink)" }] : [])]}>
-            <XY id="months" x={months} unit="MWh" unit2="percent" zoom label={`${g.name} by month, ${months[0]} to ${months[months.length - 1]}`}
+            <XY id="months" phoneLast={36} x={months} unit="MWh" unit2="percent" zoom label={`${g.name} by month, ${months[0]} to ${months[months.length - 1]}`}
               series={[...parts.map(([v, label, color]) => ({ name: label, color, stack: "a", values: months.map((m) => byMonth.get(`${v}|${m}`)?.value ?? null) })),
                 ...(sg ? [{ name: "Share of available output", color: "var(--color-ink)", kind: "line" as const, axis: 1 as const, digits: 2, unit: "percent", values: months.map((m) => sg.months[m]?.share_pct ?? null) }] : [])]}
               notes={months.map((m) => (sg && !sg.months[m] ? `Share not held yet: ${shareReason(sg, m)}` : !byMonth.has(`${parts[0]?.[0]}|${m}`) && sg?.months[m] ? `Curtailed over the ${sg.months[m].days_held} days held: ${whole(sg.months[m].curtailed_mwh)} MWh` : null))} />
@@ -182,7 +183,7 @@ function California({ c, period, r }: { c: Choice; period: string; r: Row }) {
 
       <ToolSection title="By reason" id="reason">
         <ChartFrame title="By CAISO's reason, by month, MWh" legend={REASONS.map((x) => ({ label: x.label, color: x.color }))}>
-          <XY id="months-reason" x={months} unit="MWh" zoom dim={dim} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by CAISO's reason, MWh`}
+          <XY id="months-reason" phoneLast={36} x={months} unit="MWh" zoom dim={dim} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by CAISO's reason, MWh`}
             series={REASONS.map((x) => ({ name: x.label, color: x.color, stack: "a", values: months.map((m) => reasonOf(m, x.key)) }))}
             notes={months.map((m) => `${whole(profile.months[m].days_held)} of ${whole(profile.months[m].days_in_month)} days held`)} />
         </ChartFrame>
@@ -391,7 +392,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
             {c.grid === "caiso" ? (
               <Fold title="By month, from the five-minute record">
                 <ChartFrame title={`Wind and solar curtailed, by month since ${profile.first.slice(0, 4)}, MWh`} legend={FUELS.map((f) => ({ label: f.label, color: f.color }))}>
-                  <XY id="months-fuel" x={months} unit="MWh" zoom dim={months.map((m) => !(m === period || m.slice(0, 4) === period))} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by fuel, MWh`}
+                  <XY id="months-fuel" phoneLast={36} x={months} unit="MWh" zoom dim={months.map((m) => !(m === period || m.slice(0, 4) === period))} label={`California: wind and solar curtailed by month since ${profile.first.slice(0, 4)}, by fuel, MWh`}
                     series={FUELS.map((f) => ({ name: f.label, color: f.color, stack: "a", values: months.map((m) => profile.months[m][`curtailed_${f.key}_mwh`] ?? 0) }))}
                     notes={months.map((m) => `${whole(profile.months[m].days_held)} of ${whole(profile.months[m].days_in_month)} days held`)} />
                 </ChartFrame>
@@ -399,7 +400,7 @@ export default async function CurtailmentPage({ searchParams }: { searchParams: 
             ) : null}
           </div>
           <SourceLine tables={srcTables}
-            note={<>Data: California ISO, Production and curtailments data, the Daily Renewable Report and Today&apos;s Outlook; Southwest Power Pool, VER Curtailments; ERCOT, Wind and Solar Power Production; EIA-930; each grid&apos;s public prices. Credit: California ISO. Built {profile.built.slice(0, 10)} (California by the hour), {shares.built.slice(0, 10)} (shares), {free.built.slice(0, 10)} (prices), {worth.built.slice(0, 10)} (worth), {ercot.built.slice(0, 10)} (Texas). This page is in review.</>} />
+            note={<>Data: California ISO, Production and curtailments data, the Daily Renewable Report and Today&apos;s Outlook; Southwest Power Pool, VER Curtailments; ERCOT, Wind and Solar Power Production; EIA-930; each grid&apos;s public prices. Credit: California ISO. Built {profile.built.slice(0, 10)} (California by the hour), {shares.built.slice(0, 10)} (shares), {free.built.slice(0, 10)} (prices), {worth.built.slice(0, 10)} (worth), {ercot.built.slice(0, 10)} (Texas).<InReview page="/curtailment" /></>} />
           <DecisionsBlock id="7018-curtailment" title="Decisions on this page (each with its default and its source on hover)" items={CURTAILMENT_DECISIONS} />
           {/* session 331: the grid's tables, as CSV with a Python and a Stata reader (session 328's shared line) */}
           <TableDownloads tables={srcTables} />

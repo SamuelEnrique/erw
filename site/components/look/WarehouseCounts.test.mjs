@@ -15,7 +15,7 @@ test("the whole warehouse leads, from the status file; the site's tools follow, 
   const html = render(h(WarehouseCounts, { status, site }));
   const w = words(html);
   assert.ok(w.indexOf("123,456,789") < w.indexOf("The site's tools read"), "warehouse first");
-  for (const s of ["Rows in the warehouse", "123,456,789", "700", "600, 98,765,432", "90", "1,234,567", "generated 2026-12-05 16:39 UTC"]) assert.ok(w.includes(s), s);
+  for (const s of ["Rows in the warehouse", "123,456,789", "700", "600 tables, 98,765,432 rows", "90", "1,234,567", "generated 2026-12-05 16:39 UTC"]) assert.ok(w.includes(s), s);
   assert.equal((html.match(/text-accent/g) ?? []).length, 1, "cardinal once: the warehouse's rows");
 });
 

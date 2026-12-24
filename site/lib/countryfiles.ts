@@ -118,10 +118,16 @@ export function peakOf(event: Arr | undefined, base: Arr | undefined, hours: Hou
   return { mw: event[best] as number, at: hourAt(hours, best), base_mw: num(b) ? b : null };
 }
 
+/** Session 30047 (row C990-53): the share of the window's hours a region must hold for its total, percent and highest hour to be told. The
+ *  Northwest stood in the COVID-19 table with 48 of 2,210 hours, two days of ninety-two, beside regions that hold them all. */
+export const HOURS_ENOUGH = 0.9;
+
 export type RegionSummary = {
   code: string; name: string; isNew: boolean; grids: string[]; held: boolean;
   demand: Against | null; peak: Peak | null; imports: Against | null; generation: Against | null; sources: Record<string, Against | null>;
   hoursHeld: number;
+  /** Session 30047 (row C990-53): under nine tenths of the window's hours: no total, percent or highest hour is told for the region. */
+  short: boolean;
 };
 /** Every region of the file's window, in EIA's order: what demand, generation by source and net imports did against the
  *  baseline. A region the file does not hold is returned with `held` false and nothing else. */
@@ -137,6 +143,7 @@ export function summarize(file: EventRegionsFile): RegionSummary[] {
       demand, peak: peakOf(r?.demand_mw, base?.demand_mw, file.hours), imports: against(r?.net_imports_mw, base?.net_imports_mw, step),
       generation: against(r?.net_generation_mw, base?.net_generation_mw, step), sources,
       hoursHeld: (r?.demand_mw ?? []).filter(num).length,
+      short: (r?.demand_mw ?? []).filter(num).length < HOURS_ENOUGH * file.hours.n,
     };
   });
 }
@@ -214,7 +221,7 @@ export function pairSum(file: EventRegionsFile, code: string): { hours: number; 
 export const REACHED_PCT = 5;
 /** The regions whose demand over the window stood REACHED_PCT percent or more from the baseline, above or below. */
 export function reached(rows: RegionSummary[], threshold = REACHED_PCT): RegionSummary[] {
-  return rows.filter((r) => r.demand && r.demand.pct !== null && Math.abs(r.demand.pct) >= threshold);
+  return rows.filter((r) => !r.short && r.demand && r.demand.pct !== null && Math.abs(r.demand.pct) >= threshold);
 }
 
 export type PairSummary = {

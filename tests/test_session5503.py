@@ -45,7 +45,7 @@ class ResearchFinalForm(unittest.TestCase):
 
 
 class NegativeCoverage(unittest.TestCase):
-    WORDS = "did not earn its fixed O&M, so nothing was left for its debt (coverage"
+    WORDS = "would not have earned its fixed O&M, so nothing was left for its debt (coverage"
 
     def test_the_note_and_the_page_say_the_same(self):
         note = read("docs", "methods", "battery_earns_algorithm.md")

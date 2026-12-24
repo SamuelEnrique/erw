@@ -70,7 +70,7 @@ export async function drawer(dir) {
   const BAS = ["eia930:ERCO", "eia930:CISO", "eia930:NYIS", "eia930:ISNE", "eia930:SWPP"];
   const KEEP = {
     carbon_intensity_hourly: { pre: (l) => BAS.some((b) => l.startsWith(`${b},intensity_demand,`)) },
-    carbon_intensity_monthly: { pre: (l) => BAS.some((b) => l.startsWith(`${b},intensity_demand,`)) },
+    carbon_intensity_monthly: { pre: (l) => BAS.some((b) => l.startsWith(`${b},intensity_demand,`) || l.startsWith(`${b},intensity_demand_over_held_hours,`)) },
     ercot_rtm_price_adders: { pre: (l) => l.startsWith("ercot:system,rtorpa_mean,202") && l.slice(25, 29) >= "2024" },
     scarcity_hours_by_grid: { pre: (l) => l.includes(",rt_hour_ge_1000,") || l.includes(",own_signal,") },
   };

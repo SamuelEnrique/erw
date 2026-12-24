@@ -476,6 +476,7 @@ generation_mix_hourly_profile,public,,,,CAISO; EIA,"Public: every publisher's te
 generation_mix_records,public,,,,CAISO; EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 generation_outages_hourly,public,,,,CAISO; SPP,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 generator_pipeline_by_grid,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
+geothermal_additions_annual,public,,,,EIA,"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",whole
 gfz_kp_index_3h,public,,,,GFZ Helmholtz Centre for Geosciences (Potsdam),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none
 grenada_cso_electricity_annual,internal,,,Central Statistical Office of Grenada (CSO),Central Statistical Office of Grenada (CSO),The ERW holds it for its own use only (needs written permission); it is never redistributed.,none
 grid_all_alerts,public,,,,CAISO; ERCOT; U.S. Department of Energy (DOE),"Public: every publisher's terms the ERW read allow it to be shared, with credit to the publisher.",none

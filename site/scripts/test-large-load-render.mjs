@@ -54,12 +54,12 @@ const order = L.sortLines(L.lines(file), "utility", "asc"), last = order.at(-1);
 const all = table({ rule: last.id });
 const rowsHtml = all.slice(all.indexOf("<tbody>"), all.indexOf('id="large-load-changes"'));
 ok(count(all, /data-llr-row="/g) === 124 && count(all, /data-llr-held="1"/g) >= 23, "with the last rule open, all 124 rules are drawn");
-const cardBlanks = last.held ? 10 : L.FIELDS.filter((f) => ["withheld", "held"].includes(L.drawn(last.rule.fields[f], f).kind)).length;
+const cardBlanks = last.held ? 1 : L.FIELDS.filter((f) => ["withheld", "held"].includes(L.drawn(last.rule.fields[f], f).kind)).length;
 const blanks = count(rowsHtml, /data-license-held="utility_large_load_rules"/g);
-ok(blanks === 23 * 10 + 8 + cardBlanks, `the rules table draws ${blanks} blank cells that say license needed: 230 of the 23 held rows, 8 fields of public rows${cardBlanks ? `, ${cardBlanks} in the open rule` : ""}`);
+ok(blanks === 23 + 8 + cardBlanks, `the rules table draws ${blanks} blank cells that say license needed: one a held row (session 30049; ten until then), 23 rows, 8 fields of public rows${cardBlanks ? `, ${cardBlanks} in the open rule` : ""}`);
 ok(count(rowsHtml, /aria-label="[^"]*: license needed"/g) === blanks, "each blank cell names what it is and says license needed to a screen reader");
 const heldRows = [...rowsHtml.matchAll(/<tr id="llr-row-[^"]+"[^>]*data-llr-held="1"[^>]*>([\s\S]*?)<\/tr>/g)].map((m) => m[1]);
-ok(heldRows.length === 23 && heldRows.every((r) => count(r, /data-license-held=/g) === 10 && !/<a\b/.test(r) && !/data-llr-field=/.test(r)), "a held row is its utility, its state and its grid, and ten blank cells: no document, no value");
+ok(heldRows.length === 23 && heldRows.every((r) => count(r, /data-license-held=/g) === 1 && /colSpan="10"/i.test(r) && !/<a\b/.test(r) && !/data-llr-field=/.test(r)), "a held row is its utility, its state and its grid, and one blank cell across the ten: no document, no value");
 ok(count(all, /data-llr-opened="/g) === 1 && count(all, /data-rule-card="/g) === 1, "the open rule is drawn in full under its row");
 sound(all, "the table with every rule drawn");
 
@@ -111,7 +111,7 @@ sound(ab, "A and B");
 
 // ---- the changes
 const changesHtml = first.slice(first.indexOf('id="large-load-changes"'));
-ok(count(changesHtml, /data-llr-change="/g) === 12 + 4 && count(changesHtml, /data-license-held="utility_large_load_rule_changes"/g) === 16 && text(changesHtml).includes("95 of 95 changes"), "the changes open on the newest 12 of 95, and the 4 held are drawn blank (16 cells)");
+ok(count(changesHtml, /data-llr-change="/g) === 12 + 4 && count(changesHtml, /data-license-held="utility_large_load_rule_changes"/g) === 8 && text(changesHtml).includes("95 of 95 changes"), "the changes open on the newest 12 of 95, and the 4 held are drawn blank (8 cells)");
 ok(count(changesHtml, /data-llr-region="/g) === 6 && L.CHANGE_GROUPS.every(([k, w]) => text(changesHtml).includes(`${w} (${L.largeLoadStat(file, `largeload|changes|group|${k}`)})`)), "the regions, each with its count");
 const south = table({ region: "south_changes" });
 ok(text(south).includes(`${L.largeLoadStat(file, "largeload|changes|group|south_changes")} of 95 changes, South`), "the address's region sets the changes' filter");
