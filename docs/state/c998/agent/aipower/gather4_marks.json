@@ -1,0 +1,642 @@
+{
+ "by": "second reader, aipower p4_running; second reader, aipower p4_orders; second reader, aipower p4_leases 1; second reader, aipower p4_leases 2; second reader, aipower p4_startups",
+ "day": "2026-12-24",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The page adds that the yearly data are then used before EIA has fully verified them."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "The approval is of a revision of the form first approved on 12 February 2026."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "The report does not say that the turbines left at Colossus 1 are the 15 the county permitted; SpaceXAI's undated fact sheet, which says every temporary turbine in Tennessee was removed or turned into a permanent one under the county's permit, makes it likely."
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "Right as of 9 April 2026. The press tells of a later step: the state's permit board upheld the permit 6 to 1 at a hearing of 9 and 10 November 2026 (Mississippi Free Press, 16 November 2026)."
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "One search found no later count."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The footnote gives the range, 68 to 73%."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "The two days are those the owner filed; the record's status is 'Review Complete', which does not say that the building is finished. The press and trackers tell of a further step: that Amazon bought the GW Ranch site from Pacifico, which would sell it the power (seen in search results only, not opened)."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "Each: the 1,500 kilowatts are one generator's, 31,500 kilowatts for the 21 (computed)."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "Right as of 16 October 2026. I found no ruling by the court, in the press or elsewhere."
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": "The complaint also alleges, on information and belief, that this goes on."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": "One search found no ruling and no answer by the companies."
+  },
+  "e15": {
+   "mark": "right",
+   "why": "Every sum is in the 10-Q signed 2 November 2026; 51 + 5 x 205 + 942 = 2,018 and 205 / 1,000 = 20.5%, and the USD 1 billion is plant and gas pipeline together. Note: Williams owns 51% of the company that holds the plant; it sold 49% in July 2026."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": "The 10-Q gives USD 35 million and 5 million, service from late July 2026, a noncancellable 10 years and a five-year option for the customer."
+  },
+  "e16": {
+   "mark": "right",
+   "why": "Terms, MW, second half of 2028 and the permit condition are as the 10-Q gives them; no customer is named for either project."
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": "The bulletin of 26 June 2026 says so and names Sidecat, LLC, an affiliate of Meta. Note: the board approved a 250 MW gas plant with 116 MW of batteries, where the 10-Q says 340 MW, and its day is before the filing's."
+  },
+  "e17": {
+   "mark": "right",
+   "why": "The slide gives the figures; 2,025 / 15 = 135, ten years make 1,350 and 2,025 less 850 leaves 1,175. It is the company's own example, not a signed contract."
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": "The slide puts breakeven at around T+5+ with power switched on in even steps."
+  },
+  "e18": {
+   "mark": "right",
+   "why": "The 10-Q says non-binding letter of intent, about 600 MW of powered land, a USD 200 million prepayment agreement, a USD 15 million early construction agreement and a steel sale of about USD 90 million still being finalised; it warns that the lease may not be signed. No refund terms were found in those passages."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": "The 8-K of 23 November 2026 says the amounts due under the customer prepay agreement have been funded to the company, with no sum and no repayment terms. The one later 8-K, of 7 December 2026, is about an officer's appointment."
+  },
+  "e19": {
+   "mark": "right",
+   "why": "The signing, the amendment of 9 October 2026, the passed closing date and the end on 10 November 2026 are as Fermi's 10-Q gives them. Note: the lease was also amended on 22 September 2026."
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "Fermi's release says Fermi and TensorWave have terminated the lease; the AMD credit support ended with it and no reason is given."
+  },
+  "e20": {
+   "mark": "right",
+   "why": "Waertsila's release of 23 April 2026: 790 MW, 42 engines, booked in the second quarter, delivery in 2028, full operation in late 2029."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": "Delivery and full operation are still ahead; one look found later Waertsila orders for other sites and no change to this one."
+  },
+  "e21": {
+   "mark": "right",
+   "why": "Waertsila's release of 29 January 2026: 24 engines, 429 MW, a utility buyer, commercial operation in late 2028 or early 2029."
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": "The dates are still ahead and one look found no later change."
+  },
+  "e22": {
+   "mark": "right",
+   "why": "Waertsila's release of 29 June 2026: an order of EUR 292 million by Liberty Energy, delivery from 2029 through 2030; it gives no MW."
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": "Delivery is still ahead and one look found no later change."
+  },
+  "e23": {
+   "mark": "right",
+   "why": "INNIO's release of 28 July 2026 says all of it; the buyer is unnamed and deliveries come in phases with no year."
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": "INNIO's release of 22 October 2026 gives the 620 MW, booked in September 2026, and the full maintenance agreement for the first 500 MW."
+  },
+  "e24": {
+   "mark": "right",
+   "why": "INNIO's own release of 17 September 2026 gives 450 MW, by 2028, buyer not disclosed; the results of 27 October 2026 name Liberty Energy. 17 September is the day it was announced; the order was booked in the third quarter."
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": "The results say to be delivered by 2028 and give no day of full running; INNIO has filed nothing later on it."
+  },
+  "e25": {
+   "mark": "right",
+   "why": "The release of 28 January 2026 says ordered, deliveries September 2026 through August 2027 and 2 GW online in 2027. It says vendor equipment financing, which need not be loans only."
+  },
+  "e25.state": {
+   "mark": "wrong",
+   "why": "The step of 16 March 2026 is as Nscale's release gives it, but it is not the latest: on 9 December 2026 Nscale began a managed ramp-down of work at Monarch because project financing is not secured. It should read: was followed on 2026-12-09: Nscale, which bought the campus in March 2026 and then set two gigawatts for the first half of 2028, began pausing work there until it has project financing, which it expects in the first quarter of 2027. Page, which quotes Nscale's statement: https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/"
+  },
+  "e26": {
+   "mark": "right",
+   "why": "The release says so; Dynamis is a packager of mobile turbines, not a data center."
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": "The turbines were booked in the second quarter and the gearboxes and generators in the third; one look found no change to this order."
+  },
+  "e27": {
+   "mark": "right",
+   "why": "The slides give USD 8.0 billion and 3.3 times; USD 6,790 million of orders over USD 2,053 million of equipment revenue is 3.3. The non-cancellable, non-tradeable slots are INNIO's words, and no last delivery year is named."
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": "The 10-Q gives USD 10.9 billion of unsatisfied performance obligations and about 71% within 24 months."
+  },
+  "e28": {
+   "mark": "right",
+   "why": "MHI's answers of 6 August 2026 say so; the later years are under discussion, not sold."
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": "MHI's answers of 6 November 2026 give 94% and the limited production slots."
+  },
+  "e29": {
+   "mark": "right",
+   "why": "The words are the chief executive's and are about aeroderivatives; 57 were ordered in the third quarter and no delivery year is given for them. The same call gives years for gas turbines in general, not for these."
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": "The transcript says the fourth quarter will be lighter than the second and third; the talk of 3 December 2026 does not speak of these turbines."
+  },
+  "e30": {
+   "mark": "right",
+   "why": "The 10-Q dated 28 October 2026 gives USD 46.4 billion, USD 39.4 billion, 60% and 80%, and speaks of extended lead times in the aeroderivative supply chain; it does not name NovaLT."
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": "The count is at 30 September 2026 for the whole company. Note: on 13 December 2026 Baker Hughes agreed to sell an oilfield business, which does not touch this count."
+  },
+  "e31": {
+   "mark": "right",
+   "why": "The brochure says 8 units, 400 MW and 12 months between equipment order and delivery for an artificial intelligence company it does not name."
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": "The site says 180+ packages booked and gives no delivery year."
+  },
+  "e32": {
+   "mark": "right",
+   "why": "Bloom's release of 5 February 2026 gives about USD 20 billion in all and about USD 6 billion of product."
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": "The release of 22 October 2026 raises the year's guidance and gives no backlog figure."
+  },
+  "e33": {
+   "mark": "right",
+   "why": "The release of 30 June 2026 calls it a framework raised from USD 5 billion to 25 billion; it names no plant, no customer and no sum spent."
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": "The 10-Q gives USD 71.6 million as Bloom's own total commitment to the fund joint ventures at 30 September 2026; that count covers ventures inside and outside Brookfield's AI fund."
+  },
+  "e34": {
+   "mark": "right",
+   "why": "The bank's page says so; 17 February 2026 is the page's day, not the day the financing closed."
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": "The page speaks of the closing of the financing and gives no interest rate."
+  },
+  "e35": {
+   "mark": "right",
+   "why": "The release of 13 October 2026 says up to 1.6 GW through 2034, with a first 190 MW for delivery beginning in 2027."
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": "The first delivery is still ahead and one look found nothing later from either company."
+  },
+  "e36": {
+   "mark": "right",
+   "why": "The bulletin of 26 June 2026 says so: a 250 MW gas plant in Licking County, 116 MW of batteries given in a separate sentence, Will-Power OH, LLC as builder, no connection to the grid, and Sidecat, LLC, an affiliate of Meta, as user."
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": "The 10-Q of 2 November 2026 gives 340 MW, the second half of 2028 and the permit condition, and does not say what the 340 MW counts."
+  },
+  "e37": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e43": {
+   "mark": "right",
+   "why": "The dates move for \"any Force Majeure Event or Tenant Delay\", and Exhibit K is blacked out whole. Note: section 33 defines force majeure only for the time after the commencement date; before it the meaning is left to the work letter."
+  },
+  "e43.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e46": {
+   "mark": "right",
+   "why": "As the 10-Q sums up the lease; no late utility is named in it."
+  },
+  "e46.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e48": {
+   "mark": "right",
+   "why": "The risk passage says so; it names no campus and no lease, and no late utility in this sentence, though the passage before it lists utility approvals among the causes of delay."
+  },
+  "e48.state": {
+   "mark": "right",
+   "why": "No later filing opened takes it back."
+  },
+  "e49": {
+   "mark": "right",
+   "why": ""
+  },
+  "e49.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e50": {
+   "mark": "right",
+   "why": "The risk passage says so of its leases in general, naming no campus. Note: elsewhere it says the River Bend lease lets the customer leave for certain breaches of the lease or the power contract."
+  },
+  "e50.state": {
+   "mark": "right",
+   "why": "The words of the year's report; nothing in it takes them back."
+  },
+  "e51": {
+   "mark": "right",
+   "why": ""
+  },
+  "e51.state": {
+   "mark": "right",
+   "why": "As the yearly report says. Note: it also says the amendment put two of the four halls under a new lease with a CoreWeave subsidiary on substantially the same terms, and that the building has been in operation since late 2025."
+  },
+  "e52": {
+   "mark": "right",
+   "why": ""
+  },
+  "e52.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e53": {
+   "mark": "right",
+   "why": "The 10-Q says damages capped at 5% of total contract value for late delivery and nothing on extra time or a utility. It is a contract for computing, not a lease."
+  },
+  "e53.state": {
+   "mark": "right",
+   "why": "No change to this contract is on file. Note: on 23 December 2026 WhiteFiber said it may seek to unwind some computing contracts not yet deployed, without naming any; this one is due to start in the second quarter of 2027."
+  },
+  "e54": {
+   "mark": "right",
+   "why": ""
+  },
+  "e54.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e55": {
+   "mark": "right",
+   "why": "rewritten word for word as the second reader gave it in the last round (session 42051); the editor counted the contract's schedule again, 10 x 30 + 2 x 30 + 2 x 25 = 410 MW. The sum is done right (306,598,756.47 / 350 = 0.88), but two things are left out. The price buys more than turbines: section 2.1 and schedules 2.1(a) and 2.1(b) of the contract add two water treatment plants, switchgear, black start generators, gas and fuel gear, piping, cables and stocks. And the contract itself rates the machines higher than the bureau does: twelve at 30 MW and two at 25 MW, 410 MW in all, which makes USD 0.75 million a megawatt and is the measure e37 uses. It should read: \"New Fortress sold the island's power authority 14 used mobile gas turbines where they stood at two plants in Puerto Rico, with their water plants, switchgear, pipes and stocks, for USD 306.6 million: about USD 0.75 million a megawatt at the contract's own ratings, 410 MW in all (computed).\" Page: https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf"
+  },
+  "e55.state": {
+   "mark": "right",
+   "why": "rewritten word for word as the second reader gave it in the last round (session 42051); the editor counted the contract's schedule again, 10 x 30 + 2 x 30 + 2 x 25 = 410 MW. What followed is right (4 of 14 running, 2 out of service, 8 in forced outage), but the event it repeats is not right as it stands: see e20. With e20 put right, this should read: \"The energy bureau counts them at about 25 MW each, which would make it USD 0.88 million a megawatt (computed). The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes.\" The page stays the bureau's order."
+  },
+  "e56": {
+   "mark": "right",
+   "why": "The 10-K says a total of USD 142.0 million as equitable adjustment for the early termination, and 350 MW in less than 180 days. Note: it is a settlement and not a price for the plant, and USD 67.2 million of it pays bills the customer already owed."
+  },
+  "e56.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e57": {
+   "mark": "right",
+   "why": "The 10-Q says ten mobile turbines, up to 300 MW, five years, delivery from the fourth quarter of 2026 to the first of 2027, and damages if the customer ends it early; it does not say new or used, and gives no rent."
+  },
+  "e57.state": {
+   "mark": "right",
+   "why": "The 10-Q of 16 November 2026 still expects these deliveries, and the one later 8-K is about another plant."
+  },
+  "e58": {
+   "mark": "right",
+   "why": ""
+  },
+  "e58.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e59": {
+   "mark": "right",
+   "why": ""
+  },
+  "e59.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e60": {
+   "mark": "right",
+   "why": ""
+  },
+  "e60.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e61": {
+   "mark": "right",
+   "why": "The 8-K of 12 February 2026 says over 500 MW, in whole or in part, for convenience, 30 days' notice and 50% of the rent left on the machines given back. Note: only while the customer is not in default."
+  },
+  "e61.state": {
+   "mark": "right",
+   "why": "As the table says. Note: it does not say whether the 30 days' notice still stands."
+  },
+  "e62": {
+   "mark": "right",
+   "why": "The 10-K gives 25 years for the turbines and 30,000 fired hours for the cores. These are book lives, not a resale value."
+  },
+  "e62.state": {
+   "mark": "right",
+   "why": "The policy of the year's report."
+  },
+  "e63": {
+   "mark": "right",
+   "why": "The 10-Q gives USD 483.2 million, turbines mostly, held for lease, and a stepped-up cost. Note: it is the cost of a whole firm, paid in cash and shares with liabilities and a customer relationship of USD 15.7 million in it, so it is not a price for the machines; no megawatts found."
+  },
+  "e63.state": {
+   "mark": "right",
+   "why": "The deal closed on 16 March 2026; the later quarter only cut the cost by USD 1.1 million from escrow, which is in the figure."
+  },
+  "e64": {
+   "mark": "right",
+   "why": ""
+  },
+  "e64.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e65": {
+   "mark": "right",
+   "why": "The prospectus of 9 June 2026 says so; it is the maker's own claim."
+  },
+  "e65.state": {
+   "mark": "right",
+   "why": "As the prospectus says."
+  },
+  "e66": {
+   "mark": "right",
+   "why": "The page says so in these words; it is the seller's own claim and names no plant that has done it."
+  },
+  "e66.state": {
+   "mark": "right",
+   "why": "As the page says today."
+  },
+  "e67": {
+   "mark": "right",
+   "why": "The page says so in these words; it is the seller's own claim and names no plant that has done it."
+  },
+  "e67.state": {
+   "mark": "right",
+   "why": "As the page says today."
+  },
+  "e68": {
+   "mark": "right",
+   "why": "The page says the policy mirrors the contract's damages and extra-time terms as closely as possible, lists excluded causes without naming them, and has no word on a utility or the grid. Note: it also speaks of a waiting period and of a part of the loss the contractor keeps, so it need not pay all that is owed."
+  },
+  "e68.state": {
+   "mark": "right",
+   "why": "As the page says today."
+  },
+  "e69": {
+   "mark": "right",
+   "why": "The page says this cover pays only owners and only for insured physical loss or damage; that a late grid with nothing broken falls outside follows from it and is the cell's own step."
+  },
+  "e69.state": {
+   "mark": "right",
+   "why": "As the page says today."
+  },
+  "e70": {
+   "mark": "right",
+   "why": ""
+  },
+  "e70.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e71": {
+   "mark": "right",
+   "why": "The sum is right (288,592 / 368,799 = 0.78). The loss is on a series of deals and not on the machines alone, as the cell says."
+  },
+  "e71.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e72": {
+   "mark": "right",
+   "why": "The price, the option and the 30 MW are as the contract gives them. Note: the same price also covers taking down three other units on the site (section 7.11(c)), and the contract does not say whether the three offered were used; it is an offered price and no sale."
+  },
+  "e72.state": {
+   "mark": "right",
+   "why": "As the authority's answers of 10 September 2026 say. Note: they call the tendered machines \"three replacement TM2500 units\" and do not say which generation."
+  },
+  "e73": {
+   "mark": "right",
+   "why": ""
+  },
+  "e73.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e74": {
+   "mark": "right",
+   "why": ""
+  },
+  "e74.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e75": {
+   "mark": "right",
+   "why": ""
+  },
+  "e75.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e76": {
+   "mark": "right",
+   "why": "Right; the slide's words are 'PGE partnered with GridCARE to uncover more than 80MW'."
+  },
+  "e76.state": {
+   "mark": "right",
+   "why": "No page read says the 80 MW arrived. Canary Media (2025) says PGE used the software and that Aligned's battery is the first project to come of it."
+  },
+  "e77": {
+   "mark": "right",
+   "why": ""
+  },
+  "e77.state": {
+   "mark": "right",
+   "why": "One search found no page that says it runs; the plan was a start in the second half of 2026."
+  }
+ }
+}

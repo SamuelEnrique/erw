@@ -425,32 +425,42 @@
   {
    "gap": "",
    "date": "2024-03-15",
-   "what": "New Fortress sold 14 used mobile gas turbines of about 25 MW each, where they stood at two plants in Puerto Rico, to the island's power authority for USD 306.6 million: about USD 0.88 million a megawatt (computed).",
+   "what": "New Fortress sold the island's power authority 14 used mobile gas turbines where they stood at two plants in Puerto Rico, with their water plants, switchgear, pipes and stocks, for USD 306.6 million: about USD 0.75 million a megawatt at the contract's own ratings, 410 MW in all (computed).",
    "kind": "agreement with a buyer or a supplier",
    "parties": "New Fortress Energy; Puerto Rico Electric Power Authority",
    "law": false,
    "rank": 1,
-   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
-   "title": "Puerto Rico Energy Bureau, order of August 2026 on the temporary turbines, case NEPR-MI-2024-0005",
-   "said": "The TM2500 units were originally deployed as part of the federal emergency generation mission following Hurricane Fiona ... PREPA acquired fourteen (14) of the TM2500 turbine-generator units ... each rated at approximately 25 MW for an aggregate purchase price of$306,598,756.47",
-   "publisher": "Puerto Rico Energy Bureau",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf",
+   "title": "Asset purchase agreement of 15 March 2024, exhibit C in case NEPR-AP-2024-0001",
+   "said": "The aggregate purchase price payable by Buyer to Seller for the Acquired Assets shall be an amount equal to Three Hundred Six Million, Five Hundred Ninety Eight Thousand, Seven Hundred and Fifty Six Dollars and 47/100 Dollars ($306,598,756.47) ... Schedule 2.1(a) Power Generating Equipment I. San Juan6 No. Equipment Identifying Information (if available) Gas Turbines Ten (10) General Electric (GE) Package Engine ISO Rating (MW)78 TM2500 Gas Turbines (GTs) ... Two (2) General Electric (GE) TM2500 7251610 557-259 30 2. Gen 6 Gas Turbines (GTs) TP-08 557-121 30 3. Two (2) General Electric (GE) TM2500 TM49 481-559 25 4. Gen 4 Gas Turbines (GTs) TM51 481-718 25 Demineralized Water Plant",
+   "publisher": "Puerto Rico Electric Power Authority, in a filing with the Puerto Rico Energy Bureau",
    "computed": [
     {
      "figure": "306.6",
      "how": "306,598,756.47 / 1000000"
     },
     {
-     "figure": "0.88",
-     "how": "306,598,756.47 / (14 * 25) / 1000000"
+     "figure": "410",
+     "how": "10 * 30 + 2 * 30 + 2 * 25"
+    },
+    {
+     "figure": "0.75",
+     "how": "306,598,756.47 / (10 * 30 + 2 * 30 + 2 * 25) / 1000000"
     }
    ],
    "state": {
     "is": "followed",
     "date": "2026-08-28",
-    "what": "The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes.",
+    "what": "The energy bureau counts them at about 25 MW each, which would make it USD 0.88 million a megawatt (computed). The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes.",
     "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
-    "said": "LUMA's Daily Generation Availability Report, as ofAugust 28, 2026, shows that only 4 out of 14 units are in operation. This report also shows 2 units as \"out of service\" and 8 units as \"forced outage\".",
-    "publisher": "Puerto Rico Energy Bureau"
+    "said": "PREPA acquired fourteen (14) of the TM2500 turbine-generator units ... each rated at approximately 25 MW for an aggregate purchase price of$306,598,756.47 ... LUMA's Daily Generation Availability Report, as ofAugust 28, 2026, shows that only 4 out of 14 units are in operation. This report also shows 2 units as \"out of service\" and 8 units as \"forced outage\".",
+    "publisher": "Puerto Rico Energy Bureau",
+    "computed": [
+     {
+      "figure": "0.88",
+      "how": "306,598,756.47 / (14 * 25) / 1000000"
+     }
+    ]
    }
   },
   {

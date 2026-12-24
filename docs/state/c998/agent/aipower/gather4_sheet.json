@@ -1,0 +1,1061 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Beebop: what it does in the niche: Software that pools spare power at industrial sites near a datacenter, so that the grid operator can connect it without waiting for a new line. (as of 2026-12-24)",
+   "url": "https://beebop.ai/solutions/data-centers",
+   "said": "Spare capacity at neighboring sites lets your grid operator approve your connection without waiting for new transmission lines. ... Beebop pools the spare capacity from these sites and shapes it into one bankable asset"
+  },
+  {
+   "id": "c1.status",
+   "claim": "Beebop: is Private, today",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Beebop: its named investors include Left Lane Capital, Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures, Contrarian Ventures",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Beebop: its latest funding round is Series A, USD 20 million, 2026-12-10, from Left Lane Capital led, with Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures and Contrarian Ventures",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down."
+  },
+  {
+   "id": "c2.role",
+   "claim": "PowerChampions: what it does in the niche: A group that brings independent generator service firms and electrical contractors under one name, and gives them national expertise, capital and support. It serves backup power. It is not a maker of machines, and its page tells of no plant that powers a datacenter. (as of 2026-12-24)",
+   "url": "https://www.power-champions.com/",
+   "said": "We unite independent generator service providers and electrical contractors under one trusted banner ... plays a critical role in delivering backup power ... Our partnership model preserves your brand and leadership, while providing access to national expertise, capital and operational support."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-10: EIA's Form EIA-860 is a mandatory yearly census of every existing and planned power plant in the United States whose generators add up to 1 megawatt or more on the nameplate.",
+   "url": "https://www.eia.gov/electricity/annual/pdf/tech_notes.pdf",
+   "said": "The Form EIA-860 is a mandatory annual census of all existing and planned electric generating facilities in the United States with a total generator nameplate capacity of 1 or more megawatts. The survey is used to collect data on existing power plants and 10-year plans for constructing new plants"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"EIA's Form EIA-860 is a mandatory yearly census of every existing and planned power plant in the United States whose generators add up to 1 megawatt or more on the nameplate.\" is still open as of 2026-12-22: EIA's page for the monthly list, released that day, keeps the same 1 megawatt line and calls the list an estimate, made from the surveys together with EIA's own research of new units.",
+   "url": "https://www.eia.gov/electricity/data/eia860m/",
+   "said": "existing and proposed generating units at electric power plants with 1 megawatt or greater of combined nameplate capacity. EIA estimates the current and near-term unit inventory of electric power generating capacity by integrating the information on these surveys along with ongoing EIA research of new units."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-24: EIA's notes, undated and read on 24 December 2026, say the monthly Form EIA-860M goes to plants that already report on the yearly form, and that a new unit's owner is added 12 months before the unit is expected to start. The frame rests on the plans told in the last yearly form.",
+   "url": "https://www.eia.gov/electricity/monthly/pdf/technotes.pdf",
+   "said": "collects data on the status of proposed new generators or changes to existing generators for plants that report on Form EIA‐860. The Form EIA‐860M has a rolling frame based upon planned changes to capacity as reported on the previous Form EIA‐860. Respondents are added to the frame 12 months prior to the expected effective date for all new units"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"EIA's notes, undated and read on 24 December 2026, say the monthly Form EIA-860M goes to plants that already report on the yearly form, and that a new unit's owner is added 12 months before the unit is expected to start. The frame rests on the plans told in the last yearly form.\" is still open as of 2026-12-22: EIA says of the monthly list it released that day that making it sometimes needs data from the yearly form.",
+   "url": "https://www.eia.gov/electricity/data/eia860m/",
+   "said": "creating this monthly estimate sometimes requires the use of data submitted on the annual EIA-860"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-03-06: EIA said that many backup generators above its 1 megawatt line are reported inconsistently or left out of its yearly census of power plants, with significant gaps in the data as the result.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-06/pdf/2026-04458.pdf",
+   "said": "While the EIA-860 typically ... includes backup generators exceeding ... the 1 MW threshold, many are ... inconsistently reported or omitted due ... to capacity limitations or intermittent ... operation, resulting in significant data ... gaps."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"EIA said that many backup generators above its 1 megawatt line are reported inconsistently or left out of its yearly census of power plants, with significant gaps in the data as the result.\" is done, and nothing later changed it: The White House budget office approved the new form on 13 November 2026, to run to 30 November 2029. It is a voluntary form kept on standby, by which EIA may take lists of generators from the states' air permit offices.",
+   "url": "https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202607-1905-002",
+   "said": "EIA-860S: Voluntary State Level Generator Air Permit Inventory Report ... Approved without change ... 11/13/2026 ... 11/30/2029 ... The EIA-860S is an annual voluntary standby form. This form will enable the acquisition of power generator data from all 50 states"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2025-07-02: By the word of Memphis' chamber of commerce, the 15 permanent gas turbines that Shelby County's health department permitted for xAI are only a second backup, behind its batteries.",
+   "url": "https://memphischamber.com/blog/press-release/greater-memphis-chamber-commends-shelby-county-health-departments-approval-of-xais-environmentally-advanced-backup-power-system/",
+   "said": "approving the construction permit for xAI’s fifteen permanent natural gas turbines ... These fifteen permanent units will serve only as a secondary backup to xAI’s primary emergency power source ... their advanced battery pack system."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"By the word of Memphis' chamber of commerce, the 15 permanent gas turbines that Shelby County's health department permitted for xAI are only a second backup, behind its batteries.\" was followed on 2026-10: A report that Earthjustice published gives the turbines another use: it says Colossus 1 has since been connected to the grid, and that the turbines left there now supplement grid power and serve demand response.",
+   "url": "https://earthjustice.org/wp-content/uploads/2026/10/the-ai-gas-rush-risks-of-byop_full-report-with-cover.pdf",
+   "said": "Colossus 1 was originally powered by on -site mobile turbines, but has since received grid interconnection, a nd its remaining turbines are now used to supplement grid power and for demand response."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-03-11: Mississippi issued the air permit for xAI's permanent gas plant at Southaven, of about 1.2 GW, on 11 March 2026, by the company's own fact sheet. The undated sheet says the plant is still being built.",
+   "url": "https://memphistn.gov/wp-content/uploads/2026/10/SpaceXAI-Memphis-Fact-Sheet-8.17.pdf",
+   "said": "In Southaven, permanent generation is being built ... The permanent electrical plant, generating about 1.2 gigawatts, received its Prevention of Significant Deterioration permit from Mississippi on March 11, 2026"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Mississippi issued the air permit for xAI's permanent gas plant at Southaven, of about 1.2 GW, on 11 March 2026, by the company's own fact sheet. The undated sheet says the plant is still being built.\" was followed on 2026-04-09: The NAACP and two other groups appealed the permit, which went to xAI's affiliate MZX Tech. They say it allows 41 turbines, in a plant that would power the Colossus 2 data center.",
+   "url": "https://www.selc.org/press-release/groups-appeal-air-permit-for-xais-personal-power-plant-in-north-mississippi/",
+   "said": "on behalf of the NAACP, Young Gifted & Green, and the Safe and Sound Coalition, filed an appeal challenging the Mississippi Department of Environmental Quality’s decision to issue an air permit to xAI’s affiliate company, MZX Tech. ... The permit allows xAI to operate 41 polluting methane gas turbines ... The power plant would provide electricity to the tech company’s massive Colossus 2 data center"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2025-02-20: Bloom said about 75 MW of its fuel cells were running at Equinix data centers in February 2025 and another 30 MW were being built. They add to the grid's power at 19 data centers in six states; they do not replace it.",
+   "url": "https://www.bloomenergy.com/news/bloom-energy-expands-data-center-power-agreement-with-equinix-surpassing-100mw/",
+   "said": "With approximately 75MW already operational and another 30MW under construction ... Our fuel cells are supplementing grid power at 19 Equinix IBX data centers in six states with cleaner and reliable onsite power"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Bloom said about 75 MW of its fuel cells were running at Equinix data centers in February 2025 and another 30 MW were being built. They add to the grid's power at 19 data centers in six states; they do not replace it.\" is done, and nothing later changed it: The count is of that day, by the maker's own word.",
+   "url": "https://www.bloomenergy.com/news/bloom-energy-expands-data-center-power-agreement-with-equinix-surpassing-100mw/",
+   "said": "SAN JOSE, Calif., February 20, 2025"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-10: A report that Earthjustice published says Vantage's VA2 data center in Loudoun County, Virginia runs on a gas plant of its own: 132 MW of simple-cycle turbines. It puts their use at about 70% of capacity in 2025, an estimate its authors drew from emissions and hours of operation.",
+   "url": "https://earthjustice.org/wp-content/uploads/2026/10/the-ai-gas-rush-risks-of-byop_full-report-with-cover.pdf",
+   "said": "The Vantage VA2 data center in Loudoun County, Virginia ... Data from operational BTM gas plants supports th ese assumptions . For example, the Vantage VA2 facility in Ashburn, VA ... which is a data center behind -the-meter gas plant with 132 MW of SCGTs ... operated at a capacity factor of approximately 70% in 2025 ... While no direct capacity factor or energy generation totals are reported for the Vantage VA2 facility, we estimated the capacity factor to be 68 -73% in 2025 based on the reported NO emissions, PM emissions, emissions factors, and x 2.5 hours of operation."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"A report that Earthjustice published says Vantage's VA2 data center in Loudoun County, Virginia runs on a gas plant of its own: 132 MW of simple-cycle turbines. It puts their use at about 70% of capacity in 2025, an estimate its authors drew from emissions and hours of operation.\" is still open as of 2026-10: The report says Vantage plans to use the turbines as a bridge and to remove them once the site has its grid connection.",
+   "url": "https://earthjustice.org/wp-content/uploads/2026/10/the-ai-gas-rush-risks-of-byop_full-report-with-cover.pdf",
+   "said": "plans to use their gas turbines as bridge power, and remove them once they receive grid interconnection."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11-30: Solaris, which owns and runs gas turbines for data centers, claims a record of more than 99.9% uptime for AI loads over several years. Its slide names no site and no period.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Multi-Year Track Record Proven Reliability 99.9%+ uptime for AI loads"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Solaris, which owns and runs gas turbines for data centers, claims a record of more than 99.9% uptime for AI loads over several years. Its slide names no site and no period.\" is still open as of 2026-11-30: The same slides say the reliability was proven at several data centers, again without naming one.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Proven reliability across multiple data centers"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-09: Solaris signed a seven-year agreement in September 2026 to run and maintain about 400 MW of generation that a customer of its own already owns. The report names neither the customer nor the site.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "In September 2026, we signed a new 7-year operating and maintenance agreement to manage approximately 400 MW of generation capacity owned by an existing customer."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Solaris signed a seven-year agreement in September 2026 to run and maintain about 400 MW of generation that a customer of its own already owns. The report names neither the customer nor the site.\" is still open as of 2026-11-30: Solaris' slides list the agreement among its news as signed. They give no day on which the work starts.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "New Operating & Maintenance Contract Signed - Executed a 7-year agreement to manage approximately 400 MW of generation owned by an existing customer"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-08-10: Amazon said its planned data center campus in Pecos County, Texas is to run on new generation on the site and is designed to move to the grid as connection timelines allow. It gives no megawatts and names no power company.",
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
+   "said": "Our new planned data center campus in Pecos County does just that: It's powered by new on-site generation that won't raise electricity costs for Texas families and is designed to transition to grid-connected service as interconnection timelines allow."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Amazon said its planned data center campus in Pecos County, Texas is to run on new generation on the site and is designed to move to the grid as connection timelines allow. It gives no megawatts and names no power company.\" is still open as of 2026-12-24: Texas' register of building projects, read that day, lists a new data center building in Pecos County owned by Amazon Data Services, with a start on 1 August and completion on 1 December 2026. It says nothing about power.",
+   "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026026954",
+   "said": "PECOS COUNTY DATA CENTER ... Start Date: 8/1/2026 Completion Date: 12/1/2026 ... New data center building. ... AMAZON DATA SERVICES, INC"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2025-09-17: South Carolina gave Valara, a unit of NorthMark Strategies, an air permit for 24 gas generators of 2,103 kilowatts each, 50,472 kilowatts in all (computed), to make power on the site of its data center in Spartanburg.",
+   "url": "https://des.sc.gov/community/community-engagement/environmental-sites-projects/valara-holdings-high-performance-compute-center",
+   "said": "Valara Holdings High Performance Compute Center (also referred to as \"Valara\" or by its parent company, \"NorthMark Strategies\") is a data center located in Spartanburg, S.C. ... on Sept. 17, 2025. This permit was for the installation and operation for onsite electricity generated by 24 permanent natural gas─fired 2103 kW generators",
+   "computed": [
+    {
+     "figure": "50,472",
+     "how": "24 * 2103"
+    }
+   ]
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"South Carolina gave Valara, a unit of NorthMark Strategies, an air permit for 24 gas generators of 2,103 kilowatts each, 50,472 kilowatts in all (computed), to make power on the site of its data center in Spartanburg.\" was followed on 2026-04-21: The state added 21 temporary gas generators of 1,500 kilowatts to the permit. They may not run while the permanent ones do, nor stay longer than six months.",
+   "url": "https://des.sc.gov/community/community-engagement/environmental-sites-projects/valara-holdings-high-performance-compute-center",
+   "said": "On April 21, 2026, this permit (CP-50000316) was amended to include 21 temporary natural gas─fired 1500 kW generators. These generators are not allowed to operate when the permanent generators are in operation and cannot remain on site longer than six months."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-09-18: South Carolina permitted Valara to build and run 11 simple-cycle gas turbines at its data center in Spartanburg, about six months after it applied. The state's page does not give their megawatts.",
+   "url": "https://des.sc.gov/community/community-engagement/environmental-sites-projects/valara-holdings-high-performance-compute-center",
+   "said": "On Sept. 18, 2026, the S.C. Department of Environmental Services’s (SCDES) Bureau of Air Quality (BAQ) approved a Synthetic Minor Air Construction Permit for Valara Holdings, LLC, to construct and operate 11 simple cycle combustion turbines. ... On March 4, 2026, Valara submitted an application to SCDES for a second Synthetic Minor Air Construction Permit."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"South Carolina permitted Valara to build and run 11 simple-cycle gas turbines at its data center in Spartanburg, about six months after it applied. The state's page does not give their megawatts.\" is still open as of 2026-10-16: The Southern Environmental Law Center, for two groups, asked South Carolina's administrative court to review the permit. The filing asks that Valara be kept from going on with its turbines unless the state issues a corrected permit.",
+   "url": "https://www.selc.org/press-release/selc-appeals-valara-air-permit-approval/",
+   "said": "October 16, 2026 ... filed a Request for Contested Case Hearing in the South Carolina Administrative Law Court ... Sent on behalf of Concerned Citizens of Spartanburg County and the Southern Alliance for Clean Energy ... The filing requests an order remanding the permit to DES and prohibiting Valara from continuing construction on its gas turbines unless DES issues a corrected permit following lawful public comment."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2025-10-15: The Texas agency set out the grounds for a draft of the first federal operating permit for the gas turbines and backup diesels of the Longhorn Data Center at Abilene, Taylor County. It describes the site as it will be at full buildout, and does not say how much is built or runs.",
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sob.pdf",
+   "said": "Site Name: Longhorn Data Center ... Nearest City: Abilene County: Taylor Permit Number: O4721 Project Type: Initial Issuance ... the legal and factual basis for the draft permit conditions ... Prepared on: October 15, 2025 ... The process description provided below is based on the full buildout of the facility. The simple-cycle turbines will be fueled by pipeline-quality natural gas. ... Additionally, the diesel backup generators, floating roof diesel tank, and belly tanks will be located onsite for emergency purposes."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"The Texas agency set out the grounds for a draft of the first federal operating permit for the gas turbines and backup diesels of the Longhorn Data Center at Abilene, Taylor County. It describes the site as it will be at full buildout, and does not say how much is built or runs.\" was followed on 2026-01-16: The agency issued the permit to the Abilene Data Center Campus Master Association on 16 January 2026. It allows the site to operate, and does not tell what runs.",
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sop.pdf",
+   "said": "A FEDERAL OPERATING PERMIT IS HEREBY ISSUED TO Abilene Data Center Campus Master Association AUTHORIZING THE OPERATION OF Longhorn Data Center ... Permit No: O4721 Issuance Date: January 16, 2026"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-09-21: The groups suing Vantage and VoltaGrid allege that the Rogers Road data center campus in San Antonio began to run on its diesel backup generators as main power before its gas plant was finished. It is the complaint's claim, not a court's finding.",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/09/Lawsuit-against-Vantage-Voltagrid-data-centers-9.21.26.pdf",
+   "said": "5207 Rogers Road, San Antonio, Texas 78251 ... they also began operating the Rogers Road data center campus by running the diesel backup generators as a primary power source. This is strictly forbidden ... failed to deter Defendants from operating even before construction of the power plant was complete."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"The groups suing Vantage and VoltaGrid allege that the Rogers Road data center campus in San Antonio began to run on its diesel backup generators as main power before its gas plant was finished. It is the complaint's claim, not a court's finding.\" is still open as of 2026-09-21: The suit asks the federal court to hold that the sites needed the stricter permit; the page tells of no ruling.",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/09/Lawsuit-against-Vantage-Voltagrid-data-centers-9.21.26.pdf",
+   "said": "Defendants have constructed and/or are constructing major emitting sources of criteria pollutants without required major New Source Review preconstruction permits."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-11-02: Williams expects USD 2,018 million of future payments from its power projects in service, of which Socrates South, placed in service that quarter, is the one its lease note names: USD 51 million in the rest of 2026, 205 million a year from 2027 to 2031 and 942 million after. They stand against USD 1 billion, as the filing rounds it, of power plant and gas pipeline together, which the filing does not split, so a full year pays about 20.5% of that cost (computed) before running costs. The payments also cover certain operating and maintenance services; charges for the power generated and the fuel used come on top.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The qualifying nonlease components primarily consist of certain operating and maintenance services. ... Variable lease income primarily consists of usage-based charges for power generated and fuel used during the period ... At September 30, 2026, the gross carrying amount of power generation facilities and associated gas pipeline infrastructure subject to operating leases was $1 billion. At September 30, 2026, future lease payments to be received under operating lease terms related to in-service power projects were as follows: (Millions) 2026 $ 51 2027 205 2028 205 2029 205 2030 205 2031 205 Thereafter 942 Total $ 2,018",
+   "computed": [
+    {
+     "figure": "20.5",
+     "how": "205 / (1 * 1000) * 100"
+    }
+   ]
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Williams expects USD 2,018 million of future payments from its power projects in service, of which Socrates South, placed in service that quarter, is the one its lease note names: USD 51 million in the rest of 2026, 205 million a year from 2027 to 2031 and 942 million after. They stand against USD 1 billion, as the filing rounds it, of power plant and gas pipeline together, which the filing does not split, so a full year pays about 20.5% of that cost (computed) before running costs. The payments also cover certain operating and maintenance services; charges for the power generated and the fuel used come on top.\" is done, and nothing later changed it: From late July 2026, when Socrates South went into service, to 30 September Williams booked USD 35 million of fixed and USD 5 million of variable lease income; the contract runs 10 years with no right to cancel, and the customer may add five.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The related power purchase agreement has an initial noncancellable term of 10 years with an option for the customer to extend the term by an additional five years. ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 (Millions) Lease income - fixed $ 35 $ - $ 35 $ - Lease income - variable 5 - 5 - ... Socrates South was placed into service in late July 2026."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-11-02: Williams expects two more on-site power projects in Ohio to enter service in the second half of 2028, if permits come in time: Socrates the Younger, 340 MW for 10 years, and Neo, 682 MW for 12.5 years. Both contracts are mostly at a fixed price and the customer may extend them; the filing names no customer for either.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The projects are backed by primarily fixed-price power purchase agreements, with options for the customer to extend the term of the agreements. ... The Socrates the Younger project, in Ohio, has a term of 10 years, and Williams expects the project to be placed into service the second half of 2028 and to provide 340 MW of capacity. The Neo project, in Ohio, has a term of 12.5 years, and Williams expects the ... project to be placed into service in the second half of 2028 and to provide 682 MW of capacity. All expected in-service dates assume timely receipt of permits."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Williams expects two more on-site power projects in Ohio to enter service in the second half of 2028, if permits come in time: Socrates the Younger, 340 MW for 10 years, and Neo, 682 MW for 12.5 years. Both contracts are mostly at a fixed price and the customer may extend them; the filing names no customer for either.\" is still open as of 2026-06-26: Ohio's siting board approved Socrates the Younger for the data center of a Meta affiliate.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/41dd5f2",
+   "said": "The Socrates the Younger (STY) Power Generation Facility will operate \"behind-the-meter\" to serve the electric load of an adjacent data center ... Sidecat, LLC, an affiliate of Meta Platforms, Inc. will consume the power generated by the facility."
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-11-30: Solaris's slide on a sample 300 MW project prints totals, not a figure for each year, and gives no return for the 10-year term alone: its 18 to 20% a year counts the 5-year option as used. Spread evenly over the 15 years, the USD 2,025 million of EBITDA is USD 135 million a year, or USD 1,350 million by the end of the first 10 (both computed), against USD 850 million of capital over the whole life, about USD 600 million of it at the start.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Sample Project Scope: ▪ ~$600 million project including 300MW of generation with enhanced scope ... ▪ 10-year term, with 5-year option exercised ... Total Project Capex: ($850mm) ▪ ~18 - 20% unlevered IRR Total Project EBITDA: $2,025mm Total Lifetime Net EBITDA: -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 $1,175mm Project Life in Years Note: Representative of hypothetical project terms and economics.",
+   "computed": [
+    {
+     "figure": "135",
+     "how": "2,025 / 15"
+    },
+    {
+     "figure": "1,350",
+     "how": "2,025 / 15 * 10"
+    }
+   ]
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Solaris's slide on a sample 300 MW project prints totals, not a figure for each year, and gives no return for the 10-year term alone: its 18 to 20% a year counts the 5-year option as used. Spread evenly over the 15 years, the USD 2,025 million of EBITDA is USD 135 million a year, or USD 1,350 million by the end of the first 10 (both computed), against USD 850 million of capital over the whole life, about USD 600 million of it at the start.\" is done, and nothing later changed it: A sample on hypothetical terms, not a plant: energization is gradual, so the first years may earn less than an even share, and the slide puts breakeven about five years or more after the start.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Project enters service with ratable energization; breakeven is reached Illustrative Example around T+5+, with strong free cash flow profile in outer years. Maintenance overhaul cycles begin on a normalized schedule, representing ongoing but predictable capital requirements."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-11-10: An unnamed investment-grade hyperscaler signed a non-binding letter of intent with Fermi America for about 600 MW of powered land, with a USD 200 million prepayment agreement and a USD 15 million early construction agreement ahead of any lease; a sale of steel and building materials for about USD 90 million was still being settled. Fermi warns that the lease may never be signed, and the passages on the prepayment do not say whether the money goes back in that case.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "the Company entered into a non-binding letter of intent with an investment-grade hyperscaler (the \"IG Tenant\") for the delivery of approximately 600 megawatts (\"MW\") of powered land ... These financial and development commitments include (i) a $200 million prepayment agreement and (ii) a $15 million early construction and site development agreement. Additionally, the Company and the IG Tenant are working to finalize an agreement for the sale to the IG Tenant of certain structural steel and building materials for approximately $90 million. ... there is no guarantee that the definitive lease with the IG Tenant will be executed."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"An unnamed investment-grade hyperscaler signed a non-binding letter of intent with Fermi America for about 600 MW of powered land, with a USD 200 million prepayment agreement and a USD 15 million early construction agreement ahead of any lease; a sale of steel and building materials for about USD 90 million was still being settled. Fermi warns that the lease may never be signed, and the passages on the prepayment do not say whether the money goes back in that case.\" was followed on 2026-11-23: Fermi said the amounts due under the customer prepayment agreement had been funded to it; the notice gives no sum and no terms of repayment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm",
+   "said": "the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-08-09: Fermi America signed a lease with a subsidiary of TensorWave for a data center to be built to order at Project Matador. The two rewrote it on 9 October 2026 so that they could move the closing date from 31 October to no later than 31 December; the date passed with no extension, and the lease was terminated on 10 November 2026 under its own terms.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "On August 9, 2026, Fermi Campus 1 LLC (the \"Landlord\"), a wholly owned subsidiary of the Company, entered into a Data Center Lease and Services Agreement (the \"TensorWave Lease\") with TensorWave TEX1, LLC (the \"Tenant\"), a subsidiary of TensorWave Inc., for a build-to-suit data center within Project Matador. On October 9, 2026, the Landlord and the Tenant amended and restated the TensorWave Lease to, among other things, provide that the parties may extend the October 31, 2026 closing date to no later than December 31, 2026. The closing date passed without extension, and on ... November 10, 2026, the TensorWave Lease was terminated in accordance with its terms."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Fermi America signed a lease with a subsidiary of TensorWave for a data center to be built to order at Project Matador. The two rewrote it on 9 October 2026 so that they could move the closing date from 31 October to no later than 31 December; the date passed with no extension, and the lease was terminated on 10 November 2026 under its own terms.\" is done, and nothing later changed it: Fermi's release says both sides terminated the lease and that AMD's credit support for TensorWave ended with it; it gives no reason.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
+   "said": "Fermi and TensorWave have terminated the Data Center Lease and Services Agreement signed in August 2026. The AMD credit support agreement associated with TensorWave is also terminated."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-04-23: Wärtsilä announced an order for a 790 MW off-grid plant of 42 gas engines for a data center being built in Texas: booked in the second quarter of 2026, delivered in 2028 and expected to be fully running in late 2029. The buyer is not named.",
+   "url": "https://www.wartsila.com/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599",
+   "said": "will supply an off-grid energy power solution for a new data center facility under construction in Texas, USA. The 790 MW power plant will operate with 42 Wärtsilä 50SG engines running on natural gas. ... The order was booked as intake by Wärtsilä in Q2 2026. ... The Wärtsilä equipment is scheduled for delivery in 2028, and the plant is expected to become fully operational in late 2029."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Wärtsilä announced an order for a 790 MW off-grid plant of 42 gas engines for a data center being built in Texas: booked in the second quarter of 2026, delivered in 2028 and expected to be fully running in late 2029. The buyer is not named.\" is still open as of 2026-04-23: Ordered, not yet delivered; Wärtsilä called it its fifth data center order in the USA.",
+   "url": "https://www.wartsila.com/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599",
+   "said": "This is Wärtsilä's fifth data center related order in the USA and its first in Texas."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-01-29: Wärtsilä announced an order for 24 gas engines, 429 MW, for a power plant that an unnamed investor-owned utility will own and run to serve a data center in the United States: booked in the first quarter of 2026, with commercial operation planned to begin in late 2028 and early 2029. The release does not say that the plant stands on the data center's own site.",
+   "url": "https://www.wartsila.com/media/news/29-01-2026-wartsila-chosen-for-a-major-u-s-power-plant-project-addressing-critical-energy-demand-driven-by-data-center-development-3711601",
+   "said": "has been awarded an order to supply engines for an American power plant owned and operated by an investor-owned utility. This order is for 24 Wärtsilä 50SG engines delivering an output of 429 MW for a power plant located in the United States, serving a data center. The order was booked by Wärtsilä in Q1 2026. ... with commercial operations planned to commence in late 2028 and early 2029."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Wärtsilä announced an order for 24 gas engines, 429 MW, for a power plant that an unnamed investor-owned utility will own and run to serve a data center in the United States: booked in the first quarter of 2026, with commercial operation planned to begin in late 2028 and early 2029. The release does not say that the plant stands on the data center's own site.\" is still open as of 2026-01-29: Ordered; commercial operation is planned for late 2028 and early 2029.",
+   "url": "https://www.wartsila.com/media/news/29-01-2026-wartsila-chosen-for-a-major-u-s-power-plant-project-addressing-critical-energy-demand-driven-by-data-center-development-3711601",
+   "said": "with commercial operations planned to commence in late 2028 and early 2029."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-06-29: Liberty Energy ordered gas engines from Wärtsilä for EUR 292 million, for a power plant to serve large data centers in the U.S.; delivery to the site is to begin in 2029 and go on through 2030. The release gives no megawatts, so no price a megawatt can be drawn from it.",
+   "url": "https://www.wartsila.com/media/news/29-06-2026-wartsila-secures-new-order-to-power-next-wave-of-ai-driven-data-center-growth-in-the-u-s--3767555",
+   "said": "The €292 million order, expected to be booked by Wärtsilä in Q3 2026, was placed by Denver-based Liberty Energy ... Wärtsilä 34SG engines run on natural gas ... The equipment delivery to site is scheduled to begin in 2029 and continue through 2030."
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Liberty Energy ordered gas engines from Wärtsilä for EUR 292 million, for a power plant to serve large data centers in the U.S.; delivery to the site is to begin in 2029 and go on through 2030. The release gives no megawatts, so no price a megawatt can be drawn from it.\" is still open as of 2026-06-29: Ordered; no day is given for the start of the plant.",
+   "url": "https://www.wartsila.com/media/news/29-06-2026-wartsila-secures-new-order-to-power-next-wave-of-ai-driven-data-center-growth-in-the-u-s--3767555",
+   "said": "The equipment delivery to site is scheduled to begin in 2029 and continue through 2030."
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-07-28: INNIO announced an order for about 1.1 GW of Jenbacher gas engines, more than 200 units, as main on-site power for data center campuses in the United States, booked in the second quarter of 2026. The buyer is not named, and the release says only that deliveries come in phases: it gives no year for them and no day for full running.",
+   "url": "https://www.innio.com/en/news-media/press-releases/innio-wins-1-1-gigawatt-gas-engine-order-for-major-data-center-campus/",
+   "said": "to supply approximately 1.1 gigawatts (GW) of gas engine capacity to a leading developer and operator of mega-scale data center campuses. ... More than 200 INNIO Jenbacher J624 engines are designed to provide resilient, scalable, and efficient on-site power generation throughout the United States. ... to be used entirely for behind-the-meter (BTM) prime power generation. In line with customary confidentiality practices in the data center industry, the developer's name is not disclosed at this time. The 1.1 GW equipment order intake was booked in the second quarter of fiscal year 2026 ... Deliveries are scheduled in phases, providing multi-year revenue visibility."
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"INNIO announced an order for about 1.1 GW of Jenbacher gas engines, more than 200 units, as main on-site power for data center campuses in the United States, booked in the second quarter of 2026. The buyer is not named, and the release says only that deliveries come in phases: it gives no year for them and no day for full running.\" was followed on 2026-10-22: The customer added 620 MW, booked in September 2026, and signed a long-term full maintenance agreement for the first 500 MW.",
+   "url": "https://www.innio.com/en/news-media/press-releases/innio-secures-620-mw-data-center-follow-on-order/",
+   "said": "The 620 MW equipment order was booked in September 2026. ... Separately, the customer has signed a long-term full maintenance agreement covering the first 500 MW of the previously ordered capacity."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-09-17: INNIO took an order from Liberty Energy for 450 MW of gas engines for on-site power at data center projects in North America, to be delivered by 2028. INNIO's release of September left the buyer unnamed; its results of 27 October 2026 name it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm",
+   "said": "450 MW order for next generation data center projects in North America from Liberty Energy - with behind-the-meter power solutions to be delivered by 2028"
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"INNIO took an order from Liberty Energy for 450 MW of gas engines for on-site power at data center projects in North America, to be delivered by 2028. INNIO's release of September left the buyer unnamed; its results of 27 October 2026 name it.\" is still open as of 2026-10-27: On order; delivery is due by 2028, and no day of full running is given.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm",
+   "said": "with behind-the-meter power solutions to be delivered by 2028"
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-01-28: American Intelligence & Power ordered 2 GW of Caterpillar gas generator sets for its Monarch data center campus in West Virginia, to be delivered from September 2026 through August 2027, with all 2 GW online in 2027. The release offers equipment loans from Caterpillar Financial, subject to customary terms.",
+   "url": "https://investors.caterpillar.com/news/news-details/2026/American-Intelligence--Power-Forms-Strategic-Alliance-with-Caterpillar-and-Boyd-CAT-to-Deploy-2-Gigawatts-of-Dedicated-Power-for-Hyperscale-AI-Infrastructure/default.aspx",
+   "said": "Power delivery begins in 2026 with 2 gigawatts (GW) online in 2027 ... AIP Corp has ordered 2 GW of fast-response natural gas generator sets to support the initial phase of Monarch, with deliveries scheduled from September 2026 through August 2027. ... The alliance also includes vendor equipment financing through Caterpillar Financial, subject to customary terms and conditions"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"American Intelligence & Power ordered 2 GW of Caterpillar gas generator sets for its Monarch data center campus in West Virginia, to be delivered from September 2026 through August 2027, with all 2 GW online in 2027. The release offers equipment loans from Caterpillar Financial, subject to customary terms.\" was followed on 2026-03-16: Nscale announced on 16 March 2026 that it had bought the campus, and set two gigawatts of Caterpillar gas generation there for the first half of 2028.",
+   "url": "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory",
+   "said": "March 16, 2026 Share Nscale Acquires the Monarch Compute Campus ... Nscale will deploy Caterpillar G3500 series natural gas generator sets at sufficient scale to achieve two gigawatts of power generation by the first half of 2028"
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-07-29: Dynamis Power Solutions ordered 76 NovaLT16 gas turbines from Baker Hughes, about 1.3 GW, for mobile power at data centers and in oil and gas. The release gives no price, no delivery date and no split between the two uses.",
+   "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Dynamis-Power-Solutions-Awards-Baker-Hughes-Major-Power-Generation-Order-for-Data-Centers-Oil--Gas/default.aspx",
+   "said": "announced Wednesday a major order for 76 NovaLT™16 gas turbines paired with gearboxes and generators powered by BRUSH™ Power Generation - totaling ~1.3GW for hypermobile power generation across a wide range of data center projects and oil & gas applications."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Dynamis Power Solutions ordered 76 NovaLT16 gas turbines from Baker Hughes, about 1.3 GW, for mobile power at data centers and in oil and gas. The release gives no price, no delivery date and no split between the two uses.\" is still open as of 2026-07-29: Ordered; the release says nothing of when the units come.",
+   "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Dynamis-Power-Solutions-Awards-Baker-Hughes-Major-Power-Generation-Order-for-Data-Centers-Oil--Gas/default.aspx",
+   "said": "announced Wednesday a major order for 76 NovaLT™16 gas turbines paired with gearboxes and generators powered by BRUSH™ Power Generation - totaling ~1.3GW for hypermobile power generation across a wide range of data center projects and oil & gas applications."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-10-27: INNIO, maker of Jenbacher gas engines, held a record USD 8.0 billion of equipment orders at the end of September 2026; over the past twelve months it took 3.3 times as much in new equipment orders as it sold. It tells investors that customers take production slots that cannot be cancelled or traded on, and names no last delivery year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/innioq32026earningsprese.htm",
+   "said": "$8.0bn Equipment Order Backlog 1 (+142% YoY) and 3.3x LTM book - to - bill 2 ... LTM book - to- bill is defined as Equipment Order Intake divided by Equipment revenue for the last twelve months. ... Customers commit to capacity well into the future Non - cancellable, non - tradeable slots for high - quality projects"
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"INNIO, maker of Jenbacher gas engines, held a record USD 8.0 billion of equipment orders at the end of September 2026; over the past twelve months it took 3.3 times as much in new equipment orders as it sold. It tells investors that customers take production slots that cannot be cancelled or traded on, and names no last delivery year.\" is done, and nothing later changed it: Its quarterly report counts USD 10.9 billion of work under contract, service included, and expects to book about 71% of it within 24 months of 30 September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067448/inio-20260930.htm",
+   "said": "The amount of unsatisfied performance obligations is $10.9 billion, with approximately 71% of the amount expected to be recognized in the 24 months following September 30, 2026."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-08-06: Mitsubishi Heavy Industries said the gas turbine orders it booked in April to June 2026 are generally due for delivery between 2028 and 2030, and that the projects then under discussion will generally be delivered around 2030 to 2031. The answers are about large turbines for combined cycle plants, a market in which its core U.S. customers are utilities.",
+   "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/qa_20261q.pdf",
+   "said": "In the large frame gas turbine market on which we focus, particularly among our core U.S. utility customers, we are being selective in the projects we contract. ... Q: Do the GTCC projects currently being booked correspond to deliveries around 2031? A: (Nishio) The projects currently under discussion with customers will generally be delivered around 2030 to 2031. However, the projects we are currently booking are scheduled for somewhat earlier delivery. Delivery timing varies by project, but the orders booked in Q1 are generally scheduled for delivery between 2028 and 2030."
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"Mitsubishi Heavy Industries said the gas turbine orders it booked in April to June 2026 are generally due for delivery between 2028 and 2030, and that the projects then under discussion will generally be delivered around 2030 to 2031. The answers are about large turbines for combined cycle plants, a market in which its core U.S. customers are utilities.\" was followed on 2026-11-06: In November it said utilities and independent producers made 94% of its gas turbine orders of 2024 and 2025 and take the vast majority of its limited production slots.",
+   "url": "https://www.mhi.com/finance/library/result/pdf/fy20262q/qa_20262q.pdf",
+   "said": "Looking at our gas turbine order intake in 2024 and 2025 by customer type, utilities and independent power producers (IPPs) accounted for 94% of the total. ... utilities and IPPs account for the vast majority of our limited production slots."
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-10-28: GE Vernova's chief executive said the company is \"sold out so far\" ahead in its aeroderivative turbines, and that orders for them will be lighter in the fourth quarter of 2026 not because demand is softer but because the next free units lie so far in the future. It took orders for 57 of them in the third quarter, says it still has supply, and also uses them in deals where the buyer takes large turbines and grid equipment too. He gave no delivery year.",
+   "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf",
+   "said": "This includes orders for 55 heavy duty units and 57 aeroderivatives. ... Not because the demand is softer, but more because we're now going out so far in the future before we have availability, right. Because we're sold out so far. So that continues to be an attractive market. We continue to have supply, but being very transparent, we're also using the aeroderivatives in strategic partnerships where we also secure heavy duty and Electrification equipment combined."
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"GE Vernova's chief executive said the company is \"sold out so far\" ahead in its aeroderivative turbines, and that orders for them will be lighter in the fourth quarter of 2026 not because demand is softer but because the next free units lie so far in the future. It took orders for 57 of them in the third quarter, says it still has supply, and also uses them in deals where the buyer takes large turbines and grid equipment too. He gave no delivery year.\" is done, and nothing later changed it: He expects fewer of these orders in the fourth quarter than in the second and third.",
+   "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_10282026.pdf",
+   "said": "Fourth quarter aeros will be lighter than the 2Q, 3Q run rate."
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-10-28: Baker Hughes held USD 46.4 billion of work under contract at the end of September 2026, USD 39.4 billion of it in its Industrial & Energy Technology division, and expects to book about 60% of the whole within 2 years and 80% within 5. It warns of longer lead times in the supply of aeroderivative turbines, and gives no last delivery year for its NovaLT turbines.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000035/bkr-20260930.htm",
+   "said": "As of September 30, 2026, the Company expects to recognize revenue of approximately 60%, 80% and 93% of the total remaining performance obligations within 2, 5, and 15 years, respectively ... Continued signs of tightness in the aeroderivative supply chain, including extended lead times, will remain a factor to monitor and manage operationally. ... As of September 30, 2026, RPO totaled $46.4 billion, of which IET totaled $39.4 billion"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"Baker Hughes held USD 46.4 billion of work under contract at the end of September 2026, USD 39.4 billion of it in its Industrial & Energy Technology division, and expects to book about 60% of the whole within 2 years and 80% within 5. It warns of longer lead times in the supply of aeroderivative turbines, and gives no last delivery year for its NovaLT turbines.\" is done, and nothing later changed it: The count is as of 30 September 2026, for the whole company and not for data centers.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000035/bkr-20260930.htm",
+   "said": "As of September 30, 2026, RPO totaled $46.4 billion, of which IET totaled $39.4 billion, Chart totaled $3.6 billion, and OFSE totaled $3.4 billion."
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-12-24: ProEnergy's equipment brochure gives one example of its wait: 8 of its 50 MW turbine sets, 400 MW, for an artificial intelligence company, with 12 months between the order and the delivery. The example names no buyer and gives no year, and says nothing of units ordered now.",
+   "url": "https://www.proenergyservices.com/wp-content/uploads/2025/12/Manufactured-Equipment.pdf",
+   "said": "Power Study Artificial Intelligence Company 8x UNITS 400 MW 12 months between equipment order and delivery ... Deployed and proven worldwide, this 50 MW turbine"
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"ProEnergy's equipment brochure gives one example of its wait: 8 of its 50 MW turbine sets, 400 MW, for an artificial intelligence company, with 12 months between the order and the delivery. The example names no buyer and gives no year, and says nothing of units ordered now.\" is done, and nothing later changed it: Its site counts more than 180 packages booked and gives no delivery year for a new order.",
+   "url": "https://www.proenergyservices.com/solutions/manufactured-equipment/",
+   "said": "180+ Packages Booked"
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-02-05: Bloom Energy put its backlog at about USD 20 billion at the end of 2025, of which about USD 6 billion is for products, that part up about 2.5 times in a year. The release gives no last delivery year.",
+   "url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-with-Record-Full-Year-Revenues/default.aspx",
+   "said": "Total current backlog of ~$20 billion; current product backlog of ~$6 billion, up ~2.5x YoY"
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"Bloom Energy put its backlog at about USD 20 billion at the end of 2025, of which about USD 6 billion is for products, that part up about 2.5 times in a year. The release gives no last delivery year.\" was followed on 2026-10-22: Its results for the third quarter of 2026 lift the year's sales forecast to between USD 4.4 billion and USD 4.6 billion.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
+   "said": "Raises full year 2026 revenue guidance to $4.4 billion - $4.6 billion"
+  },
+  {
+   "id": "e33",
+   "claim": "on 2026-06-30: Brookfield raised from USD 5 billion to USD 25 billion the framework under which it finances Bloom's fuel cell projects for AI sites around the world. It is part of Brookfield's AI Infrastructure Fund, which has a target to put USD 100 billion to work. The release calls it a framework and names no plant, no customer and no sum already spent.",
+   "url": "https://bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/",
+   "said": "Brookfield increases its framework to finance power projects for AI infrastructure - from previously announced $5 billion to $25 billion - a fivefold expansion since October 2025. The increased funding will help grow the fuel cell partnership globally. ... The expanded partnership is part of Brookfield's dedicated AI Infrastructure Fund, which launched in November 2025 with a target to deploy $100 billion."
+  },
+  {
+   "id": "e33.state",
+   "claim": "the event \"Brookfield raised from USD 5 billion to USD 25 billion the framework under which it finances Bloom's fuel cell projects for AI sites around the world. It is part of Brookfield's AI Infrastructure Fund, which has a target to put USD 100 billion to work. The release calls it a framework and names no plant, no customer and no sum already spent.\" was followed on 2026-09-30: Bloom's own commitment to the joint ventures with Brookfield stood at USD 71.6 million; the fund and Brookfield hold the rest.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "said": "The AI Fund and Brookfield hold the remaining ownership interests and serve as the primary beneficiaries ... Our total capital commitment to the Fund JVs as of September 30, 2026 is $71.6 million."
+  },
+  {
+   "id": "e34",
+   "claim": "on 2026-02-17: J.P. Morgan says it was administrative agent and joint lead arranger of the USD 3 billion loan against VoltaGrid's assets, and joint bookrunner of the USD 2 billion of secured notes sold with it, money meant to help roll out more than 4 gigawatts of new power projects by 2028. The bank's page gives no interest rate; the money went to the company, not to one plant.",
+   "url": "https://www.jpmorgan.com/insights/banking/investment-banking/voltagrid-natural-gas",
+   "said": "VoltaGrid recently raised $5 billion to help roll out more than 4 gigawatts of new power projects by 2028. J.P. Morgan played a pivotal role in this financing package, which included $2 billion in senior secured notes and a $3 billion asset-based loan (ABL) facility. The firm acted as administrative agent and joint lead arranger for the ABL facility, as well as joint bookrunner for the notes offering."
+  },
+  {
+   "id": "e34.state",
+   "claim": "the event \"J.P. Morgan says it was administrative agent and joint lead arranger of the USD 3 billion loan against VoltaGrid's assets, and joint bookrunner of the USD 2 billion of secured notes sold with it, money meant to help roll out more than 4 gigawatts of new power projects by 2028. The bank's page gives no interest rate; the money went to the company, not to one plant.\" is done, and nothing later changed it: The financing had closed when the bank wrote.",
+   "url": "https://www.jpmorgan.com/insights/banking/investment-banking/voltagrid-natural-gas",
+   "said": "VoltaGrid recently raised $5 billion"
+  },
+  {
+   "id": "e35",
+   "claim": "on 2026-10-13: American Electric Power signed a sales agreement for up to 1.6 GW of Mainspring's linear generators through 2034 and bought a first 190 MW, for delivery beginning in 2027. Mainspring's release gives no price, for the first part or for the whole.",
+   "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+   "said": "has signed a landmark sales agreement with American Electric Power (AEP), one of North America's largest electric utilities, to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027."
+  },
+  {
+   "id": "e35.state",
+   "claim": "the event \"American Electric Power signed a sales agreement for up to 1.6 GW of Mainspring's linear generators through 2034 and bought a first 190 MW, for delivery beginning in 2027. Mainspring's release gives no price, for the first part or for the whole.\" is still open as of 2026-10-13: 190 MW is bought; the 1.6 GW is an upper limit through 2034.",
+   "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+   "said": "has signed a landmark sales agreement with American Electric Power (AEP), one of North America's largest electric utilities, to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027."
+  },
+  {
+   "id": "e36",
+   "claim": "on 2026-06-26: Ohio's siting board approved Socrates the Younger, a 250 MW gas plant with 116 MW of batteries in Licking County that Will-Power OH, LLC is to build for the data center of a Meta affiliate, with no physical connection to the grid. The board counts the gas plant and the batteries apart.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/41dd5f2",
+   "said": "approved the construction of a 250 megawatt natural gas fired electric generation facility in Licking County. The Socrates the Younger (STY) Power Generation Facility will operate \"behind-the-meter\" to serve the electric load of an adjacent data center and will not be physically connected to the electric power grid. ... Will-Power OH, LLC will construct and operate the power plant ... The project will incorporate 116 MW of battery energy storage ... Sidecat, LLC, an affiliate of Meta Platforms, Inc. will consume the power generated by the facility."
+  },
+  {
+   "id": "e36.state",
+   "claim": "the event \"Ohio's siting board approved Socrates the Younger, a 250 MW gas plant with 116 MW of batteries in Licking County that Will-Power OH, LLC is to build for the data center of a Meta affiliate, with no physical connection to the grid. The board counts the gas plant and the batteries apart.\" was followed on 2026-11-02: Williams' quarterly report gives the project 340 MW of capacity, its own count and not the board's, with no word on what it takes in, and expects it in service in the second half of 2028 if permits come in time.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The Socrates the Younger project, in Ohio, has a term of 10 years, and Williams expects the project to be placed into service the second half of 2028 and to provide 340 MW of capacity. ... All expected in-service dates assume timely receipt of permits."
+  },
+  {
+   "id": "e37",
+   "claim": "on 2026-11-19: The dates in SB Energy's leases for its campus in Pike County, Ohio, move day for day when the utility is late, its draft prospectus says; for a delay that is not excused the tenant may claim damages, rent credits and the right to do the work itself, but may not leave for a missed construction milestone.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Under the leases for the PORTS-Pike Technology Campus, we are subject to specified construction milestones and deadlines, and failure to meet these requirements may entitle the tenant to remedies including liquidated damages, rent credits, and self-help rights. However, the tenant does not have termination rights under the leases for failure to achieve the specified construction milestones. Furthermore, the deadlines are extendable on a day-for-day basis for tenant delays, force majeure events, and utility delays."
+  },
+  {
+   "id": "e37.state",
+   "claim": "the event \"The dates in SB Energy's leases for its campus in Pike County, Ohio, move day for day when the utility is late, its draft prospectus says; for a delay that is not excused the tenant may claim damages, rent credits and the right to do the work itself, but may not leave for a missed construction milestone.\" is done, and nothing later changed it: The dates in SB Energy's leases for its campus in Pike County, Ohio, move day for day when the utility is late, its draft prospectus says; for a delay that is not excused the tenant may claim damages, rent credits and the right to do the work itself, but may not leave for a missed construction milestone.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Under the leases for the PORTS-Pike Technology Campus, we are subject to specified construction milestones and deadlines, and failure to meet these requirements may entitle the tenant to remedies including liquidated damages, rent credits, and self-help rights. However, the tenant does not have termination rights under the leases for failure to achieve the specified construction milestones. Furthermore, the deadlines are extendable on a day-for-day basis for tenant delays, force majeure events, and utility delays."
+  },
+  {
+   "id": "e38",
+   "claim": "on 2026-11-19: The dates in SB Energy's leases for its Milam County campus in Texas do not move when the utility is late, its draft prospectus says; after a long delay the OpenAI tenant may buy the building at fair market value.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Under the leases for the Milam County Data Center, we are subject to similar tenant contractual protections, with the differences that the tenant has buy-out rights (at fair market value) following substantial delays beyond construction deadlines and there are no extensions for utility delays."
+  },
+  {
+   "id": "e38.state",
+   "claim": "the event \"The dates in SB Energy's leases for its Milam County campus in Texas do not move when the utility is late, its draft prospectus says; after a long delay the OpenAI tenant may buy the building at fair market value.\" is done, and nothing later changed it: The right to buy opens only when a building's first data hall is 365 days or more late.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Tenant may only elect to exercise the buy-out option in the event that the first data hall of the applicable data center building is delayed beyond the target delivery date set forth in the applicable lease by 365 days or more."
+  },
+  {
+   "id": "e39",
+   "claim": "on 2026-11-19: For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "If we fail to satisfy the RFS conditions by the applicable target RFS dates, tenant will be entitled to a credit against base rent in an amount equal to one day of base rent per day for the first 90 days of delay, and two days of base rent per day starting on the 91st day of delay, such credits classified as liquidated damages under each lease."
+  },
+  {
+   "id": "e39.state",
+   "claim": "the event \"For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says.\" is done, and nothing later changed it: For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "If we fail to satisfy the RFS conditions by the applicable target RFS dates, tenant will be entitled to a credit against base rent in an amount equal to one day of base rent per day for the first 90 days of delay, and two days of base rent per day starting on the 91st day of delay, such credits classified as liquidated damages under each lease."
+  },
+  {
+   "id": "e40",
+   "claim": "on 2026-11-19: Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, miss deadlines tied to the date 12 months before the first phase's target date, its draft prospectus says; those deadlines move for force majeure and the tenant's own delays, and the utility's are not named.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "each lease requires completion of specified development events ... typically including grid approval, procurement of competitive retail electric service agreements ... by deadlines tied to the date that is 12 months prior to the target commencement date for the first phase of the applicable building, subject to extension for force majeure and tenant delays. If any development event is not timely completed, either party may terminate the applicable lease upon prior written notice."
+  },
+  {
+   "id": "e40.state",
+   "claim": "the event \"Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, miss deadlines tied to the date 12 months before the first phase's target date, its draft prospectus says; those deadlines move for force majeure and the tenant's own delays, and the utility's are not named.\" is done, and nothing later changed it: In the one lease of this kind opened, that of Building 1, the landlord may leave only after showing that it made commercially reasonable efforts to finish the missed step. The list of steps and their dates is blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "said": "If any development event set forth on Exhibit T (each, a “Development Event”) is not completed by the applicable DE Deadline, either party may terminate this Lease upon thirty (30) days’ prior written notice to the other party; provided, however, that Landlord may only exercise such termination right upon demonstrating to Tenant’s reasonable satisfaction that Landlord has used commercially reasonable efforts to complete the applicable Development Event ... EXHIBIT T DEVELOPMENT EVENTS [***]"
+  },
+  {
+   "id": "e41",
+   "claim": "on 2026-08-17: Once a building in Pike County, Ohio, is leased and running, a shortfall of power is the landlord's to bear even when a utility causes it: SB Energy's lease of Building 1 cuts the rent in proportion while it lasts. The number of days after which the tenant may leave is blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "said": "Tenant shall be entitled to an equitable abatement of Base Rent with respect to the Building proportionate to the reduction in usable electrical capacity relative to the IT Capacity required to be made available ... Landlord shall remain responsible for the delivery of the contracted IT Capacity notwithstanding that any such condition arises from the acts or omissions of any third party or utility provider"
+  },
+  {
+   "id": "e41.state",
+   "claim": "the event \"Once a building in Pike County, Ohio, is leased and running, a shortfall of power is the landlord's to bear even when a utility causes it: SB Energy's lease of Building 1 cuts the rent in proportion while it lasts. The number of days after which the tenant may leave is blacked out.\" is done, and nothing later changed it: Before the tenant may leave, a shortfall caused by the grid operator, or by a gas plant's outage beyond the landlord's control, has a count of days of its own; both counts are blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "said": "(iv) any curtailment, interruption, or reduction in electric service or capacity caused by Ohio Power Company dba AEP Ohio (“GridCo”), the RTO, any other grid operator, or governmental authority, (v) any outage, derate, forced outage, scheduled maintenance, or Force Majeure event outside of the reasonable control of Landlord or its Affiliates affecting any on-site or off-site natural gas generation facility ... continues for more than [***] days (or, to the extent such Insufficient Capacity Condition is caused or prolonged by any event or condition of the type described in clauses (iii) through (vi) of the definition of “Excluded Event”, [***] days)"
+  },
+  {
+   "id": "e42",
+   "claim": "on 2026-08-17: SB Energy's lease of Building 1 in Pike County, Ohio, moves the delivery dates for a \"Utility Delay\", but what counts as one stands in an exhibit that is blacked out in the filing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "said": "which dates shall be extended to the extent of any delays resulting from any Force Majeure, Tenant Delay, or Utility Delay."
+  },
+  {
+   "id": "e42.state",
+   "claim": "the event \"SB Energy's lease of Building 1 in Pike County, Ohio, moves the delivery dates for a \"Utility Delay\", but what counts as one stands in an exhibit that is blacked out in the filing.\" is done, and nothing later changed it: SB Energy's lease of Building 1 in Pike County, Ohio, moves the delivery dates for a \"Utility Delay\", but what counts as one stands in an exhibit that is blacked out in the filing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "said": "which dates shall be extended to the extent of any delays resulting from any Force Majeure, Tenant Delay, or Utility Delay."
+  },
+  {
+   "id": "e43",
+   "claim": "on 2026-07-22: SB Energy's amended lease of Building 1 in Milam County, Texas, whose tenant OpenAI stands behind, moves the delivery dates for force majeure and the tenant's own delays and names no other cause. The work letter it leaves the rest to, on a late delivery above all, is blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1028-sx1a3.htm",
+   "said": "Tenant Guarantor: OpenAI Global, LLC ... which dates shall be extended to the extent of any delays resulting from any Force Majeure Event or Tenant Delay. ... That certain Work Letter between Landlord and Tenant attached hereto as EXHIBIT K. ... EXHIBIT K Amended and Restated Work Letter [***]"
+  },
+  {
+   "id": "e43.state",
+   "claim": "the event \"SB Energy's amended lease of Building 1 in Milam County, Texas, whose tenant OpenAI stands behind, moves the delivery dates for force majeure and the tenant's own delays and names no other cause. The work letter it leaves the rest to, on a late delivery above all, is blacked out.\" is done, and nothing later changed it: SB Energy's draft prospectus answers what the filed lease leaves open: under its Milam County leases a late utility gives no extra time.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Under the leases for the Milam County Data Center, we are subject to similar tenant contractual protections, with the differences that the tenant has buy-out rights (at fair market value) following substantial delays beyond construction deadlines and there are no extensions for utility delays."
+  },
+  {
+   "id": "e44",
+   "claim": "on 2026-11-19: OpenAI's affiliate may buy an SB Energy building in Milam County, Texas, once its first data hall is 365 days or more late, which ends the lease; the draft prospectus says the price could be well below what owning the building long would be worth.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "For the Milam County leases, the tenant holds a buy-out option that may become exercisable if delays in meeting applicable RFS conditions persist for 365 days or more, and exercise of such option could result in a transfer of project assets at a price materially below long-term ownership value. ... the lease with respect to such building would terminate upon consummation of the purchase. Tenant may only elect to exercise the buy-out option in the event that the first data hall of the applicable data center building is delayed beyond the target delivery date set forth in the applicable lease by 365 days or more."
+  },
+  {
+   "id": "e44.state",
+   "claim": "the event \"OpenAI's affiliate may buy an SB Energy building in Milam County, Texas, once its first data hall is 365 days or more late, which ends the lease; the draft prospectus says the price could be well below what owning the building long would be worth.\" is done, and nothing later changed it: OpenAI's affiliate may buy an SB Energy building in Milam County, Texas, once its first data hall is 365 days or more late, which ends the lease; the draft prospectus says the price could be well below what owning the building long would be worth.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "For the Milam County leases, the tenant holds a buy-out option that may become exercisable if delays in meeting applicable RFS conditions persist for 365 days or more, and exercise of such option could result in a transfer of project assets at a price materially below long-term ownership value. ... the lease with respect to such building would terminate upon consummation of the purchase. Tenant may only elect to exercise the buy-out option in the event that the first data hall of the applicable data center building is delayed beyond the target delivery date set forth in the applicable lease by 365 days or more."
+  },
+  {
+   "id": "e45",
+   "claim": "on 2026-11-19: SB Energy's lease of its Cosmos data center to a SoftBank affiliate sets rent to begin by 11 December 2026 even if the building is not ready, its draft prospectus says; that day moves only for force majeure and the tenant's own delays.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "For Cosmos, rent commencement for each phase is structured to occur on the earlier of December 11, 2026 or the date the applicable phase achieves RFS, so rent is scheduled to begin by December 11, 2026 even if RFS is delayed, subject to extension for force majeure and tenant-caused delays."
+  },
+  {
+   "id": "e45.state",
+   "claim": "the event \"SB Energy's lease of its Cosmos data center to a SoftBank affiliate sets rent to begin by 11 December 2026 even if the building is not ready, its draft prospectus says; that day moves only for force majeure and the tenant's own delays.\" is done, and nothing later changed it: SB Energy's lease of its Cosmos data center to a SoftBank affiliate sets rent to begin by 11 December 2026 even if the building is not ready, its draft prospectus says; that day moves only for force majeure and the tenant's own delays.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "For Cosmos, rent commencement for each phase is structured to occur on the earlier of December 11, 2026 or the date the applicable phase achieves RFS, so rent is scheduled to begin by December 11, 2026 even if RFS is delayed, subject to extension for force majeure and tenant-caused delays."
+  },
+  {
+   "id": "e46",
+   "claim": "on 2026-11-04: As Riot sums up its lease to Anthropic at Corsicana, Texas, capacity over 60 days late costs Riot rising rent credits of up to 270 days of base rent for what is missing; past 270 days the tenant may leave that phase on 30 days' notice unless Riot cures it. Force majeure, up to 365 days, and the tenant's own delays move that last date; the summary names no late utility.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+   "said": "entered into a long-term powered land lease agreement (the “Corsicana Lease”) with Anthropic PBC (the “Frontier AI Lab”) ... If Riot Corsicana delivers capacity more than 60 days late, the Frontier AI Lab is entitled to escalating rent credits, capped at 270 days of base rent for the undelivered blocks in the applicable phase. If a phase is not delivered within 270 days after its target date, the Frontier AI Lab may terminate the Corsicana Lease as to that phase on 30 days’ notice, subject to Riot Corsicana’s right to cure during that notice period; this deadline is extended for force majeure (for up to 365 days) and for delays caused by the Frontier AI Lab."
+  },
+  {
+   "id": "e46.state",
+   "claim": "the event \"As Riot sums up its lease to Anthropic at Corsicana, Texas, capacity over 60 days late costs Riot rising rent credits of up to 270 days of base rent for what is missing; past 270 days the tenant may leave that phase on 30 days' notice unless Riot cures it. Force majeure, up to 365 days, and the tenant's own delays move that last date; the summary names no late utility.\" is still open as of 2026-11-04: The lease itself is not yet filed: Riot means to file it with its yearly report for 2026, parts of it blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+   "said": "The Company intends to file the Corsicana Lease as an exhibit to its Annual Report on Form 10-K for the fiscal year ending December 31, 2026, with certain portions"
+  },
+  {
+   "id": "e47",
+   "claim": "on 2026-11-12: Nscale's four contracts to deliver computing to Anthropic at its Monarch campus excuse a late start only when the whole industry is short of the GPU systems and Nscale ordered in time, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a part without paying once it is late by more than a set period, which is not told.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "said": "The Anthropic Services Agreements are structured as four separate agreements ... dedicated GPU infrastructure services at our Monarch Compute Campus ... Delays in delivery are excused only to the extent caused by industry‑wide supply constraints affecting the GPU systems to be provided and only if we have placed binding orders with our supplier within a specified period after the effective date; if such excused delays exceed a specified threshold, Anthropic may terminate the affected tranche. If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability."
+  },
+  {
+   "id": "e47.state",
+   "claim": "the event \"Nscale's four contracts to deliver computing to Anthropic at its Monarch campus excuse a late start only when the whole industry is short of the GPU systems and Nscale ordered in time, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a part without paying once it is late by more than a set period, which is not told.\" is still open as of 2026-11-12: On the day of this draft Nscale had no binding commitment for any of the financing these contracts need.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "said": "As of the date of this prospectus, we have not obtained binding commitments for any of the financings required to fund performance under the Anthropic Services Agreements."
+  },
+  {
+   "id": "e48",
+   "claim": "on 2026-02-27: TeraWulf told its investors that tenants may be able to end a datacenter lease if building runs far behind; the date moves for force majeure, and a late utility is not named.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+   "said": "Under certain circumstances, lessees may have the right to terminate applicable leases if there are significant delays in construction, subject to extension for force majeure events."
+  },
+  {
+   "id": "e48.state",
+   "claim": "the event \"TeraWulf told its investors that tenants may be able to end a datacenter lease if building runs far behind; the date moves for force majeure, and a late utility is not named.\" is done, and nothing later changed it: TeraWulf told its investors that tenants may be able to end a datacenter lease if building runs far behind; the date moves for force majeure, and a late utility is not named.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+   "said": "Under certain circumstances, lessees may have the right to terminate applicable leases if there are significant delays in construction, subject to extension for force majeure events."
+  },
+  {
+   "id": "e49",
+   "claim": "on 2026-02-24: Cipher told its investors that tenants will be able in some cases to end a datacenter lease if building runs far behind; the date moves for force majeure and some delays by the tenant, and a late utility is not named.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+   "said": "Under certain circumstances, our lessees will have the right to terminate the lease if there are significant delays in the completion of construction, subject to extension for force majeure events and certain tenant delays."
+  },
+  {
+   "id": "e49.state",
+   "claim": "the event \"Cipher told its investors that tenants will be able in some cases to end a datacenter lease if building runs far behind; the date moves for force majeure and some delays by the tenant, and a late utility is not named.\" is done, and nothing later changed it: Cipher told its investors that tenants will be able in some cases to end a datacenter lease if building runs far behind; the date moves for force majeure and some delays by the tenant, and a late utility is not named.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+   "said": "Under certain circumstances, our lessees will have the right to terminate the lease if there are significant delays in the completion of construction, subject to extension for force majeure events and certain tenant delays."
+  },
+  {
+   "id": "e50",
+   "claim": "on 2026-02-25: Hut 8 told its investors that its datacenter leases usually require a set delivery of power, and that too little power when a lease is to begin could delay the rent or end the lease.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm",
+   "said": "our customer lease agreements for data centers typically include specific power delivery requirements and lease commencement conditions. If sufficient power is not available at or prior to lease commencement, we may be unable to satisfy such conditions, which could delay the commencement of leases, defer or eliminate expected revenues, or result in the termination of customer agreements."
+  },
+  {
+   "id": "e50.state",
+   "claim": "the event \"Hut 8 told its investors that its datacenter leases usually require a set delivery of power, and that too little power when a lease is to begin could delay the rent or end the lease.\" is done, and nothing later changed it: Hut 8 told its investors that its datacenter leases usually require a set delivery of power, and that too little power when a lease is to begin could delay the rent or end the lease.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm",
+   "said": "our customer lease agreements for data centers typically include specific power delivery requirements and lease commencement conditions. If sufficient power is not available at or prior to lease commencement, we may be unable to satisfy such conditions, which could delay the commencement of leases, defer or eliminate expected revenues, or result in the termination of customer agreements."
+  },
+  {
+   "id": "e51",
+   "claim": "on 2025-05-28: In CoreWeave's lease of Applied Digital's Building 2, a late delivery gives the tenant rent credits after a first spell without any and, past an outside date, the right to leave, and nothing more. Force majeure gives more time, but what counts as that is blacked out, as are the days and the sums: whether a late utility moves the date cannot be read.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/ex10-1.htm",
+   "said": "“Force Majeure” shall mean [***]. ... Tenant shall be entitled to no late delivery credit(s) with regard to the first [***] days following the Target Commencement Date ... Tenant shall have the right to terminate this Lease (the “Late Delivery Termination Right”) ... Late Delivery Date Credits and to the Late Delivery Termination Right shall be Tenant’s sole and exclusive remedies, as it relates to Landlord’s late delivery of the Tenant Space. ... The amount of time for a party to perform any of its obligations (other than payment obligations) shall be extended by the amount of time such party is delayed in performing such obligation by reason of any Force Majeure event."
+  },
+  {
+   "id": "e51.state",
+   "claim": "the event \"In CoreWeave's lease of Applied Digital's Building 2, a late delivery gives the tenant rent credits after a first spell without any and, past an outside date, the right to leave, and nothing more. Force majeure gives more time, but what counts as that is blacked out, as are the days and the sums: whether a late utility moves the date cannot be read.\" is done, and nothing later changed it: The lease was amended on 30 March 2026, in a restructuring inside CoreWeave, Applied Digital's yearly report says; it places the building at the campus it calls Polaris Forge 1.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+   "said": "APLD ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with CoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave’s HPC operations at Polaris Forge 1. ... On March 30, 2026, as a result of an internal restructuring at CoreWeave, the ELN-02 Lease was amended"
+  },
+  {
+   "id": "e52",
+   "claim": "on 2026-11-24: CleanSpark told its investors that missing the financing, building or delivery dates in its Sandersville, Georgia, lease could cut the rent or end the lease.",
+   "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm",
+   "said": "which could result in rent abatements or termination of the relevant leases. The Sandersville Lease requires us to satisfy specified financing, construction and delivery milestones, as well as other covenants and conditions."
+  },
+  {
+   "id": "e52.state",
+   "claim": "the event \"CleanSpark told its investors that missing the financing, building or delivery dates in its Sandersville, Georgia, lease could cut the rent or end the lease.\" is done, and nothing later changed it: CleanSpark told its investors that missing the financing, building or delivery dates in its Sandersville, Georgia, lease could cut the rent or end the lease.",
+   "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm",
+   "said": "which could result in rent abatements or termination of the relevant leases. The Sandersville Lease requires us to satisfy specified financing, construction and delivery milestones, as well as other covenants and conditions."
+  },
+  {
+   "id": "e53",
+   "claim": "on 2026-11-10: WhiteFiber's October 2026 contract to deliver computing caps what it owes for being late at 5% of the contract's value; the filing does not say whether a late utility moves the date.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+   "said": "Under the customer agreement we are subject to customary delivery milestones, including liquidated damages capped at 5% of total contract value for late delivery, and we are required to provide a performance guarantee of $8.75 million."
+  },
+  {
+   "id": "e53.state",
+   "claim": "the event \"WhiteFiber's October 2026 contract to deliver computing caps what it owes for being late at 5% of the contract's value; the filing does not say whether a late utility moves the date.\" is done, and nothing later changed it: WhiteFiber's October 2026 contract to deliver computing caps what it owes for being late at 5% of the contract's value; the filing does not say whether a late utility moves the date.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+   "said": "Under the customer agreement we are subject to customary delivery milestones, including liquidated damages capped at 5% of total contract value for late delivery, and we are required to provide a performance guarantee of $8.75 million."
+  },
+  {
+   "id": "e54",
+   "claim": "on 2026-04: New Fortress sold nine turbines, still booked as under construction, to Macquarie for about USD 265.9 million in cash and leased them back for 10 years; the cash came to about 1.3 times what it carried them at (computed). The note gives no megawatts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "said": "In April 2026, the Company completed a transaction with Macquarie Energy LLC (“Macquarie”), pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... The turbines continued to be recognized on the Condensed Consolidated Balance Sheets as Construction in progress. ... derecognizing the turbines, with a carrying amount of $206,920",
+   "computed": [
+    {
+     "figure": "265.9",
+     "how": "265,883 / 1000"
+    },
+    {
+     "figure": "1.3",
+     "how": "265,883 / 206,920"
+    }
+   ]
+  },
+  {
+   "id": "e54.state",
+   "claim": "the event \"New Fortress sold nine turbines, still booked as under construction, to Macquarie for about USD 265.9 million in cash and leased them back for 10 years; the cash came to about 1.3 times what it carried them at (computed). The note gives no megawatts.\" is done, and nothing later changed it: The lease back began on 1 July 2026 and only then was the sale booked, at a gain of USD 67.0 million (computed); until then the cash stood as a loan.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "said": "the transfer did not qualify as a sale as of the transaction date. ... The lease subsequently commenced on July 1, 2026 and is classified as an operating lease. As a result, during the quarter ended September 30, 2026, the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
+   "computed": [
+    {
+     "figure": "67.0",
+     "how": "66,964 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e55",
+   "claim": "on 2024-03-15: New Fortress sold the island's power authority 14 used mobile gas turbines where they stood at two plants in Puerto Rico, with their water plants, switchgear, pipes and stocks, for USD 306.6 million: about USD 0.75 million a megawatt at the contract's own ratings, 410 MW in all (computed).",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf",
+   "said": "The aggregate purchase price payable by Buyer to Seller for the Acquired Assets shall be an amount equal to Three Hundred Six Million, Five Hundred Ninety Eight Thousand, Seven Hundred and Fifty Six Dollars and 47/100 Dollars ($306,598,756.47) ... Schedule 2.1(a) Power Generating Equipment I. San Juan6 No. Equipment Identifying Information (if available) Gas Turbines Ten (10) General Electric (GE) Package Engine ISO Rating (MW)78 TM2500 Gas Turbines (GTs) ... Two (2) General Electric (GE) TM2500 7251610 557-259 30 2. Gen 6 Gas Turbines (GTs) TP-08 557-121 30 3. Two (2) General Electric (GE) TM2500 TM49 481-559 25 4. Gen 4 Gas Turbines (GTs) TM51 481-718 25 Demineralized Water Plant",
+   "computed": [
+    {
+     "figure": "306.6",
+     "how": "306,598,756.47 / 1000000"
+    },
+    {
+     "figure": "410",
+     "how": "10 * 30 + 2 * 30 + 2 * 25"
+    },
+    {
+     "figure": "0.75",
+     "how": "306,598,756.47 / (10 * 30 + 2 * 30 + 2 * 25) / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e55.state",
+   "claim": "the event \"New Fortress sold the island's power authority 14 used mobile gas turbines where they stood at two plants in Puerto Rico, with their water plants, switchgear, pipes and stocks, for USD 306.6 million: about USD 0.75 million a megawatt at the contract's own ratings, 410 MW in all (computed).\" was followed on 2026-08-28: The energy bureau counts them at about 25 MW each, which would make it USD 0.88 million a megawatt (computed). The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
+   "said": "PREPA acquired fourteen (14) of the TM2500 turbine-generator units ... each rated at approximately 25 MW for an aggregate purchase price of$306,598,756.47 ... LUMA's Daily Generation Availability Report, as ofAugust 28, 2026, shows that only 4 out of 14 units are in operation. This report also shows 2 units as \"out of service\" and 8 units as \"forced outage\".",
+   "computed": [
+    {
+     "figure": "0.88",
+     "how": "306,598,756.47 / (14 * 25) / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e56",
+   "claim": "on 2025-12: New Fortress is to receive USD 142.0 million for the early end of its emergency power contract in Puerto Rico, under a settlement. It had put 350 MW to work there in under 180 days.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "said": "We commissioned 350 MW of duel-fuel power generation using our gas supply in less than 180 days. In March 2024, our contract to provide emergency power services to support the grid stabilization project was terminated ... In December 2025, we entered into a settlement agreement, pursuant to which the Company will receive a total of $142.0 million as equitable adjustment related to the early termination of our contract to provide emergency power services."
+  },
+  {
+   "id": "e56.state",
+   "claim": "the event \"New Fortress is to receive USD 142.0 million for the early end of its emergency power contract in Puerto Rico, under a settlement. It had put 350 MW to work there in under 180 days.\" was followed on 2026-02: New Fortress received USD 52.6 million of it in February 2026 and expected the rest in the first half of 2026; USD 67.2 million of the whole pays bills already owed (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "said": "We received $52.6 million of payment in February 2026 and expect to receive the remaining balance in the first half of 2026. ... The proceeds will be used to settle the $67,195 outstanding accounts receivable with the customer",
+   "computed": [
+    {
+     "figure": "67.2",
+     "how": "67,195 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e57",
+   "claim": "on 2026-10-23: New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, with handover expected from the fourth quarter of 2026 to the first of 2027; a tenant that leaves early may owe damages.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "said": "On October 23, 2026, the Company agreed to lease ten mobile turbines that can generate up to 300 megawatts of power to a US-based investment-grade company. The lease is for an initial period of five years, with certain termination rights and related liquidated damages if the counterparty terminates before the end of the five-year term. The turbines are expected to be delivered in stages beginning in the fourth quarter of 2026 and finalized in the first quarter of 2027."
+  },
+  {
+   "id": "e57.state",
+   "claim": "the event \"New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, with handover expected from the fourth quarter of 2026 to the first of 2027; a tenant that leaves early may owe damages.\" is still open as of 2026-10-23: New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, with handover expected from the fourth quarter of 2026 to the first of 2027; a tenant that leaves early may owe damages.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "said": "On October 23, 2026, the Company agreed to lease ten mobile turbines that can generate up to 300 megawatts of power to a US-based investment-grade company. The lease is for an initial period of five years, with certain termination rights and related liquidated damages if the counterparty terminates before the end of the five-year term. The turbines are expected to be delivered in stages beginning in the fourth quarter of 2026 and finalized in the first quarter of 2027."
+  },
+  {
+   "id": "e58",
+   "claim": "on 2026-05-26: The owner of APR Energy's fleet of mobile gas turbines, about 850 MW in 30 machines when bought at the end of 2024, sold nearly all of its assets. The price is not given, nor how much of the fleet was left to sell. For its 5% share Duos Technologies got about USD 50.4 million, its part of the proceeds and not a price of machines.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+   "said": "the acquisition of approximately 850 megawatts of electrical generation capacity, consisting of 30 mobile gas turbine generators and associated balance-of-plant equipment ... The transaction closed on December 31, 2024. ... the Company owned a 5% non-voting ownership interest in Sawgrass Parent, the ultimate parent company of New APR. On May 26, 2026, substantially all of the assets of New APR were sold to a third party. As a result of the sale, in connection with its ownership interest, the Company received net proceeds of approximately $50.4 million during the second quarter of 2026."
+  },
+  {
+   "id": "e58.state",
+   "claim": "the event \"The owner of APR Energy's fleet of mobile gas turbines, about 850 MW in 30 machines when bought at the end of 2024, sold nearly all of its assets. The price is not given, nor how much of the fleet was left to sell. For its 5% share Duos Technologies got about USD 50.4 million, its part of the proceeds and not a price of machines.\" is still open as of 2026-09-30: By 30 September 2026 Duos had about USD 50.7 million in all; about USD 10.0 million more of its share was held back against possible claims of the buyer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+   "said": "bringing total cumulative proceeds received to approximately $50.7 million. ... An additional amount of approximately $10.0 million was withheld ... The $10.0 million holdback receivable is included in the gain on sale of investments recognized during the nine months ended September 30, 2026, and its ultimate realization is subject to the resolution of potential indemnity and other obligations"
+  },
+  {
+   "id": "e59",
+   "claim": "on 2026-02-02: Hut 8 sold its Far North venture, which owned and ran four gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million at closing, USD 27.9 million of it to buy out a lease on one plant: about USD 0.24 million a megawatt (computed), a price for a company with working plants.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "said": "TransAlta acquired 100% of the Far North JV which owned and operated a 310-megawatt portfolio of four natural gas-fired power plants in Ontario. TransAlta paid cash consideration in Canadian Dollars (C$), and the total amount paid at closing was $75.4 million (C$105.1 million). ... $27.9 million (C$38.9 million) was paid to the finance lease lessor to buy out the finance lease at the Far North JV's Iroquois Falls, Ontario power plant.",
+   "computed": [
+    {
+     "figure": "0.24",
+     "how": "75.4 / 310"
+    }
+   ]
+  },
+  {
+   "id": "e59.state",
+   "claim": "the event \"Hut 8 sold its Far North venture, which owned and ran four gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million at closing, USD 27.9 million of it to buy out a lease on one plant: about USD 0.24 million a megawatt (computed), a price for a company with working plants.\" is done, and nothing later changed it: In June 2026 the price was settled for good: Hut 8 got a further USD 1.1 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "said": "In June 2026, the Company finalized the working capital adjustment related to the sale of the Far North JV and, as a result, received $1.1 million (C$1.6 million) in cash"
+  },
+  {
+   "id": "e60",
+   "claim": "on 2026-02-12: Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option; a customer that cancels owes 50% of the revenue left, not discounted, plus all that is left on the services contract, discounted.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "in July 2026, we signed an amendment converting the Hatchbo Agreement into a final operating agreement providing for the delivery and operation of a turnkey power plant of approximately 660 MW with balance of plant, batteries and energy management systems, with a contract tenor of up to 18 years (10-year base term plus an 8-year extension option) ... to an affiliate of an investment-grade technology company ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement"
+  },
+  {
+   "id": "e60.state",
+   "claim": "the event \"Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option; a customer that cancels owes 50% of the revenue left, not discounted, plus all that is left on the services contract, discounted.\" is done, and nothing later changed it: In July 2026 the rental became a final operating agreement: the option after the first 10 years went from 5 years to 8.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "In July 2026, we also signed an amendment converting the Hatchbo Agreement into a final operating agreement ... In connection with this amendment, the contract tenor was extended to up to 18 years (10-year base term plus an 8-year extension option) from up to 15 years (10-year base term plus a 5-year extension option)."
+  },
+  {
+   "id": "e61",
+   "claim": "on 2026-02-12: As first signed, the Hatchbo customer could end Solaris's rental of over 500 MW, in whole or in part, for any reason on 30 days' notice, by paying half of the rent left on the machines it gives back.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526048667/d933504d8k.htm",
+   "said": "pursuant to which Lessor has agreed to provide over 500 megawatts of power generation equipment ... The Agreement may be terminated, in whole or in part, by the Customer for convenience upon 30 days’ prior written notice, provided there is no ongoing default by the Customer. In the event of such termination, the Customer is required to pay a termination payment equal to 50% of the remaining rental fees related to the Equipment impacted by such termination through the end of the Rental Term."
+  },
+  {
+   "id": "e61.state",
+   "claim": "the event \"As first signed, the Hatchbo customer could end Solaris's rental of over 500 MW, in whole or in part, for any reason on 30 days' notice, by paying half of the rent left on the machines it gives back.\" was followed on 2026-07: The rental was amended in May and July 2026 and is now for about 660 MW. By Solaris's table of September 2026 a customer that leaves still owes 50% of the revenue left, and now all that is left on a services contract too.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "Stateline Hatchbo Customer C Executed Apr-2025 Feb-2026; Amended May-2026 and Jul-2026 ... Contracted Capacity ~900 MW ~660 MW ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement"
+  },
+  {
+   "id": "e62",
+   "claim": "on 2026-02-27: Solaris writes its turbines off over 25 years and their engine cores over 30,000 hours of running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "said": "Turbine engine cores represent a significant component of our turbines and are depreciated using the units of production method based on an expected life of 30,000 fired hours. ... Equipment held for lease Power Generation - Turbine 25 years Power Generation - Turbine engine core 30,000 fired hours"
+  },
+  {
+   "id": "e62.state",
+   "claim": "the event \"Solaris writes its turbines off over 25 years and their engine cores over 30,000 hours of running.\" is done, and nothing later changed it: Solaris writes its turbines off over 25 years and their engine cores over 30,000 hours of running.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "said": "Turbine engine cores represent a significant component of our turbines and are depreciated using the units of production method based on an expected life of 30,000 fired hours. ... Equipment held for lease Power Generation - Turbine 25 years Power Generation - Turbine engine core 30,000 fired hours"
+  },
+  {
+   "id": "e63",
+   "claim": "on 2026-03-16: Solaris bought Focus Genco, a firm whose assets are mostly gas turbine generators out on lease, at a total cost of USD 483.2 million, and booked the machines at a raised cost. The note does not give their megawatts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "The acquired assets consist primarily of gas turbine generators held for lease under passive dry-lease arrangements. ... The total acquisition cost of $483.2 million consisted of cash consideration ... The allocation resulted in a stepped-up cost basis in the acquired gas turbine generators"
+  },
+  {
+   "id": "e63.state",
+   "claim": "the event \"Solaris bought Focus Genco, a firm whose assets are mostly gas turbine generators out on lease, at a total cost of USD 483.2 million, and booked the machines at a raised cost. The note does not give their megawatts.\" is done, and nothing later changed it: Solaris bought Focus Genco, a firm whose assets are mostly gas turbine generators out on lease, at a total cost of USD 483.2 million, and booked the machines at a raised cost. The note does not give their megawatts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "The acquired assets consist primarily of gas turbine generators held for lease under passive dry-lease arrangements. ... The total acquisition cost of $483.2 million consisted of cash consideration ... The allocation resulted in a stepped-up cost basis in the acquired gas turbine generators"
+  },
+  {
+   "id": "e64",
+   "claim": "on 2026-08-06: Solaris says its machines can stay on a site after the first need and serve as main and backup power beside the grid.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026054349/sei-20260630.htm",
+   "said": "can stay on site longer term to provide integrated primary and backup power as a complement to the grid or other co-located power solutions."
+  },
+  {
+   "id": "e64.state",
+   "claim": "the event \"Solaris says its machines can stay on a site after the first need and serve as main and backup power beside the grid.\" is done, and nothing later changed it: Solaris says its machines can stay on a site after the first need and serve as main and backup power beside the grid.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026054349/sei-20260630.htm",
+   "said": "can stay on site longer term to provide integrated primary and backup power as a complement to the grid or other co-located power solutions."
+  },
+  {
+   "id": "e65",
+   "claim": "on 2026-06-09: ERock says its gas generators first bridge the wait for the grid and, once it comes, run on call or as long backup for the rest of their life at the same site.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "allow our power systems to be rapidly deployed, serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems"
+  },
+  {
+   "id": "e65.state",
+   "claim": "the event \"ERock says its gas generators first bridge the wait for the grid and, once it comes, run on call or as long backup for the rest of their life at the same site.\" is done, and nothing later changed it: ERock says its gas generators first bridge the wait for the grid and, once it comes, run on call or as long backup for the rest of their life at the same site.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "allow our power systems to be rapidly deployed, serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems"
+  },
+  {
+   "id": "e66",
+   "claim": "on 2026-12-24: Kodiak says that when the grid arrives its bridge plants turn into backup and into power for the hours of highest demand.",
+   "url": "https://kodiakgas.com/utility-bridge-power/",
+   "said": "Kodiak’s bridge power solutions continue to deliver when the grid arrives. They transition seamlessly into backup power systems and peak‑shaving solutions."
+  },
+  {
+   "id": "e66.state",
+   "claim": "the event \"Kodiak says that when the grid arrives its bridge plants turn into backup and into power for the hours of highest demand.\" is done, and nothing later changed it: Kodiak says that when the grid arrives its bridge plants turn into backup and into power for the hours of highest demand.",
+   "url": "https://kodiakgas.com/utility-bridge-power/",
+   "said": "Kodiak’s bridge power solutions continue to deliver when the grid arrives. They transition seamlessly into backup power systems and peak‑shaving solutions."
+  },
+  {
+   "id": "e67",
+   "claim": "on 2026-12-24: PowerSecure says that after the grid is connected its gas plant stays on as backup, spare capacity and support when the grid is disturbed.",
+   "url": "https://powersecure.com/bridge-power",
+   "said": "After grid connection, the system shifts into a resiliency and flexibility role, providing backup power, operational redundancy, and support during grid disturbances and load fluctuations."
+  },
+  {
+   "id": "e67.state",
+   "claim": "the event \"PowerSecure says that after the grid is connected its gas plant stays on as backup, spare capacity and support when the grid is disturbed.\" is done, and nothing later changed it: PowerSecure says that after the grid is connected its gas plant stays on as backup, spare capacity and support when the grid is disturbed.",
+   "url": "https://powersecure.com/bridge-power",
+   "said": "After grid connection, the system shifts into a resiliency and flexibility role, providing backup power, operational redundancy, and support during grid disturbances and load fluctuations."
+  },
+  {
+   "id": "e68",
+   "claim": "on 2026-12-24: Marsh's cover for late-delivery damages, offered to data center contractors in Asia, pays what the contractor owes under the building contract and follows that contract's own rules on extra time. The page names excluded causes without listing them, and names no late utility.",
+   "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+   "said": "Liquidated damages insurance (LDI) is a bespoke insurance solution designed for contractors who face contractual delay penalty exposure on construction projects. ... the policy wording mirrors the liquidated damages and extension-of-time provisions in the underlying contract as closely as possible. ... Excluded causes of delay and policy conditions"
+  },
+  {
+   "id": "e68.state",
+   "claim": "the event \"Marsh's cover for late-delivery damages, offered to data center contractors in Asia, pays what the contractor owes under the building contract and follows that contract's own rules on extra time. The page names excluded causes without listing them, and names no late utility.\" is done, and nothing later changed it: Marsh's cover for late-delivery damages, offered to data center contractors in Asia, pays what the contractor owes under the building contract and follows that contract's own rules on extra time. The page names excluded causes without listing them, and names no late utility.",
+   "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+   "said": "Liquidated damages insurance (LDI) is a bespoke insurance solution designed for contractors who face contractual delay penalty exposure on construction projects. ... the policy wording mirrors the liquidated damages and extension-of-time provisions in the underlying contract as closely as possible. ... Excluded causes of delay and policy conditions"
+  },
+  {
+   "id": "e69",
+   "claim": "on 2026-12-24: Marsh says the usual cover for a late start pays only an owner, and only when insured physical loss or damage caused the delay: a late grid with nothing broken falls outside it.",
+   "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+   "said": "While delay in start-up (DSU) insurance also covers financial losses due to delays, it only indemnifies owners of data centre projects and will only respond when there is a delay caused by physical loss or damage which is insured under a Construction All Risks or Marine Cargo policy."
+  },
+  {
+   "id": "e69.state",
+   "claim": "the event \"Marsh says the usual cover for a late start pays only an owner, and only when insured physical loss or damage caused the delay: a late grid with nothing broken falls outside it.\" is done, and nothing later changed it: Marsh says the usual cover for a late start pays only an owner, and only when insured physical loss or damage caused the delay: a late grid with nothing broken falls outside it.",
+   "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+   "said": "While delay in start-up (DSU) insurance also covers financial losses due to delays, it only indemnifies owners of data centre projects and will only respond when there is a delay caused by physical loss or damage which is insured under a Construction All Risks or Marine Cargo policy."
+  },
+  {
+   "id": "e70",
+   "claim": "on 2026-12-24: Munich Re insures a data center owner for much of the gap between the damages owed to the tenant and those the contractor owes back, if the contractor is the one who is late and must pay. The page names no delay by a utility.",
+   "url": "https://www.munichre.com/en/solutions/for-industry-clients/liquidated-damage-cover-data-centers.content.html",
+   "said": "Munich Re offers coverage for a large part of your Liquidated Damages gap if the contractor delays the project and is liable to pay LDs based on the CC."
+  },
+  {
+   "id": "e70.state",
+   "claim": "the event \"Munich Re insures a data center owner for much of the gap between the damages owed to the tenant and those the contractor owes back, if the contractor is the one who is late and must pay. The page names no delay by a utility.\" is done, and nothing later changed it: Munich Re insures a data center owner for much of the gap between the damages owed to the tenant and those the contractor owes back, if the contractor is the one who is late and must pay. The page names no delay by a utility.",
+   "url": "https://www.munichre.com/en/solutions/for-industry-clients/liquidated-damage-cover-data-centers.content.html",
+   "said": "Munich Re offers coverage for a large part of your Liquidated Damages gap if the contractor delays the project and is liable to pay LDs based on the CC."
+  },
+  {
+   "id": "e71",
+   "claim": "on 2024-03: New Fortress carried the turbines and gear it sold in Puerto Rico at USD 368.8 million and booked a loss of USD 80.2 million on the deals: about 0.78 of the book value was left (computed). It is a book sum and not the price paid.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "said": "In March 2024, the Company completed a series of transactions that included the sale of turbines and related equipment to the Puerto Rico Electric Power Authority (“PREPA”) under an Asset Purchase Agreement (“APA”). The book value of the F-41 Table of Contents turbines and equipment at the time of sale was $368,799, and the Company recognized a loss of $80,207 during the year ended December 31, 2024 in (Gain) loss on sale",
+   "computed": [
+    {
+     "figure": "368.8",
+     "how": "368,799 / 1000"
+    },
+    {
+     "figure": "80.2",
+     "how": "80,207 / 1000"
+    },
+    {
+     "figure": "0.78",
+     "how": "(368,799 - 80,207) / 368,799"
+    }
+   ]
+  },
+  {
+   "id": "e71.state",
+   "claim": "the event \"New Fortress carried the turbines and gear it sold in Puerto Rico at USD 368.8 million and booked a loss of USD 80.2 million on the deals: about 0.78 of the book value was left (computed). It is a book sum and not the price paid.\" is done, and nothing later changed it: The contract to give emergency power was ended as part of the same sale.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "said": "The Company’s contract to provide emergency power services to support the grid stabilization project was also terminated as part of the sale transaction."
+  },
+  {
+   "id": "e72",
+   "claim": "on 2024-03-15: New Fortress's contract of sale with the island's power authority let the buyer add up to three more turbines at USD 21.9 million each, set up and running: about USD 0.73 million a megawatt on the 30 MW by which it rates sold units of that model, Gen 6 (computed).",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf",
+   "said": "“Price Per Additional Unit” means an amount equal to $21,899,911.18 ... the Purchase Option Purchase Price includes the cost for (i) demobilizing and decommissioning the Non-Acquired Units on Site and (ii) the installation and commissioning of the Acquired Additional Units ... Schedule 1.1(b) Additional Units Gas Turbines General Electric (GE) TM2500 Gen 6 Package Serial Engine Serial No. Gas Turbines (GTs) No. 7253292 557-265 7250392 557-239 7253283 557-256 ... ISO Rating Serial No. Serial (MW)11 No. 1. Two (2) General Electric (GE) TM2500 7251610 557-259 30 2. Gen 6 Gas Turbines (GTs)",
+   "computed": [
+    {
+     "figure": "21.9",
+     "how": "21,899,911.18 / 1000000"
+    },
+    {
+     "figure": "0.73",
+     "how": "21,899,911.18 / 30 / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e72.state",
+   "claim": "the event \"New Fortress's contract of sale with the island's power authority let the buyer add up to three more turbines at USD 21.9 million each, set up and running: about USD 0.73 million a megawatt on the 30 MW by which it rates sold units of that model, Gen 6 (computed).\" was followed on 2026-01-20: The option ran out unused on 15 June 2024. A tender for three such turbines was awarded to New Fortress at USD 65.7 million (computed) in January 2025, never signed, and cancelled on 20 January 2026.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260910-MI20240005-PREPAs-Motion-to-Submit-Responses-in-Compliance-with-the-Resolution-and-Order-Dated-August-31-2026.pdf",
+   "said": "PREPA issued an award notification to NFE on January 29, 2025, in the amount of $65,669,733.53. The acquisition did not materialize because the parties did not complete and execute the purchase contract. ... Because no contract was executed, PREPA cancelled RFP 2024-0607 on January 20, 2026 ... The Purchase Option under Section 7.11(b) of the APA was not exercised and expired on June 15, 2024",
+   "computed": [
+    {
+     "figure": "65.7",
+     "how": "65,669,733.53 / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e73",
+   "claim": "on 2026-04-02: Mainspring's co-founder said that its first project with EdgeConneX, a datacenter operator, was operational. The page gives neither its place nor its megawatts. The day is that of the article, not of the start.",
+   "url": "https://www.mainspringenergy.com/news/linear-gas-generation-adds-flexibility-for-big-us-power-users",
+   "said": "This article was originally published by Energy Intelligence Group on April 2, 2026. ... \"We have our first project with [data center operator] EdgeConneX that's operational, and we're looking at powering more data centers this year.\""
+  },
+  {
+   "id": "e73.state",
+   "claim": "the event \"Mainspring's co-founder said that its first project with EdgeConneX, a datacenter operator, was operational. The page gives neither its place nor its megawatts. The day is that of the article, not of the start.\" is done, and nothing later changed it: Mainspring's datacenter page, read on this day, shows EdgeConneX as a customer that got power independent of the grid for a growing datacenter; it gives no megawatts.",
+   "url": "https://www.mainspringenergy.com/solutions/data-center",
+   "said": "Dispatchable onsite power at expanding data center. ... EdgeConneX secured grid-independent power to accelerate its data center’s time to market."
+  },
+  {
+   "id": "e74",
+   "claim": "on 2026-11-11: Torus said that thousands of AI chips already run in its small datacenter units for its first customers, Hydra Host and an AI cloud provider it does not name. The page gives no site and no megawatts.",
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "said": "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running."
+  },
+  {
+   "id": "e74.state",
+   "claim": "the event \"Torus said that thousands of AI chips already run in its small datacenter units for its first customers, Hydra Host and an AI cloud provider it does not name. The page gives no site and no megawatts.\" is still open as of 2026-11-11: It aims at 47,000 AI chips by the end of 2027, a target and not an order.",
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "said": "Next stop: 47,000 GPUs by the end of 2027."
+  },
+  {
+   "id": "e75",
+   "claim": "on 2026-12-10: Beebop raised a USD 20 million Series A led by Left Lane Capital, for software that pools the spare power of batteries and industrial sites so that utilities and datacenters can use it.",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down. ... millions of batteries, EVs, and solar systems sit idle in homes, commercial and industrial sites. ... Beebop is trusted by leading utilities, including Engie and Exelon Group, traders such as Axpo, and by data center operators"
+  },
+  {
+   "id": "e75.state",
+   "claim": "the event \"Beebop raised a USD 20 million Series A led by Left Lane Capital, for software that pools the spare power of batteries and industrial sites so that utilities and datacenters can use it.\" is done, and nothing later changed it: The round is announced, with its use: growth in Europe, the United States and Australia, and more for AI firms.",
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "said": "The proceeds from this round will accelerate growth across Europe, the US, and Australia, and expand Beebop’s offering to the AI economy."
+  },
+  {
+   "id": "e76",
+   "claim": "on 2026-05-29: Portland General Electric told Oregon's Data Center Advisory Committee that, with the startup GridCARE, it had found more than 80 MW of capacity in its existing grid. The slide does not say that a datacenter draws it yet.",
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "said": "PGE partnered with GridCARE to uncover more than 80MW of capacity in our existing grid by better understanding how data center flexibility impacts the system - with no need for infrastructure."
+  },
+  {
+   "id": "e76.state",
+   "claim": "the event \"Portland General Electric told Oregon's Data Center Advisory Committee that, with the startup GridCARE, it had found more than 80 MW of capacity in its existing grid. The slide does not say that a datacenter draws it yet.\" is still open as of 2026-05-29: An investor's page of two weeks before expected the first 80 MW during 2026; no page read says that it arrived.",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026."
+  },
+  {
+   "id": "e77",
+   "claim": "on 2026-05-29: Portland General Electric told Oregon's Data Center Advisory Committee of a battery of 31 MW and 62 MWh at a site of Aligned Data Centers, which owns and pays for it, tied into the utility's grid. The slide does not say that it runs.",
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "said": "PGE is partnering with Aligned Data Centers and Calibrant Energy on a first-of-its-kind 31MW/62MWh on-site battery system - owned and paid for by Aligned - that is fully integrated into PGE’s grid to maximize grid support and operational flexibility."
+  },
+  {
+   "id": "e77.state",
+   "claim": "the event \"Portland General Electric told Oregon's Data Center Advisory Committee of a battery of 31 MW and 62 MWh at a site of Aligned Data Centers, which owns and pays for it, tied into the utility's grid. The slide does not say that it runs.\" is still open as of 2026-05-29: On that day the slide called it a partnership under way and gave no date for the start.",
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "said": "PGE is partnering with Aligned Data Centers and Calibrant Energy on a first-of-its-kind 31MW/62MWh on-site battery system"
+  }
+ ]
+}

@@ -4837,6 +4837,96 @@
     },
     "as_of": "2026-12-24"
    }
+  },
+  {
+   "name": "Beebop",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://beebop.ai/blog/beebop-raises-20m-series-a"
+    ],
+    "said": "has raised $20 million in Series A funding led by Left Lane Capital.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_running; second reader, aipower p4_orders; second reader, aipower p4_leases 1; second reader, aipower p4_leases 2; second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Left Lane Capital, Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures, Contrarian Ventures",
+    "pages": [
+     "https://beebop.ai/blog/beebop-raises-20m-series-a"
+    ],
+    "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_running; second reader, aipower p4_orders; second reader, aipower p4_leases 1; second reader, aipower p4_leases 2; second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A, USD 20 million",
+    "pages": [
+     "https://beebop.ai/blog/beebop-raises-20m-series-a"
+    ],
+    "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_running; second reader, aipower p4_orders; second reader, aipower p4_leases 1; second reader, aipower p4_leases 2; second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "date": "2026-12-10",
+    "kind": "Series A",
+    "amount": "USD 20 million",
+    "investors": "Left Lane Capital led, with Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures and Contrarian Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Software that pools spare power at industrial sites near a datacenter, so that the grid operator can connect it without waiting for a new line.",
+    "pages": [
+     "https://beebop.ai/solutions/data-centers"
+    ],
+    "said": "Spare capacity at neighboring sites lets your grid operator approve your connection without waiting for new transmission lines. ... Beebop pools the spare capacity from these sites and shapes it into one bankable asset",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_running; second reader, aipower p4_orders; second reader, aipower p4_leases 1; second reader, aipower p4_leases 2; second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "PowerChampions",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: home and news pages do not say who owns it or whether it is listed",
+    "owner: home and news pages name no investor",
+    "round: home and news pages tell of none"
+   ],
+   "leads": [],
+   "role": {
+    "value": "A group that brings independent generator service firms and electrical contractors under one name, and gives them national expertise, capital and support. It serves backup power. It is not a maker of machines, and its page tells of no plant that powers a datacenter.",
+    "pages": [
+     "https://www.power-champions.com/"
+    ],
+    "said": "We unite independent generator service providers and electrical contractors under one trusted banner ... plays a critical role in delivering backup power ... Our partnership model preserves your brand and leadership, while providing access to national expertise, capital and operational support.",
+    "publisher": "PowerChampions",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_running; second reader, aipower p4_orders; second reader, aipower p4_leases 1; second reader, aipower p4_leases 2; second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
   }
  ],
  "plants": [
@@ -4937,6 +5027,9 @@
   "ReflowX: status: its home, about and press pages do not say who owns it",
   "ReflowX: owner: its home, about and press pages name no investor",
   "ReflowX: round: its home, about and press pages tell no round",
-  "Critical Energy: round: its own pages only list press headlines, one of which gives USD 22 million; MaC and Humba's pages give no sum, and Upfront's and Susa's gave our reader no text about it"
+  "Critical Energy: round: its own pages only list press headlines, one of which gives USD 22 million; MaC and Humba's pages give no sum, and Upfront's and Susa's gave our reader no text about it",
+  "PowerChampions: status: home and news pages do not say who owns it or whether it is listed",
+  "PowerChampions: owner: home and news pages name no investor",
+  "PowerChampions: round: home and news pages tell of none"
  ]
 }

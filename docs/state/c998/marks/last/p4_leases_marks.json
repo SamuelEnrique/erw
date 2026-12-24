@@ -1,0 +1,118 @@
+{
+ "by": "second reader, aipower p4_leases 1",
+ "day": "2026-12-24",
+ "marks": {
+  "e37": {
+   "mark": "right",
+   "why": "The price, the option and the 30 MW are as the contract gives them. Note: the same price also covers taking down three other units on the site (section 7.11(c)), and the contract does not say whether the three offered were used; it is an offered price and no sale."
+  },
+  "e20": {
+   "mark": "wrong",
+   "why": "The sum is done right (306,598,756.47 / 350 = 0.88), but two things are left out. The price buys more than turbines: section 2.1 and schedules 2.1(a) and 2.1(b) of the contract add two water treatment plants, switchgear, black start generators, gas and fuel gear, piping, cables and stocks. And the contract itself rates the machines higher than the bureau does: twelve at 30 MW and two at 25 MW, 410 MW in all, which makes USD 0.75 million a megawatt and is the measure e37 uses. It should read: \"New Fortress sold the island's power authority 14 used mobile gas turbines where they stood at two plants in Puerto Rico, with their water plants, switchgear, pipes and stocks, for USD 306.6 million: about USD 0.75 million a megawatt at the contract's own ratings, 410 MW in all (computed).\" Page: https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf"
+  },
+  "e20.state": {
+   "mark": "wrong",
+   "why": "What followed is right (4 of 14 running, 2 out of service, 8 in forced outage), but the event it repeats is not right as it stands: see e20. With e20 put right, this should read: \"The energy bureau counts them at about 25 MW each, which would make it USD 0.88 million a megawatt (computed). The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes.\" The page stays the bureau's order."
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": "As the authority's answers of 10 September 2026 say. Note: they call the tendered machines \"three replacement TM2500 units\" and do not say which generation."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": "As the yearly report says. Note: it also says the amendment put two of the four halls under a new lease with a CoreWeave subsidiary on substantially the same terms, and that the building has been in operation since late 2025."
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "As the 10-Q sums up the lease; no late utility is named in it."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": "As the table says. Note: it does not say whether the 30 days' notice still stands."
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36": {
+   "mark": "right",
+   "why": "The sum is right (288,592 / 368,799 = 0.78). The loss is on a series of deals and not on the machines alone, as the cell says."
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The dates move for \"any Force Majeure Event or Tenant Delay\", and Exhibit K is blacked out whole. Note: section 33 defines force majeure only for the time after the commencement date; before it the meaning is left to the work letter."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

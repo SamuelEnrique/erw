@@ -1,0 +1,82 @@
+{
+ "by": "second reader, aipower p4_startups",
+ "day": "2026-12-24",
+ "marks": {
+  "k10.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": "Right. A page of 2026-11-24 adds a pilot project planned for datacenters and deliveries from 2027."
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": "Right for this page. VoltaGrid's own case study (voltagrid.com/data-centers/case-study, no date) tells of an unnamed datacenter in the Southwest that its gas microgrid powers; worth adding."
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.now": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

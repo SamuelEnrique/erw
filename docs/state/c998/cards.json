@@ -216,13 +216,13 @@
     }
    },
    "solution": {
-    "value": "Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat.",
+    "value": "Factory-built plants in shipping containers that make power from the heat of geothermal brine or from waste heat. To datacenters it offers the second: more power from the exhaust of the turbines, engines and fuel cells already at the site.",
     "url": "https://criticalenergy.com/why-waste-heat/",
-    "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers and install in weeks, not years ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust",
+    "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust",
     "publisher": "Critical Energy",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston",
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-12-24"
@@ -273,13 +273,13 @@
     }
    },
    "now": {
-    "value": "A test unit has made over 50 kW; the units it offers are of 2.5 and 5 MW, and the page names no site for one.",
+    "value": "A test unit has made over 50 kW. The units on offer, of 2.5 and 5 MW, are rated by the heat of the brine fed to them, the measure of a geothermal plant; the page names no customer and no site.",
     "url": "https://criticalenergy.com/what-were-building/",
-    "said": "Our first demo system has already generated over 50 kW in testing. ... Apex 2500L Net power output 2.5 MW ... Apex 5000M Net power output 5 MW",
+    "said": "Our first demo system has already generated over 50 kW in testing. ... Apex 2500L Net power output 2.5 MW Inlet brine temperature 120-190°C ... Apex 5000M Net power output 5 MW Inlet brine temperature 190-330°C and beyond",
     "publisher": "Critical Energy",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston",
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-12-24"
@@ -561,13 +561,13 @@
     }
    },
    "now": {
-    "value": "Building its factory; it aimed to have a first prototype turning by the end of the year.",
+    "value": "It aimed to have a first prototype turning by the end of 2026, and means to ship its first turbines to customers in 2028. The page does not say that one has turned.",
     "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
-    "said": "Parallax aims to have its first prototype up and spinning by the end of the year",
+    "said": "Founded in early 2026 ... Parallax aims to have its first prototype up and spinning by the end of the year, and intends to start shipping turbines to early customers in 2028.",
     "publisher": "Eclipse, an investor in the company",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-09-24"
@@ -723,6 +723,18 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower p2b_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-11"
+   },
+   "now": {
+    "value": "It has an order book of about 7.5 GW to 2030; the page does not say how much of it runs.",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "The transaction is expected to materially reduce execution risk across VoltaGrid’s ~7.5 GW order book between now and 2030",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-05-11"
@@ -1965,16 +1977,16 @@
     "as_of": "2026-11-24"
    },
    "now": {
-    "value": "It says it holds more than USD 2.5 billion of customer agreements.",
-    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
-    "said": "With more than $2.5 billion in customer agreements and growing commercial momentum",
+    "value": "Its batteries have run on the grid since August 2025, with nine power producers and utilities it does not name there, and over 6 GWh is contracted through 2030. The page names no datacenter that has one.",
+    "url": "https://peakenergy.com/",
+    "said": "Grid operating deployments since August 2025; 6+ GWhs contracted through 2030 ... Peak has already deployed in partnership with nine of the largest IPPs and utilities in the United States, with grid operation for over 15 months.",
     "publisher": "Peak Energy",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
     },
-    "as_of": "2026-11-24"
+    "as_of": "2026-12-24"
    },
    "stage": {
     "value": "Series B",
@@ -2175,6 +2187,18 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-10-14"
+   },
+   "now": {
+    "value": "Its own page says its units are installed in AI datacenters and in power grids, hundreds of megawatts in all, and that deliveries to the largest datacenter owners began in 2025. It names no site and no customer, and does not split the megawatts between the two.",
+    "url": "https://www.skeletontech.com/about",
+    "said": "Hundreds of MW installed in power grids and AI data centers worldwide ... 2025 Skeleton opens Leipzig Superfactory - the most modern supercapacitor factory in the world, and starts deliveries to AI data center hyperscalers.",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
    }
   },
   {
@@ -2355,13 +2379,13 @@
     "as_of": "2026-11-11"
    },
    "now": {
-    "value": "Its datacenter units launched with two first customers, Hydra Host and an AI cloud provider it does not name.",
-    "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
-    "said": "Torus is launching Foundry with its first customers, Hydra Host and another AI cloud provider.",
+    "value": "Its founder says thousands of AI chips already run in its datacenter units, for its first customers, Hydra Host and an AI cloud provider it does not name; the page gives no site and no megawatts.",
+    "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+    "said": "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running.",
     "publisher": "Torus",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston",
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-11-11"
@@ -2383,15 +2407,16 @@
     }
    },
    "solution": {
-    "value": "Nickel-zinc battery cabinets for short backup power and AI load swings, with nearly 2 GW shipped or under contract by the end of 2025.",
-    "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
-    "said": "with nearly 2 GW of systems shipped or under contract globally and an approximately $81 million commercial backlog from diversified, blue-chip and hyperscaler customers as of December 31, 2025 ... engineered to support both outage duration backup functionality and real-time AI dynamic power loads",
-    "publisher": "ZincFive",
+    "value": "Nickel-zinc battery cabinets for short backup power and AI load swings in datacenters: about 1.5 GW shipped since early 2022 and 0.9 GW more under contract at the end of September 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "Since commencing commercial sales of our first-generation NiZn battery solutions for data centers in early 2022, cumulative shipments and contracted capacity totaled more than 2.4 GW as of September 30, 2026, including approximately 1.5 GW shipped to customers and an additional 0.9 GW under contract.",
+    "publisher": "Spark I Acquisition Corporation, prospectus",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower batteries",
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
-    }
+    },
+    "as_of": "2026-12-08"
    },
    "founders": {
     "value": "Tim Hysell, co-founder; the page names no other",
@@ -3428,6 +3453,120 @@
    }
   },
   {
+   "name": "Beebop",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "people": "home, company, datacenter and news pages give no number",
+    "place": "the pages give an address in Antwerp and an office in New York and call neither the head office",
+    "priced": "the release gives no value"
+   },
+   "problem": {
+    "value": "A new datacenter adds to the local peak, and the usual fix, a new power line, is slow and dear.",
+    "url": "https://beebop.ai/solutions/data-centers",
+    "said": "A new data center adds to the local peak. Power-flow studies then flag transmission constraints and transformer overheating. The usual fix is a new line, which is slow and expensive.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "solution": {
+    "value": "Software that pools spare power at industrial sites near a datacenter, so that the grid operator can connect it without waiting for a new line. It says a year on average instead of 3 to 5, and names no datacenter connected this way.",
+    "url": "https://beebop.ai/solutions/data-centers",
+    "said": "Spare capacity at neighboring sites lets your grid operator approve your connection without waiting for new transmission lines. ... Beebop pools the spare capacity from these sites and shapes it into one bankable asset ... 1 year to connect on average, instead of 3 to 5 years waiting for new grid infrastructure.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founders": {
+    "value": "Jan-Willem Rombouts, Sandra Trittin and Bert Claessens",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "said Jan-Willem Rombouts, Beebop Founder and CEO. ... Co-founder and CGO Sandra Trittin ... Co-founder and CPO Bert Claessens",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 20 million Series A, led by Left Lane Capital",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "has raised $20 million in Series A funding led by Left Lane Capital.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-10"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "Founded in 2023 in Belgium",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    }
+   },
+   "background": {
+    "value": "Jan-Willem Rombouts co-founded REstore, sold to Centrica in 2017; Sandra Trittin co-founded tiko, later bought by Engie. Both were in the same trade.",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "Beebop's founders have built and sold flexibility companies twice. Jan-Willem Rombouts co-founded REstore, sold to Centrica in 2017. Co-founder and CGO Sandra Trittin co-founded tiko, one of Europe's first residential VPPs to scale, later acquired by Engie.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    }
+   },
+   "buys": {
+    "value": "To grow in Europe, the United States and Australia, and to widen what it sells to AI firms.",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "The proceeds from this round will accelerate growth across Europe, the US, and Australia, and expand Beebop’s offering to the AI economy.",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-10"
+   },
+   "now": {
+    "value": "1.8 GW of flexible power is connected to its software. It names utilities and a trader that use it, Engie, Exelon Group and Axpo, and no datacenter by name.",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "Beebop is trusted by leading utilities, including Engie and Exelon Group, traders such as Axpo, and by data center operators around the world ... With 1.8GW of flexible power connected to its infrastructure",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-10"
+   },
+   "stage": {
+    "value": "Series A",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "has raised $20 million in Series A funding",
+    "publisher": "Beebop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-10"
+   }
+  },
+  {
    "name": "Camus Energy",
    "part": "Site finders and grid connection",
    "not_given": {
@@ -3688,6 +3827,18 @@
     "read": "2026-12-24",
     "checked": {
      "by": "second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-25"
+   },
+   "now": {
+    "value": "Its tests behind it, the company says its software is in commercial use at a whole datacenter in California, which it does not name; a site of nearly 100 MW in Virginia was to follow later that year.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "With its demonstration phase complete, the company has entered commercial scaling, deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain. ... in Manassas, Virginia, Emerald AI is working with Digital Realty and NVIDIA to bring online the world's first power-flexible AI factory, the nearly 100-megawatt Vera Rubin AI Research Factory ... slated to come online later this year",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
      "day": "2026-12-24"
     },
     "as_of": "2026-08-25"
@@ -4377,6 +4528,18 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-06-16"
+   },
+   "now": {
+    "value": "Large companies use its software to manage their power contracts. Its service for datacenters was launched with the round, and the page names no site that uses it.",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "Its platform, Aria, is already used by Fortune 500 companies to manage complex energy portfolios. ... Alongside this funding round, Verse is launching Dispatch Intelligence™, a new offering designed to help data-centre operators bring capacity online years faster.",
+    "publisher": "Norrsken VC, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p4_startups",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-06-18"
    }
   },
   {
