@@ -15,7 +15,7 @@ const csv = (s) => { const rows = [[]]; let cell = "", q = false; for (let i = 0
 const data = {};
 for (const f of fs.readdirSync(path.join(dir, "charts")).filter((x) => x.endsWith(".csv")).sort()) {
   const s = fs.readFileSync(path.join(dir, "charts", f), "utf-8").replace(/\r\n/g, "\n").split("\n").filter((l) => !l.startsWith("#")).join("\n"), [head, ...rows] = csv(s);
-  if (/startups_card|rounds_class/.test(f)) continue;      // the pages take the cards from the text itself
+  if (/rounds_class|rounds_reported/.test(f)) continue;      // the rounds stand on the profiles; the press annex is not part of the pages
   data[f.replace(/^geothermal_\d+_|\.csv$/g, "")] = rows.map((r) => Object.fromEntries(head.map((h, i) => [h, /^-?\d+(\.\d+)?$/.test(r[i] ?? "") && !/date|^place|founded/.test(h) ? Number(r[i]) : r[i] ?? ""])));
 }
 fs.writeFileSync(path.join(OUT, "next-generation-geothermal.data.json"), JSON.stringify({ about: `The data files of the geothermal thesis, version ${n} (docs/state/c996/thesis/charts/), row for row, written by docs/state/c1002/tools/geo_import.mjs.`, ...data }, null, 1) + "\n");

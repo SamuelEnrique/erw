@@ -90,27 +90,40 @@ export function readReport(md: string): ReportText {
 
 /** A company's card in a thesis: "#### Name", a line in italics, then its fields. */
 export type Card = { name: string; edge: boolean; tag: string; fields: { k: string; x: string }[] };
+/** a belief of the last chain of the argument: what it is, what supports it, what stands against it, what would settle it */
+export type Held = { id: string; say: string; settle: string; for: string; against: string };
 /** A thesis of chain 996's form: "## Page n. Title", cards under "####", and its references as "- S1 | title | address". */
-export function readThesis(md: string): ReportText & { cards: Card[] } {
+export function readThesis(md: string): ReportText & { cards: Card[]; beliefs: Held[] } {
   const [top, ...parts] = md.replace(/\r\n/g, "\n").split(/^## /m), [title, meta] = top.trim().split("\n"), [geo, written, count, rule] = meta.split(" | ");
-  const sections: Section[] = [], sources: SourceGroup[] = [], cards: Card[] = [];
+  const sections: Section[] = [], sources: SourceGroup[] = [], cards: Card[] = [], beliefs: Held[] = [];
   for (const p of parts) {
     const at = p.indexOf("\n"), name = p.slice(0, at).trim(), m = /^Page (\d+)\. (.*)$/.exec(name), lines = p.slice(at + 1).split("\n");
     if (name === "References") {
       const tables: SourceLine[] = [], pages: SourceLine[] = [];
-      for (const l of lines) { const q = /^- ([ST]\d+) \| (.*)$/.exec(l); if (q) (q[1][0] === "T" ? tables : pages).push({ id: q[1], x: inline(q[2]), plain: q[2].replace(/`/g, "").split(" | ").filter((w) => !/^https?:|^retrieved /.test(w)).join(". ").replace(/ ; method .*$/, "") }); }
+      for (const l of lines) { const q = /^- \*\*([ST]\d+)\*\* (.*)$/.exec(l) ?? /^- ([ST]\d+) \| (.*)$/.exec(l); if (q) (q[1][0] === "T" ? tables : pages).push({ id: q[1], x: inline(q[2]), plain: q[2].replace(/`/g, "").replace(/ (https?:\S+)/, " | $1").replace(/, (20\d\d(?:-\d\d){0,2})\. \|/, ", $1 |").split(" | ").filter((w) => !/^https?:|^retrieved /.test(w)).join(". ").replace(/ ; method .*$/, "") }); }
       sources.push({ title: "Tables of the Energy Research Warehouse", lines: tables }, { title: "Pages read", lines: pages }); continue;
     }
     const heads = lines.map((l) => l.replace(/^#{3,4} (.*)$/, "**$1**"));
     sections.push({ n: m ? Number(m[1]) : sections.length + 1, title: m ? m[2] : name.replace(/^Appendix\. /, ""), blocks: blocks(heads) });
-    let edge = false;
-    for (const l of lines) {
-      if (/^### At the edge/.test(l)) edge = true;
-      const h = /^#### (.*)$/.exec(l), last = cards[cards.length - 1];
-      if (h) cards.push({ name: h[1], edge, tag: "", fields: [] });
-      else if (last && /^\*.*\*$/.test(l) && !last.tag) last.tag = l.slice(1, -1);
-      else if (last && l.startsWith("- **")) for (const f of l.slice(2).split(/ (?=\*\*[A-Z])/)) { const q = /^\*\*([^*]+)\.\*\* (.*)$/.exec(f); if (q) last.fields.push({ k: q[1], x: q[2] }); }
+    // a full card: a bold name with its place and year, then one line of "*Field:* words"; a short one: its product, why it is at the edge, its money
+    for (let i = 0; i < lines.length; i++) {
+      const full = /^\*\*(.+?)\*\* \((.*)\)\s*$/.exec(lines[i]), short = /^\*\*(.+?)\.\*\* (.*)$/.exec(lines[i]), next = lines[i + 1] ?? "";
+      if (full && next.startsWith("*Product:*")) cards.push({ name: full[1], edge: false, tag: full[2], fields: cut(next) });
+      else if (short && next.startsWith("Why at the edge:")) {
+        const [why, now] = next.trim().split(/ Status(?=, date:|, \d)/), money = (lines[i + 2] ?? "").trim();
+        cards.push({ name: short[1], edge: true, tag: why.replace(/^Why at the edge: /, ""), fields: [{ k: "Product", x: short[2].trim() }, ...(now ? [{ k: "Status", x: now.replace(/^, (date: )?[^:]*?: ?/, "") }] : []), ...(money ? [{ k: "Money", x: money.replace(/^Money: /, "") }] : [])] });
+      }
+      const row = /^\| ([DV]\d) \| (.+?) \| (.+?) \|$/.exec(lines[i]), two = /^- \*\*([DV]\d),[^*]*?[Ff]or:\*\* (.*?) \*\*Against:\*\* (.*)$/.exec(lines[i]);
+      if (row) beliefs.push({ id: row[1], say: row[2], settle: row[3], for: "", against: "" });
+      if (two) { const q = beliefs.find((h) => h.id === two[1]); if (q) { q.for = two[2].replace(/ \(page \d+\)/g, ""); q.against = two[3].replace(/ \(page \d+\)/g, ""); } }
     }
   }
-  return { title: title.replace(/^# /, ""), geography: geo.replace(/^Geography /, ""), written: written.replace(/^written /, ""), count: count.replace(/ sources cited$/, ""), rule, sections, sources, cards };
+  return { title: title.replace(/^# /, ""), geography: geo.replace(/^Geography /, ""), written: written.replace(/^written /, ""), count: count.replace(/ sources cited$/, ""), rule, sections, sources, cards, beliefs };
+}
+/** "*Product:* ... *Status, 2026-04-16:* ... [S1, S2]": the fields in order, the marks of the line as its last field */
+function cut(l: string): Card["fields"] {
+  const marks = /\s*(\[[ST]\d[^\]]*\])\.?\s*$/.exec(l), body = marks ? l.slice(0, marks.index) : l, out: Card["fields"] = [];
+  for (const q of body.split(/(?=\*[A-Z][^*]{2,60}:\* )/)) { const m = /^\*([^*]+):\* ([\s\S]*)$/.exec(q.trim()); if (m) out.push({ k: m[1], x: m[2].trim() }); }
+  if (marks) out.push({ k: "Sources", x: marks[1] });
+  return out;
 }

@@ -6,7 +6,7 @@ import { News } from "@/components/news/News";
 import { BlockView } from "@/components/thesis/reportview/Blocks";
 import { PaperShell, type PaperPage } from "@/components/thesis/paper/PaperShell";
 import { Sources } from "@/components/thesis/paper/Pages";
-import { Believe, Buyers, Capital, Cost, Investors, Map, Niche, Startups, TheWells, Trends, Unknown } from "@/components/thesis/paper/geo/Pages";
+import { Believe, Buyers, Capital, Cost, Exit, First, Investors, Map, Niche, Startups, TheWells, Trends, Unknown } from "@/components/thesis/paper/geo/Pages";
 import { curlyAll } from "@/components/thesis/paper/Rows";
 import kept from "@/data/thesis/next-generation-geothermal.json";
 import words from "@/data/thesis/next-generation-geothermal.pages.json";
@@ -43,11 +43,13 @@ export default async function ReportPage() {
     { key: "niche", label: "The niche", body: <Niche {...p} /> },
     { key: "map", label: "The map", body: <Map {...p} /> },
     { key: "wells", label: "The wells", body: <TheWells {...p} /> },
-    { key: "trends", label: "The trends", body: <Trends {...p} /> },
+    { key: "trends", label: "The plants", body: <Trends {...p} /> },
     { key: "cost", label: "The cost", body: <Cost {...p} /> },
     { key: "capital", label: "The capital", body: <Capital {...p} /> },
+    { key: "exit", label: "The exit", body: <Exit {...p} /> },
     { key: "investors", label: "The investors", body: <Investors {...p} /> },
-    { key: "startups", label: "The startups", body: <Startups {...p} /> },
+    { key: "first", label: "First check", body: <First {...p} /> },
+    { key: "startups", label: "The companies", body: <Startups {...p} /> },
     { key: "buyers", label: "The buyers", body: <Buyers {...p} /> },
     { key: "believe", label: "The beliefs", body: <Believe {...p} /> },
     { key: "unknown", label: "Not known", body: <Unknown {...p} /> },

@@ -12,7 +12,7 @@ MD = json.loads(read(AT / "next-generation-geothermal.json"))["md"]
 DATA = json.loads(read(AT / "next-generation-geothermal.data.json"))
 PAGES = {k: v for k, v in json.loads(read(AT / "next-generation-geothermal.pages.json")).items() if k != "about"}
 # figures no line of the thesis holds as they stand, each with how it is worked out
-WORKED = {"7,000": 7000, "446": 396 + 50, "14": 14}
+WORKED = {"7,000": 7000, "446": 396 + 50, "14": 14, "160": next(q["at_usd_7000_per_kw"] for q in DATA["unit_model"] if q["line"] == "operating cost"), "148": round(15 * 365.25 / 37), "7.9": 7.9397, "2.3": 2.2982, "5.2": 5.2042}
 # words about the page's own drawing or rows
 OWN = {"unknown.unit"}
 
@@ -27,7 +27,7 @@ class TheWords(unittest.TestCase):
         self.assertEqual([f"{at}: {f}" for at, s in strings(PAGES) for f in sorted(figures(s)) if f not in known and f not in WORKED and at not in OWN and not re.search(r"\.(from|to|at)$", at)], [])
 
     def test_every_mark_has_its_line(self):
-        lines = set(re.findall(r"^- ([ST]\d+) \| ", MD, re.M)) | {"a"}
+        lines = set(re.findall(r"^- \*\*([ST]\d+)\*\* ", MD, re.M)) | {"a"}
         used = {i for _, s in strings(PAGES) for m in MARK.findall(s) for i in m.split(", ")}
         self.assertEqual(sorted(used - lines), [])
         self.assertGreater(len(used), 50)
@@ -59,22 +59,35 @@ class TheDrawings(unittest.TestCase):
         board = {q["what"]: q["value"] for q in DATA["niche_scoreboard"]}
         cap = [q for q in DATA["capital_category"] if q["in_niche_total"] == "yes"]
         held = [q for q in DATA["contracts_buyers"] if q["in_niche_sum"] == "yes"]
-        self.assertAlmostEqual(sum(q["usd_million"] for q in cap), 3052.4, delta=0.06)
+        self.assertAlmostEqual(sum(q["usd_million"] for q in cap), 3218.7, delta=0.06)
         self.assertAlmostEqual(sum(q["usd_million"] for q in cap if q["who"].startswith("Fervo")), 2594.9, delta=0.06)
         self.assertEqual((sum(q["mw"] for q in held), sum(q["mw"] for q in held if q["seller"].startswith("Fervo"))), (1204, 1054))
-        for f in ("58.3%", "85.0%", "87.5%", "1,423.4", "830.3"):
+        for f in ("47.5%", "80.6%", "87.5%", "2,130.2", "1,012.6"):
             self.assertIn(f, MD)
-        self.assertTrue(any(str(v) in ("830.3",) for v in board.values()))
+        self.assertEqual((board["of it Fervo Energy"], [v for k, v in board.items() if k.startswith("private rounds")]), (1012.6, [2130.2]))
 
     def test_every_company_stands_once_everywhere(self):
-        cards = re.findall(r"(?m)^#### (.+)$", MD)
-        self.assertEqual(len(cards), 29)
-        self.assertEqual(sorted(cards), sorted(q["company"] for q in DATA["map_segments"]))
-        self.assertEqual(sorted(cards), sorted(q["company"] for q in DATA["origins_place"]))
-        self.assertEqual(set(PAGES["map"]["around"]) - {q["segment"] for q in DATA["map_segments"]}, set())
+        full, short = re.findall(r"(?m)^\*\*(.+?)\*\* \(.*\)\s*\n\*Product:\*", MD), re.findall(r"(?m)^\*\*(.+?)\.\*\* .*\n+Why at the edge:", MD)
+        self.assertEqual((len(full), len(short)), (20, 13))
+        for table in ("map_segments", "origins_place", "companies_table", "startups_card", "rounds_company"):
+            self.assertEqual(sorted(full + short), sorted(q["company"] for q in DATA[table]), table)
         self.assertEqual(set(PAGES["investors"]["kinds"]), {q["investor"] for q in DATA["investors_multi"]})
         self.assertEqual(len(PAGES["buyers"]["says"]), len(DATA["contracts_buyers"]))
-        self.assertEqual(len(PAGES["cost"]["rows"]), len(DATA["cost_kw"]) + (0 if any("Coso" in str(q) for q in DATA["cost_kw"]) else 1))
+        self.assertEqual(len(PAGES["exit"]["value"]["rows"]), len(DATA["fervo_value"]))
+        self.assertEqual(len(PAGES["capital"]["stack"]["names"]), len(DATA["fervo_stack"]))
+        self.assertEqual(sorted(i for _, rows in PAGES["cost"]["rows"] for i, *_ in rows), list(range(len(DATA["cost_kw"]))))
+        self.assertEqual({k for k, *_ in PAGES["map"]["bar"]["parts"]}, {"Build and run the wells", "The six other places"})
+        self.assertNotIn("rounds_reported", DATA)
+
+    def test_the_words_counted_from_the_files(self):
+        place = [q["place_group"] for q in DATA["origins_place"]]
+        self.assertEqual((place.count("Texas"), place.count("one company in the state")), (9, 7))
+        years = [int(q["founded"]) for q in DATA["companies_table"] if re.fullmatch(r"\d{4}", str(q["founded"]))]
+        self.assertEqual((len(years), sum(y >= 2017 for y in years)), (20, 16))
+        early = DATA["firstcheck_table"][:14]
+        self.assertEqual((sum(q["private_money_usd_million"] > 0 for q in early), round(sum(q["private_money_usd_million"] for q in early), 1)), (6, 155.5))
+        year = {q["segment"]: q["usd_all_years"] for q in DATA["segments_year"]}
+        self.assertAlmostEqual(year["Build and run the wells"] / sum(year.values()), 0.679, delta=0.0006)
 
     def test_no_dash_of_that_kind(self):
         for p in [*AT.glob("next-generation-geothermal*"), *(SITE / "components" / "thesis" / "paper" / "geo").glob("*")]:

@@ -16,10 +16,10 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 
 ## To do
 
-- [ ] A. The report view as composed pages
+- [x] A. The report view as composed pages
 - [ ] B. The landing page
 - [ ] C. Four passes or more on each, in `docs/reviews/design-2026-12-24/thesis_passes.md`
-- [ ] D. The look on the ready tool pages, as preview routes, in `docs/reviews/design-2026-12-24/look_pages.md`
+- [x] D. The look on the ready tool pages, as preview routes, in `docs/reviews/design-2026-12-24/look_pages.md`
 - [ ] `docs/reviews/review-2026-12-24-thesis-look.md`
 
 ## Log
@@ -29,3 +29,5 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 10:20 UTC. s44005 to s44009: passes 2 and 3 read, mended and written up; the landing page's second draft. The marks are plain numbers after the stop; every chart is on one scale and checked in a browser. Next: pass 4's readers (`readers/p4_*.md`), then the landing page's passes (`readers/b1_*.md`).
 - 11:11 UTC. s44012 to s44016: the geothermal thesis (chain 996's version 1) drawn as thirteen pages, read by three, mended; its claim that no page says how the rock performs is taken out, because chain 996 has since found published tests. The landing page shows both theses and has its own figure test. Pass 2's readers are at work on both (`readers/g2_*.md`, `readers/b2_*.md`). To redraw when chain 996 writes version 2: `node docs/state/c1002/tools/geo_import.mjs <folder> 2`, then the test `tests/test_c1002_geothermal.py`.
 - 11:27 UTC. s44017 to s44021: landing passes 2 and 3 mended (fourth draft, with evidence under each belief); the look's frame for tool pages (components/news/Look.tsx, look.css) and its first page, /design/look/ev. Next: landing pass 4's readers (readers/b4_*.md), the other tool pages one at a time, geothermal when chain 996's version 2 lands.
+- 12:10 UTC. s44022 to s44024 (11:20 to 11:58): fifteen tool pages in the look as preview routes, filmed at 1440 and 390 beside the real ones; stills and look_pages.md still to write.
+- 12:10 UTC. s44025 (12:12): the geothermal pages rebuilt on version 2 of c996's thesis (33 companies, 144 sources): new pages The exit and First check, new drawings of the flow tests, one kilowatt, Fervo's layers and value, the money by year, the wells to drill, prices; two chains of beliefs. Version 3 is being written there with a second tier of press figures that waits on Samuel's ruling, so these pages stay on version 2.
