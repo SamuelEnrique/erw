@@ -350,6 +350,18 @@ SPP_VARIABLES = ("Variables: curtailed_<fuel>_redispatch_mwh, _manual_mwh, and c
                  "(until session 41101 the sum counted it twice from 27 October 2022). MWh = 5-minute MW x 5/60. ")
 
 
+def retrieved_in(path):
+    """The run a table's header says retrieved it, or ""."""
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if not line.startswith("#"):
+                break
+            m = re.search(r"Retrieved: (\d{8}T\d{6}Z)", line)
+            if m:
+                return m.group(1)
+    return ""
+
+
 def spp_retotal(log, run_id):
     """Session 41101: curtailed_<fuel>_mwh again from the parts the table holds, no request. Writes only the rows whose value
     changes, each with the address and time of retrieval of the file its parts came from."""
@@ -377,7 +389,8 @@ def spp_retotal(log, run_id):
         "Energy Research Warehouse (ERW): SPP wind and solar curtailment by balancing authority area, daily, MWh",
         "Shape: series (docs/datastandard.md v0). freq P1D: ts_utc is the Central (America/Chicago) date of the "
         "intervals' starts, at 00:00:00Z (Decision 11). Method and meaning: docs/methods/curtailment.md.",
-        f"Retrieved: no request in run {run_id} (UTC); warehouse/connectors/curtailment.py --retotal added the parts held again",
+        # the run that asked SPP last keeps its stamp: build_coverage.last_run reads it, and a table with none looks never retrieved (session 30099)
+        f"Retrieved: {retrieved_in(path) or run_id} (UTC) by warehouse/connectors/curtailment.py; run {run_id} made no request: --retotal added the parts held again",
         f"Run log: warehouse/output/logs/curtailment_{run_id}.log",
         f"Source: spp:ver_curtailments {SOURCES['spp:ver_curtailments'][1]}, {SPP_PAGE} (files {SPP_BASE})",
         SPP_VARIABLES + "A BAA's day is written only with every 5-minute interval.",
