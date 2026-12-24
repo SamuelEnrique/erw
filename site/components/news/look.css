@@ -9,7 +9,12 @@
   --font-serif: var(--np-serif), Georgia, "Times New Roman", serif; --font-sans: var(--np-sans), system-ui, "Segoe UI", sans-serif; --font-mono: var(--np-mono), ui-monospace, Consolas, monospace;
   --color-rule: var(--hair); --color-paper: #FFFFFF; --color-muted: #6B675F; --chart-blue: #175E54; --chart-light: #958F83; font-family: var(--font-sans);
 }
+.np.look .brand-a > div { padding-top: 0; }
+.np.look .brand-a [class*="text-[1"]:not([class*="text-[16"]):not([class*="text-[17"]):not([class*="text-[18"]) { font-size: 12px; }
+/* the price board is as wide as the window on the live site; in the paper it keeps the paper's columns */
+.np.look [data-board] { left: 0; width: 100%; translate: none; padding: 0; display: flex; flex-direction: column; } .np.look [data-board] > * { width: 100%; } .np.look [data-board] > [data-licenses] { order: 9; border-top: 1px solid var(--hair); padding-top: 14px; }
 /* ---- the masthead: the paper's name, its line, the sections */
+.np.look :is(.paper-mast, .colophon) p { margin: 0; } .np.look .paper-mast .paper-line { margin: 9px 0 14px; }
 .np .paper-mast { padding: 22px 0 0; margin-bottom: 34px; }
 .np .paper-name { font-family: var(--font-serif); font-weight: 660; letter-spacing: -0.02em; line-height: 1; text-decoration: none; color: var(--ink); }
 .np .paper-mast .paper-name { font-size: clamp(27px, 3.6vw, 46px); }
@@ -22,7 +27,7 @@
 .np .colophon .paper-name { font-size: 20px; line-height: 1.15; } .np .colophon p:last-child { text-align: right; } .np .colophon a:not(.paper-name) { margin-left: 14px; color: var(--grey); }
 /* ---- the words */
 .np.look .brand-a h1 { font-size: clamp(33px, 4vw, 56px); line-height: 1.05; font-weight: 640; letter-spacing: -0.02em; max-width: 30ch; margin: 0; }
-.np.look .brand-a h1 + p { font-family: var(--font-serif); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 52ch; margin: 16px 0 34px; }
+.np.look .brand-a h1 + p.max-w-3xl { font-family: var(--font-serif); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 64ch; margin: 16px 0 34px; }
 .np.look .brand-a :is(h2, figcaption > .font-serif, summary.font-serif) { font-size: 24px; line-height: 1.18; font-weight: 640; letter-spacing: -0.008em; color: var(--ink); }
 /* a chart's frame: an ink rule, then what the reader is looking at, then the key */
 .np.look .brand-a figure > figcaption { border: 0; border-top: 1px solid var(--ink); padding: 9px 0 0; margin-bottom: 14px; }
@@ -30,12 +35,14 @@
 .np.look .brand-a section > h2.border-b { border-top: 1px solid var(--ink); padding-top: 12px; }
 /* a headline number: the ink rule over it, the number large */
 .np.look .brand-a .border-t-2.border-accent { border-top: 1px solid var(--ink); padding-top: 9px; }
-.np.look .brand-a .border-t-2.border-accent .text-xs { font-size: 14px; font-weight: 600; color: var(--ink); }
-.np.look .brand-a .border-t-2.border-accent .text-3xl { font-family: var(--font-serif); font-size: clamp(38px, 4.6vw, 64px); line-height: 1; letter-spacing: -0.03em; font-weight: 640; color: var(--cardinal); margin-top: 8px; }
-.np.look .brand-a .border-t-2.border-accent + .border-t-2.border-accent .text-3xl { color: var(--ink); }
+.np.look .brand-a .border-t-2.border-accent > .text-xs:first-child { font-size: 14px; font-weight: 600; color: var(--ink); } .np.look .brand-a .border-t-2.border-accent > .text-xs:last-child { font-size: 13px; }
+.np.look .brand-a .border-t-2.border-accent .text-3xl { font-family: var(--font-serif); font-size: clamp(30px, 2.9vw, 42px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 640; color: var(--ink); margin: 4px 0 6px; }
+.np.look .brand-a .border-t-2.border-accent .text-3xl > span.text-sm { letter-spacing: 0; font-size: 14px; margin-left: 7px; }
+.np.look .brand-a .border-t-2.border-accent:first-child .text-3xl { color: var(--cardinal); } .np.look .brand-a :has(> .border-t-2.border-accent) { row-gap: 0; }
+.np.look .brand-a .sm\:grid-cols-3 > .border-t-2 { padding-bottom: 26px; }
 /* ---- no card: a panel is a column under an ink rule */
 .np.look .brand-a :is(.bg-paper, .bg-panel, .bg-white):not([role="tooltip"], select, input, button) { background: none; }
-.np.look .brand-a section.bg-paper { border: 0; border-top: 3px solid var(--ink); padding: 12px 0 0; }
+.np.look .brand-a :is(section.bg-paper, [data-look="input-panel"], [data-ask-panel], .research-find) { border: 0; border-top: 3px solid var(--ink); padding: 12px 0 0; }
 .np.look .brand-a [data-credit] { border-width: 1px 0; padding: 12px 0; }
 /* ---- the fields: a ruled line to write on, a slider that is a scale */
 .np.look .brand-a :is(select, input[type="number"], input[type="text"], input[type="search"], input[type="date"], input:not([type])) { border: 0; border-bottom: 1px solid var(--ink); background-color: #FFFFFF; font-size: 16px; padding: 7px 2px; min-height: 40px; }
@@ -53,7 +60,7 @@
 .np.look .brand-a [role="tooltip"] { background: #FFFFFF; border: 1px solid var(--ink); padding: 9px 12px; font-size: 13px; line-height: 1.45; }
 /* ---- tables: ruled, figures in the mono face */
 .np.look .brand-a table { font-size: 15px; } .np.look .brand-a tr.border-b { border-color: var(--hair); } .np.look .brand-a thead tr { border-bottom: 1px solid var(--ink); }
-.np.look .brand-a table .text-right { text-align: right; padding-right: 0; } .np.look .brand-a table .font-normal { font-weight: 400; }
+.np.look .brand-a table .text-right { text-align: right; } .np.look .brand-a table .text-right:last-child { padding-right: 0; } .np.look .brand-a table .font-normal { font-weight: 400; }
 .np.look .brand-a section.bg-paper > h2 { margin-bottom: 14px; }
 .np.look .brand-a svg text { font-family: var(--font-sans); }
 .np.look .brand-a details { border-color: var(--hair); } .np.look .brand-a summary { text-decoration: none; }
@@ -64,3 +71,18 @@
 }
 /* ---- the family's EV: the answer is wider than the questions */
 @media (min-width: 1024px) { .np.look [data-ev-one-screen] { grid-template-columns: 350px minmax(0, 1fr); gap: 0 64px; } .np.look [data-ev-results] table { max-width: none; } }
+/* ---- a figure in a line of prose keeps its weight: the summary is a standfirst, not a second headline */
+.np.look .brand-a [data-summary] { font-weight: 400; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 62ch; margin-bottom: 18px; }
+.np.look .brand-a [data-headline-value] { color: var(--cardinal); } .np.look .brand-a [data-headline-sentence] { font-weight: 400; }
+.np.look .brand-a [data-look="input-panel"] button[data-primary], .np.look .brand-a :is([data-ask-send], .research-find-show) { background: var(--ink); } .np.look .brand-a [data-look="input-panel"] button[data-primary]:hover { background: var(--cardinal); }
+/* ---- rows of cells: hairlines, no fill */
+.np.look .brand-a .bg-rule { background: none; border: 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+/* ---- a page's own tabs stand under the sections, in the same hand */
+.np.look .brand-a nav[data-tabs] a[aria-current="page"], .np.look .brand-a nav[aria-label="Cost of power"] a[aria-current="page"] { font-weight: 600; }
+/* ---- the family's EV keeps its answers large */
+.np.look [data-ev-results] .border-t-2.border-accent .text-3xl { font-size: clamp(38px, 4.6vw, 64px); }
+.np.look [data-ev-one-screen] > section > h2 { margin-bottom: 14px; }
+/* ---- the licenses of the tables a page reads: small print, set across the columns */
+.np.look .brand-a [data-licenses] { max-width: none; columns: 3 300px; column-gap: 40px; font-size: 12px; line-height: 1.5; margin: 14px 0 22px; }
+/* ---- a page's row of views, where a tool draws it as filled boxes: the open one is ruled in cardinal */
+.np.look .brand-a h1 + div, .np.look .brand-a h1 + nav { margin-top: 14px; }

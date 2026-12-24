@@ -46,9 +46,11 @@ body:has(.np) { background: #FFFFFF; }
 body:has(.np) > header, body:has(.np) > footer { display: none; }
 body:has(.np) > main { max-width: none; padding: 0; }
 .np * { border-radius: 0; box-shadow: none; }
-.np h1, .np h2, .np h3, .np h4, .np .serif { font-family: var(--font-serif); font-optical-sizing: auto; margin: 0; color: var(--ink); text-wrap: balance; }
+.np h1, .np h2, .np h3, .np h4, .np .serif { font-family: var(--font-serif); font-optical-sizing: auto; color: var(--ink); text-wrap: balance; }
+/* a tool's own page set in the look (look.css) keeps its own margins and its own tables: the rules below are the paper's pages only */
+.np:where(:not(.look)) :is(h1, h2, h3, h4, .serif) { margin: 0; }
 .np h1:focus { outline: none; }
-.np p { margin: 0; text-wrap: pretty; }
+.np:where(:not(.look)) p { margin: 0; } .np p { text-wrap: pretty; }
 .np a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--quiet); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .np a:hover { color: var(--cardinal); text-decoration-color: var(--cardinal); }
 .np :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
@@ -132,7 +134,7 @@ body:has(.np) > main { max-width: none; padding: 0; }
 @media (max-width: 899px) { .np .opening { padding: 20px 0 26px; row-gap: 14px; } .np .splash-head { padding: 18px 0 18px; } }
 
 /* ---- a chart: its rule, what the reader is looking at, the drawing, its source */
-.np figure { margin: 0; }
+.np:where(:not(.look)) figure { margin: 0; }
 .np .plate { border-top: 1px solid var(--ink); padding-top: 9px; }
 .np .plate-title { font-weight: 600; font-size: 17px; line-height: 1.32; max-width: 96ch; text-wrap: pretty; }
 .np .plate-unit { font-size: 13px; line-height: 1.42; color: var(--grey); margin-top: 2px; max-width: 72ch; }
@@ -189,10 +191,10 @@ body:has(.np) > main { max-width: none; padding: 0; }
 }
 
 /* ---- tables: a rule under the head, hairlines between rows, figures in the mono at the right */
-.np table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.42; }
-.np thead th { font-weight: 400; font-size: 13px; color: var(--grey); text-align: left; vertical-align: bottom; padding: 0 16px 6px 0; border-bottom: 1px solid var(--ink); }
-.np tbody th, .np tbody td { text-align: left; vertical-align: top; font-weight: 400; padding: 8px 16px 8px 0; border-bottom: 1px solid var(--hair); }
-.np tbody th { font-weight: 600; text-wrap: pretty; }
+.np:where(:not(.look)) table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 1.42; }
+.np:where(:not(.look)) thead th { font-weight: 400; font-size: 13px; color: var(--grey); text-align: left; vertical-align: bottom; padding: 0 16px 6px 0; border-bottom: 1px solid var(--ink); }
+.np:where(:not(.look)) tbody th, .np:where(:not(.look)) tbody td { text-align: left; vertical-align: top; font-weight: 400; padding: 8px 16px 8px 0; border-bottom: 1px solid var(--hair); }
+.np:where(:not(.look)) tbody th { font-weight: 600; text-wrap: pretty; }
 .np td.num, .np th.num { text-align: right; }
 .np td.num { font-family: var(--font-mono); font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.02em; }
 .np tr.group th { font-family: var(--font-serif); font-size: 19px; font-weight: 650; line-height: 1.24; padding-top: 26px; border-bottom-color: var(--ink); }
