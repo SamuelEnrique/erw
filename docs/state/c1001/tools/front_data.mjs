@@ -55,8 +55,8 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
   const o = f.rows.find((x) => x[at("place")] === "region-tex" && x[at("series")] === "demand" && x[at("method")] === "operator" && x[at("cut")] === "last_2_years");
   if (r && o && o[at("hours")] === r[at("hours")]) index["/forecast"].operator = `${o[at("mape")].toFixed(1)}%`; }   // the same hours, or not at all
 { const c = read("curtailment/shares.json").grids.caiso, m = Array.isArray(c.months) ? c.months.at(-1) : last(c.months); console.log("curtailment month", JSON.stringify(m).slice(0, 200), JSON.stringify(c.months[m] ?? null).slice(0, 300)); }
-{ const s = read("design985/infra.json").waste.share.caiso, y = Object.keys(s).sort().at(-1).slice(0, 4); const ms = Object.keys(s).filter((m) => m.startsWith(y)).sort(); const cut = ms.reduce((a, m) => a + s[m][1], 0);
-  put("/curtailment", `${n1(cut / 1e6)} million MWh`, "of California's sun and wind switched off in the newest year held", `${month(ms[0]).replace(/ \d{4}$/, "")} to ${month(ms.at(-1))}`, "site/data/design985/infra.json (iso_curtailment_monthly)"); }
+{ const s = read("design985/infra.json").waste.share.caiso; const ms = Object.keys(s).sort().slice(-12); const cut = ms.reduce((a, m) => a + s[m][1], 0);
+  put("/curtailment", `${n1(cut / 1e6)} million MWh`, "of California's sun and wind switched off in the last twelve months held", `${month(ms[0])} to ${month(ms.at(-1))}`, "site/data/design985/infra.json (iso_curtailment_monthly)"); }
 { const m = read("industry.json").monthly, k = m.by_source.end_use_total?.length ? m.by_source.end_use_total.at(-1) : null;   // what industry itself used; the losses of making its electricity are apart
   console.log("industry", JSON.stringify(k)); if (typeof k === "number") put("/industry", `${n0(k)} trillion Btu`, "of energy used by American industry in a month", month(m.months.at(-1)), "site/data/industry.json"); }
 
@@ -75,13 +75,13 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 { const a = read("ai_energy.json").rows; const ds = a.map((r) => r.event_date).sort(); put("/ai-energy", n0(a.length), "published figures of what AI uses, side by side", `newest ${day(ds.at(-1))}`, "site/data/ai_energy.json"); }
 { const l = read("battery_levels.json").levels, u = l.find((x) => x.slug === "uri"); put("/play/battery", n0(l.length), "famous days to play, Winter Storm Uri among them", `from ${day(u.date)}`, "site/data/battery_levels.json"); }
 { const g = read("ev_prices.json").us.gas; put("/play/ev", `$${g.value.toFixed(2)}`, "a gallon, the country's average, against your own outlet", day(g.ts), "site/data/ev_prices.json"); }
-{ const b = read("bill_rules.json"); put("/learn/bill", n0(Object.keys(b.bills).length), "sample bills, worked out from published tariffs", `rules of ${day(b.version.slice(0, 10))}`, "site/data/bill_rules.json"); }
+{ const b = read("bill_rules.json"), seen = [...b.note.matchAll(/read as text on (\d{4}-\d\d-\d\d)/g)].map((m) => m[1]).sort().at(-1); if (!seen) throw new Error("bill_rules.json: no reading day"); put("/learn/bill", n0(Object.keys(b.bills).length), "sample bills, worked out from published tariffs", `rates read by ${day(seen)}`, "site/data/bill_rules.json"); }
 
 { const f = read("data_faults.json"), one = f.rows.find((r) => r.id === "caiso_renewable_report_clock_change" && r.resolution === "fixed" && r.first === r.last);   // one settled fault, in the file's own title, for the foot of the page
   index["/data/faults"] = { one: one ? { title: one.title, when: day(one.first), hours: Array.from({ length: 72 }, (_, h) => new Date(Date.parse(one.first) + (h - 24) * 36e5)).filter((q) => q.toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" }) === one.first).length } : null, figure: n0(f.faults), what: "faults in published data", when: day(f.built.slice(0, 10)), file: "site/data/data_faults.json", fixed: f.by_resolution.fixed, held: f.by_resolution.held_for_approval, open: f.by_resolution.open }; }
 
 const out = { about: "Chain 1001's front page: each region's demand in the week the map plays, and one figure from each tool's own file. Written by docs/state/c1001/tools/front_data.mjs; no figure is typed.",
-  built: new Date().toISOString().slice(0, 19) + "Z", demand_source: { table: "eia930_ba_demand_hourly", file: "site/data/predict/region-<code>.json, the column actual", built }, demand, index };
+  built: new Date().toISOString().slice(0, 19) + "Z", demand_source: { table: "eia930_ba_demand_hourly", file: "site/data/predict/region-<code>.json, the column actual", built }, week: { from: hours[0], to: hours.at(-1) }, demand, index };
 // two of the index's small pictures: the battery fleet of today by the year each unit started (MW, added up), and one study's result
 { let sum = 0; out.batteries = Object.entries(read("storage/places.json").us.by_year_of_start).map(([y, v]) => { sum += v.mw; return [Number(y), Math.round(sum)]; }); }
 // the research entry's picture: one study's own result, the hour in which each Texas day's highest price fell, its first full year and its last

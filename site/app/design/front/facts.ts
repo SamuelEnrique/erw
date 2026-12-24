@@ -27,6 +27,7 @@ const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
 export type Link = { a: string; b: string; mw: (number | null)[]; abroad: boolean; from: number[]; to: number[] };
 export type Region = { id: string; name: string; x: number; y: number; demand: (number | null)[]; net: number[]; href: string; ground: string };
 const LINKS = (home.flows.links as Link[]).filter((l) => l.mw.some((v) => v));   // a pair that carried nothing all week is no exchange
+if (extra.week.from !== home.flows.hours[0] || extra.week.to !== home.flows.hours[HOURS - 1]) throw new Error(`front.json holds the week to ${extra.week.to}, home.json the week to ${home.flows.hours[HOURS - 1]}: run front_data.mjs`);
 const demand = extra.demand as Record<string, (number | null)[]>;
 export const regions: Region[] = home.regions.map((r) => ({ ...r, demand: demand[r.id], href: `/grid?region=${r.id}`, ground: (ground.regions as Record<string, string>)[r.id],
   net: home.flows.hours.map((_, h) => LINKS.reduce((s, l) => s + (l.a === r.id ? l.mw[h] ?? 0 : l.b === r.id ? -(l.mw[h] ?? 0) : 0), 0)) }));
@@ -97,10 +98,11 @@ export const years = (Object.keys(PLACE) as (keyof typeof home.years)[]).map((k)
 export type Year = (typeof years)[number];
 /** The three hubs, the one with the most hours below zero first: the feature's headline is about it. */
 /** The grids whose prices we may not publish on the day, by the regions they serve. PJM's need a license (lib/board3.ts); the others stand in the license record. */
-const shut = new Set(["pjm", ...licenseHeldGrids()]), without = ([["nyiso", "New York"], ["isone", "New England"], ["pjm", "the Mid-Atlantic"], ["miso", "the Midwest"]] as const).filter(([g]) => shut.has(g)).map(([, n]) => n);
+const shut = new Set(["pjm", ...licenseHeldGrids()]), without = ([["nyiso", "New York"], ["isone", "New England"], ["pjm", "the Mid\u2011Atlantic"], ["miso", "the Midwest"]] as const).filter(([g]) => shut.has(g)).map(([, n]) => n);
 export const unseen = without.length > 1 ? `${without.slice(0, -1).join(", ")} and ${without.at(-1)}` : "";
 /** The year's cold spell, as the warehouse's own event record dates it, on the strips of the grids it names. */
-export const cold = extra.cold;
+const into = (t: string) => (Date.parse(t) - Date.parse(years[0].from)) / 864e5;
+export const cold = { ...extra.cold, on: into(extra.cold.from) >= 0 && into(extra.cold.to) < 300 ? extra.cold.on : [] };
 export const cheapFirst = [...years].sort((a, b) => b.below - a.below);
 
 // ---- one day's generation, by source, in the order it is stacked: the steady ones first, so wind has a flat base and gas shows the sun's dent

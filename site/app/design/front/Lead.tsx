@@ -146,8 +146,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   const tell = (on: On) => {
     if (!on) return null;
     if ("r" in on) {
-      const r = regions.find((q) => q.id === on.r)!, held = r.demand.flatMap((q, i) => (q === null ? [] : [i])), d = avg ? (held.length ? mid(r.demand) : null) : r.demand[h], v = avg && held.length ? held.reduce((a, i) => a + r.net[i], 0) / held.length : net(r);   // an average over the hours that are held, the same ones for both
-      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${!avg ? "" : held.length < n ? " on average" : " on average"}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`Its own use is missing for ${n - held.length} of ${n} hours`] : [])] };
+      const r = regions.find((q) => q.id === on.r)!, held = r.demand.flatMap((q, i) => (q === null ? [] : [i])), d = avg ? (held.length ? mid(r.demand) : null) : r.demand[h], v = net(r);   // the net is over every hour, as the flows are; a share of its use is given only where that use is held for every hour
+      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${avg ? " on average" : ""}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d && (!avg || held.length === n) ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`Its own use is missing for ${n - held.length} of ${n} hours`] : [])] };
     }
     const l = links[on.l], v = flow(on.l), a = arcs[on.l], k = 2 * Math.floor(a.len / 2), most = l.mw.reduce<number>((m, q) => Math.max(m, Math.abs(q ?? 0)), 0);
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW ${avg ? "on average" : "this hour"}`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
@@ -183,7 +183,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       </figcaption>
       <div className="f-map">
         <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of EIA's ${regions.length} regions of the Lower 48 and the power crossing between them, ${avg ? "the week's average" : `${c.day}, ${c.hour} Eastern`}`}>
-          {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className={`m-ground${on && "r" in on && on.r === r.id ? " g-on" : ""}`} />)}<path d={states} className="m-states" />{regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className="m-edge" />)}<path d={outline} className="m-outline" />
+          {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className={`m-ground${on && "r" in on && on.r === r.id ? " g-on" : r.id === story ? " g-story" : ""}`} />)}<path d={states} className="m-states" />{regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className="m-edge" />)}<path d={outline} className="m-outline" />
           {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`${l.a}${l.b}`} d={arcs[i].d} className={isFirst(l) ? "m-arc m-first" : l.abroad ? "m-arc m-abroad" : "m-arc"} style={{ strokeWidth: width(v), opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }} />; })}
         </svg>
         <canvas ref={canvas} aria-hidden="true" />
@@ -220,7 +220,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       </ul>
       <div className="f-scrub">
         <div className="f-demand">
-          <p><b>{Math.round(using / 1000)}&nbsp;GW</b> in use{avg ? " on average" : ""} across the Lower&nbsp;48{avg && <em>Drag for any hour</em>}<span>Low {Math.round(Math.min(...demand) / 1000)}, high {Math.round(Math.max(...demand) / 1000)}. Scale from {lo / 1000} GW</span></p>
+          <p><b>{Math.round(using / 1000)}&nbsp;GW</b> in use{avg ? " on average" : ""} across the Lower&nbsp;48{avg && <em>Drag for any hour</em>}</p>
           <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={avg ? `The week's average: ${Math.round(using / 1000)} gigawatts in use` : `${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
             onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) stop(); }}
             onPointerDown={(e) => { swipe.down(e); drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType !== "touch") at(e); }} onPointerMove={(e) => { if (drag.current && swipe.along(e)) at(e); }} onPointerUp={(e) => { if (drag.current && e.pointerType === "touch") at(e); drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
@@ -231,6 +231,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
               <g ref={head} transform={`translate(${X(start)} 0)`} style={{ opacity: avg ? 0 : 1 }}><line y1="-4" y2="104" className="d-head" /></g>
             </svg>
             {levels.map((v, i) => <i key={v} className={i === Math.floor(levels.length / 2) ? "d-say" : "d-say d-more"} style={{ top: `calc((100% - 20px) * ${level(v) / 100})` }}>{v} GW</i>)}
+            <i className="d-say" style={{ top: "calc(100% - 20px)" }}>{lo / 1000} GW</i>
+            {[Math.max(...demand), Math.min(...demand)].map((v, i) => { const k = demand.indexOf(v); return <i key={i} aria-hidden="true" className={i ? "d-end d-low" : "d-end"} style={{ left: `${X(k) / 10}%`, top: `calc((100% - 20px) * ${Y(v) / 100})` }}>{i ? "low" : "high"} {Math.round(v / 1000)}</i>; })}
             {midnights.slice(0, 7).map((m) => <span key={m.i} style={{ left: `${X(m.i) / 10}%` }}>{m.c.day.slice(0, 3)}<em> {m.c.day.slice(4)}</em></span>)}
           </div>
         </div>

@@ -507,3 +507,34 @@ Not done: the first exchange's bar stays cardinal (the spec asks for it; the edi
 can be read with a mouse, not by touch or arrow keys. Tennessee's name still touches one line.
 
 Before: `stills/p16_1440.jpg`, `stills/p16_390.jpg`. After: `stills/p17_1440.jpg`, `stills/p17_390.jpg`.
+
+## Pass 18 (sessions 43000)
+
+Readers' verdicts on pass 17. Graphics editor: "Nothing stops the page", yes, five refinements. Venture partner: yes, nothing new. Designer: seven faults, none
+in taste. Impeccable review: 30 of 40, with four sentences false or loose and four that later data would break.
+
+What a reader sees:
+
+1. The map tints the Northwest from the start, so the headline's region is a place and not a dot near Montana.
+2. The lead gives the Northwest its range as it gives the Southwest's: "in this week of the years since 2019 it has ranged from 0.1 to 5.7". Set only against last
+   year, the joint highest of the eight, the fall had looked larger than it is.
+3. The price board's note is two lines; the sourcing went to note 3. The year strips point to the board for the missing grids.
+4. The week's demand line carries its own high, low and floor, in place of "Low 423, high 561. Scale from 400 GW".
+5. On the day's chart, storage and "Everything else" are named by leader lines, and the chart fills its column. The notes break across columns, with no hole.
+
+What was untrue:
+
+- "The plants and plans of 12,708 companies": many of them have neither. Now "with the plants, the plans and the places in line we can tie to each".
+- Bills "at the published rates of 16 November": that was our file's version. The tariffs were read by 1 October, and the page says so.
+- A region's note averaged its net over the hours its use is held, and its flows over all 168, so the Carolinas' did not add up. Both are now over all hours, and a share of use is
+  given only where every hour is held.
+- Note 6 did not say that one small chart is in standard time and the other in clock time.
+
+What later data would have broken: the demand file and the map's week were joined with no check (the page now stops if their weeks differ); curtailment in January would
+have read "January to January" (now the last twelve months held); the cold spell's sentence would have outlived its label. Leaving a year strip with the mouse, or Escape,
+now brings back the boxed cheapest hour.
+
+Not done: the first exchange's cardinal bar (the spec; a fifth reader wants it grey); "week on week" for power stays, with the seven-day means in note 3; a price's days by
+touch or arrow keys; the Ask field's 34px height.
+
+Before: `stills/p17_1440.jpg`, `stills/p17_390.jpg`. After: `stills/p18_1440.jpg`, `stills/p18_390.jpg`.
