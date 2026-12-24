@@ -16,6 +16,7 @@ DATA = json.loads(read(AT / "next-generation-geothermal.data.json"))
 PAGES = {k: v for k, v in json.loads(read(AT / "next-generation-geothermal.pages.json")).items() if k != "about"}
 # figures no line of the thesis holds as they stand, each with how it is worked out
 WORKED = {"7,000": 7000, "446": 396 + 50, "14": 14, "160": 160, "148": round(15 * 365.25 / 37), "7.9": 7.9397, "2.3": 2.2982, "5.2": 5.2042,
+          "693.0": 99000 * 7000 / 1e6, "178.7": 99000 * 7000 / 1e6 - 514.3, "552": 1054 - 36 - 466, "1.33": (7.2e9 / (658000 * 15) - 160) / 429.7,
           "43.1": (1528.8 - 1012.6) / (2210.9 - 1012.6), "3.24": 340 / 105, "1,483": 340000 / 229.3, "3,629": 3824.7 / 1.054, "6.9": 6.944, "445": (60.7 - 14) / 0.105,
           "116": 0.116 * 1000, "2004": next(q["year"] for q in DATA["additions_annual"] if q["year"] == 2004 and not q["added_nameplate_mw"]),
           "392": 200 * 9 / 5 + 32, "1,112": 600 * 9 / 5 + 32}

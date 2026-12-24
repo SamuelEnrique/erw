@@ -666,3 +666,8 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .co-card .co-src { align-items: baseline; }
 @media (min-width: 900px) { .np .span15 p:has(.ran) { display: grid; grid-template-columns: 1fr auto; } .np .span15 p:has(.ran) .ran { grid-column: 1 / -1; order: 3; } }
 @media (max-width: 899px) { .np .fourteen.of-36 { display: grid; grid-template-columns: repeat(18, 1fr); } .np .of-36 i { height: 22px; } }
+/* ==== session 44066: a tenth pass on the geothermal pages (readers/sa_*.md) ==== */
+.np .ledger .grp.part th { border-bottom: 0; border-top: 3px solid var(--ink); font-size: 23px; padding: 12px 0 0; } .np .ledger tbody .grp.part + .grp th { padding-top: 12px; }
+/* the two figures the return's headline rests on are read first */
+.np .deck { text-wrap: pretty; }
+@media (max-width: 899px) { .np .ledger .grp.part { border-top: 0; margin-top: 30px; } .np .ledger .grp.part + .grp { margin-top: 4px; } .np .and-second { padding-bottom: 34px; } }
