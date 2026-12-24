@@ -1,0 +1,912 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower buyers_rules",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "SpaceX (owner of xAI)",
+   "role": {
+    "value": "Brought its COLOSSUS and COLOSSUS II AI data centers online almost entirely on on-site power it designed and built itself; COLOSSUS II is expected to move to a dedicated natural gas power plant, with grid capacity added over time.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "said": "COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves. ... Going forward, COLOSSUS II is expected to be primarily powered by a dedicated natural gas power plant, supplemented over time by additional grid capacity",
+    "publisher": "SEC filing by SpaceX",
+    "part": "Buyers and builders",
+    "as_of": "2026-06-12"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "said": "Class A Common Stock, $0.001 par value SPCX The Nasdaq Stock Market LLC",
+    "publisher": "SEC filing by SpaceX",
+    "ticker": "NASDAQ: SPCX"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Oracle",
+   "role": {
+    "value": "Tenant of Project Jupiter in Dona Ana County, New Mexico, a data center campus planned to run wholly on up to 2.45 GW of Bloom Energy fuel cells on site, in place of the gas turbines and diesel generators first planned; announced, not running.",
+    "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+    "said": "Project Jupiter will utilize Bloom Energy fuel cells to fully power the AI data center campus in Doña Ana County, New Mexico. As part of Oracle and Bloom’s previously announced expanded partnership, the data center will be supported by up to 2.45 GW of installed Bloom fuel cell capacity. This updated power design will replace Project Jupiter’s previously planned gas turbines and diesel generators",
+    "publisher": "Oracle",
+    "part": "Buyers and builders",
+    "as_of": "2026-04-27"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "said": "Common Stock, par value $0.01 per share ORCL New York Stock Exchange",
+    "publisher": "SEC filing by Oracle",
+    "ticker": "NYSE: ORCL"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Meta Platforms",
+   "role": {
+    "value": "Is to take the power of the 200 MW Socrates South gas plant in New Albany, Ohio, which Williams owns and which serves an adjacent data center of a Meta affiliate with no physical connection to the grid.",
+    "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed",
+    "said": "authorized the construction of a 200 megawatt (MW) natural gas-fired electric generation facility in the city of New Albany and Licking County. The Socrates South Power Generation Project will operate “behind-the-meter,” to serve the electric load of an adjacent data center and will not be physically connected to the electric power grid. ... Will-Power OH, LLC, a subsidiary of the Williams Companies, will construct and operate the generation facility, and Sidecat, LLC, an affiliate of Meta Platforms, Inc., will consume the electric power generated.",
+    "publisher": "Ohio Power Siting Board",
+    "part": "Buyers and builders",
+    "as_of": "2025-06-09"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "said": "Class A Common Stock, $0.000006 par value META The Nasdaq Stock Market LLC",
+    "publisher": "SEC filing by Meta Platforms",
+    "ticker": "NASDAQ: META"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Microsoft",
+   "role": {
+    "value": "Buyer, for 20 years, of about 2.67 GW of behind-the-meter power from a plant Chevron has agreed to develop in West Texas; agreed, not built.",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000167/cvx-20260630.htm",
+    "said": "Signed an agreement to develop a power facility in West Texas designed to provide approximately 2.67 gigawatts of behind-the-meter dedicated electricity capacity to Microsoft under a 20-year power purchase agreement.",
+    "publisher": "SEC filing by Chevron",
+    "part": "Buyers and builders",
+    "as_of": "2026-08-06"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+    "said": "Common stock, $0.00000625 par value per share MSFT Nasdaq",
+    "publisher": "SEC filing by Microsoft",
+    "ticker": "NASDAQ: MSFT"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Alphabet (Google)",
+   "role": {
+    "value": "Its data center campus under construction in Armstrong County, Texas has a direct connection to the adjacent Goodnight 1 wind farm (265.5 MW, operational) and Goodnight 2 (265.5 MW, under construction).",
+    "url": "https://crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+    "said": "announced it is the developer of Google’s data center campus under construction in Armstrong County outside of Amarillo. ... The campus has a direct connection to Serena's adjacent Goodnight 1 (265.5 MW) wind farm, which is operational, and Goodnight 2 (265.5 MW) wind farm, which is currently under construction",
+    "publisher": "Crusoe",
+    "part": "Buyers and builders",
+    "as_of": "2026-09-28"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "said": "Class A Common Stock, $0.001 par value GOOGL Nasdaq Stock Market LLC",
+    "publisher": "SEC filing by Alphabet",
+    "ticker": "NASDAQ: GOOGL"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "OpenAI",
+   "role": {
+    "value": "Says it will pay its own way on energy at each Stargate site, which can mean new dedicated power and storage the project funds; at its Milam County, Texas campus its partner SB Energy plans new generation and storage for most of the power.",
+    "url": "https://openai.com/index/stargate-community/",
+    "said": "we commit to paying our own way on energy, so that our operations don’t increase your electricity prices. ... Depending on the site, this can range from bringing new dedicated power and storage that the project fully funds, to adding and paying for new energy generation and transmission resources. ... In Texas, our partners SB Energy plans to fund and build new energy generation and storage to supply the majority of the power needed to run the Stargate campus we’re developing together in Milam County.",
+    "publisher": "OpenAI",
+    "part": "Buyers and builders",
+    "as_of": "2026-01-20"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "said": "Today, we closed our latest funding round with $122 billion in committed capital at a post money valuation of $852 billion.",
+    "publisher": "OpenAI"
+   },
+   "owner": {
+    "value": "Amazon; NVIDIA; SoftBank; Microsoft; a16z; D. E. Shaw Ventures; MGX; TPG; accounts advised by T. Rowe Price Associates; others",
+    "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "said": "The round was anchored by our strategic partners Amazon, NVIDIA, and SoftBank, with continued participation from our long-term partner, Microsoft. SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
+    "publisher": "OpenAI",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-03-31",
+    "kind": "funding round, closed that day",
+    "amount": "USD 122 billion of committed capital, at a post-money valuation of USD 852 billion",
+    "investors": "Amazon; NVIDIA; SoftBank; Microsoft; a16z; D. E. Shaw Ventures; MGX; TPG; accounts advised by T. Rowe Price Associates; others",
+    "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "said": "Today, we closed our latest funding round with $122 billion in committed capital at a post money valuation of $852 billion. ... The round was anchored by our strategic partners Amazon, NVIDIA, and SoftBank, with continued participation from our long-term partner, Microsoft. SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
+    "publisher": "OpenAI"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Crusoe",
+   "role": {
+    "value": "Builds AI data center campuses with their own power; its second Abilene, Texas campus, for Microsoft, is announced with a 900 MW on-site power plant and batteries, the first building expected to be energized in mid-2027.",
+    "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+    "said": "Land clearing and site preparation for the new campus are already underway, with the first building expected to be energized in mid-2027 ... The 900MW on-site power plant provides dedicated energy, paired with an MV BESS system",
+    "publisher": "Crusoe",
+    "part": "Buyers and builders",
+    "as_of": "2026-03-27"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation.",
+    "publisher": "Crusoe"
+   },
+   "owner": {
+    "value": "Atreides Management; Mubadala Capital; Valor Equity Partners; Founders Fund; GIC; NVIDIA; Qatar Investment Authority; Radical Ventures; TPG; others",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-09-17",
+    "kind": "Series F, initial closing",
+    "amount": "USD 3.9 billion anticipated, at a post-money valuation of USD 30.9 billion",
+    "investors": "Atreides Management, Mubadala Capital and Valor Equity Partners (co-leads); Founders Fund; GIC; NVIDIA; Qatar Investment Authority; Radical Ventures; TPG; others",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation. The oversubscribed round was co-led by Atreides Management, Mubadala Capital, and Valor Equity Partners, alongside significant backing from new and existing investors including Founders Fund, GIC, NVIDIA, Qatar Investment Authority (QIA), Radical Ventures, and TPG.",
+    "publisher": "Crusoe"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Vantage Data Centers",
+   "role": {
+    "value": "Data center developer that agreed with Liberty Energy's power arm on up to 1 GW of on-site power within five years, with 400 MW of 2027 generation capacity reserved; agreed, not running.",
+    "url": "https://vantage-dc.com/news/vantage-data-centers-and-liberty-energy-announce-strategic-partnership/",
+    "said": "Under the agreement, Vantage and LPI will partner to deliver up to one gigawatt (1GW) of power agreements between LPI and end-users of Vantage’s data centers within the next five years, including a reservation of 400 megawatts (MW) of 2027 power generation capacity, as well as future expansion potential beyond 1GW.",
+    "publisher": "Vantage Data Centers",
+    "part": "Buyers and builders",
+    "as_of": "2026-01-05"
+   },
+   "not_found": {
+    "status": "vantage-dc.com company page and its January 2026 release: neither states its legal status",
+    "owner": "vantage-dc.com company page: speaks only of a consortium of investors, with no names; the release list does not render to the reader",
+    "round": "vantage-dc.com company page and release list; one web search: no primary page read gives its latest equity round"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Socrates South (New Albany, Ohio)",
+   "owner": "Pantheon Power LLC, in which Williams holds 51 percent",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "51 percent ownership interest in Pantheon Power LLC (Pantheon) (a consolidated variable interest entity, or VIE), which owns the Socrates South power generation facility that was placed in service in the third quarter of 2026",
+   "publisher": "SEC filing by Williams"
+  }
+ ],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-07",
+   "what": "Williams placed the Socrates South gas plant at New Albany, Ohio into service, the first of the two plants of a Socrates project of 556 MW expected in all.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Williams; Meta Platforms",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "title": "Williams Form 10-Q for the third quarter of 2026",
+   "said": "The project consists of the Socrates North and South power generation facilities and associated gas pipeline infrastructure in New Albany, Ohio, which together have an expected 556 MW of capacity. Socrates South was placed into service in late July 2026. Socrates North remains under construction and is expected to be placed into service later in the fourth quarter of 2026.",
+   "publisher": "SEC filing by Williams",
+   "state": {
+    "is": "still open",
+    "what": "Socrates North was still under construction, expected in service later in the fourth quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "Socrates North remains under construction and is expected to be placed into service later in the fourth quarter of 2026.",
+    "publisher": "SEC filing by Williams",
+    "date": "2026-11-02"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07",
+   "what": "Williams sold 49 percent of Pantheon, which owns five power projects, to an investor for USD 5.34 billion of committed capital.",
+   "kind": "private round or project finance",
+   "parties": "Williams; an investor the filing does not name",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "title": "Williams Form 10-Q for the third quarter of 2026",
+   "said": "In July 2026, Williams sold a 49 percent noncontrolling interest in Pantheon, which owns five power projects, to an investor in exchange for $5.34 billion of committed capital",
+   "publisher": "SEC filing by Williams",
+   "state": {
+    "is": "followed",
+    "what": "USD 3.74 billion came in July and USD 1 billion in October 2026; the rest is expected through the first quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "The initial contribution of $3.74 billion was received in July 2026 and the remaining committed capital is expected to be received through first quarter of 2027, including $1 billion received in October 2026.",
+    "publisher": "SEC filing by Williams",
+    "date": "2026-11-02"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-02",
+   "what": "Williams' five power projects add up to 2,588 MW (computed), of which only Socrates South was running, with the rest due from late 2026 to the second half of 2028.",
+   "kind": "record or published count",
+   "parties": "Williams",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "title": "Williams Form 10-Q for the third quarter of 2026",
+   "said": "together have an expected 556 MW of capacity. Socrates South was placed into service in late July 2026. ... to be placed into service in the second half of 2027 and to provide 490 MW of capacity. ... the second half of 2027 and the first half of 2028 and to provide 520 MW of capacity. ... the second half of 2028 and to provide 340 MW of capacity. The Neo project, in Ohio, has a term of 12.5 years ... project to be placed into service in the second half of 2028 and to provide 682 MW of capacity.",
+   "publisher": "SEC filing by Williams",
+   "state": {
+    "is": "still open",
+    "what": "All expected in-service dates assume that permits come in time.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "All expected in-service dates assume timely receipt of permits.",
+    "publisher": "SEC filing by Williams",
+    "date": "2026-11-02"
+   },
+   "computed": [
+    {
+     "figure": "2,588",
+     "how": "556 + 490 + 520 + 340 + 682"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-04-27",
+   "what": "Oracle and BorderPlex Digital Assets said Project Jupiter in New Mexico will run on up to 2.45 GW of Bloom Energy fuel cells in place of its planned gas turbines and diesel generators.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Oracle; BorderPlex Digital Assets; Bloom Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+   "title": "Oracle, BorderPlex and Bloom Energy to Power Project Jupiter with Fuel Cell Technology",
+   "said": "Project Jupiter will utilize Bloom Energy fuel cells to fully power the AI data center campus in Doña Ana County, New Mexico. As part of Oracle and Bloom’s previously announced expanded partnership, the data center will be supported by up to 2.45 GW of installed Bloom fuel cell capacity. This updated power design will replace Project Jupiter’s previously planned gas turbines and diesel generators",
+   "publisher": "Oracle",
+   "state": {
+    "is": "still open",
+    "what": "Oracle still describes the fuel cell microgrid as a plan of up to 2.45 GW.",
+    "url": "https://www.oracle.com/news/announcement/blog/how-project-jupiters-self-supplied-power-plan-can-benefit-new-mexico-utility-customers-2026-10-22/",
+    "said": "The fuel-cell microgrid will provide up to 2.45 gigawatts of installed capacity for the campus while using a negligible amount of water",
+    "publisher": "Oracle",
+    "date": "2026-10-22"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-06",
+   "what": "Chevron reported a signed agreement to develop a West Texas plant of about 2.67 GW of behind-the-meter power for Microsoft under a 20-year power purchase agreement.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Chevron; Microsoft",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000167/cvx-20260630.htm",
+   "title": "Chevron Form 10-Q for the second quarter of 2026",
+   "said": "Signed an agreement to develop a power facility in West Texas designed to provide approximately 2.67 gigawatts of behind-the-meter dedicated electricity capacity to Microsoft under a 20-year power purchase agreement.",
+   "publisher": "SEC filing by Chevron",
+   "state": {
+    "is": "final",
+    "what": "The agreement is signed; the filing gives no start date and no price.",
+    "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000167/cvx-20260630.htm",
+    "said": "Signed an agreement to develop a power facility in West Texas designed to provide approximately 2.67 gigawatts of behind-the-meter dedicated electricity capacity to Microsoft under a 20-year power purchase agreement.",
+    "publisher": "SEC filing by Chevron"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-10-15",
+   "what": "VoltaGrid announced it will deploy 2,300 MW of gas-fed power for Oracle's AI data centers.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "VoltaGrid; Oracle; Energy Transfer",
+   "law": false,
+   "rank": 2,
+   "url": "https://voltagrid.com/voltagrid-collaborates-with-oracle-to-power-next-gen-ai-data-centers",
+   "title": "VoltaGrid Collaborates with Oracle to Power Next-Gen AI Data Centers",
+   "said": "VoltaGrid LLC will deploy 2,300 megawatts (MW) of cutting-edge, ultra-low-emissions infrastructure, supplied by Energy Transfer’s pipeline network, to support the energy demands of Oracle Cloud Infrastructure’s (OCI) next-generation artificial intelligence (AI) data centers.",
+   "publisher": "VoltaGrid",
+   "state": {
+    "is": "final",
+    "what": "The deal is announced; the page names no site and no delivery date.",
+    "url": "https://voltagrid.com/voltagrid-collaborates-with-oracle-to-power-next-gen-ai-data-centers",
+    "said": "VoltaGrid LLC will deploy 2,300 megawatts (MW) of cutting-edge, ultra-low-emissions infrastructure, supplied by Energy Transfer’s pipeline network, to support the energy demands of Oracle Cloud Infrastructure’s (OCI) next-generation artificial intelligence (AI) data centers.",
+    "publisher": "VoltaGrid"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-27",
+   "what": "Crusoe announced a second Abilene, Texas campus, for Microsoft, with a 900 MW on-site power plant and batteries.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Crusoe; Microsoft",
+   "law": false,
+   "rank": 1,
+   "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+   "title": "Crusoe announces new 900 MW AI factory campus in Abilene",
+   "said": "Land clearing and site preparation for the new campus are already underway, with the first building expected to be energized in mid-2027 ... The 900MW on-site power plant provides dedicated energy, paired with an MV BESS system",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "still open",
+    "what": "At the announcement site preparation was underway, with the first building expected to be energized in mid-2027.",
+    "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+    "said": "Land clearing and site preparation for the new campus are already underway, with the first building expected to be energized in mid-2027",
+    "publisher": "Crusoe",
+    "date": "2026-03-27"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-22",
+   "what": "Neuberger Specialty Finance and Crusoe announced a USD 700 million facility, secured on ordered gas generators, for behind-the-meter power at Crusoe's data centers.",
+   "kind": "private round or project finance",
+   "parties": "Crusoe; Neuberger Specialty Finance",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
+   "title": "Neuberger Specialty Finance and Crusoe Announce $700 Million Facility",
+   "said": "$700 million facility will fund gas generators providing behind-the-meter power to Crusoe-built and Crusoe-owned AI factories ... today announced a $700 million financing facility to fund the purchase of power infrastructure that will provide energy to Crusoe-built and Crusoe-owned AI data centers, or \"AI factories.\" ... The $700 million facility is secured by recently ordered power generation equipment.",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "final",
+    "what": "The facility is announced; the page does not give the megawatts it buys.",
+    "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
+    "said": "today announced a $700 million financing facility to fund the purchase of power infrastructure that will provide energy to Crusoe-built and Crusoe-owned AI data centers, or \"AI factories.\" ... The $700 million facility is secured by recently ordered power generation equipment.",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-05",
+   "what": "Vantage Data Centers and Liberty Energy agreed on up to 1 GW of on-site power within five years, with 400 MW of 2027 generation capacity reserved.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Vantage Data Centers; Liberty Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://vantage-dc.com/news/vantage-data-centers-and-liberty-energy-announce-strategic-partnership/",
+   "title": "Vantage Data Centers and Liberty Energy Announce Strategic Partnership",
+   "said": "Under the agreement, Vantage and LPI will partner to deliver up to one gigawatt (1GW) of power agreements between LPI and end-users of Vantage’s data centers within the next five years, including a reservation of 400 megawatts (MW) of 2027 power generation capacity, as well as future expansion potential beyond 1GW.",
+   "publisher": "Vantage Data Centers",
+   "state": {
+    "is": "final",
+    "what": "The partnership is agreed; Liberty would own and operate the plants once commissioned.",
+    "url": "https://vantage-dc.com/news/vantage-data-centers-and-liberty-energy-announce-strategic-partnership/",
+    "said": "Upon commissioning, these power solutions will be owned and operated by Liberty Power Innovations (“LPI”), a Liberty Energy company",
+    "publisher": "Vantage Data Centers"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-10",
+   "what": "Alphabet completed its purchase of the energy developer Intersect for USD 5.9 billion.",
+   "kind": "acquisition or merger",
+   "parties": "Alphabet; Intersect",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+   "title": "Alphabet Form 10-Q for the third quarter of 2026",
+   "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments. This acquisition enables acceleration of data center capacity and energy development.",
+   "publisher": "SEC filing by Alphabet",
+   "state": {
+    "is": "final",
+    "what": "The purchase is complete.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "said": "On March 10, 2026, we completed our acquisition of Intersect, a developer of renewable energy, for $5.9 billion, after purchase price adjustments. This acquisition enables acceleration of data center capacity and energy development.",
+    "publisher": "SEC filing by Alphabet"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-09",
+   "what": "OpenAI and SoftBank Group each put USD 500 million into SB Energy, which will build and operate OpenAI's 1.2 GW data center site in Milam County, Texas.",
+   "kind": "private round or project finance",
+   "parties": "OpenAI; SoftBank Group; SB Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://openai.com/index/stargate-sb-energy-partnership/",
+   "title": "Stargate and SB Energy partnership",
+   "said": "OpenAI and SoftBank Group are each investing $500 million into SB Energy. OpenAI has also selected SBE to build and operate its previously-announced 1.2 GW data center site in Milam County.",
+   "publisher": "OpenAI",
+   "state": {
+    "is": "followed",
+    "what": "OpenAI said SB Energy plans to fund and build new generation and storage for most of the campus's power.",
+    "url": "https://openai.com/index/stargate-community/",
+    "said": "In Texas, our partners SB Energy plans to fund and build new energy generation and storage to supply the majority of the power needed to run the Stargate campus we’re developing together in Milam County.",
+    "publisher": "OpenAI",
+    "date": "2026-01-20"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "SpaceX, owner of xAI, reported buying USD 480 million of Tesla Megapack batteries in the first nine months of 2026.",
+   "kind": "record or published count",
+   "parties": "SpaceX; Tesla",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+   "title": "SpaceX Form 10-Q for the third quarter of 2026",
+   "said": "During the three and nine months ended September 30, 2026, the Company purchased $151 million and $480 million, respectively, of Megapack products from Tesla, Inc.",
+   "publisher": "SEC filing by SpaceX",
+   "state": {
+    "is": "final",
+    "what": "The count is as filed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "said": "During the three and nine months ended September 30, 2026, the Company purchased $151 million and $480 million, respectively, of Megapack products from Tesla, Inc.",
+    "publisher": "SEC filing by SpaceX"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-10-23",
+   "what": "The Secretary of Energy directed FERC to begin a rulemaking on connecting large loads, which would let customers file joint requests for a load and generation at the same site.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Department of Energy; Federal Energy Regulatory Commission",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.energy.gov/articles/secretary-wright-acts-unleash-american-industry-and-innovation-newly-proposed-rules",
+   "title": "Secretary Wright Acts to Unleash American Industry and Innovation",
+   "said": "U.S. Secretary of Energy Chris Wright directed the Federal Energy Regulatory Commission (FERC) today to initiate rulemaking procedures with a proposed rule to rapidly accelerate the interconnection of large loads, including data centers ... Secretary Wright’s proposed rule allows customers to file joint, co-located load and generation interconnection requests.",
+   "publisher": "Department of Energy",
+   "state": {
+    "is": "followed",
+    "what": "FERC issued six show cause orders, one for each region, rather than a proposed final rule, a commissioner's statement in the order says.",
+    "url": "https://www.caiso.com/documents/jun-18-2026-order-instituting-proceeding-large-loads-and-co-located-loads-el26-71.pdf",
+    "said": "The collective voices in the ANOPR comments have shaped our decision to issue six separate individually tailored and region-specific show cause orders, rather than a proposed final rule at this time.",
+    "publisher": "Federal Energy Regulatory Commission (the order, as hosted by the California ISO)",
+    "date": "2026-06-18"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12-18",
+   "what": "FERC found PJM's tariff unjust and unreasonable because it is not clear enough on the terms of service for load that sits at a generator's site.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; PJM Interconnection",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/jun-18-2026-order-instituting-proceeding-large-loads-and-co-located-loads-el26-71.pdf",
+   "title": "FERC order in Docket No. EL26-71-000, which recounts the PJM co-location order",
+   "said": "On December 18, 2025, the Commission found that PJM’s tariff was indeed unjust and unreasonable because it does not contain provisions addressing with sufficient clarity or consistency the rates, terms, and conditions of service that apply to interconnection customers serving",
+   "publisher": "Federal Energy Regulatory Commission (the order, as hosted by the California ISO)",
+   "state": {
+    "is": "still open",
+    "what": "PJM's new tariff revisions for large loads were on file at FERC and open for comment.",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23765.txt",
+    "said": "Applicants: PJM Interconnection, L.L.C. Description: 205(d) Rate Filing: Proposed Tariff Revisions for Large Loads and Compliance with EL26-67 to be effective 3/16/2027.",
+    "publisher": "Federal Energy Regulatory Commission notice in the Federal Register",
+    "date": "2026-11-23"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-18",
+   "what": "FERC ordered the California ISO and its transmission owners to show within 60 days why their tariffs are fair without terms for large loads and co-located loads, one of six such orders.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Federal Energy Regulatory Commission; California ISO; the other regional grid operators",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.caiso.com/documents/jun-18-2026-order-instituting-proceeding-large-loads-and-co-located-loads-el26-71.pdf",
+   "title": "Order instituting a show cause proceeding, Docket No. EL26-71-000",
+   "said": "we direct CAISO and the Participating Transmission Owners, within 60 days of the date of this order, to either: (1) show cause as to why their tariffs remain just and reasonable ... six separate individually tailored and region-specific show cause orders",
+   "publisher": "Federal Energy Regulatory Commission (the order, as hosted by the California ISO)",
+   "state": {
+    "is": "still open",
+    "what": "The California ISO's large load tariff amendment was filed again on November 16, 2026 and was before FERC.",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/23/2026-23765.txt",
+    "said": "Applicants: California Independent System Operator Corporation. Description: 205(d) Rate Filing: 2026-11-16 Large Load Tariff Amendment: Resubmission.",
+    "publisher": "Federal Energy Regulatory Commission notice in the Federal Register",
+    "date": "2026-11-23"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-15",
+   "what": "EPA's new standards for gas turbines took effect, with an easier class for temporary turbines that stay at one site for up to 24 months; turbines mounted on a vehicle stay under the standards.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Environmental Protection Agency",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00677.txt",
+   "title": "New Source Performance Standards Review for Stationary Combustion Turbines",
+   "said": "This final rule is effective on January 15, 2026. ... Such turbines may be used in a single location for up to 24 months. ... Note that combustion turbines that are mounted on a vehicle for portability continue to be subject to the NSPS",
+   "publisher": "Environmental Protection Agency, Federal Register",
+   "state": {
+    "is": "followed",
+    "what": "EPA denied one petition to reconsider the rule and part of another; the rule stays in effect while it looks again at a few points.",
+    "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/04/2026-24693.txt",
+    "said": "the Agency's decision to deny one petition for reconsideration in full and to partially deny another petition for reconsideration ... the final rule remains in effect with respect to these topics while the reconsideration is pending",
+    "publisher": "Environmental Protection Agency, Federal Register",
+    "date": "2026-12-04"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-10",
+   "what": "EPA proposed to let builders of data centers and power plants start on parts that emit nothing before they hold a major New Source Review air permit.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Environmental Protection Agency",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-redefining-begin-actual-construction-remove-unnecessary-impediments",
+   "title": "EPA Proposes Redefining Begin Actual Construction",
+   "said": "If finalized as proposed, Americans will be able to start building non-emitting components or structures for essential power generation, data centers, and manufacturing prior to obtaining a major New Source Review (NSR) permit.",
+   "publisher": "Environmental Protection Agency",
+   "state": {
+    "is": "still open",
+    "what": "EPA's page for data centers still lists it as a proposed rule among upcoming actions.",
+    "url": "https://www.epa.gov/stationary-sources-air-pollution/clean-air-act-resources-data-centers",
+    "said": "Upcoming Actions Revision to “Begin Actual Construction” in the New Source Review Preconstruction Permitting Program (Proposed Rule) ... Last updated on October 1, 2026",
+    "publisher": "Environmental Protection Agency",
+    "date": "2026-10-01"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-16",
+   "what": "EPA wrote that its Acid Rain Program does not apply to power plants with no connection to the grid, on a question about a plant of about 500 MW for one data center.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Environmental Protection Agency",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.epa.gov/system/files/documents/2026-07/epa-issues-clarification-on-islanded-power-generators-and-acid-rain-program-provisions.pdf",
+   "title": "Clarification on islanded power generators and Acid Rain Program provisions",
+   "said": "consisting of approximately 500 megawatts (MW) of simple cycle natural gas-fired combustion turbines and reciprocating engines to exclusively power an adjacent, third-party owned data center. ... the ARP does not apply to power generation facilities that are not connected in any way to the larger electricity grid.",
+   "publisher": "Environmental Protection Agency",
+   "state": {
+    "is": "final",
+    "what": "The memorandum stands as guidance; it decides no particular plant.",
+    "url": "https://www.epa.gov/system/files/documents/2026-07/epa-issues-clarification-on-islanded-power-generators-and-acid-rain-program-provisions.pdf",
+    "said": "this memorandum does not address all scenarios in which the regulatory provisions at issue may apply.",
+    "publisher": "Environmental Protection Agency"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-07-04",
+   "what": "Public Law 119-21 gave fuel cells a flat 30 percent investment tax credit under section 48E, for construction that begins after December 31, 2025.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Congress",
+   "law": true,
+   "rank": 1,
+   "url": "https://uscode.house.gov/us/usc/t26/s48E/",
+   "title": "26 U.S.C. 48E",
+   "said": "48E ... in the case of any qualified fuel cell property ... the applicable percentage shall be 30 percent and such percentage shall not be increased or otherwise adjusted by any other provision of this section ... amendment by section 70513(f) of Pub. L. 119-21 applicable to property the construction of which begins after Dec. 31, 2025",
+   "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+   "state": {
+    "is": "final",
+    "what": "The fuel cell credit is in the tax code as subsection (j).",
+    "url": "https://uscode.house.gov/us/usc/t26/s48E/",
+    "said": "Pub. L. 119-21, § 70513(f)(2), added subsec. (j).",
+    "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05",
+   "what": "The Texas utility commission approved a 760 MW data center beside a 1,099 MW gas plant in Freestone County, its second approval of a data center at an existing plant after a 265 MW one at a wind farm in April.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Public Utility Commission of Texas; ERCOT",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.ercot.com/files/docs/2026/06/01/ERCOT-Trending-Topic-Grid-Reliability-Data-Centers-Net-Metering-Arrangements.pdf",
+   "title": "Grid reliability, data centers and net-metering arrangements",
+   "said": "In April 2026, the PUCT approved a net-metering arrangement between a 265 MW data center and a 265.5 MW wind farm in Armstrong County, Texas. In May 2026, the PUCT approved a separate arrangement between a 1,099 MW natural gas plant and a 760 MW data center in Freestone County, Texas.",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "final",
+    "what": "Both carry a condition: cut use or go to backup, and give the plant's full output to the grid, within 30 minutes of an ERCOT instruction.",
+    "url": "https://www.ercot.com/files/docs/2026/06/01/ERCOT-Trending-Topic-Grid-Reliability-Data-Centers-Net-Metering-Arrangements.pdf",
+    "said": "the data centers must reduce their electricity use or switch to backup generation, and the power plants must return their full power output to the grid within 30 minutes of an ERCOT instruction.",
+    "publisher": "ERCOT"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-08",
+   "what": "The Texas rule on connecting loads of 75 MW or more took effect: they must post USD 50,000 a megawatt of security, and it covers loads that co-locate with a generator.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "Public Utility Commission of Texas",
+   "law": true,
+   "rank": 1,
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "title": "16 TAC 25.194, Large Load Interconnection Standards",
+   "said": "a new interconnection at a single site that is equal to or exceeds 75 megawatts (MW) ... to co-locate with a generation resource. ... §25.194-1 effective 10/08/2026 (P-58481) ... A large load customer must post financial security with the interconnecting DSP or the interconnecting TSP in the amount of $50,000 per MW of the requested peak demand",
+   "publisher": "Public Utility Commission of Texas",
+   "state": {
+    "is": "still open",
+    "what": "The standard large load interconnection agreement the rule calls for was not yet adopted.",
+    "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+    "said": "must supplement it once the PUCT adopts the standard large load interconnection agreement (SLLIA) under 16 Tex. Admin. Code (TAC) section 25.194.",
+    "publisher": "ERCOT",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-19",
+   "what": "The Texas environmental agency told the governor it had paused every permit for infrastructure that directly supports data centers, as his September 21 letter directed.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Texas Commission on Environmental Quality; Governor of Texas",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.tceq.texas.gov/downloads/response/tceq-response-gov-abbott-dc-directive.pdf",
+   "title": "TCEQ response to Governor Abbott's data center directive",
+   "said": "Thank you for your letter dated September 21, 2026, directing the Texas Commission on Environmental Quality (TCEQ) to pause the issuance of permits related to data center projects. ... TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers.",
+   "publisher": "Texas Commission on Environmental Quality",
+   "state": {
+    "is": "still open",
+    "what": "This is the latest page of the agency that was found; whether it has since resumed is not on a page read here.",
+    "url": "https://www.tceq.texas.gov/downloads/response/tceq-response-gov-abbott-dc-directive.pdf",
+    "said": "Thank you for your letter dated September 21, 2026, directing the Texas Commission on Environmental Quality (TCEQ) to pause the issuance of permits related to data center projects. ... TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers.",
+    "publisher": "Texas Commission on Environmental Quality",
+    "date": "2026-10-19"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-18",
+   "what": "ERCOT said it will again approve large data centers to energize, after a pause that followed the governor's August 3 letter, for those that passed its audit.",
+   "kind": "market design or grid operator's rule",
+   "parties": "ERCOT; Governor of Texas",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+   "title": "Market Notice M-E121826-01",
+   "said": "ERCOT paused approvals to energize for data centers that are Large Loads following Governor Greg Abbott's August 3, 2026 letter. ERCOT will now resume processing requests for approval to energize a Large Load that ... has passed the Batch Zero eligibility verification.",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "still open",
+    "what": "Complaints by projects shut out of the first batch are before the state commission, and ERCOT assumes they are resolved by March 31, 2027.",
+    "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+    "said": "ERCOT's Batch Zero schedule assumes the PUCT resolves these complaints by March 31, 2027.",
+    "publisher": "ERCOT",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-10",
+   "what": "ERCOT's audit of large loads passed 344 projects of 180,072 MW and disqualified 18 projects of 11,237 MW.",
+   "kind": "record or published count",
+   "parties": "ERCOT; Public Utility Commission of Texas",
+   "law": true,
+   "rank": 2,
+   "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf",
+   "title": "Cover letter, Batch Zero Eligibility Verification and Audit Report",
+   "said": "SUMMARY OF BATCH ZERO VERIFICATION RESULTS AS OF DECEMBER 10, 2026 Pathway Qualified Qualified Disqualified Disqualified MW MW ... Total 344 180,072 18 11,237",
+   "publisher": "ERCOT",
+   "state": {
+    "is": "followed",
+    "what": "ERCOT resumed approvals to energize for loads that passed.",
+    "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01",
+    "said": "ERCOT will now resume processing requests for approval to energize a Large Load",
+    "publisher": "ERCOT",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-04-30",
+   "what": "West Virginia's governor signed House Bill 2014, which creates a certified microgrid program meant to draw data centers with coal and gas power.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of West Virginia",
+   "law": true,
+   "rank": 2,
+   "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-power-generation-and-consumption-and-one-stop-shop",
+   "title": "Governor Patrick Morrisey Signs Power Generation and Consumption Act",
+   "said": "Today, Governor Patrick Morrisey signed House Bill 2014, the Power Generation and Consumption Act ... will make West Virginia the most attractive state in the country for data centers ... House Bill 2014, the Power Generation and Consumption Act, creates a certified microgrid program in West Virginia to expand microgrid development, utilize coal and natural gas resources",
+   "publisher": "Governor of West Virginia",
+   "state": {
+    "is": "final",
+    "what": "The bill is signed.",
+    "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-power-generation-and-consumption-and-one-stop-shop",
+    "said": "House Bill 2014, the Power Generation and Consumption Act, creates a certified microgrid program in West Virginia to expand microgrid development, utilize coal and natural gas resources",
+    "publisher": "Governor of West Virginia"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-05-07",
+   "what": "Utah's Senate Bill 132 took effect, with a framework for closed private generation systems that serve a new load of 100 MW or more apart from the utility.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of Utah",
+   "law": true,
+   "rank": 2,
+   "url": "https://le.utah.gov/~2025/bills/sbillenr/SB0132.pdf",
+   "title": "S.B. 132 Electric Utility Amendments, enrolled copy",
+   "said": "S.B. 132 ... through a closed private generation system between: ... (b) a large load customer requesting new electric service that is expected to reach a ... cumulative demand of 100 megawatts or greater within five years ... This bill takes effect on May 7, 2025.",
+   "publisher": "Utah State Legislature",
+   "state": {
+    "is": "final",
+    "what": "The act is in force from that day.",
+    "url": "https://le.utah.gov/~2025/bills/sbillenr/SB0132.pdf",
+    "said": "This bill takes effect on May 7, 2025.",
+    "publisher": "Utah State Legislature"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08-01",
+   "what": "New Hampshire exempted off-grid electricity providers from its public utility law, so long as they never connect to the grid or cross a public road.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of New Hampshire",
+   "law": true,
+   "rank": 2,
+   "url": "https://gc.nh.gov/rsa/html/XXXIV/374/374-3-c.htm",
+   "title": "RSA 374:3-c Off-Grid Electricity Provider",
+   "said": "Off-grid electricity providers are not public utilities. ... An off-grid electricity provider that begins operations on or after Aug. 1, 2025 shall be exempt from RSA Title XXXIV. ... if an off-grid electricity provider elects to connect to any portion of an existing electric transmission or distribution system within the state for either primary or backup supply, locates within or crosses any federal, state, or municipal roadway or right-of-way, or crosses state boundaries, it shall cease being an \"off-grid electricity provider\"",
+   "publisher": "State of New Hampshire",
+   "state": {
+    "is": "final",
+    "what": "The section is in the statutes.",
+    "url": "https://gc.nh.gov/rsa/html/XXXIV/374/374-3-c.htm",
+    "said": "Source. 2025, 285:1, eff. Aug. 1, 2025.",
+    "publisher": "State of New Hampshire"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08-14",
+   "what": "Ohio's House Bill 15 took effect and let a third party own a power system on or beside a large customer's land and sell to it behind the meter.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "State of Ohio",
+   "law": true,
+   "rank": 2,
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4928.73",
+   "title": "Ohio Revised Code 4928.73, Mercantile customer self-power system",
+   "said": "Connect directly to the mercantile customer member's side of the electric meter; ... The mercantile customer self-power system may be owned or operated by a mercantile customer member, group of mercantile customer members, or an entity that is not a mercantile customer member.",
+   "publisher": "State of Ohio",
+   "state": {
+    "is": "final",
+    "what": "The section is in the code.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-4928.73",
+    "said": "August 14, 2025 – Enacted by House Bill 15 - 136th General Assembly",
+    "publisher": "State of Ohio"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-10",
+   "what": "Mississippi's environmental agency issued xAI an air permit for the gas turbine plant at Southaven that feeds its Colossus 2 data center.",
+   "kind": "licence or permit",
+   "parties": "Mississippi Department of Environmental Quality; xAI",
+   "law": true,
+   "rank": 1,
+   "url": "https://naacp.org/articles/naacp-selc-condemns-mississippi-approval-xai-power-plant-regulators-ignore-public",
+   "title": "NAACP, SELC condemn Mississippi approval of xAI power plant",
+   "said": "On Tuesday, the Mississippi Department of Environmental Quality (MDEQ) issued an air permit to xAI, allowing the company to operate dozens of polluting methane gas turbines at its facility in Southaven, Mississippi.",
+   "publisher": "NAACP",
+   "state": {
+    "is": "followed",
+    "what": "Groups appealed the permit, which they say covers 41 turbines.",
+    "url": "https://www.selc.org/press-release/groups-appeal-air-permit-for-xais-personal-power-plant/",
+    "said": "an appeal challenging the Mississippi Department of Environmental Quality’s decision to issue an air permit to xAI’s affiliate company, MZX Tech. ... The permit allows xAI to operate 41 polluting methane gas turbines",
+    "publisher": "Southern Environmental Law Center",
+    "date": "2026-04-09"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-30",
+   "what": "A federal court refused to dismiss the NAACP's Clean Air Act suit over xAI's Southaven turbines and held they are not mobile sources; the complaint counts at least 27 turbines of at least 495 MW put in without a permit.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "NAACP; xAI; MZX Tech; U.S. District Court for the Northern District of Mississippi",
+   "law": true,
+   "rank": 1,
+   "url": "https://earthjustice.org/document/xai-denied-motion-to-dismiss-pollution-case",
+   "title": "Opinion and order, No. 3:26-cv-00074",
+   "said": "constructing and operating, without a permit, a power plant in DeSoto County, Mississippi, comprised of gas-fired combustion turbines. ... because the combustion turbines are not “mobile sources” under Mississippi’s SIP, and because the citizen suit provision does not violate Article II of the Constitution or the private nondelegation doctrine, the plaintiffs’ claims will proceed. ... As of April 7, 2026, there were at least twenty-seven gas-fired combustion turbines on site ... The turbines have a combined generating capacity of at least 495 megawatts",
+   "publisher": "U.S. District Court for the Northern District of Mississippi, as hosted by Earthjustice, counsel for the NAACP",
+   "state": {
+    "is": "still open",
+    "what": "xAI has asked to appeal at once and the plaintiffs' request to stop the turbines is undecided; their brief says the plant had 59 turbines in late September.",
+    "url": "https://earthjustice.org/document/naacp-opposition-brief-to-xais-motion-for-interlocutory-appeal-and-stay-pending-appeal",
+    "said": "xAI now seeks certification under 28 U.S.C. § 1292(b) of an interlocutory appeal ... Plaintiffs’ preliminary injunction motion has been pending for six months ... noting in late September that the Plant contained 59 turbines",
+    "publisher": "NAACP's brief, as hosted by Earthjustice",
+    "date": "2026-11-25"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-05",
+   "what": "The hearing officer on Project Jupiter's New Mexico air permit ordered the parties to say whether the campus can still get its 400 million cubic feet of gas a day after the state denied the pipeline's right-of-way.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Yucca Growth Infrastructure; New Mexico Environment Department; New Energy Economy; Oracle",
+   "law": true,
+   "rank": 1,
+   "url": "https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-08-04-AQB-26-57-Order-Briefing-Dismissal-filed.pdf",
+   "title": "Order, AQB 26-57, Air Quality Permit No. 10883",
+   "said": "Whether any legally obtainable alternative source of natural gas exists capable of supplying the approximately 400 million cubic feet of natural gas per day required by Project Jupiter; ... Whether Applicants intend to administratively appeal the Commissioner of Public Lands' denial of the Green Chili Lateral rights-of-way and business lease;",
+   "publisher": "New Mexico Environment Department",
+   "state": {
+    "is": "still open",
+    "what": "The department's notice page shows a draft permit and a record still being added to, and no permit issued.",
+    "url": "https://www.env.nm.gov/public-notices/",
+    "said": "DRAFT as of 7.29.26 – NSR Permit PART A 10883 ... YGI AR pt 8 – (as of 11/25/26)",
+    "publisher": "New Mexico Environment Department",
+    "date": "2026-11-25"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.ferc.gov/",
+   "why": "HTTP 403 to the reader; FERC's order was read on the California ISO's site"
+  },
+  {
+   "url": "https://gov.texas.gov/",
+   "why": "robots file shuts this reader out by name: the governor's letters of August 3 and September 21, 2026 not read"
+  },
+  {
+   "url": "https://www.chevron.com/",
+   "why": "robots file cannot be read (HTTP 403): the Microsoft power release not read"
+  },
+  {
+   "url": "https://code.wvlegislature.gov/",
+   "why": "robots file cannot be read (HTTP 403): the West Virginia statute not read"
+  },
+  {
+   "url": "https://www.wvlegislature.gov/",
+   "why": "robots file cannot be read (HTTP 403): House Bill 2014 not read"
+  },
+  {
+   "url": "https://www.oklegislature.gov/",
+   "why": "robots file disallows: Oklahoma Senate Bill 480 not read"
+  },
+  {
+   "url": "https://ir.digitalbridge.com/",
+   "why": "robots file cannot be read (HTTP 403): Vantage's owners not read"
+  },
+  {
+   "url": "https://www.whitecase.com/",
+   "why": "robots file cannot be read (HTTP 403)"
+  }
+ ]
+}

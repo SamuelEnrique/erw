@@ -1,0 +1,452 @@
+{
+ "by": "filler, aipower batteries cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "Redwood Materials",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Datacenters need power now, and a new grid connection can take two to four years.",
+    "url": "https://www.redwoodmaterials.com/news/how-redwood-is-delivering-energy-faster-and-cheaper/",
+    "said": "Data centers need a lot of power, and they need it now. The grid can't add capacity fast enough, and just getting a new grid connection can take two to four years.",
+    "publisher": "Redwood Materials"
+   },
+   "solution": {
+    "value": "Storage built from used electric car batteries: 12 MW and 63 MWh with solar, built in under four months, runs Crusoe's modular data centers.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+    "said": "We built it in under four months, and it runs on hardware and software we developed in-house. ... The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs to deliver around the clock power to Crusoe Spark modular data centers.",
+    "publisher": "Redwood Materials"
+   },
+   "founders": {
+    "value": "JB Straubel",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "said": "JB Straubel Founder and CEO",
+    "publisher": "Redwood Materials"
+   },
+   "raised": {
+    "value": "Latest round: USD 425 million Series E, final close",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+    "said": "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor.",
+    "publisher": "Redwood Materials",
+    "as_of": "2026-01"
+   },
+   "founded": {
+    "value": "2017",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "said": "Redwood founded 2017",
+    "publisher": "Redwood Materials"
+   },
+   "not_found": {
+    "people": "its news, about and careers pages give no count for the whole firm",
+    "place": "its about page names campuses in Nevada and the Carolinas and no head office"
+   }
+  },
+  {
+   "name": "ON.energy",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "AI datacenters swing between high and low power use up to thousands of times a day, which strains the grid that feeds them.",
+    "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+    "said": "a large AI training facility may produce load patterns unlike traditional facilities, switching between high and low power use, with variability occurring hundreds to thousands of times a day.",
+    "publisher": "ON.energy"
+   },
+   "solution": {
+    "value": "A medium-voltage battery backup system that sits between the power source and the datacenter.",
+    "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+    "said": "ON.energy’s AI UPS™ is a patented, medium-voltage uninterruptible power system that sits inline between power sources and AI data centers.",
+    "publisher": "ON.energy"
+   },
+   "founders": {
+    "value": "Alan Cooper and Ricardo De Azevedo, co-founders; David Fernandes, founding partner",
+    "url": "https://www.on.energy/team",
+    "said": "Alan Cooper CEO & Co-Founder Ricardo De Azevedo CTO & Co-Founder David Fernandes CIO & Founding Partner",
+    "publisher": "ON.energy"
+   },
+   "not_found": {
+    "raised": "its financing and press pages give project finance only, no equity raised",
+    "people": "its home, team and careers pages",
+    "founded": "its home, team and press pages",
+    "place": "its releases are sent from Miami, but no page read says where the head office is"
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "New grid capacity takes years, while the grid has spare capacity outside a small number of peak hours.",
+    "url": "https://www.emerald.ai/blog/emeraldai-nvidia-nscale-demonstrate-grid-responsive-ai-demo-iceland",
+    "said": "Power grids are built to meet a small number of peak hours each year, so they have spare capacity most of the time. AI factories that can ease their power use during those peaks can connect sooner using that existing capacity, instead of waiting years for new power plants and power lines",
+    "publisher": "Emerald AI"
+   },
+   "solution": {
+    "value": "Software that lowers an AI datacenter's power use when the grid asks.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "transforming AI data centers into flexible grid assets that dynamically adjust power consumption in response to power grid conditions",
+    "publisher": "Emerald AI"
+   },
+   "founders": {
+    "value": "Varun Sivaram",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "said Emerald AI Founder and CEO Dr. Varun Sivaram",
+    "publisher": "Emerald AI"
+   },
+   "raised": {
+    "value": "Latest round: USD 150 million Series A at a valuation of USD 1.05 billion",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+    "publisher": "Emerald AI",
+    "as_of": "2026-08-25"
+   },
+   "not_found": {
+    "people": "its company, careers and news pages",
+    "founded": "its company and news pages",
+    "place": "its releases are sent from Washington, D.C., but no page read says where the head office is"
+   }
+  },
+  {
+   "name": "Heron Power",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost.",
+    "url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+    "said": "customers face growing constraints related to power availability, electrical equipment, deployment timelines and cost.",
+    "publisher": "Heron Power"
+   },
+   "solution": {
+    "value": "A 5 MW power conversion unit that takes medium-voltage grid power to the racks without a separate medium-voltage transformer.",
+    "url": "https://heronpower.com/solution/data-centers",
+    "said": "Heron Link is a 5 megawatt medium-voltage power conversion system for every data center use case, with no MV transformers required.",
+    "publisher": "Heron Power"
+   },
+   "founders": {
+    "value": "Drew Baglino",
+    "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+    "said": "said Drew Baglino, CEO and Founder of Heron Power.",
+    "publisher": "Heron Power"
+   },
+   "raised": {
+    "value": "Latest rounds: USD 140 million Series B in February 2026, then a USD 60 million credit facility",
+    "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+    "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures.",
+    "publisher": "Heron Power",
+    "as_of": "2026-09-10"
+   },
+   "not_found": {
+    "people": "its site and news pages",
+    "founded": "its site and news pages, and a16z's page on the round",
+    "place": "its releases are sent from Scotts Valley, California, but no page read says where the head office is"
+   }
+  },
+  {
+   "name": "DG Matrix",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Utilities and transformers take years, while AI datacenters want power in weeks.",
+    "url": "https://www.dgmatrix.com/about",
+    "said": "Utilities face multi-year delays, transformers take years to procure, and AI data centers, commercial and industrial (C&I) sites, and EV fleets require power delivery measured in weeks, not decades.",
+    "publisher": "DG Matrix"
+   },
+   "solution": {
+    "value": "A solid-state transformer that joins grid, on-site generation, storage and computing load in one unit.",
+    "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+    "said": "converts, routes and controls every electron, between the grid, on-site generation, storage and compute loads through a single, software-defined stage.",
+    "publisher": "DG Matrix"
+   },
+   "founders": {
+    "value": "Haroon Inam and Subhashish Bhattacharya",
+    "url": "https://www.dgmatrix.com/about",
+    "said": "Haroon Inam Co-Founder & Chief Executive Officer ... Dr. Subhashish Bhattacharya Co-Founder & Chief Technology Officer",
+    "publisher": "DG Matrix"
+   },
+   "raised": {
+    "value": "Total: over USD 100 million, of which a USD 60 million Series A",
+    "url": "https://www.dgmatrix.com/news-and-media/page/3",
+    "said": "DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million.",
+    "publisher": "DG Matrix",
+    "as_of": "2026-02"
+   },
+   "people": {
+    "value": "More than 250 engineers; the whole staff is not given",
+    "url": "https://www.dgmatrix.com/about",
+    "said": "250+ engineers across power electronics, software, controls, thermal, systems, and manufacturing",
+    "publisher": "DG Matrix",
+    "as_of": "2026-12-24"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+    "said": "Since the company’s founding in 2023, DG Matrix has worked closely with NVIDIA",
+    "publisher": "DG Matrix"
+   },
+   "place": {
+    "value": "Raleigh",
+    "url": "https://www.dgmatrix.com/",
+    "said": "goes inside our Raleigh HQ to meet the team building the power fabric for the Intelligence Age",
+    "publisher": "DG Matrix"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Amperesand",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Usual medium-voltage equipment comes as dozens of parts from separate makers on separate timelines, and every month of delay leaves capacity unused.",
+    "url": "https://www.amperesand.io",
+    "said": "Every month of delay is millions in stranded capacity ... Traditional medium voltage power delivery means dozens of components, from separate vendors, on separate timelines, requiring separate integration.",
+    "publisher": "Amperesand"
+   },
+   "solution": {
+    "value": "A factory-built solid-state transformer for AI datacenters that the firm says brings power 5 times faster in half the space.",
+    "url": "https://www.amperesand.io",
+    "said": "Amperesand gets your power online 5x faster, in 50% less space, with 24/7 uptime. ... Factory-built product consolidates multiple electrical infrastructure components",
+    "publisher": "Amperesand"
+   },
+   "raised": {
+    "value": "Total: more than USD 100 million",
+    "url": "https://www.amperesand.io/about",
+    "said": ">$100M in total funding",
+    "publisher": "Amperesand",
+    "as_of": "2026-12-24"
+   },
+   "not_found": {
+    "founders": "its about page names its leaders and no founder",
+    "people": "its about, careers and news pages",
+    "founded": "its about and news pages",
+    "place": "its careers page lists Sunnyvale, San Francisco, Singapore and Reno and names no head office"
+   }
+  },
+  {
+   "name": "Peak Energy",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Datacenters add to electricity demand, and buyers want more and better storage.",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "\"Customers are telling us they need a lot more energy storage, and they need better options,\" ... \"That's especially true as data centers drive a new wave of electricity demand.",
+    "publisher": "Peak Energy"
+   },
+   "solution": {
+    "value": "Sodium-ion battery systems that need no active cooling, sold for the grid; a datacenter pilot is planned.",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "the leading developer of passively cooled sodium-ion energy storage systems for the grid ... support a pilot project demonstrating the long-term economic benefits of Peak's technology for data centers.",
+    "publisher": "Peak Energy"
+   },
+   "founders": {
+    "value": "Landon Mossburg and Liam O'Connor",
+    "url": "https://peakenergy.com/company/about",
+    "said": "Landon is Co-Founder and CEO of Peak ... About Liam O'Connor Chief Operations Officer Liam is Co-Founder and COO of Peak.",
+    "publisher": "Peak Energy"
+   },
+   "raised": {
+    "value": "Latest round: USD 157 million Series B, of which USD 132 million is equity and USD 25 million debt",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "today announced it has expanded its Series B financing to $157 million, including $132 million in equity financing and a $25 million debt facility from HSBC. ... led by General Motors Ventures with participation from Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation and LG Technology Ventures.",
+    "publisher": "Peak Energy",
+    "as_of": "2026-11-24"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://peakenergy.com/company/about",
+    "said": "06/2023 Peak Energy is Founded by Industry Veterans from Tesla, Enovix & Northvolt",
+    "publisher": "Peak Energy"
+   },
+   "place": {
+    "value": "Burlingame, California",
+    "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+    "said": "Burlingame, where it is headquartered",
+    "publisher": "Peak Energy"
+   },
+   "not_found": {
+    "people": "its about, careers and news pages"
+   }
+  },
+  {
+   "name": "Form Energy",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Datacenters need firm power without leaning on a short grid.",
+    "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+    "said": "where power is developed and secured alongside compute to accelerate deployment and reduce reliance on constrained grid capacity. ... delivering the firm, reliable power needed to support the next generation of AI infrastructure.",
+    "publisher": "Crusoe"
+   },
+   "solution": {
+    "value": "Iron-air batteries that discharge for up to 100 hours, made in Weirton, West Virginia.",
+    "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+    "said": "All battery systems will be manufactured at Form Energy’s Form Factory 1 in Weirton, West Virginia ... discharge energy for up to 100 hours",
+    "publisher": "Crusoe"
+   },
+   "founders": {
+    "value": "Mateo Jaramillo, co-founder; the page names no other",
+    "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+    "said": "Mateo Jaramillo, Co-founder and CEO of Form Energy.",
+    "publisher": "Crusoe"
+   },
+   "not_found": {
+    "raised": "only the press tells of an August 2026 round; formenergy.com refuses the reader",
+    "people": "formenergy.com refuses the reader",
+    "founded": "formenergy.com refuses the reader",
+    "place": "formenergy.com refuses the reader; Crusoe's page names its factory in Weirton, West Virginia, not its head office"
+   }
+  },
+  {
+   "name": "ZincFive",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "AI computing makes fast swings in power, and backup batteries must answer without overheating.",
+    "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+    "said": "ZincFive’s products eliminate thermal runaway risk while limiting cooling requirements ... the emerging need for short-duration, high-power solutions for advanced AI infrastructure designs.",
+    "publisher": "ZincFive"
+   },
+   "solution": {
+    "value": "Nickel-zinc battery cabinets for short backup power and AI load swings, with nearly 2 GW shipped or under contract by the end of 2025.",
+    "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+    "said": "with nearly 2 GW of systems shipped or under contract globally and an approximately $81 million commercial backlog from diversified, blue-chip and hyperscaler customers as of December 31, 2025 ... engineered to support both outage duration backup functionality and real-time AI dynamic power loads",
+    "publisher": "ZincFive"
+   },
+   "founders": {
+    "value": "Tim Hysell, co-founder; the page names no other",
+    "url": "https://zincfive.com/company/",
+    "said": "As co-founder of ZincFive, Tim Hysell helped pioneer the development and commercialization of nickel-zinc batteries",
+    "publisher": "ZincFive"
+   },
+   "raised": {
+    "value": "Latest round: USD 34,517,297 of secured bridge notes from 23 April 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "In a series of closings commencing on April 23, 2026, Legacy ZincFive issued secured promissory notes (the “Bridge Notes”) to investors in an aggregate principal amount of $34,517,297.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing",
+    "as_of": "2026-12-08"
+   },
+   "people": {
+    "value": "494, of whom 161 in the United States and 331 in China",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "As of November 13, 2026, we employed 494 people worldwide, including 161 employees in the United States, 331 employees in China, and 2 in Europe.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing",
+    "as_of": "2026-11-13"
+   },
+   "founded": {
+    "value": "2016, by merger",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "We were formed in 2016 through the merger of Ensite Power, Inc.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing"
+   },
+   "place": {
+    "value": "Tualatin, Oregon",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "We are headquartered in Tualatin, Oregon, United States.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing"
+   },
+   "not_found": {}
+  },
+  {
+   "name": "Skeleton Technologies",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Groups of AI chips change their power use in milliseconds, which makes fast load swings and peaks.",
+    "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+    "said": "GPU clusters can shift between power states in milliseconds, creating rapid load swings, peaks and harmonics.",
+    "publisher": "Skeleton Technologies"
+   },
+   "solution": {
+    "value": "Supercapacitor cells with power electronics that even out the load beside the computers.",
+    "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+    "said": "managing rapid power fluctuations close to the workload ... Skeleton combines its cells with power electronics and system-level controls to manage the rapidly changing power demands of AI clusters.",
+    "publisher": "Skeleton Technologies"
+   },
+   "founders": {
+    "value": "Taavi Madiberk, co-founder; the page names no other",
+    "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+    "said": "said Taavi Madiberk, CEO and co-founder of Skeleton Technologies.",
+    "publisher": "Skeleton Technologies"
+   },
+   "raised": {
+    "value": "Total: EUR 392 million of venture capital, before a Siemens-led round whose exact sum is not given",
+    "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+    "said": "today announced the first close of a larger funding round at €33 million, raising its total venture capital funding to €392 million in preparation for its planned initial public offering (IPO) in the United States in 2027.",
+    "publisher": "Skeleton Technologies",
+    "as_of": "2026-05-07"
+   },
+   "founded": {
+    "value": "2009",
+    "url": "https://www.skeletontech.com/about",
+    "said": "2009 Skeleton Technologies founded in Tartu, Estonia",
+    "publisher": "Skeleton Technologies"
+   },
+   "not_found": {
+    "people": "its about and news pages",
+    "place": "its about page lists offices in Estonia and Germany and names no head office"
+   }
+  },
+  {
+   "name": "Critical Loop",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Businesses wait years for grid upgrades before they can connect or grow.",
+    "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+    "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand.",
+    "publisher": "Critical Loop"
+   },
+   "solution": {
+    "value": "Movable 1 MW battery systems with generation and control software that bridge a site until its grid upgrade.",
+    "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+    "said": "Critical Loop’s CLB-5100 is a scalable, integrated 1 MW battery system that can connect to on-site generation, existing grid infrastructure, and emerging sources of distributed generation. The system can also be moved to wherever grid capacity is constrained, allowing utilities to connect customers while permanent upgrades proceed in the background.",
+    "publisher": "Critical Loop"
+   },
+   "founders": {
+    "value": "Bala Ramamurthy, Andrew Grinalds and Lydia Maher",
+    "url": "https://www.criticalloop.com/team",
+    "said": "Bala Ramamurthy Chief Executive Officer & Co-Founder ... Andrew Grinalds Chief Operating Officer & Co-Founder ... Lydia Maher Co-Founder",
+    "publisher": "Critical Loop"
+   },
+   "raised": {
+    "value": "Total: USD 49 million of equity and debt, of which a USD 26 million Series A",
+    "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+    "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures. The raise brings total committed equity and debt funding to date for the company to $49 million",
+    "publisher": "Critical Loop",
+    "as_of": "2026-04-13"
+   },
+   "not_found": {
+    "people": "its team, about and news pages",
+    "founded": "its team, about and news pages",
+    "place": "its releases are sent from Los Angeles and Long Beach, but no page read says where the head office is"
+   }
+  },
+  {
+   "name": "Verse",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Datacenters wait years for grid power.",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "lengthy interconnection queues are delaying new capacity for years. Hundreds of data centres are currently waiting for access to power",
+    "publisher": "Norrsken VC"
+   },
+   "solution": {
+    "value": "Software that runs on-site batteries so that the grid sees a flexible load while computing goes on at full speed.",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "By orchestrating physical storage on-site, we deliver flexibility without impacting compute so systems run full-tilt while the grid sees a flexible load",
+    "publisher": "Norrsken VC"
+   },
+   "founders": {
+    "value": "Seyed Madaeni and Matt Penfold",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "Seyed Madaeni, CEO and co-founder of Verse ... His co-founder, Matt Penfold",
+    "publisher": "Norrsken VC"
+   },
+   "raised": {
+    "value": "Latest round: USD 54 million Series B",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B.",
+    "publisher": "Norrsken VC",
+    "as_of": "2026-06-18"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://www.bvp.com/companies/verse",
+    "said": "Founded 2023",
+    "publisher": "Bessemer Venture Partners"
+   },
+   "not_found": {
+    "people": "verse.inc refuses the reader; its investors' pages",
+    "place": "verse.inc refuses the reader; its investors' pages"
+   }
+  }
+ ]
+}

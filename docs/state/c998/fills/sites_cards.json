@@ -1,0 +1,317 @@
+{
+ "by": "filler, aipower sites cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "GridCARE",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "New sites such as AI data centers wait six to 10 years for power, though most of the grid's capacity stands unused most of the time.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "delivering power to new large-scale projects, such as Al factories, takes six to 10 years and costs hundreds of millions of dollars in upgrades, paid for by customers.",
+    "publisher": "Future Energy Ventures"
+   },
+   "solution": {
+    "value": "Software that models the grid and finds capacity the usual connection study misses, which it says cuts the wait from years to months.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months",
+    "publisher": "Future Energy Ventures"
+   },
+   "founders": {
+    "value": "Amit Narayan and Ram Rajagopal, each named as a co-founder",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "said Amit Narayan, co-founder and CEO of GridCARE. ... said Ram Rajagopal, co-founder and CTO of GridCARE",
+    "publisher": "Future Energy Ventures"
+   },
+   "raised": {
+    "value": "USD 64 million in its latest round, a Series A",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures",
+    "as_of": "2026-05-15"
+   },
+   "not_found": {
+    "people": "fev.vc and xora.vc pages; its own site shuts our reader out",
+    "founded": "fev.vc and xora.vc pages; its own site shuts our reader out",
+    "place": "fev.vc release is datelined Redwood City, CA, but names no head office; xora.vc page names none"
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Data centers are treated as loads that never bend, so they wait for new grid equipment that can take a decade or more.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "Rather than treating data centers as inflexible consumers of electricity, Emerald AI transforms them into intelligent, responsive assets ... Building new grid infrastructure can take a decade or more",
+    "publisher": "Emerald AI"
+   },
+   "solution": {
+    "value": "Emerald Conductor, software that shifts AI computing and on-site energy to hold down a data center's draw when the grid is stressed.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed",
+    "publisher": "Emerald AI"
+   },
+   "founders": {
+    "value": "Varun Sivaram",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "said Emerald AI Founder and CEO Dr. Varun Sivaram.",
+    "publisher": "Emerald AI"
+   },
+   "raised": {
+    "value": "USD 150 million in its latest round, a Series A",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+    "publisher": "Emerald AI",
+    "as_of": "2026-08-25"
+   },
+   "not_found": {
+    "people": "home, company and news pages",
+    "founded": "home and company pages, releases of April, June and August 2026",
+    "place": "its pages list offices in Washington DC, Boston and San Francisco and name no head office"
+   }
+  },
+  {
+   "name": "Camus Energy",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Utilities approve a connection only if the grid can serve a site's full demand every hour of the year, so a few tight hours delay a data center for years.",
+    "url": "https://www.camus.energy",
+    "said": "Today, utilities only approve interconnections if the grid can serve a site's maximum power demand or supply for 100% of the year. A few constrained hours can drive years-long delays.",
+    "publisher": "Camus Energy"
+   },
+   "solution": {
+    "value": "FlexConnect, software that sets and communicates limits by grid conditions, so that a large customer connects sooner and adjusts its draw; it claims three to five years saved.",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+    "said": "Camus's FlexConnect technology enables utilities to establish and communicate operating limits based on grid conditions, allowing large electricity customers to adjust their power consumption accordingly. ... accelerates interconnection timelines by three to five years",
+    "publisher": "Camus Energy"
+   },
+   "founders": {
+    "value": "Astrid Atkinson, named as co-founder; the page names no other",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+    "said": "said Astrid Atkinson, CEO and co-founder of Camus.",
+    "publisher": "Camus Energy"
+   },
+   "not_found": {
+    "raised": "camus.energy press releases and company page, congruentvc.com portfolio page; the release of its Series A extension is on businesswire.com, shut to us",
+    "people": "company and press pages",
+    "founded": "company and press pages, congruentvc.com",
+    "place": "its releases are datelined San Francisco, but name no head office"
+   }
+  },
+  {
+   "name": "ThinkLabs AI",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Every project that wants to connect to the grid waits for a study, and the requests keep growing.",
+    "url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
+    "said": "Every project that wants to connect to the grid has to wait for an interconnection study. And the requests keep growing.",
+    "publisher": "ThinkLabs AI"
+   },
+   "solution": {
+    "value": "A digital twin of a utility's grid with software agents that run connection studies; it claims an automated study in under a minute.",
+    "url": "https://thinklabs.ai/",
+    "said": "We develop AI digital twins and agents for utilities and grid operators to manage an increasingly complex electric system. ... One-click automated interconnection study in < 1 min vs. months of manual analyses",
+    "publisher": "ThinkLabs AI"
+   },
+   "founders": {
+    "value": "Josh Wong",
+    "url": "https://thinklabs.ai/",
+    "said": "Josh Wong Founder and CEO",
+    "publisher": "ThinkLabs AI"
+   },
+   "not_found": {
+    "raised": "its news page links the 2026 Series A only to the press and to globenewswire.com, shut to us; energyimpactpartners.com shuts our reader out",
+    "people": "home, news and careers pages",
+    "founded": "home and news pages",
+    "place": "home, news and careers pages"
+   }
+  },
+  {
+   "name": "Splight",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Power demand grows faster than new grid equipment can be built.",
+    "url": "https://www.splight.com/",
+    "said": "Power demand is growing faster than new infrastructure can be built.",
+    "publisher": "Splight"
+   },
+   "solution": {
+    "value": "Dynamic Congestion Management, software that watches the grid and regulates generation or load in roughly 140 to 230 milliseconds, so that existing lines carry more.",
+    "url": "https://www.splight.com/",
+    "said": "It monitors grid conditions in real time, continuously calculates contingency responses, and can regulate connected generation or load when conditions change. ... Response actions can be executed in roughly 140–230 milliseconds.",
+    "publisher": "Splight"
+   },
+   "place": {
+    "value": "San Francisco, California",
+    "url": "https://bluebearcap.com/portfolio-companies/",
+    "said": "Splight is based in San Francisco, California.",
+    "publisher": "Blue Bear Capital"
+   },
+   "not_found": {
+    "founders": "splight.com says only a technical team from Argentina; bluebearcap.com names none",
+    "raised": "splight.com has no newsroom; the release of August 2025 is on prnewswire.com, shut to us",
+    "people": "splight.com and bluebearcap.com",
+    "founded": "splight.com and bluebearcap.com"
+   }
+  },
+  {
+   "name": "Verse",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Large data centers need hundreds of megawatts that the grid will take years to deliver.",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "hyperscale data centers require hundreds of megawatts of continuous power at peak capacity that will take the grid years to deliver due to interconnection backlogs.",
+    "publisher": "Bessemer Venture Partners"
+   },
+   "solution": {
+    "value": "Aria, software that manages a large buyer's electricity and decides when batteries at the site charge and discharge.",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Verse built Aria, an AI-powered energy management platform that gives buyers of power a centralized hub to both manage total electricity spend and intelligently dispatch BTM storage assets.",
+    "publisher": "Bessemer Venture Partners"
+   },
+   "founders": {
+    "value": "Seyed Madaeni and Matt Penfold",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Seyed Madaeni and Matt Penfold, co-founders of Verse.",
+    "publisher": "Bessemer Venture Partners"
+   },
+   "raised": {
+    "value": "USD 54 million in its latest round, a Series B",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Bessemer Venture Partners leads Verse’s $54M Series B",
+    "publisher": "Bessemer Venture Partners",
+    "as_of": "2026-06-16"
+   },
+   "not_found": {
+    "people": "bvp.com; its own site shuts our reader out by name",
+    "founded": "bvp.com; its own site shuts our reader out by name",
+    "place": "bvp.com; its own site shuts our reader out by name"
+   }
+  },
+  {
+   "name": "Paces",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Grid limits, permits and gaps in infrastructure slow most data center projects down.",
+    "url": "https://www.paces.com/data-center-developers",
+    "said": "Grid constraints, permitting blockers, and infrastructure gaps slow most projects down.",
+    "publisher": "Paces"
+   },
+   "solution": {
+    "value": "Software, reports and services that find sites with power and check grid, permits and land, most reports in five business days.",
+    "url": "https://www.paces.com/data-center-developers",
+    "said": "Data center site selection with grid, permitting and land insight at every stage. ... Modular reports reviewed by in-house experts, most delivered in five business days",
+    "publisher": "Paces"
+   },
+   "founders": {
+    "value": "James McWalter and Charles Bai",
+    "url": "https://www.paces.com/about",
+    "said": "Our founders, James McWalter and Charles Bai, have built multiple data-intensive software companies.",
+    "publisher": "Paces"
+   },
+   "raised": {
+    "value": "USD 11 million in the latest round its newsroom shows, a Series A",
+    "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+    "said": "today announced the successful completion of its Series A funding round, raising $11 million.",
+    "publisher": "Paces",
+    "as_of": "2024-07-24"
+   },
+   "place": {
+    "value": "Brooklyn, New York",
+    "url": "https://www.paces.com",
+    "said": "Paces is based in Brooklyn, New York.",
+    "publisher": "Paces"
+   },
+   "not_found": {
+    "people": "about, news and FAQ pages",
+    "founded": "about, news and FAQ pages"
+   }
+  },
+  {
+   "name": "Giga Energy",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "Data centers take 18 to 24 months to build, slower than AI companies need.",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "AI is moving faster than the infrastructure beneath it. The average data center takes 18 to 24 months to build",
+    "publisher": "Giga Energy"
+   },
+   "solution": {
+    "value": "Data centers made of factory-built modules on powered land it holds, delivered in as fast as nine months by its own account.",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "these capabilities allow Giga to deliver turnkey AI data centers in as fast as nine months. ... Giga owns or holds exclusive rights to 14 utility-approved powered land sites ... GigaBase, Giga's factory-built AI data center system",
+    "publisher": "Giga Energy"
+   },
+   "founders": {
+    "value": "Brent Whitehead and Matt Lohstroh",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "Founders Brent Whitehead, Matt Lohstroh",
+    "publisher": "Giga Energy"
+   },
+   "raised": {
+    "value": "USD 465 million in its latest financing, which includes an equity round",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV",
+    "publisher": "Giga Energy",
+    "as_of": "2026-12-09"
+   },
+   "people": {
+    "value": "430+ employees",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "430+ employees across the U.S. and internationally",
+    "publisher": "Giga Energy"
+   },
+   "founded": {
+    "value": "2019",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "Founded 2019",
+    "publisher": "Giga Energy"
+   },
+   "place": {
+    "value": "Houston, Texas",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "Headquarters Houston, TX",
+    "publisher": "Giga Energy"
+   }
+  },
+  {
+   "name": "Cardinal Data Power",
+   "part": "Site finders and grid connection",
+   "problem": {
+    "value": "AI data centers need more power than is at hand; it offers large, reliable power sooner.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "bring generation, transmission and management of power solutions to the insatiable energy demands of the AI Infrastructure build-out ... CDP delivers large-scale, reliable power on accelerated timelines that few companies can match.",
+    "publisher": "Empery Digital Inc. (SEC filing)"
+   },
+   "solution": {
+    "value": "Data center campuses with their own gas-fired power, land and pipeline; the first is designed for first power in 2027 and about 1 GW in 2029.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "designed to deliver first power in 2027, ramp to approximately 1 GW of gross capacity in 2029 ... By combining secured generation equipment, advantaged natural gas supply, proprietary pipeline capacity, electrical infrastructure, and large contiguous land positions",
+    "publisher": "Empery Digital Inc. (SEC filing)"
+   },
+   "founders": {
+    "value": "the Lyda Hunt Allred and Barbara Crow Hunt families and their family offices",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "CDP was founded by the Lyda Hunt Allred and Barbara Crow Hunt families and their family offices, Cavallo Holdings and Stratford Bridge Holdings.",
+    "publisher": "Empery Digital Inc. (SEC filing)"
+   },
+   "raised": {
+    "value": "about USD 70 million in its latest round, a Series A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "This investment was part of an approximately $70 Million Series A financing",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "as_of": "2026-07-21"
+   },
+   "place": {
+    "value": "Dallas, Texas",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "The Company is headquartered in Dallas, Texas.",
+    "publisher": "Empery Digital Inc. (SEC filing)"
+   },
+   "not_found": {
+    "people": "cardinaldatapower.com, one page, and Empery Digital's filings",
+    "founded": "cardinaldatapower.com and Empery Digital's filings"
+   }
+  }
+ ]
+}

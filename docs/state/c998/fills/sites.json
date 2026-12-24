@@ -1,0 +1,1144 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower sites",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "GridCARE",
+   "role": {
+    "value": "Its software finds spare capacity in the existing grid so that a data center connects in months. It says it works on projects of over 2 GW of new AI computing in more than a dozen markets; a project with Portland General Electric opened a path to over 400 MW in Hillsboro, Oregon, the first 80 MW due in 2026.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months ... unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026. GridCARE is now engaged in Al factory power acceleration projects spanning more than a dozen markets and over 2 GW of new Al compute capacity.",
+    "publisher": "Future Energy Ventures",
+    "as_of": "2026-05-15",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr",
+    "publisher": "Future Energy Ventures"
+   },
+   "owner": {
+    "value": "Sutter Hill Ventures, John Doerr, National Grid Partners, Future Energy Ventures, Emerson Collective, Stanford University, Xora, Aina Ventures, Overture, Acclimate Ventures and Clearvision Ventures",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "The round was led by Sutter Hill Ventures ... The round also includes John Doerr ... National Grid Partners and Future Energy Ventures ... Emerson Collective; Stanford University; and existing investors Xora, Aina Ventures, Overture, Acclimate Ventures, and Clearvision Ventures",
+    "publisher": "Future Energy Ventures",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-05-15",
+    "kind": "Series A",
+    "amount": "USD 64 million",
+    "investors": "led by Sutter Hill Ventures, with John Doerr",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "GridCARE, the pioneer of Power Acceleration for Al, today announced the closing of its $64 million oversubscribed Series A financing ... The round was led by Sutter Hill Ventures ... The round also includes John Doerr",
+    "publisher": "Future Energy Ventures"
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "role": {
+    "value": "Its software lowers an AI data center's power draw when the grid is strained, so that the site can connect sooner and larger. It has deployed at one entire data center in California and works on a nearly 100 MW site in Manassas, Virginia, not yet online at that date.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "Data centers running Emerald AI's software can connect to the grid faster and at larger scale ... deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain ... in Manassas, Virginia, Emerald AI is working with Digital Realty and NVIDIA to bring online the world's first power-flexible AI factory, the nearly 100-megawatt Vera Rubin AI Research Factory",
+    "publisher": "Emerald AI",
+    "as_of": "2026-08-25",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+    "publisher": "Emerald AI"
+   },
+   "owner": {
+    "value": "Energize Capital, DCVC, NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova and RWE, among others",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "The Series A round was co-led by Energize Capital and DCVC. Several of the world’s largest companies and leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
+    "publisher": "Emerald AI",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-08-25",
+    "kind": "Series A",
+    "amount": "USD 150 million at a valuation of USD 1.05 billion",
+    "investors": "co-led by Energize Capital and DCVC",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+    "publisher": "Emerald AI"
+   }
+  },
+  {
+   "name": "Camus Energy",
+   "role": {
+    "value": "Its FlexConnect software lets a utility connect a large customer such as a data center without waiting for major grid upgrades, which it says saves three to five years. Its utility partners reach seven million customers.",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+    "said": "the company delivers software to major hyperscalers and U.S. utility partners that reach seven million utility customers. Camus' FlexConnect software accelerates interconnection timelines by three to five years, unlocking network capacity and maximizing asset efficiency from existing infrastructure without waiting for major grid upgrades.",
+    "publisher": "Camus Energy",
+    "as_of": "2026-12-15",
+    "part": "Site finders and grid connection"
+   },
+   "owner": {
+    "value": "Congruent Ventures",
+    "url": "https://www.congruentvc.com/portfolio/camus",
+    "said": "The Company's data-driven orchestration platform provides grid operators and planners with the tools to anticipate and mitigate distribution grid challenges",
+    "publisher": "Congruent Ventures (its portfolio page)",
+    "as": "investors"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.camus.energy/press-releases/camus-energy-selected-for-google-for-startups-accelerator-program-focused-on-ai-solutions-for-the-energy-industry",
+    "said": "today announced it has been selected to join the North American Google for Startups Accelerator focused on AI solutions for the energy industry.",
+    "publisher": "Camus Energy"
+   },
+   "not_found": {
+    "round": "camus.energy press releases (they begin in August 2026) and congruentvc.com; the release of the Series A extension of February 2024 is only on businesswire.com, shut to us"
+   }
+  },
+  {
+   "name": "ThinkLabs AI",
+   "role": {
+    "value": "Its software models a utility's grid and runs the studies a new connection waits for. With Duquesne Light it screened connection requests on six feeders over all 8,760 hours of the year in under 60 seconds.",
+    "url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
+    "said": "On six DLC feeders, interconnection requests were screened across all 8,760 hours of the year. ... Base case to screened violations in under 60 seconds.",
+    "publisher": "ThinkLabs AI",
+    "as_of": "2026-12-17",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai/",
+    "said": "said Josh Wong, founder and CEO of ThinkLabs, a member of the NVIDIA Inception program for cutting-edge startups.",
+    "publisher": "NVIDIA"
+   },
+   "not_found": {
+    "owner": "thinklabs.ai home and news; energyimpactpartners.com shuts our reader out; amplifycapital.ca and activeimpactinvestments.com do not tell the round",
+    "round": "thinklabs.ai news links a Series A of 2026 only to the press and to globenewswire.com, shut to us; energyimpactpartners.com shuts our reader out; gunder.com answered 403"
+   }
+  },
+  {
+   "name": "Splight",
+   "role": {
+    "value": "Its software watches the grid in real time so that existing lines serve more generation and larger loads sooner. It says it is deployed on 4 GW of generation in live commercial sites; the example it names, 328 MW of wind, is in Peru.",
+    "url": "https://www.splight.com/",
+    "said": "Larger loads served sooner ... It monitors grid conditions in real time ... That makes more capacity usable ... 4 GW Generation capacity with Splight DCM deployed in live commercial environments. 328 MW Generation connected across three wind farms in Peru using existing infrastructure.",
+    "publisher": "Splight",
+    "as_of": "2026-12-24",
+    "part": "Site finders and grid connection"
+   },
+   "owner": {
+    "value": "Blue Bear Capital",
+    "url": "https://bluebearcap.com/portfolio-companies/",
+    "said": "Splight uses AI-driven software to unlock more power transmission capacity from existing grid infrastructure while improving grid reliability and flexibility.",
+    "publisher": "Blue Bear Capital (its portfolio companies page)",
+    "as": "investors"
+   },
+   "not_found": {
+    "status": "splight.com, one page, and bluebearcap.com's portfolio page: neither says private in words",
+    "round": "splight.com has no newsroom; the release of August 2025 is only on prnewswire.com, shut to us; bluebearcap.com lists the company with no round"
+   }
+  },
+  {
+   "name": "Verse",
+   "role": {
+    "value": "Its software uses batteries at a data center to make the load flexible, so that the connection is approved years sooner, by its investor's account. It works with the battery developer Calibrant Energy.",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Through a strategic partnership with Calibrant Energy ... Aria makes data center loads flexible without any impact on their operations or reliability. By using battery systems and other technologies to reduce grid utilization during specific periods, developers accelerate interconnection approvals by years",
+    "publisher": "Bessemer Venture Partners",
+    "as_of": "2026-06-16",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Bessemer Venture Partners leads Verse’s $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence.",
+    "publisher": "Bessemer Venture Partners"
+   },
+   "owner": {
+    "value": "Bessemer Venture Partners, NVIDIA, Google Ventures, Coatue and Norrsken VC",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Bessemer Venture Partners leads Verse’s $54M Series B ... partner with the entire Verse team for the journey ahead, as well as NVIDIA, Google Ventures, Coatue, Norrsken VC, and more.",
+    "publisher": "Bessemer Venture Partners",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-06",
+    "kind": "Series B",
+    "amount": "USD 54 million",
+    "investors": "led by Bessemer Venture Partners",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Bessemer Venture Partners leads Verse’s $54M Series B ... Published on Jun 16, 2026",
+    "publisher": "Bessemer Venture Partners"
+   }
+  },
+  {
+   "name": "Paces",
+   "role": {
+    "value": "Its software and reports tell developers which sites can get power, land and permits, in days. Nearly 200 renewable, independent power and data center developers use it.",
+    "url": "https://www.paces.com",
+    "said": "Its power, permitting and land analysis draws on 300+ datasets and proprietary insights, is reviewed by in-house experts and arrives in days. Nearly 200 renewable energy, independent power and data center developers rely on Paces to find, evaluate and diligence their projects.",
+    "publisher": "Paces",
+    "as_of": "2026-12-24",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+    "said": "today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator",
+    "publisher": "Paces"
+   },
+   "owner": {
+    "value": "Navitas Capital, Suffolk Technologies, MCJ Collective, Resolute Ventures, Soma Capital and Y Combinator",
+    "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+    "said": "today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator",
+    "publisher": "Paces",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2024-07-24",
+    "kind": "Series A",
+    "amount": "USD 11 million",
+    "investors": "led by Navitas Capital",
+    "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+    "said": "BROOKLYN, N.Y., July 24, 2024 ... today announced the successful completion of its Series A funding round, raising $11 million. This round, led by Navitas Capital, with participation from Suffolk Technologies and MCJ Collective, and existing investors Resolute Ventures, Soma Capital, and Y Combinator",
+    "publisher": "Paces"
+   }
+  },
+  {
+   "name": "Cloverleaf Infrastructure",
+   "role": {
+    "value": "Works with utilities to develop ready-to-build sites with power for companies that build and run data centers. It says it has delivered multiple projects of a gigawatt scale since 2024.",
+    "url": "https://www.cloverleafinfra.com/newsroom/cloverleaf-infrastructure-forms-strategic-partnership-with-nvidia-to-accelerate-data-center-infrastructure-development",
+    "said": "Since its founding in 2024, Cloverleaf has advanced a robust development pipeline and delivered multiple GW-scale projects to customers across North America. ... Cloverleaf Infrastructure is a real estate developer that partners with investors, energy innovators and utilities to deliver high-quality, clean-powered shovel-ready sites for technology companies that build and operate data centers",
+    "publisher": "Cloverleaf Infrastructure",
+    "as_of": "2026-08-21",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.cloverleafinfra.com/newsroom/cloverleaf-infrastructure-forms-strategic-partnership-with-nvidia-to-accelerate-data-center-infrastructure-development",
+    "said": "NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories. ... Cloverleaf was formed in 2024 with an initial investment from Sandbrook Capital and NGP Energy Capital.",
+    "publisher": "Cloverleaf Infrastructure"
+   },
+   "owner": {
+    "value": "Sandbrook Capital, NGP Energy Capital and, with a minority stake, NVIDIA",
+    "url": "https://www.cloverleafinfra.com/newsroom/cloverleaf-infrastructure-forms-strategic-partnership-with-nvidia-to-accelerate-data-center-infrastructure-development",
+    "said": "NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories. ... Cloverleaf was formed in 2024 with an initial investment from Sandbrook Capital and NGP Energy Capital.",
+    "publisher": "Cloverleaf Infrastructure",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-08-21",
+    "kind": "minority investment",
+    "amount": "not disclosed",
+    "investors": "NVIDIA",
+    "url": "https://www.cloverleafinfra.com/newsroom/cloverleaf-infrastructure-forms-strategic-partnership-with-nvidia-to-accelerate-data-center-infrastructure-development",
+    "said": "August 21, 2026 ... NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories.",
+    "publisher": "Cloverleaf Infrastructure"
+   }
+  },
+  {
+   "name": "Lancium",
+   "role": {
+    "value": "Designs, develops and runs gigawatt campuses for AI data centers, with the grid connection, on-site generation and storage. It says 4 GW is under lease and more than 15 GW of powered land is in development.",
+    "url": "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/",
+    "said": "Lancium designs, develops, and operates gigawatt-scale AI data center campuses that integrate grid interconnects, behind-the-meter generation, and storage resources ... Lancium currently has 4 GWs of capacity under lease and a pipeline exceeding 15 GWs of powered land in development.",
+    "publisher": "Lancium",
+    "as_of": "2026-08-24",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/",
+    "said": "NVIDIA has made a strategic investment in Lancium, a Blackstone portfolio company backed by significant investments from funds managed by Blackstone Energy Transition Partners (BETP) and Blackstone Multi-Asset Investing (BXMA)",
+    "publisher": "Lancium"
+   },
+   "owner": {
+    "value": "funds managed by Blackstone (Blackstone Energy Transition Partners and Blackstone Multi-Asset Investing), and NVIDIA",
+    "url": "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/",
+    "said": "NVIDIA has made a strategic investment in Lancium, a Blackstone portfolio company backed by significant investments from funds managed by Blackstone Energy Transition Partners (BETP) and Blackstone Multi-Asset Investing (BXMA)",
+    "publisher": "Lancium",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-08-24",
+    "kind": "strategic investment",
+    "amount": "not disclosed",
+    "investors": "NVIDIA",
+    "url": "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/",
+    "said": "Aug. 24, 2026 ... NVIDIA has made a strategic investment in Lancium, a Blackstone portfolio company backed by significant investments from funds managed by Blackstone Energy Transition Partners (BETP) and Blackstone Multi-Asset Investing (BXMA)",
+    "publisher": "Lancium"
+   }
+  },
+  {
+   "name": "Fermi America",
+   "role": {
+    "value": "Develops Project Matador, a private power campus for AI data centers in the Texas Panhandle. It counts 2.2 GW of current capacity and calls itself pre-revenue and pre-lease; it expects about 17 GW if customers sign.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
+    "said": "it would completely fill our 2.2 gigawatts of current capacity. This gives us growing confidence in our path forward and puts us in strong position to evolve from pre-revenue, pre-lease to the next phase of growth. ... advanced energy and AI ecosystems in the Texas Panhandle. ... delivered behind the meter and on a private grid built and operated on site. Subject to entering into binding customer agreements, the project is expected to ramp to approximately 17 GW",
+    "publisher": "Fermi Inc. (SEC filing)",
+    "as_of": "2026-11-12",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Public",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
+    "said": "Fermi Inc. (NASDAQ/LSE: FRMI), operating as Fermi America",
+    "publisher": "Fermi Inc. (SEC filing)",
+    "ticker": "NASDAQ: FRMI"
+   },
+   "owner": {
+    "applies": false
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   }
+  },
+  {
+   "name": "Giga Energy",
+   "role": {
+    "value": "Holds powered land and builds data centers on it from modules made in its own factories. It says it owns or has exclusive rights to 14 sites a utility has approved, planned to reach 1.2 GW by the end of 2027 and 7.4 GW by the end of 2030.",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "scale manufacturing capacity of its factory-built infrastructure lines. To date, Giga owns or holds exclusive rights to 14 utility-approved powered land sites across the United States, with more than 7 gigawatts ramping up over the next four years: 1.2 gigawatts by the end of 2027, 2.5 gigawatts by the end of 2028, 3.2 gigawatts by the end of 2029 and 7.4 gigawatts by the end of 2030.",
+    "publisher": "Giga Energy",
+    "as_of": "2026-12-09",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV, with participation from Spark, Lowercarbon Capital, Westly Group, Magnetar Capital, Prologis Ventures, Upper90, Uncorrelated Ventures, and Battery Global Advisors (BGA).",
+    "publisher": "Giga Energy"
+   },
+   "owner": {
+    "value": "CIV, Spark, Lowercarbon Capital, Westly Group, Magnetar Capital, Prologis Ventures, Upper90, Uncorrelated Ventures and Battery Global Advisors",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV, with participation from Spark, Lowercarbon Capital, Westly Group, Magnetar Capital, Prologis Ventures, Upper90, Uncorrelated Ventures, and Battery Global Advisors (BGA).",
+    "publisher": "Giga Energy",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-12-09",
+    "kind": "financing that includes an equity round",
+    "amount": "USD 465 million in all; the page does not split equity from debt",
+    "investors": "equity led by CIV",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "December 9, 2026 ... today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV, with participation from Spark, Lowercarbon Capital, Westly Group, Magnetar Capital, Prologis Ventures, Upper90, Uncorrelated Ventures, and Battery Global Advisors (BGA).",
+    "publisher": "Giga Energy"
+   }
+  },
+  {
+   "name": "Cardinal Data Power",
+   "role": {
+    "value": "Develops data center campuses with their own engine-driven power in West Texas and West Virginia. The first, on more than 3,500 acres, is designed for first power in 2027 and about 1 GW in 2029; its tenant has signed a letter of intent, not a lease.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "with a focus on behind-the-meter projects ... across West Texas and West Virginia. ... has entered into a letter of intent for a 750 MW Phase I data center campus. ... reciprocating engine generation capacity ... The West Texas site has access to more than 3,500 acres, with Phase 1 of the campus designed to deliver first power in 2027, ramp to approximately 1 GW of gross capacity in 2029",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "as_of": "2026-07-21",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "Cardinal Data Power, Inc. (“CDP”) (representing an approximately 8% ownership stake), a Hunt Properties affiliated private developer of powered data center campuses",
+    "publisher": "Empery Digital Inc. (SEC filing)"
+   },
+   "owner": {
+    "value": "Hood River Capital Management and Empery Digital (about 8%); founded by the Lyda Hunt Allred and Barbara Crow Hunt families",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "representing an approximately 8% ownership stake ... The Series A capital raise was led by Hood River Capital Management ... CDP was founded by the Lyda Hunt Allred and Barbara Crow Hunt families",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-07",
+    "kind": "Series A",
+    "amount": "about USD 70 million",
+    "investors": "led by Hood River Capital Management; USD 20 million from Empery Digital",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "July 20, 2026 it signed and closed a $20 million preferred equity investment ... This investment was part of an approximately $70 Million Series A financing to support CDP’s inaugural campus in West Texas ... The Series A capital raise was led by Hood River Capital Management and included a number of strategic and financial backers.",
+    "publisher": "Empery Digital Inc. (SEC filing)"
+   }
+  },
+  {
+   "name": "Verrus",
+   "role": {
+    "value": "Develops data centers whose batteries and cooling cut their draw when the grid is strained. It has shown this in a test facility; its first campuses are to come online in 2027 and beyond.",
+    "url": "https://www.verrusdata.com/news/verrus-and-nvidia-partner-to-help-data-centers-respond-when-the-grid-is-under-strain",
+    "said": "PowerFlow manages the batteries and cooling systems that enable the building to run with a reduced energy footprint when the grid is stressed. ... In our test facility, we’ve demonstrated how a request to reduce power at the meter can translate into a power limit on an individual server. ... We plan to deploy these controls as our campuses come online in 2027 and beyond.",
+    "publisher": "Verrus",
+    "as_of": "2026-12-01",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Subsidiary",
+    "url": "https://sidewalkinfra.com/companies",
+    "said": "Today, we operate two such businesses, Everyday Electric and Verrus",
+    "publisher": "Sidewalk Infrastructure Partners"
+   },
+   "owner": {
+    "value": "Sidewalk Infrastructure Partners",
+    "url": "https://sidewalkinfra.com/companies",
+    "said": "SIP has built businesses at the intersection of technology and infrastructure ... Today, we operate two such businesses, Everyday Electric and Verrus",
+    "publisher": "Sidewalk Infrastructure Partners",
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2025-12-11",
+   "what": "Fermi America's first prospective tenant ended its agreement to advance up to USD 150 million of construction cost at Project Matador, of which nothing had been drawn.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fermi America; an unnamed tenant",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390025120940/ea0269377-8k_fermi.htm",
+   "title": "Fermi Inc. Form 8-K, 12 December 2025",
+   "said": "to advance up to $150 million to fund construction costs. No funds have been drawn under the AICA. ... On December 11, 2025, the First Tenant notified the Company that it is terminating the AICA",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Fermi America's first prospective tenant ended its agreement to advance up to USD 150 million of construction cost at Project Matador, of which nothing had been drawn.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390025120940/ea0269377-8k_fermi.htm",
+    "said": "to advance up to $150 million to fund construction costs. No funds have been drawn under the AICA. ... On December 11, 2025, the First Tenant notified the Company that it is terminating the AICA",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-25",
+   "what": "Texas issued the air permits for the west campus of Fermi America's Project Matador and denied a contested hearing.",
+   "kind": "licence or permit",
+   "parties": "Fermi America; Texas Commission on Environmental Quality",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "title": "Fermi Inc. Form 10-Q for the quarter to 30 September 2026",
+   "said": "The petition challenges the February 25, 2026 order of the TCEQ that denied the petitioner’s request for a contested-case hearing and issued Air Quality Permit Nos. 181009, PSDTX1670 and GHGPSDTX254 for the west campus of Project Matador",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "A taxpayers' association sued on 27 March 2026 to reverse the permits; the case has had no substantive activity since 14 May 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+    "said": "On March 27, 2026, Panhandle Taxpayers for Transparency, an association acting through certain of its members, filed a petition for judicial review ... The case was assigned to a presiding judge on May 14, 2026, and there has been no substantive docket activity since that date.",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-23",
+   "what": "NVIDIA and Emerald AI said they work with AES, Constellation, Invenergy, NextEra Energy, Nscale Energy & Power and Vistra on AI data centers that connect sooner by flexing their load and using their own generation.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "NVIDIA; Emerald AI; AES; Constellation; Invenergy; NextEra Energy; Nscale; Vistra",
+   "law": "",
+   "rank": 2,
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-emerald-ai-join-leading-energy-companies-to-pioneer-flexible-ai-factories-as-grid-assets",
+   "title": "NVIDIA and Emerald AI Join Leading Energy Companies",
+   "said": "they are working with AES, Constellation, Invenergy, NextEra Energy, Nscale Energy & Power and Vistra to power and advance a new class of AI factories that connect to the grid faster, generate valuable AI tokens and intelligence, and operate as flexible energy assets that can support the grid. ... the factories can use co-located energy generation and storage as bridge power",
+   "publisher": "NVIDIA",
+   "state": {
+    "is": "final",
+    "what": "NVIDIA and Emerald AI said they work with AES, Constellation, Invenergy, NextEra Energy, Nscale Energy & Power and Vistra on AI data centers that connect sooner by flexing their load and using their own generation.",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-emerald-ai-join-leading-energy-companies-to-pioneer-flexible-ai-factories-as-grid-assets",
+    "said": "they are working with AES, Constellation, Invenergy, NextEra Energy, Nscale Energy & Power and Vistra to power and advance a new class of AI factories that connect to the grid faster, generate valuable AI tokens and intelligence, and operate as flexible energy assets that can support the grid. ... the factories can use co-located energy generation and storage as bridge power",
+    "publisher": "NVIDIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-27",
+   "what": "Crusoe announced a 900 MW campus in Abilene, Texas, for Microsoft, with a 900 MW power plant on site, next to its first Abilene campus.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Crusoe; Microsoft; Lancium",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+   "title": "Crusoe Announces New 900 MW AI Factory Campus in Abilene, Texas",
+   "said": "Supporting large scale AI workloads for Microsoft, the 900 MW site includes two new buildings and an onsite power plant to support grid resilience. ... The 900MW on-site power plant provides dedicated energy",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-15",
+    "what": "Crusoe said it is building the 900 MW data center, on land Lancium owns.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+    "said": "Crusoe recently announced it is currently building a second 900 MW data center on adjacent Lancium-owned land in Abilene.",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-15",
+   "what": "GridCARE closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers.",
+   "kind": "private round or project finance",
+   "parties": "GridCARE; Sutter Hill Ventures; John Doerr; National Grid Partners",
+   "law": "",
+   "rank": 1,
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "title": "FEV participates in GridCARE's $64M Series A",
+   "said": "FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. The oversubscribed round led by Sutter Hill Ventures and John Doerr",
+   "publisher": "Future Energy Ventures",
+   "state": {
+    "is": "final",
+    "what": "GridCARE closed a USD 64 million Series A led by Sutter Hill Ventures and John Doerr, to find spare capacity in the grid for AI data centers.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "FEV participates in GridCARE’s $64 Million Series A with Leading Al and Energy Investors. The oversubscribed round led by Sutter Hill Ventures and John Doerr",
+    "publisher": "Future Energy Ventures"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06",
+   "what": "Verse raised USD 54 million in a Series B led by Bessemer Venture Partners, for software that dispatches batteries at data centers so that they connect sooner.",
+   "kind": "private round or project finance",
+   "parties": "Verse; Bessemer Venture Partners; NVIDIA; Calibrant Energy",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+   "title": "Powering the AI energy revolution with Verse",
+   "said": "Bessemer Venture Partners leads Verse’s $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence. ... Published on Jun 16, 2026",
+   "publisher": "Bessemer Venture Partners",
+   "state": {
+    "is": "final",
+    "what": "Verse raised USD 54 million in a Series B led by Bessemer Venture Partners, for software that dispatches batteries at data centers so that they connect sooner.",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Bessemer Venture Partners leads Verse’s $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence. ... Published on Jun 16, 2026",
+    "publisher": "Bessemer Venture Partners"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-01",
+   "what": "Emerald AI announced its first commercial deployment with NVIDIA's DSX Flex, of several megawatts, with Silicon Valley Power, which gives data centers more grid access in exchange for flexible load.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Emerald AI; NVIDIA; Silicon Valley Power",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.emerald.ai/blog/nvidia-dsx-pilot-framework",
+   "title": "Emerald AI Announces First DSX Flex Deployment",
+   "said": "June 1, 2026 ... Emerald AI announced the first commercial, multi-megawatt deployment of NVIDIA DSX Flex, in partnership with NVIDIA and Silicon Valley Power (SVP) ... offers data centers expanded grid access in exchange for verifiable, dispatchable flexibility",
+   "publisher": "Emerald AI",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-25",
+    "what": "Emerald AI said it had deployed at an entire data center in California that cut its draw at peak strain.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "the company has entered commercial scaling, deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain.",
+    "publisher": "Emerald AI"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-13",
+   "what": "QTS and Lancium announced a data center campus in Hall County, Texas, of more than USD 10 billion, on a campus that Lancium owns and supplies with its electrical works.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "QTS; Lancium",
+   "law": "",
+   "rank": 1,
+   "url": "https://lancium.com/2026/07/13/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
+   "title": "QTS and Lancium Announce Data Center Campus in Hall County, Texas",
+   "said": "today announced a data center campus expected to bring more than $10 billion in capital investment to the region ... As the owner of the campus, Lancium will provide the electrical and civil infrastructure for the site",
+   "publisher": "Lancium",
+   "state": {
+    "is": "still open",
+    "date": "2026-08-28",
+    "what": "The first building pad was graded; the 1 GW grid connection was still going through ERCOT's review.",
+    "url": "https://lancium.com/locations-hall-county/",
+    "said": "Aug 28, 2026: The first building pad is graded and laid out alongside the campus transmission line. ... The Hall County campus is anchored by a 1GW interconnect advancing through ERCOT’s rigorous, formal interconnection review",
+    "publisher": "Lancium"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-14",
+   "what": "Fermi America issued USD 375 million of 5.00% convertible senior notes due 2031.",
+   "kind": "private round or project finance",
+   "parties": "Fermi America",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026078366/ea0298074-8k_fermi.htm",
+   "title": "Fermi Inc. Form 8-K, 15 July 2026",
+   "said": "On July 14, 2026, Fermi Inc., a Texas corporation (the “Company”), consummated the issuance of $375 million aggregate principal amount of its 5.00% convertible senior notes due 2031",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Fermi America issued USD 375 million of 5.00% convertible senior notes due 2031.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026078366/ea0298074-8k_fermi.htm",
+    "said": "On July 14, 2026, Fermi Inc., a Texas corporation (the “Company”), consummated the issuance of $375 million aggregate principal amount of its 5.00% convertible senior notes due 2031",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-15",
+   "what": "Crusoe and Lancium announced a 1.0 GW data center campus on 270 acres in Childress, Texas, for an unnamed hyperscale company: Lancium owns the land and secures the grid connection, Crusoe builds.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Crusoe; Lancium",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+   "title": "Crusoe and Lancium Announce 1.0 Gigawatt AI Data Center Campus in Childress, Texas",
+   "said": "today announced a 1.0 gigawatt (GW) AI data center campus in Childress, Texas. The grid-connected campus spans 270 acres owned by Lancium ... a leading hyperscale technology company. ... Lancium acquires and owns the land, secures the power interconnect",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "still open",
+    "date": "2026-07-15",
+    "what": "Construction was expected to begin in the third quarter of 2026.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+    "said": "Construction is expected to begin in Q3 2026",
+    "publisher": "Crusoe"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-20",
+   "what": "Empery Digital put USD 20 million into Cardinal Data Power for about 8% of it, part of a Series A of about USD 70 million for a power and data center campus in West Texas.",
+   "kind": "private round or project finance",
+   "parties": "Cardinal Data Power; Empery Digital; Hood River Capital Management",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+   "title": "Empery Digital Announces $20 Million Strategic Investment in Cardinal Data Power",
+   "said": "July 20, 2026 it signed and closed a $20 million preferred equity investment ... (representing an approximately 8% ownership stake) ... This investment was part of an approximately $70 Million Series A financing to support CDP’s inaugural campus in West Texas",
+   "publisher": "Empery Digital Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Empery Digital put USD 20 million into Cardinal Data Power for about 8% of it, part of a Series A of about USD 70 million for a power and data center campus in West Texas.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "July 20, 2026 it signed and closed a $20 million preferred equity investment ... (representing an approximately 8% ownership stake) ... This investment was part of an approximately $70 Million Series A financing to support CDP’s inaugural campus in West Texas",
+    "publisher": "Empery Digital Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-21",
+   "what": "Cardinal Data Power was said to have a letter of intent for a 750 MW first phase in West Texas and to have reserved gas engines from a leading maker, for first power in 2027.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Cardinal Data Power; an unnamed tenant",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+   "title": "Empery Digital Announces $20 Million Strategic Investment in Cardinal Data Power",
+   "said": "the Company has entered into a letter of intent for a 750 MW Phase I data center campus. CDP has reserved supply of reciprocating engine generation capacity and services from a leading OEM ... designed to deliver first power in 2027",
+   "publisher": "Empery Digital Inc. (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-25",
+    "what": "The investor said the first phase was now contemplated at 1.3 GW, still for first power in 2027.",
+    "url": "https://ir.emperydigital.com/news-events/press-releases/detail/190/empery-digital-provides-balance-sheet-and-data-center",
+    "said": "phase I now contemplated to be 1.3 GW designed to deliver first power in 2027 and support expansion to more than 5 GW over time.",
+    "publisher": "Empery Digital Inc."
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-09",
+   "what": "Fermi America signed a lease with a subsidiary of TensorWave for a data center to be built at Project Matador.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fermi America; TensorWave",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "title": "Fermi Inc. Form 10-Q for the quarter to 30 September 2026",
+   "said": "On August 9, 2026, Fermi Campus 1 LLC (the “Landlord”), a wholly owned subsidiary of the Company, entered into a Data Center Lease and Services Agreement (the “TensorWave Lease”) with TensorWave TEX1, LLC (the “Tenant”), a subsidiary of TensorWave Inc., for a build-to-suit data center within Project Matador.",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-10",
+    "what": "The closing date of 31 October 2026 passed and the lease was terminated on 10 November 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+    "said": "may extend the October 31, 2026 closing date to no later than December 31, 2026. The closing date passed without extension, and on ... November 10, 2026, the TensorWave Lease was terminated in accordance with its terms.",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-21",
+   "what": "NVIDIA bought a minority stake, of undisclosed size, in Cloverleaf Infrastructure, a developer of powered sites.",
+   "kind": "private round or project finance",
+   "parties": "NVIDIA; Cloverleaf Infrastructure",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.cloverleafinfra.com/newsroom/cloverleaf-infrastructure-forms-strategic-partnership-with-nvidia-to-accelerate-data-center-infrastructure-development",
+   "title": "Cloverleaf Infrastructure Forms Strategic Partnership with NVIDIA",
+   "said": "August 21, 2026 ... NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories.",
+   "publisher": "Cloverleaf Infrastructure",
+   "state": {
+    "is": "final",
+    "what": "NVIDIA bought a minority stake, of undisclosed size, in Cloverleaf Infrastructure, a developer of powered sites.",
+    "url": "https://www.cloverleafinfra.com/newsroom/cloverleaf-infrastructure-forms-strategic-partnership-with-nvidia-to-accelerate-data-center-infrastructure-development",
+    "said": "August 21, 2026 ... NVIDIA made a minority investment in Cloverleaf to further support the build out of AI factories.",
+    "publisher": "Cloverleaf Infrastructure"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-24",
+   "what": "NVIDIA invested an undisclosed sum in Lancium, whose campuses have 4 GW leased and more than 15 GW of powered land in development.",
+   "kind": "private round or project finance",
+   "parties": "NVIDIA; Lancium; Blackstone",
+   "law": "",
+   "rank": 1,
+   "url": "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/",
+   "title": "Lancium Announces Partnership with NVIDIA",
+   "said": "NVIDIA has made a strategic investment in Lancium ... Lancium’s AI factory campuses, representing 4 gigawatts of leased capacity and a development pipeline exceeding 15 gigawatts of powered land",
+   "publisher": "Lancium",
+   "state": {
+    "is": "final",
+    "what": "NVIDIA invested an undisclosed sum in Lancium, whose campuses have 4 GW leased and more than 15 GW of powered land in development.",
+    "url": "https://lancium.com/2026/08/24/lancium-announces-partnership-with-nvidia-to-advance-gigawatt-scale-ai-factory-development-across-its-15-gw-portfolio/",
+    "said": "NVIDIA has made a strategic investment in Lancium ... Lancium’s AI factory campuses, representing 4 gigawatts of leased capacity and a development pipeline exceeding 15 gigawatts of powered land",
+    "publisher": "Lancium"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-25",
+   "what": "Emerald AI raised USD 150 million in a Series A co-led by Energize Capital and DCVC, at a valuation of USD 1.05 billion.",
+   "kind": "private round or project finance",
+   "parties": "Emerald AI; Energize Capital; DCVC; NVIDIA",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "title": "Emerald AI Raises $150M Series A at $1.05B Valuation",
+   "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+   "publisher": "Emerald AI",
+   "state": {
+    "is": "final",
+    "what": "Emerald AI raised USD 150 million in a Series A co-led by Energize Capital and DCVC, at a valuation of USD 1.05 billion.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+    "publisher": "Emerald AI"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-08",
+   "what": "Oregon's governor told state agencies to pause unapproved requests for state land for data centers, after stopping the sale of about 32 acres at the Mill Creek Corporate Center in Salem for a proposed one.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "State of Oregon",
+   "law": "",
+   "rank": 2,
+   "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-pauses-work-on-requests-for-state-land-to-support-new-data-centers",
+   "title": "Governor Kotek Pauses Work on Requests for State Land to Support New Data Centers",
+   "said": "Governor Tina Kotek directed every state agency to immediately pause unapproved requests for easements, rights-of-way, leases, rentals, land-use permits, and sales or transfers of state-owned property for data center projects. ... the Governor’s decision to stop the planned sale of state land for approximately 32 acres at the Mill Creek Corporate Center in Salem for a proposed data center project.",
+   "publisher": "State of Oregon",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-08",
+    "what": "The pause runs through 1 July 2027 unless statewide action directs otherwise.",
+    "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-pauses-work-on-requests-for-state-land-to-support-new-data-centers",
+    "said": "The pause remains in effect through July 1, 2027, or until statewide action from the Governor’s Office or the Legislature directs otherwise.",
+    "publisher": "State of Oregon"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-21",
+   "what": "NVIDIA said Southern California Edison used ThinkLabs AI's software to cut the study of one grid connection request from 30 to 45 days to two minutes.",
+   "kind": "record or published count",
+   "parties": "ThinkLabs AI; Southern California Edison; NVIDIA",
+   "law": "",
+   "rank": 1,
+   "url": "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai/",
+   "title": "5 Companies Using NVIDIA AI for Clean Energy",
+   "said": "September 21, 2026 ... Southern California Edison used ThinkLabs software to reduce the time required to evaluate each grid interconnection application from 30-45 days to just two minutes.",
+   "publisher": "NVIDIA",
+   "state": {
+    "is": "final",
+    "what": "NVIDIA said Southern California Edison used ThinkLabs AI's software to cut the study of one grid connection request from 30 to 45 days to two minutes.",
+    "url": "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai/",
+    "said": "September 21, 2026 ... Southern California Edison used ThinkLabs software to reduce the time required to evaluate each grid interconnection application from 30-45 days to just two minutes.",
+    "publisher": "NVIDIA"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-08",
+   "what": "Camus Energy and Black & Veatch agreed to work together on connecting data centers to the transmission grid with flexible limits.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Camus Energy; Black & Veatch",
+   "law": "",
+   "rank": 3,
+   "url": "https://www.camus.energy/press-releases/camus-energy-and-black-veatch-collaborate-to-advance-flexible-interconnection-adoption",
+   "title": "Camus Energy and Black & Veatch Collaborate to Advance Flexible Interconnection Adoption",
+   "said": "October 8, 2026 ... today announced a collaboration with Black & Veatch, a global engineering, procurement, consulting and construction company, to enable the flexible interconnection of data centers to the power grid.",
+   "publisher": "Camus Energy",
+   "state": {
+    "is": "final",
+    "what": "Camus Energy and Black & Veatch agreed to work together on connecting data centers to the transmission grid with flexible limits.",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-black-veatch-collaborate-to-advance-flexible-interconnection-adoption",
+    "said": "October 8, 2026 ... today announced a collaboration with Black & Veatch, a global engineering, procurement, consulting and construction company, to enable the flexible interconnection of data centers to the power grid.",
+    "publisher": "Camus Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-16",
+   "what": "Lenders to Fermi America dropped the requirement that it sign a lease or offtake for 400 MW by 10 November 2026; it paid amendment fees of USD 25 million.",
+   "kind": "private round or project finance",
+   "parties": "Fermi America; MUFG Bank",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026109980/ea0308831-8k_fermi.htm",
+   "title": "Fermi Inc. Form 8-K, 16 October 2026",
+   "said": "the Amendment eliminates the covenant requiring the Company to enter into a lease or offtake arrangement for 400 MW on the Project Matador site ... the Company paid amendment fees totaling $25 million.",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Lenders to Fermi America dropped the requirement that it sign a lease or offtake for 400 MW by 10 November 2026; it paid amendment fees of USD 25 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026109980/ea0308831-8k_fermi.htm",
+    "said": "the Amendment eliminates the covenant requiring the Company to enter into a lease or offtake arrangement for 400 MW on the Project Matador site ... the Company paid amendment fees totaling $25 million.",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-21",
+   "what": "Emerald AI, NVIDIA and Nscale cut the power of a set of AI server racks in Iceland by about 25% for 30 minutes on request.",
+   "kind": "record or published count",
+   "parties": "Emerald AI; NVIDIA; Nscale",
+   "law": "",
+   "rank": 3,
+   "url": "https://www.emerald.ai/blog/emeraldai-nvidia-nscale-demonstrate-grid-responsive-ai-demo-iceland",
+   "title": "Emerald AI Integrates with NVIDIA DSX and Demonstrates Power-Flexible AI Computing in Iceland",
+   "said": "at Nscale’s AI factory in Iceland. ... reduced the power use of the AI server racks under test by about 25%, held that reduction for 30 minutes and then returned to normal operation.",
+   "publisher": "Emerald AI",
+   "state": {
+    "is": "final",
+    "what": "Emerald AI, NVIDIA and Nscale cut the power of a set of AI server racks in Iceland by about 25% for 30 minutes on request.",
+    "url": "https://www.emerald.ai/blog/emeraldai-nvidia-nscale-demonstrate-grid-responsive-ai-demo-iceland",
+    "said": "at Nscale’s AI factory in Iceland. ... reduced the power use of the AI server racks under test by about 25%, held that reduction for 30 minutes and then returned to normal operation.",
+    "publisher": "Emerald AI"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11",
+   "what": "Giga Energy's own fact page counted 258 MW of sites operational against 7 GW of power capacity it calls available.",
+   "kind": "record or published count",
+   "parties": "Giga Energy",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.gigaenergy.com/about",
+   "title": "About Giga Energy (last updated November 2026)",
+   "said": "Available power capacity 7 GW ... Sites operational 258 MW ... Last updated: November 2026.",
+   "publisher": "Giga Energy",
+   "state": {
+    "is": "final",
+    "what": "Giga Energy's own fact page counted 258 MW of sites operational against 7 GW of power capacity it calls available.",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "Available power capacity 7 GW ... Sites operational 258 MW ... Last updated: November 2026.",
+    "publisher": "Giga Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-04",
+   "what": "Lambda announced a USD 33.1 billion data center campus in Lowndes County, Alabama, on a site that Cloverleaf Infrastructure made ready.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Lambda; Cloverleaf Infrastructure; Alabama Power",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.cloverleafinfra.com/newsroom/lambda-to-build-new-data-center-in-lowndes-county-alabama-investing-more-than-33-billion-in-state",
+   "title": "Lambda to Build New Data Center in Lowndes County, Alabama",
+   "said": "today announced plans to build a large-scale data center campus in Lowndes County, Alabama. The proposed Red Clay Technology Center Campus, readied for development by Cloverleaf Infrastructure, represents an estimated $33.1 billion investment in Alabama",
+   "publisher": "Cloverleaf Infrastructure",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-04",
+    "what": "Supply from Alabama Power awaits regulatory approval; construction is expected to begin in the first quarter of 2027.",
+    "url": "https://www.cloverleafinfra.com/newsroom/lambda-to-build-new-data-center-in-lowndes-county-alabama-investing-more-than-33-billion-in-state",
+    "said": "The project will be powered by Alabama Power, pending regulatory approval, and is expected to begin construction in the first quarter of 2027",
+    "publisher": "Cloverleaf Infrastructure"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-10",
+   "what": "An unnamed investment-grade hyperscaler signed a non-binding letter of intent with Fermi America for about 600 MW of powered land, with a USD 200 million prepayment agreement ahead of any lease.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fermi America; an unnamed hyperscaler",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "title": "Fermi Inc. Form 10-Q for the quarter to 30 September 2026",
+   "said": "On November 10, 2026, the Company entered into a non-binding letter of intent with an investment-grade hyperscaler (the “IG Tenant”) for the delivery of approximately 600 megawatts (“MW”) of powered land ... These financial and development commitments include (i) a $200 million prepayment agreement and (ii) a $15 million early construction and site development agreement.",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-23",
+    "what": "Fermi said the amounts due under the customer prepayment agreement had been funded to it.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm",
+    "said": "the obligations under the customer prepay agreement discussed on its previous earnings call have been fulfilled, and the amounts due thereunder have been funded to the Company.",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Fermi America's filing says Texas Tech University may end its ground lease if no notice to proceed is received by 31 December 2026, which needs a signed lease with a first tenant for at least 200 MW.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fermi America; Texas Tech University System",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "title": "Fermi Inc. Form 10-Q for the quarter to 30 September 2026",
+   "said": "the Company must receive a notice to proceed from TTU by December 31, 2026, and TTU may terminate the lease if the notice is not received by that date. Issuance of the notice to proceed is conditioned on, among other things, the Company’s execution of a lease with a Phase 1 tenant for not less than 200 MW of capacity at Project Matador",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-12",
+    "what": "Fermi named, among its risks, receiving the notice by 31 December 2026 or an extension of that deadline.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+    "said": "our ability to receive the notice to proceed under our ground lease with Texas Tech University System by December 31, 2026, or to obtain an extension of that deadline, and its right to terminate the lease if we do not",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Fermi America estimated the time from its investment decision to power by turbine: 8 months for three GE Vernova FR6B units (116 MW), 15 months for six Siemens SGT-800 (296 MW) and 22 months for three Siemens SGT6-5000F (728 MW).",
+   "kind": "record or published count",
+   "parties": "Fermi America",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+   "title": "Fermi Inc. investor presentation, 12 November 2026",
+   "said": "SGT6-5000F GE TM2500 Siemens SGT-800 GE Vernova FR6B Asset ... Status 3 7 (1) 6 3 Number of Units 22 months(3) 2 months(2) 15 months 8 months Time to Power4 728 MW | 1,042 MW 126 MW | N/A 296 MW | 396 MW 116 MW | N/A Total Capacity Simple | Combined Cycle ... 4.Estimated from FID / Contractor effective start",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Fermi America estimated the time from its investment decision to power by turbine: 8 months for three GE Vernova FR6B units (116 MW), 15 months for six Siemens SGT-800 (296 MW) and 22 months for three Siemens SGT6-5000F (728 MW).",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+    "said": "SGT6-5000F GE TM2500 Siemens SGT-800 GE Vernova FR6B Asset ... Status 3 7 (1) 6 3 Number of Units 22 months(3) 2 months(2) 15 months 8 months Time to Power4 728 MW | 1,042 MW 126 MW | N/A 296 MW | 396 MW 116 MW | N/A Total Capacity Simple | Combined Cycle ... 4.Estimated from FID / Contractor effective start",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Fermi America put the cost to build a megawatt of gross power, from market deals, at USD 3.9 to 5.1 million for powered land with power, USD 5.1 to 6.6 million for a powered shell and USD 12.1 to 15.0 million for a turnkey data center.",
+   "kind": "record or published count",
+   "parties": "Fermi America",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+   "title": "Fermi Inc. investor presentation, 12 November 2026",
+   "said": "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... Ranges are based on recent market deals and industry benchmarks ... $3.9–5.1M/MW Powered Land+ $5.1–6.6M/MW Powered Shell $12.1–15.0M/MW Turnkey",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Fermi America put the cost to build a megawatt of gross power, from market deals, at USD 3.9 to 5.1 million for powered land with power, USD 5.1 to 6.6 million for a powered shell and USD 12.1 to 15.0 million for a turnkey data center.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+    "said": "Cost to build, $M per MW of gross power Powered Land+ Powered Shell Turnkey ... Ranges are based on recent market deals and industry benchmarks ... $3.9–5.1M/MW Powered Land+ $5.1–6.6M/MW Powered Shell $12.1–15.0M/MW Turnkey",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Fermi America's 2.2 GW of capacity counts 200 MW from the utility Xcel Energy and six turbines on order for delivery in 2028, against air permits issued for 6 GW.",
+   "kind": "record or published count",
+   "parties": "Fermi America; Xcel Energy",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+   "title": "Fermi Inc. investor presentation, 12 November 2026",
+   "said": "6 GW Air Permit Issued by TCEQ ... 2.2 GW Total Capacity ... Includes 200MW of power from Xcel Energy and six SGT-800 turbines on order and expected to be delivered in 2028.",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Fermi America's 2.2 GW of capacity counts 200 MW from the utility Xcel Energy and six turbines on order for delivery in 2028, against air permits issued for 6 GW.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+    "said": "6 GW Air Permit Issued by TCEQ ... 2.2 GW Total Capacity ... Includes 200MW of power from Xcel Energy and six SGT-800 turbines on order and expected to be delivered in 2028.",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Fermi America planned to have 600 MW of its own power to sell at the end of 2027, all reserved, 1,332 MW at the end of 2028 and 2,000 MW at the end of 2029.",
+   "kind": "record or published count",
+   "parties": "Fermi America",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+   "title": "Fermi Inc. investor presentation, 12 November 2026",
+   "said": "Fermi Power is total sellable power at year end at elevation. ... 2027 Fermi Power · 600 MW Additional Power 600 · Reserved ... 2028 Fermi Power · 1,332 MW ... 2029 Fermi Power · 2,000 MW",
+   "publisher": "Fermi Inc. (SEC filing)",
+   "state": {
+    "is": "final",
+    "what": "Fermi America planned to have 600 MW of its own power to sell at the end of 2027, all reserved, 1,332 MW at the end of 2028 and 2,000 MW at the end of 2029.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+    "said": "Fermi Power is total sellable power at year end at elevation. ... 2027 Fermi Power · 600 MW Additional Power 600 · Reserved ... 2028 Fermi Power · 1,332 MW ... 2029 Fermi Power · 2,000 MW",
+    "publisher": "Fermi Inc. (SEC filing)"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-17",
+   "what": "Giga Energy signed a 10-year lease of USD 1 billion with an unnamed AI cloud company for Project Clay, a 60 MW data center in Hunt County, Texas: about USD 16.7 million a megawatt over the term (computed).",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Giga Energy; an unnamed AI cloud company",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.gigaenergy.com/news/giga-news-hunt-county-deal",
+   "title": "Giga Energy Inks 10-Year, $1B Lease on Project Clay",
+   "said": "Giga Energy Inks 10-Year, $1B Lease on Project Clay, a 60MW AI Data Center in Hunt County, TX ... today announced a $1 billion lease agreement with an undisclosed U.S.-based AI cloud provider. Giga broke ground in July on Project Clay",
+   "publisher": "Giga Energy",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-17",
+    "what": "Ground was broken in July 2026; the campus is due to be ready in spring 2027.",
+    "url": "https://www.gigaenergy.com/news/giga-news-hunt-county-deal",
+    "said": "Giga broke ground in July on Project Clay ... The data center campus will be ready for service in spring 2027.",
+    "publisher": "Giga Energy"
+   },
+   "computed": [
+    {
+     "figure": "16.7",
+     "how": "1000 / 60"
+    }
+   ]
+  },
+  {
+   "gap": "",
+   "date": "2026-12-01",
+   "what": "Verrus and NVIDIA linked the control of a data center's batteries and cooling to its servers, shown in a test facility, to cut the site's draw when a utility asks.",
+   "kind": "record or published count",
+   "parties": "Verrus; NVIDIA",
+   "law": "",
+   "rank": 3,
+   "url": "https://www.verrusdata.com/news/verrus-and-nvidia-partner-to-help-data-centers-respond-when-the-grid-is-under-strain",
+   "title": "Verrus and NVIDIA partner to help data centers respond when the grid is under strain",
+   "said": "December 1, 2026 ... Verrus is working with NVIDIA to connect two parts of a data center that usually make power decisions separately. PowerFlow manages the batteries and cooling systems ... In our data center test facility, we’ve sent power targets from PowerFlow",
+   "publisher": "Verrus",
+   "state": {
+    "is": "final",
+    "what": "Verrus and NVIDIA linked the control of a data center's batteries and cooling to its servers, shown in a test facility, to cut the site's draw when a utility asks.",
+    "url": "https://www.verrusdata.com/news/verrus-and-nvidia-partner-to-help-data-centers-respond-when-the-grid-is-under-strain",
+    "said": "December 1, 2026 ... Verrus is working with NVIDIA to connect two parts of a data center that usually make power decisions separately. PowerFlow manages the batteries and cooling systems ... In our data center test facility, we’ve sent power targets from PowerFlow",
+    "publisher": "Verrus"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-09",
+   "what": "Giga Energy raised USD 465 million, with an equity round led by CIV, to build data centers on its own powered land.",
+   "kind": "private round or project finance",
+   "parties": "Giga Energy; CIV",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "title": "Giga Energy Raises $465M",
+   "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV, with participation from Spark, Lowercarbon Capital, Westly Group, Magnetar Capital, Prologis Ventures, Upper90, Uncorrelated Ventures, and Battery Global Advisors (BGA).",
+   "publisher": "Giga Energy",
+   "state": {
+    "is": "final",
+    "what": "Giga Energy raised USD 465 million, with an equity round led by CIV, to build data centers on its own powered land.",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV, with participation from Spark, Lowercarbon Capital, Westly Group, Magnetar Capital, Prologis Ventures, Upper90, Uncorrelated Ventures, and Battery Global Advisors (BGA).",
+    "publisher": "Giga Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-15",
+   "what": "PPL widened its work with Camus Energy to flexible grid connections for large customers, data centers among them.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Camus Energy; PPL Corporation",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+   "title": "Camus Energy and PPL Corporation Expand Partnership",
+   "said": "December 15, 2026 ... today announced an expansion of its partnership with PPL Corporation (NYSE: PPL), a leading U.S. energy company, to include flexible interconnection capabilities designed to help utilities accommodate growing electricity demand, including from data centers",
+   "publisher": "Camus Energy",
+   "state": {
+    "is": "final",
+    "what": "PPL widened its work with Camus Energy to flexible grid connections for large customers, data centers among them.",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+    "said": "December 15, 2026 ... today announced an expansion of its partnership with PPL Corporation (NYSE: PPL), a leading U.S. energy company, to include flexible interconnection capabilities designed to help utilities accommodate growing electricity demand, including from data centers",
+    "publisher": "Camus Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-17",
+   "what": "Duquesne Light and ThinkLabs AI finished a first phase in which connection requests on six feeders were screened in under 60 seconds each.",
+   "kind": "record or published count",
+   "parties": "ThinkLabs AI; Duquesne Light Company",
+   "law": "",
+   "rank": 2,
+   "url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
+   "title": "Duquesne Light Company and ThinkLabs are screening interconnection requests in minutes, not hours",
+   "said": "December 17, 2026 ... On six DLC feeders, interconnection requests were screened across all 8,760 hours of the year. ... Base case to screened violations in under 60 seconds.",
+   "publisher": "ThinkLabs AI",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-17",
+    "what": "A second phase is planned, in which the utility's engineers sign off every study.",
+    "url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
+    "said": "Phase 2 plans to take each request from model to report, with DLC engineers signing off every study.",
+    "publisher": "ThinkLabs AI"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.gridcare.ai",
+   "why": "named in the task as shut to our reader; not asked"
+  },
+  {
+   "url": "https://www.tract.com",
+   "why": "robots file cannot be read (403)"
+  },
+  {
+   "url": "https://www.tractcapital.com",
+   "why": "robots file cannot be read (403)"
+  },
+  {
+   "url": "https://www.fleetdatacenters.com",
+   "why": "robots file cannot be read (403)"
+  },
+  {
+   "url": "https://www.verse.inc",
+   "why": "robots file shuts claudebot out by name"
+  },
+  {
+   "url": "https://www.energyimpactpartners.com/news",
+   "why": "robots file shuts claudebot out by name"
+  },
+  {
+   "url": "https://investors.portlandgeneral.com",
+   "why": "robots file cannot be read (403)"
+  },
+  {
+   "url": "https://www.cityofsalem.net",
+   "why": "robots file cannot be read (403)"
+  },
+  {
+   "url": "https://oaklineatmillcreek.com",
+   "why": "robots file cannot be read (403)"
+  },
+  {
+   "url": "https://www.gunder.com",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://halcyon.io",
+   "why": "its terms bar tools, as the task says; not asked"
+  }
+ ]
+}
