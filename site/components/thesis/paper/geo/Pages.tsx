@@ -2,7 +2,7 @@
 // words are data/thesis/next-generation-geothermal.pages.json; the figures come from the thesis's own data files; the
 // profiles, the beliefs and the references are the thesis's own text (lib/thesis/reportmd.ts, readThesis).
 import { Fragment, type ReactNode } from "react";
-import { Plate } from "@/components/news/News";
+import { Key, Plate } from "@/components/news/News";
 import { plain, type Card, type Held, type ReportText } from "@/lib/thesis/reportmd";
 import data from "@/data/thesis/next-generation-geothermal.data.json";
 import type words from "@/data/thesis/next-generation-geothermal.pages.json";
@@ -122,7 +122,7 @@ export function Return({ w }: P) {
   return (
     <>
       <Opening head={x.head} deck={x.deck} />
-      <Plate id="returns" head title={x.title} unit={x.unit} colors={x} source={<Src s={x.source} />}><Spans lo={-5} hi={17} ticks={[-4, 0, 4, 8, 12, 16]} unit="%" ends={["15 years", "30 years"]} marks={[{ v: data.unit_cover[1].rate_percent, say: x.mark }]} of={x.rows.map(([c, name, note]) => ({ name, note, lanes: [{ name: x.lanes[0], c: "red", a: irr(c, 15, 7000), b: irr(c, 30, 7000) }, { name: x.lanes[1], c: "ink", a: irr(c, 15, 5500), b: irr(c, 30, 5500) }] }))} /></Plate>
+      <Plate id="returns" head title={x.title} unit={x.unit} colors={x} source={<Src s={x.source} />}><Spans lo={-5} hi={17} ticks={[-4, 0, 4, 8, 12, 16]} unit="%" ends={["15 years", "30 years"]} marks={[{ v: data.unit_cover[1].rate_percent, say: x.mark }]} of={x.rows.map(([c, name, note], i) => ({ name, note, part: x.parts[i], lanes: [{ name: x.lanes[0], c: "red", a: irr(c, 15, 7000), b: irr(c, 30, 7000) }, { name: x.lanes[1], c: "ink", a: irr(c, 15, 5500), b: irr(c, 30, 5500) }] }))} /></Plate>
       <Band><Wide head={x.terms.head} text={x.terms.text} /><TermsOf words={x.terms.words as TermsWords} loan={data.unit_cover[1].rate_percent} /></Band>
       <Band><Wide head={y.head} text={y.text} /><Plate id="back" title={y.title} unit={y.unit} colors={y} source={<Src s={y.source} />}><OneKw sale={y.sums[0]} run={y.sums[1]} credit={y.sums[2]} cases={[]} words={y} /></Plate></Band>
       <Band><Wide head={k.head} text={k.text} /><Plate id="cover" title={k.title} unit={k.unit} colors={k} source={<Src s={k.source} />}><Spans lo={0.6} hi={1.6} ticks={[0.8, 1.2, 1.6]} unit="" ends={k.ends as [string, string]} marks={k.marks.map(([v, say]) => ({ v: Number(v), say: String(say) }))} of={data.unit_cover.map((q, i) => ({ name: k.rows[i][0], note: k.rows[i][1], lanes: [{ name: k.rows[i][0], c: i ? "ink" : "red", a: q.cover_in_year_1, b: q.cover_in_year_15_if_revenue_falls_2_percent_a_year }] }))} /></Plate></Band>
@@ -194,7 +194,7 @@ export function Investors({ w }: P) {
   return (
     <>
       <Opening head={v.head} deck={v.deck} />
-      <Plate id="matrix" head title={v.title} unit={v.unit} colors={v} source={<Src s={v.source} />}><List pub={false} /><h3 className="smallhead" style={{ margin: "30px 0 12px" }}>{v.publicHead}</h3><List pub /></Plate>
+      <Plate id="matrix" head title={v.title} unit={v.unit} colors={v} source={<Src s={v.source} />}><List pub={false} /><h3 className="smallhead" style={{ margin: "30px 0 4px" }}>{v.publicHead}</h3><Key of={v.publicLegend} /><List pub /></Plate>
       <Band><div className="cols ruled c-444">{v.text.map(([h, t]) => <Story key={h} head={h} text={t} />)}</div><p className="note" style={{ marginTop: 18 }}>{v.floor}</p></Band>
     </>
   );

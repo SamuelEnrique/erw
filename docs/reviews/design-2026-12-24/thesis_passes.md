@@ -412,3 +412,20 @@ Not mended, with the reason: no name or address on the landing page (Samuel's to
 
 The machine-made reader's strongest open complaint was the gray line under nearly every geothermal chart ("Red is Fervo. Filled is money, the outline is power still to come, and black is what runs"). Seventeen charts there, and two of LNG's, have a key of
 swatches in its place; six more label themselves, so the sentence is simply gone. Seven headlines that broke on a full stop are one sentence each. Nine beliefs that were notes ("Contracts carry dates and damages") are sentences, each with the marks it had.
+
+## Pass 8: geothermal, read again (sessions 44058 to 44061, 16:41 to 17:10 UTC)
+
+Three fresh readers, each alone, of the geothermal pages only (`readers/s8_*.md`): venture partner 7, design director 7 (7.5 at the desk, 7 on a phone), machine-made reader 7. The scores fell for the first two because they checked more: they compared the headlines with the
+text under them. Before: `stills/geothermal/pass9-*.jpg`. After: `stills/geothermal/pass10-*.jpg`.
+
+The three worst:
+
+1. **Headlines and notes that said more than the thesis does.** "No year of output" is "no year of output published yet". The days of a well fell before its stated cost rose, not after. The cash Fervo lacks is worked out at its target and at today's cost, and both are given. The return's
+   headline opens "If its wells hold". Coso's three sizes, the loan's gigawatt, its 15 years and its margin, the suit that came after the quarter's report: each was set beside the thesis's text again and corrected.
+2. **Pages that opened on the wrong thing.** Companies opens on the table of who raised what, and the places come after. Beliefs opens on its two tests. Buyers is two groups, contracts and lesser papers, with Google's 396 MW first. The sixteen of First check stand in a frame with their names.
+3. **Sources a reader could not read.** Ninety-nine sources whose title was a file name or a code have the title of their page. A date is in words and is said once, and so is a publisher. Lines that ended on a comma or on "method at" end properly.
+
+After the readers: the six cases of a kilowatt's return are in two parts, "If the output holds" and "If something goes wrong"; the list of public money has its own key; on a phone the three names under First check's strip stand one over the other.
+
+Not mended, with the reason: the ladder of wells draws depth under a headline about days, because no source gives days for every well; the values on Exit follow the prices, because the share count changed between them and that is the point; a headline at the left with its text at the
+right is the form of most bands, and a different form for its own sake would be decoration.

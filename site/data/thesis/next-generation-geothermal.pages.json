@@ -713,7 +713,7 @@
       ]
     ],
     "floor": "The list is a minimum: some rounds name no investor where we could read them, and a Form D never does.",
-    "publicNote": "Filled: named by the agency's own page. Outlined: named only by a company's page."
+    "publicLegend": [["ink", "Named by the agency's own page"], ["line", "Named only by a company's page"]]
   },
   "startups": {
     "head": "Nineteen of the 36 companies publish a sum they have raised",
@@ -1570,6 +1570,7 @@
       "At USD 7,000",
       "At USD 5,500"
     ],
+    "parts": ["If the output holds", "", "", "If something goes wrong", "", ""],
     "rows": [
       [
         "1 no decline, no credit",
