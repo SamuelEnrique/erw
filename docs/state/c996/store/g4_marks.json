@@ -1,0 +1,252 @@
+{
+ "by": "r4",
+ "day": "2026-12-24",
+ "marks": [
+  {
+   "id": "Critical Energy|place",
+   "mark": "right",
+   "reason": "note: the writer says only 'I'm an investor at humba ventures'; the page does not say Humba Ventures holds a stake in Critical. The company's home page lists this essay under Updates (10.09.25). None of the three company pages on my sheet names a head office.",
+   "found": "In early August, inside a nondescript warehouse on the industrial edge of Los Angeles, Spencer Jackson and his team spun up a power plant."
+  },
+  {
+   "id": "Critical Energy|founded",
+   "mark": "right",
+   "reason": "",
+   "found": "Spencer Jackson founded Critical Energy in 2024 to accelerate the deployment of modular power plants"
+  },
+  {
+   "id": "Critical Energy|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "Founder & CEO Spencer Jackson [...] Spencer Jackson founded Critical Energy in 2024"
+  },
+  {
+   "id": "Critical Energy|problem",
+   "mark": "wrong",
+   "reason": "The home page does not say a geothermal plant is built on site as a one-off; that is in the Humba Ventures essay ('every geothermal project was a one-off', 'welded and assembled on-site'), not here. The home page says only: installed in weeks, not years; installation in as little as two weeks, compared to years for conventional plants; standardized hardware and factory manufacturing drive significantly lower construction costs. It also names waste heat beside geothermal.",
+   "found": "Factory-built modules enable on-site installation in as little as two weeks, compared to years for conventional plants [...] Standardized hardware and factory manufacturing drive significantly lower construction costs"
+  },
+  {
+   "id": "Critical Energy|solution",
+   "mark": "right",
+   "reason": "note: the page gives the 5000M range as '190-330 C and beyond' (higher temperatures through a thermal oil loop).",
+   "found": "Apex is a family of factory-built, multi-megawatt ORC power units in shipping containers [...] Apex 2500L Net power output 2.5 MW Inlet brine temperature 120-190 C [...] Apex 5000M Net power output 5 MW Inlet brine temperature 190-330 C and beyond [...] has already generated over 50 kW in testing."
+  },
+  {
+   "id": "Critical Energy|status",
+   "mark": "right",
+   "reason": "stale: the essay is of 9 October 2025. The company's own pages read today show later things: its product page now offers Apex units of 2.5 MW and 5 MW net, and its home page lists updates of 18 June 2026 (an investment by MaC Venture Capital; a press line of a 22 million dollar raise) and 16 July 2026. Also: the page does not say Humba Ventures holds a stake in Critical, only that the writer is 'an investor at humba ventures'.",
+   "found": "In early August [...] a compact 50-kilowatt turbine rig, packed into a shipping container [...] Its next goal is to scale the 50 kilowatt turbine into a 2-megawatt modular unit"
+  },
+  {
+   "id": "Critical Energy|us_work",
+   "mark": "right",
+   "reason": "note: the page does not say Humba Ventures holds a stake in Critical, only that the writer is 'an investor at humba ventures'. No customer or site is named on the pages on my sheet.",
+   "found": "inside a nondescript warehouse on the industrial edge of Los Angeles, Spencer Jackson and his team spun up a power plant. It was a compact 50-kilowatt turbine rig, packed into a shipping container, that they designed and built from scratch."
+  },
+  {
+   "id": "Ignis Energy|place",
+   "mark": "right",
+   "reason": "",
+   "found": "HQ Houston, TX (Delaware C Corp)"
+  },
+  {
+   "id": "Ignis Energy|founded",
+   "mark": "right",
+   "reason": "",
+   "found": "Founded 2021"
+  },
+  {
+   "id": "Ignis Energy|problem",
+   "mark": "wrong",
+   "reason": "The page says a project cannot be scaled without proven heat; it does not say a project cannot be financed until then, nor call exploration the risky first step. Its words: 'Without proven heat in the ground, there's nothing to scale. Ignis finds it, proves it, and produces it', and the company 'specializes in locating, de-risking, and delivering commercially viable geothermal power'. The financing sense is on the company's home page (bankable, stage-gated capital), not on this one.",
+   "found": "Without proven heat in the ground, there's nothing to scale. Ignis finds it, proves it, and produces it."
+  },
+  {
+   "id": "Ignis Energy|solution",
+   "mark": "right",
+   "reason": "note: the home page says the engine screened acres and 'drove selection of all drill-ready targets'; the word leases is not on this page (the Series A page of 10 June 2025 says the system 'improved lease targeting').",
+   "found": "Proprietary AI/ML prospecting engine: 775M+ acres screened, 1,233 MT stations completed, 4 drill-ready assets advanced in 2025 [...] deploys capital only after milestone validation [...] targeting One Giga Watt of documented producible geothermal reserves by 2030"
+  },
+  {
+   "id": "Ignis Energy|status",
+   "mark": "right",
+   "reason": "note: the page is dated 16 September 2026 yet says the first well spudded on 25 September 2026 (the page's own inconsistency). The page does not itself say that no plant is in service.",
+   "found": "has started temperature-gradient drilling at its Weepah Hills geothermal project in Esmeralda County, Nevada [...] The program covers five temperature-gradient wells [...] The first well is complete and the second is drilling. [...] confirmation well [...] expected around the turn of the year."
+  },
+  {
+   "id": "Ignis Energy|us_work",
+   "mark": "right",
+   "reason": "note: the Department of Energy's own list (read for other cells) names GeoAlaska LLC of Anchorage as the holder of the Mt. Augustine confirmation well; Ignis's Series A page calls GeoAlaska its regional partner.",
+   "found": "September 22, 2026 Our Mount Augustine project in Alaska has been selected by the U.S. Department of Energy to drill a geothermal confirmation well. [...] a federal geothermal lease by the Bureau of Land Management covering 1,040 acres in Dona Ana County, New Mexico"
+  },
+  {
+   "id": "Ignis Energy|round1",
+   "mark": "right",
+   "reason": "note: the page gives alfa8 as the lead of the initial close of February and names the four investors as in that close, with 'several private investors and family offices' unnamed; the final close is 'from a global consortium of investors'.",
+   "found": "HOUSTON, June 10, 2025 [...] announced the final close of its Series A funding round, securing $13.6 million [...] the initial close announced in February, which was led by sustainable energy investor alfa8 and included drilling contractor Nabors Industries, [...] The Twynam Group, GEOLOG"
+  },
+  {
+   "id": "Quidnet Energy|place",
+   "mark": "right",
+   "reason": "",
+   "found": "HOUSTON, May 22, 2024 [...] Houston-based Quidnet Energy is an energy storage company [...] The two Texas-based companies"
+  },
+  {
+   "id": "Quidnet Energy|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "The growing power demand is predominantly baseload in nature [...] the majority of new generators currently in the interconnection queue are non-firm, relying on intermittent sources such as solar and wind [...] cannot be relied upon to serve the entire load."
+  },
+  {
+   "id": "Quidnet Energy|solution",
+   "mark": "right",
+   "reason": "",
+   "found": "When there is surplus electricity, it is used to pump water from a pond down a well and held under pressure. [...] the well is opened to let the pressurized water pass through a turbine to generate electricity [...] 1-10 MW per module [...] 10-100+ hours of storage"
+  },
+  {
+   "id": "Quidnet Energy|status",
+   "mark": "right",
+   "reason": "",
+   "found": "Hunt Consolidated, a Quidnet Energy partner, has acquired the company's Geomechanical Energy Storage technology and will continue exploring how to optimize it for future energy projects. [...] completed demonstration and testing [...] at megawatt-hour (MWh) scale at its site in Greater Houston"
+  },
+  {
+   "id": "Quidnet Energy|us_work",
+   "mark": "right",
+   "reason": "stale: the page is of 25 June 2025; the company's home page, read today, carries an undated note that Hunt Consolidated has acquired the Geomechanical Energy Storage technology, so 'under construction' is the state of June 2025. Also: the page announces on 25 June 2025 that the discharge 'has completed' and gives no day for the test itself.",
+   "found": "has completed 35 MWh discharge after storing the energy for six months without loss at its Texas project site for CPS Energy [...] at their Greater Houston project site which is under construction for CPS Energy [...] part of a 15-year commercial agreement between the utility and Quidnet"
+  },
+  {
+   "id": "Quidnet Energy|round1",
+   "mark": "right",
+   "reason": "note: this page's words are 'funding' and 'awardee'; the word grant is not on it (the company's pages of 22 May 2024 and 25 June 2025 call it a SCALEUP grant).",
+   "found": "HOUSTON, Nov. 29, 2022: Quidnet Energy announced today that it has been selected to receive $10 million in funding from the U.S. Department of Energy Advanced Research Projects Agency-Energy (ARPA-E). The funding is part of the ARPA-E [...] (SCALEUP) program"
+  },
+  {
+   "id": "Quidnet Energy|round2",
+   "mark": "right",
+   "reason": "",
+   "found": "HOUSTON, May 22, 2024: Quidnet Energy [...] today announced a strategic partnership with a $10 million investment from Hunt Energy Network (HEN)"
+  },
+  {
+   "id": "TLS Geothermics|place",
+   "mark": "right",
+   "reason": "note: the Department of Energy's page gives only 'TLS Geothermics Corp (Reno, Nevada)'; that it is the US subsidiary, wholly owned by TLS Geothermics SAS, is on the company's current-investors page. No TLS page on my sheet names a city for the parent.",
+   "found": "TLS Geothermics Corp (Reno, Nevada)"
+  },
+  {
+   "id": "TLS Geothermics|founded",
+   "mark": "right",
+   "reason": "",
+   "found": "TLS Geothermics was co-founded in 2012 by Jean-Luc Auxietre, PhD and Mathieu Auxietre"
+  },
+  {
+   "id": "TLS Geothermics|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "Jean-Luc Auxietre Co-Founder - Expert Geologist PHD [...] Mathieu Auxietre CEO - Co-Founder"
+  },
+  {
+   "id": "TLS Geothermics|problem",
+   "mark": "right",
+   "reason": "note: the page's words are '70% industry average' drilling success and 'cuts dry-well risk before capital moves'; it does not say exploration wells in so many words.",
+   "found": "AI-driven subsurface intelligence that cuts dry-well risk before capital moves. [...] 90%+ drilling success vs. 70% industry average."
+  },
+  {
+   "id": "TLS Geothermics|solution",
+   "mark": "right",
+   "reason": "",
+   "found": "DIG4GEO [...] An in-house AI tool, identifies prospecting areas. [...] JIPASS3D [...] 3D resistivity models down to 5 km depth. [...] 3GCUBE is able to give 3D quantifications of [...] parameters including fluids flow and temperature at depth and therefore power capacity. [...] 90%+ drilling success"
+  },
+  {
+   "id": "TLS Geothermics|status",
+   "mark": "right",
+   "reason": "",
+   "found": "TLS Geothermics Corp (Reno, Nevada): Drill a confirmation well in Nevada targeting >204 C, using polycrystalline diamond compact drill bit technology in faulted crystalline rock [...] This was last updated September 21, 2026."
+  },
+  {
+   "id": "TLS Geothermics|us_work",
+   "mark": "right",
+   "reason": "note: the page lists the six as 'US Projects', each 'Nevada, USA'; the word exploration is the site's description of the company, not of each project.",
+   "found": "US Projects Buffalo Valley Nevada, USA [...] Granite Mountain Nevada, USA [...] Big Smoky Valley Nevada, USA [...] Granite Springs Valley Nevada, USA [...] White Wolf Nevada, USA [...] Silverado Nevada, USA"
+  },
+  {
+   "id": "TLS Geothermics|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "TLS Geothermics was co-founded in 2012 by Jean-Luc Auxietre, PhD and Mathieu Auxietre, and seed funded by friends and family."
+  },
+  {
+   "id": "TLS Geothermics|round2",
+   "mark": "right",
+   "reason": "",
+   "found": "TLS Geothermics secured an extra 200k euros in seed funding in 2016 from additional investors via the WISEED crowdfunding platform."
+  },
+  {
+   "id": "TLS Geothermics|round3",
+   "mark": "wrong",
+   "reason": "The page does not call it equity. It says only that French institutional investors (NORIA and ADEME Investissement) 'invested EUR 13.3 million to support project development in France, Germany, and the US' in 2022, under the heading 'Seed funding & Series A'. The kind should say no more than an investment by French institutional investors. The year, the sum and the two names are on the page.",
+   "found": "2022 French institutional investors (NORIA and ADEME Investissement) invested EUR 13.3 million to support project development in France, Germany, and the US."
+  },
+  {
+   "id": "AlterG Resources|place",
+   "mark": "right",
+   "reason": "",
+   "found": "AlterG Resources (Salt Lake City, Utah)"
+  },
+  {
+   "id": "AlterG Resources|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "Itzhak Gartenberg CEO & Co-Founder [...] Nicholas Goodman President & Co-Founder"
+  },
+  {
+   "id": "AlterG Resources|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "Demand for 24/7 power is growing faster than supply. Data center growth, electrification, re-shoring, and the rapid buildout of intermittent renewables are converging to create a domestic power crisis."
+  },
+  {
+   "id": "AlterG Resources|solution",
+   "mark": "right",
+   "reason": "",
+   "found": "AlterG develops utility-scale geothermal projects to deliver clean, firm, and affordable power. [...] AlterG's team is built upon the three pillars of experience required to deploy Enhanced Geothermal Systems: oil and gas, geothermal development, and capital formation."
+  },
+  {
+   "id": "AlterG Resources|status",
+   "mark": "right",
+   "reason": "",
+   "found": "Five projects are conducting field-scale EGS tests [...] AlterG Resources (Salt Lake City, Utah): Field validate technical performance of EGS at commercially relevant depths in Pershing and Churchill Counties, Nevada, using a deep horizontal EGS well pair [...] last updated September 21, 2026."
+  },
+  {
+   "id": "AlterG Resources|us_work",
+   "mark": "right",
+   "reason": "",
+   "found": "Field validate technical performance of EGS at commercially relevant depths in Pershing and Churchill Counties, Nevada, using a deep horizontal EGS well pair and a comparative hydraulic stimulation program testing plug-and-perf and sliding sleeve completions"
+  },
+  {
+   "id": "Hephae Energy Technology|place",
+   "mark": "right",
+   "reason": "",
+   "found": "2. Principal Place of Business and Contact Information Name of Issuer Hephae Energy Technology Corp [...] 21617 Rhodes Rd. [...] SPRING TEXAS 77388"
+  },
+  {
+   "id": "Hephae Energy Technology|round1",
+   "mark": "right",
+   "reason": "note for the orchestrator: contrary to the task's remark, the kept text of this filing does show a tick. Item 9 reads 'X Equity' with no X before any other type, in the same form as 'X Corporation', 'X Rule 506(b)' and 'X New Notice'; so the filing shows equity and I mark the kind right. If the rule is to hold whatever the text shows, the kind should read 'Form D offering'. The page gives 2024-10-03 as the signature date, not a filing date.",
+   "found": "Date of First Sale 2024-09-20 [...] 9. Type(s) of Securities Offered (select all that apply) X Equity Pooled Investment Fund Interests Debt [...] Total Offering Amount $7,379,038 USD [...] Total Amount Sold $6,345,377 USD [...] Chief Executive Officer 2024-10-03"
+  },
+  {
+   "id": "Hephae Energy Technology|round2",
+   "mark": "right",
+   "reason": "note for the orchestrator: contrary to the task's remark, the kept text of this filing does show a tick. Item 9 reads 'X Equity' with no X before any other type; so the filing shows equity and I mark the kind right. If the rule is to hold whatever the text shows, the kind should read 'Form D offering'. The page gives 2026-07-17 as the signature date, not a filing date.",
+   "found": "Date of First Sale 2026-06-30 [...] X Equity [...] Total Offering Amount $17,800,495 USD [...] Total Amount Sold $17,800,464 USD [...] Total Offering Amount and Total Amount Sold includes $6,300,469.75 from the conversion of SAFEs. [...] Chief Executive Officer 2026-07-17"
+  },
+  {
+   "id": "Dig Energy|us_work",
+   "mark": "right",
+   "reason": "note: the page is a short piece filed 'In Azolla Portfolio' that ends 'Read full article'; only this opening is on it.",
+   "found": "In Azolla Portfolio Posted September 10, 2026 [...] Dig Energy [...] has completed its first commercial project, digging seven boreholes for a geothermal heating and cooling system at the headquarters of Boston general contracting firm Suffolk Construction."
+  }
+ ]
+}
