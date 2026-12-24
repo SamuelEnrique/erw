@@ -1,0 +1,569 @@
+{
+ "part": "s_reactors",
+ "cells": [
+  {
+   "id": "g15",
+   "investor": "Andreessen Horowitz",
+   "company": "Heron Power",
+   "source": "S121",
+   "round": "Series B, 2026-02-18",
+   "part": "co-led",
+   "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+   "said": "co-led by Andreessen Horowitz’s (a16z) American Dynamism Fund and Breakthrough Energy Ventures"
+  },
+  {
+   "id": "g16",
+   "investor": "Breakthrough Energy Ventures",
+   "company": "Heron Power",
+   "source": "S121",
+   "round": "Series B, 2026-02-18",
+   "part": "co-led",
+   "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+   "said": "co-led by Andreessen Horowitz’s (a16z) American Dynamism Fund and Breakthrough Energy Ventures"
+  },
+  {
+   "id": "g17",
+   "investor": "Valor Equity Partners",
+   "company": "Heron Power",
+   "source": "S382",
+   "round": "Series B, 2026-02-18",
+   "part": "took part, as Valor Atreides AI Fund",
+   "url": "https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/",
+   "said": "with participation from existing investors Capricorn Investment Group, Energy Impact Partners, Valor Atreides AI Fund, and Gigascale Capital."
+  },
+  {
+   "id": "g18",
+   "investor": "General Catalyst",
+   "company": "Mainspring",
+   "source": "S288",
+   "round": "Series F, 2025-04-14",
+   "part": "led",
+   "url": "https://www.generalcatalyst.com/stories/our-investment-in-mainspring",
+   "said": "We are thrilled to lead Mainspring’s $258M Series F."
+  },
+  {
+   "id": "g19",
+   "investor": "DCVC",
+   "company": "Mainspring",
+   "source": "S288",
+   "round": "Series F, told 2025-11-04",
+   "part": "took part",
+   "url": "https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/",
+   "said": "DCVC Climate recently joined Mainspring Energy’s $290 million Series F round."
+  },
+  {
+   "id": "g20",
+   "investor": "Temasek",
+   "company": "Mainspring",
+   "source": "S288",
+   "round": "Series F, told 2025-11-04",
+   "part": "took part",
+   "url": "https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/",
+   "said": "Our investment, alongside General Catalyst, Amazon’s Climate Pledge Fund, and Temasek"
+  },
+  {
+   "id": "g21",
+   "investor": "Marunouchi Innovation Partners",
+   "company": "Mainspring",
+   "source": "S288",
+   "round": "invested 2025-02, round not said",
+   "part": "backer, round not said",
+   "url": "https://marunouchi-innovation.com/fund/portfolio/",
+   "said": "Mainspring 高効率・低排出で、シームレスに燃料可変が可能な革新的発電機を製造する米カリフォルニア州発のベンチャー企業 国籍 アメリカ 投資時期 2025年2月"
+  },
+  {
+   "id": "g22",
+   "investor": "DCVC",
+   "company": "Emerald AI",
+   "source": "S130",
+   "round": "Series A, 2026-08-25",
+   "part": "co-led",
+   "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets/",
+   "said": "DCVC Energy + Climate is proud to be co-leading a $150 million Series A financing round for the company."
+  },
+  {
+   "id": "g23",
+   "investor": "Marunouchi Innovation Partners",
+   "company": "Emerald AI",
+   "source": "S130",
+   "round": "invested 2026-08, round not said",
+   "part": "backer, round not said",
+   "url": "https://marunouchi-innovation.com/fund/portfolio/",
+   "said": "Emerald AI AIデータセンターを電力網にとって柔軟な電力リソースへと変える、米ワシントンD.C. 発のベンチャー企業 国籍 アメリカ 投資時期 2026年8月"
+  },
+  {
+   "id": "g24",
+   "investor": "Bessemer Venture Partners",
+   "company": "Verse",
+   "source": "S306",
+   "round": "Series B, told 2026-06-18",
+   "part": "took part; the page does not say who led",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "g25",
+   "investor": "NVIDIA",
+   "company": "Verse",
+   "source": "S306",
+   "round": "Series B, told 2026-06-18",
+   "part": "took part",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "g26",
+   "investor": "Google",
+   "company": "Verse",
+   "source": "S306",
+   "round": "Series B, told 2026-06-18",
+   "part": "took part, as Google Ventures",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B."
+  },
+  {
+   "id": "g27",
+   "investor": "Andreessen Horowitz",
+   "company": "Radiant",
+   "source": "S376",
+   "round": "Series B, day not given",
+   "part": "led",
+   "url": "https://a16z.com/announcement/investing-in-radiant/",
+   "said": "We are honored to partner with Radiant and lead their Series B round."
+  },
+  {
+   "id": "g28",
+   "investor": "DCVC",
+   "company": "Radiant",
+   "source": "S376",
+   "round": "Series C, told 2025-12-17",
+   "part": "led",
+   "url": "https://www.dcvc.com/news-insights/radiant-raises-300-million-series-d-toward-portable-nuclear-energy-at-scale/",
+   "said": "portfolio company Radiant, whose Series C we led."
+  },
+  {
+   "id": "g29",
+   "investor": "Felicis",
+   "company": "Radiant",
+   "source": "S376",
+   "round": "round not said; its list gives the stage as Series C",
+   "part": "backer",
+   "url": "https://www.felicis.com/portfolio",
+   "said": "Radiant Nuclear Global Resilience Series C"
+  },
+  {
+   "id": "g30",
+   "investor": "Eclipse",
+   "company": "Peak Energy",
+   "source": "S379",
+   "round": "Series A, 2024-07",
+   "part": "took part",
+   "url": "https://peakenergy.com/news/latest/xora-innovation-leads-55m-series-a-funding-round-in-us-battery-maker-peak-energy",
+   "said": "secured $55M in Series A funding led by Xora Innovation, joined by Eclipse, TDK Ventures, and new strategic investors including Lachy Groom, Tishman Speyer"
+  },
+  {
+   "id": "g31",
+   "investor": "TDK Ventures",
+   "company": "Peak Energy",
+   "source": "S379",
+   "round": "Series A, 2024-07",
+   "part": "took part",
+   "url": "https://peakenergy.com/news/latest/xora-innovation-leads-55m-series-a-funding-round-in-us-battery-maker-peak-energy",
+   "said": "secured $55M in Series A funding led by Xora Innovation, joined by Eclipse, TDK Ventures, and new strategic investors including Lachy Groom, Tishman Speyer"
+  },
+  {
+   "id": "g32",
+   "investor": "Tishman Speyer",
+   "company": "Peak Energy",
+   "source": "S379",
+   "round": "Series A, 2024-07",
+   "part": "took part",
+   "url": "https://peakenergy.com/news/latest/xora-innovation-leads-55m-series-a-funding-round-in-us-battery-maker-peak-energy",
+   "said": "secured $55M in Series A funding led by Xora Innovation, joined by Eclipse, TDK Ventures, and new strategic investors including Lachy Groom, Tishman Speyer"
+  },
+  {
+   "id": "g33",
+   "investor": "Valor Equity Partners",
+   "company": "Aalo",
+   "source": "S375",
+   "round": "round not said (directory of 2026-04)",
+   "part": "backer, round not said",
+   "url": "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf",
+   "said": "Major Investors: 50Y, Valor Equity Partners, Harpoon Ventures"
+  },
+  {
+   "id": "g34",
+   "investor": "Engine Ventures",
+   "company": "Blue Energy",
+   "source": "S214",
+   "round": "round not said, told 2026-09-16",
+   "part": "backer, round not said",
+   "url": "https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review",
+   "said": "are backed by VXI Capital, Engine Ventures, At One Ventures and Tamarack Global."
+  },
+  {
+   "id": "g35",
+   "investor": "Magnetar",
+   "company": "Torus",
+   "source": "S475",
+   "round": "USD 500 million of growth capital, 2026-11-11",
+   "part": "led",
+   "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+   "said": "Torus announced $500 million in growth capital led by Magnetar."
+  },
+  {
+   "id": "g36",
+   "investor": "TDK Ventures",
+   "company": "Aston Power",
+   "source": "S493",
+   "round": "invested 2026-03, round not said",
+   "part": "backer, round not said",
+   "url": "https://tdk-ventures.com/portfolio/energy-cleantech/aston/",
+   "said": "Investment Date: March 2026 TDK Ventures Announces Strategic Investment in Aston Power"
+  },
+  {
+   "id": "g37",
+   "investor": "Lowercarbon Capital",
+   "company": "Antora",
+   "source": "S151",
+   "round": "round not said (page read 2026-12-24)",
+   "part": "backer, round not said",
+   "url": "https://lowercarbon.com/company/antora/",
+   "said": "Kickass Companies Meet the Team Get Off the Couch Climate Scoops Antora Slashing CO2 Founded: 2018"
+  },
+  {
+   "id": "g38",
+   "investor": "Activate Capital",
+   "company": "Antora",
+   "source": "S151",
+   "round": "round not said (list read 2026-12-24)",
+   "part": "backer, round not said",
+   "url": "https://activatecap.com/portfolio",
+   "said": "Active Antora Antora manufactures and deploys thermal batteries"
+  }
+ ],
+ "lost": [
+  {
+   "investor": "NVIDIA",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "NVIDIA",
+   "company": "ThinkLabs AI",
+   "round": "Series A, USD 28 million; its page gives no day",
+   "part": "took part",
+   "source": "S372"
+  },
+  {
+   "investor": "Lowercarbon Capital",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "Valor Equity Partners",
+   "company": "Parallax",
+   "round": "Seed, told 2026-09-24",
+   "part": "co-led",
+   "source": "S396"
+  },
+  {
+   "investor": "Valor Equity Partners",
+   "company": "Redwood Materials",
+   "round": "not said (list of 2026-01)",
+   "part": "backer, round not said",
+   "source": "S382"
+  },
+  {
+   "investor": "Energy Impact Partners",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "Energy Impact Partners",
+   "company": "ThinkLabs AI",
+   "round": "Series A, USD 28 million; its page gives no day",
+   "part": "led",
+   "source": "S372"
+  },
+  {
+   "investor": "Breakthrough Energy Ventures",
+   "company": "Antora",
+   "round": "Series C, 2026-07-30",
+   "part": "took part",
+   "source": "S151"
+  },
+  {
+   "investor": "Eclipse",
+   "company": "Antora",
+   "round": "Series C, 2026-07-30",
+   "part": "co-led",
+   "source": "S151"
+  },
+  {
+   "investor": "Eclipse",
+   "company": "Parallax",
+   "round": "Seed, told 2026-09-24",
+   "part": "co-led",
+   "source": "S396"
+  },
+  {
+   "investor": "Emerson Collective",
+   "company": "Antora",
+   "round": "Series B, 2024-02-22",
+   "part": "took part",
+   "source": "S384"
+  },
+  {
+   "investor": "Emerson Collective",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "Founders Fund",
+   "company": "Parallax",
+   "round": "Seed, told 2026-09-24",
+   "part": "co-led",
+   "source": "S396"
+  },
+  {
+   "investor": "Founders Fund",
+   "company": "Radiant",
+   "round": "Series D, 2025-12-17",
+   "part": "took part",
+   "source": "S264"
+  },
+  {
+   "investor": "General Catalyst",
+   "company": "Parallax",
+   "round": "Series A, told 2026-09-24",
+   "part": "co-led",
+   "source": "S396"
+  },
+  {
+   "investor": "John Doerr",
+   "company": "Antora",
+   "round": "Series C, 2026-07-30",
+   "part": "took part",
+   "source": "S151"
+  },
+  {
+   "investor": "John Doerr",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "MCJ",
+   "company": "Aalo",
+   "round": "Series B, 2025-08-19",
+   "part": "took part",
+   "source": "S375"
+  },
+  {
+   "investor": "Salesforce Ventures",
+   "company": "Antora",
+   "round": "Series C, 2026-07-30",
+   "part": "took part",
+   "source": "S151"
+  },
+  {
+   "investor": "Salesforce Ventures",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "ARK",
+   "company": "Radiant",
+   "round": "Series D, 2025-12-17",
+   "part": "took part",
+   "source": "S264"
+  },
+  {
+   "investor": "Coatue",
+   "company": "Verse",
+   "round": "Series B, told 2026-06-16",
+   "part": "took part",
+   "source": "S306"
+  },
+  {
+   "investor": "GE Vernova",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "RWE",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "Radical Ventures",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "Ribbit Capital",
+   "company": "Antora",
+   "round": "Series C, 2026-07-30",
+   "part": "took part",
+   "source": "S151"
+  },
+  {
+   "investor": "Siemens",
+   "company": "Emerald AI",
+   "round": "Series A, 2026-08-25",
+   "part": "took part",
+   "source": "S130"
+  },
+  {
+   "investor": "StepStone Group",
+   "company": "Antora",
+   "round": "Series C, 2026-07-30",
+   "part": "took part",
+   "source": "S151"
+  },
+  {
+   "investor": "Tishman Speyer",
+   "company": "Aalo",
+   "round": "Series B, 2025-08-19",
+   "part": "took part",
+   "source": "S375"
+  },
+  {
+   "investor": "VamosVentures",
+   "company": "Aalo",
+   "round": "Series B, 2025-08-19",
+   "part": "took part",
+   "source": "S375"
+  },
+  {
+   "investor": "Westly Group",
+   "company": "Antora",
+   "round": "Series C, 2026-07-30",
+   "part": "took part",
+   "source": "S151"
+  },
+  {
+   "investor": "Chevron",
+   "company": "Mainspring",
+   "round": "not said",
+   "part": "backer, round not said",
+   "source": "S289"
+  },
+  {
+   "investor": "Chevron Technology Ventures",
+   "company": "Radiant",
+   "round": "Series C, 2024-11-14",
+   "part": "took part",
+   "source": "S376"
+  },
+  {
+   "investor": "Chevron Technology Ventures",
+   "company": "Radiant",
+   "round": "Series D, 2025-12-17",
+   "part": "took part",
+   "source": "S264"
+  },
+  {
+   "investor": "T. Rowe Price",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "GE Vernova",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Energy Impact Partners",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Gigascale Capital",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Breakthrough Energy Ventures",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Engine Ventures",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Temasek",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Capricorn",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Coatue",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "GIC",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "NGP",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "Prelude Ventures",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "TPG",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  },
+  {
+   "investor": "VamosVentures",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10",
+   "part": "only on an investor's reprint of a press article"
+  }
+ ]
+}

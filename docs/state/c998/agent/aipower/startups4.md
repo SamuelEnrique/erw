@@ -39,17 +39,17 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - now: A test unit has made over 50 kW. The units on offer, of 2.5 and 5 MW, are rated by the heat of the brine fed to them, the measure of a geothermal plant; the page names no customer and no site. (as of 2026-12-24) [S521] page's words: "Our first demo system has already generated over 50 kW in testing. ... Apex 2500L Net power output 2.5 MW Inlet brine temperature 120-190°C ... Apex 5000M Net power output 5 MW Inlet brine temperature 190-330°C and beyond"
 
 ### Mainspring Energy (6 of 7)
-- problem: Data centers that want to add capacity are held up by delayed grid connections and substation upgrades. [S334] page's words: "This allows new facilities and expansions to add capacity without waiting for delayed grid interconnections or substation upgrades."
-- solution: Linear generators that switch among fuels and scale from 250 kW to more than 100 MW. [S288] page's words: "including the ability to dynamically switch among fuels. ... They are scalable from a single unit to a grid-level array, delivering from 250 kW to 100+ MW of power in any increment needed. The product is easily manufacturable"
-- founders: Shannon Miller; Adam Simpson [S289] page's words: "Shannon Miller President & Founder ... Adam Simpson Chief Commercial Officer & Founder"
-- raised: In total, more than USD 800 million (as of 2025-04-14) [S288] page's words: "With this latest round of financing, Mainspring has secured more than $800 million in financing"
+- problem: Datacenters need power now, but a new grid connection takes five to eight years and large gas turbines are sold out to the end of the decade. (as of 2026-07-16) [S622] page's words: "Meanwhile new grid connections take five to eight years, and large gas turbines are back-ordered to the end of the decade."
+- solution: A generator with no turbine and no spinning part, built in a factory. It runs on natural gas today and can switch to hydrogen or ammonia. One unit gives 250 kW and is about the size of a parking space; many stand side by side. (as of 2025-11-04) [S623] page's words: "This insight enabled Mainspring to build linear generators - no turbines, no spinning - that use compression rather than combustion. Each unit, roughly the size of a parking space, generates 250 kilowatts. They’re modular by design ... allow these generators to seamlessly switch between any gaseous fuel - natural gas, propane, biogas, hydrogen, ammonia"
+- founders: Shannon Miller, Matt Svrcek and Adam Simpson (as of 2024-05) [S624] page's words: "It was founded in the summer of 2010 by Shannon Miller, Matt Svrcek, and Adam Simpson."
+- raised: $258 million in its Series F, by the post of its lead, General Catalyst. DCVC's later post gives the same round a larger sum, which stands beside DCVC in the investors' list. (as of 2025-04-14) [S625] page's words: "whose $258M Series F we are thrilled to have led, joined by many of the world’s leading energy investors"
 - people: -
-- founded: 2010 [S335] page's words: "since co-founding the company in 2010"
-- place: Menlo Park, California [S101] page's words: "MENLO PARK, Calif. - Oct. 13, 2026 - Mainspring Energy, Inc."
-- background: Tom Linebarger, its chief executive and not a founder, was chairman and chief executive of Cummins, the engine maker. (as of 2026-06-10) [S335] page's words: "former Chairman and CEO of Cummins, Inc."
-- buys: To expand its linear generator business: that is what its page says of the Series F, the last round a page of its own tells. (as of 2025-04-14) [S288] page's words: "Mainspring Energy Inc. announced today that it has secured $258 Million in a Series F financing round to expand the company’s linear generator power business"
-- now: American Electric Power, a utility, bought a first 190 MW, for delivery from 2027, under an agreement for up to 1.6 GW through 2034. (as of 2026-10-13) [S101] page's words: "to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027."
-- stage: Series C or later (as of 2025-04-14) [S288] page's words: "it has secured $258 Million in a Series F financing round"
+- founded: 2010 (as of 2024-05) [S624] page's words: "It was founded in the summer of 2010 by Shannon Miller, Matt Svrcek, and Adam Simpson."
+- place: Menlo Park, California (as of 2024-05) [S624] page's words: "Mainspring Energy, the prime recipient for this project, is a private company located in Menlo Park, California."
+- background: All three founders took their doctorates in mechanical engineering at Stanford. (as of 2024-05) [S624] page's words: "The three co-founders earned their PhDs in mechanical engineering from Stanford University."
+- buys: More production capacity and more projects (as of 2025-04-14) [S625] page's words: "using the capital from this round to expand its existing production capacity and scale its commercial impact"
+- now: A utility agency in Utah has chosen it for a plant of 48 MW, to start in 2027. No page that may be read names a datacenter where its units run. (as of 2026-07-16) [S622] page's words: "The Utah Municipal Power Agency selected Mainspring for a 48-megawatt project in central Utah, a utility-scale asset that will dispatch into the day-ahead market when it comes online in 2027."
+- stage: Series F (as of 2025-04-14) [S625] page's words: "whose $258M Series F we are thrilled to have led"
 
 ### Mechademy (4 of 7)
 - problem: Turbines and engines fail with no spare beside them, and each stop costs dear. (as of 2026-12-24) [S435] page's words: "early detection alerts to enhance the performance and reliability of your unspared equipment in the oil and gas industry and avoid unplanned downtime losses"
@@ -62,16 +62,16 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - background: Ruzbeh Homji spent over 14 years at Chevron as a specialist in large turbines and compressors. [S442] page's words: "with over 14 years’ experience with Chevron Corporation as a turbomachinery specialist in the LNG Center of excellence"
 - now: It says it watches more than 1 gigawatt of machines. (as of 2026-12-24) [S435] page's words: "> 1 gigawatt Driver Power monitored, analyzed, and maintained by the Remote Monitoring Lab in Turbomechanica"
 
-### Parallax (6 of 7)
-- problem: Gas turbines are the fastest source of firm power, and nobody can get one in the time AI campuses need. (as of 2026-09-24) [S396] page's words: "gas turbines are the fastest deployable source of firm, dispatchable power. Unfortunately, you can’t get one on the timeline the AI buildout is actually moving."
-- solution: A new gas generator of about 10 MW, designed without the exotic alloys and blades that hold back the big makers. None runs yet: the first shipments are planned for 2028. (as of 2026-09-24) [S396] page's words: "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... intends to start shipping turbines to early customers in 2028."
-- founders: Carl Schoeller [S396] page's words: "Parallax CEO and Founder Carl Schoeller"
-- raised: USD 117 million: a seed round of USD 42 million and a Series A of USD 75 million (as of 2026-09-24) [S396] page's words: "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A."
+### Parallax (5 of 7)
+- problem: A grid connection takes years, and the makers of gas turbines are sold out into the 2030s. (as of 2026-11-15) [S626] page's words: "With grid connections taking years and existing turbine manufacturers sold out into the 2030s"
+- solution: A new gas turbine of 10 MW, drawn from nothing for datacenters, to stand on the campus and run day and night. (as of 2026-11-15) [S626] page's words: "Parallax is designing a 10 MW turbine from a clean sheet to deliver firm, 24/7 power directly at data center campuses."
+- founders: Carl Schoeller (as of 2026-11-15) [S626] page's words: "Carl Schoeller is the Founder and CEO of Parallax."
+- raised: $117 million, from Greylock, General Catalyst, Eclipse, Lux Capital, Founders Fund and others (as of 2026-11-15) [S626] page's words: "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund."
 - people: -
-- founded: 2026 [S396] page's words: "Founded in early 2026 by serial hardware entrepreneur Carl Schoeller"
-- place: California; the page names no city [S396] page's words: "Parallax is currently building its manufacturing headquarters in California."
-- now: It aimed to have a first prototype turning by the end of 2026, and means to ship its first turbines to customers in 2028. The page does not say that one has turned. (as of 2026-09-24) [S396] page's words: "Founded in early 2026 ... Parallax aims to have its first prototype up and spinning by the end of the year, and intends to start shipping turbines to early customers in 2028."
-- stage: Series A (as of 2026-09-24) [S396] page's words: "Greylock and General Catalyst led the company’s $75M Series A."
+- founded: -
+- place: San Francisco, California (as of 2026-11-15) [S626] page's words: "a San Francisco-based startup building gas turbines for AI data centers"
+- background: Schoeller is a mechanical engineer from Stanford. He founded Theseus, a maker of defense hardware, and before that worked at Tesla and Apple. (as of 2026-11-15) [S626] page's words: "A Stanford-trained mechanical engineer and serial hardware founder, he previously founded Theseus, a hardware defense company. Before that, he worked at Tesla and Apple"
+- now: The turbine is being designed. The page tells of no unit built and no customer. (as of 2026-11-15) [S626] page's words: "Parallax is designing a 10 MW turbine from a clean sheet"
 
 ### ReflowX (3 of 7)
 - problem: Power equipment stands idle or mothballed while projects look for machines they can have soon. (as of 2026-12-24) [S463] page's words: "ReflowX connects power generation assets with the projects that need them. ... Put idle, mothballed or decommissioned equipment in front of qualified buyers worldwide"
@@ -146,18 +146,17 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - background: Brian Dow, the chief executive, whom the page does not call a founder, led Tesla's large battery products and was engineering chief at Generac. [S339] page's words: "Brian Dow Chief Executive Officer Led Tesla's Powerpack and Megapack product lines ... Previously SVP Engineering at Generac"
 - stage: Series A (as of 2025-11) [S313] page's words: "Amperesand closed an oversubscribed $80 million Series A co-led by Walden Catalyst and Temasek"
 
-### Antora Energy (5 of 7)
-- problem: Factories and data centers cannot get enough energy fast enough to grow. [S151] page's words: ""From factories to data centers, energy is the bottleneck to industrial growth,""
-- solution: Factory-built batteries that charge on cheap electricity, hold it for days as heat in solid carbon, and give it back as heat or power; its first large project is 5 GWh, in South Dakota. [S151] page's words: "a 5 gigawatt-hour system in South Dakota that advanced from initial construction to delivering energy in under 12 months. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power. The same factory-built modules ... Antora's energy storage systems store energy for multiple days"
-- founders: Justin Briggs, Andrew Ponec and David Bierman [S340] page's words: "Founders Justin Briggs, Andrew Ponec, & David Bierman"
-- raised: Latest round: USD 550 million Series C, co-led by G2 Venture Partners and Eclipse (as of 2026-07-30) [S151] page's words: "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse"
+### Antora Energy (6 of 7)
+- problem: Datacenters and factories need power around the clock, and new gas plants and grid connections take five to seven years. (as of 2026-07-30) [S627] page's words: "new gas plants and grid interconnections routinely take 5-7 years to come online. In short, growing demand across AI infrastructure, industry, and transportation is bottlenecked by a lack of reliable, around-the-clock power."
+- solution: A battery that stores cheap electricity as heat in blocks of solid carbon and gives it back around the clock, as steam for a factory or as electricity for the grid and datacenters. (as of 2026-07-30) [S627] page's words: "Antora Energy builds thermal batteries that store low-cost, intermittent electricity as heat in solid carbon blocks that are heated to more than 2,000°C. The batteries release that energy around the clock, which is delivered either as steam for industrial processes or as electricity for the grid and data centers."
+- founders: Andrew Ponec, Justin Briggs and David Bierman (as of 2026-07-30) [S627] page's words: "Antora was founded in 2018 by Andrew Ponec (CEO), Justin Briggs (COO), and David Bierman (CCO)"
+- raised: $550 million in its Series C, by the page of Activate, whose fellowship its founders went through (as of 2026-07) [S628] page's words: "Antora Energy (David Bierman, Cohort 2017, Andrew Ponec & Justin Briggs, Cohort 2018) has closed $550M in Series C funding to meet surging energy demand across industry, data centers, and the grid"
 - people: -
-- founded: 2018 [S340] page's words: "Antora Energy, which he co-founded in 2018 with Andrew Ponec and Dr. Justin Briggs"
-- place: -
-- background: Andrew Ponec founded Dragonfly Systems, a solar power electronics firm that SunPower bought in 2014. [S340] page's words: "Prior to founding Antora, Andrew founded the solar energy company Dragonfly Systems. Dragonfly developed and commercialized novel power electronics for utility-scale solar power plants, and was acquired by SunPower in 2014."
-- buys: Large projects across the country and a second American factory hub. (as of 2026-07-30) [S151] page's words: "The round will accelerate the deployment of large-scale projects across the country, enable Antora to expand production and establish a second U.S. manufacturing hub, and further strengthen the company’s domestic supply chain."
-- now: It has commissioned a 5 gigawatt-hour heat battery in Big Stone City, South Dakota, and announced a second project, of 5.8 gigawatt-hours, at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter. (as of 2026-10-01) [S392] page's words: "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. ... This deployment is the second major project Antora has announced this year, following the company’s commissioning of a 5 gigawatt-hour system in Big Stone City, South Dakota."
-- stage: Series C or later (as of 2026-07-30) [S151] page's words: "today announced its closing on $550 million in Series C funding"
+- founded: 2018 (as of 2026-07-30) [S627] page's words: "Antora was founded in 2018 by Andrew Ponec (CEO)"
+- place: San Jose, California (as of 2026-07-30) [S627] page's words: "Location: San Jose, CA"
+- background: Ponec built a power electronics company and sold it to SunPower. Briggs holds a doctorate in applied physics from Stanford, Bierman one in mechanical engineering from MIT. (as of 2026-07-30) [S627] page's words: "Ponec built and sold a power electronics company to SunPower; Briggs holds a PhD in applied physics from Stanford focused on high-temperature materials; and Bierman earned a PhD in mechanical engineering at MIT"
+- now: Its first large system, of 5 GWh, delivers energy to a biofuel plant of POET in Big Stone City, South Dakota. No page names a datacenter that uses one. (as of 2026-05-25) [S629] page's words: "Antora commissioned the system at POET's biofuels facility in Big Stone City, South Dakota-one of the largest energy storage projects in the world. The five gigawatt-hour, multi-day thermal battery went from an empty lot to a fully operating production system in under 12 months"
+- stage: Series C (as of 2026-07-30) [S627] page's words: "We’re thrilled to join Antora’s Series C."
 
 ### Branch Energy (4 of 7)
 - problem: Power for AI data centers is needed faster than the aging grid can give it, and new plants and wires take years. (as of 2026-09-15) [S120] page's words: "Power needed for AI data centers and electrification (EVs, HVAC, advanced manufacturing, etc.) is driving energy demand up faster than the aging grid can accommodate. The traditional solution to meet new demand is to build new power plants and the wires to carry their output, which takes years."
@@ -218,17 +217,18 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - buys: To make more of its iron-air batteries and put them to commercial use, as its investor's page heads the news. (as of 2026-08-12) [S137] page's words: "Form Energy Secures $750M in Series G Financing to Scale Iron-Air Battery Manufacturing and Accelerate Commercial Deployments"
 - stage: Series C or later (as of 2026-08-07) [S486] page's words: "its $750 million Series G preferred stock financing round"
 
-### Heron Power (5 of 7)
-- problem: Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost. [S87] page's words: "customers face growing constraints related to power availability, electrical equipment, deployment timelines and cost."
-- solution: A 5 MW power conversion unit that takes medium-voltage grid power to the racks without a separate medium-voltage transformer. [S345] page's words: "Heron Link is a 5 megawatt medium-voltage power conversion system for every data center use case, with no MV transformers required."
-- founders: Drew Baglino [S121] page's words: "said Drew Baglino, CEO and Founder of Heron Power."
-- raised: Latest rounds: USD 140 million Series B in February 2026, then a USD 60 million credit facility (as of 2026-09-10) [S121] page's words: "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures."
+### Heron Power (6 of 7)
+- problem: Every large project needs transformers to reach the grid. The old kind takes up to 24 months to arrive and costs far more than in 2020. (as of 2025-05-29) [S630] page's words: "transformers have become a critical bottleneck: lead times stretch up to 24 months, U.S. manufacturing meets less than 20% of demand, and prices have spiked 60-80% since 2020."
+- solution: Heron Link, a transformer made of power electronics instead of steel and oil. It ties batteries, solar plants and AI computers to the grid with fewer pieces of equipment. (as of 2026-02-18) [S631] page's words: "Heron Link streamlines the connection of low voltage DC technologies like solar, batteries, and AI compute to medium voltage AC grids, without the use of bulky, expensive, and long lead time transformers. ... Heron Link eliminates entire tiers of legacy electrical gear for data center, solar, and energy storage projects"
+- founders: Drew Baglino (as of 2026-02-18) [S631] page's words: "said Drew Baglino, Founder and CEO of Heron Power."
+- raised: $140 million in its Series B, co-led by Andreessen Horowitz and Breakthrough Energy Ventures (as of 2026-02-18) [S631] page's words: "today announced the closing of $140 million in Series B financing co-led by Andreessen Horowitz’s (a16z) American Dynamism Fund and Breakthrough Energy Ventures"
 - people: -
-- founded: -
-- place: Scotts Valley, California [S445] page's words: "Scotts Valley ... Headquarters ... Our engineering and commercial home base, where we prototype and test our products."
-- background: Drew Baglino, the founder, spent 18 years at Tesla and ran its powertrain and energy work from 2019 to 2024. [S445] page's words: "Drew Baglino is founder and CEO of Heron. He spent 18 years at Tesla ... As SVP of Powertrain and Energy from 2019 to 2024"
-- now: Intersect reserved 1.5 GW of its output, from the factory it plans in Morgan Hill, California, for delivery from 2028. (as of 2026-11-12) [S88] page's words: "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement. Heron will build the units at Heron Factory One in Morgan Hill, California, with deliveries planned to begin in 2028."
-- stage: Series B (as of 2026-02) [S121] page's words: "the $140 million Series B Heron closed in February 2026"
+- founded: 2024 (as of 2026-09-15) [S632] page's words: "formed in Delaware as a corporation in 2024."
+- place: Scotts Valley, California (as of 2026-09-15) [S632] page's words: "Headquartered in Scotts Valley, Santa Cruz County, California"
+- background: Baglino set up Tesla's energy engineering group in 2014 and led the launch of its large battery, Megapack. (as of 2026) [S633] page's words: "Founder Drew Baglino formed Tesla's energy engineering organization in 2014 and oversaw Megapack's launch and production ramp."
+- buys: A factory in the United States able to make 40 GW of transformers (as of 2026-02-18) [S631] page's words: "With this financing, Heron Power will build a 40-gigawatt, highly automated U.S. manufacturing facility for Heron Link"
+- now: It has leased a factory in Morgan Hill, California. Prototypes from the pilot line are planned for the spring of 2027 and full-scale production from the end of 2027. (as of 2026-09-15) [S632] page's words: "The Applicant has executed a lease for its manufacturing facility in Morgan Hill. ... Pilot line commissioning and prototype builds will begin in Q2 2027 ... Initial full-scale production will begin ramping in Q4 2027"
+- stage: Series B (as of 2026-02-18) [S631] page's words: "today announced the closing of $140 million in Series B financing"
 
 ### ON.energy (3 of 7)
 - problem: AI datacenters swing between high and low power use up to thousands of times a day, which strains the grid that feeds them. [S157] page's words: "a large AI training facility may produce load patterns unlike traditional facilities, switching between high and low power use, with variability occurring hundreds to thousands of times a day."
@@ -289,16 +289,17 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - now: Its pilot site near Odessa, West Texas, is a logistics and manufacturing hub with a finished hall and a pilot field of solar arrays; the page claims no running power plant and names no customer. (as of 2026-12-24) [S447] page's words: "Our pilot facility in West Texas, built in weeks. Terminal One is our logistics and manufacturing hub near Odessa. The site has our hall, a second building, three tents, the steel frame of the next building and our pilot field of solar arrays. ... The finished hall."
 - stage: Series A (as of 2026-12-24) [S126] page's words: "Announcing our $120M Series A led by Spark Capital"
 
-### Torus (7 of 7)
-- problem: Getting power is the biggest bottleneck for AI, while capacity between substations and existing buildings goes unused. (as of 2026-11-11) [S475] page's words: "Securing the power to meet AI demand is the biggest bottleneck today ... Torus’s technology unlocks unused grid capacity that sits between substations and existing commercial and industrial buildings by using existing interconnections."
-- solution: Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid. (as of 2026-11-11) [S475] page's words: "Foundry is prefabricated and modular, at 1-20 MW per site, with no building construction required. ... Foundry is installed behind the meter, using available headroom, or available electricity, at individual transformers. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection."
-- founders: Nate Walkingshaw; the page names no other [S475] page's words: "said Nate Walkingshaw, CEO and Founder of Torus"
-- raised: USD 767 million in total. Latest round: USD 500 million; the company does not say how much of it is equity. (as of 2026-12-24) [S524] page's words: "$767M Raised ... Torus Launches Modular AI Infrastructure, Foundry, to Meet Surging AI Inference Demand and Secures $500M in Funding"
-- people: 400 (as of 2026-12-24) [S524] page's words: "400 employees Company-wide"
-- founded: 2021 [S524] page's words: "Founded in 2021 In Springville, UT; headquartered in Salt Lake City"
-- place: Salt Lake City, Utah [S475] page's words: "Headquartered in Salt Lake City, Torus has earned"
-- buys: To enlarge its Utah factory and to place its storage and computing units across the United States. (as of 2026-11-11) [S475] page's words: "The capital will be used to fund the continued expansion of GigaOne, and Torus Reserve and Torus Foundry deployments across the United States."
-- now: Its founder says thousands of AI chips already run in its datacenter units, for its first customers, Hydra Host and an AI cloud provider it does not name; the page gives no site and no megawatts. (as of 2026-11-11) [S543] page's words: "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running."
+### Torus (6 of 7)
+- problem: Power is the main brake on new AI computing, and new plants and large campuses take years. Yet many business sites do not use all the power their connection allows. (as of 2026-11-11) [S634] page's words: "in weeks, instead of the years it takes to build a traditional hyperscale campus. ... Securing the power to meet AI demand is the biggest bottleneck today ... The grid has unused capacity at many sites today, and Torus systems make that capacity usable."
+- solution: Small datacenters of 1 to 20 MW, built in a factory and set down where a site has power to spare. Flywheels and batteries beside them cover the peaks, so more computing fits on the same connection. (as of 2026-11-11) [S634] page's words: "Foundry is prefabricated and modular, at 1-20 MW per site, with no building construction required. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection."
+- founders: Nate Walkingshaw and Gilbert Lee (as of 2026-12-24) [S635] page's words: "Torus was co-founded by Nate Walkingshaw and Gilbert Lee, two former executives at Pluralsight"
+- raised: $500 million in growth capital, led by Magnetar (as of 2026-11-11) [S634] page's words: "Torus announced $500 million in growth capital led by Magnetar."
+- people: Nearly 400 (as of 2026-11-11) [S634] page's words: "manufactured in Utah by Torus's team of nearly 400 employees at GigaOne"
+- founded: -
+- place: Salt Lake City, Utah (as of 2026-11-11) [S634] page's words: "Headquartered in Salt Lake City, Torus has earned"
+- background: Both founders were executives of the software firm Pluralsight. Walkingshaw earlier built a medical device company that Stryker bought. (as of 2026-12-24) [S635] page's words: "two former executives at Pluralsight - a software developer that went public in 2018 with a market cap of $3.3B. Walkingshaw also previously developed a medical device company acquired by Stryker in 2009."
+- buys: A larger factory, and more storage and datacenter units in place (as of 2026-11-11) [S634] page's words: "The capital will be used to fund the continued expansion of GigaOne, and Torus Reserve and Torus Foundry deployments across the United States."
+- now: It has launched its datacenter units, with Hydra Host as a first customer. It says that thousands of AI chips are deployed in them today and plans more than 47,000 by the end of 2027; the release names no site. (as of 2026-11-11) [S634] page's words: "Torus is launching Foundry with its first customers, Hydra Host and another AI cloud provider. ... Torus Foundry has thousands of GPUs deployed today, with plans to have more than 47,000 GPUs deployed in Foundry units by the end of 2027."
 
 ### ZincFive (7 of 7)
 - problem: AI computing makes fast swings in power, and backup batteries must answer without overheating. [S189] page's words: "ZincFive’s products eliminate thermal runaway risk while limiting cooling requirements ... the emerging need for short-duration, high-power solutions for advanced AI infrastructure designs."
@@ -313,29 +314,23 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 
 ## Small reactors
 
-### Aalo Atomics (7 of 7)
-- problem: The world needs more energy, and needs it faster than ever before [S318] page's words: "So the world needs more of it to keep growing, expanding & evolving. ... And it needs it faster than ever before."
-- solution: Factory-built nuclear plants of 50 MW, the Aalo Pod, shipped by road and meant to be installed in months, aiming at 3 cents a kWh in the end [S318] page's words: "eventually achieving 3¢/kWh electricity. ... 50 MWe, high uptime through reactor and turbine redundancy. Factory-built modules shipped on standard roads. Pods installed in months, not years."
-- founders: Matt Loszak and Yasir Arafat [S352] page's words: "Matt Loszak CEO & Cofounder ... Yasir Arafat CTO, President, & Cofounder"
-- raised: More than USD 300 million in total, as its site says (as of 2026-12-24) [S318] page's words: "$300M+ raised."
-- people: 200, up from 2 three years before (as of 2026-12-24) [S318] page's words: "2 people to 200 in 3 years."
-- founded: 2023 [S150] page's words: "Founded in 2023"
-- place: Austin, Texas [S150] page's words: "Aalo Atomics, based in Austin, Texas"
-- background: Matt Loszak founded Humi, a firm he sold; Yasir Arafat led the MARVEL reactor at Idaho National Laboratory and founded Westinghouse's eVinci. [S352] page's words: "Matt Loszak CEO & Cofounder Nuclear engineering & physics degree, founded Humi with a 9-figure exit, YC alum. Yasir Arafat CTO, President, & Cofounder Former Lead of INL’s MARVEL, founded Westinghouse eVinci, 10 years on AP1000 R&D."
-- buys: What its Series B was for, the last round its pages name: to build its first nuclear power plant, the Aalo-X. Its home page tells of more money raised since, and of no use for it. (as of 2025-08-19) [S375] page's words: "We now have the capital to build our first nuclear power plant, the Aalo-X"
-- now: Its test reactor went critical on 4 July 2026; a second one, meant to make 10 MW of electricity for a data center beside it, is due in 2027. (as of 2026-07-04) [S448] page's words: "On July 4, 2026 at 12:20 a.m. MT, we brought a commercial-scale advanced reactor to criticality ... The new reactor will produce 10 MWe of electricity and power an on-site data center in 2027."
-
-### Blue Energy (6 of 7)
-- problem: Nuclear plants cost too much: it offers fixed-price contracts at USD 5 thousand a kW, against the 15 thousand it sets beside them [S353] page's words: "Fixed-price contracts at $5k/kW vs $15k/kW."
-- solution: Nuclear plants built in large blocks at existing shipyards, brought by barge and put together at the site, which run on gas first and on reactors later; it offers first power in 3 years [S353] page's words: "We manufacture nuclear plants at existing shipyards and fab yards. ... Our plants are delivered on barges in prefabricated megablocks and then assembled at the site in under a year. ... To reach first energization in three years and lower the cost of capital, our first-of-a-kind plants use a strategic gas-to-nuclear bridge. An initial natural gas phase provides immediate energy"
-- founders: Jake Jurewicz and Matt Slotkin, co-founders [S354] page's words: "Jake Jurewicz CEO & Co-founder ... Matt Slotkin Co-founder"
-- raised: More than USD 450 million in total (as of 2026-12-09) [S25] page's words: "Blue Energy has raised more than $450 million"
+### Aalo Atomics (5 of 7)
+- problem: Datacenters need steady power that can be added quickly, and supply has not kept up, in the words of its investor Fine Structure [S636] page's words: "the need for baseload, modular, and rapidly dispatchable electrical power has outpaced current supply."
+- solution: The Aalo Pod, a 50 MW plant of five factory-built 10 MW sodium-cooled reactors [S617] page's words: "The company’s 50 MWe Aalo Pod configuration ... comprising five modular 10 MWe sodium-cooled reactors"
+- founders: Matt Loszak and Yasir Arafat [S637] page's words: "Founders: Matt Loszak CEO, Aalo Yasir Arafat CTO, Aalo"
+- raised: -
 - people: -
-- founded: 2023 [S25] page's words: "The company was founded in 2023"
-- place: Chevy Chase, Maryland [S25] page's words: "is headquartered in Chevy Chase, Maryland"
-- background: Jake Jurewicz co-founded Entropy Power, a developer of loads placed beside power plants; Matt Slotkin co-founded Vowel, bought by Zapier. [S354] page's words: "He previously co-founded Entropy Power, a developer of behind-the-meter co-located industrial loads at wholesale generators ... Matt previously co-founded Vowel, a venture-backed AI/video company acquired by Zapier."
-- buys: To buy equipment that takes long to make, develop its projects and run the company. (as of 2026-04-21) [S214] page's words: "Proceeds will support procurement of long-lead equipment, project development activities, and general corporate purposes."
-- now: Its release of 17 December expects first gas power in 2028 and first nuclear power in 2030, two years sooner than its own release of 9 December. (as of 2026-12-17) [S136] page's words: "First gas power is expected in 2028 and first nuclear power in 2030."
+- founded: 2022, as the national laboratory's directory lists it [S617] page's words: "AALO ATOMICS Aalo is building the first nuclear reactor designed specifically for the data center era. ... Founded: 2022 Principal/CEO: Matt Loszak"
+- place: Austin, Texas [S638] page's words: "The Austin, Texas-based company"
+
+### Blue Energy (5 of 7)
+- problem: Nuclear plants are slow and costly because of the building work, not the reactor [S610] page's words: "“The nuclear problem is a construction problem,” says Blue Energy founder and CEO Jake Jurewicz ... We don’t have enough nuclear power because we’re really bad at building it."
+- solution: Nuclear plants made in large blocks at shipyards, shipped by barge and run on gas first; the first is planned in Victoria, Texas, as a hybrid of gas and nuclear power of 2.5 GW together [S610] page's words: "The company plans to prefabricate huge blocks of its nuclear plants at shipyards ... then ship the blocks on barges to the site of the plant for final assembly. ... designing its early plants to run on gas initially before adding nuclear reactors ... a 2.5 gigawatt hybrid nuclear power plant in Victoria, Texas"
+- founders: Jake Jurewicz and Matt Slotkin [S639] page's words: "says Jurewicz, Founder and CEO of Blue Energy. ... says Matt Slotkin, Founder and COO."
+- raised: -
+- people: -
+- founded: 2023 [S601] page's words: "Founded in 2023, Blue Energy"
+- place: Chevy Chase, Maryland, by the dateline of its joint release (as of 2026-08-13) [S601] page's words: "CHEVY CHASE, Maryland and WILMINGTON, North Carolina (August 13, 2026)"
 
 ### Deployable Energy (5 of 7)
 - problem: Industrial sites and datacenters need power around the clock and may have to wait for grid upgrades to get it [S321] page's words: "Industrial facilities and data centers depend on energy that is available around the clock. ... without waiting on major grid upgrades."
@@ -358,30 +353,23 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - buys: To deliver Hermes 2, its demonstration plant in Oak Ridge, Tennessee. (as of 2026-09-21) [S115] page's words: "to enable the successful delivery of the Hermes 2 Demonstration Plant in Oak Ridge, Tennessee"
 - now: Reserved factory slots at Omterra, once Siemens Energy, for the steam turbine of its Hermes 2 plant in Oak Ridge, Tennessee. (as of 2026-12-17) [S216] page's words: "the signing of a slot reservation agreement with Omterra, (formerly Siemens Energy) that reserves engineering and manufacturing capacity for Kairos Power’s Hermes 2 plant in Oak Ridge, Tennessee."
 
-### Last Energy (6 of 7)
-- problem: Nuclear plants take too long and cost too much to build [S360] page's words: "significantly reducing the time and cost to deploy nuclear power plants"
-- solution: A 20 MW pressurized-water reactor made in volume and placed in clusters near AI datacenters and factories [S266] page's words: "the company aims to locate its proprietary 20 MWe microreactor in strategic clusters near AI data centers and industrial facilities. ... engineered for high-throughput manufacturability"
-- founders: Bret Kugelmass [S266] page's words: "Bret Kugelmass, Founder and CEO of Last Energy"
-- raised: Its latest round, a Series C of more than USD 100 million (as of 2025-12-16) [S266] page's words: "closed an oversubscribed Series C of more than $100 million"
+### Last Energy (5 of 7)
+- problem: The world's growing demand for energy, met with clean, low-cost nuclear power, in the words of its investor Gigafund [S620] page's words: "Last Energy is creating clean, low-cost nuclear power to meet the world's growing energy demands and reverse the effects of climate change."
+- solution: The PWR-20, a pressurized water reactor of 20 MW in a sealed steel containment [S89] page's words: "Hermetically sealed steel containment. ... 20 MWe (nominal)"
+- founders: Bret Kugelmass [S640] page's words: "said Bret Kugelmass, Founder and CEO of Last Energy."
+- raised: -
 - people: -
-- founded: 2019 [S361] page's words: "Founded in 2019"
-- place: Texas; the page names no city [S362] page's words: "Last Energy's headquarters and primary manufacturing facility is located in Texas."
-- background: Bret Kugelmass founded the Energy Impact Center, a research institute, in 2017. [S360] page's words: "2017 Bret Kugelmass founded the Energy Impact Center (EIC), a research institute with a mission to identify the most scalable path to unlocking affordable clean energy."
-- buys: To see its pilot reactor for the Department of Energy through, and then to sell power plants. (as of 2025-12-16) [S266] page's words: "We believe this financing will fully capitalize us through our DOE pilot project and position us to transition into commercialization of our production power plants"
-- now: Texas chose it for a grant of up to USD 7.87 million toward early work on a plant proposed in Caldwell County. (as of 2026-12-10) [S320] page's words: "it has been selected for a grant of up to $7.87 million in the first round of Texas Advanced Nuclear Development Fund (TANDF) awards. ... will support pre-construction activity for a proposed project in Caldwell County, Texas."
-- stage: Series C or later (as of 2025-12-16) [S266] page's words: "today announced it has closed an oversubscribed Series C of more than $100 million"
+- founded: 2018 [S619] page's words: "Last Energy is a privately held Delaware corporation established in 2018."
+- place: Austin, Texas, the address it gives the NRC; no open page says head office (as of 2026-07) [S619] page's words: "Last Energy 4201 S Congress Ave Ste 323 Austin, TX 78745"
 
-### Radiant (6 of 7)
-- problem: A customer who wants nuclear power has had to turn its own land into a nuclear site, with construction in the ground [S363] page's words: "it enables customers to buy nuclear energy without converting their real estate into a nuclear site through in-ground construction works."
-- solution: Kaleidos, a 1 MW reactor built and fueled in a factory and carried to the customer by truck [S363] page's words: "deliver the world’s first factory-built, truck-transportable 1 MW commercial nuclear microreactor at scale ... the ability to fuel reactors in a private facility to then be deployed to the customer site in a fueled, factory-sealed product."
-- founders: Doug Bernauer [S264] page's words: "said Doug Bernauer, CEO and Founder of Radiant"
-- raised: More than USD 575 million in total (as of 2026-12-24) [S319] page's words: "Radiant has raised more than $575 million from investors"
+### Radiant (5 of 7)
+- problem: Diesel generators, and the costly and dangerous chain of logistics that keeps them in fuel, in the words of its investor Andreessen Horowitz [S641] page's words: "retire a global reliance on diesel generators and the extraordinarily expensive, dangerous, and complex network of logistics that keeps diesel generators around the world fueled and operational."
+- solution: Kaleidos, a transportable reactor of about 1 MW, wholly contained in one shipping container [S618] page's words: "a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container."
+- founders: Doug Bernauer and Bob Urberger [S642] page's words: "Micro nuclear reactors Founders Doug Bernauer and Bob Urberger"
+- raised: More than USD 300 million, its Series D, by its law firm's account; no open page gives a total (as of 2025-12-17) [S608] page's words: "has successfully closed a Series D financing raising more than $300 million"
 - people: -
-- founded: 2020 [S319] page's words: "Founded in 2020"
-- place: El Segundo, California (as of 2026-11-19) [S363] page's words: "The expansion includes a new headquarters and manufacturing facility in El Segundo, California"
-- buys: To get ready to sell, as it prepares to break ground on its R-50 factory in Oak Ridge, Tennessee. (as of 2025-12-17) [S264] page's words: "will support the scaling of commercialization efforts as Radiant prepares to break ground early next year on its recently announced R-50 factory in Oak Ridge, Tennessee."
-- now: Its Kaleidos reactor went critical in Idaho; a run of 150 hours at full power comes next, and deliveries are planned for 2028. It lists an Army contract worth up to USD 750 million and a pre-order by Equinix, a datacenter owner, for 20 units. (as of 2026-12-16) [S17] page's words: "The same unit that achieved criticality will be taken to full power and run for 150 hours without operator intervention, with customer deliveries planned in 2028 ... a pre-order agreement with Equinix for 20 Kaleidos units, a U.S. Army contract worth up to $750 million under the Janus Program"
-- stage: Series C or later (as of 2025-12-17) [S264] page's words: "today announced that it has raised more than $300 million in a new round of funding. This latest capital raise, coming just six months since closing its Series C"
+- founded: -
+- place: El Segundo, California [S618] page's words: "Radiant is an El Segundo, CA company"
 
 ### TerraPower (6 of 7)
 - problem: Electricity needs are growing, and it says the private sector had to act to develop advanced nuclear energy to meet them [S364] page's words: "the private sector needed to take action in developing advanced nuclear energy to meet growing electricity needs"
@@ -457,19 +445,18 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - now: A letter of intent, not a contract, for a first datacenter of 750 MW in West Texas, with gas engines reserved from a maker it does not name. [S155] page's words: "the Company has entered into a letter of intent for a 750 MW Phase I data center campus. CDP has reserved supply of reciprocating engine generation capacity and services from a leading OEM"
 - stage: Series A (as of 2026-07-21) [S155] page's words: "This investment was part of an approximately $70 Million Series A financing"
 
-### Emerald AI (4 of 7)
-- problem: New grid capacity takes years, while the grid has spare capacity outside a small number of peak hours. [S86] page's words: "Power grids are built to meet a small number of peak hours each year, so they have spare capacity most of the time. AI factories that can ease their power use during those peaks can connect sooner using that existing capacity, instead of waiting years for new power plants and power lines"
-- solution: Software that lowers an AI datacenter's power use when the grid asks. [S130] page's words: "transforming AI data centers into flexible grid assets that dynamically adjust power consumption in response to power grid conditions"
-- founders: Varun Sivaram [S130] page's words: "said Emerald AI Founder and CEO Dr. Varun Sivaram"
-- raised: Latest round: USD 150 million Series A at a valuation of USD 1.05 billion (as of 2026-08-25) [S130] page's words: "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC"
-- people: -
-- founded: -
-- place: -
-- priced: USD 1.05 billion, by its Series A (as of 2026-08-25) [S130] page's words: "at a valuation of $1.05 billion"
-- background: Varun Sivaram was an energy executive at a Fortune 500 company and a senior American diplomat; the page names neither post. [S450] page's words: "Dr. Varun Sivaram CEO and Founder A former Fortune 500 C-suite energy executive, senior U.S. diplomat, Rhodes Scholar, physicist"
-- buys: To put its software to work worldwide with AI firms, datacenter operators and utilities. (as of 2026-08-25) [S130] page's words: "The company will use the new capital to scale commercial deployments worldwide with its customers, which include leading AI firms, data center operators, and electric power utilities."
-- now: Its tests behind it, the company says its software is in commercial use at a whole datacenter in California, which it does not name; a site of nearly 100 MW in Virginia was to follow later that year. (as of 2026-08-25) [S130] page's words: "With its demonstration phase complete, the company has entered commercial scaling, deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain. ... in Manassas, Virginia, Emerald AI is working with Digital Realty and NVIDIA to bring online the world's first power-flexible AI factory, the nearly 100-megawatt Vera Rubin AI Research Factory ."
-- stage: Series A (as of 2026-08-25) [S130] page's words: "today announced it has raised $150 million in an oversubscribed Series A financing"
+### Emerald AI (7 of 7)
+- problem: Datacenters wait years for a grid connection, because a utility must hold enough capacity for their full demand at every hour. (as of 2026-08-25) [S643] page's words: "Data center builders and operators face multi-year waits for grid interconnections ... Utilities treat data centers as “firm” customers - reserving capacity to guarantee 100 percent of contracted peak demand at all times"
+- solution: Software, Emerald Conductor, that lowers a datacenter's power use when the grid is strained: it slows, pauses or moves computing work, or draws on batteries at the site. In exchange the datacenter can be connected sooner. (as of 2026-08-25) [S643] page's words: "the Emerald Conductor platform can reduce power demand in response to grid signals by shifting computational workloads temporally - throttling or pausing workloads within service level agreement (SLA) guardrails - or spatially through geoshifting to networked facilities (amazing!). Conductor also enables resource flexibility by dispatching battery power or other onsite energy resources as needed ."
+- founders: Varun Sivaram (as of 2026-08-25) [S644] page's words: "Emerald AI was founded by CEO Dr. Varun Sivaram in 2024"
+- raised: $150 million in its Series A, co-led by Energize Capital and DCVC (as of 2026-08-25) [S644] page's words: "Energize Capital is proud to co-lead the $150M Series A investment in Emerald AI, the software platform transforming AI data centers into flexible assets for the power grid. DCVC joins the round as our co-lead"
+- people: Over 35 (as of 2026-08-25) [S644] page's words: "has grown to over 35 employees across the U.S."
+- founded: 2024 (as of 2026-08-25) [S644] page's words: "Emerald AI was founded by CEO Dr. Varun Sivaram in 2024"
+- place: Washington, DC (as of 2025-10-29) [S645] page's words: "Location: Washington, DC"
+- background: Sivaram was chief strategy and innovation officer of the wind company Ørsted and technology chief of ReNew Power. The chief scientist, Ayse Coskun, is a professor who studies how datacenters can follow the grid. (as of 2025-10-29) [S645] page's words: "Varun went on to serve as CTO at ReNew Power, teach as faculty at Columbia University, and, most recently, serve as Chief Strategy and Innovation Officer at Ørsted. ... Professor Ayse Coskun, Emerald AI’s Chief Scientist, is the leading academic authority on orchestrating data center power demand"
+- buys: More deployments, more engineers and sales staff, and programs with utilities (as of 2026-08-25) [S644] page's words: "This capital infusion allows Emerald AI to grow its commercial deployments, expand its engineering, research, and commercial teams, and advance the utility programs"
+- now: After tests at five datacenters its software is in commercial use, its founder says, at the scale of a whole datacenter; the page does not name the place. A program with the utility Silicon Valley Power has begun. (as of 2026-08-25) [S643] page's words: "Today that technology runs commercially at full data center scale ... Emerald AI partnered with Silicon Valley Power to launch the nation's first Flexible Load Interconnection Program"
+- stage: Series A (as of 2026-08-25) [S644] page's words: "Energize Capital is proud to co-lead the $150M Series A investment in Emerald AI"
 
 ### Equiptra (4 of 7)
 - problem: New high-voltage transformers and breakers take years to build, while finished ones stand idle in other firms' yards. (as of 2026-12-24) [S439] page's words: "new high voltage transformers and breakers take years to build while finished equipment sits idle."
@@ -482,9 +469,9 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - background: Evan McCausland spent 7 years at Ørsted, where he sold surplus transformers; Ben Combs was a vice president at Hexagon Energy and before that at Ørsted. [S439] page's words: "Evan previously spent 7 years at Ørsted ... divestment of onshore solar projects and 29 surplus high voltage transformers and circuit breakers. ... Ben was the Vice President of Project Execution at Hexagon Energy ... Before that, he served as Senior Director of Engineering at Ørsted Onshore"
 - now: It says it has closed more than USD 100 million of deals in the last 18 months, a span that begins before the year its page gives for its forming. (as of 2026-12-24) [S451] page's words: "$100M+ in transactions closed in the last 18 months"
 
-### Fluxco (2 of 7)
-- problem: Transformers are one of the biggest bottlenecks of the grid. (as of 2026-12-24) [S452] page's words: "Transformer supply is one of the biggest bottlenecks on the grid today, and we help customers get through it."
-- solution: A marketplace that links buyers of transformers to more than 150 makers around the world. (as of 2026-12-24) [S440] page's words: "We connect customers to a network of 150+ OEMs around the world"
+### Fluxco (0 of 7)
+- problem: -
+- solution: -
 - founders: -
 - raised: -
 - people: -
@@ -537,18 +524,17 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - place: San Francisco, California [S305] page's words: "Splight is based in San Francisco, California."
 - now: It says its software runs on 4 GW of generation in commercial use; the page does not say how much of that is in the United States. (as of 2026-12-24) [S304] page's words: "4 GW Generation capacity with Splight DCM deployed in live commercial environments"
 
-### ThinkLabs AI (5 of 7)
-- problem: Every project that wants to connect to the grid waits for a study, and the requests keep growing. [S10] page's words: "Every project that wants to connect to the grid has to wait for an interconnection study. And the requests keep growing."
-- solution: A digital twin of a utility's grid with software agents that run connection studies; it claims an automated study in under a minute. [S371] page's words: "We develop AI digital twins and agents for utilities and grid operators to manage an increasingly complex electric system. ... One-click automated interconnection study in < 1 min vs. months of manual analyses"
-- founders: Josh Wong [S371] page's words: "Josh Wong Founder and CEO"
-- raised: USD 28 million, its Series A (as of 2026-12-24) [S372] page's words: "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+### ThinkLabs AI (6 of 7)
+- problem: AI datacenters threaten to overwhelm old power grids, and one study of the grid takes a utility about six months. (as of 2026-04-01) [S646] page's words: "ThinkLabs is powering up at a critical moment as AI data centres threaten to overwhelm North America's aging power grid infrastructure. ... The technology compresses work that would typically take six months and hundreds of thousands of dollars into hours of computing time."
+- solution: Software that builds a working copy of a utility's grid and tests it against overloads and new datacenters. A study of months becomes one of less than a day. (as of 2026-04-01) [S646] page's words: "ThinkLabs' platform builds a "digital twin" of a power grid - a detailed simulation that stress-tests the system against extreme scenarios, from overloads to surging data centre demand. ... "We're turning a quarter-million-dollar study that will typically take six months to perform into less than a day of analysis"
+- founders: Joshua Wong (as of 2026-04-01) [S646] page's words: "Founded in 2024 by Waterloo Engineering alum Joshua Wong"
+- raised: $39 million in its Series A, led by Energy Impact Partners. The page is a Canadian university's and does not say which dollar. (as of 2026-04-01) [S646] page's words: "has secured $39-million to scale its physics-informed artificial intelligence platform for electric utility companies. ... The Series A funding round was led by Energy Impact Partners"
 - people: -
-- founded: 2024 [S372] page's words: "He founded ThinkLabs in 2024 to close the widening gap between how fast the grid is changing and how fast the engineers responsible for it can keep up"
-- place: -
-- background: Josh Wong founded and led Opus One Solutions, a grid software firm, and ran a grid business at GE Vernova. [S371] page's words: "Josh founded ThinkLabs after more than 20 years in clean tech and grid modernization. He previously founded and led Opus One Solutions, rated the #1 grid DERMS by Guidehouse, and served as General Manager of Grid Orchestration at GE Vernova."
-- buys: To help utilities bring their grids up to date as AI data centers come online, as a press summary listed on its own page has it. (as of 2026-12-24) [S526] page's words: "Series A round to help utility providers modernize power grid infrastructure as a wave of electricity-hungry AI data centres comes online."
-- now: With Duquesne Light it screened connection requests on 6 feeders; the step from base case to screened violations took under 60 seconds. (as of 2026-12-17) [S10] page's words: "6 DLC feeders in Phase 1 ... violations in under 60 seconds."
-- stage: Series A (as of 2026-12-24) [S372] page's words: "Energy Impact Partners led our $28 million Series A"
+- founded: 2024 (as of 2026-04-01) [S646] page's words: "Founded in 2024 by Waterloo Engineering alum Joshua Wong"
+- place: Toronto, Ontario (as of 2026-12-24) [S647] page's words: "Toronto, ON"
+- background: Wong ran the smart grid work of the utility Toronto Hydro, then founded Opus One, grid software that GE bought. ThinkLabs came out of GE Vernova. (as of 2026-12-24) [S648] page's words: "The genesis of ThinkLabs comes from within GE Vernova ... He was the former Head of Smart Grid at electric utility Toronto Hydro, and founded and exited Opus One (which built a enterprise-grade Distributed Energy Resource Management Solutions) to GE."
+- now: Microsoft tells of simulations that cover over 100 circuits in under five minutes. No primary page that may be read names a utility that uses the software; the press tells of a first phase with one. (as of 2025-07-28) [S649] page's words: "ThinkLabs’ solutions can simulate multi-year 8760 (hourly for the year) power flow analysis on over 100 distribution circuits in under five minutes"
+- stage: Series A (as of 2026-04-01) [S646] page's words: "The Series A funding round was led by Energy Impact Partners"
 
 ### Verse (4 of 7)
 - problem: Datacenters wait years for grid power. [S183] page's words: "lengthy interconnection queues are delaying new capacity for years. Hundreds of data centres are currently waiting for access to power"
@@ -561,21 +547,21 @@ A dash is a fact the company's own pages, its investors' pages about it or its f
 - background: Seyed Madaeni was digital chief at Fluence, the battery firm, and before that chief executive of AMS. [S183] page's words: "Before founding Verse, he was Chief Digital Officer at Fluence ... Before that, he was CEO of AMS"
 - buys: To develop its product, bring on more than 100 sites within 12 months and manage more batteries. (as of 2026-06-18) [S183] page's words: "The funding will support continued product development and deployment as the company scales to meet growing demand, onboard more than 100 additional sites over the next 12 months, and expand the battery capacity managed through its platform."
 - now: Large companies use its software to manage their power contracts. Its service for datacenters was launched with the round, and the page names no site that uses it. (as of 2026-06-18) [S183] page's words: "Its platform, Aria, is already used by Fortune 500 companies to manage complex energy portfolios. ... Alongside this funding round, Verse is launching Dispatch Intelligence™, a new offering designed to help data-centre operators bring capacity online years faster."
-- stage: Series B (as of 2026-06-16) [S306] page's words: "We’re excited to lead Verse’s $54 million Series B"
+- stage: Series B (as of 2026-06-18) [S183] page's words: "in Verse’s oversubscribed $54 million Series B"
 
 ## Buyers and builders
 
 ### Aston Power (6 of 7)
-- problem: The grid cannot answer demand in time, and data centers are being asked to bring their own power. [S527] page's words: "Demand is outstripping the grid's ability to respond. As utility timelines stretch into decades, innovation is being throttled by infrastructure. In addition, data centers are being asked to bring their own power."
-- solution: Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record. (as of 2026-06-16) [S494] page's words: "Aston Power’s platform is designed to deliver utility-grade power in just 2 to 3 years. ... capable of flexibly operating between standalone operations and grid-tied operations. ... real-time optimization of diverse supply sources spanning the grid and on-site resources including solar, batteries, and natural gas"
-- founders: Greg Robinson, Ed McKenzie, Kha Dang and Michael Marshall [S528] page's words: "Greg Robinson Co-Founder and Chief Executive Officer Ed McKenzie Co-Founder and Chief Technology Officer ... Kha Dang Co-Founder and General Counsel Michael Marshall Co-Founder and Chief Financial Officer"
-- raised: USD 20 million of new funding, with TDK Ventures and JLL named as investors (as of 2026-06-16) [S493] page's words: "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million"
+- problem: Large datacenters need power without a pause, and a grid connection now takes 5 to 10 years. (as of 2026-06-16) [S494] page's words: "creating a surge in demand for hyperscale data centers that require hundreds of megawatts to gigawatts of power with zero tolerance for downtime. While traditional grid interconnection timelines now stretch between 5-10 years"
+- solution: A private utility for one large user. It joins gas generators at the site, renewable plants elsewhere, batteries and whatever the public grid can spare, and sells the sum as one guaranteed supply. (as of 2026-06-18) [S515] page's words: "Aston assembles power from multiple sources: on-site gas generation, stranded off-site renewables, battery storage, and available non-firm public utility power, delivering it as a single, firm, guaranteed service through one connection point."
+- founders: Greg Robinson and Ed McKenzie (as of 2026-06-15) [S650] page's words: "CEO Greg Robinson and CTO Ed McKenzie co-founded Aston Power in North Carolina in 2022"
+- raised: $20 million in its Series A, co-led by Building Ventures and TDK Ventures. The page also tells of $1.5 billion that an institution has committed for its projects; that is not money in the firm. (as of 2026-06-15) [S650] page's words: "has already secured $1.5 billion in committed project financing from an institutional investor ... we’re thrilled to co-lead in Aston Power’s $20 million Series A round, along with our friends at TDK Ventures"
 - people: -
-- founded: 2022 [S494] page's words: "Founded in 2022 and headquartered in Raleigh, NC"
-- place: Raleigh, North Carolina (as of 2026-06-16) [S494] page's words: "Founded in 2022 and headquartered in Raleigh, NC"
-- buys: To scale up its operations as demand for power grows. (as of 2026-06-16) [S493] page's words: "New funding totaling $20 million to scale operations and support growth driven by increasing power demand and growing grid constraints"
-- now: A pipeline of 2 GW, with first campuses planned in Arizona, Texas and New Mexico; the page names no customer and no campus in service. (as of 2026-06-16) [S494] page's words: "A development pipeline representing 2 gigawatts of power, with initial campuses in Arizona, Texas, and New Mexico."
-- stage: Series A, co-led by Building Ventures and TDK Ventures (as of 2026-06-18) [S515] page's words: "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures"
+- founded: 2022 (as of 2026-12-24) [S651] page's words: "Founded in 2022 and headquartered in Raleigh, NC"
+- place: Raleigh, North Carolina (as of 2026-12-24) [S651] page's words: "Founded in 2022 and headquartered in Raleigh, NC"
+- background: Robinson founded Drift, a licensed seller of power. (as of 2026-06-18) [S515] page's words: "CEO Greg Robinson founded Drift as a FERC-licensed retail power company"
+- now: Four sites in development, near Albuquerque, Phoenix, Dallas and Denver. No page names a customer or a site in service. (as of 2026-06-18) [S515] page's words: "The company has four sites in development totaling 2+ GW power capacity across Albuquerque, Phoenix, Dallas, and Denver"
+- stage: Series A (as of 2026-12-24) [S651] page's words: "Series A 2026"
 
 ### Crusoe (7 of 7)
 - problem: Data center developers choose a site first and then find that power holds them back. [S117] page's words: "Conventional data center developers treat power as a constraint to navigate after site selection. Crusoe starts there instead, originating and managing power directly at the source"

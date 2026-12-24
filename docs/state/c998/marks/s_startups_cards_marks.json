@@ -1,0 +1,306 @@
+{
+ "by": "second reader, aipower s_startups; second reader, aipower swap",
+ "day": "2026-12-24",
+ "marks": {
+  "k5.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.raised": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The two earlier sums are on the page, but 'no primary page that may be read' gives the Series C's size is not so: the same house, Activate, writes in July 2026 that Antora 'has closed $550M in Series C funding' (https://activate.org/news/activate-fellow-news-july-2026), and its investor Salesforce Ventures says it joined that Series C, without the sum (https://salesforceventures.com/perspectives/the-future-of-industrial-energy/, 30 July 2026). It should read: $550 million in its Series C, closed in July 2026, by the page of Activate, whose fellowship its founders went through; before it $150 million in its Series B, led by Decarbonization Partners, and $50 million before that. (as of 2026-07)"
+  },
+  "k4.now": {
+   "mark": "right",
+   "why": "As the page says. Note: Canary Media (30 July 2026) writes that the firm claims signed agreements with some of the largest datacenter operators, and names none."
+  },
+  "k7.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": "One round, as the cell says; the firm had raised $43 million before it."
+  },
+  "k5.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": "One round, as the cell says, and not the total."
+  },
+  "k2.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": "As the page says. Note: the host is an address of JLL, and jll.com is on the closed list; its own terms should be read before the page is cited."
+  },
+  "k7.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.now": {
+   "mark": "right",
+   "why": "DCVC's page has the five tests, the founder's words 'runs commercially at full data center scale', no name for that place, and the program with Silicon Valley Power launched. A search found nothing later that changes it."
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": "Note: \"built in a factory\" is in DCVC's other post, of 16 July 2026 (\"modular, factory-built\"); the rest is on this page."
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.background": {
+   "mark": "right",
+   "why": "The state's report names Shannon Miller, Matt Svrcek and Adam Simpson as founders and says the three earned their PhDs in mechanical engineering from Stanford."
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": "As the page says. Note: a web search points to pages we may not open that name datacenter firms as customers; they were not read, so the sentence stands as it is worded."
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": "General Catalyst's post of 14 April 2025 says $258M Series F, which it led; DCVC's post of 4 November 2025 says $290 million for the same Series F. The cell says it is one round and whose word it is."
+  },
+  "k1.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": "The page calls it growth capital and a round; it does not say how much is debt. It is not the total: a Series A of $67 million came before."
+  },
+  "k3.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.place": {
+   "mark": "right",
+   "why": "As the release says; the firm's filing with the state says South Salt Lake."
+  },
+  "k3.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": "The release says launched, first customers Hydra Host and another AI cloud provider, thousands of GPUs deployed today, more than 47,000 planned by the end of 2027, and names no site. A search found no site named later."
+  },
+  "k6.now": {
+   "mark": "right",
+   "why": "Microsoft's page says the software can simulate over 100 distribution circuits in under five minutes and does not say that a utility uses it. The pages of its investors Blackhorn and GE Vernova that could be read name no utility either. The press names Southern California Edison."
+  },
+  "k9.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

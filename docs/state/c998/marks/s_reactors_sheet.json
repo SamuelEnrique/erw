@@ -87,15 +87,27 @@
   },
   {
    "id": "e3.state",
-   "claim": "the event \"Radiant closed a Series D of more than USD 300 million led by Draper Associates and Boost VC, by its law firm's account.\" was followed on 2026-02-17: Lockheed Martin Ventures joined the same round, by Radiant's own release; the sum is not told.",
+   "claim": "the event \"Radiant closed a Series D of more than USD 300 million led by Draper Associates and Boost VC, by its law firm's account.\" was followed on 2026-02-17: Lockheed Martin Ventures invested too, further oversubscribing Radiant's current financing round, by Radiant's own release, which names neither the Series D nor the sum.",
    "url": "https://www.accessnewswire.com/newsroom/en/clean-technology/radiant-adds-lockheed-martin-as-strategic-investor-to-oversubscribed-funding-round-1138063",
    "said": "today announced a strategic investment from Lockheed Martin through their investment arm, Lockheed Martin Ventures, further oversubscribing Radiant's current financing round."
   },
   {
-   "id": "e5.state",
-   "claim": "the event \"The US Army chose Radiant as one of its vendors of microreactors for its bases. By its investor DCVC's account the award is USD 750 million for 15 reactors, with first delivery in 2028.\" is still open as of 2026-08-26: The Army calls its sums ceilings, up to USD 2.2 billion for five vendors together, and pays only when a milestone is met.",
+   "id": "e14",
+   "claim": "on 2026-08-26: The US Army chose Radiant as one of five vendors of microreactors for its bases, with up to USD 2.2 billion for the five together, paid only when milestones are met.",
    "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
-   "said": "the Army is awarding up to a combined $2.2 billion to own, construct, and operate nuclear microreactors on military installations. ... The five selected vendors ... Using a milestone-based payment model, vendors will receive government funding only after successfully hitting specific technical goals."
+   "said": "the Army is awarding up to a combined $2.2 billion to own, construct, and operate nuclear microreactors on military installations. ... The five selected vendors and installations are as follows: ... Using a milestone-based payment model, vendors will receive government funding only after successfully hitting specific technical goals."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"By its investor DCVC's account, the US Army awarded Radiant USD 750 million to provide 15 microreactors, with first delivery in 2028.\" was followed on 2026-10-16: Radiant and the Army held the first site visit at Fort Benning, Georgia, which is scheduled to receive three reactors; the site there still needs final approval.",
+   "url": "https://www.army.mil/article/296206",
+   "said": "the initial Janus Program site visit, Oct. 16, 2026. As a designated Janus Program host installation, Fort Benning is scheduled to receive three next-generation nuclear microreactors. ... Although the site currently stands as the preferred option, final approval depends on cultural resource and environmental survey results."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"The US Army chose Radiant as one of five vendors of microreactors for its bases, with up to USD 2.2 billion for the five together, paid only when milestones are met.\" was followed on 2026-10-16: Radiant and the Army held the first site visit at Fort Benning, Georgia, which is scheduled to receive three reactors; the site there still needs final approval.",
+   "url": "https://www.army.mil/article/296206",
+   "said": "the initial Janus Program site visit, Oct. 16, 2026. As a designated Janus Program host installation, Fort Benning is scheduled to receive three next-generation nuclear microreactors. ... Although the site currently stands as the preferred option, final approval depends on cultural resource and environmental survey results."
   },
   {
    "id": "e1",
@@ -117,7 +129,7 @@
   },
   {
    "id": "e5",
-   "claim": "on 2026-08-26: The US Army chose Radiant as one of its vendors of microreactors for its bases. By its investor DCVC's account the award is USD 750 million for 15 reactors, with first delivery in 2028.",
+   "claim": "on 2026-08-26: By its investor DCVC's account, the US Army awarded Radiant USD 750 million to provide 15 microreactors, with first delivery in 2028.",
    "url": "https://www.dcvc.com/news-insights/radiant-receives-750-million-army-award/",
    "said": "Radiant was just awarded $750 million to provide 15 microreactors to the U.S. Army, with first delivery in 2028."
   },

@@ -89,6 +89,14 @@
   "g38": {
    "mark": "right",
    "why": ""
+  },
+  "g28": {
+   "mark": "right",
+   "why": ""
+  },
+  "g29": {
+   "mark": "right",
+   "why": ""
   }
  }
 }

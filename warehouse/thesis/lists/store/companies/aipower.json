@@ -139,71 +139,6 @@
    }
   },
   {
-   "name": "Mainspring Energy",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board"
-    ],
-    "said": "it has secured $258 Million in a Series F financing round to expand the company's linear generator power business and operations",
-    "publisher": "Mainspring Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "Khosla Ventures; General Catalyst; Gates Frontier Fund; Lightrock; Princeville Capital; ClearSky; Amazon Climate Pledge; NextEra Energy; American Electric Power; Chevron; DCVC; Alantra",
-    "pages": [
-     "https://www.mainspringenergy.com/company"
-    ],
-    "said": "Backed by world's top energy investors. Khosla Ventures General Catalyst Gates Frontier Fund Lightrock Princeville Capital ClearSky Amazon Climate Pledge NextEra Energy American Electric Power Chevron DCVC Alantra",
-    "publisher": "Mainspring Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series F, USD 258 million",
-    "pages": [
-     "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board"
-    ],
-    "said": "it has secured $258 Million in a Series F financing round to expand the company's linear generator power business and operations ... Global investment and transformation company General Catalyst led the raise, joined by Amazon's Climate Pledge Fund, DCVC, Temasek, Marunouchi Innovation Partners, M&G Investments, Pictet Group, and Mainspring's earlier investors including Lightrock and LGT Bank, Khosla Ventures, and Gates Frontier, among others.",
-    "publisher": "Mainspring Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2025-04-14",
-    "kind": "Series F",
-    "amount": "USD 258 million",
-    "investors": "General Catalyst (lead); Amazon's Climate Pledge Fund; DCVC; Temasek; Marunouchi Innovation Partners; M&G Investments; Pictet Group; Lightrock; LGT Bank; Khosla Ventures; Gates Frontier",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Makes linear generators that run on natural gas and other fuels, for data centers, utilities and businesses; it says it has more than a gigawatt in advanced development and field operations, the two counted together.",
-    "pages": [
-     "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity"
-    ],
-    "said": "Mainspring Energy manufactures and delivers fuel-flexible, low-emissions local power solutions ... The company began commercial shipments of its Mainspring Linear Generators in 2020 and today has more than a gigawatt in advanced development and field operations for leading Fortune 500 companies, data centers, and utilities. ... Flexible onsite generation for data centers, utility, industrial & enterprise applications.",
-    "publisher": "Mainspring Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-10-13",
-    "part": "On-site gas generation"
-   }
-  },
-  {
    "name": "Arbor Energy",
    "status": {
     "value": "Private",
@@ -1449,71 +1384,6 @@
    }
   },
   {
-   "name": "Emerald AI",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a"
-    ],
-    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "Energize Capital, DCVC, NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova and RWE, among others",
-    "pages": [
-     "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a"
-    ],
-    "said": "The Series A round was co-led by Energize Capital and DCVC. Several of the world’s largest companies and leading financial investors participated, including NVIDIA, Samsung Ventures, Siemens, Aramco Ventures, Salesforce Ventures, GE Vernova, RWE",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series A, USD 150 million at a valuation of USD 1.05 billion",
-    "pages": [
-     "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a"
-    ],
-    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2026-08-25",
-    "kind": "Series A",
-    "amount": "USD 150 million at a valuation of USD 1.05 billion",
-    "investors": "co-led by Energize Capital and DCVC",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Its software lowers an AI data center's power draw when the grid is strained, so that the site can connect sooner and larger. It has deployed at one entire data center in California and works on a nearly 100 MW site in Manassas, Virginia, not yet online at that date.",
-    "pages": [
-     "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a"
-    ],
-    "said": "Data centers running Emerald AI's software can connect to the grid faster and at larger scale ... deploying at an entire data center in California that proved grid-responsive power flexibility during peak grid strain ... in Manassas, Virginia, Emerald AI is working with Digital Realty and NVIDIA to bring online the world's first power-flexible AI factory, the nearly 100-megawatt Vera Rubin AI Research Factory",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-08-25",
-    "part": "Site finders and grid connection"
-   }
-  },
-  {
    "name": "Camus Energy",
    "status": {
     "value": "Private",
@@ -1564,56 +1434,6 @@
    }
   },
   {
-   "name": "ThinkLabs AI",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://blogs.nvidia.com/blog/clean-energy-nvidia-ai/"
-    ],
-    "said": "said Josh Wong, founder and CEO of ThinkLabs, a member of the NVIDIA Inception program for cutting-edge startups.",
-    "publisher": "NVIDIA",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower round 2",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "Active Impact Investments",
-    "pages": [
-     "https://www.activeimpactinvestments.com/portfolio"
-    ],
-    "said": "OUR PORTFOLIO We invest in companies led by the most exceptional founders ... thinklabs AI co-pilot for grid operators",
-    "publisher": "Active Impact Investments (its portfolio page)",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower round 2",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": null,
-   "gaps": [
-    "round: thinklabs.ai/about says Energy Impact Partners led its USD 28 million Series A, with NVentures and Edison International, and gives no day, so the round stands as an event of 24 December 2026; thinklabs.ai/news names no Series A"
-   ],
-   "leads": [],
-   "role": {
-    "value": "Its software models a utility's grid and runs the studies a new connection waits for. With Duquesne Light it screened connection requests on six feeders over all 8,760 hours of the year in under 60 seconds.",
-    "pages": [
-     "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening"
-    ],
-    "said": "On six DLC feeders, interconnection requests were screened across all 8,760 hours of the year. ... Base case to screened violations in under 60 seconds.",
-    "publisher": "ThinkLabs AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower round 2",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-12-17",
-    "part": "Site finders and grid connection"
-   }
-  },
-  {
    "name": "Splight",
    "status": {
     "value": "Private",
@@ -1660,71 +1480,6 @@
      "day": "2026-12-24"
     },
     "as_of": "2026-12-24",
-    "part": "Site finders and grid connection"
-   }
-  },
-  {
-   "name": "Verse",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse"
-    ],
-    "said": "Bessemer Venture Partners leads Verse’s $54M Series B to scale the leading energy infrastructure platform for battery dispatch intelligence.",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "Bessemer Venture Partners, NVIDIA, Google Ventures, Coatue and Norrsken VC",
-    "pages": [
-     "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse"
-    ],
-    "said": "Bessemer Venture Partners leads Verse’s $54M Series B ... partner with the entire Verse team for the journey ahead, as well as NVIDIA, Google Ventures, Coatue, Norrsken VC, and more.",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series B, USD 54 million",
-    "pages": [
-     "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse"
-    ],
-    "said": "Bessemer Venture Partners leads Verse’s $54M Series B ... Published on Jun 16, 2026",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2026-06",
-    "kind": "Series B",
-    "amount": "USD 54 million",
-    "investors": "led by Bessemer Venture Partners",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Its software uses batteries at a data center to make the load flexible, so that the connection is approved years sooner, by its investor's account. It works with the battery developer Calibrant Energy.",
-    "pages": [
-     "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse"
-    ],
-    "said": "Through a strategic partnership with Calibrant Energy ... Aria makes data center loads flexible without any impact on their operations or reliability. By using battery systems and other technologies to reduce grid utilization during specific periods, developers accelerate interconnection approvals by years",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-06-16",
     "part": "Site finders and grid connection"
    }
   },
@@ -2239,71 +1994,6 @@
    }
   },
   {
-   "name": "Heron Power",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board"
-    ],
-    "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures.",
-    "publisher": "Heron Power",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "Andreessen Horowitz's American Dynamism Fund, Breakthrough Energy Ventures",
-    "pages": [
-     "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board"
-    ],
-    "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures.",
-    "publisher": "Heron Power",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series B, USD 140 million",
-    "pages": [
-     "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board"
-    ],
-    "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures.",
-    "publisher": "Heron Power",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2026-02",
-    "kind": "Series B",
-    "amount": "USD 140 million",
-    "investors": "Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures, co-leads",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Makes a solid-state transformer that turns medium-voltage grid power into 800-volt direct current for datacenter racks, with storage built in; not yet in mass production.",
-    "pages": [
-     "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement"
-    ],
-    "said": "Heron Link is designed to address those challenges by converting medium-voltage grid power directly to 800 VDC with integrated energy storage, reducing the number of conversion stages and simplifying the path from the grid to the rack.",
-    "publisher": "Heron Power",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-10-21",
-    "part": "Batteries at the site"
-   }
-  },
-  {
    "name": "DG Matrix",
    "status": {
     "value": "Private",
@@ -2513,20 +2203,7 @@
      "day": "2026-12-24"
     }
    },
-   "owner": {
-    "value": "T. Rowe Price, GE Vernova, TPG Rise Climate, Breakthrough Energy Ventures, Coatue, Energy Impact Partners, The Engine Ventures, Temasek, GIC and Prelude Ventures, among others, as named at its Series F of October 2024",
-    "pages": [
-     "https://www.tpg.com/news-and-insights/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations"
-    ],
-    "said": "announced today a $405 million Series F financing round led by T. Rowe Price. ... Also joining the Series F round is GE Vernova, along with existing investors TPG Rise Climate, Breakthrough Energy Ventures (BEV), Capricorn’s Technology Impact Funds, Coatue, Energy Impact Partners (EIP), MIT’s The Engine Ventures, NGP, Temasek, GIC, Prelude Ventures, Claure Group, Gigascale Capital, Blindspot Ventures, and VamosVentures.",
-    "publisher": "TPG, an investor in Form Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower round 2",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
+   "owner": null,
    "round": {
     "value": "Series G, USD 750 million",
     "pages": [
@@ -2545,7 +2222,9 @@
     "investors": "",
     "class": "equity round"
    },
-   "gaps": [],
+   "gaps": [
+    "owner: its page is on a host whose terms bar automated readers"
+   ],
    "leads": [],
    "role": {
     "value": "Makes iron-air batteries that discharge for up to 100 hours; Crusoe has reserved 12 GWh for AI datacenters from 2027.",
@@ -2940,64 +2619,48 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.aalo.com/post/crusoe-and-aalo-atomics-form-strategic-partnership"
+     "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf"
     ],
-    "said": "Founded in 2023, Aalo has secured over $136M in funding to date from multiple investors, including Valor Equity Partners, 50Y, Fine Structure Ventures, Hitachi Ventures, NRG Energy, Vamos Ventures, Tishman Speyer, Kindred Ventures, Harpoon Ventures",
-    "publisher": "Aalo Atomics",
+    "said": "Aalo is venture-backed",
+    "publisher": "Gateway for Accelerated Innovation in Nuclear, Idaho National Laboratory (its directory of April 2026)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     }
    },
    "owner": {
-    "value": "Valor Equity Partners, 50Y, Fine Structure Ventures, Hitachi Ventures, NRG Energy, Vamos Ventures, Tishman Speyer, Kindred Ventures and Harpoon Ventures, among others",
+    "value": "50Y, Valor Equity Partners, Harpoon Ventures, Crosscut, SNR, Alumni Ventures, Preston Werner, Earth Venture, Garage Capital, Wayfinder, Jeff Dean and Nucleation Capital, among others",
     "pages": [
-     "https://www.aalo.com/post/crusoe-and-aalo-atomics-form-strategic-partnership"
+     "https://gain.inl.gov/content/uploads/4/2026/04/GAIN-Advanced-Nuclear-Directory-2026-April-23.pdf"
     ],
-    "said": "Founded in 2023, Aalo has secured over $136M in funding to date from multiple investors, including Valor Equity Partners, 50Y, Fine Structure Ventures, Hitachi Ventures, NRG Energy, Vamos Ventures, Tishman Speyer, Kindred Ventures, Harpoon Ventures",
-    "publisher": "Aalo Atomics",
+    "said": "Aalo is venture-backed ... Major Investors: 50Y, Valor Equity Partners, Harpoon Ventures, Crosscut, SNR, Alumni Ventures, Preston Werner, Earth Venture, Garage Capital, Wayfinder, Jeff Dean, Nucleation Capital, and more",
+    "publisher": "Gateway for Accelerated Innovation in Nuclear, Idaho National Laboratory (its directory of April 2026)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
     "as": "investors"
    },
-   "round": {
-    "value": "Series B, the last round its own pages name; they also say it has raised more than USD 300 million in all, more than its named rounds add up to, so money came in that they do not tell of, USD 100 million",
-    "pages": [
-     "https://www.aalo.com/"
-    ],
-    "said": "$300M+ raised. ... Raises $6M Seed. ... $30M Series A. ... Raises $100M Series B.",
-    "publisher": "Aalo Atomics",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2025",
-    "kind": "Series B, the last round its own pages name; they also say it has raised more than USD 300 million in all, more than its named rounds add up to, so money came in that they do not tell of",
-    "amount": "USD 100 million",
-    "investors": "",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "round: its page is on a host whose terms bar automated readers"
+   ],
    "leads": [],
    "role": {
-    "value": "Builds reactors to power AI datacenters, sold as plants of 50 MW; the first datacenter it names is one modular Crusoe unit in 2027, as a proof of concept, with 50 MW plants at Crusoe sites intended by the end of 2029",
+    "value": "Develops a sodium-cooled reactor of about 10 MW; only a test assembly without coolant or output has gone critical, and a full power test is planned for 2027",
     "pages": [
-     "https://www.aalo.com/post/crusoe-and-aalo-atomics-form-strategic-partnership"
+     "https://www.nrc.gov/docs/ML2619/ML26198A212.pdf"
     ],
-    "said": "Aalo will initially power a Crusoe Spark ™ modular data center, running Crusoe Cloud, in 2027 as a proof of concept. Looking forward, Aalo and Crusoe intend to deploy Aalo Pods and Aalo’s 50 MWe XMR power plants at Crusoe data centers, by the end of 2029.",
-    "publisher": "Aalo Atomics",
+    "said": "Critical Assembly Test <10 Watts (\"zero\"-power, dry (no sodium coolant), no electrical output). ... Full power test in 2027 (30 MW-thermal = ~10MW electric",
+    "publisher": "U.S. Department of Energy (its slides of July 2026, in the NRC's public record)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
-    "as_of": "2026-07-30",
-    "part": "Small reactors"
+    "as_of": "2026-07"
    }
   },
   {
@@ -3070,64 +2733,48 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://radiantnuclear.com/news/series-d-announcement"
+     "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding"
     ],
-    "said": "today announced that it has raised more than $300 million in a new round of funding. ... This new round, led by Draper Associates and Boost VC, ... Radiant also received additional investment from Founders Fund, ARK Venture Fund, Chevron Technology Ventures, and others.",
-    "publisher": "Radiant",
+    "said": "has successfully closed a Series D financing raising more than $300 million",
+    "publisher": "Orrick",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     }
    },
    "owner": {
-    "value": "Draper Associates and Boost VC (leads of the last round), Founders Fund, ARK Venture Fund and Chevron Technology Ventures, among others",
+    "value": "Draper Associates and Boost VC (leads of the Series D) and earlier investors the page does not name",
     "pages": [
-     "https://radiantnuclear.com/news/series-d-announcement"
+     "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding"
     ],
-    "said": "today announced that it has raised more than $300 million in a new round of funding. ... This new round, led by Draper Associates and Boost VC, ... Radiant also received additional investment from Founders Fund, ARK Venture Fund, Chevron Technology Ventures, and others.",
-    "publisher": "Radiant",
+    "said": "The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors.",
+    "publisher": "Orrick",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
     "as": "investors"
    },
-   "round": {
-    "value": "strategic investment that joined its open financing round, not disclosed",
-    "pages": [
-     "https://www.radiantnuclear.com/news/lockheed-strategic-investment"
-    ],
-    "said": "today announced a strategic investment from Lockheed Martin through their investment arm, Lockheed Martin Ventures, further oversubscribing Radiant’s current financing round.",
-    "publisher": "Radiant",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2026-02-17",
-    "kind": "strategic investment that joined its open financing round",
-    "amount": "not disclosed",
-    "investors": "Lockheed Martin Ventures",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "round: its page is on a host whose terms bar automated readers"
+   ],
    "leads": [],
    "role": {
-    "value": "Builds Kaleidos, a transportable 1 MW reactor; Equinix, a datacenter company, has a signed pre-order for 20 of them, and power for the US Army and Air Force is to start in early 2028",
+    "value": "Develops Kaleidos, a microreactor of about 1 MW in one shipping container; NRC pre-application talks since October 2022",
     "pages": [
-     "https://www.radiantnuclear.com/careers"
+     "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos"
     ],
-    "said": "Its flagship offering is Kaleidos, a 1-megawatt transportable microreactor. Radiant has raised more than $575 million from investors, is under contract to deliver power to the U.S. Army and Air Force starting in early 2028, and has a signed pre-order with Equinix for 20 Kaleidos units.",
-    "publisher": "Radiant",
+    "said": "pre-application activities with Radiant Industries, Inc. (Radiant), starting in October 2022. ... a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container.",
+    "publisher": "U.S. Nuclear Regulatory Commission",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
-    "as_of": "2026-12-24",
-    "part": "Small reactors"
+    "as_of": "2026-10-21"
    }
   },
   {
@@ -3135,64 +2782,48 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c"
+     "https://www.nrc.gov/docs/ML2621/ML26217A115.pdf"
     ],
-    "said": "today announced it has closed an oversubscribed Series C of more than $100 million led by the Astera Institute, with participation from JAM Fund, Gigafund, The Haskell Company, AE Ventures, Ultranative, Galaxy Interactive, and Woori Technology Co., Ltd., among others.",
-    "publisher": "Last Energy",
+    "said": "Last Energy is a privately held Delaware corporation established in 2018.",
+    "publisher": "Last Energy, paper filed with the U.S. Nuclear Regulatory Commission",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     }
    },
    "owner": {
-    "value": "Astera Institute (lead of the last round), JAM Fund, Gigafund, The Haskell Company, AE Ventures, Ultranative, Galaxy Interactive and Woori Technology, among others",
+    "value": "Gigafund, whose co-founder Luke Nosek sits on its board",
     "pages": [
-     "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c"
+     "https://www.gigafund.com"
     ],
-    "said": "today announced it has closed an oversubscribed Series C of more than $100 million led by the Astera Institute, with participation from JAM Fund, Gigafund, The Haskell Company, AE Ventures, Ultranative, Galaxy Interactive, and Woori Technology Co., Ltd., among others.",
-    "publisher": "Last Energy",
+    "said": "Luke also sits on the boards of Last Energy",
+    "publisher": "Gigafund",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
     "as": "investors"
    },
-   "round": {
-    "value": "Series C, more than USD 100 million",
-    "pages": [
-     "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c"
-    ],
-    "said": "today announced it has closed an oversubscribed Series C of more than $100 million led by the Astera Institute, with participation from JAM Fund, Gigafund, The Haskell Company, AE Ventures, Ultranative, Galaxy Interactive, and Woori Technology Co., Ltd., among others.",
-    "publisher": "Last Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2025-12-16",
-    "kind": "Series C",
-    "amount": "more than USD 100 million",
-    "investors": "led by the Astera Institute",
-    "class": "equity round"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "round: its page is on a host whose terms bar automated readers"
+   ],
    "leads": [],
    "role": {
-    "value": "Builds a 20 MW pressurized-water reactor that it aims to place in clusters near AI datacenters and industrial sites",
+    "value": "Develops the PWR-20, a 20 MW reactor; the NRC is reviewing its application for limited early work at a site in Caldwell County, Texas",
     "pages": [
-     "https://www.lastenergy.com/news-press/last-energy-awarded-up-to-7-87-million-through-texas-advanced-nuclear-development-fund"
+     "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas"
     ],
-    "said": "the company aims to locate its proprietary 20 MWe microreactor in strategic clusters near AI data centers and industrial facilities.",
-    "publisher": "Last Energy",
+    "said": "currently reviewing Last Energy, Inc.’s application for a Limited Work Authorization (LWA) for its proposed PWR-20 small modular reactor at the Caldwell Site in Caldwell County, Texas. ... 20 MWe (nominal)",
+    "publisher": "U.S. Nuclear Regulatory Commission",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
-    "as_of": "2026-12-10",
-    "part": "Small reactors"
+    "as_of": "2026-11-24"
    }
   },
   {
@@ -3265,64 +2896,48 @@
    "status": {
     "value": "Private",
     "pages": [
-     "https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years"
+     "https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review"
     ],
-    "said": "Blue Energy has raised more than $450 million and is backed by VXI Capital, Engine Ventures, At One Ventures, Tamarack Global, and Constellation Technology Ventures.",
-    "publisher": "Blue Energy",
+    "said": "are backed by VXI Capital, Engine Ventures, At One Ventures and Tamarack Global.",
+    "publisher": "GE Vernova",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     }
    },
    "owner": {
-    "value": "VXI Capital, Engine Ventures, At One Ventures, Tamarack Global and Constellation Technology Ventures",
+    "value": "VXI Capital, Engine Ventures, At One Ventures and Tamarack Global",
     "pages": [
-     "https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years"
+     "https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review"
     ],
-    "said": "Blue Energy has raised more than $450 million and is backed by VXI Capital, Engine Ventures, At One Ventures, Tamarack Global, and Constellation Technology Ventures.",
-    "publisher": "Blue Energy",
+    "said": "are backed by VXI Capital, Engine Ventures, At One Ventures and Tamarack Global.",
+    "publisher": "GE Vernova",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
     "as": "investors"
    },
-   "round": {
-    "value": "strategic equity investment, not disclosed",
-    "pages": [
-     "https://www.blueenergy.co/news/blue-energy-receives-strategic-investment-from-constellation-to-accelerate-commercialization-of-novel-shipyard-manufacturing-and-project-financing-model-for-new-nuclear"
-    ],
-    "said": "today announced a strategic equity investment from Constellation Technology Ventures, the venture arm of Constellation",
-    "publisher": "Blue Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2026-07-16",
-    "kind": "strategic equity investment",
-    "amount": "not disclosed",
-    "investors": "Constellation Technology Ventures",
-    "class": "investment"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "round: its page is on a host whose terms bar automated readers"
+   ],
    "leads": [],
    "role": {
-    "value": "Develops plants that start on gas turbines and add small reactors from GE Vernova Hitachi later; its first, in Texas, is to power a nearby datacenter with about 1 GW of gas in 2030 and another 1.5 GW from up to five reactors from 2032",
+    "value": "Plans a 2.5 GW gas-plus-nuclear plant in Victoria, Texas: gas turbines in 2030, reactors from 2032",
     "pages": [
-     "https://www.blueenergy.co/news/project-acceleration-agreement-with-ge-vernova-hitachi"
+     "https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project"
     ],
-    "said": "Blue Energy will initially power a nearby data center with approximately 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032.",
-    "publisher": "Blue Energy",
+    "said": "to deploy a 2.5 GW gas-plus-nuclear power plant in Texas. ... using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032.",
+    "publisher": "GE Vernova",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
-    "as_of": "2026-08-13",
-    "part": "Small reactors"
+    "as_of": "2026-08-13"
    }
   },
   {
@@ -3460,13 +3075,13 @@
    "status": {
     "value": "Public",
     "pages": [
-     "https://x-energy.com/news/x-energy-amazon-american-electric-power-partner-to-bring-smr-project-to-indiana/"
+     "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm"
     ],
-    "said": "X-Energy, Inc. (Nasdaq: XE)",
-    "publisher": "X-energy",
+    "said": "Class A common stock, par value $0.0001 per share XE The Nasdaq Stock Market LLC",
+    "publisher": "X-energy (its 10-Q for the third quarter of 2026)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower round 2",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
     "ticker": "Nasdaq: XE"
@@ -3482,19 +3097,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Designs the Xe-100, a small reactor meant to be built in plants of several. None has been delivered and no customer has taken a final investment decision. Amazon, an investor since 2024, announced options for more than 5 GW by 2039; the first four reactors, 320 MW with Energy Northwest, are expected to run in the early 2030s.",
+    "value": "Designs the Xe-100, an 80 MW reactor; none has been delivered and no customer has taken a final investment decision",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm"
     ],
-    "said": "Amazon made an equity investment in X-energy in 2024 and announced options to bring more than 5 GWe of new Xe-100 projects online across the U.S. by 2039. ... Amazon and Energy Northwest entered into a Carbon Free Development and Funding Agreement for an initial deployment of four reactors representing 320 MWe, with the potential to upsize the power capacity to 960 MWe. We expect operations of these reactors to commence in the early 2030s. ... We have not yet delivered the Xe-100 or any other reactor to customers and have not achieved final investment decisions for the purchase or deployment of any of our reactors",
+    "said": "The Xe-100 reactor is designed to generate 80 megawatts of electric power ... We have not yet delivered the Xe-100 or any other reactor to customers and have not achieved final investment decisions for the purchase or deployment of any of our reactors",
     "publisher": "X-energy (its 10-Q for the third quarter of 2026)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower round 2",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
-    "as_of": "2026-09-30",
-    "part": "Small reactors"
+    "as_of": "2026-09-30"
    }
   },
   {
@@ -3586,13 +3200,13 @@
    "status": {
     "value": "Public",
     "pages": [
-     "https://www.deepfission.com/newsroom/press-releases/detail/125/deep-fission-signs-binding-25-year-master-energy-purchase-agreement-for-planned-commercial-project"
+     "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm"
     ],
-    "said": "(Nasdaq: FISN)",
-    "publisher": "Deep Fission",
+    "said": "our common stock is listed on The Nasdaq Global Market under the symbol “FISN,”",
+    "publisher": "Deep Fission (its 10-Q for the third quarter of 2026)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower round 2",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
     "ticker": "Nasdaq: FISN"
@@ -3608,19 +3222,18 @@
    "gaps": [],
    "leads": [],
    "role": {
-    "value": "Developing a small reactor to be placed in deep boreholes about one mile down, first at an industrial park in Parsons, Kansas. On 16 October 2026 it signed a power sale with the Great Plains Development Authority, which has no minimum to purchase; the sale is subject to regulatory approvals.",
+    "value": "Develops a small reactor to be placed in boreholes about one mile down, first at an industrial park in Parsons, Kansas",
     "pages": [
      "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm"
     ],
-    "said": "developing a small modular reactor based on established pressurized water reactor technology, with novel emplacement in deep boreholes approximately one mile below the Earth’s surface. ... On October 16, 2026, the Company entered into a Master Energy Purchase Agreement (the “Agreement”) with the Great Plains Development Authority relating to a planned commercial nuclear power project at the Great Plains Industrial Park in Parsons, Kansas. The Agreement is subject to regulatory approvals and other conditions to commercial operation, and electricity purchases will depend on actual tenant demand, with no minimum purchase obligation.",
+    "said": "developing a small modular reactor based on established pressurized water reactor technology, with novel emplacement in deep boreholes approximately one mile below the Earth’s surface. ... at the Great Plains Industrial Park in Parsons, Kansas.",
     "publisher": "Deep Fission (its 10-Q for the third quarter of 2026)",
     "read": "2026-12-24",
     "checked": {
-     "by": "second reader, aipower round 2",
+     "by": "second reader, aipower s_reactors",
      "day": "2026-12-24"
     },
-    "as_of": "2026-10-16",
-    "part": "Small reactors"
+    "as_of": "2026-10-16"
    }
   },
   {
@@ -3690,22 +3303,7 @@
     "why": "listed"
    },
    "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Behind Project Jupiter in Doña Ana County, New Mexico, an AI data center campus that Oracle and the developer BorderPlex plan to run wholly on up to 2.45 GW of Bloom Energy fuel cells on site, in place of gas turbines and diesel generators; Oracle says it bears all the project's energy costs. Announced, not running.",
-    "pages": [
-     "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/"
-    ],
-    "said": "Oracle and BorderPlex Digital Assets today announced Project Jupiter will utilize Bloom Energy fuel cells to fully power the AI data center campus in Doña Ana County, New Mexico. ... the data center will be supported by up to 2.45 GW of installed Bloom fuel cell capacity. This updated power design will replace Project Jupiter's previously planned gas turbines and diesel generators ... Oracle will continue to bear all energy costs for Project Jupiter",
-    "publisher": "Oracle",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-04-27",
-    "part": "Buyers and builders"
-   }
+   "leads": []
   },
   {
    "name": "Meta Platforms",
@@ -4029,135 +3627,6 @@
    }
   },
   {
-   "name": "Antora Energy",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.antora.com/insights/series-c"
-    ],
-    "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse",
-    "publisher": "Antora Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "G2 Venture Partners, Eclipse, Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr, Westly Group, StepStone Group, Liberty Mutual Strategic Ventures, Decarbonization Partners, Impact Science Ventures, Trust Ventures, Breakthrough Energy Ventures and Lowercarbon Capital",
-    "pages": [
-     "https://www.antora.com/insights/series-c"
-    ],
-    "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse, with participation from new investors including Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr, Westly Group, StepStone Group, and Liberty Mutual Strategic Ventures. Existing investors also contributed to the round, including Decarbonization Partners, Impact Science Ventures, Trust Ventures, Breakthrough Energy Ventures, and Lowercarbon Capital.",
-    "publisher": "Antora Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series C, USD 550 million",
-    "pages": [
-     "https://www.antora.com/insights/series-c"
-    ],
-    "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse, with participation from new investors including Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr, Westly Group, StepStone Group, and Liberty Mutual Strategic Ventures. Existing investors also contributed to the round, including Decarbonization Partners, Impact Science Ventures, Trust Ventures, Breakthrough Energy Ventures, and Lowercarbon Capital.",
-    "publisher": "Antora Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "date": "2026-07-30",
-    "kind": "Series C",
-    "amount": "USD 550 million",
-    "investors": "co-led by G2 Venture Partners and Eclipse",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Makes batteries that store electricity as heat in carbon blocks and give back heat or power around the clock; it sells to industry, data centers and the grid, and says it has signed agreements with hyperscalers, which it does not name",
-    "pages": [
-     "https://www.antora.com/insights/series-c"
-    ],
-    "said": "with a growing pipeline of signed agreements with hyperscalers and industrial leaders. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power. ... Antora Energy delivers affordable, reliable energy to industry, data centers, and the grid.",
-    "publisher": "Antora Energy",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower gas_young; second reader, aipower gas_listed; second reader, aipower fuelcells; second reader, aipower sites; second reader, aipower batteries; second reader, aipower reactors; second reader, aipower buyers_rules; second reader, aipower funders; second reader, aipower mend_A; second reader, aipower mend_B; second reader, aipower mend_C; second reader, aipower mend_D; second reader, aipower series",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-07-30",
-    "part": "Batteries at the site"
-   }
-  },
-  {
-   "name": "Parallax",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
-    ],
-    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
-    "publisher": "Eclipse, an investor in the company",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "Eclipse, Lux Capital, Founders Fund, Valor, Greylock, General Catalyst",
-    "pages": [
-     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
-    ],
-    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
-    "publisher": "Eclipse, an investor in the company",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "Series A, told on the day the firm first showed itself, USD 75 million, after a seed round of USD 42 million",
-    "pages": [
-     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
-    ],
-    "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A.",
-    "publisher": "Eclipse, an investor in the company",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
-     "day": "2026-12-24"
-    },
-    "date": "2026-09-24",
-    "kind": "Series A, told on the day the firm first showed itself",
-    "amount": "USD 75 million, after a seed round of USD 42 million",
-    "investors": "Greylock and General Catalyst led",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Developing a gas generator of about 10 MW made without exotic alloys, for AI campuses; none runs yet, and the first shipments are planned for 2028.",
-    "pages": [
-     "https://eclipse.capital/blog/building-turbines-on-ai-timelines"
-    ],
-    "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... intends to start shipping turbines to early customers in 2028.",
-    "publisher": "Eclipse, an investor in the company",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-09-24"
-   }
-  },
-  {
    "name": "Mechademy",
    "status": {
     "value": "Private",
@@ -4427,101 +3896,11 @@
    "gaps": [
     "round: fluxco.com and Congruent's page give no round; 8VC's company list does not name it; only the press tells of a seed round"
    ],
-   "leads": [],
-   "role": {
-    "value": "Runs a marketplace that links buyers of transformers to more than 150 makers around the world.",
-    "pages": [
-     "https://fluxco.com/"
-    ],
-    "said": "We connect customers to a network of 150+ OEMs around the world",
-    "publisher": "Fluxco",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p2_plants; second reader, aipower p2_permits; second reader, aipower p2_startups 1; second reader, aipower p2_startups 2",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-12-24"
-   }
-  },
-  {
-   "name": "Torus",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
-    ],
-    "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital.",
-    "publisher": "Torus",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
-     "day": "2026-12-24"
-    }
-   },
-   "owner": {
-    "value": "Magnetar, ICONIQ, Origin Ventures, Ridgeline Partners, Trinity Capital",
-    "pages": [
-     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
-    ],
-    "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital.",
-    "publisher": "Torus",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
-     "day": "2026-12-24"
-    },
-    "as": "investors"
-   },
-   "round": {
-    "value": "growth capital; the release does not say how much is equity and how much is debt, USD 500 million",
-    "pages": [
-     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
-    ],
-    "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital.",
-    "publisher": "Torus",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
-     "day": "2026-12-24"
-    },
-    "date": "2026-11-11",
-    "kind": "growth capital; the release does not say how much is equity and how much is debt",
-    "amount": "USD 500 million",
-    "investors": "Magnetar led, with ICONIQ, Origin Ventures, Ridgeline Partners and Trinity Capital",
-    "class": "equity round"
-   },
-   "gaps": [],
-   "leads": [],
-   "role": {
-    "value": "Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid.",
-    "pages": [
-     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
-    ],
-    "said": "Foundry is prefabricated and modular, at 1-20 MW per site, with no building construction required. ... Foundry is installed behind the meter, using available headroom, or available electricity, at individual transformers. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection.",
-    "publisher": "Torus",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-11-11"
-   }
+   "leads": []
   },
   {
    "name": "Aston Power",
-   "status": {
-    "value": "Private",
-    "pages": [
-     "https://www.astonpower.com/news"
-    ],
-    "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth",
-    "publisher": "Aston Power",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
-     "day": "2026-12-24"
-    }
-   },
+   "status": null,
    "owner": {
     "value": "Building Ventures, TDK Ventures, JLL Spark",
     "pages": [
@@ -4536,25 +3915,11 @@
     },
     "as": "investors"
    },
-   "round": {
-    "value": "funding, no stage named on this page, USD 20 million",
-    "pages": [
-     "https://www.astonpower.com/news"
-    ],
-    "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million",
-    "publisher": "Aston Power",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
-     "day": "2026-12-24"
-    },
-    "date": "2026-06-16",
-    "kind": "funding, no stage named on this page",
-    "amount": "USD 20 million",
-    "investors": "TDK Ventures and JLL",
-    "class": "investment"
-   },
-   "gaps": [],
+   "round": null,
+   "gaps": [
+    "status: its page is on a host whose terms bar automated readers",
+    "round: its page is on a host whose terms bar automated readers"
+   ],
    "leads": [],
    "role": {
     "value": "Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record.",
@@ -4901,32 +4266,6 @@
     },
     "as_of": "2026-12-24"
    }
-  },
-  {
-   "name": "PowerChampions",
-   "status": null,
-   "owner": null,
-   "round": null,
-   "gaps": [
-    "status: home and news pages do not say who owns it or whether it is listed",
-    "owner: home and news pages name no investor",
-    "round: home and news pages tell of none"
-   ],
-   "leads": [],
-   "role": {
-    "value": "A group that brings independent generator service firms and electrical contractors under one name, and gives them national expertise, capital and support. It serves backup power. It is not a maker of machines, and its page tells of no plant that powers a datacenter.",
-    "pages": [
-     "https://www.power-champions.com/"
-    ],
-    "said": "We unite independent generator service providers and electrical contractors under one trusted banner ... plays a critical role in delivering backup power ... Our partnership model preserves your brand and leadership, while providing access to national expertise, capital and operational support.",
-    "publisher": "PowerChampions",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower p4_running; second reader, aipower p4_orders; second reader, aipower p4_leases 1; second reader, aipower p4_leases 2; second reader, aipower p4_startups",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-12-24"
-   }
   }
  ],
  "plants": [
@@ -5012,11 +4351,15 @@
   "Joule Capital Partners: owner: no page of its own could be read; the same pages",
   "Joule Capital Partners: round: only the press and data vendors tell of a Series B; no page of the company or an investor was found",
   "Camus Energy: round: camus.energy press releases (they begin in August 2026) and congruentvc.com; the release of the Series A extension of February 2024 is only on businesswire.com, shut to us; camus.energy/company and Congruent's page (24 December 2026) give only a press headline",
-  "ThinkLabs AI: round: thinklabs.ai/about says Energy Impact Partners led its USD 28 million Series A, with NVentures and Edison International, and gives no day, so the round stands as an event of 24 December 2026; thinklabs.ai/news names no Series A",
   "Splight: round: splight.com has no newsroom; the release of August 2025 is only on prnewswire.com, shut to us; bluebearcap.com lists the company with no round; noa.vc and edpventures.com gave no text on 24 December 2026",
   "ON.energy: status: no page read says whether it is private: its home, team, financing and press pages",
   "ON.energy: owner: its home, team, financing and press pages name no investor; its team page (24 December 2026) names its founders and no investor",
   "ON.energy: round: its press and financing pages give project finance only, no equity round",
+  "Form Energy: owner: its page is on a host whose terms bar automated readers",
+  "Aalo Atomics: round: its page is on a host whose terms bar automated readers",
+  "Radiant: round: its page is on a host whose terms bar automated readers",
+  "Last Energy: round: its page is on a host whose terms bar automated readers",
+  "Blue Energy: round: its page is on a host whose terms bar automated readers",
   "Mechademy: round: its home and about pages; Silverton's list gives no sum and no day; csl-ventures.com could not be read",
   "Exowatt: round: Atomic's page names the investors and gives no round; exowatt.com shuts our reader out; only the press gives sums",
   "Rune: round: rune.energy and Lowercarbon's page name investors and give no round; only the press tells the Series A",
@@ -5024,12 +4367,11 @@
   "Equiptra: owner: its home, about and contact pages name no investor",
   "Equiptra: round: its home, about and contact pages; only the press tells of a seed round",
   "Fluxco: round: fluxco.com and Congruent's page give no round; 8VC's company list does not name it; only the press tells of a seed round",
+  "Aston Power: status: its page is on a host whose terms bar automated readers",
+  "Aston Power: round: its page is on a host whose terms bar automated readers",
   "ReflowX: status: its home, about and press pages do not say who owns it",
   "ReflowX: owner: its home, about and press pages name no investor",
   "ReflowX: round: its home, about and press pages tell no round",
-  "Critical Energy: round: its own pages only list press headlines, one of which gives USD 22 million; MaC and Humba's pages give no sum, and Upfront's and Susa's gave our reader no text about it",
-  "PowerChampions: status: home and news pages do not say who owns it or whether it is listed",
-  "PowerChampions: owner: home and news pages name no investor",
-  "PowerChampions: round: home and news pages tell of none"
+  "Critical Energy: round: its own pages only list press headlines, one of which gives USD 22 million; MaC and Humba's pages give no sum, and Upfront's and Susa's gave our reader no text about it"
  ]
 }

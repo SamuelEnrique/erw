@@ -205,6 +205,62 @@
   "e10.state": {
    "mark": "right",
    "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": "The same page gives the split: 1 GW from gas turbines, 1.5 GW from up to five reactors."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The release never names the Series D: 'Series' is nowhere on the page, only 'Radiant's current financing round'. That it is the same round is an inference, which the second reader's own earlier words also made. Write: was followed on 2026-02-17: Lockheed Martin Ventures invested too, 'further oversubscribing Radiant's current financing round' by Radiant's own release, which names neither the Series D nor the sum."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The sums and the milestones are on the page, but the state is told as of the day of the event itself, and the Army has a later page (19 October 2026, https://www.army.mil/article/296206). Cite that page and write: was followed on 2026-10-16: Radiant and the Army held the first site visit at Fort Benning, Georgia, which is scheduled to receive three reactors; the site there still needs final approval. The ceiling and the milestones then belong in e5, on the Army's page of 26 August."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "The page bears the 2028 plan; it does not name Equinix or the preorder, which stand on the event's own page."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The cited DCVC page says only that Radiant was awarded USD 750 million to provide 15 microreactors to the US Army, first delivery in 2028; it says nothing of other vendors or of bases. That stands on the Army's page (https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors). Cite the Army's page and write: The US Army chose Radiant as one of five vendors of microreactors for its bases, with up to USD 2.2 billion for the five together, paid only when milestones are met. Or keep the DCVC page and write: By its investor DCVC's account, the US Army awarded Radiant USD 750 million to provide 15 microreactors, with first delivery in 2028."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "The paper is of July 2026; one search on 2026-12-24 showed no listing."
+  },
+  "k3.founded": {
+   "mark": "right",
+   "why": "The page's word is 'established', of the corporation."
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The cited DCVC page says only that Radiant was awarded USD 750 million to provide 15 microreactors to the US Army, first delivery in 2028; it says nothing of other vendors or of bases. That stands on the Army's page (https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors). Cite the Army's page and write: The US Army chose Radiant as one of five vendors of microreactors for its bases, with up to USD 2.2 billion for the five together, paid only when milestones are met. Or keep the DCVC page and write: By its investor DCVC's account, the US Army awarded Radiant USD 750 million to provide 15 microreactors, with first delivery in 2028."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42057): The sums and the milestones are on the page, but the state is told as of the day of the event itself, and the Army has a later page (19 October 2026, https://www.army.mil/article/296206). Cite that page and write: was followed on 2026-10-16: Radiant and the Army held the first site visit at Fort Benning, Georgia, which is scheduled to receive three reactors; the site there still needs final approval. The ceiling and the milestones then belong in e5, on the Army's page of 26 August."
   }
  }
 }
