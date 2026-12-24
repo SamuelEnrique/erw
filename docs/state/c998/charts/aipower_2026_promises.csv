@@ -1,6 +1,7 @@
 # On-site plants whose first promise and later word can both be read on their firms' own pages; not a fair sample
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
+# S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
 # S46: https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm
 # S48: https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm
 # S59: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
@@ -8,8 +9,6 @@
 # S98: https://www.aep.com/news/stories/view/12314/
 # S99: https://docs.aep.com/docs/investors/eventspresentationsandwebcasts/December_2026_Investor_Handout.pdf
 # S112: https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm
-# S135: https://www.blueenergy.co/news/project-acceleration-agreement-with-ge-vernova-hitachi
-# S136: https://www.blueenergy.co/news/blue-energy-becomes-first-gas-to-nuclear-platform-accepted-into-institute-of-nuclear-power-operations
 # S190: https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm
 # S202: https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm
 # S203: https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm
@@ -18,12 +17,16 @@
 # S250: https://www.pacificoenergy.com/gw-ranch
 # S275: https://www.crusoe.ai/resources/newsroom/blue-energy-and-crusoe-partner-to-develop-nuclear-powered-ai-data-center
 # S279: https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm
+# S410: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
 # S420: https://www.sec.gov/Archives/edgar/data/2071778/000121390025094424/ea0252333-11.htm
 # S421: https://content.govdelivery.com/accounts/OHPUC/bulletins/3f348f9
 # S422: https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm
 # S424: https://www.williams.com/wp-content/uploads/sites/8/2025/08/1355-Socrates-North-Fact-Sheet_v6.pdf
 # S425: https://www.williams.com/expansion-project/socrates-power-solution-facilities/
 # S433: https://www.sec.gov/Archives/edgar/data/107263/000010726325000102/wmb-20250331.htm
+# S578: https://investors.caterpillar.com/news/news-details/2026/American-Intelligence--Power-Forms-Strategic-Alliance-with-Caterpillar-and-Boyd-CAT-to-Deploy-2-Gigawatts-of-Dedicated-Power-for-Hyperscale-AI-Infrastructure/default.aspx
+# S601: https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project
+# T4: ERW table `eia860m_planned_generators`: EIA-860M, inventory of planned generators as of November 2026; retrieved 23 December 2026. https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx
 plant,mw_as_told,first_told,told_now_or_done,so_far,source
 "Bloom for Oracle, first system",-,90 days to deliver,55 days,early,S219
 "Williams, Socrates South, Ohio",200,second half of 2026,in service late July 2026,on time,"S433, S65"
@@ -31,8 +34,9 @@ plant,mw_as_told,first_told,told_now_or_done,so_far,source
 "Williams, Apollo and Aquila",490 and 520,first half of 2027,second half of 2027 to first half of 2028,six months to a year late,"S279, S65"
 "Nebius' computing in New Jersey, now to run on Bloom's cells",250 guaranteed,computing in 2025 and 2026,the rest in the second quarter of 2027,"a late datacenter, not a promise of Bloom's","S422, S203, S202"
 "Fermi, Project Matador, Texas","about 1,100, 200 of it the utility's",end of 2026,600 of its own at the end of 2027,"a year late, and smaller","S420, S48"
-"Blue Energy for Crusoe, gas, Texas","about 1,000",as early as 2028,"2030, then 2028 again","moved two years, and back","S275, S135, S136"
+"Blue Energy, gas, Texas, first told with Crusoe","about 1,000",as early as 2028,"2030, for a nearby datacenter",two years late,"S275, S601"
+"Nscale, Monarch, West Virginia, first 2 GW","2,000",online in 2027,first half of 2028,up to half a year late,"S578, S410"
 "ERock for El Paso Electric, McCloud",366,mid-2027,on track for mid-2027,not yet due,"S190, S46"
-"Solaris, Stateline, for xAI",900,through the first quarter of 2027,no lease begun by 30 September 2026,not yet due,"S112, S59"
-"AEP, Cheyenne, Wyoming",702,end of 2028,end of 2028,not yet due,"S98, S99"
+"Solaris, Stateline, for xAI",900,"open; in September 2026, through the first quarter of 2027","no lease begun by 30 September; first power in the second half of 2026, by slides of 30 November",not yet due,"S112, S59, S38"
+"AEP, Cheyenne, Wyoming",702,end of 2028,"end of 2028, by AEP; February 2027, by EIA's list of November 2026",not yet due,"S98, S99, T4"
 "Pacifico, GW Ranch, Texas","1,000, first phase",first power in the first half of 2027,"first power in the first quarter of 2027, 1,000 MW in 2028",not yet due,"S249, S250"

@@ -12,16 +12,16 @@
 # S513: https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf
 # T6: ERW table `eia_retail_electricity_prices`: EIA, Electric Power Monthly, average retail price of electricity to industry, by state and month; retrieved 23 December 2026. https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
 plant,what_is_in_it,low,high,what_it_is,source
-Gas engines at the prices contracts here pay,before gas,37,47,"our sum, at USD 1,400 to 1,510 a kilowatt","S73, S187, S513, S502"
-Gas engines at the prices contracts here pay,with gas at July 2026's price or the year's mean,59,71,"our sum, at USD 1,400 to 1,510 a kilowatt","S73, S187, S513, S502"
-Gas engines at the prices contracts here pay,with gas at January 2026's price,88,98,"our sum, at USD 1,400 to 1,510 a kilowatt","S73, S187, S513, S502"
+Gas engines at the prices contracts here pay,before gas,37,47,"our sum, at USD 1,400 to 1,510 a kilowatt; the upper price is a utility's plant, McCloud","S73, S187, S513, S502"
+Gas engines at the prices contracts here pay,with gas at July 2026's price or the year's mean,59,71,"our sum, at USD 1,400 to 1,510 a kilowatt; the upper price is a utility's plant, McCloud","S73, S187, S513, S502"
+Gas engines at the prices contracts here pay,with gas at January 2026's price,88,98,"our sum, at USD 1,400 to 1,510 a kilowatt; the upper price is a utility's plant, McCloud","S73, S187, S513, S502"
 Gas engines at EIA's cost,before gas,52,63,"our sum, at USD 2,240 a kilowatt in dollars of 2022","S513, S502"
 Gas engines at EIA's cost,with gas at July 2026's price or the year's mean,74,87,"our sum, at USD 2,240 a kilowatt in dollars of 2022","S513, S502"
 Gas engines at EIA's cost,with gas at January 2026's price,103,115,"our sum, at USD 2,240 a kilowatt in dollars of 2022","S513, S502"
 "Small turbines built from aircraft engines, at EIA's cost",before gas,61,74,"our sum, at USD 2,275 in dollars of 2025","S501, S502"
 "Small turbines built from aircraft engines, at EIA's cost",with gas at July 2026's price or the year's mean,86,102,"our sum, at USD 2,275 in dollars of 2025","S501, S502"
 "Small turbines built from aircraft engines, at EIA's cost",with gas at January 2026's price,119,133,"our sum, at USD 2,275 in dollars of 2025","S501, S502"
-"Socrates South, Ohio",before gas,84,117,"a signed contract's fixed payments, pipeline included; fuel is charged on top","S65, S285"
+"Socrates South, Ohio",before gas,84,117,"a signed contract's fixed payments, pipeline included; fuel and usage are charged on top","S65, S285"
 "Fuel cells, Nebius with Bloom",before gas,119,119,"a signed contract, up to USD 2.6 billion over ten years for 250 MW","S202, S247"
 "Fuel cells, Nebius with Bloom","gas alone, July 2026",15,19,"a signed contract, up to USD 2.6 billion over ten years for 250 MW","S202, S247"
 Beside them: industry in Texas,"delivered price, October 2026",71.9,71.9,"average delivered price, October and January 2026",T6

@@ -1,7 +1,6 @@
 # What one megawatt brings in a year, and the months of rent put off, or of a seller of computing's revenue, that pay for the dearer plants behind a megawatt of computing; all worked out in the report
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
-# S35: https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas
 # S54: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 # S98: https://www.aep.com/news/stories/view/12314/
@@ -27,10 +26,6 @@ months that pay for the plant,"Gas plant with pipelines, 3.07 to 3.60; low","ren
 months that pay for the plant,"Gas plant with pipelines, 3.07 to 3.60; high","rent put off, 1.65 to 2.37 a year, in value today at 10 percent",64,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S279, S273, S65, S179, S191"
 months that pay for the plant,"Gas plant with pipelines, 3.07 to 3.60; low","revenue of a seller of computing, CoreWeave's, 8.6 a year",5.7,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S279, S273, S65, S54"
 months that pay for the plant,"Gas plant with pipelines, 3.07 to 3.60; high","revenue of a seller of computing, CoreWeave's, 8.6 a year",7.3,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S279, S273, S65, S54"
-months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; low","rent put off, 1.65 to 2.37 a year, in value today at 10 percent",51,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S35, S179, S191"
-months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; high","rent put off, 1.65 to 2.37 a year, in value today at 10 percent",94,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S35, S179, S191"
-months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; low","revenue of a seller of computing, CoreWeave's, 8.6 a year",8.8,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S35, S54"
-months that pay for the plant,"Bryant Ranch, storage in the price, 4.73; high","revenue of a seller of computing, CoreWeave's, 8.6 a year",9.6,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S35, S54"
 months that pay for the plant,"Fuel cell plant, 5.70; low","rent put off, 1.65 to 2.37 a year, in value today at 10 percent",65,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S98, S179, S191"
 months that pay for the plant,"Fuel cell plant, 5.70; high","rent put off, 1.65 to 2.37 a year, in value today at 10 percent",126,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S98, S179, S191"
 months that pay for the plant,"Fuel cell plant, 5.70; low","revenue of a seller of computing, CoreWeave's, 8.6 a year",10.6,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S98, S54"

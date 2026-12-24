@@ -2,29 +2,25 @@
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S34: https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/
-# S35: https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas
-# S83: https://www.innio.com/en/news-media/press-releases/innio-secures-620-mw-data-center-follow-on-order/
 # S98: https://www.aep.com/news/stories/view/12314/
 # S99: https://docs.aep.com/docs/investors/eventspresentationsandwebcasts/December_2026_Investor_Handout.pdf
 # S107: https://www.wartsila.com/zaf/media/news/05-10-2026-wartsila-to-supply-282-mw-onsite-power-solution-for-a-u-s-data-center-as-ai-growth-intensifies-demand-for-reliable-power-3797450
-# S118: https://www.innio.com/en/news-media/press-releases/innio-secures-450-mw-order-to-power-next-generation-data-centers/
-# S152: https://investors.bakerhughes.com/news/press-releases/news-details/2026/Dynamis-Power-Solutions-Awards-Baker-Hughes-Major-Power-Generation-Order-for-Data-Centers-Oil--Gas/default.aspx
 # S217: https://www.proenergyservices.com/2026/04/proenergy-to-deliver-major-generating-equipment-to-power-crusoe-ai-factories/
 # S259: https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm
+# S410: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
+# S547: https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/innioq32026earningsprese.htm
 # S553: https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm
-# S559: https://www.innio.com/en/news-media/press-releases/innio-wins-1-1-gigawatt-gas-engine-order-for-major-data-center-campus/
 # S565: https://www.wartsila.com/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3744599
-# S577: https://www.wartsila.com/media/news/29-01-2026-wartsila-chosen-for-a-major-u-s-power-plant-project-addressing-critical-energy-demand-driven-by-data-center-development-3711601
 # S578: https://investors.caterpillar.com/news/news-details/2026/American-Intelligence--Power-Forms-Strategic-Alliance-with-Caterpillar-and-Boyd-CAT-to-Deploy-2-Gigawatts-of-Dedicated-Power-for-Hyperscale-AI-Infrastructure/default.aspx
+# S596: https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus
+# S602: https://www.sec.gov/Archives/edgar/data/2109150/000119312526318820/d174544dex992.htm
 order,mw,ordered_or_told,delivered,fully_running,source
-"Caterpillar engines, Monarch","2,000",January 2026,September 2026 to August 2027,"2027, by the release (section 5)",S578
+"Caterpillar engines, Monarch","2,000",January 2026,September 2026 to August 2027,"2027, by the release; first half of 2028, by its owner in November","S578, S410"
 "Wärtsilä, 42 engines, off grid in Texas",790,second quarter of 2026,2028,late 2029,S565
-"Wärtsilä, 24 engines, owned by a utility",429,first quarter of 2026,open,late 2028 to early 2029,S577
 "Wärtsilä, 15 engines, on site",282,October 2026,2028,2029,S107
-"INNIO, two orders from one campus developer","1,720",second quarter and September 2026,in phases,open,"S559, S83"
-"INNIO, for Liberty Energy",450,third quarter of 2026,by 2028,open,"S553, S118"
-"Baker Hughes, 76 turbines for Dynamis, oil fields included","about 1,300",2026,open,open,S152
+"INNIO, two orders from one campus developer","1,720",second quarter and September 2026,in phases,open,"S602, S553"
+"INNIO, for Liberty Energy",450,third quarter of 2026,by 2028,open,"S553, S547"
 "ProEnergy, 13 turbine sets for Crusoe",650,April 2026,open,open,S217
-"Bloom fuel cells for AEP, Cheyenne",702,January 2026,open,end of 2028,"S259, S98, S99"
-"Bryant Ranch, first phase",486,December 2026,open,second quarter of 2028; first power two quarters earlier,S35
+"Bloom fuel cells for AEP, Cheyenne","702, by AEP's later page",January 2026,open,end of 2028,"S259, S98, S99"
+"ERock, Bryant Ranch, first phase",486 of load,"December 2026, some of it ordered before",installed mid-2027 to mid-2028,open,S596
 "Williams, Argo","2,500",December 2026,open,2030; first power in late 2028,S34

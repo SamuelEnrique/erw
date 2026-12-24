@@ -21,8 +21,6 @@ LOOK AT
 - a constant: sum 'opi1': 12, months in a year
 - a constant: sum 'opi2': 12, months in a year
 - a constant: sum 'opi3': 12, months in a year
-- a constant: sum 'owed': 365, days in a year
-- a constant: sum 'owed': 12, months in a year
 - a constant: sum 'g8': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
 - a constant: sum 'g8': 0.08, the yearly rate at which later rent is worth less
 - a constant: sum 'w8': 0.08, the same yearly rate
@@ -52,18 +50,12 @@ LOOK AT
 - a constant: sum 'xp1': 100000, the same large number
 - a constant: sum 'xp2': 12, months in a year
 - a constant: sum 'xp2': 100000, the same large number
-- a constant: sum 'xy1': 12, months in a year
-- a constant: sum 'xy1': 100000, the same large number
-- a constant: sum 'xy2': 12, months in a year
-- a constant: sum 'xy2': 100000, the same large number
 - a constant: sum 'xf1': 12, months in a year
 - a constant: sum 'xf1': 100000, the same large number
 - a constant: sum 'xf2': 12, months in a year
 - a constant: sum 'xf2': 100000, the same large number
 - a constant: sum 'zp1': 12, months in a year
 - a constant: sum 'zp2': 12, months in a year
-- a constant: sum 'zy1': 12, months in a year
-- a constant: sum 'zy2': 12, months in a year
 - a constant: sum 'zf1': 12, months in a year
 - a constant: sum 'zf2': 12, months in a year
 - a constant: sum 'oncor_a': 825, days, the average Oncor states (large_load_public, Docket 58306)
@@ -101,14 +93,6 @@ LOOK AT
 - a constant: sum 'do_hi': 100000, the same large number
 - a constant: sum 'do_hi': 0.1, the same yearly rate
 - a constant: sum 'do_hi': 1.5, years of building, 18 months
-- a constant: sum 'bo1': 12, months in a year
-- a constant: sum 'bo1': 100000, the same large number
-- a constant: sum 'bo2': 12, months in a year
-- a constant: sum 'bo2': 100000, the same large number
-- a constant: sum 'bo3': 12, months in a year
-- a constant: sum 'bo3': 100000, the same large number
-- a constant: sum 'bo4': 12, months in a year
-- a constant: sum 'bo4': 100000, the same large number
 - a constant: sum 'b20_0': 12, months in a year
 - a constant: sum 'b20_0': 100000, the same large number
 - a constant: sum 'b20_0': 0.2, the share that comes back, a case
@@ -158,7 +142,6 @@ LOOK AT
 - a constant: sum 'so_hi': 1e+06, dollars in a million
 - a constant: sum 'so_hi': 8760, hours in a year
 - a constant: sum 'crn': 1000, thousands in a million, millions in a billion
-- a constant: sum 'vg': 1000, thousands in a million, millions in a billion
 - a constant: sum 'core': 5, years between new cores, S38
 - a constant: sum 'core': 1000, thousands in a million, millions in a billion
 - a constant: sum 'crf': 0.1, the yearly rate assumed
@@ -210,8 +193,11 @@ LOOK AT
 - a constant: sum 'sh_lo': 10, USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW
 - a constant: sum 'sh_hi': 8, USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW
 - a constant: sum 'nvsb': 1000, thousands in a million, millions in a billion
+- a constant: sum 'corelife': 8760, hours in a year
 - a count: 687, days: Oncor's median as large_load_public gives it (row llpub, Docket 58306, item 210, page 64; the field duration_as_stated is text)
 - a count: 825, days: Oncor's average, the same document and page, large_load_public
 - a count: 79, finished transmission connections behind Oncor's median and average, large_load_statements, the same document
 - a count: 44.6, USD billion: whole page of S410, "The Anthropic Services Agreements provide for aggregate payments to us of up to approximately $44.6 billion"
 - a count: 500, USD million: whole page of S47, "a total commitment of up to $500,000", in thousands of dollars, the MUFG facility of 10 February 2026
+- a count: 300,000, USD a megawatt: S38, "Maintenance capex of $300-350k/MW expected to be spent on engine core replacement every five years"
+- a count: 40,000, hours: the page of S438, as the second reader of ladder.md took it down: more than 40,000 hours run by its fleet

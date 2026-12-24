@@ -270,22 +270,6 @@
    }
   },
   {
-   "name": "book",
-   "figure": "0.78",
-   "what": "what was left of the book value of New Fortress's turbines after the loss on their sale",
-   "how": "(a - b) / a",
-   "in": {
-    "a": [
-     368799,
-     "S579"
-    ],
-    "b": [
-     80207,
-     "S579"
-    ]
-   }
-  },
-  {
    "name": "sh_pr",
    "figure": "37",
    "what": "the Puerto Rico price as a share of the sample's first outlay, percent",
@@ -316,22 +300,6 @@
     "b": [
      556,
      "S65"
-    ]
-   }
-  },
-  {
-   "name": "c_bry",
-   "figure": "4.73",
-   "what": "the first phase at Bryant Ranch, storage included, on the gas megawatts, USD million a megawatt",
-   "how": "a / b",
-   "in": {
-    "a": [
-     2300,
-     "S35"
-    ],
-    "b": [
-     486,
-     "S35"
     ]
    }
   },
@@ -845,104 +813,6 @@
    }
   },
   {
-   "name": "owed",
-   "figure": "0.36",
-   "what": "owed to a tenant in the study's illustration, USD million a megawatt a month",
-   "how": "a / b / d * y / m",
-   "in": {
-    "a": [
-     86,
-     "S472"
-    ],
-    "b": [
-     60,
-     "S472"
-    ],
-    "d": [
-     120,
-     "S472"
-    ],
-    "y": [
-     365,
-     "days in a year"
-    ],
-    "m": [
-     12,
-     "months in a year"
-    ]
-   }
-  },
-  {
-   "name": "ow1",
-   "figure": "5",
-   "what": "months of what is owed that equal the plant: cheapest bare plant, campuses' plans",
-   "how": "a * q / o",
-   "in": {
-    "a": [
-     1.4,
-     "S73"
-    ],
-    "q": [
-     "q_ab"
-    ],
-    "o": [
-     "owed"
-    ]
-   }
-  },
-  {
-   "name": "ow2",
-   "figure": "8",
-   "what": "months of what is owed that equal the plant: dearest bare plant, campuses' plans",
-   "how": "a * q / o",
-   "in": {
-    "a": [
-     "c_samp"
-    ],
-    "q": [
-     "q_mo"
-    ],
-    "o": [
-     "owed"
-    ]
-   }
-  },
-  {
-   "name": "ow3",
-   "figure": "7",
-   "what": "months of what is owed that equal the plant: cheapest bare plant, dear case",
-   "how": "a * q / o",
-   "in": {
-    "a": [
-     1.4,
-     "S73"
-    ],
-    "q": [
-     "q_dlo"
-    ],
-    "o": [
-     "owed"
-    ]
-   }
-  },
-  {
-   "name": "ow4",
-   "figure": "12",
-   "what": "months of what is owed that equal the plant: dearest bare plant, dear case",
-   "how": "a * q / o",
-   "in": {
-    "a": [
-     "c_samp"
-    ],
-    "q": [
-     "q_dhi"
-    ],
-    "o": [
-     "owed"
-    ]
-   }
-  },
-  {
    "name": "g8",
    "figure": "0.0770",
    "what": "natural logarithm of 1 + 8 percent",
@@ -1422,68 +1292,6 @@
    }
   },
   {
-   "name": "xy1",
-   "figure": "51",
-   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: Bryant Ranch, campuses' plans, highest rent",
-   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
-   "in": {
-    "m": [
-     12,
-     "months in a year"
-    ],
-    "n": [
-     100000,
-     "the same large number"
-    ],
-    "a": [
-     "c_bry"
-    ],
-    "q": [
-     "q_ab"
-    ],
-    "r": [
-     "r_high"
-    ],
-    "w": [
-     "w10"
-    ],
-    "g": [
-     "g10"
-    ]
-   }
-  },
-  {
-   "name": "xy2",
-   "figure": "94",
-   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: Bryant Ranch, campuses' plans, lowest rent",
-   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
-   "in": {
-    "m": [
-     12,
-     "months in a year"
-    ],
-    "n": [
-     100000,
-     "the same large number"
-    ],
-    "a": [
-     "c_bry"
-    ],
-    "q": [
-     "q_mo"
-    ],
-    "r": [
-     "r_low"
-    ],
-    "w": [
-     "w10"
-    ],
-    "g": [
-     "g10"
-    ]
-   }
-  },
-  {
    "name": "xf1",
    "figure": "65",
    "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: the Cheyenne fuel cell plant, campuses' plans, highest rent",
@@ -1574,48 +1382,6 @@
    "in": {
     "a": [
      "c_soc"
-    ],
-    "q": [
-     "q_mo"
-    ],
-    "r": [
-     "e_cw"
-    ],
-    "m": [
-     12,
-     "months in a year"
-    ]
-   }
-  },
-  {
-   "name": "zy1",
-   "figure": "8.8",
-   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: Bryant Ranch, campuses' plans",
-   "how": "m * q * a / r",
-   "in": {
-    "a": [
-     "c_bry"
-    ],
-    "q": [
-     "q_ab"
-    ],
-    "r": [
-     "e_cw"
-    ],
-    "m": [
-     12,
-     "months in a year"
-    ]
-   }
-  },
-  {
-   "name": "zy2",
-   "figure": "9.6",
-   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: Bryant Ranch, campuses' plans",
-   "how": "m * q * a / r",
-   "in": {
-    "a": [
-     "c_bry"
     ],
     "q": [
      "q_mo"
@@ -2149,144 +1915,6 @@
     "b": [
      1.5,
      "years of building, 18 months"
-    ]
-   }
-  },
-  {
-   "name": "bo1",
-   "figure": "4",
-   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: cheapest bare plant, campuses' plans",
-   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
-   "in": {
-    "m": [
-     12,
-     "months in a year"
-    ],
-    "n": [
-     100000,
-     "the same large number"
-    ],
-    "a": [
-     1.4,
-     "S73"
-    ],
-    "q": [
-     "q_ab"
-    ],
-    "o": [
-     "owed"
-    ],
-    "r": [
-     "r_high"
-    ],
-    "w": [
-     "w10"
-    ],
-    "g": [
-     "g10"
-    ]
-   }
-  },
-  {
-   "name": "bo2",
-   "figure": "6",
-   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: dearest bare plant, campuses' plans",
-   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
-   "in": {
-    "m": [
-     12,
-     "months in a year"
-    ],
-    "n": [
-     100000,
-     "the same large number"
-    ],
-    "a": [
-     "c_samp"
-    ],
-    "q": [
-     "q_mo"
-    ],
-    "o": [
-     "owed"
-    ],
-    "r": [
-     "r_low"
-    ],
-    "w": [
-     "w10"
-    ],
-    "g": [
-     "g10"
-    ]
-   }
-  },
-  {
-   "name": "bo3",
-   "figure": "5",
-   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: cheapest bare plant, dear case",
-   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
-   "in": {
-    "m": [
-     12,
-     "months in a year"
-    ],
-    "n": [
-     100000,
-     "the same large number"
-    ],
-    "a": [
-     1.4,
-     "S73"
-    ],
-    "q": [
-     "q_dlo"
-    ],
-    "o": [
-     "owed"
-    ],
-    "r": [
-     "r_high"
-    ],
-    "w": [
-     "w10"
-    ],
-    "g": [
-     "g10"
-    ]
-   }
-  },
-  {
-   "name": "bo4",
-   "figure": "9",
-   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: dearest bare plant, dear case",
-   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
-   "in": {
-    "m": [
-     12,
-     "months in a year"
-    ],
-    "n": [
-     100000,
-     "the same large number"
-    ],
-    "a": [
-     "c_samp"
-    ],
-    "q": [
-     "q_dhi"
-    ],
-    "o": [
-     "owed"
-    ],
-    "r": [
-     "r_low"
-    ],
-    "w": [
-     "w10"
-    ],
-    "g": [
-     "g10"
     ]
    }
   },
@@ -3293,26 +2921,6 @@
    }
   },
   {
-   "name": "vg",
-   "figure": "5,000",
-   "what": "loan and notes of VoltaGrid, USD million",
-   "how": "k * (a + b)",
-   "in": {
-    "a": [
-     3,
-     "S573"
-    ],
-    "b": [
-     2,
-     "S573"
-    ],
-    "k": [
-     1000,
-     "thousands in a million, millions in a billion"
-    ]
-   }
-  },
-  {
    "name": "ow_lo",
    "figure": "3.2",
    "what": "years of Solaris' own estimate of operating profit that pay for a plant at USD 1.4 million a megawatt",
@@ -4222,9 +3830,9 @@
   },
   {
    "name": "rounds",
-   "figure": "3,900",
-   "what": "twenty-two rounds in young companies, USD million, to the nearest hundred",
-   "how": "1000 * valar + form + antora + blue + reverion + emerald + heron + peak + tar + parallax + cardinal + gridcare + dgm + verse + karman + branch + cloop + aston + agent + beebop + teragen + amphi",
+   "figure": "3,400",
+   "what": "nineteen rounds in young companies, USD million, to the nearest hundred",
+   "how": "1000 * valar + form + antora + reverion + emerald + heron + peak + tar + cardinal + gridcare + dgm + verse + branch + cloop + aston + agent + beebop + teragen + amphi",
    "in": {
     "valar": [
      1,
@@ -4236,11 +3844,7 @@
     ],
     "antora": [
      550,
-     "S151"
-    ],
-    "blue": [
-     380,
-     "S214"
+     "S628"
     ],
     "reverion": [
      175,
@@ -4248,11 +3852,11 @@
     ],
     "emerald": [
      150,
-     "S130"
+     "S644"
     ],
     "heron": [
      140,
-     "S121"
+     "S631"
     ],
     "peak": [
      132,
@@ -4261,10 +3865,6 @@
     "tar": [
      120,
      "S126"
-    ],
-    "parallax": [
-     117,
-     "S396"
     ],
     "cardinal": [
      70,
@@ -4280,11 +3880,7 @@
     ],
     "verse": [
      54,
-     "S306"
-    ],
-    "karman": [
-     40,
-     "S497"
+     "S183"
     ],
     "branch": [
      33,
@@ -4296,7 +3892,7 @@
     ],
     "aston": [
      20,
-     "S493"
+     "S650"
     ],
     "agent": [
      11,
@@ -4318,8 +3914,8 @@
   },
   {
    "name": "top5",
-   "figure": "73",
-   "what": "the rounds of Valar, Form, Antora, Blue Energy and Reverion as a share of the twenty-two, percent",
+   "figure": "78",
+   "what": "the rounds of Valar, Form, Antora, Reverion and Emerald AI as a share of the nineteen, percent",
    "how": "100 * (1000 * a + b + c + d + e) / t",
    "in": {
     "a": [
@@ -4332,15 +3928,15 @@
     ],
     "c": [
      550,
-     "S151"
+     "S628"
     ],
     "d": [
-     380,
-     "S214"
-    ],
-    "e": [
      175,
      "S110"
+    ],
+    "e": [
+     150,
+     "S644"
     ],
     "t": [
      "rounds"
@@ -4359,11 +3955,43 @@
     ],
     "b": [
      1.5,
-     "S133"
+     "S134"
     ],
     "k": [
      1000,
      "thousands in a million, millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "antares",
+   "figure": "935",
+   "what": "the two rounds of Antares, debt included, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     470,
+     "S153"
+    ],
+    "b": [
+     465,
+     "S20"
+    ]
+   }
+  },
+  {
+   "name": "corelife",
+   "figure": "3.4",
+   "what": "years at full load in the hours over which Solaris writes off an engine core; the text says about three and a half",
+   "how": "a / h",
+   "in": {
+    "a": [
+     30000,
+     "S504"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
     ]
    }
   }
@@ -4388,6 +4016,14 @@
   {
    "figure": "500",
    "of": "USD million: whole page of S47, \"a total commitment of up to $500,000\", in thousands of dollars, the MUFG facility of 10 February 2026"
+  },
+  {
+   "figure": "300,000",
+   "of": "USD a megawatt: S38, \"Maintenance capex of $300-350k/MW expected to be spent on engine core replacement every five years\""
+  },
+  {
+   "figure": "40,000",
+   "of": "hours: the page of S438, as the second reader of ladder.md took it down: more than 40,000 hours run by its fleet"
   }
  ],
  "answers": []

@@ -1,7 +1,6 @@
 # What a megawatt of on-site power costs, by what the price buys (USD million a megawatt)
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
-# S35: https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas
 # S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 # S73: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm
@@ -19,5 +18,4 @@ Gas plant,"El Paso Electric, McCloud, for Meta",366,551.8,1.51,1.51,worked out: 
 "Gas plants with pipelines, as first agreed","Williams, Apollo and Aquila",1010,3100,3.07,3.07,worked out: sum over size,"S279, S65"
 Gas plant with pipelines,"Williams, Neo",682,2300,3.37,3.37,worked out: sum over size,S208
 Gas plant with pipelines,"Williams, Socrates, both plants",556,2000,3.60,3.60,worked out: sum over size,"S273, S65"
-"Expected cost of a first phase, storage included","Vistra and partners, Bryant Ranch",486,2300,4.73,4.73,worked out: sum over size,S35
 Fuel cell plant,"AEP, Cheyenne",702,4000,5.70,5.70,worked out: sum over size,S98

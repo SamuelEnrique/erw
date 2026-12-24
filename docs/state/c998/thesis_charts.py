@@ -8,10 +8,10 @@ import csv, io, json, pathlib, re
 HERE = pathlib.Path(__file__).resolve().parent
 A = HERE / "agent" / "aipower"
 V4 = (A / "aipower_v4.md").read_text(encoding="utf-8")
-V3 = (A / "aipower_v3.md").read_text(encoding="utf-8")      # only for the list of investors in two companies, which version 4 leaves to the data file
+PAIRS = (A / "funders4.md").read_text(encoding="utf-8")      # the investors in two companies, which version 4 leaves to the data file
 V2 = (A / "aipower_v2.md").read_text(encoding="utf-8")      # only for the classes of ERCOT's study, which version 4 tells in a paragraph
 SRC = json.loads((A / "sources4.json").read_text(encoding="utf-8"))
-REFS = dict(re.findall(r"(?m)^- ([ST]\d+)\. (.+)$", V3 + "\n" + V4))
+REFS = dict(re.findall(r"(?m)^- ([ST]\d+)\. (.+)$", V4))
 DAY = "2026-12-24"
 
 
@@ -86,7 +86,7 @@ for who, basis, v, src in t:
     assert len(parts) == len(vals), (who, vals)
     rows += [["earned in a year", who, "", n, "USD million a megawatt", b, src] for b, n in zip(parts, vals)]
 _, t = table("The same sum for dearer plants")
-IDS = (("Gas plant with pipelines", "S279, S273, S65"), ("Bryant Ranch", "S35"), ("Fuel cell plant", "S98"))
+IDS = (("Gas plant with pipelines", "S279, S273, S65"), ("Fuel cell plant", "S98"))
 for plant, wait, lab in t:
     ids = next(v for k, v in IDS if plant.startswith(k))
     for against, cell, other in (("rent put off, 1.65 to 2.37 a year, in value today at 10 percent", wait, "S179, S191"), ("revenue of a seller of computing, CoreWeave's, 8.6 a year", lab, "S54")):
@@ -102,19 +102,24 @@ for who, usd, day, note, src in t:
     if not usd:
         kind = clean(who)
         continue
-    value = re.search(r"valued at ([\d,]+)", note)
-    rows.append([kind, who, num(usd), "up to" if "up to" in usd else "", day, note, value.group(1).replace(",", "") if value else "", src])
+    rows.append([kind, who, num(usd), "up to" if "up to" in usd else "", day, note, src])
 write("capital", "Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 8",
-      ["kind", "who", "usd_million", "qualifier", "date_2026", "from_whom_and_state", "value_of_the_firm_usd_million_where_told", "source"], rows)
+      ["kind", "who", "usd_million", "qualifier", "date_2026", "from_whom_and_state", "source"], rows)
 
 # annex B: the investors and their companies, one row a pair
 rows = []
 _, t = table("Investors in three or more of the companies here")
 for inv, n, which, src in t:
     rows.append([inv, n, which, src])
-two = V3[V3.index("**Investors in two of the companies here**"):V3.index("## Annex C.")]
-for inv, which, src in re.findall(r"(?m)^- ([^:]+): (.+) \[([^\]]+)\]$", two):
-    rows += [[x.strip(), 2, which, src] for x in inv.split(";")]
+pairs = [[c.strip() for c in l.strip().strip("|").split("|")] for l in PAIRS.split("\n") if re.match(r"\| [^|]+ \| \d+ \|", l)]
+three = {p[0] for p in pairs if int(p[1]) >= 3}
+assert three == {re.sub(r" and its arm .*", "", r[0]) for r in rows}, "annex B is not the investors' list"
+assert all(int(p[1]) == int(r[1]) for r in rows for p in pairs if p[0] == re.sub(r" and its arm .*", "", r[0])), "a count of annex B is not the list's"
+two = {}
+for inv, n, firm, when, part, src, *_ in pairs:
+    if n == "2":
+        two.setdefault(inv, []).append((f"{firm}: {when}", src))
+rows += [[inv, 2, "; ".join(w for w, _ in x), ", ".join(dict.fromkeys(s for _, s in x))] for inv, x in two.items()]
 write("investors", "Investors named by a company or by themselves in two or more of the report's companies, any round; companies counted, not money",
       ["investor", "companies", "which_with_round", "source"], rows)
 
@@ -148,7 +153,7 @@ for what, size, per, know, src in t:
     m = re.match(r"(?:over )?([\d,]+(?: to [\d,]+)?) MW, ([\d,.]+)$", size)
     lo, _, hi = clean(per).replace("at most ", "").partition(" to ")
     rows.append([what, m[1], m[2], lo, hi or lo, "asked" if "asked" in know else "at most" if "most" in per else "paid", know, src])
-write("used", "What used turbines and working gas plants have fetched, or are offered at (USD million a megawatt); different things, sold in different years; worked out in the report from sum and size",
+write("used", "What turbines, used or of an age the page leaves open, and working gas plants have fetched, or are offered at (USD million a megawatt); different things, sold in different years; worked out in the report from sum and size",
       ["what_was_sold", "mw", "usd_million", "usd_million_per_mw_low", "usd_million_per_mw_high", "kind", "what_to_know", "source"], rows)
 
 # 3.3 a megawatt-hour, all in
@@ -194,12 +199,12 @@ write("states_allow", "What the text of each state's law or rule says of a datac
       ["state", "its_own_plant", "a_third_partys_plant_beside_it", "with_no_tie_to_the_grid", "source"], t)
 
 # 2 what runs, is being built and is planned
-_, t = table("What runs, is being built and is planned")
+_, t = table("A selection: what runs")
 rows = []
 for site, mw, machine, state, word, src in t:
-    group = "runs" if re.search(r"\bruns?\b|\bran\b|available|add to", state) else "in place, as backup" if "in place" in state else "being built" if "being built" in state else "planned"
-    rows.append([group, site, num(mw) if re.match(r"(about |up to )?[\d,]", mw) and "machines" not in mw and " and " not in mw else "", mw, machine, state, word, src])
-write("running", "On-site power for datacenters: what is shown running, being built and planned on the pages read, and by whose word; megawatts in different states are not to be added, and other plants may run",
+    group = "runs" if re.search(r"\bruns?\b|\bran\b|available|powers it", state) else "in place, as backup" if "in place" in state else "being built" if "being built" in state else "planned"
+    rows.append([group, site, num(mw) if re.match(r"(about )?[\d,]", mw) and "machines" not in mw and " and " not in mw else "", mw, machine, state, word, src])
+write("running", "On-site power for datacenters, a selection: what is shown running, and some of what is being built and planned, and by whose word; runs means that a page says the plant gives a site power, as its main supply or beside the grid; megawatts in different states are not to be added, and other plants may run",
       ["group", "site", "mw", "mw_as_told", "machine", "state", "by_whose_word", "source"], rows)
 
 # 4 the lease clauses
@@ -223,3 +228,13 @@ for name, sells, cust, last, stands, ask in t:
     rows.append([rung, m[1], sells, cust, last, stands, ask, m[2]])
 write("startups", "The report's 34 startups by how far each has got by its own pages; an order of progress and not of merit",
       ["how_far", "company", "what_it_sells", "customer_it_names", "last_round_usd", "where_it_stands", "a_hard_question", "source"], rows)
+
+# version 3's file of waits is no longer drawn from the report; a row whose page stands on a host closed by its terms leaves it
+from closed import shut
+p = HERE / "charts" / "aipower_2026_waits.csv"
+lines = p.read_text(encoding="utf-8").split("\n")
+gone = {m[1] for l in lines if (m := re.match(r"# (S\d+): (\S+)", l)) and shut(m[2])}
+kept = [l for l in lines if not (re.match(r"# (S\d+): ", l) and l[2:].split(":")[0] in gone) and not (l[:1] != "#" and set(re.findall(r"\bS\d+\b", l)) & gone)]
+if gone:
+    p.write_text("\n".join(kept), encoding="utf-8", newline="\n")
+    print(p.name, len(lines) - len(kept), "lines taken out")

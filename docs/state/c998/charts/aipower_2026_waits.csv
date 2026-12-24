@@ -2,7 +2,6 @@
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S34: https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/
-# S35: https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 # S188: https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm
 # S285: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed
@@ -13,6 +12,5 @@ side,who,size,as_told,months_low,months_high,clock,measured_or_meant,source
 on site,"SpaceX, COLOSSUS II","210, then 220 MW of computing","91, then 64 days",2.1,3.0,to computing online; start day not told,measured,S188
 on site,"Williams, Socrates South",200 MW,under 14 months,,14,state approval to service,measured,"S285, S65"
 on site,"PowerConneX, New Albany, Ohio",120 MW,about 14 to 19 months,14,19,state approval to first and last engines,its page's expectation,"S426, S427"
-on site,"Vistra and partners, Bryant Ranch",486 MW,about 10 to 19 months,10,19,December 2026 to first and full power,target,S35
 on site,"Williams, Argo, in Texas","2,500 MW","about two years, and up to four",24,48,"December 2026 to first power, and to the last phase in 2030",target,S34
 from the grid,"Oncor, Texas",79 connections of every kind,"687 days median (22.6 months), 825 average",22.6,27.1,first submission to power,"measured, 2022 to 2024",T5

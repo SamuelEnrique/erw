@@ -1,4 +1,4 @@
-# On-site power for datacenters: what is shown running, being built and planned on the pages read, and by whose word; megawatts in different states are not to be added, and other plants may run
+# On-site power for datacenters, a selection: what is shown running, and some of what is being built and planned, and by whose word; runs means that a page says the plant gives a site power, as its main supply or beside the grid; megawatts in different states are not to be added, and other plants may run
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S5: https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-12-21-AQB-26-57-NMEDs-Ntc-of-No-Supp-to-AR-filed.pdf
@@ -8,39 +8,45 @@
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 # S69: https://earthjustice.org/document/naacp-opposition-brief-to-xais-motion-for-interlocutory-appeal-and-stay-pending-appeal
 # S73: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm
+# S100: https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-10-19-AQB-26-57-YGI-Resp-to-NEE-2026-10-14-MTD-App-w-Exs-filed-1.pdf
 # S112: https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm
 # S202: https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm
 # S203: https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm
-# S212: https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/
 # S249: https://www.pacificoenergy.com/post/pacifico-energy-secures-7-65-gw-power-generation-permit-for-gw-ranch-project
 # S250: https://www.pacificoenergy.com/gw-ranch
+# S276: https://www.sec.gov/Archives/edgar/data/1680247/000168024725000139/propwrdatacenterannounceme.htm
 # S283: https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center
 # S285: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed
 # S403: https://memphistn.gov/wp-content/uploads/2026/10/SpaceXAI-Memphis-Fact-Sheet-8.17.pdf
-# S414: https://www.oracle.com/data-centers/abilene/
 # S417: https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/
+# S418: https://www.sec.gov/Archives/edgar/data/1680247/000168024725000143/ex9916aearningsreleaseth.htm
+# S421: https://content.govdelivery.com/accounts/OHPUC/bulletins/3f348f9
 # S427: https://www.edgeconnex.com/pcx-new-albany-energy-center
 # S510: https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/
 # S511: https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026024068
 # S550: https://earthjustice.org/wp-content/uploads/2026/10/the-ai-gas-rush-risks-of-byop_full-report-with-cover.pdf
-# S566: https://www.mainspringenergy.com/news/linear-gas-generation-adds-flexibility-for-big-us-power-users
 # S567: https://www.selc.org/press-release/groups-appeal-air-permit-for-xais-personal-power-plant-in-north-mississippi/
+# S583: https://memphischamber.com/blog/press-release/greater-memphis-chamber-commends-shelby-county-health-departments-approval-of-xais-environmentally-advanced-backup-power-system/
 # S586: https://www.bloomenergy.com/news/bloom-energy-expands-data-center-power-agreement-with-equinix-surpassing-100mw/
+# S593: https://voltagrid.com/data-centers/case-study
+# S603: https://projectjupitertogether.com/faqs/
+# S614: https://www.crusoe.ai/about/communities/texas/abilene
 group,site,mw,mw_as_told,machine,state,by_whose_word,source
 runs,"Socrates South, New Albany, Ohio, for a Meta affiliate",200,200 approved,gas,runs since late July 2026; no tie to the grid,"its owner, Williams","S65, S285"
 runs,"Vantage VA2, Loudoun County, Virginia",132,132,simple-cycle turbines,runs; to be removed when the grid comes,"a report published by Earthjustice, which opposes such plants",S550
-runs,"COLOSSUS, Memphis, Tennessee, of SpaceX's xAI",,open,turbines,tied to the grid since; the turbines left add to its power,the same report,S550
+runs,"COLOSSUS, Memphis, Tennessee, of SpaceX's xAI",,open,turbines,"tied to the grid since; those left run beside it by one account, and are a second backup by the other",the same report; the chamber of commerce,"S550, S583"
 runs,"COLOSSUS II's plant, Southaven, Mississippi",,59 machines in September 2026,temporary turbines,run; all to leave by July 2027,the plaintiffs; the company,"S69, S403"
 runs,"Equinix, 19 datacenters in six states",75,about 75,fuel cells,"ran in February 2025, beside the grid","the maker, Bloom",S586
 runs,"Nebius, Vineland, New Jersey",328,328 ordered,fuel cells,the first units run,the buyer,"S202, S203"
 runs,Crusoe's modular datacenters,12,12,used car batteries and solar,available 99.2 percent of seven months,"the maker, Redwood",S13
-runs,A first datacenter in the Midwest,,open,gas generators,runs,"the owner, ProPetro",S73
-runs,An EdgeConneX datacenter,,open,linear generators,runs,"the maker, Mainspring",S566
-"in place, as backup","Abilene, Texas, first campus, for Oracle",,open,GE Vernova turbines,"in place, as backup to the grid","Oracle; Crusoe, the builder","S414, S283"
+runs,A datacenter in the Midwest,60,60 contracted,gas generators,runs,"the owner, ProPetro","S73, S276, S418"
+runs,A datacenter in the Southwest,,open,gas engines,"powers it, by an undated case study","the maker, VoltaGrid",S593
+"in place, as backup","Abilene, Texas, first campus, for Oracle",,open,GE Vernova turbines,"in place, as backup to the grid","the builder, Crusoe","S283, S614"
+being built,"Socrates North, New Albany, Ohio",200,200 approved,gas,"being built, due by the end of 2026","its owner, Williams","S65, S421"
 being built,"Southaven, permanent plant",1200,"about 1,200",turbines,being built; permit appealed,the company; the groups,"S403, S567"
 being built,"PowerConneX, New Albany, two plants",,120 and 216,gas engines,being built,"the owner, EdgeConneX","S427, S417"
 being built,"McCloud, El Paso, Texas, for Meta",366,366,gas engines,"being built, due mid-2027","the maker, ERock",S46
 planned,"Stateline, for xAI",900,900,turbines,no lease begun by 30 September 2026,"the owner, Solaris","S59, S112"
 planned,"GW Ranch, Pecos County, Texas",7650,"7,650",gas,permitted; first power planned early in 2027,"the developer, Pacifico","S249, S250"
 planned,"Frontier, Shackelford County, Texas",1400,"1,400, the campus",gas,first building due 11 August 2027,Vantage; a state register,"S510, S511"
-planned,"Jupiter, New Mexico, for Oracle",2450,"up to 2,450",fuel cells,planned; air permit pending,Oracle; the state,"S212, S5"
+planned,"Jupiter, New Mexico, for Oracle",2462,"2,462 applied for",fuel cells,planned; air permit pending,"the project's site, where Oracle speaks; the state","S603, S100, S5"
