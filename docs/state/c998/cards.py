@@ -6,7 +6,7 @@ The rules are fill.py's, by its own functions: a primary page, the page's own wo
     cards.py sheet FILE --out SHEET         the second reader's list (nothing of the filler's reasoning)
     cards.py merge FILE --marks MARKS       the cells marked right go into docs/state/c998/cards.json; the others are listed in cards_dropped.json
 
-A card with "mend": true carries only the cells that change. Beside the seven fields a card may carry priced, background, buys and now.
+A card with "mend": true carries only the cells that change. Beside the seven fields a card may carry priced, background, buys, now and stage.
 
 FILE: {"by", "day", "cards": [{"name", "part", FIELD: {"value", "url", "said", "publisher"}, ..., "not_found": {FIELD: "where looked"}}]}
 Exit 0 clean, 1 something is wrong, 2 bad input. No model call."""
@@ -20,12 +20,12 @@ sys.path.insert(0, os.path.join(ROOT, "warehouse", "thesis"))
 import fill as fl  # noqa: E402
 
 FIELDS = ("problem", "solution", "founders", "raised", "people", "founded", "place")
-MORE = ("priced", "background", "buys", "now")      # pass 2, what the readers asked for: never required
+MORE = ("priced", "background", "buys", "now", "stage")      # pass 2 and 3, what the readers asked for: never required
 PARTS = ("On-site gas generation", "Fuel cells", "Batteries at the site", "Small reactors", "Site finders and grid connection", "Buyers and builders")
 STORE = os.path.join(ROOT, "docs", "state", "c998", "cards.json")
 CLAIM = {"problem": "the problem it says it solves", "solution": "what it sells or builds", "founders": "its founders", "raised": "the money it says it has raised",
          "people": "how many people work there", "founded": "the year it was founded", "place": "where its head office is",
-         "priced": "what a round or a sale valued it at", "background": "what its founders did before", "buys": "what the last round is for", "now": "where it stands"}
+         "priced": "what a round or a sale valued it at", "background": "what its founders did before", "buys": "what the last round is for", "now": "where it stands", "stage": "the stage of its last round"}
 
 
 def load(p):

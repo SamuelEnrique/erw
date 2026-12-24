@@ -12,7 +12,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 W = os.path.join(HERE, "agent", "aipower")
 FIELDS = ("problem", "solution", "founders", "raised", "people", "founded", "place")
-MORE = ("priced", "background", "buys", "now")      # the value put on it, the founders' past, what the round is for, where it stands: only where a page tells it
+MORE = ("priced", "background", "buys", "now", "stage")      # the value put on it, the founders' past, what the round is for, where it stands: only where a page tells it
 
 
 def load(p):
