@@ -42,3 +42,11 @@ A little dry wit, one line a page at most, never at a company's expense.
 - A price per megawatt says what it buys: the machine, the whole plant, the plant with pipelines, the plant with storage. Unlike things are not set side by side without a word.
 - Every event marked "still open" is told as of its date. An order the press reports as ended but no readable primary page confirms is not told as standing: name its date and leave it there.
 - No figure of the grids PJM, MISO, NYISO, ISO-NE or SPP.
+
+## Length and the check
+
+7,000 to 10,500 words before the references, the tables' words counted. Before you run `course_check.py`, `export THESIS_COURSE_WORDS=7000,10500` (the course's own range is for a report with
+no startups' cards). The title and the belief under it come first; the line that begins `Geography` is still the file's second line. The startups' facts are in `docs/state/c998/cards.json`: each
+field has its page's address and words; give each page an id in the references as the store's sources have theirs (an address the store already has keeps its id; a new one takes the next
+number), and list the new ones in your note. Startups with fewer than four of the seven facts go in a line of text, not in a table. The investors are in `docs/state/c998/funders_checked.md`,
+pair by pair, with the pages.

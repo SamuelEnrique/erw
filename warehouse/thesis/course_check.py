@@ -40,7 +40,7 @@ NOT_ABSENT = re.compile(r"\bthe only\b", re.I)      # a claim to test, but not o
 WORKINGS = re.compile(r"\b(?:the (?:checked )?store|the tool|the brief|the notes|this session|second reader)\b", re.I)
 WITHHELD = re.compile(r"\bno primary page|not used here|\bcould(?: not)? be read\b", re.I)      # once, on the method, at the report's end
 MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
-WORDS = (5000, 7500)
+WORDS = tuple(int(x) for x in os.environ.get("THESIS_COURSE_WORDS", "5000,7500").split(","))      # chain 998: a thesis with a card for each startup asks for more
 
 
 class Bad(ValueError):

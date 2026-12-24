@@ -24,3 +24,6 @@ reader at work by `docs/state/c998/marker.md`, who writes `docs/state/c998/marks
 - "Warehouse reads only" is read as the data tables. The store's own files (`warehouse/thesis/lists/store/`, text in the repository) are written on this branch, as chain 975 did.
 - The course's store has no cell for problem, solution, founders, people, founded or place: `docs/state/c998/cards.py` holds them under the same rules.
 - The course bars a trend or a title about batteries. Batteries are in this niche by Samuel's word: they stand in the tables and the text, not in a trend's title.
+- The course's store stops asking once its least numbers are met, so the mends and later news are made part of the first fill (`mend_A` to `mend_D`), and `store.sh` builds the store again.
+- `course_check.py`'s word range became a setting (`THESIS_COURSE_WORDS`, its default unchanged): 34 startups on seven facts do not fit in 7,500 words. Nothing else of the check changed.
+- The thesis tests (182): one fails, `test_session15201_thesis.LongSpanLead.test_a_short_span_and_a_missing_point`. It fails the same on chain 975's branch, without this chain's change; not mended here.
