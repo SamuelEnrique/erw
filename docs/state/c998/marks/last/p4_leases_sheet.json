@@ -1,0 +1,241 @@
+{
+ "part": "p4_leases",
+ "cells": [
+  {
+   "id": "e37",
+   "claim": "on 2024-03-15: New Fortress's contract of sale with the island's power authority let the buyer add up to three more turbines at USD 21.9 million each, set up and running: about USD 0.73 million a megawatt on the 30 MW by which it rates sold units of that model, Gen 6 (computed).",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf",
+   "said": "“Price Per Additional Unit” means an amount equal to $21,899,911.18 ... the Purchase Option Purchase Price includes the cost for (i) demobilizing and decommissioning the Non-Acquired Units on Site and (ii) the installation and commissioning of the Acquired Additional Units ... Schedule 1.1(b) Additional Units Gas Turbines General Electric (GE) TM2500 Gen 6 Package Serial Engine Serial No. Gas Turbines (GTs) No. 7253292 557-265 7250392 557-239 7253283 557-256 ... ISO Rating Serial No. Serial (MW)11 No. 1. Two (2) General Electric (GE) TM2500 7251610 557-259 30 2. Gen 6 Gas Turbines (GTs)",
+   "computed": [
+    {
+     "figure": "21.9",
+     "how": "21,899,911.18 / 1000000"
+    },
+    {
+     "figure": "0.73",
+     "how": "21,899,911.18 / 30 / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e20",
+   "claim": "on 2024-03-15: New Fortress sold 14 used mobile gas turbines of about 25 MW each, where they stood at two plants in Puerto Rico, to the island's power authority for USD 306.6 million: about USD 0.88 million a megawatt (computed).",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
+   "said": "The TM2500 units were originally deployed as part of the federal emergency generation mission following Hurricane Fiona ... PREPA acquired fourteen (14) of the TM2500 turbine-generator units ... each rated at approximately 25 MW for an aggregate purchase price of$306,598,756.47",
+   "computed": [
+    {
+     "figure": "306.6",
+     "how": "306,598,756.47 / 1000000"
+    },
+    {
+     "figure": "0.88",
+     "how": "306,598,756.47 / (14 * 25) / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"New Fortress sold 14 used mobile gas turbines of about 25 MW each, where they stood at two plants in Puerto Rico, to the island's power authority for USD 306.6 million: about USD 0.88 million a megawatt (computed).\" was followed on 2026-08-28: The grid operator's report of 28 August 2026 showed 4 of the 14 running, 2 out of service and 8 in forced outage, the bureau writes.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20280831-MI20240005-Resolution-and-Order.pdf",
+   "said": "LUMA's Daily Generation Availability Report, as ofAugust 28, 2026, shows that only 4 out of 14 units are in operation. This report also shows 2 units as \"out of service\" and 8 units as \"forced outage\"."
+  },
+  {
+   "id": "e37.state",
+   "claim": "the event \"New Fortress's contract of sale with the island's power authority let the buyer add up to three more turbines at USD 21.9 million each, set up and running: about USD 0.73 million a megawatt on the 30 MW by which it rates sold units of that model, Gen 6 (computed).\" was followed on 2026-01-20: The option ran out unused on 15 June 2024. A tender for three such turbines was awarded to New Fortress at USD 65.7 million (computed) in January 2025, never signed, and cancelled on 20 January 2026.",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260910-MI20240005-PREPAs-Motion-to-Submit-Responses-in-Compliance-with-the-Resolution-and-Order-Dated-August-31-2026.pdf",
+   "said": "PREPA issued an award notification to NFE on January 29, 2025, in the amount of $65,669,733.53. The acquisition did not materialize because the parties did not complete and execute the purchase contract. ... Because no contract was executed, PREPA cancelled RFP 2024-0607 on January 20, 2026 ... The Purchase Option under Section 7.11(b) of the APA was not exercised and expired on June 15, 2024",
+   "computed": [
+    {
+     "figure": "65.7",
+     "how": "65,669,733.53 / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"In CoreWeave's lease of Applied Digital's Building 2, a late delivery gives the tenant rent credits after a first spell without any and, past an outside date, the right to leave, and nothing more. Force majeure gives more time, but what counts as that is blacked out, as are the days and the sums: whether a late utility moves the date cannot be read.\" is done, and nothing later changed it: The lease was amended on 30 March 2026, in a restructuring inside CoreWeave, Applied Digital's yearly report says; it places the building at the campus it calls Polaris Forge 1.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+   "said": "APLD ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with CoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave’s HPC operations at Polaris Forge 1. ... On March 30, 2026, as a result of an internal restructuring at CoreWeave, the ELN-02 Lease was amended"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2025-05-28: In CoreWeave's lease of Applied Digital's Building 2, a late delivery gives the tenant rent credits after a first spell without any and, past an outside date, the right to leave, and nothing more. Force majeure gives more time, but what counts as that is blacked out, as are the days and the sums: whether a late utility moves the date cannot be read.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/ex10-1.htm",
+   "said": "“Force Majeure” shall mean [***]. ... Tenant shall be entitled to no late delivery credit(s) with regard to the first [***] days following the Target Commencement Date ... Tenant shall have the right to terminate this Lease (the “Late Delivery Termination Right”) ... Late Delivery Date Credits and to the Late Delivery Termination Right shall be Tenant’s sole and exclusive remedies, as it relates to Landlord’s late delivery of the Tenant Space. ... The amount of time for a party to perform any of its obligations (other than payment obligations) shall be extended by the amount of time such party is delayed in performing such obligation by reason of any Force Majeure event."
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11-04: As Riot sums up its lease to Anthropic at Corsicana, Texas, capacity over 60 days late costs Riot rising rent credits of up to 270 days of base rent for what is missing; past 270 days the tenant may leave that phase on 30 days' notice unless Riot cures it. Force majeure, up to 365 days, and the tenant's own delays move that last date; the summary names no late utility.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+   "said": "entered into a long-term powered land lease agreement (the “Corsicana Lease”) with Anthropic PBC (the “Frontier AI Lab”) ... If Riot Corsicana delivers capacity more than 60 days late, the Frontier AI Lab is entitled to escalating rent credits, capped at 270 days of base rent for the undelivered blocks in the applicable phase. If a phase is not delivered within 270 days after its target date, the Frontier AI Lab may terminate the Corsicana Lease as to that phase on 30 days’ notice, subject to Riot Corsicana’s right to cure during that notice period; this deadline is extended for force majeure (for up to 365 days) and for delays caused by the Frontier AI Lab."
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"As Riot sums up its lease to Anthropic at Corsicana, Texas, capacity over 60 days late costs Riot rising rent credits of up to 270 days of base rent for what is missing; past 270 days the tenant may leave that phase on 30 days' notice unless Riot cures it. Force majeure, up to 365 days, and the tenant's own delays move that last date; the summary names no late utility.\" is still open as of 2026-11-04: The lease itself is not yet filed: Riot means to file it with its yearly report for 2026, parts of it blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+   "said": "The Company intends to file the Corsicana Lease as an exhibit to its Annual Report on Form 10-K for the fiscal year ending December 31, 2026, with certain portions"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-05-26: The owner of APR Energy's fleet of mobile gas turbines, about 850 MW in 30 machines when bought at the end of 2024, sold nearly all of its assets. The price is not given, nor how much of the fleet was left to sell. For its 5% share Duos Technologies got about USD 50.4 million, its part of the proceeds and not a price of machines.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+   "said": "the acquisition of approximately 850 megawatts of electrical generation capacity, consisting of 30 mobile gas turbine generators and associated balance-of-plant equipment ... The transaction closed on December 31, 2024. ... the Company owned a 5% non-voting ownership interest in Sawgrass Parent, the ultimate parent company of New APR. On May 26, 2026, substantially all of the assets of New APR were sold to a third party. As a result of the sale, in connection with its ownership interest, the Company received net proceeds of approximately $50.4 million during the second quarter of 2026."
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"The owner of APR Energy's fleet of mobile gas turbines, about 850 MW in 30 machines when bought at the end of 2024, sold nearly all of its assets. The price is not given, nor how much of the fleet was left to sell. For its 5% share Duos Technologies got about USD 50.4 million, its part of the proceeds and not a price of machines.\" is still open as of 2026-09-30: By 30 September 2026 Duos had about USD 50.7 million in all; about USD 10.0 million more of its share was held back against possible claims of the buyer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+   "said": "bringing total cumulative proceeds received to approximately $50.7 million. ... An additional amount of approximately $10.0 million was withheld ... The $10.0 million holdback receivable is included in the gain on sale of investments recognized during the nine months ended September 30, 2026, and its ultimate realization is subject to the resolution of potential indemnity and other obligations"
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-02-12: Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option; a customer that cancels owes 50% of the revenue left, not discounted, plus all that is left on the services contract, discounted.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "in July 2026, we signed an amendment converting the Hatchbo Agreement into a final operating agreement providing for the delivery and operation of a turnkey power plant of approximately 660 MW with balance of plant, batteries and energy management systems, with a contract tenor of up to 18 years (10-year base term plus an 8-year extension option) ... to an affiliate of an investment-grade technology company ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option; a customer that cancels owes 50% of the revenue left, not discounted, plus all that is left on the services contract, discounted.\" is done, and nothing later changed it: In July 2026 the rental became a final operating agreement: the option after the first 10 years went from 5 years to 8.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "In July 2026, we also signed an amendment converting the Hatchbo Agreement into a final operating agreement ... In connection with this amendment, the contract tenor was extended to up to 18 years (10-year base term plus an 8-year extension option) from up to 15 years (10-year base term plus a 5-year extension option)."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"As first signed, the Hatchbo customer could end Solaris's rental of over 500 MW, in whole or in part, for any reason on 30 days' notice, by paying half of the rent left on the machines it gives back.\" was followed on 2026-07: The rental was amended in May and July 2026 and is now for about 660 MW. By Solaris's table of September 2026 a customer that leaves still owes 50% of the revenue left, and now all that is left on a services contract too.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "Stateline Hatchbo Customer C Executed Apr-2025 Feb-2026; Amended May-2026 and Jul-2026 ... Contracted Capacity ~900 MW ~660 MW ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement"
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"New Fortress is to receive USD 142.0 million for the early end of its emergency power contract in Puerto Rico, under a settlement. It had put 350 MW to work there in under 180 days.\" was followed on 2026-02: New Fortress received USD 52.6 million of it in February 2026 and expected the rest in the first half of 2026; USD 67.2 million of the whole pays bills already owed (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "said": "We received $52.6 million of payment in February 2026 and expect to receive the remaining balance in the first half of 2026. ... The proceeds will be used to settle the $67,195 outstanding accounts receivable with the customer",
+   "computed": [
+    {
+     "figure": "67.2",
+     "how": "67,195 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e36",
+   "claim": "on 2024-03: New Fortress carried the turbines and gear it sold in Puerto Rico at USD 368.8 million and booked a loss of USD 80.2 million on the deals: about 0.78 of the book value was left (computed). It is a book sum and not the price paid.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "said": "In March 2024, the Company completed a series of transactions that included the sale of turbines and related equipment to the Puerto Rico Electric Power Authority (“PREPA”) under an Asset Purchase Agreement (“APA”). The book value of the F-41 Table of Contents turbines and equipment at the time of sale was $368,799, and the Company recognized a loss of $80,207 during the year ended December 31, 2024 in (Gain) loss on sale",
+   "computed": [
+    {
+     "figure": "368.8",
+     "how": "368,799 / 1000"
+    },
+    {
+     "figure": "80.2",
+     "how": "80,207 / 1000"
+    },
+    {
+     "figure": "0.78",
+     "how": "(368,799 - 80,207) / 368,799"
+    }
+   ]
+  },
+  {
+   "id": "e36.state",
+   "claim": "the event \"New Fortress carried the turbines and gear it sold in Puerto Rico at USD 368.8 million and booked a loss of USD 80.2 million on the deals: about 0.78 of the book value was left (computed). It is a book sum and not the price paid.\" is done, and nothing later changed it: The contract to give emergency power was ended as part of the same sale.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "said": "The Company’s contract to provide emergency power services to support the grid stabilization project was also terminated as part of the sale transaction."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-04: New Fortress sold nine turbines, still booked as under construction, to Macquarie for about USD 265.9 million in cash and leased them back for 10 years; the cash came to about 1.3 times what it carried them at (computed). The note gives no megawatts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "said": "In April 2026, the Company completed a transaction with Macquarie Energy LLC (“Macquarie”), pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... The turbines continued to be recognized on the Condensed Consolidated Balance Sheets as Construction in progress. ... derecognizing the turbines, with a carrying amount of $206,920",
+   "computed": [
+    {
+     "figure": "265.9",
+     "how": "265,883 / 1000"
+    },
+    {
+     "figure": "1.3",
+     "how": "265,883 / 206,920"
+    }
+   ]
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"New Fortress sold nine turbines, still booked as under construction, to Macquarie for about USD 265.9 million in cash and leased them back for 10 years; the cash came to about 1.3 times what it carried them at (computed). The note gives no megawatts.\" is done, and nothing later changed it: The lease back began on 1 July 2026 and only then was the sale booked, at a gain of USD 67.0 million (computed); until then the cash stood as a loan.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "said": "the transfer did not qualify as a sale as of the transaction date. ... The lease subsequently commenced on July 1, 2026 and is classified as an operating lease. As a result, during the quarter ended September 30, 2026, the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
+   "computed": [
+    {
+     "figure": "67.0",
+     "how": "66,964 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-02-02: Hut 8 sold its Far North venture, which owned and ran four gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million at closing, USD 27.9 million of it to buy out a lease on one plant: about USD 0.24 million a megawatt (computed), a price for a company with working plants.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "said": "TransAlta acquired 100% of the Far North JV which owned and operated a 310-megawatt portfolio of four natural gas-fired power plants in Ontario. TransAlta paid cash consideration in Canadian Dollars (C$), and the total amount paid at closing was $75.4 million (C$105.1 million). ... $27.9 million (C$38.9 million) was paid to the finance lease lessor to buy out the finance lease at the Far North JV's Iroquois Falls, Ontario power plant.",
+   "computed": [
+    {
+     "figure": "0.24",
+     "how": "75.4 / 310"
+    }
+   ]
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Hut 8 sold its Far North venture, which owned and ran four gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million at closing, USD 27.9 million of it to buy out a lease on one plant: about USD 0.24 million a megawatt (computed), a price for a company with working plants.\" is done, and nothing later changed it: In June 2026 the price was settled for good: Hut 8 got a further USD 1.1 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "said": "In June 2026, the Company finalized the working capital adjustment related to the sale of the Far North JV and, as a result, received $1.1 million (C$1.6 million) in cash"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-11-12: Nscale's four contracts to deliver computing to Anthropic at its Monarch campus excuse a late start only when the whole industry is short of the GPU systems and Nscale ordered in time, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a part without paying once it is late by more than a set period, which is not told.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "said": "The Anthropic Services Agreements are structured as four separate agreements ... dedicated GPU infrastructure services at our Monarch Compute Campus ... Delays in delivery are excused only to the extent caused by industry‑wide supply constraints affecting the GPU systems to be provided and only if we have placed binding orders with our supplier within a specified period after the effective date; if such excused delays exceed a specified threshold, Anthropic may terminate the affected tranche. If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Nscale's four contracts to deliver computing to Anthropic at its Monarch campus excuse a late start only when the whole industry is short of the GPU systems and Nscale ordered in time, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a part without paying once it is late by more than a set period, which is not told.\" is still open as of 2026-11-12: On the day of this draft Nscale had no binding commitment for any of the financing these contracts need.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "said": "As of the date of this prospectus, we have not obtained binding commitments for any of the financings required to fund performance under the Anthropic Services Agreements."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-07-22: SB Energy's amended lease of Building 1 in Milam County, Texas, whose tenant OpenAI stands behind, moves the delivery dates for force majeure and the tenant's own delays and names no other cause. The work letter it leaves the rest to, on a late delivery above all, is blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1028-sx1a3.htm",
+   "said": "Tenant Guarantor: OpenAI Global, LLC ... which dates shall be extended to the extent of any delays resulting from any Force Majeure Event or Tenant Delay. ... That certain Work Letter between Landlord and Tenant attached hereto as EXHIBIT K. ... EXHIBIT K Amended and Restated Work Letter [***]"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, miss deadlines tied to the date 12 months before the first phase's target date, its draft prospectus says; those deadlines move for force majeure and the tenant's own delays, and the utility's are not named.\" is done, and nothing later changed it: In the one lease of this kind opened, that of Building 1, the landlord may leave only after showing that it made commercially reasonable efforts to finish the missed step. The list of steps and their dates is blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "said": "If any development event set forth on Exhibit T (each, a “Development Event”) is not completed by the applicable DE Deadline, either party may terminate this Lease upon thirty (30) days’ prior written notice to the other party; provided, however, that Landlord may only exercise such termination right upon demonstrating to Tenant’s reasonable satisfaction that Landlord has used commercially reasonable efforts to complete the applicable Development Event ... EXHIBIT T DEVELOPMENT EVENTS [***]"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Once a building in Pike County, Ohio, is leased and running, a shortfall of power is the landlord's to bear even when a utility causes it: SB Energy's lease of Building 1 cuts the rent in proportion while it lasts. The number of days after which the tenant may leave is blacked out.\" is done, and nothing later changed it: Before the tenant may leave, a shortfall caused by the grid operator, or by a gas plant's outage beyond the landlord's control, has a count of days of its own; both counts are blacked out.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "said": "(iv) any curtailment, interruption, or reduction in electric service or capacity caused by Ohio Power Company dba AEP Ohio (“GridCo”), the RTO, any other grid operator, or governmental authority, (v) any outage, derate, forced outage, scheduled maintenance, or Force Majeure event outside of the reasonable control of Landlord or its Affiliates affecting any on-site or off-site natural gas generation facility ... continues for more than [***] days (or, to the extent such Insufficient Capacity Condition is caused or prolonged by any event or condition of the type described in clauses (iii) through (vi) of the definition of “Excluded Event”, [***] days)"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"The dates in SB Energy's leases for its Milam County campus in Texas do not move when the utility is late, its draft prospectus says; after a long delay the OpenAI tenant may buy the building at fair market value.\" is done, and nothing later changed it: The right to buy opens only when a building's first data hall is 365 days or more late.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Tenant may only elect to exercise the buy-out option in the event that the first data hall of the applicable data center building is delayed beyond the target delivery date set forth in the applicable lease by 365 days or more."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-19: Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, miss deadlines tied to the date 12 months before the first phase's target date, its draft prospectus says; those deadlines move for force majeure and the tenant's own delays, and the utility's are not named.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "each lease requires completion of specified development events ... typically including grid approval, procurement of competitive retail electric service agreements ... by deadlines tied to the date that is 12 months prior to the target commencement date for the first phase of the applicable building, subject to extension for force majeure and tenant delays. If any development event is not timely completed, either party may terminate the applicable lease upon prior written notice."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"SB Energy's amended lease of Building 1 in Milam County, Texas, whose tenant OpenAI stands behind, moves the delivery dates for force majeure and the tenant's own delays and names no other cause. The work letter it leaves the rest to, on a late delivery above all, is blacked out.\" is done, and nothing later changed it: SB Energy's draft prospectus answers what the filed lease leaves open: under its Milam County leases a late utility gives no extra time.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Under the leases for the Milam County Data Center, we are subject to similar tenant contractual protections, with the differences that the tenant has buy-out rights (at fair market value) following substantial delays beyond construction deadlines and there are no extensions for utility delays."
+  }
+ ]
+}
