@@ -34,8 +34,8 @@ const width = (mw: number) => 0.6 + (Math.abs(mw) / 1000) * 1.9;
 export function Lead({ outline, states, regions, links, hours, demand, start, first, title }: { outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
-  const lit = useRef<On>(null), finger = useRef(false);
-  const setOn = useCallback((o: On) => { lit.current = o; setOnState(o); canvas.current?.dispatchEvent(new Event("erw-draw")); }, []);
+  const lit = useRef<On>(null), finger = useRef(false); const redraw = useRef<() => void>(() => {});
+  const setOn = useCallback((o: On) => { lit.current = o; setOnState(o); redraw.current(); }, []);
   const pos = useRef(start), play = useRef(false), canvas = useRef<HTMLCanvasElement>(null), head = useRef<SVGGElement>(null), track = useRef<HTMLDivElement>(null), drag = useRef(false);
   const arcs = useMemo(() => links.map(arcOf), [links]);
   const isFirst = useCallback((l: Link) => first.includes(l.a) && first.includes(l.b), [first]);
@@ -80,11 +80,11 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     ro.observe(c); io.observe(c); still.addEventListener("change", wake); wake();
     // the week starts by itself, unless the reader has asked for less motion
     const t = still.matches ? 0 : window.setTimeout(go, 900);
-    const again = () => draw(performance.now()); c.addEventListener("erw-draw", again);
-    return () => { cancelAnimationFrame(frame); clearTimeout(t); ro.disconnect(); io.disconnect(); still.removeEventListener("change", wake); c.removeEventListener("erw-draw", again); };
+    redraw.current = () => draw(performance.now());
+    return () => { cancelAnimationFrame(frame); clearTimeout(t); ro.disconnect(); io.disconnect(); still.removeEventListener("change", wake); redraw.current = () => {}; };
   }, [arcs, links, n, place, go, isFirst]);
 
-  const set = (p: number) => { stop(); place(Math.max(0, Math.min(n - 1, p))); canvas.current?.dispatchEvent(new Event("erw-draw")); };
+  const set = (p: number) => { stop(); place(Math.max(0, Math.min(n - 1, p))); redraw.current(); };
   const at = (e: PointerEvent<HTMLDivElement>) => { const b = track.current!.getBoundingClientRect(); set(Math.round(((e.clientX - b.left) / b.width) * (n - 1))); };
   const keys = (e: KeyboardEvent) => {
     const step: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 24, PageDown: -24 };
