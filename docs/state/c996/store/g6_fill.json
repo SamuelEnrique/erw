@@ -1,0 +1,244 @@
+{
+ "key": "g6",
+ "by": "gatherer g6 (Claude, chain 996)",
+ "day": "2026-12-24",
+ "startups": [
+  {
+   "name": "TerraFerno",
+   "in_niche": "build and run the wells: completion tools (flow control, well integrity, downhole monitoring) for conventional, enhanced and advanced geothermal wells, designed for up to 500°C. At the niche's edge on one count: a Calgary company for which no primary page read shows a US office, project or customer; two investors' own pages show it as a holding (Underground Ventures by name, Susquehanna Sustainable Investments by a link to its site).",
+   "cells": {
+    "place": {
+     "value": "Calgary, Alberta, Canada",
+     "url": "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2025-2026-Q1-1030394%2Ccurrent",
+     "said": "Location: Calgary, Alberta, CA T2E 1P4 ... Legal Name: Terraferno Geothermal Solutions Inc.",
+     "publisher": "Government of Canada, open grants and contributions record (National Research Council Canada)",
+     "as_of": "2025-05-02"
+    },
+    "founded": {
+     "value": "2024",
+     "url": "https://ugv.co/portfolio",
+     "said": "TerraFerno builds downhole completion tools for superhot temperatures that increase long-term well productivity. ... Founded 2024 Founder Iain Hollan (CEO)",
+     "publisher": "Underground Ventures (an investor's own portfolio page)",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "Iain Hollan, founder and chief executive",
+     "url": "https://ugv.co/portfolio",
+     "said": "TerraFerno builds downhole completion tools for superhot temperatures that increase long-term well productivity. ... Founded 2024 Founder Iain Hollan (CEO)",
+     "publisher": "Underground Ventures (an investor's own portfolio page)",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Geothermal wells lose output to uneven flow along the well (heel dominance, short-circuiting), and they need well integrity equipment beyond the limits of legacy tools. The company's stated aim is to improve the economics of geothermal energy.",
+     "url": "https://www.terraferno.com/",
+     "said": "At TerraFerno, our primary objective is to improve the economics of geothermal energy and maximize the ROI for geothermal operators. ... our FCDs ensure optimal flow distribution, effectively addressing challenges like heel dominance and short-circuiting in geothermal wells. ... To address the unique requirements of the geothermal industry we are developing various well integrity systems that push beyond legacy limits.",
+     "publisher": "TerraFerno Geothermal Solutions",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "Downhole completion and production tools made for geothermal wells: patent-pending autonomous flow control devices, well integrity tools and downhole monitoring systems, designed for 300°C (high temperature) and 500°C (ultra-high temperature), for conventional, enhanced and advanced geothermal systems.",
+     "url": "https://www.terraferno.com/",
+     "said": "pioneering cutting-edge flow control devices, well integrity tools, and downhole monitoring systems specifically designed for high-temperature (300°C / 572°F) and ultra-high-temperature (500°C / 932°F) environments. Our comprehensive solutions are crafted to meet the needs of conventional, enhanced, and advanced geothermal systems ... Revolutionize your geothermal operations with our cutting-edge, patent-pending Autonomous Flow Control Devices (FCDs).",
+     "publisher": "TerraFerno Geothermal Solutions",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "Before its first trial, as of 2025: Canada's record of a federal contribution for 2025 says the company was working toward the qualification for its first trial.",
+     "url": "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2025-2026-Q1-1030394%2Ccurrent",
+     "said": "Agreement Date: May 2, 2025 - Dec 31, 2025 ... This project allows TerraFerno two hire two youth mechanical engineers to assist with this mission and work towards the qualification for TerraFerno's first trial as well as completing early design work and calculations for future technologies.",
+     "publisher": "Government of Canada, open grants and contributions record (National Research Council Canada)",
+     "as_of": "2025-05-02"
+    }
+   },
+   "rounds": [],
+   "not_found": {
+    "people": "terraferno.com (one page, no team count), ugv.co/portfolio and Canada's grant record give no number of employees",
+    "raised_total": "no primary page states a total; the seed below is told by the press only",
+    "us_work": "no US office, project or customer on terraferno.com, on ugv.co/portfolio or in Canada's grant record; one web search for a US field trial found none",
+    "rounds": "a seed of CAD 15.5 million co-led by Underground Ventures and alfa8 was reported on 16 December 2026, by the press only (BetaKit, ThinkGeoEnergy, whose host is closed by its terms). No primary page gives it: terraferno.com has no news page, ugv.co lists the company in its portfolio without the round, alfa8.com is another firm of the same name (Baltimore), the robots file of nomadicvp.com answers HTTP 202, and sig-ssi.com shows a holding described as downhole flow control for next-gen geothermal, linked to terraferno.com, without a name, a date or a sum. Canada's record shows a federal contribution of CAD 60,000 in 2025, below the floor for a round."
+   }
+  },
+  {
+   "name": "TerraWave Energy",
+   "in_niche": "drill and measure: a laser drilling system with no mechanical bit, meant for superhot rock at 5 to 10 km. At the niche's edge on one count: its site's terms name an Israeli company (Terra Wave Energy Ltd., law of the State of Israel) and the site shows no US office or project; its own newsroom lists a press headline that calls it a US-Israeli startup.",
+   "cells": {
+    "founded": {
+     "value": "2024 (July)",
+     "url": "https://www.terrawave.energy/",
+     "said": "Jul 2024 FOUNDED Founded Hagay Carmi, Michael Pechatnikov and Vadim Zlotnik set out to drill deep rock with directed energy.",
+     "publisher": "TerraWave Energy",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "Hagay Carmi (co-founder and CEO), Michael Pechatnikov (co-founder, CTO and chairman), Vadim Zlotnik (co-founder and VP R&D)",
+     "url": "https://www.terrawave.energy/about",
+     "said": "FOUNDERS Hagay Carmi Co-founder & CEO ... Michael Pechatnikov Co-founder & CTO, Chairman ... Vadim Zlotnik Co-founder & VP R&D",
+     "publisher": "TerraWave Energy",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "The heat deep underground is too slow and too costly to reach, so geothermal supplies less than 1% of the world's electricity.",
+     "url": "https://www.terrawave.energy/about",
+     "said": "The heat beneath our feet could power the world around the clock, yet geothermal supplies less than 1% of global electricity, because reaching it is too slow and too costly. We started TerraWave to change that.",
+     "publisher": "TerraWave Energy",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A high-power laser drilling system with no mechanical bit to wear out, for hard rock. Its stated goals: a drilling cost more than 20 times lower than mechanical drilling, a depth of 5 to 10 km and rock of up to 450°C.",
+     "url": "https://www.terrawave.energy/",
+     "said": "TerraWave is building a high-power, laser-based drilling system to reach deep, superhot rock faster and at a fraction of the cost ... >20X Lower drilling cost than state-of-the-art mechanical drilling 5-10 km Target depth Up to 450°C Target rock temperature ... It is designed to work through any hard rock, with no mechanical bit to wear out",
+     "publisher": "TerraWave Energy",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "In September 2026 it drilled a one-meter vertical bore through basalt with a laser alone, and reached a peak rate equal to 47.5 meters per hour in separate short tests. A field demonstration is in progress.",
+     "url": "https://www.terrawave.energy/",
+     "said": "TerraWave drilled a one-meter vertical bore through solid basalt using laser energy alone ... laser-based technology reached a peak rate equivalent to 47.5 meters per hour. ... Sep 2026 DEMONSTRATED World first A one-meter vertical bore through solid hard rock, laser alone ... IN PROGRESS Field demonstration Initial system, drilling in the field.",
+     "publisher": "TerraWave Energy",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2026-12",
+     "kind": "equity round whose kind the page does not name (the press calls it a seed)",
+     "amount": "USD 22 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.terrawave.energy/newsroom",
+     "said": "Dec 6, 2026 TerraWave Raises $22 Million to Drill for Deep Geothermal Energy with Lasers",
+     "publisher": "TerraWave Energy (its newsroom page, a headline it lists)"
+    }
+   ],
+   "not_found": {
+    "place": "the site gives no office address (home, about, newsroom read); its terms of use name Terra Wave Energy Ltd., the law of the State of Israel and the courts of Tel Aviv-Yaffo, which is a legal seat and not a stated head office",
+    "people": "the about page describes a multidisciplinary team and gives no number",
+    "raised_total": "no primary page states a total; the newsroom lists headlines of a raise of USD 22 million",
+    "us_work": "no US office, project or customer on the home, about or newsroom pages; the newsroom lists a press headline of 4 December 2026 that calls it a US-Israeli startup. The investors (the home page shows logos only, with no names in its text) are named by the press only; trustventures.com shows no portfolio page"
+   }
+  },
+  {
+   "name": "Criterion Energy Partners",
+   "in_niche": "build and run the wells: a developer that set out in 2022 to bring direct geothermal heat and power to industry on the Texas Gulf Coast with oil and gas drilling methods, backed by a strategic investor (Patterson-UTI, a drilling contractor). At the niche's edge: the only primary page read is that investor's release of March 2022, the company's own site does not answer, and no venture round is on a primary page.",
+   "cells": {
+    "founders": {
+     "value": "Danny Rehg, co-founder and chief executive in March 2022; the page names no other founder",
+     "url": "https://s202.q4cdn.com/927518908/files/doc_news/2022/03/1/Patterson-UTI-Announces-Strategic-Investment-in-Geothermal-Technology-Company-Criterion-Energy-Partners-2022.pdf",
+     "said": "March 8, 2022 ... Danny Rehg, Criterion Energy Partners' Co-Founder and CEO, added",
+     "publisher": "Patterson-UTI Energy (the investor's own release)",
+     "as_of": "2022-03-08"
+    },
+    "problem": {
+     "value": "Industrial customers have to meet their energy demand and cut emissions at once, and geothermal projects are not yet commercially viable everywhere.",
+     "url": "https://s202.q4cdn.com/927518908/files/doc_news/2022/03/1/Patterson-UTI-Announces-Strategic-Investment-in-Geothermal-Technology-Company-Criterion-Energy-Partners-2022.pdf",
+     "said": "positioning these customers to meet their energy demand and decarbonization goals. ... The company's mission is to create a more sustainable future by making geothermal energy projects commercially viable everywhere.",
+     "publisher": "Patterson-UTI Energy (the investor's own release)",
+     "as_of": "2022-03-08"
+    },
+    "solution": {
+     "value": "It plans to combine the technology and processes of oil and gas drilling with its own designs to make energy from subsurface heat, as distributed projects that give customers heat and power.",
+     "url": "https://s202.q4cdn.com/927518908/files/doc_news/2022/03/1/Patterson-UTI-Announces-Strategic-Investment-in-Geothermal-Technology-Company-Criterion-Energy-Partners-2022.pdf",
+     "said": "Criterion Energy Partners plans to combine existing technology and processes from the drilling of oil and gas wells with proprietary designs to create clean, reliable energy from subsurface heat. ... Criterion Energy Partners is a geothermal energy company that plans to develop distributed energy projects to help customers reduce emissions",
+     "publisher": "Patterson-UTI Energy (the investor's own release)",
+     "as_of": "2022-03-08"
+    },
+    "us_work": {
+     "value": "As of March 2022: a first project in Texas, with direct heat and power for industrial customers on the Texas Gulf Coast as its immediate focus.",
+     "url": "https://s202.q4cdn.com/927518908/files/doc_news/2022/03/1/Patterson-UTI-Announces-Strategic-Investment-in-Geothermal-Technology-Company-Criterion-Energy-Partners-2022.pdf",
+     "said": "March 8, 2022 ... of a kind project in Texas and further execute on its technology development roadmap. ... immediate focus is to deliver direct heat and power to industrial customers in the Texas Gulf Coast",
+     "publisher": "Patterson-UTI Energy (the investor's own release)",
+     "as_of": "2022-03-08"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-03-08",
+     "kind": "strategic investment",
+     "amount": "not disclosed",
+     "investors": ["Patterson-UTI"],
+     "lead": "",
+     "url": "https://s202.q4cdn.com/927518908/files/doc_news/2022/03/1/Patterson-UTI-Announces-Strategic-Investment-in-Geothermal-Technology-Company-Criterion-Energy-Partners-2022.pdf",
+     "said": "Patterson-UTI Announces Strategic Investment in Geothermal Technology Company, Criterion Energy Partners 3/8/2022 ... today announced a strategic investment in Criterion Energy Partners, Inc., a geothermal energy development company.",
+     "publisher": "Patterson-UTI Energy (the investor's own release)"
+    }
+   ],
+   "not_found": {
+    "place": "the release's Houston dateline is Patterson-UTI's own; criterionep.com and www.criterionep.com did not answer on 24 December 2026, so the company's own page was not read",
+    "founded": "the investor's release gives no year; the company's site did not answer",
+    "people": "the investor's release gives no number; the company's site did not answer",
+    "raised_total": "no primary page states a total; the one investment found has no sum",
+    "status": "the only primary page read is Patterson-UTI's release of 8 March 2022; the company's site did not answer on 24 December 2026, so no primary page shows where the company stands today or whether its Texas project was built"
+   }
+  },
+  {
+   "name": "EnergySource Minerals",
+   "in_niche": "minerals beside power: lithium, with manganese and zinc, taken from the brine of a geothermal plant at the Salton Sea in California. At the niche's edge: the brine comes from existing geothermal power operations (its affiliate EnergySource's, in the Salton Sea resource area) and not from a next-generation well, the company calls itself privately held, and the one investment on a primary page is strategic (Schlumberger and TechMet, 2022), not a venture round.",
+   "cells": {
+    "place": {
+     "value": "Carlsbad, California",
+     "url": "https://www.esminerals.com/contact",
+     "said": "Address 2524 Gateway Road Carlsbad, CA 92009",
+     "publisher": "EnergySource Minerals",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "It uses its own extraction technology (ILiAD) to make battery-grade lithium products, with manganese and zinc as coproducts, from brine after geothermal power production. Its project, ATLiS, is to be the first lithium production from geothermal brine.",
+     "url": "https://www.esminerals.com/",
+     "said": "EnergySource Minerals is an American critical mineral processing and refining project that will use its innovative, proven extraction technology to make battery spec lithium products and extract manganese and zinc coproducts from brine after geothermal energy production. ... ATLiS will be the first geothermal brine lithium production process in the world. ... ILiAD is a one-of-a-kind technological breakthrough that is revolutionizing how lithium is produced across the world.",
+     "publisher": "EnergySource Minerals",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "Project ATLiS is still in development. The newest item on the company's news page, dated 25 January 2025, is a conditional commitment of the Department of Energy's Loan Programs Office for lithium hydroxide production in California.",
+     "url": "https://www.esminerals.com/news",
+     "said": "U.S. Department of Energy (January 25, 2025) LPO Announces Conditional Commitment for Project ATLiS for Lithium Hydroxide Production in California",
+     "publisher": "EnergySource Minerals",
+     "as_of": "2025-01-25"
+    },
+    "us_work": {
+     "value": "Project ATLiS, a lithium project in Imperial County, California, beside its affiliate's geothermal power operations in the Salton Sea resource area.",
+     "url": "https://www.esminerals.com/copy-of-about",
+     "said": "EnergySource Minerals is a privately held company leading the development of Project ATLiS, a premier lithium project located in Imperial County, California, United States. ... in coordination with its EnergySource affiliate focused on geothermal power operations and development on the Salton Sea resource area",
+     "publisher": "EnergySource Minerals",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-05-03",
+     "kind": "strategic investment",
+     "amount": "not disclosed",
+     "investors": ["Schlumberger", "TechMet"],
+     "lead": "",
+     "url": "https://www.esminerals.com/news",
+     "said": "PRNewswire (May 3, 2022) EnergySource Minerals Raises Strategic Investment from Schlumberger and TechMet to Scale Lithium Extraction Technology",
+     "publisher": "EnergySource Minerals (its news page, the headline of its own release)"
+    }
+   ],
+   "not_found": {
+    "founded": "the home, about, news and contact pages give no year of founding (an adviser's line says he has worked with the company since 2016, which is not a founding year)",
+    "founders": "the about page lists officers (Eric Spomer, President and CEO, and others) and names no founder",
+    "problem": "the pages read say what the company does and not the obstacle it removes",
+    "people": "the about page lists officers and advisers and gives no number of employees",
+    "raised_total": "no primary page states a total. The sum of the Department of Energy's conditional commitment is on energy.gov, whose two addresses for the article answered HTTP 404 on 24 December 2026; the release of the 2022 investment sits on PR Newswire, which is closed"
+   }
+  }
+ ],
+ "permission": [
+  {"url": "https://www.earthbridgeenergy.com/", "why": "robots.txt disallows the pages (found by g3, listed in hosts_closed.md); not asked again. EarthBridge Energy therefore has no profile and is not dropped: it waits on permission"},
+  {"url": "https://www.brightcoreenergy.com/", "why": "robots.txt could not be read (HTTP 202), tried once more on 24 December 2026; nothing asked. Brightcore Energy has no profile and is not judged"},
+  {"url": "https://www.nomadicvp.com/", "why": "robots.txt could not be read (HTTP 202); Nomadic Venture Partners is reported as an investor in TerraFerno's seed"},
+  {"url": "https://www.criterionep.com/", "why": "robots.txt could not be read (the host did not answer, with and without www); Criterion's cells rest on its investor's release"},
+  {"url": "https://exceedgeoenergy.com/our-people", "why": "leads to a login, as does https://exceedgeoenergy.com/our-projects; not read"}
+ ],
+ "dropped": [
+  {"name": "Oriah Geothermal", "why": "the Department of Energy's project list names Oriah Geothermal, LLC (Fort Worth, Texas) for staged exploration drilling in eastern Oregon, but no own site was found (oriahgeothermal.com does not answer) and no primary page read gives its founders, its funding or any venture backing; its agreement with Ormat of December 2026 was seen in the press only"},
+  {"name": "Exceed Geo Energy", "why": "its own site (Austin, Texas) describes a closed-loop design with carbon dioxide turbines, but its people and projects pages lead to a login and no primary page read gives a founder, a year, a round, an investor or a project; its power agreement with Presidio, Texas was seen in the press only"},
+  {"name": "DAVINCI EP", "why": "the Department of Energy's project list describes its work (DAVINCI EP LLC, Denver, Colorado) as confirmation wells into a naturally enhanced hydrothermal reservoir at Brawley, California, without stimulation: a conventional hydrothermal explorer by that page's words, with no own site found and no venture backing on a primary page"},
+  {"name": "GeoAlaska", "why": "the Department of Energy's project list names GeoAlaska LLC (Anchorage, Alaska) for a confirmation well on Mt. Augustine, a volcanic island in Cook Inlet; no own site was found (www.geoalaska.com does not answer), and no primary page read shows venture backing or anything but exploration of one volcanic prospect"},
+  {"name": "Baseload Capital", "why": "an investor, not a startup: its own home page says it invests in local geothermal developers, and Baseload Power US (San Francisco Bay Area) is one of its portfolio companies, not a separate venture-backed company"},
+  {"name": "Celsius Energy", "why": "its own home page, in French, sells geothermal heating and cooling of buildings to French customers (its latest news names Occitanie) and shows no US office, project or customer; an earlier gatherer read in its legal notice that the site is hosted by SLB, a service major"},
+  {"name": "Canopus Drilling Solutions", "why": "a drilling technology company in Underground Ventures' portfolio (steel shot drilling, founded 2019): its own English home page does not hold the words United States, USA, America, Texas, Houston or Utah, so no US work is shown"},
+  {"name": "Borobotics", "why": "a maker of drilling robots for ground-source heat pumps in Underground Ventures' portfolio (founded 2023, site at borobotics.ch): its own home page does not hold the words United States, USA, America, Texas, New York or Boston, so no US work is shown"}
+ ]
+}

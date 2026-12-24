@@ -1,0 +1,48 @@
+{
+ "by": "r7",
+ "day": "2026-12-24",
+ "marks": [
+  {
+   "id": "Quidnet Energy|round1",
+   "mark": "right",
+   "reason": "The company's own release, dated June 23, 2020, bears the sum, the kind and all four investors; it names no lead.",
+   "found": "June 23, 2020 ... Quidnet Energy today announced the closing of its $10 million Series B financing ... Existing investors Breakthrough Energy Ventures and Evok Innovations participated in the round, as well as new investors Trafigura and The Jeremy and Hannelore Grantham Environmental Trust."
+  },
+  {
+   "id": "Eavor Technologies|round1",
+   "mark": "right",
+   "reason": "The company's own release bears the date, the sum (a bare dollar sign, no currency named), the words financing and equity round, the lead and every investor, and Chubu's conversion of debentures.",
+   "found": "Oct 25, 2023 ... completion of $182 million in financing ... The equity round was led by OMV AG, with participation from Canada Growth Fund, Japan Energy Fund, Monaco Asset Management and Microsoft's Climate Innovation Fund. Existing investors BDC, bp Ventures, Eversource Energy, Temasek and Vickers"
+  },
+  {
+   "id": "Fervo Energy|round1",
+   "mark": "right",
+   "reason": "stale: the first page is the final prospectus of Fervo's own public offering, a later raise than this round. The prospectus bears the sum, the kind, the year and the six related persons named, each with a Series E-1 issuance of Dec 2025 (it also lists Congruent Cosine Fund I, DCVC VI and TIGF II Direct Strategies, and says the Series E-1 shares were issued in 2025 and 2026). B Capital's own page bears the lead and speaks of the same Series E round.",
+   "found": "Prospectus: $462.0 million in gross proceeds from our Series E equity raise in 2025 ... Devon Technology Ventures Holdings, L.L.C. ... Dec 2025 6,118,752 (Series E-1). B Capital: This is one of the reasons behind our investment leading Fervo Energy's Series E round."
+  },
+  {
+   "id": "Quaise Energy|round1",
+   "mark": "wrong",
+   "reason": "The five parts of the round stand: the amendment (filing 000181399326000004) bears first sale 2026-06-30, Equity, $180,065,017 offered and $179,265,022 sold; the first notice (filing 000181399326000003) bears first sale 2026-06-30, Equity, $144,065,031 offered and $133,791,666 sold; neither names a series or an investor. But the value dates the amendment 3 September 2026 and neither page bears that date: the amendment is signed 2026-09-02 and the first notice 2026-07-14. The SEC's list of filings and Nabors's release, which the value cites, are not among the pages given. Write the signature dates, or give the list as a page.",
+   "found": "Amendment: Date of First Sale 2026-06-30 ... X Amendment ... Total Offering Amount $180,065,017 USD ... Total Amount Sold $179,265,022 USD ... Carlos Araque Chief Executive Officer 2026-09-02. First notice: X New Notice ... $144,065,031 ... $133,791,666 ... 2026-07-14."
+  },
+  {
+   "id": "Zanskar|round1",
+   "mark": "right",
+   "reason": "Just Climate's own page bears the sum, the kind, January 2026 and Just Climate's later investment in the round; Foley Hoag's page (counsel to the lead investor, its own deal notice of January 22, 2026) bears Spring Lane Capital as lead of a $115 million Series C, so the two speak of the same round. The lead rests on counsel's page alone. The first page, of 16 April 2026, also announces a later $40 million development credit facility, which is debt and not a round.",
+   "found": "Just Climate: Zanskar's recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate. Foley Hoag: advised Spring Lane Capital ... as lead investor in a $115 million Series C financing round in Zanskar Geothermal."
+  },
+  {
+   "id": "XGS Energy|round1",
+   "mark": "right",
+   "reason": "An investor's own page: the headline, its credit to Businesswire and its date are on the news list of Valo Ventures' XGS page; no kind of security, lead or investor is named, as the value says.",
+   "found": "Businesswire . May 21, 2024 Geothermal Innovator XGS Energy Completes Oversubscribed $20M Capital Raise"
+  },
+  {
+   "id": "XGS Energy|round2",
+   "mark": "wrong",
+   "reason": "The page says only 'Mar 27, 2025 XGS Energy Secures $13M': it does not call the sum a financing, a raise or a round, so it could as well be a grant or an award, and the kind 'financing' is the value's own word. Aligned Climate Capital and February 2025 are not on the page either.",
+   "found": "Mar 27, 2025 XGS Energy Secures $13M Read more"
+  }
+ ]
+}
