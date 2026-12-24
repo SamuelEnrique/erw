@@ -39,6 +39,10 @@ Trading days only: a day without a price has no row. One value is negative, WTI 
 - Each series is read on its own; its rows must equal the total the API reports, or the table is not written.
 - EIA's unit must map to the series' unit ("$/BBL" to USD/bbl, "$/MMBTU" to USD/MMBtu), or the table stops; a date given twice stops it.
 - A value that is not a number stops the table, except an empty one, which is omitted, logged with its date and counted in the header (Henry Hub, 1: the first run's log names 5 January 2018, a date with no Henry Hub row and a WTI row).
+- **A closed day has no row (session 41103).** On some US market holidays the API repeats an earlier price: on Labor Day, 7 September 2026, Friday's 92.69 for WTI and 2.92 for Henry Hub. EIA's own history pages (`dnav/pet/hist/RWTCD.htm`, `dnav/ng/hist/rngwhhdD.htm`, read 24 December 2026) leave those days blank. Of the 266 days the exchange was closed since 1998, the WTI page prints none; the Henry Hub page prints none since 2018.
+  - **The rule:** a WTI price from 1998, or a Henry Hub price from 2018, dated a day the New York exchange was closed all day is not written, and one held leaves the table. The ten days are in `ExchangeClosed`. Eighteen rows leave: 11 of WTI (four in 2015 and 2016, five in 2019, 3 July and 7 September 2026) and 7 of Henry Hub (five in 2019, the same two of 2026).
+  - **The check:** EIA's monthly averages agree with the mean without the closed day in six of the seven months of 2019 and 2026 for WTI, and in all seven for Henry Hub. December 2019 for WTI, 59.88, agrees only with Christmas counted.
+  - **Left as they are:** prices on such days before those dates, which EIA's pages do print (Henry Hub in 2015 to 2017 among them); and four rows on Columbus Day and Veterans Day (WTI 11 November 2019, 14 October 2024 and 11 November 2024; Henry Hub 11 November 2019), which the pages leave blank though the exchange was open.
 - No ceiling is stated. A page is tried up to four times; pages are 0.5 seconds apart.
 
 ## License
