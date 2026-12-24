@@ -13,6 +13,8 @@ HEAD0=$(git rev-parse HEAD)      # what is checked is what is pushed: a commit m
 # the cheap check first
 if git diff origin/main...HEAD -- docs warehouse/thesis | grep -E '^\+' | grep -q $'\xe2\x80\x94'; then echo "an em dash in what this branch adds"; exit 7; fi
 mkdir -p runs/c998
-"$PY" docs/state/c975/held_fast.py --tables "$T" > runs/c998/held.out 2>&1 || { cat runs/c998/held.out | cut -c1-300 | head -20; exit 1; }
+# what this branch can publish: docs/, the store's lists, and runs/ when it changes a tracked file there (the pages saved under runs/ are ignored by git and never pushed)
+TOPS=docs,warehouse/thesis/lists; [ -n "$(git diff --name-only 2ed7bd480b HEAD -- runs)" ] && TOPS=$TOPS,runs
+"$PY" docs/state/c975/held_fast.py --tables "$T" --tops "$TOPS" > runs/c998/held.out 2>&1 || { cat runs/c998/held.out | cut -c1-300 | head -20; exit 1; }
 tail -n 1 runs/c998/held.out
 git push -q origin "$HEAD0:refs/heads/wip/c998-thesis-aipower" && echo "pushed ${HEAD0:0:10} $(date -u +%H:%M)"
