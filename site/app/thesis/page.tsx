@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteLink } from "@/components/SiteLink";
 import { PitchbookPanel, type ProviderReceived } from "@/components/thesis/PitchbookPanel";
+import { Landing } from "@/components/thesis/paper/Landing";
 import { ReportTabs } from "@/components/thesis/Report";
 import { RunForm } from "@/components/thesis/RunForm";
 import { RunWatch } from "@/components/thesis/RunWatch";
@@ -350,6 +351,21 @@ export default async function Thesis({ searchParams }: { searchParams: Promise<R
           were written under the reports themselves (Cards) */}
       {internal && showcase.length ? <Machine /> : null}
     </section>
+  );
+
+  // chain 1002 (session 44005), for Samuel's pick: the internal view with no run open reads the new front page, with the Run box,
+  // the finished reports and the runs below it. An open run, and everything a reviewer sees, is drawn as before.
+  if (internal && !choice.run) return (
+    <Landing>
+      <div className="cols c-48" data-thesis="1" data-thesis-viewer="internal">
+        <div>{ask}</div>
+        <section aria-label="Runs">
+          <Cards selected={null} list={showcase} facts={facts} reviewer={false} />
+          <h2 className="mb-2 font-serif text-[20px] font-semibold text-ink">Runs</h2>
+          {runs ? <Runs runs={runs} selected={null} /> : <p className="text-sm" role="alert" data-thesis-unread="1">Runs could not be read.</p>}
+        </section>
+      </div>
+    </Landing>
   );
 
   return (

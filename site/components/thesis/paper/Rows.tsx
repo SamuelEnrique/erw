@@ -17,25 +17,26 @@ export function curlyAll<V>(v: V): V {
 
 /** The marks after a claim: a dagger for a figure worked out, one or two sources as links, more as the first and a count
  * that opens them all (PaperShell). */
-function Marks({ ids }: { ids: string[] }) {
+function Marks({ ids, base }: { ids: string[]; base?: string }) {
   const src = ids.filter((i) => /^[ST]\d+$/.test(i));
   return (
     <span className="mark" data-marks="1">
       {ids.includes("a") ? <span data-src="a">†<span className="sr"> worked out from cited figures</span></span> : null}
-      {src.length > 2 ? <button type="button" data-src={src.join(" ")} aria-label={`${src.length} sources: ${src.join(", ")}`}>{src[0]} +{src.length - 1}</button>
+      {base ? src.map((id) => <a key={id} href={`${base}#${id}`} aria-label={`Source ${id}, in the sample`}>{id}</a>) : src.length > 2 ? <button type="button" data-src={src.join(" ")} aria-label={`${src.length} sources: ${src.join(", ")}`}>{src[0]} +{src.length - 1}</button>
         : src.map((id) => <a key={id} href={`#${id}`} data-src={id} aria-label={`Source ${id}`}>{id}</a>)}
     </span>
   );
 }
-export function Marked({ x }: { x: Inline[] }) {
+/** `base`: the marks open the report at that address, on a page that is not the report's own. */
+export function Marked({ x, base }: { x: Inline[]; base?: string }) {
   return x.map((p, i) => {
-    if (p.t === "mark") return <Marks key={i} ids={p.ids} />;
+    if (p.t === "mark") return <Marks key={i} ids={p.ids} base={base} />;
     if (p.t === "bold") return <strong key={i}>{curly(p.s)}</strong>;
     if (p.t === "sections") { const one = /^\D*(\d+)$/.exec(p.s); return one ? <a key={i} href={`#section-${one[1]}`}>{p.s.replace(/section (\d+)/, "full text, $1")}</a> : <Fragment key={i}>{p.s.split(/(\d+)/).map((q, j) => (j % 2 ? <a key={j} href={`#section-${q}`}>{q}</a> : q))}</Fragment>; }
     return <Fragment key={i}>{curly(p.s)}</Fragment>;
   });
 }
-export const T = ({ s }: { s: string }) => <Marked x={inline(s)} />;
+export const T = ({ s, base }: { s: string; base?: string }) => <Marked x={inline(s)} base={base} />;
 
 /** One bar on its drawing's scale: v of top, in the track it stands in. */
 export const Bar = ({ v, top, c = "ink", h = 14, end = false }: { v: number; top: number; c?: string; h?: number; end?: boolean }) =>

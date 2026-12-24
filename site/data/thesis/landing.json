@@ -1,0 +1,26 @@
+{
+ "about": "Chain 1002 (session 44005): the words of the Thesis Builder landing page (components/thesis/paper/Landing.tsx). No figure is typed here that the sample report does not hold: tests/test_c1002_thesis_look.py reads this file with the report's pages. The counts on the page (sources, publishers, niches) are worked out from the files when the page is drawn.",
+ "head": "An investment thesis on one energy niche, with a source under every figure",
+ "deck": "Thesis Builder reads what companies file, what agencies publish and what the trade press reports on one product for one customer. It writes what moved, what it costs, who paid, who is building, what an investor would have to believe, and what nobody can say yet.",
+ "sample": { "kicker": "The sample", "open": "Open the thesis", "says": "Nine pages, open to read here. It is not a file to download." },
+ "contents": { "kicker": "In the sample", "head": "Each page makes one argument" },
+ "trace": {
+  "kicker": "How every figure is traced",
+  "head": "Follow one figure back to the page it came from",
+  "cols": ["The sentence", "Its line in the sources", "The page it was read on"],
+  "read": { "sentence": "EIA expects the plants being built to lift US exports by only", "figure": "1.5", "after": "Bcf/d in 2027", "mark": "S6" },
+  "worked": { "head": "A figure the report worked out shows its sum", "sentence": "Europe paid", "figure": "2.5 times", "after": "as much for gas in November as in February", "mark": "T6" },
+  "missing": "A figure nobody publishes is not estimated. The report says that it is not published, and lists it on a page of its own."
+ },
+ "from": { "kicker": "Where the sources are", "title": "Who published the sources the sample cites", "unit": "Sources, by the publisher's web address. Publishers with one source are counted together.", "head": "Half of them are filings and government pages" },
+ "niches": { "kicker": "The niches", "head": "One thesis is written. These are the niches to choose from", "deck": "A niche is one product for one customer. A whole sector is refused, because a thesis on all of solar says nothing about any part of it.", "written": "Written" },
+ "not": {
+  "kicker": "What it does not do",
+  "of": [
+   ["It picks no winner", "A thesis sets out what an investor would have to believe, with the record for and against. It recommends nothing and ranks no company."],
+   ["It can be wrong where a source is wrong", "It finds what is written down. Every claim keeps its link, so the page behind it can be read."],
+   ["It is written by an AI agent", "Two other agents, each alone, checked the sample against the pages it cites and scored it 8 of 10. Neither found a wrong row among its companies and financings; some rows could not be checked."]
+  ]
+ },
+ "desk": { "kicker": "For the internal view", "head": "Ask for a report" }
+}

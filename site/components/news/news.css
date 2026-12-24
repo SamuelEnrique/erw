@@ -318,3 +318,31 @@ body:has(.np) > main { max-width: none; padding: 0; }
   .np table.stack th[data-half], .np table.stack td[data-half="2"] { grid-row: 1; }
   .np .cal-row > p { grid-template-columns: 138px minmax(0, 1fr); }
 }
+
+/* ---- the front page of Thesis Builder */
+.np .open { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; background: var(--cardinal); color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; }
+.np .open:hover { background: var(--ink); color: #FFFFFF; }
+.np .smallhead a, .np .subhead a { text-decoration: none; } .np .smallhead a:hover, .np .subhead a:hover { text-decoration: underline; }
+.np .pic.plate { border-top: 0; padding-top: 0; } .np .note b { color: var(--ink); }
+.np .trace { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0; }
+.np .step { grid-column: span 4; border-top: 1px solid var(--cardinal); padding: 0 30px 0 0; position: relative; }
+.np .step::before { content: ""; position: absolute; left: 0; top: -4px; width: 7px; height: 7px; background: var(--cardinal); }
+.np .step > .note { padding: 9px 0 6px; } .np .step > .note .fig { color: var(--cardinal); margin-right: 5px; }
+.np .said { font-family: var(--font-serif); font-size: 21px; line-height: 1.4; } .np .said b.fig { font-size: 20px; font-weight: 500; } .np .said b { color: var(--cardinal); }
+.np .tag { font-family: var(--font-sans); font-size: 14px; color: var(--cardinal); border: 1px solid var(--cardinal); padding: 0 5px; text-decoration: none; white-space: nowrap; }
+.np a.tag:hover { background: var(--cardinal); color: #FFFFFF; }
+.np .its-line { display: grid; grid-template-columns: 34px minmax(0, 1fr); font-size: 15px; line-height: 1.5; } .np .its-line .fig { font-size: 14px; color: var(--cardinal); text-decoration: none; }
+.np .its-page { font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+.np .sum { font-size: 16px; margin-top: 10px; }
+.np .pub { display: grid; grid-template-columns: minmax(0, 6fr) 30px minmax(0, 7fr); gap: 0 16px; padding: 7px 0; border-top: 1px solid var(--hair); font-size: 14px; line-height: 1.35; align-items: center; }
+.np .pub .v { text-align: right; }
+.np .offer { columns: 4; column-gap: 40px; column-rule: 1px solid var(--hair); }
+.np .offer > section { break-inside: avoid; padding: 0 0 20px; }
+.np .offer ul { list-style: none; margin: 5px 0 0; padding: 0; font-size: 14px; line-height: 1.42; } .np .offer li { padding: 5px 0; border-top: 1px solid var(--hair); }
+.np .offer .written a { font-weight: 600; color: var(--cardinal); } .np .offer .written span { font-size: 13px; color: var(--grey); }
+.np .desk { margin-top: 60px; padding-top: 14px; } .np .desk > .cols { margin-top: 16px; } .np .desk section[aria-label="Ask for a report"] { border: 0; background: none; padding: 0; }
+@media (max-width: 899px) {
+  .np .step { grid-column: 1 / -1; padding: 0 0 16px 18px; border-top: 0; border-left: 1px solid var(--cardinal); } .np .step::before { left: -4px; top: 14px; }
+  .np .pub { grid-template-columns: minmax(0, 1fr) auto; gap: 5px 12px; } .np .pub .track { grid-column: 1 / -1; }
+  .np .offer { columns: 1; }
+}
