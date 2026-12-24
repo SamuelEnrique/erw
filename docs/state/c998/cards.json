@@ -561,60 +561,6 @@
    }
   },
   {
-   "name": "Emerald AI",
-   "part": "Batteries at the site",
-   "not_given": {
-    "people": "its company, careers and news pages",
-    "founded": "its company and news pages",
-    "place": "its releases are sent from Washington, D.C., but no page read says where the head office is"
-   },
-   "problem": {
-    "value": "Data centers are treated as loads that never bend, so they wait for new grid equipment that can take a decade or more.",
-    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
-    "said": "Rather than treating data centers as inflexible consumers of electricity, Emerald AI transforms them into intelligent, responsive assets ... Building new grid infrastructure can take a decade or more",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    }
-   },
-   "solution": {
-    "value": "Emerald Conductor, software that shifts AI computing and on-site energy to hold down a data center's draw when the grid is stressed.",
-    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
-    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    }
-   },
-   "founders": {
-    "value": "Varun Sivaram",
-    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
-    "said": "said Emerald AI Founder and CEO Dr. Varun Sivaram.",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    }
-   },
-   "raised": {
-    "value": "USD 150 million in its latest round, a Series A",
-    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
-    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
-    "publisher": "Emerald AI",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-08-25"
-   }
-  },
-  {
    "name": "Form Energy",
    "part": "Batteries at the site",
    "not_given": {
@@ -943,59 +889,6 @@
      "by": "second reader, aipower batteries",
      "day": "2026-12-24"
     }
-   }
-  },
-  {
-   "name": "Verse",
-   "part": "Batteries at the site",
-   "not_given": {
-    "people": "verse.inc refuses the reader; its investors' pages",
-    "place": "verse.inc refuses the reader; its investors' pages"
-   },
-   "problem": {
-    "value": "Large data centers need hundreds of megawatts that the grid will take years to deliver.",
-    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
-    "said": "hyperscale data centers require hundreds of megawatts of continuous power at peak capacity that will take the grid years to deliver due to interconnection backlogs.",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    }
-   },
-   "solution": {
-    "value": "Aria, software that manages a large buyer's electricity and decides when batteries at the site charge and discharge.",
-    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
-    "said": "Verse built Aria, an AI-powered energy management platform that gives buyers of power a centralized hub to both manage total electricity spend and intelligently dispatch BTM storage assets.",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    }
-   },
-   "founders": {
-    "value": "Seyed Madaeni and Matt Penfold",
-    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
-    "said": "Seyed Madaeni and Matt Penfold, co-founders of Verse.",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    }
-   },
-   "raised": {
-    "value": "USD 54 million in its latest round, a Series B",
-    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
-    "said": "Bessemer Venture Partners leads Verse’s $54M Series B",
-    "publisher": "Bessemer Venture Partners",
-    "read": "2026-12-24",
-    "checked": {
-     "by": "second reader, aipower sites",
-     "day": "2026-12-24"
-    },
-    "as_of": "2026-06-16"
    }
   },
   {
@@ -1746,6 +1639,60 @@
    }
   },
   {
+   "name": "Emerald AI",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "people": "home, company and news pages",
+    "founded": "home and company pages, releases of April, June and August 2026",
+    "place": "its pages list offices in Washington DC, Boston and San Francisco and name no head office"
+   },
+   "problem": {
+    "value": "New grid capacity takes years, while the grid has spare capacity outside a small number of peak hours.",
+    "url": "https://www.emerald.ai/blog/emeraldai-nvidia-nscale-demonstrate-grid-responsive-ai-demo-iceland",
+    "said": "Power grids are built to meet a small number of peak hours each year, so they have spare capacity most of the time. AI factories that can ease their power use during those peaks can connect sooner using that existing capacity, instead of waiting years for new power plants and power lines",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Software that lowers an AI datacenter's power use when the grid asks.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "transforming AI data centers into flexible grid assets that dynamically adjust power consumption in response to power grid conditions",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Varun Sivaram",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "said Emerald AI Founder and CEO Dr. Varun Sivaram",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 150 million Series A at a valuation of USD 1.05 billion",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-25"
+   }
+  },
+  {
    "name": "Giga Energy",
    "part": "Site finders and grid connection",
    "not_given": {},
@@ -2030,6 +1977,60 @@
      "by": "second reader, aipower sites",
      "day": "2026-12-24"
     }
+   }
+  },
+  {
+   "name": "Verse",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "people": "bvp.com; its own site shuts our reader out by name",
+    "founded": "bvp.com; its own site shuts our reader out by name",
+    "place": "bvp.com; its own site shuts our reader out by name"
+   },
+   "problem": {
+    "value": "Datacenters wait years for grid power.",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "lengthy interconnection queues are delaying new capacity for years. Hundreds of data centres are currently waiting for access to power",
+    "publisher": "Norrsken VC",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Software that runs on-site batteries so that the grid sees a flexible load while computing goes on at full speed.",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "By orchestrating physical storage on-site, we deliver flexibility without impacting compute so systems run full-tilt while the grid sees a flexible load",
+    "publisher": "Norrsken VC",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Seyed Madaeni and Matt Penfold",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "Seyed Madaeni, CEO and co-founder of Verse ... His co-founder, Matt Penfold",
+    "publisher": "Norrsken VC",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 54 million Series B",
+    "url": "https://www.norrsken.vc/news/verse",
+    "said": "We’re excited to join Bessemer Venture Partners, Google Venture, NVIDIA, and others in Verse’s oversubscribed $54 million Series B.",
+    "publisher": "Norrsken VC",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-06-18"
    }
   },
   {

@@ -1,0 +1,74 @@
+{
+ "by": "filler, aipower funders cards",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "TAR",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "AI needs new power, and TAR says the grid takes four years or more to give it.",
+    "url": "https://www.tar.com/",
+    "said": "AI needs new power. We build it. ... Grid 4+ years average wait",
+    "publisher": "TAR"
+   },
+   "solution": {
+    "value": "Solar and battery plants built off the grid by its own robots, sold as powered land, a powered shell or a finished data center; it claims 26 weeks for 1 GW, and names only a pilot plant so far.",
+    "url": "https://www.tar.com/",
+    "said": "Start with powered land, add a shell, or build a turnkey data center with our partners. ... solar and batteries are cheap enough to deliver 24/7 power to a gigawatt campus without the grid that homes rely on. Our robots build these plants in modular blocks ... TAR 26 weeks for 1 GW ... Terminal One Our pilot facility in West Texas.",
+    "publisher": "TAR"
+   },
+   "raised": {
+    "value": "Latest round: USD 120 million Series A, led by Spark Capital",
+    "url": "https://www.tar.com/",
+    "said": "Announcing our $120M Series A led by Spark Capital",
+    "publisher": "TAR",
+    "as_of": "2026-09"
+   },
+   "not_found": {
+    "founders": "home, news, careers and two job pages speak of founders and name none; only the press names them",
+    "people": "home, news, careers and job pages",
+    "founded": "home, news, careers and job pages",
+    "place": "home and job pages list Austin, Odessa and the San Francisco Bay Area and call none the head office"
+   }
+  },
+  {
+   "name": "Antora Energy",
+   "part": "Batteries at the site",
+   "problem": {
+    "value": "Factories and data centers cannot get enough energy fast enough to grow.",
+    "url": "https://www.antora.com/insights/series-c",
+    "said": "\"From factories to data centers, energy is the bottleneck to industrial growth,\"",
+    "publisher": "Antora Energy"
+   },
+   "solution": {
+    "value": "Factory-built batteries that charge on cheap electricity, hold it for days as heat in solid carbon, and give it back as heat or power; its first large project is 5 GWh, in South Dakota.",
+    "url": "https://www.antora.com/insights/series-c",
+    "said": "a 5 gigawatt-hour system in South Dakota that advanced from initial construction to delivering energy in under 12 months. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power. The same factory-built modules ... Antora's energy storage systems store energy for multiple days",
+    "publisher": "Antora Energy"
+   },
+   "founders": {
+    "value": "Justin Briggs, Andrew Ponec and David Bierman",
+    "url": "https://www.antora.com/company",
+    "said": "Founders Justin Briggs, Andrew Ponec, & David Bierman",
+    "publisher": "Antora Energy"
+   },
+   "raised": {
+    "value": "Latest round: USD 550 million Series C, co-led by G2 Venture Partners and Eclipse",
+    "url": "https://www.antora.com/insights/series-c",
+    "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse",
+    "publisher": "Antora Energy",
+    "as_of": "2026-07-30"
+   },
+   "founded": {
+    "value": "2018",
+    "url": "https://www.antora.com/company",
+    "said": "Antora Energy, which he co-founded in 2018 with Andrew Ponec and Dr. Justin Briggs",
+    "publisher": "Antora Energy"
+   },
+   "not_found": {
+    "people": "company, careers and Series C pages",
+    "place": "its release is dated from San Jose, California, where its factory is; no page read calls it the head office"
+   }
+  }
+ ]
+}
