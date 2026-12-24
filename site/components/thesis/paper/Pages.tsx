@@ -51,7 +51,7 @@ export function Niche({ r, w }: P) {
       <Band><h2 className="head">{n.keeps.head}</h2><div style={{ marginTop: 20 }}><Plate id="keeps" title={n.keeps.title} unit={n.keeps.unit} source={<T keep s={n.keeps.source} />}><Keeps w={n.keeps} all={D.prices(r).europe.find((q) => q.x === "September")!.v!} dock={D.prices(r).dock.find((q) => q.x === "September")!.v!} /></Plate></div>
         <div className="cols ruled c-66" style={{ marginTop: 34 }}>{n.stories.slice(0, 2).map((s) => <Story key={s.kicker} {...s} />)}</div></Band>
       <Band><div className="cols c-57"><Story {...n.stories[2]} /><Plate id="sold" title={n.sold.title} source={<T keep s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate></div></Band>
-      <Band><nav aria-label="Inside this report"><h2 className="kicker">Inside this report</h2>
+      <Band><nav aria-label="Inside this thesis"><h2 className="kicker">Inside this thesis</h2>
         <ul className="inside">{n.inside.map((i) => <li key={i.to}><a href={`#${i.to}`}><span className="to">{i.name}</span><span className="t">{i.text}</span></a></li>)}</ul></nav></Band>
       <Band><h2 className="kicker">Words used here</h2>
         <dl className="gloss">{n.words.map(([k, v]) => <div key={k}><dt>{k}.</dt> <dd><T s={v} /></dd></div>)}</dl><p className="note" style={{ marginTop: 14 }}><T s={n.covers} /></p></Band>

@@ -38,7 +38,7 @@
       {
         "kicker": "The contracts",
         "head": "Three plants still being built have sold about four fifths of their output",
-        "text": "The plants due in 2027 open late in the year: first LNG is expected at Rio Grande in the second quarter, at CP2 around July and at Port Arthur near the end of the year [S6]. Buyers sign for twenty years, and none of the agreements since December 2025 publishes its fee [a]."
+        "text": "Three plants are due to start in 2027: first LNG is expected at Rio Grande in the second quarter, at CP2 around July and at Port Arthur near the end of the year [S6]. Buyers sign for twenty years, and none of the agreements since December 2025 publishes its fee [a]."
       }
     ],
     "sold": {
@@ -69,7 +69,7 @@
           "says": "about 95% [S41]"
         }
       ],
-      "source": "Sources: Cheniere, its running plants [S41]; NextDecade [S25]; Commonwealth, by 1 April 2026 [S158]; Sempra [S109]. The report holds no such figure for CP2, Louisiana LNG or Golden Pass."
+      "source": "Sources: Cheniere, its running plants [S41]; NextDecade [S25]; Commonwealth, by 1 April 2026 [S158]; Sempra [S109]. The thesis has no such figure for CP2, Louisiana LNG or Golden Pass."
     },
     "inside": [
       {
@@ -84,7 +84,7 @@
       },
       {
         "to": "unit",
-        "text": "A plant is paid a fixed fee for twenty years. At Rio Grande the fees equal the building cost in the eleventh",
+        "text": "Before interest and running costs, Rio Grande's fees match its cost in the eleventh year",
         "name": "What a plant earns"
       },
       {
@@ -99,11 +99,11 @@
       },
       {
         "to": "unknown",
-        "text": "Ten dates to watch in 2027. What unsold LNG will earn has none before 2029",
+        "text": "Ten dates to watch in 2027, and none for the price of unsold LNG before 2029",
         "name": "Not known"
       }
     ],
-    "covers": "The plants on US soil and in US waters that turn pipeline gas into LNG and load it on ships, the companies that own, build, finance and supply them, and the contracts that pay for them. Import terminals, ships, gas production and plants in Canada and Mexico are left out.",
+    "covers": "This thesis covers the plants on US soil and in US waters that turn pipeline gas into LNG and load it on ships, the companies that own, build, finance and supply them, and the contracts that pay for them. Import terminals, ships, gas production and plants in Canada and Mexico are left out.",
     "words": [
       [
         "Train",
@@ -158,12 +158,12 @@
           "at Rio Grande, 2.5 at Port Arthur Phase 1 and 1.5 at Commonwealth [a, S25, S109, S158], and what Venture Global makes before its contracts begin [S20]."
         ],
         [
-          "Under contract",
+          "The fee on what is sold",
           "2.43",
           "USD per MMBtu is the fee at Rio Grande [a, S25]; Venture Global got 6.46 on the 99% of its 2026 cargoes it had sold [S19]."
         ],
         [
-          "Not yet sold",
+          "The fee on what is not",
           "21.00 to 22.00",
           "is what Venture Global expected on the last 1% [S19]."
         ]
@@ -339,7 +339,7 @@
   },
   "unit": {
     "kicker": "What a plant earns and costs",
-    "head": "A plant is paid a fixed fee for twenty years. At Rio Grande the fees equal the building cost in the eleventh",
+    "head": "Before interest and running costs, Rio Grande's fees match its cost in the eleventh year",
     "deck": "Rio Grande's contracts pay about USD 126 a year for each tonne sold, whether gas is dear or cheap [a, S25]. The one return an owner states is Cheniere's, about 10% unlevered on its Sabine Pass expansion [S13].",
     "fees": {
       "title": "What a plant is paid to turn one MMBtu of gas into LNG",
@@ -1228,7 +1228,7 @@
           "Qatar loaded 21 cargoes in September and 41 in November's first 27 days, with the Strait still shut [S154].",
           "Europe's front-month price fell about 21% in the month to mid-December [S161]."
         ],
-        "due": "mid to late 2029, when Qatar's two damaged trains are due back [S160, S161]",
+        "due": "the end of 2027; Qatar's two damaged trains are due back mid to late 2029 [S160, S161]",
         "draw": {
           "title": "Cargoes Qatar loads in a day",
           "rows": [
@@ -1427,7 +1427,7 @@
   },
   "unknown": {
     "kicker": "What is not known",
-    "head": "Ten dates to watch in 2027. What unsold LNG will earn has none before 2029",
+    "head": "Ten dates to watch in 2027, and none for the price of unsold LNG before 2029",
     "deck": "Each question is drawn on the date a company, a court or EIA gives for its answer. The price of an unsold cargo waits for Qatar's two damaged trains, which are due back in mid to late 2029 [S160, S161].",
     "calendar": {
       "title": "When the open questions are due an answer",

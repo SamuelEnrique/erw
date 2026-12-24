@@ -37,7 +37,7 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
   }, [hash, source, page, pages]);
 
   const click = (e: MouseEvent) => {
-    const more = (e.target as Element).closest<HTMLElement>("button[data-src]");
+    const more = (e.target as Element).closest<HTMLElement>('button[data-src], span[data-src="a"]');
     if (more) { show(more, true); opener.current = more; if (e.detail === 0) requestAnimationFrame(() => root.current?.querySelector<HTMLElement>(".card-src a")?.focus()); return; }
     const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;

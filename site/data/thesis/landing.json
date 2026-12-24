@@ -39,7 +39,7 @@
         "May 2027",
         "Mid to late 2029"
       ],
-      "rest": "All twelve dates"
+      "rest": "All ten, and two later"
     },
     "companies": {
       "unit": "Share of US LNG exports, January to September 2026"
@@ -148,14 +148,15 @@
     "names": {
       "niche": "The niche",
       "first": "First check",
-      "cost": "The cost",
-      "return": "The return"
+      "cost": "Cost",
+      "return": "Return"
     },
     "open": "Open the draft",
+    "block": "Fervo's first block has taken more, USD 15,585 a kilowatt, with works in it that all three blocks share [a, S14].",
     "one": "Fervo Energy has most of the year's money and most of the contracts",
     "sources": {
-      "cost": "Fervo [S14]; the Department of Energy [S324]",
-      "first": "Each company's own pages; our count [a]",
+      "cost": "Sources: Fervo [S14]; the Department of Energy [S324]; our calculation [a]",
+      "first": "Sources: each company's own pages; our count [a]",
       "niche": "Sources: Fervo's prospectus and reports [S201, S202, S14]; the companies' own pages; our calculations [a]. Zanskar's 100 MW of contracts await Nevada's commission [S42].",
       "return": "Sources: Fervo's costs, contract and loan [S14, S201, S202]; the tax code [S333, S335]; our calculations [a]"
     },
@@ -165,7 +166,7 @@
       "Expected by Fervo, USD per kilowatt",
       "Estimated by the Department of Energy for 2023"
     ],
-    "try": "Move a term and the return is worked out again, here on the page. It is the thesis's own sum, a worked illustration and not a forecast."
+    "try": "Move a term and the return is worked out again, here on the page. It is the thesis's own sum, a worked illustration and not a forecast. The price it opens at is our own estimate, because the contract's price is not published."
   },
   "not_advice": "It does not tell you to invest."
 }

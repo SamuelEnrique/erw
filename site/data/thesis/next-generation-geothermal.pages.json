@@ -81,7 +81,7 @@
         }
       ]
     },
-    "insideHead": "Inside",
+    "insideHead": "Inside this thesis",
     "inside": [
       [
         "map",
@@ -619,16 +619,16 @@
     "publicHead": "Public money: awards and selections",
     "text": [
       [
-        "The rigs' owners paid in, and one sold",
+        "Two owners of rigs invested, and one has sold a stake",
         "Nabors put USD 10 million into Sage in 2021, 8 into GA Drilling in 2022 and 35 into Quaise in 2026 [S207, S244, S220]. Helmerich & Payne bought USD 18.2 million of stakes in five geothermal companies in its 2022 year, and in 2025 sold one for USD 27.1 million [S331, S330]."
       ],
       [
-        "Oil and gas names stand behind a third of the companies",
+        "Oil and gas companies have put money into a third of them",
         "Twelve of the 36 companies have an oil and gas name on a round's page [S201, S207]. Fervo's largest holder before it listed was Devon Energy, with 17.4% [S201]."
       ],
       [
-        "Two more names stand behind four",
-        "Underground Ventures lists four on its own page [S241], and the Grantham Foundation is named at four and led GTO's seed round [S347]. Of the 101 names found, twelve stand behind two or more companies."
+        "One fund lists four of its own",
+        "Underground Ventures lists four of the 36 on its own page [S241]. The Grantham Foundation, also at four, led GTO's seed round [S347]. Of the 101 names found, twelve are in two or more companies."
       ]
     ],
     "floor": "The list is a minimum: some rounds name no investor where we could read them, and a Form D never does."
@@ -752,12 +752,13 @@
     "far": {
       "Dig Energy": "First commercial project, Boston",
       "Endurance Energy": "A test unit made power for nearly 30 seconds, by press reports",
-      "Hephae Energy Technology": "A measuring tool rated to 210°C, by a press report"
+      "Hephae Energy Technology": "A measuring tool rated to 210°C, by a press report",
+      "Rodatherm Energy": "Pilot loop near Milford, Utah, running and with no power made yet; a 10 MW memorandum"
     }
   },
   "buyers": {
     "head": "The largest single contract and the latest one are both Google's. None of the new ones states its price",
-    "deck": "Google takes 446 of the 1,204 MW, before its part of Fervo's earlier contracts [a, S14, S144]. Meta stands behind two agreements that are not power contracts [S213, S136].",
+    "deck": "Google takes 446 of the 1,204 MW, before its part of Fervo's earlier contracts [a, S14, S144]. Meta has two agreements that are not power contracts [S213, S136].",
     "title": "The contracts, by size and by how firm they are",
     "unit": "MW. Filled runs today. An outline is signed, or power the buyer says it is adding, and not built. A dashed outline is an option, a partnership or a memorandum. Red is Google alone; it also has a part of the 658, whose size is not published.",
     "says": [
@@ -873,7 +874,14 @@
       "D1",
       "D2",
       "V2"
-    ]
+    ],
+    "pair": [
+      ["Expected now, USD per kilowatt", 7000],
+      ["The aim, for Google's plants", 5500]
+    ],
+    "settle": {
+      "D6": "The closing of the loan to Fervo, which has no date; and Fervo's choice on the loan's second part, due by 30 September 2027 [S148]"
+    }
   },
   "unknown": {
     "head": "The first of thirteen dated answers is due on 1 January 2027: do Fervo's next two blocks run?",
@@ -1020,13 +1028,13 @@
   },
   "exit": {
     "head": "Fervo trades above every price a private round paid, and a third below its listing",
-    "deck": "On 5 November, at the lowest close, the last round was below it. Fervo is the niche's one listing: 80,500,000 shares sold at USD 27.00, completed on 14 May 2026, and whoever bought there is still below cost [S202, S106].",
+    "deck": "On 5 November Fervo's shares closed at USD 7.79, below the 11.36 its last private round had paid [a, S106]. It is the niche's one listing: 80,500,000 shares sold at USD 27.00, completed on 14 May 2026, and whoever bought there is still below cost [S202, S106].",
     "title": "One Fervo share: its cost, sale by sale, and its price now",
     "unit": "USD a share. The private rounds are divided by 0.7194 for the reverse split that came with the offering, and the first three have no published date. Black is private, red is the market.",
     "source": "Sources: Fervo's prospectus [S201] and its report [S202]; closes [S106]; our calculations [a]. Five small series are left out.",
     "last": "The last private price",
     "text": [
-      "The Series E-1 of December 2025 cost USD 11.36 on the basis of the share that trades: 1.55 times its cost at USD 17.64, and 0.69 times at the low of USD 7.79 [a, S106]. The Series A stood at 16.49 times [a].",
+      "The Series E-1 of December 2025 cost USD 11.36 on the basis of the share that trades: 1.55 times its cost at USD 17.64, and 0.69 times at the low of USD 7.79 [a, S106]. The Series A was worth 16.49 times its cost [a].",
       "The low came a month after the short seller's report of 6 October [S23]. The holders of about 99.0% of the stock and options could not sell until 9 November 2026, and the shares closed that day at USD 11.38 [S202, S106]."
     ],
     "value": {
@@ -1128,7 +1136,7 @@
         "The wells hot enough for the higher ratings are Quaise's and Mazama's, and neither has made power [S220, S216]. No page gives a tool's price, nor whether it is sold by the well, the run or the day."
       ],
       "title": "The heat of the rock, and the heat the tools are made for",
-      "unit": "Degrees Celsius. Red is Fervo. A tool's figure is the most it is rated for. A bar is a range; an outline is a target or a plan.",
+      "unit": "Degrees Celsius: 200 is 392°F, and 600 is 1,112°F. Red is Fervo. A tool's figure is the most it is rated for. A bar is a range; an outline is a target or a plan.",
       "guide": "210°C, Hephae's rating today",
       "groups": [
         "The rock at the developers' wells",

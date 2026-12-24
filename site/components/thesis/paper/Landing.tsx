@@ -79,7 +79,7 @@ export function Landing({ children }: { children: ReactNode }) {
             <p className="deck">{w.deck}</p><p className="deck" style={{ marginTop: 14 }}>{w.not_advice}</p>
             <p style={{ marginTop: 24 }}><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
             <p className="note" style={{ marginTop: 14 }}>{plain(r.title)}, {r.written}, {r.count} sources. {w.sample.closed}</p>
-            <p className="note also-draft">{w.sample.also[0]} <Link href={SECOND}>{g.title}</Link>{w.sample.also[1]}</p>
+            <p className="note also-draft">{w.sample.also[0]} {g.title.charAt(0).toLowerCase() + g.title.slice(1)}{w.sample.also[1]}</p><p className="and-second"><Link href={SECOND} className="open second">{x.open}</Link></p>
             <nav className="way-in" aria-label={w.sample.inside}><p className="note">{w.sample.inside}</p><ul>{s.niche.inside.map((i) => <li key={i.to}><Link href={to(i.to)}>{i.name}</Link></li>)}</ul></nav>
             <div className="follow" id="traced"><h2 className="subhead">{w.trail.head}</h2><p className="body">{w.trail.deck}</p><p className="body">{w.trail.missing}</p></div>
           </div>
@@ -106,7 +106,7 @@ export function Landing({ children }: { children: ReactNode }) {
             <article className="tale plain-tale"><p className="its-name"><Link href={geo("first")}>{x.names.first}</Link></p><h3><Link href={geo("first")}>{g.first.head}</Link></h3>
               <p className="fourteen" role="img" aria-label={x.fourteen}>{Array.from({ length: early(g)[0] }, (_, i) => <i key={i} data-on={i < early(g)[1] ? 1 : undefined} />)}</p><p className="plate-src"><T keep s={x.sources.first} base={SECOND} /></p></article>
             <article className="tale plain-tale"><p className="its-name"><Link href={geo("cost")}>{x.names.cost}</Link></p><h3><Link href={geo("cost")}>{g.cost.head}</Link></h3>
-              <div className="pair">{costPair().map((v, i) => <div key={v}><p>{x.pair[i]}<span className="fig">{v.toLocaleString("en-US")}</span></p><div style={{ width: `${(100 * v) / Math.max(...costPair())}%` }} data-c={i ? "pale" : "red"} /></div>)}</div><p className="plate-src"><T keep s={x.sources.cost} base={SECOND} /></p></article>
+              <div className="pair">{costPair().map((v, i) => <div key={v}><p>{x.pair[i]}<span className="fig">{v.toLocaleString("en-US")}</span></p><div style={{ width: `${(100 * v) / Math.max(...costPair())}%` }} data-c={i ? "pale" : "red"} /></div>)}</div><p className="note" style={{ marginTop: 10, color: "var(--ink)" }}><T keep s={x.block} base={SECOND} /></p><p className="plate-src"><T keep s={x.sources.cost} base={SECOND} /></p></article>
           </div>
         </div>
         <article className="tale plain-tale try-it"><p className="its-name"><Link href={geo("return")}>{x.names.return}</Link></p><h3><Link href={geo("return")}>{g.return.head}</Link></h3><p className="body">{x.try}</p>

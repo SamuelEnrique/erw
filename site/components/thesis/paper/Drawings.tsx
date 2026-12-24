@@ -139,7 +139,7 @@ export function Volume({ exports, running, withStarting }: { exports: Point[]; r
       <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke={INK} />
       {exports.map((q, i) => { if (small) return <text key={q.x} x={slot * (i + 0.5)} y={H - 26} textAnchor="middle" className="n" style={{ fontSize: 12 }}>{q.v!.toFixed(1)}</text>; const top = Y(q.v!), cross = [running, withStarting].map((p) => Y(p[i].v!)).filter((y) => y > top + 2 && y < top + 30); return <text key={q.x} x={slot * (i + 0.5)} y={(cross.length ? Math.max(...cross) : top) + 19} textAnchor="middle" className="n" style={{ fontSize: small ? 12 : 14, fill: i > n - 3 ? "#fff" : INK }}>{q.say}</text>; })}
       {[{ p: withStarting, a: "with trains", b: "starting up" }, { p: running, a: "baseload", b: "running" }].map(({ p, a, b }, k) => { const y = Y(p[n - 1].v!) + (k ? 9 : 1); return <g key={a}><text x={slot * n + 6} y={y} className="n" style={{ fontSize: small ? 12.5 : 15 }}>{p[n - 1].say.split(" ")[0]}</text>{small ? null : <><text x={slot * n + 6} y={y + 16}>{a}</text><text x={slot * n + 6} y={y + 31}>{b}</text></>}</g>; })}
-      {small ? <><path d={`M0,8h18`} stroke={INK} strokeWidth="2.5" /><text x={24} y={12}>Baseload running</text><path d="M150,8h18" stroke={INK} strokeWidth="1.5" strokeDasharray="4 3" /><text x={174} y={12}>With trains starting up</text></> : <text x={0} y={12} className="b"><tspan>The lines are baseload capacity; a plant can run above it</tspan></text>}
+      {small ? <><path d={`M0,8h18`} stroke={INK} strokeWidth="2.5" /><text x={24} y={12}>Baseload running</text><path d="M150,8h18" stroke={INK} strokeWidth="1.5" strokeDasharray="4 3" /><text x={174} y={12}>With trains starting up</text></> : null}
     </svg></div>
   );
 }

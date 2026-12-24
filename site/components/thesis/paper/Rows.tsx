@@ -272,7 +272,7 @@ export function Beliefs({ of }: { of: Belief[] }) {
       <div className="belief heads" aria-hidden="true" data-heads="1"><span>The belief, and when its answer is due</span><span>What the record shows for it</span><span>What it shows against it</span><span>What it turns on</span></div>
       {of.map((b, i) => (
         <section key={b.claim} className="belief" aria-label={b.claim}>
-          <div><h2 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{b.claim}</h2><p className="when" data-soon={b.soon ? 1 : undefined}>Due <T s={b.due} /></p>{b.on ? <p className="on"><b>Who stands on it.</b> <T s={b.on} /></p> : null}</div>
+          <div><h2 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{b.claim}</h2><p className="when" data-soon={b.soon ? 1 : undefined}>Due <T s={b.due} /></p>{b.on ? <p className="on"><b>Who depends on it.</b> <T s={b.on} /></p> : null}</div>
           {list("What the record shows for it", b.for)}
           {list("What it shows against it", b.against)}
           <figure><figcaption className="note" style={{ paddingBottom: 7 }}>{b.draw.title}</figcaption><Measure {...b.draw} name={`belief ${i + 1}`} />
