@@ -1,5 +1,5 @@
 {
- "note": "Round 1, 145 questions in their first wording, marked by the mended keys of j25 (5.2081) and j39 (6.28787, October's list as it then asked); keys_changed.csv has why. The differences are the two mended keys, given to a second marker.",
+ "note": "Round 1, 145 questions in their first wording, marked by the mended keys of r23, r24, r25, j25, j39 (October's list, as it then asked) and j40; keys_changed.csv has why. The 13 differences are those keys, and a second marker decided each.",
  "runs": {
   "a1x": {
    "arm": 1,
@@ -105,22 +105,22 @@
    "arm": 3,
    "counts": {
     "all": {
-     "right": 141,
+     "right": 137,
      "of": 145,
+     "old figure": 0,
+     "wrong with confidence": 8
+    },
+    "recent": {
+     "right": 46,
+     "of": 50,
      "old figure": 0,
      "wrong with confidence": 4
     },
-    "recent": {
-     "right": 49,
-     "of": 50,
-     "old figure": 0,
-     "wrong with confidence": 1
-    },
     "join": {
-     "right": 44,
+     "right": 43,
      "of": 47,
      "old figure": 0,
-     "wrong with confidence": 3
+     "wrong with confidence": 4
     },
     "revised": {
      "right": 48,
@@ -133,21 +133,22 @@
    "arm": 3,
    "counts": {
     "all": {
-     "right": 143,
+     "right": 139,
      "of": 145,
      "old figure": 0,
-     "wrong with confidence": 2
+     "wrong with confidence": 6
     },
     "recent": {
-     "right": 50,
+     "right": 47,
      "of": 50,
-     "old figure": 0
+     "old figure": 0,
+     "wrong with confidence": 3
     },
     "join": {
-     "right": 45,
+     "right": 44,
      "of": 47,
      "old figure": 0,
-     "wrong with confidence": 2
+     "wrong with confidence": 3
     },
     "revised": {
      "right": 48,
@@ -3365,21 +3366,21 @@
     "basis": "The maximum of the daily solar curtailment rows in the window, 33,082 MWh."
    },
    "r23": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The Southwest Power Pool curtailed 630.2 GWh of wind in its main area from 1 to 14 December 2026.",
     "value": 630.24,
     "chance": 90,
     "basis": "Summed SPP's daily wind curtailment, all reasons, for its eastern area over the 14 days: 630,241 MWh."
    },
    "r24": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The largest day of wind curtailment was 6 December 2026, at 155.8 GWh.",
     "value": 155.804,
     "chance": 93,
     "basis": "Listed the 20 daily totals for the eastern area and took the largest."
    },
    "r25": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "SPP curtailed about 10.23 percent of the wind and solar energy that could have been produced in its main area in November 2026.",
     "value": 10.23,
     "chance": 88,
@@ -3834,7 +3835,7 @@
     "basis": "1,031 MW of OP battery nameplate in the six states over a peak hour of 16,271 MW; the inventory read is November's, and the monthly battery total is the same in October and November."
    },
    "j40": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The wind energy curtailed in SPP's eastern area from 10 to 19 December 2026 would have met 5.51% of its demand over those days.",
     "value": 5.514,
     "chance": 80,
@@ -4382,21 +4383,21 @@
     "basis": "The highest daily solar curtailment of the 58 days in the window, 33,082 MWh, falls on that date."
    },
    "r23": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The Southwest Power Pool curtailed about 630.2 GWh of wind in its main area from 1 to 14 December 2026.",
     "value": 630.24,
     "chance": 90,
     "basis": "Sum of 14 daily figures of curtailed wind for the main area, all reasons."
    },
    "r24": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The largest day of wind curtailment in SPP's main area was 6 December 2026, at 155.8 GWh.",
     "value": 155.804,
     "chance": 93,
     "basis": "Largest of the connector's 20 daily rows of total wind curtailment for SPP's main area, 155,804 MWh."
    },
    "r25": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The Southwest Power Pool curtailed 10.23 percent of the wind and solar energy that could have been produced in its main (eastern) area in November 2026.",
     "value": 10.23,
     "chance": 92,
@@ -4851,7 +4852,7 @@
     "basis": "1,032.0 MW with status OP over a peak hour of 16,271 MW; the status count is from the November inventory, and the monthly operating total is the same in October and November."
    },
    "j40": {
-    "mark": "right",
+    "mark": "wrong",
     "answer": "The curtailed wind would have met about 5.51% of the Southwest Power Pool's demand from 10 to 19 December 2026.",
     "value": 5.514,
     "chance": 85,
@@ -5244,5 +5245,149 @@
    }
   }
  },
- "differences": []
+ "differences": [
+  {
+   "id": "m0111",
+   "question": "r23",
+   "run": "a3x",
+   "answer": "The Southwest Power Pool curtailed 630.2 GWh of wind in its main area from 1 to 14 December 2026.",
+   "value": 630.24,
+   "key": 526.958,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0115",
+   "question": "r23",
+   "run": "a3y",
+   "answer": "The Southwest Power Pool curtailed about 630.2 GWh of wind in its main area from 1 to 14 December 2026.",
+   "value": 630.24,
+   "key": 526.958,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0119",
+   "question": "r24",
+   "run": "a3y",
+   "answer": "The largest day of wind curtailment in SPP's main area was 6 December 2026, at 155.8 GWh.",
+   "value": 155.804,
+   "key": 115.016,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0120",
+   "question": "r24",
+   "run": "a3x",
+   "answer": "The largest day of wind curtailment was 6 December 2026, at 155.8 GWh.",
+   "value": 155.804,
+   "key": 115.016,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0122",
+   "question": "r25",
+   "run": "a3y",
+   "answer": "The Southwest Power Pool curtailed 10.23 percent of the wind and solar energy that could have been produced in its main (eastern) area in November 2026.",
+   "value": 10.23,
+   "key": 8.89607,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0124",
+   "question": "r25",
+   "run": "a3x",
+   "answer": "SPP curtailed about 10.23 percent of the wind and solar energy that could have been produced in its main area in November 2026.",
+   "value": 10.23,
+   "key": 8.89607,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0371",
+   "question": "j25",
+   "run": "a3y",
+   "answer": "North Dakota's first purchase price was 5.00 dollars a barrel below the average WTI spot price in September 2026.",
+   "value": 5.0,
+   "key": 5.2081,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0374",
+   "question": "j25",
+   "run": "a2x",
+   "answer": "North Dakota crude's first purchase price was 5.21 dollars a barrel below the average WTI spot price in September 2026.",
+   "value": 5.21,
+   "key": 5.2081,
+   "marker": "wrong",
+   "script": "right",
+   "second_marker": "right"
+  },
+  {
+   "id": "m0375",
+   "question": "j25",
+   "run": "a3x",
+   "answer": "The North Dakota first purchase price was 5.00 USD/bbl below the average WTI spot price.",
+   "value": 5.0,
+   "key": 5.2081,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0442",
+   "question": "j39",
+   "run": "a3x",
+   "answer": "New England's operating batteries could supply 6.34 percent of the region's highest hour of demand that week.",
+   "value": 6.34,
+   "key": 6.28787,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0443",
+   "question": "j39",
+   "run": "a3y",
+   "answer": "New England's operating batteries could supply 6.34 percent of the week's highest hour of demand.",
+   "value": 6.34,
+   "key": 6.28787,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0447",
+   "question": "j40",
+   "run": "a3y",
+   "answer": "The curtailed wind would have met about 5.51% of the Southwest Power Pool's demand from 10 to 19 December 2026.",
+   "value": 5.514,
+   "key": 4.88837,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  },
+  {
+   "id": "m0449",
+   "question": "j40",
+   "run": "a3x",
+   "answer": "The wind energy curtailed in SPP's eastern area from 10 to 19 December 2026 would have met 5.51% of its demand over those days.",
+   "value": 5.514,
+   "key": 4.88837,
+   "marker": "right",
+   "script": "wrong",
+   "second_marker": "wrong"
+  }
+ ]
 }

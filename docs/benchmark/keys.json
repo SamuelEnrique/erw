@@ -1,5 +1,5 @@
 {
- "computed": "2026-12-24T09:28Z",
+ "computed": "2026-12-24T09:43Z",
  "keys": {
   "r01": {
    "group": "recent",
@@ -508,9 +508,9 @@
   },
   "r23": {
    "group": "recent",
-   "key": 630.241,
+   "key": 526.958,
    "unit": "GWh",
-   "tolerance": 3.15,
+   "tolerance": 2.63,
    "sources": [
     {
      "table": "spp_curtailment_daily",
@@ -531,9 +531,9 @@
   },
   "r24": {
    "group": "recent",
-   "key": 155.804,
+   "key": 115.016,
    "unit": "GWh",
-   "tolerance": 0.779,
+   "tolerance": 0.575,
    "sources": [
     {
      "table": "spp_curtailment_daily",
@@ -554,9 +554,9 @@
   },
   "r25": {
    "group": "recent",
-   "key": 10.2273,
+   "key": 8.89607,
    "unit": "pct",
-   "tolerance": 0.0511,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "iso_curtailment_monthly",
@@ -2661,7 +2661,7 @@
   },
   "j40": {
    "group": "join",
-   "key": 5.51427,
+   "key": 4.88837,
    "unit": "pct",
    "tolerance": 0.05,
    "sources": [

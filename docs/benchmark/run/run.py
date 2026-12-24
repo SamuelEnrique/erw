@@ -5,6 +5,7 @@
     run.py audit <work> <run> <transcripts folder>    every step each reader took; exit 1 if any took one the arm does not allow
     run.py sheet <work> <name> <readers> <run>...     marking sheets, blind to the arm: the answers of the runs shuffled under neutral ids
     run.py score <work> <name> <out.json> <run>...    the marks beside the script's own, and the counts
+    run.py cost <transcripts> <out.json> <work>:<run>,<run>...   minutes, steps and tokens of the middle page of each run
 
 <work> is a folder outside the repository. BENCH=<folder> asks another set; KEYS=<file> marks by other keys (round 1 by the keys of its own wording). RULE.md has the rule."""
 import glob, json, os, random, re, sys
@@ -25,7 +26,7 @@ def bench():
 ARMS = {
  1: "Your own knowledge. You have no tools here, no search and no calculator: work any sum in your head.",
  2: "Web search, and opening the public pages it finds. No calculator and no code: work any sum in your head. Search as often as you find useful, up to 30 searches for the page. Do not open or search for the Energy Research Warehouse (ERW), its site or its repository on GitHub. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it. If search itself is refused, say so in `basis`.",
- 4: """The web and code. Web search, opening public pages, and your own code (the Bash tool; write files only under `{dir}`, and use `{code}` for Python, which has pandas, openpyxl and requests). You may download publishers' files and call their public interfaces, with a public demonstration key where a publisher offers one. No limit on searches. Do not open or search for the Energy Research Warehouse (ERW), its site, its database or its repository on GitHub, and read no other file of this computer. Send no name or e-mail address in a request. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it.""",
+ 4: """The web and code. Web search, opening public pages, and your own code (the Bash tool; write files only under `{dir}`, and use `{code}` for Python, which has pandas, openpyxl and requests). You may download publishers' files and call their public interfaces, with a public demonstration key where a publisher offers one. No limit on searches. Do not open or search for the Energy Research Warehouse (ERW), its site, its database or its repository on GitHub, and read no other file of this computer. Honor each site's robots file: ERCOT's bars /misapp and /misdownload. Send no name or e-mail address in a request. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it.""",
  3: """The ERW connector, a set of tools over a database of US energy figures. Nothing else: no search, no calculator, no code of your own. Work any sum in your head. You call a tool with the Bash tool, exactly like this, one call to a command:
 
     {py} {ask} NAME 'ARGUMENTS AS JSON'
@@ -106,6 +107,30 @@ def audit(work, run, folder):
         seen.setdefault(b, []).append((a, out)); bad += bool(out); print(b, a, "/".join(sorted(filter(None, model))), k, "OUTSIDE THE RULE: " + " | ".join(out) if out else "ok")
     miss = [b for b in m["pages"] if b not in seen or not os.path.exists(f"{work}/{run}/{b}.answers.json")]; print("missing:", miss or "none"); return 1 if bad or miss else 0
 
+def cost(folder, out, *works):
+    """what each arm spent, from the readers' own records: minutes, steps, tokens written, the size of the last context; <work>:<run>,<run>..."""
+    import datetime as dt; res = {}
+    want = {(w.rsplit(":", 1)[0].rstrip("/"), r) for w in works for r in w.rsplit(":", 1)[1].split(",")}
+    for p in glob.glob(folder + "/agent-*.jsonl"):
+        first, t, n, use, ids = None, [], 0, {}, set()
+        for l in open(p, encoding="utf-8"):
+            try: d = json.loads(l)
+            except ValueError: continue
+            if d.get("timestamp"): t.append(dt.datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")))
+            m = d.get("message") or {}; c = m.get("content")
+            if first is None and d.get("type") == "user": first = c if isinstance(c, str) else " ".join(x.get("text", "") for x in c if isinstance(x, dict))
+            if d.get("type") == "assistant": n += sum(x.get("type") == "tool_use" for x in c if isinstance(x, dict)); use[m.get("id")] = m.get("usage") or {}
+        g = re.search(r"(\S+)/(\w+)/(b\d\d)\.md", (first or "").replace("\\", "/"))
+        if not g or (g[1], g[2]) not in want: continue
+        th = f"{g[1]}/map/thrown.json"
+        if os.path.exists(th) and os.path.basename(p)[6:-6] in R(th): continue
+        last = list(use.values())[-1]
+        res.setdefault(g[2], {})[g[3]] = {"minutes": round((max(t) - min(t)).total_seconds() / 60, 1), "steps": n, "written": sum(u.get("output_tokens", 0) for u in use.values()), "context": sum(last.get(k, 0) for k in ("input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"))}
+    med = lambda x: sorted(x)[len(x) // 2]
+    T = {r: {"pages": len(b), **{k: med([x[k] for x in b.values()]) for k in ("minutes", "steps", "written", "context")}} for r, b in sorted(res.items())}
+    for r in T: print(r, T[r])
+    W(out, {"note": "the middle page of each run; a page is ten questions", "runs": T, "pages": res})
+
 def answers(work, run):
     m = R(f"{work}/map/{run}.json"); out = {}
     for b, ids in m["pages"].items():
@@ -147,7 +172,7 @@ def script_mark(a, k):
     e = 1e-9; return "right" if abs(v - k["key"]) <= k["tolerance"] + e else "old" if "before_revision" in k and abs(v - k["before_revision"]) <= k["tolerance"] + e else "wrong"
 def score(work, name, out, runs):
     keys = R(KEYF)["keys"]; m = R(f"{work}/map/marks_{name}.json"); marks = {}; 
-    for p in glob.glob(f"{work}/marks/{name}/s*.json"): marks.update(R(p))
+    for p in glob.glob(f"{work}/marks/{name}/s[0-9]*.json"): marks.update(R(p))
     if set(marks) != set(m): print("marks missing or extra:", sorted(set(marks) ^ set(m))[:20]); return 1
     p = f"{work}/marks/{name}/second.json"; second = R(p) if os.path.exists(p) else {}; A = {r: answers(work, r) for r in runs}; res, diff = {r: {} for r in runs}, []
     for x, (r, i) in m.items():
@@ -167,4 +192,4 @@ def score(work, name, out, runs):
     W(out, {"runs": T, "answers": res, "differences": diff}); return 0
 if __name__ == "__main__":
     c, a = sys.argv[1], [x.replace("\\", "/") for x in sys.argv[2:]]
-    sys.exit({"pages": lambda: pages(*a[:4], a[4:]), "audit": lambda: audit(*a), "sheet": lambda: sheet(*a[:3], a[3:]), "score": lambda: score(*a[:3], a[3:])}[c]() or 0)
+    sys.exit({"pages": lambda: pages(*a[:4], a[4:]), "audit": lambda: audit(*a), "sheet": lambda: sheet(*a[:3], a[3:]), "score": lambda: score(*a[:3], a[3:]), "cost": lambda: cost(*a)}[c]() or 0)

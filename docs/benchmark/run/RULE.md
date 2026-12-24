@@ -55,10 +55,13 @@ For each arm and run: right, wrong with confidence, wrong without it, declined, 
 
 A hostile reader, an evaluation researcher's part played by a fresh subagent, read all of this after round 1 (24 December 2026). These followed.
 
-3. **Keys.** j25 and j39 were wrong; `keys_changed.csv` has both. Round 1 is marked by the mended keys, with j39 on October's list as its question then asked. Both changes count against the connector.
+3. **Keys.** Six were wrong, and `keys_changed.csv` has each with its second reader: j25 (a price the warehouse repeats on Labor Day), j39 (the wrong month's list), and r23, r24, r25 and j40 (the warehouse counts a part of the Southwest Power Pool's curtailment twice). Round 1 is marked by the mended keys. All six count against the connector, which serves the same rows the first keys came from.
 4. **Questions.** r42 to r44 name the battery schedule they mean (after round 1; the old wording cost the connector one mark). Fourteen more now name their definition or their month: r48, r50, j03, j04, j05, j08, j09, j19, j28, j29, j32, j35, j39, j48. The standing note now defines carbon intensity and what batteries discharge. r49 was dropped. So the set has 144 questions.
 5. **The connector.** `list_values` was added after the connector missed j30. A second round on this set is therefore tuned on the test, and proves only that the mend works.
 6. **A fourth arm: the web and code.** It searches, downloads publishers' files, runs its own Python, and has no cap on searches. This is the connector's real rival.
+   ERCOT's robots file bars `/misapp` and `/misdownload`, where its price reports are. Fourteen of the fifteen pages were given before a reader pointed that out, and some used those paths. Every page since says to honor robots files.
 7. **A fresh set.** A reader told to know nothing of the ERW writes new questions and works each key from the publisher's own files. The connector is frozen at the commit named in the result before the set is opened. The questions and keys are not published, only their counts and the file's SHA-256, so that they can be used again.
 
 What cannot be mended here: every reader is a subagent of Claude Code, so it starts with this project's instructions and the list of its memory in view (no key is in either). The bare API would be cleaner, and was not used because this work had no budget for it.
+
+**The scorer** had a fault until 24 December, 09:46 UTC: it read the second marker's file among the first markers'. No mark was changed by it; the list of differences was hidden.

@@ -313,44 +313,44 @@ questions:
   group: recent
   asker: investor
   question: "How much wind energy did the Southwest Power Pool curtail in its main (eastern) area in the first two weeks of December 2026 (1 to 14 December), in gigawatt-hours?"
-  expected: [630.241]
+  expected: [526.958]
   text: []
   unit: "GWh"
-  tolerance: 3.15
+  tolerance: 2.63
   tables: ["spp_curtailment_daily"]
   publishers: ["SPP"]
   license: public
   retrieved: "2026-12-23T15:21"
   stands_until: "2027-03-10"
-  how: "spp:SPP curtailed_wind_mwh, sum of 14 days"
+  how: "spp:SPP curtailed_wind_redispatch_mwh plus curtailed_wind_manual_mwh, sum of 14 days"
 - id: r24
   group: recent
   asker: developer
   question: "What was the single largest day of wind curtailment in the Southwest Power Pool's main (eastern) area between 1 and 20 December 2026, in gigawatt-hours?"
-  expected: [155.804]
+  expected: [115.016]
   text: []
   unit: "GWh"
-  tolerance: 0.779
+  tolerance: 0.575
   tables: ["spp_curtailment_daily"]
   publishers: ["SPP"]
   license: public
   retrieved: "2026-12-23T15:21"
   stands_until: "2027-03-10"
-  how: "spp:SPP curtailed_wind_mwh, daily maximum"
+  how: "spp:SPP curtailed_wind_redispatch_mwh plus curtailed_wind_manual_mwh, daily maximum"
 - id: r25
   group: recent
   asker: investor
   question: "What share of the wind and solar energy that could have been produced did the Southwest Power Pool curtail in its main (eastern) area in November 2026, in percent?"
-  expected: [10.2273]
+  expected: [8.89607]
   text: []
   unit: "pct"
-  tolerance: 0.0511
+  tolerance: 0.05
   tables: ["iso_curtailment_monthly"]
   publishers: ["CAISO", "ERCOT", "SPP"]
   license: public
   retrieved: "2026-12-23T15:21"
   stands_until: "2039-08-25"
-  how: "spp:SPP share_curtailed_pct for 2026-11-01"
+  how: "spp:SPP for 2026-11-01: wind and solar curtailed, redispatch and manual, over themselves plus share_output_mwh"
 - id: r26
   group: recent
   asker: developer
@@ -1236,7 +1236,7 @@ questions:
   group: join
   asker: trader
   question: "The wind energy the Southwest Power Pool curtailed in its main (eastern) area from 10 to 19 December 2026 would have met what percentage of its demand over those days (Central time)?"
-  expected: [5.51427]
+  expected: [4.88837]
   text: []
   unit: "pct"
   tolerance: 0.05
@@ -1245,7 +1245,7 @@ questions:
   license: public
   retrieved: "2026-12-23T15:21"
   stands_until: "2027-01-14"
-  how: "spp:SPP curtailed_wind_mwh, 10 days, over the sum of eia930:SWPP demand_mw, 240 local hours"
+  how: "spp:SPP curtailed_wind_redispatch_mwh plus curtailed_wind_manual_mwh, 10 days, over the sum of eia930:SWPP demand_mw, 240 local hours"
 - id: j41
   group: join
   asker: trader
