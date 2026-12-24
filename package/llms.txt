@@ -777,7 +777,7 @@ docs/guide.md, the reader's guide.
 
 ## 10. Every table: the catalogue (generated)
 
-Generated: 2026-12-24T16:45:03Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-12-24T15:58:00Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
+Generated: 2026-12-24T20:31:45Z by scripts/build_llms.py from warehouse/metadata/coverage.csv (newest last_run: 2026-12-24T20:29:43Z), warehouse/metadata/sources.csv, the package's license record (erw/data/tables.csv), the Redivis release records (docs/redivis/) and site/lib/pages.ts. Not edited by hand. The chat's briefing leaves this section out; its list_tables tool reads the same record.
 
 733 tables: 557 public, 176 held. Spans and rows move daily: erw.coverage() gives today's.
 
