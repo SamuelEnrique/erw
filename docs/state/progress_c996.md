@@ -7,17 +7,20 @@ stop. Branch `wip/c996-thesis-best` only, worktree `erw-c996`, from `origin/wip/
 install, no build. Model spend: USD 0 (no model API; the gatherers, the writer and the readers are agents of this
 session). To push: `bash docs/state/c996/push.sh` from the worktree's root (held_public over `docs/` first).
 
-**If this window stops here:** (08:57 UTC, 24 December) Nothing of the thesis is written yet. The worktree, the
-merge, the briefs (`docs/state/c996/gather_brief.md`, `form_brief.md`) and the cell checker
-(`docs/state/c996/cells_check.py`) exist. Next: start the four agents of the table below (part A and three
-gatherers), in the foreground, in one message. An agent that was running when the window stopped has committed
-nothing: its file, if it finished, is under `docs/state/c996/` and may be committed as it stands.
+**If this window stops here:** (09:11 UTC, 24 December) Part A is written and committed. Nothing of the thesis is
+written yet. Three gatherers (g1 the well-design developers, g2 the suppliers, g3 heat, storage and reuse) have been
+filling startup cells since 09:04, each to `docs/state/c996/store/<key>_fill.json` with a note beside it; a gatherer
+that was running when the window stopped has committed nothing, and its fill, if `cells_check.py check` says clean,
+may be committed as it stands. Next, for each fill: `cells_check.py sheet`, a second reader under
+`docs/state/c996/second_reader_brief.md` writing `<key>_marks.json`, `cells_check.py join` to `<key>_checked.json`,
+then `store_build.py` over the three, then the writer under `docs/state/c996/writer_brief.md`, then three readers
+under `reader_brief.md` (a seed climate investor, a growth infrastructure investor, a market-map analyst).
 
 ## The parts
 
 | Part | What | Where it ends | State |
 |---|---|---|---|
-| A | Five to eight published theses of venture firms read for their form; one page on what a thesis has that a market report lacks | `docs/state/c996/a_thesis_form.md` | not started |
+| A | Five to eight published theses of venture firms read for their form; one page on what a thesis has that a market report lacks | `docs/state/c996/a_thesis_form.md` | written: eight theses of seven firms (Obvious Ventures, Union Square Ventures twice, Salesforce Ventures, DCVC, Extantia, B Capital, MVP Ventures); four firms not read (one robots file names Anthropic's agents, three sets of terms bar automated readers); notes and the hosts table in `a_notes.md` |
 | B | The geothermal thesis: the niche on one page, trends with chart data, capital, the firms that fund it, twenty startups or more with profiles, incumbents and buyers, what an investor would have to believe, what is not known, references | `docs/state/c996/thesis/` | not started |
 | C | Three passes at most; after each, a seed climate investor, a growth infrastructure investor and a market-map analyst, each alone | `docs/state/c996/readers/` | not started |
 | D | The designer's brief: the one visual of each part, with its data file | `docs/state/c996/designer_brief.md` | not started |
@@ -39,3 +42,6 @@ nothing: its file, if it finished, is under `docs/state/c996/` and may be commit
 |---|---|---|
 | 08:50 | 40000 | Start. Sessions 40000 to 40999 free (no commit, report or state file names one). `git fetch`; worktree `erw-c996` and branch `wip/c996-thesis-best` from `origin/wip/c995-judgment` (ea4da3a8d5); `origin/wip/c975-thesis-store` (2ed7bd480b) merged, one conflict settled as above (a59c791218) |
 | 08:57 | 40001 | The briefs for part A and for the gatherers, the cell checker, the push script and this note |
+| 09:04 | 40002 | Four agents started: part A and the gatherers g1, g2 and g3. The second reader's brief and the investors' reading brief written |
+| 09:06 | 40003 | The writer's brief (`docs/state/c996/writer_brief.md`) and `store_build.py`, which joins the checked cells and gives each page a source id from S201 |
+| 09:11 | 40004 | Part A done: `a_thesis_form.md` (eight theses, five rules for ours) and `a_notes.md`. Three things not meant, for the page's head: `read_page.py` does not apply a crawl delay that stands before the first user-agent line of a robots file (obvious.com asks 10 seconds; the first two requests there may have been closer); on primary.vc the first page read was the thesis itself and its terms, read second, bar automated readers (nothing of it was used); and whether describing the form of pages whose terms limit use to personal information is within those terms is Samuel's to rule |
