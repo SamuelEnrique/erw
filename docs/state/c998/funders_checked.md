@@ -139,6 +139,24 @@ The search for these was not exhaustive: they come from the pages opened for the
 | Lowercarbon Capital | Antora | round not said (page read 2026-12-24) | backer, round not said | https://lowercarbon.com/company/antora/ | "Kickass Companies Meet the Team Get Off the Couch Climate Scoops Antora Slashing CO2 Founded: 2018" |
 | Activate Capital | Antora | round not said (list read 2026-12-24) | backer, round not said | https://activatecap.com/portfolio | "Active Antora Antora manufactures and deploys thermal batteries" |
 
+## Pairs of pass 3 (second reader, aipower s2_pairs, 2026-12-24)
+
+| Investor | Company | Round and date | Part | Page | The page's words |
+|---|---|---|---|---|---|
+| NVIDIA | Emerald AI | round not said (page of 2025-10-29) | named as a fellow investor | https://salesforceventures.com/perspectives/welcome-emerald-ai/ | "we're proud to support them alongside fellow investors LowerCarbon Capital, NVIDIA, Radical Ventures, and National Grid. Welcome to Salesforce Ventures, Emerald AI!" |
+| Lowercarbon Capital | Emerald AI | round not said (page of 2025-10-29) | named as a fellow investor | https://salesforceventures.com/perspectives/welcome-emerald-ai/ | "we're proud to support them alongside fellow investors LowerCarbon Capital, NVIDIA, Radical Ventures, and National Grid. Welcome to Salesforce Ventures, Emerald AI!" |
+| Salesforce Ventures | Emerald AI | round not said (page of 2025-10-29) | backer, by its own page | https://salesforceventures.com/perspectives/welcome-emerald-ai/ | "we're proud to support them alongside fellow investors LowerCarbon Capital, NVIDIA, Radical Ventures, and National Grid. Welcome to Salesforce Ventures, Emerald AI!" |
+| Energy Impact Partners | ThinkLabs AI | Series A, day not given | led | https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids | "The Series A funding round was led by Energy Impact Partners, with participation from Nvidia's venture fund NVentures and Edison International" |
+| NVIDIA | ThinkLabs AI | Series A, day not given | took part, as NVentures | https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids | "The Series A funding round was led by Energy Impact Partners, with participation from Nvidia's venture fund NVentures and Edison International" |
+| Energy Impact Partners | Heron Power | Series B, 2026-02-18 | took part | https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/ | "with participation from existing investors Capricorn Investment Group, Energy Impact Partners, Valor Atreides AI Fund, and Gigascale Capital." |
+| Capricorn | Heron Power | Series B, 2026-02-18 | took part | https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/ | "with participation from existing investors Capricorn Investment Group, Energy Impact Partners, Valor Atreides AI Fund, and Gigascale Capital." |
+| Engine Ventures | Form Energy | Series G, 2026 | took part | https://www.davispolk.com/experience/form-energy-750-million-series-g-financing | "led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds" |
+| Capricorn | Form Energy | Series G, 2026 | took part | https://www.davispolk.com/experience/form-energy-750-million-series-g-financing | "led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds" |
+| General Catalyst | Parallax | round not said (page of 2026-11-15) | backer, round not said | https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/ | "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund." |
+| Eclipse | Parallax | round not said (page of 2026-11-15) | backer, round not said | https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/ | "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund." |
+| Founders Fund | Parallax | round not said (page of 2026-11-15) | backer, round not said | https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/ | "The company has raised $117 million from investors including Greylock, General Catalyst, Eclipse, Lux Capital, and Founders Fund." |
+| Salesforce Ventures | Antora | Series C, 2026-07 | took part | https://salesforceventures.com/perspectives/the-future-of-industrial-energy/ | "Salesforce Ventures is proud to join Antora's Series C as they scale to deliver firm, dispatchable power for the AI era." |
+
 ## Struck out
 
 **Pairs no page bears: none.** All pairs of the lead stand. What does not stand in the lead is this:

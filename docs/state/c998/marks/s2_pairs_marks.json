@@ -1,0 +1,62 @@
+{
+ "by": "second reader, aipower s2_pairs",
+ "day": "2026-12-24",
+ "marks": {
+  "h1": {
+   "mark": "right",
+   "why": "The page is Salesforce Ventures' post of 29 October 2025, so the backing is older than the Series A of August 2026 and must not be shown as part of it."
+  },
+  "h2": {
+   "mark": "right",
+   "why": "The same post of 29 October 2025, before the Series A."
+  },
+  "h3": {
+   "mark": "right",
+   "why": "The same post of 29 October 2025: 'Welcome to Salesforce Ventures, Emerald AI!' under 'Why We're Backing Emerald AI'."
+  },
+  "h4": {
+   "mark": "right",
+   "why": "The page is of 1 April 2026; it gives the round no day of its own."
+  },
+  "h5": {
+   "mark": "right",
+   "why": "The page is of 1 April 2026: 'with participation from Nvidia's venture fund NVentures'."
+  },
+  "h6": {
+   "mark": "right",
+   "why": ""
+  },
+  "h7": {
+   "mark": "right",
+   "why": "The page writes Capricorn Investment Group, an existing investor."
+  },
+  "h8": {
+   "mark": "wrong",
+   "why": "The page names only 'Valor Atreides AI Fund'. It does not name Atreides Management as an investor, does not say that the fund is a joint one, and does not say whose it is; that is read from the fund's name."
+  },
+  "h9": {
+   "mark": "right",
+   "why": "Counsel's page is dated August 7, 2026; it says 'included participation from'."
+  },
+  "h10": {
+   "mark": "right",
+   "why": "The page names Capricorn's Technology Impact Funds; dated August 7, 2026."
+  },
+  "h11": {
+   "mark": "right",
+   "why": ""
+  },
+  "h12": {
+   "mark": "right",
+   "why": ""
+  },
+  "h13": {
+   "mark": "right",
+   "why": ""
+  },
+  "h14": {
+   "mark": "right",
+   "why": "The post is dated July 30, 2026 and says 'proud to join Antora's Series C'."
+  }
+ }
+}

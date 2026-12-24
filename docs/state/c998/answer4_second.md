@@ -2,7 +2,7 @@
 
 Take all 17 of `agent/aipower/aipower_v4_proof2.md` in their words, with these rulings. This is the last change before strangers read it: change nothing else.
 
-- **1 and 2.** The missing pairs are in the store (`funders4.md`, built again). Count the title, the table, section 10 and `aipower_2026_investors.csv` from that file. A joint fund counts for both of its houses, and a note says so.
+- **1 and 2.** The missing pairs are in the store (`funders4.md`, built again). Count the title, the table, section 10 and `aipower_2026_investors.csv` from that file. The Valor Atreides AI Fund counts for Valor alone, as it stands: its page does not name Atreides Management.
 - **3.** The title becomes "Large deals of the year, a selection"; add SpaceX's turbines and Kodiak's purchase, with their states.
 - **4.** Jupiter in both tables, and in the running file: what is to be built, and the 1,600 that may run at once.
 - **6.** Foresight counts: twenty rounds, and the share as the sum gives it. "Sum and month".
