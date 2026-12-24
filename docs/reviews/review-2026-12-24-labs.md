@@ -1,6 +1,6 @@
 # The benchmark after the mends: review for Samuel, 24 December 2026
 
-**The connector improved, and the web with code still beats it well on questions we did not write: 22 and 20 of 40, against 38 and 39.** On our own questions the two tie. Do not show a lab the 139 of 144 on its own.
+**The connector reaches more tables now, and the web with code still beats it well on questions not written from our tables: 22 and 20 of 40, against 38 and 39.** On our own questions the two tie. Do not show a lab the 139 of 144 on its own.
 
 | What Claude could use | Our own 144, right | Outsiders' new 40, right | First outsider's 40, since seen |
 |---|---|---|---|
@@ -11,7 +11,7 @@
 
 Two numbers in a cell are two runs. Every arm is Claude Opus 5.6, a fresh reader for each ten questions, blind to the keys. The markers were blind to the arm.
 
-**The last column is not a fair test any more.** We mended the connector knowing where it failed there, so those 40 were not asked again. The new 40 were written after the connector was frozen. The first column was asked before the mend.
+**The last column is not a fair test any more.** We mended the connector knowing where it failed there, so those 40 were not asked again. The new 40 were written after the connector was frozen. The first column was asked before the mend, and only 30 of its 144 questions were asked again in the second round, after one tool had been added.
 
 **Nothing here has landed.** The mends wait on the branch, as rows C997-1 to C997-5 for window 1. Window 1 has taken the first three into its next landing.
 
@@ -24,11 +24,11 @@ Both wait for you in `docs/reviews/review-2026-12-15-yearend-findings.md`. Both 
 
 ## What the mend gave, and what it did not
 
-- **17 of the 22 right answers in the first run used a table the old connector could not read.** It now answers from 566 tables. Before, it listed 164 and refused 39 of those.
+- **17 of the 22 right answers in the first run used a table the old connector did not list.** It now answers from 566 tables. Before, it listed 164 and refused 39 of those. The old connector was not asked the new 40, so this counts tables, not questions won.
 - **Do not say it went from 12 to 22.** The sets are different questions, and web and code also did better on the new one.
-- **It knows when it does not know.** In two runs it gave one wrong answer, and was unsure of it. On the first outside set it gave three wrong in each run.
-- **A few of its right answers are stand-ins,** and it said so. One ranked a coal mine on six months of nine. One worked out a state's emissions from its coal and gas generation, and called itself 45% sure.
-- **It was a little faster:** 4.1 and 3.6 minutes for the middle page of ten, against 6.7 and 4.6 with web and code.
+- **On the new 40 it declined what it could not answer.** It gave one wrong answer in two runs, unsure of it; web and code did the same. **On our own 144 it never declined,** and gave five wrong in each run, all with confidence, all from faults in our own tables.
+- **A few of its right answers are stand-ins,** and it said so. The least sure of them put itself at 45%.
+- **It is not clearly faster.** A page of ten took 4.1 and 3.6 minutes at the median, against 6.7 and 4.6 with web and code. On our own questions it was the slower: 8.5 and 8.0 against 4.4.
 
 ## Why it still loses
 
@@ -39,10 +39,10 @@ Both wait for you in `docs/reviews/review-2026-12-15-yearend-findings.md`. Both 
 | The warehouse does not hold it | 11 |
 | Held back for a license (New York ISO) | 4 |
 | The warehouse is behind the publisher | 1 |
-| The hours are there, but no tool can compare 8,016 of them | 1 |
-| Held only in part | 1 |
+| The hours are there, but no tool can compare two series hour by hour | 1 |
+| The table is there, but lacks one of the two dates asked for | 1 |
 
-On the first set, the largest cause was tables we held and did not serve. That is gone. **What is left is mostly data we do not have.** Three publishers account for six of the 11: the Census Bureau's survey of household bills, PJM's market monitor, and EPA's power plant emissions, two each.
+On the first set, the largest cause was tables we held and did not serve. On the data machine that is gone. **What is left is mostly data we do not have.** Three publishers account for six of the 11: the Census Bureau's survey of household bills, PJM's market monitor, and EPA's power plant emissions, two each. Two of the six also need a second table we lack or keep internal.
 
 **This set leans to the web.** Its writers and checkers had the web and code, so every question can be answered that way.
 
@@ -56,10 +56,10 @@ On the first set, the largest cause was tables we held and did not serve. That i
 
 | Page | What moves |
 |---|---|
-| `/curtailment` for SPP, and `/curtailment/where-when` | Every SPP total and share from October 2022. April 2025 goes from 17.8% to 15.5% |
+| `/curtailment` for SPP, and `/curtailment/where-when` | Every SPP total and share from October 2022. April 2025 goes from 17.8% to 15.5%. One part, prices below what the system pays, needs the two commands in row C997-4 |
 | `/cost-of-power`, the regions | SPP and the Central region |
-| `/ask`, `/data` | SPP's curtailment, and the 18 price rows |
-| `/ask`, `/grid` and `/research`, stored answers | Three quote the old SPP totals. **No daily step rebuilds them** |
+| `/ask`, `/data` | SPP's curtailment, and the 18 price rows. `/data` also shows documents that carry the old yearly totals |
+| `/ask`, `/grid` and `/research`, stored answers | Two answers quote the old SPP totals, one of them on two pages. **No daily step rebuilds them** |
 | `/severance`, `/severance/lease`, `/learn/problems` | Monthly means. September 2026 WTI goes from 97.10 to 97.31 USD |
 | `/board`, `/equities` | The closed days leave the price lines |
 | `/internal/decisions` | Henry Hub's monthly means |
@@ -68,7 +68,7 @@ On the first set, the largest cause was tables we held and did not serve. That i
 
 ## The page reader
 
-`read_page.py` now keeps a crawl delay that stands above the first user-agent line. It looks for a new host's terms and holds the page until someone has judged them. It refuses 128 hosts before any request, from the lists of chains 975, 996 and 998; 98 of them are closed by their terms.
+`read_page.py` now keeps a crawl delay that stands above the first user-agent line. It looks for a new host's terms, and holds the page for a person to judge when they speak of robots, scraping or AI. Where it finds no terms, it reads the page. It refuses 128 hosts before any request, from the lists of chains 975, 996 and 998; 98 of them are closed by their terms.
 
 One gap is left: a delay set for ClaudeBot by name is not read.
 
@@ -89,30 +89,30 @@ The gap here is over web search with no code. All ten are from our own 144; the 
 | r26. How far ERCOT's wind fell short of its limits, 1 to 7 December | 7.73% | declined | declined |
 | r42. What a 4-hour battery at SP15 would have earned in November | 5,943 USD/MW | declined | declined |
 
-Without tools, Claude declined nine and got r35 wrong. r42 is our own model, so nobody else can be expected to match it.
+The codes in the first column are the questions' names in our set. Without tools, Claude got none of the ten. r42 is our own model, so nobody else can be expected to match it.
 
 ## What this does not show
 
 - **One model family, asked through this tool.** No other lab's model was run. The same model wrote the questions, checked them, answered them and marked them, each time as a fresh reader.
 - **It does not show the ERW is right.** Our own keys come from the ERW. A check of 37 of them at the publishers found three wrong, all from the SPP table.
-- **139 against 134 is a tie.** Four of web and code's misses on our own set turn on how we count, which the questions did not say. Allow them and it has 138.
-- **Few runs.** Two runs of most arms. The spread seen is not the spread there is.
-- **Every reader started with this project's instructions and list of memories in view,** the writers of both outside sets included. They were told to ignore them. No reader opened the keys: every step was checked by script.
-- **Our own questions and keys are public on GitHub.** The two outside sets are not: only their counts and hashes are published.
+- **139 against 134 is a tie.** Seven of web and code's ten misses on our own set are ours: four turn on how we count, which the questions did not say, and three ask for our own battery model. Allow the four and it has 138.
+- **Few runs.** Two runs of most arms. More runs would show a wider spread.
+- **Every reader started with this project's instructions and list of memories in view,** the writers of both outside sets included. They were told to ignore them. No reader opened the keys: a script checked every step, and one page it flagged was cleared by eye.
+- **Our own questions and keys are public on GitHub.** The two outside sets are not: only counts, hashes and the reasons for misses are published.
 - **Most of the 566 tables are read from files on the data machine.** A lab that downloads the connector does not have those files, and would not get 22 of 40.
 
-**The sentence that holds:** with the ERW's tools and no code, Claude gets back what the ERW serves nearly every time, with its source; on US energy at large it answers about half, and the open web with code answers nearly all.
+**The sentence that holds:** with the ERW's tools and no code, Claude gets back what the ERW serves nearly every time, with its source; on these 40 questions from outside it answers about half, and the open web with code answers nearly all.
 
 ## Slips to know about
 
-- **Closed interfaces.** The new set's writers sent about 14 requests to the Bureau of Labor Statistics' interface, whose robots file bars all, and two to a Census Bureau interface whose robots file could not be read. The question built on the first was replaced.
-- **Two web readers** touched closed hosts: one queried DBnomics and took two Ember files in the same commands that read their robots files, and one opened a Substack page. Nothing barred by a robots file was used.
+- **Closed interfaces.** One of the new set's writers sent about 14 requests to the Bureau of Labor Statistics' interface, whose robots file bars all, and two to a Census Bureau interface whose robots file could not be read. The question built on the first was replaced.
+- **Two web readers** touched closed hosts: one queried DBnomics and took two Ember files in the same commands that read their robots files, and one opened a Substack page, whose terms bar scraping. The robots files of DBnomics and Ember barred those requests. The reader says it used nothing from them.
 - **A test run of mine ran two old scripts in `runs/`** that edit a test file when they are loaded. I put the file back, and nothing else had changed.
 
 ## For Samuel's ruling
 
-1. **Which data next?** Recommended: EPA's power plant emissions, the Census Bureau's household bills, and PJM's market monitor, after a reading of each one's terms.
-2. **Ask New York ISO for permission to pass its figures on?** Recommended: yes. It cost four questions here and five on the first set, more than any other license.
+1. **Which data next?** Recommended: EPA's power plant emissions, the Census Bureau's household bills, and PJM's market monitor, after a reading of each one's terms. They would answer four of the 18, not all six.
+2. **Ask New York ISO for permission to pass its figures on?** Recommended: yes. It cost four questions here and five on the first set, more than any other license. One of the four also needs a newer copy of its queue.
 3. **How would a lab get the table files?** Recommended: decide this before sending the brief. Today the connector's full reach exists only on the data machine.
 4. **What to show a lab until then?** Recommended: the whole first table, never one column.
 
