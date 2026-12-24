@@ -1388,7 +1388,7 @@
         "The wells hot enough for the higher ratings are Quaise's and Mazama's, and neither has made power [S220, S216]. We found no price for a tool, nor whether it is sold by the well, the run or the day."
       ],
       "title": "The heat of the rock, and the heat the tools are made for",
-      "unit": "Degrees Celsius: 200 is 392°F, and 600 is 1,112°F. A bar is a range. A tool's figure is the most it is rated for.",
+      "unit": "The figures are degrees Celsius, with Fahrenheit along the top. A bar is a range. A tool's figure is the most it is rated for.",
       "legend": [
         [
           "red",

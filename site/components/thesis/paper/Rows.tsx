@@ -299,7 +299,7 @@ export function Calendar({ of, open }: { of: Due[]; open?: boolean }) {
         <b style={{ left: 0 }}>2027</b><b className="wide-only" style={{ left: `${B0}%` }}>2028 to 2031</b>
         {quarters.map(([m, x]) => <span key={m} style={{ left: `${x}%` }}>{m.slice(0, 3)}<span className="wide-only">{m.slice(3)}</span></span>)}{years.map(([y, x]) => <span key={y} style={{ left: `${x}%` }}><span className="wide-only">{y}</span><span className="narrow-only">’{String(y).slice(2)}</span></span>)}
         <i style={{ left: 0, width: `${A}%` }} /><i style={{ left: `${B0}%`, right: 0 }} /></div></div>
-      {of.map((q, i) => { const x1 = X(q.from), x2 = X(q.to, true), wide = Math.max(1.2, x2 - x1), left = Math.max(0, x2 - wide); return (
+      {of.map((q, i) => { const x1 = X(q.from), x2 = X(q.to, true), one = q.from === q.to, wide = one ? 0.3 : Math.max(1.2, x2 - x1), left = one ? x1 : Math.max(0, x2 - wide); return (
         <div key={q.text} className="cal-row" data-lead={q.lead ? 1 : undefined}>
           <p><b>{q.when}</b><span><T s={q.text} /><span className="sr">, {WHAT[q.kind][1].toLowerCase()}</span></span></p>
           <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, ...(open ? (i ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: "var(--cardinal)" }) : q.lead ? { background: "var(--cardinal)" } : WHAT[q.kind][0] === "open" ? { background: "#fff", boxShadow: "inset 0 0 0 1.5px var(--ink)" } : { background: WHAT[q.kind][0] }) }} /></div>

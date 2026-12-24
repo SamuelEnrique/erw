@@ -446,3 +446,20 @@ A fault of mine, found while mending: a figure set beside a bar had made the lon
 Not mended, with the reason: a well said to give 8 to 10 MW does not match 64 to 80 wells for 396 MW, and the thesis gives no reason; the federal loan is sized at 1.40 and its first part is 1,750 of 4,800, with nothing on record that explains either; the loan's line on Return is in pieces on a phone,
 because each case has its own block there; one headline mold ("a statement, and a turn") is still on five pages.
 
+## Pass 10: geothermal, the last read (sessions 44065 to 44067, 17:34 to 17:49 UTC)
+
+Three new readers of the pages as pass 9 left them (`readers/sa_*.md`): venture partner **6.5** ("an 8 as a briefing, lower as something to act on"), design director 7.5 at the desk and 7 on a phone, machine-made reader **6.5** (the look about 7.5, the words about 5.5).
+Two scores fell. These two did sums across pages and read every line, and what they found was mostly right. No reader has seen the pages since. Before: `stills/geothermal/pass11-*.jpg`. After: `stills/geothermal/pass12-*.jpg`.
+
+The three worst:
+
+1. **Pages that did not add up side by side.** Fervo's first block has booked USD 514.3 million; at the USD 7,000 a kilowatt it expects, all three first blocks would come to 693.0, which leaves 178.7 for the other two. Cost now says so, and that we found no account of how the two fit. Capital says some of the money is already spent.
+   It also says that 552 of the 1,054 MW sold are neither running nor under construction. The first page and Beliefs carry the whole of the short seller's claim and the first block's booked cost.
+2. **Headlines kinder than their charts.** The federal loan's "covered 1.47 times" is the best of four cases: the headline is now "sized at 1.40 times its payment, and one case in four clears that". Cost's headline carries the 15,585 beside the 7,000. Return's says "for 15 years", and that a plant at 7,000 needs a tax credit.
+3. **A template's marks.** Seven headings that ended "at the edge" are one heading. A round's stage is in a reader's words. Eight sentences nobody would say are rewritten. The well whose figure is the length of its hole is drawn in outline, because the rest are depths.
+
+The director and the machine-made reader disagree on one thing: the strips of squares on Companies and First check. Pass 9's director asked for one; pass 10's machine-made reader calls both a chart that repeats its title. They stay, and it is a question for Samuel.
+
+Left, with the reason: the thesis takes no view, and the first page now says so (Samuel's to change); sources are numbered to 352 for 153 (the thesis's editor's to renumber); Nevada's monthly record of the pilot well, which would settle the main question, has to be opened by a person, because its site refuses software;
+most pages open in one form, and breaking it on three would take a redesign; raised numbers stay at a size a finger can hit.
+
