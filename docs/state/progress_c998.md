@@ -4,14 +4,15 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (09:15, 24 December) part A: all seven parts are filled (`docs/state/c998/fills/`), and each has a second reader at work by `marker.md`, who
-writes `docs/state/c998/marks/PART_marks.json` from `PART_sheet.json`. A filler on who funds the niche writes `fills/funders.json`. A file that is not there: start
-again: it says what comes next at every step.
+**If this window stops here:** (09:14 UTC, 24 December) part A: all seven parts are filled (`docs/state/c998/fills/PART.json` and `PART_cards.json`), and each has a second
+reader at work by `docs/state/c998/marker.md`, who writes `docs/state/c998/marks/PART_marks.json` from `PART_sheet.json`. A filler on who funds the niche writes
+`fills/funders.json`. A file that is not there: start that agent again. Then `combine.py fill`, `course.sh` (makes the sheet), `combine.py join`, `cards.py merge` for each part, and
+`bash docs/state/c998/course.sh` again: it says what comes next at every step. Every script says how it is run in its first lines.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | running |
-| B | The form (`form.md` from chain 996, asked for every hour; else our own from five published theses) | not there at 08:52 |
+| B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
 | C | The thesis by the course | |
 | D | Up to four passes, three fresh readers after each | |
 | E | The designer's brief | |

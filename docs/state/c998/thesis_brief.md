@@ -22,3 +22,23 @@ The title: a sentence with the niche's finding in it, not a label. The parts, in
 
 Tables carry the facts; prose carries only what a table cannot. Every table must read alone: a title that says what it shows, units in the head. No row whose cells are mostly dashes: put such a firm in a line of text.
 The unique tables of the ERW are in `docs/state/c998/tables_note.md`: use them where they answer, above any company's own claim about the market.
+
+## The form (from chain 996's reading of eight published theses, `docs/state/c996/a_thesis_form.md` on `origin/wip/c996-thesis-best`; form only)
+
+1. **Lead with the belief as one sentence**: directly under the title, what a backer of this niche would have to believe, and beside it the opposite belief. The report holds neither.
+   **Every heading of a part is a claim**, not a label, so that the headings alone read as the argument.
+2. **Why now is a dated change in a series of the warehouse** (approvals to energize in Texas, the years from request to operation, the fuel cells running against those planned), and each
+   belief has the reading that would count against it. None of the eight published theses says what would prove it wrong: this one does.
+3. **One frame divides the field**: the six parts of the niche, each on one template (how it works in a line, the evidence, the companies, what stands in the way).
+4. **Say where value would collect and who would hold it**, marked as argument, with the case for and against. Companies are named by a stated rule of selection, which the report gives.
+5. **What is set aside and what could not be checked stand in the body**, not in a footnote. The report closes on the questions a partner must settle, not on an invitation.
+
+Prose first: most of those theses are 700 to 4,200 words. This one carries tables too, but a part is one composed page: a claim, one visual with its data, 120 to 250 words. No card over 140 words.
+A little dry wit, one line a page at most, never at a company's expense.
+
+## What to keep straight in this niche
+
+- Four states of a megawatt: announced, contracted, being built, running. Never add across them; say which one each figure is.
+- A price per megawatt says what it buys: the machine, the whole plant, the plant with pipelines, the plant with storage. Unlike things are not set side by side without a word.
+- Every event marked "still open" is told as of its date. An order the press reports as ended but no readable primary page confirms is not told as standing: name its date and leave it there.
+- No figure of the grids PJM, MISO, NYISO, ISO-NE or SPP.
