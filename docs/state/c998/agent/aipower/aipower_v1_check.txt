@@ -1,0 +1,37 @@
+clean
+LOOK AT
+- a constant: sum 'oncor_m': 687, days, the median Oncor states (large_load_public, Docket 58306)
+- a constant: sum 'oncor_m': 30.4375, days in an average month
+- a constant: sum 'br_first': 303, days from 2 December 2026 to 1 October 2027
+- a constant: sum 'br_first': 0, none taken off
+- a constant: sum 'br_first': 30.4375, days in an average month
+- a constant: sum 'br_full': 576, days from 2 December 2026 to 30 June 2028
+- a constant: sum 'br_full': 30.4375, days in an average month
+- a constant: sum 'c_soc': 1000, millions in a billion
+- a constant: sum 'c_che': 1000, millions in a billion
+- a constant: sum 'mo_low': 12, months in a year
+- a constant: sum 'mo_high': 12, months in a year
+- a constant: sum 'ratio': 2.2, GW of grid-connected peak load, the text of the Applied Digital release of 23 November 2026, whole page of S40
+- a constant: sum 'ratio': 1.6, GW of contracted critical IT load, the same sentence of the same page
+- a constant: sum 'p1': 12, months in a year
+- a constant: sum 'p2': 12, months in a year
+- a constant: sum 'p3': 12, months in a year
+- a constant: sum 'p4': 12, months in a year
+- a constant: sum 'p5': 12, months in a year
+- a constant: sum 'p6': 12, months in a year
+- a constant: sum 'p7': 12, months in a year
+- a constant: sum 'p8': 12, months in a year
+- a constant: sum 'p9': 12, months in a year
+- a constant: sum 'p10': 12, months in a year
+- a constant: sum 'neb': 1e+09, dollars in a billion
+- a constant: sum 'neb': 8760, hours in a year
+- a constant: sum 'fu1': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'fu2': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'fu3': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'fu4': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
+- a constant: sum 'nvsb': 1000, millions in a billion
+- a count: 646, the number of the Ohio bill, state_large_load_laws
+- a count: 687, days: Oncor's median as large_load_public gives it (row llpub, Docket 58306, item 210, page 64; the field duration_as_stated is text)
+- a count: 825, days: Oncor's average, the same document and page, large_load_public
+- a count: 220, days: ERCOT's measured delay, large_load_public (Project 55999, item 121, page 8)
+- a count: 79, finished transmission connections behind Oncor's median and average, large_load_statements, the same document
