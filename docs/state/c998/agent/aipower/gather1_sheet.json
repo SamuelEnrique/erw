@@ -1,0 +1,329 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-23: Applied Digital leased 150 MW of critical IT capacity to an unnamed hyperscaler for 18 years and about USD 5.4 billion: about USD 2.0 million a megawatt a year (computed) for the datacenter, at higher prices than its earlier leases.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/ex99-1.htm",
+   "said": "it has entered into a new 18-year lease agreement with a tier-one investment-grade hyperscaler for 150 MW of critical IT capacity. ... The lease provides for approximately $5.4 billion in base-term contracted revenue ... The lease contains improved commercial terms over our prior leases, including higher pricing",
+   "computed": [
+    {
+     "figure": "2.0",
+     "how": "5.4 * 1000 / 150 / 18"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Applied Digital leased 150 MW of critical IT capacity to an unnamed hyperscaler for 18 years and about USD 5.4 billion: about USD 2.0 million a megawatt a year (computed) for the datacenter, at higher prices than its earlier leases.\" is still open as of 2026-11-23: No rent yet: delivery is expected to begin in the first half of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/ex99-1.htm",
+   "said": "Delivery of the capacity is currently anticipated to begin in the first half of calendar 2028, subject to applicable development milestones, utility arrangements and regulatory approvals."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-06-05: Applied Digital leased the whole of its 210 MW Delta Forge 2 campus to an unnamed hyperscaler for about 15 years and USD 5.2 billion: about USD 1.65 million a megawatt a year (computed) for the datacenter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+   "said": "On June 5, 2026, the Company entered into an approximately 15-year lease (with three five-year renewal options) with a high investment-grade hyperscaler ... The lease is for the full 210 MW of critical IT load, representing approximately $5.2 billion of contracted revenue over the base term, with expected delivery in the first half of calendar year 2028.",
+   "computed": [
+    {
+     "figure": "1.65",
+     "how": "5.2 * 1000 / 210 / 15"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Applied Digital leased the whole of its 210 MW Delta Forge 2 campus to an unnamed hyperscaler for about 15 years and USD 5.2 billion: about USD 1.65 million a megawatt a year (computed) for the datacenter.\" was followed on 2026-11-23: Its next lease, for 150 MW, was signed at higher prices.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/ex99-1.htm",
+   "said": "a new 18-year lease agreement with a tier-one investment-grade hyperscaler for 150 MW of critical IT capacity. ... The lease contains improved commercial terms over our prior leases, including higher pricing"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-07: Anthropic leased about 401 MW of critical IT capacity from TeraWulf in Kentucky for 20 years and about USD 19 billion: about USD 2.4 million a megawatt a year (computed) for the datacenter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+   "said": "Executed a 20-year lease with Anthropic for approximately 401 MW of critical IT capacity, representing approximately $19 billion of contracted revenue over the initial term.",
+   "computed": [
+    {
+     "figure": "2.4",
+     "how": "19 * 1000 / 401 / 20"
+    }
+   ]
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Anthropic leased about 401 MW of critical IT capacity from TeraWulf in Kentucky for 20 years and about USD 19 billion: about USD 2.4 million a megawatt a year (computed) for the datacenter.\" is still open as of 2026-11-06: The lease had not begun: rooms are due from late 2027 to the second quarter of 2028, and Google backs the financing.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm",
+   "said": "On November 4, 2026, TeraWulf announced a Google Credit Backstop for Project Financing in support of Anthropic’s lease ... Phased ready-for-service completions are expected to begin in late 2027 and continue through the second quarter of 2028."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-11-10: CoreWeave earned USD 3,661 million of revenue in the third quarter of 2026 with over 1.7 GW of active power: at most about USD 2.15 million for the quarter for each megawatt active at its end (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+   "said": "Three Months Ended September 30, 2026 2025 Revenue $ 3,661 $ 1,365 ... Added more than 200 MWs of active power to reach over 1.7 GW, doubling our active footprint since the start of the year",
+   "computed": [
+    {
+     "figure": "2.15",
+     "how": "3,661 / 1.7 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"CoreWeave earned USD 3,661 million of revenue in the third quarter of 2026 with over 1.7 GW of active power: at most about USD 2.15 million for the quarter for each megawatt active at its end (computed).\" is done, and nothing later changed it: The quarter's figures are published.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+   "said": "Three Months Ended September 30, 2026 2025 Revenue $ 3,661 $ 1,365 ... Added more than 200 MWs of active power to reach over 1.7 GW, doubling our active footprint since the start of the year"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-05-03: Anthropic agreed to pay SpaceX USD 1.25 billion a month through May 2029 for about 325,000 NVIDIA GPUs at COLOSSUS and COLOSSUS II, two sites brought online on their own power; after the first three months either side may leave on 90 days' notice.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "Compute capacity provided includes approximately 325,000 NVIDIA GPUs ... Pursuant to these agreements, the customer has agreed to pay us $1.25 billion per month through May 2029, with capacity ramping in May and June 2026 at a reduced fee. After the initial three-month period, the agreements may be terminated by either party upon 90 days’ notice. ... COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Anthropic agreed to pay SpaceX USD 1.25 billion a month through May 2029 for about 325,000 NVIDIA GPUs at COLOSSUS and COLOSSUS II, two sites brought online on their own power; after the first three months either side may leave on 90 days' notice.\" is still open as of 2026-10-22: Its quarterly report books cloud services as fixed monthly fees for reserved computing, and names no customer.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+   "said": "During 2026, the Company’s SI segment entered into revenue arrangements to provide cloud services to customers. ... with the transaction price consisting of fixed monthly fees."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-11-02: Cipher Digital expects its three leased Texas campuses, 700 MW gross, to bring about USD 864 million a year of operating income before company costs: about USD 1.23 million a gross megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cipherdigital_businessup.htm",
+   "said": "$16.6 Bn Contracted Revenue $864 MM Proj. Avg. Annualized NOI (2, 3) 700 MW Contracted Gross HPC Capacity",
+   "computed": [
+    {
+     "figure": "1.23",
+     "how": "864 / 700"
+    }
+   ]
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Cipher Digital expects its three leased Texas campuses, 700 MW gross, to bring about USD 864 million a year of operating income before company costs: about USD 1.23 million a gross megawatt (computed).\" is still open as of 2026-11-02: It booked its first rent in the third quarter of 2026; more rooms were due by the end of the year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cipherdigital_businessup.htm",
+   "said": "Recognized first HPC lease revenue in Q3 2026 • Multiple data halls expected to achieve RFS through year -end at Black Pearl and Barber Lake"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-02: Cipher Digital began work on gas pipelines to its sites for up to 2.5 GW of on-site generation, with gas aimed for 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cipherdigital_businessup.htm",
+   "said": "Lateral Pipelines for On-Site Generation • Commenced development of lateral pipelines capable of supporting up to 2.5 GW of generation • Targeting gas availability in 2027, with potential for power generation soon after"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Cipher Digital began work on gas pipelines to its sites for up to 2.5 GW of on-site generation, with gas aimed for 2027.\" is still open as of 2026-11-02: Pipelines only: the release calls the generation potential and names no turbine order or tenant for it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/exh991-q326_earningsxprxvf.htm",
+   "said": "Commenced development of lateral pipelines to support up to 2.5 GW of potential on-site generation across multiple sites"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-02: Bloom lists the heat rate of its 325 kW Energy Server at 5,811 to 7,127 Btu a kilowatt-hour on the higher heating value: each USD 1 on a million Btu of gas adds about USD 5.8 to 7.1 to a megawatt-hour (computed).",
+   "url": "https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf",
+   "said": "Nameplate power output (net AC) 325 kW ... Cumulative electrical efficiency 65-53% (LHV net AC) ... Heat rate (HHV) 5,811-7,127 Btu/kWh",
+   "computed": [
+    {
+     "figure": "5.8",
+     "how": "5,811 / 1000"
+    },
+    {
+     "figure": "7.1",
+     "how": "7,127 / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Bloom lists the heat rate of its 325 kW Energy Server at 5,811 to 7,127 Btu a kilowatt-hour on the higher heating value: each USD 1 on a million Btu of gas adds about USD 5.8 to 7.1 to a megawatt-hour (computed).\" is done, and nothing later changed it: The maker's published figures, which run from a new unit to a worn one.",
+   "url": "https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf",
+   "said": "Cumulative electrical efficiency 65-53% (LHV net AC) ... Heat rate (HHV) 5,811-7,127 Btu/kWh"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-24: Caterpillar lists the G3520K, the 2,552 to 2,567 kW gas engine chosen for Joule's planned Utah campus, at a maximum electrical efficiency of 46.0%.",
+   "url": "https://www.cat.com/en_US/products/new/power-systems/electric-power/gas-generator-sets/126540.html",
+   "said": "Cat® G3520K (2552kW-2567kW) Gas Generator models ... Maximum Electrical Efficiency 46.0%"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Caterpillar lists the G3520K, the 2,552 to 2,567 kW gas engine chosen for Joule's planned Utah campus, at a maximum electrical efficiency of 46.0%.\" is done, and nothing later changed it: The maker's published figure on the day the page was read.",
+   "url": "https://www.cat.com/en_US/products/new/power-systems/electric-power/gas-generator-sets/126540.html",
+   "said": "Cat® G3520K (2552kW-2567kW) Gas Generator models ... Maximum Electrical Efficiency 46.0%"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11-30: On Solaris's sample 300 MW project, USD 2,025 million of EBITDA over 15 years is about USD 51 for each megawatt-hour if every megawatt ran every hour (computed): what is left to the supplier after running costs, not the price of the power. The slide does not say who pays for the gas.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "~$600 million project including 300MW of generation with enhanced scope ... 10-year term, with 5-year option exercised ... Total Project EBITDA: $2,025mm",
+   "computed": [
+    {
+     "figure": "51",
+     "how": "2,025 * 1000000 / (10 + 5) / 300 / 8760"
+    }
+   ]
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"On Solaris's sample 300 MW project, USD 2,025 million of EBITDA over 15 years is about USD 51 for each megawatt-hour if every megawatt ran every hour (computed): what is left to the supplier after running costs, not the price of the power. The slide does not say who pays for the gas.\" is done, and nothing later changed it: A sample with hypothetical terms, as the slide says; no real project's price is given.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Note: Representative of hypothetical project terms and economics."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-09-30: Solaris counted USD 6,751.5 million of future lease payments under its long-term contracts, USD 820.6 million of it due in 2028, for its power equipment and apart from service fees.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Future minimum lease payments to be received under our long-term lessor arrangements as of September 30, 2026, including payments from leases that have already commenced and leases that will commence in the future based on estimated commencement dates, were as follows: Year Ending December 31, Future Lease Payments to be Received 2026 (remainder of) $ 127.5 2027 801.0 2028 820.6 2029 805.0 2030 800.8 Thereafter 3,396.6 Total $ 6,751.5"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Solaris counted USD 6,751.5 million of future lease payments under its long-term contracts, USD 820.6 million of it due in 2028, for its power equipment and apart from service fees.\" was followed on 2026-10-29: A 15-year contract for about 900 MW was signed after that day and is not in the sum.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "New 15-Year Power Contract for 900 MW, Plus Balance of Plant"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-06-12: SpaceX said the first 130 MW of COLOSSUS came online in 122 days in an old factory, the first 210 MW of COLOSSUS II in 91 days and 220 MW more in 64 days, almost entirely on power it built on site, against about two years for a new 100 MW datacenter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "approximately 130 megawatts of compute power, in just 122 days, repurposing the shell of an existing factory. At COLOSSUS II, we brought online the first cluster of approximately 110,000 GB200 processors, approximately 210 megawatts of compute power, even faster in 91 days. As an illustrative comparison, an industry benchmark to bring online a 100 megawatt greenfield data center is approximately two years. ... 220 megawatts of compute power in 64 days ... were brought online almost entirely through on-site power generation capabilities"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"SpaceX said the first 130 MW of COLOSSUS came online in 122 days in an old factory, the first 210 MW of COLOSSUS II in 91 days and 220 MW more in 64 days, almost entirely on power it built on site, against about two years for a new 100 MW datacenter.\" was followed on 2026-09-30: The computing installed in its datacenters had grown to 1.7 GW, from 0.6 GW a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+   "said": "As of (in gigawatts) September 30, 2026 September 30, 2025 Nameplate compute 1.7 0.6"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2025-06-09: Ohio's siting board approved Socrates South, a 200 MW gas plant for a Meta affiliate's datacenter in New Albany with no connection to the grid; it was in service less than 14 months later.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed",
+   "said": "COLUMBUS, OHIO (June 9, 2025) - The Ohio Power Siting Board (OPSB) authorized the construction of a 200 megawatt (MW) natural gas-fired electric generation facility in the city of New Albany and Licking County. The Socrates South Power Generation Project will operate “behind-the-meter,” to serve the electric load of an adjacent data center and will not be physically connected to the electric power grid."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Ohio's siting board approved Socrates South, a 200 MW gas plant for a Meta affiliate's datacenter in New Albany with no connection to the grid; it was in service less than 14 months later.\" was followed on 2026-07: The plant was placed into service in late July 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "Socrates South was placed into service in late July 2026."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-06-10: ERock's prospectus says it has delivered generators in as little as six months and that a whole project typically runs 12 to 18 months after signing; once the grid arrives, the units are meant to stay as backup and as capacity that can be called on.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"ERock's prospectus says it has delivered generators in as little as six months and that a whole project typically runs 12 to 18 months after signing; once the grid arrives, the units are meant to stay as backup and as capacity that can be called on.\" is done, and nothing later changed it: The company's own account of its speed and of the units' second life.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems ... We have assembled and delivered our power systems in as little as six months, with full project commissioning typically achieved within 12 to 18 months from contract signing."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-06-10: ERock's prospectus warns that some customers may end their service contracts at their sole discretion, or early on payment of a fee, and that it may not replace them on good terms.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "some customers may terminate their contracts in their sole discretion or in advance upon expiration of a specified time period and payment of associated early termination fees. We may not be able to replace these contracts on desirable terms, or at all, if they are terminated prior to the end of their terms."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"ERock's prospectus warns that some customers may end their service contracts at their sole discretion, or early on payment of a fee, and that it may not replace them on good terms.\" is done, and nothing later changed it: A risk the company states; no such ending is reported there.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "some customers may terminate their contracts in their sole discretion or in advance upon expiration of a specified time period and payment of associated early termination fees. We may not be able to replace these contracts on desirable terms, or at all, if they are terminated prior to the end of their terms."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-02-06: Williams' contract to power a datacenter at Eagle Mountain, Utah, filed with the state, has the buyer pay for capacity, fixed upkeep, reserved gas, fuel and variable upkeep each month; if an illegality ends it, buyout terms apply, under which the buyer pays a price worked out by formula.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "“Buyout Price” means the price calculated in accordance with Exhibit I and payable by Buyer to Seller for a Buyout. ... \"Monthly Charges\" means, collectively, the Monthly Demand Payment, the Monthly Fixed O&M Payment, the Monthly Gas Reservation Payment, the Monthly Fuel Payment, and the Monthly Variable O&M Payment. ... Any such termination under the provisions of this Section 8.5 shall trigger the Buyout provisions of Section 2.3."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Williams' contract to power a datacenter at Eagle Mountain, Utah, filed with the state, has the buyer pay for capacity, fixed upkeep, reserved gas, fuel and variable upkeep each month; if an illegality ends it, buyout terms apply, under which the buyer pays a price worked out by formula.\" is still open as of 2026-12-09: The contract was still before the Utah commission, whose docket lists no order approving it.",
+   "url": "https://psc.utah.gov/2026/04/02/docket-no-26-2660-01/",
+   "said": "Docket No: 26-2660-01 ... Application of Will-Power UT, LLC for Approval of a Closed Private Generation Contract ... December 9, 2026 Public Comments from December 9, 2026 December 8, 2026 Reply Comments of Will-Power UT, LLC"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-03-24: Williams' unit Will-Power UT asked Utah to approve the first contract filed under its law on closed private generation, for Project Aquila, which will have no link to the utility's grid and no backup from it.",
+   "url": "https://pscdocs.utah.gov/electric/26docs/26266001/345263AmndAplctn5-7-2026.pdf",
+   "said": "On March 24, 2026, in compliance with R746-318-201 and R746-318-601, Will-Power filed the closed private generation contract ... Project Aquila is not connected to and operates independently from the transmission system of any qualified electric utility ... Rocky Mountain Power will not provide backup power in the event of an outage. ... As the first party to file a closed private generation contract"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Williams' unit Will-Power UT asked Utah to approve the first contract filed under its law on closed private generation, for Project Aquila, which will have no link to the utility's grid and no backup from it.\" was followed on 2026-11-24: The state's Division of Public Utilities advised the commission to approve it with conditions; the docket showed no order by 24 December 2026.",
+   "url": "https://pscdocs.utah.gov/electric/26docs/26266001/348127DPUIntlCmnts11-24-2026.pdf",
+   "said": "Recommendation (Approval With Conditions) ... The Division recommends that the Commission approve the closed private generation contract, subject to Will-Power providing any updated notifications or filings"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-07: Williams placed the Socrates South gas plant at New Albany, Ohio into service, the first of the two plants of a Socrates project of 556 MW expected in all; its contract runs 10 years with no right to cancel, and the customer may add five.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The related power purchase agreement has an initial noncancellable term of 10 years with an option for the customer to extend the term by an additional five years. ... The project consists of the Socrates North and South power generation facilities and associated gas pipeline infrastructure in New Albany, Ohio, which together have an expected 556 MW of capacity. Socrates South was placed into service in late July 2026."
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Williams placed the Socrates South gas plant at New Albany, Ohio into service, the first of the two plants of a Socrates project of 556 MW expected in all; its contract runs 10 years with no right to cancel, and the customer may add five.\" is still open as of 2026-11-02: Socrates North was still under construction, expected in service later in the fourth quarter of 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "Socrates North remains under construction and is expected to be placed into service later in the fourth quarter of 2026."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-10-22: Liberty Energy's quarterly report offers customers a way to blend on-site generation with grid power once a grid connection is asked for and available, to lower the cost of power.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm",
+   "said": "when a grid interconnection is requested by the customer and available, the ChorusSM solution to optimize power costs through the use of a mix of co-located generation and grid power."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"Liberty Energy's quarterly report offers customers a way to blend on-site generation with grid power once a grid connection is asked for and available, to lower the cost of power.\" is done, and nothing later changed it: A service it offers; the report names no site that uses it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm",
+   "said": "when a grid interconnection is requested by the customer and available, the ChorusSM solution to optimize power costs through the use of a mix of co-located generation and grid power."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-04-13: Fermi America put off taking seven leased mobile gas turbines to July through September 2027; the rent, once it starts, runs to 2045 with no right to end the lease for convenience.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "Pick-up dates for all seven units will commence July 1, 2027, and end September 30, 2027, with lease commencement now expected in the third quarter of 2027. ... All other material terms, including the monthly base rent structure extending through 2045 and the absence of termination rights for convenience, remain unchanged."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Fermi America put off taking seven leased mobile gas turbines to July through September 2027; the rent, once it starts, runs to 2045 with no right to end the lease for convenience.\" is still open as of 2026-09-30: The lease had not begun by the end of September 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "As of September 30, 2026, lease commencement had not occurred because the contractual preconditions for the Company’s pick-up obligation had not been satisfied"
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-04-30: SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters; the prospectus gives no megawatts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "On April 30, 2026, the Company entered into an asset purchase agreement with an unaffiliated third party to purchase certain mobile gas turbines and related packages for approximately $2,000 million (the “Turbine Acquisition”). ... The Turbine Acquisition will help provide power to the Company's data centers."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters; the prospectus gives no megawatts.\" is still open as of 2026-06-12: Closing was expected in May 2026; the prospectus does not say in this note that it had closed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "The closing of the Turbine Acquisition is expected to occur in May 2026 and is subject to customary closing conditions."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-09-11: Mississippi's environmental commission amended its order on xAI's temporary turbines at Southaven, with a schedule that keeps some on site for nearly 24 months, by the account of the groups suing over them.",
+   "url": "https://earthjustice.org/document/naacp-opposition-brief-to-xais-motion-for-interlocutory-appeal-and-stay-pending-appeal",
+   "said": "Amendment to Agreed Order, In re MZX Tech LLC, Miss. Comm’n Env’t Quality, Order No. 7739-26 (Sept. 11, 2026) (scheduling turbines to remain on-site for nearly 24 months)"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Mississippi's environmental commission amended its order on xAI's temporary turbines at Southaven, with a schedule that keeps some on site for nearly 24 months, by the account of the groups suing over them.\" is still open as of 2026-11-25: The groups' request that a federal court stop the turbines was still undecided.",
+   "url": "https://earthjustice.org/document/naacp-opposition-brief-to-xais-motion-for-interlocutory-appeal-and-stay-pending-appeal",
+   "said": "Plaintiffs’ preliminary injunction motion has been pending for six months"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-12-21: X-energy and Vistra signed a joint development agreement for a 12-reactor, 960 MW plant beside Vistra's Beaver Valley nuclear plant in Pennsylvania. It would feed the grid; Amazon helps pay for the study and would buy the power only if the work finds the plant feasible.",
+   "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+   "said": "Proposed project would add 960 MW of clean, baseload capacity to the PJM regional grid ... Joint Development Agreement (“JDA”) between X‑energy and Vistra for a proposed 12-unit Xe‑100 advanced small modular reactor (“SMR”) project at Vistra’s Beaver Valley Nuclear Power Plant ... X‑energy and Vistra will begin a feasibility determination for the development of the proposed 12-unit Xe‑100 plant (the “Project”), co-funded with Amazon ... Upon a feasibility determination, Amazon would enter into a long-term purchase agreement for power from the new facility once operational."
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"X-energy and Vistra signed a joint development agreement for a 12-reactor, 960 MW plant beside Vistra's Beaver Valley nuclear plant in Pennsylvania. It would feed the grid; Amazon helps pay for the study and would buy the power only if the work finds the plant feasible.\" is still open as of 2026-12-21: The feasibility work is only beginning; no final investment decision is taken and no year for power is given for this plant.",
+   "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+   "said": "This will proceed concurrently with the development of the project schedule, internal cost estimates, and commercial agreements to support Vistra’s and Amazon’s final investment decision"
+  }
+ ]
+}
