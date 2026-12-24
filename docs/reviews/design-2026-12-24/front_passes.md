@@ -689,3 +689,28 @@ Not changed. The editor would headline "third lowest since 2019"; the story says
 two readers of pass 22 asked to have removed. Figures and dates stay in the index's entries: the spec asks for one in each. For Samuel, as before: the lead's stake, the names, "live", 24 tools.
 
 Before: `stills/p23_1440.jpg`, `stills/p23_390.jpg`. After: `stills/p24_1440.jpg`, `stills/p24_390.jpg`.
+
+## Pass 25 (sessions 43000)
+
+Four fresh readers on pass 24. Verdicts. Graphics editor: **no**, for one reason: under a day's power price stood the change of a seven-day mean ("fix that line and I would run it today"). Venture
+partner: yes, "a serious institution, closer to a newspaper's data desk than a startup". Designer: six faults, one of taste. Fact checker: four lines, all in the index.
+
+What a reader sees:
+
+1. A power price's cell prints the figure its change belongs to: "8.4%, 7-day mean 34.45". This is the fourth wording and the first that carries the number.
+2. The lead story has five figures in its text, from nine. The range and the definition left the first sentence; EIA is "the federal energy agency" where it is first named.
+3. The yearly bars have their shares under the years. On top of a bar of gigawatts a percentage was read as its total.
+4. The Southwest's line on the map is red, as in the bars and the list. The key names it in place of Canada and Mexico, which the map labels.
+5. The index's entries are three lines each, or two. They ran from two to five and left holes between the rules. The Research chart is two rows, 2019 over 2025, not 48 slivers.
+6. On the phone the key is written in sentences, and "Tenn." and "Florida" stand clear of the lines. The confession is the only italic at the foot.
+
+What the fact checker found: "its best and worst" was false, since the forecast's page also scores authorities smaller than regions; 3,507 of the 12,708 companies have no plant, plan or share matched to
+them; COVID-19 is one of the nine hard spells, not before them; the latest day given holds for three grids. All four sentences are rewritten.
+
+**The next two weeks.** The checker also saw that the warehouse holds no exchanges for 21 to 31 December 2025, so the weeks to 26 December and 2 January would have lost the bars and half the headline. Nobody
+had seen that page. It is now drawn (`docs/state/c1001/tools/fallback.sh`): a missing year keeps its place, marked "not held", and the story compares with the last year held. With no earlier year at all,
+the list runs to twelve and fills the column.
+
+Not changed: the small gas and sun charts (the designer would cut them, the editor keeps them). For Samuel: the names, the lead's stake, the character.
+
+Before: `stills/p24_1440.jpg`, `stills/p24_390.jpg`. After: `stills/p25_1440.jpg`, `stills/p25_390.jpg`.

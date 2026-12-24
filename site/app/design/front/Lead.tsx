@@ -48,14 +48,14 @@ const KEY_MW = [1000, 3000, 6000];
 
 /** Where the eastern lines' figures stand, clear of the names and of each other, on the map's own scale. */
 const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [648, 256], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [748, 430], "CAR-MIDA": [820, 318] };
-export function Lead({ outline, states, regions, links, hours, demand, start, first, home, title, story, listed }: { listed: string[]; story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
+export function Lead({ outline, states, regions, links, hours, demand, start, first, home, title, story, other, listed }: { other: string | null; listed: string[]; story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);
   const swipe = useAlong(), lit = useRef<On>(null), finger = useRef(false), wired = useRef(0), rest = useRef(false), [resting, setResting] = useState(false); const redraw = useRef<() => void>(() => {}), rouse = useRef<() => void>(() => {});
   const setOn = useCallback((o: On) => { lit.current = o; setOnState(o); redraw.current(); }, []);
   const pos = useRef(start), play = useRef(false), canvas = useRef<HTMLCanvasElement>(null), head = useRef<SVGGElement>(null), track = useRef<HTMLDivElement>(null), drag = useRef(false);
   const arcs = useMemo(() => links.map((l) => arcOf(l, regions.map((r) => [r.x, r.y]))), [links, regions]);
-  const lead0 = story ? home : first[0], lead1 = story ?? first[1], isFirst = useCallback((l: Link) => touches(l, lead0) && touches(l, lead1), [lead0, lead1]);   // in poppy: the line the story is about, or the week's largest
+  const lead0 = story ? home : first[0], lead1 = story ?? first[1], isFirst = useCallback((l: Link) => touches(l, lead0) && touches(l, lead1), [lead0, lead1]), isNext = useCallback((l: Link) => other !== null && touches(l, home) && touches(l, other), [home, other]);   // in poppy: the line the story is about, or the week's largest
 
   const homeY = regions.find((r) => r.id === home)?.y ?? 0;
 
@@ -95,7 +95,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         const v = whole.current ? mean[i] : (l.mw[i0] ?? 0) * (1 - f) + (l.mw[i1] ?? 0) * f, m = Math.abs(v); if (m < 40) return;
         const a = arcs[i], r = (0.9 + Math.sqrt(m / 1000) * 1.15) * small, gap = GAP * small, dir = v > 0 ? 1 : -1;
         if (play.current || (whole.current && !rest.current && !still.matches)) phase[i] = (phase[i] + (dir * SPEED * dt) / 1000 + gap) % gap;
-        g.fillStyle = isFirst(l) ? "#F39A1F" : l.abroad ? "#6FB1C9" : "#F7F3EA";
+        g.fillStyle = isFirst(l) ? "#F39A1F" : isNext(l) ? "#F08A80" : l.abroad ? "#6FB1C9" : "#F7F3EA";
         const o = lit.current; g.globalAlpha = !o || ("r" in o ? touches(l, o.r) : o.l === i) ? 1 : 0.16;
         g.beginPath();
         for (let q = phase[i]; q < a.len; q += gap) { const k = 2 * Math.floor(q), edge = Math.min(1, Math.min(q, a.len - q) / 14), rr = r * (0.35 + 0.65 * edge); g.moveTo(a.pts[k] + rr, a.pts[k + 1]); g.arc(a.pts[k], a.pts[k + 1], rr, 0, 6.2832); }
@@ -111,7 +111,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     ro.observe(c); io.observe(c); still.addEventListener("change", wake); wake();
     redraw.current = () => draw(performance.now()); rouse.current = wake;
     return () => { cancelAnimationFrame(frame); ro.disconnect(); io.disconnect(); still.removeEventListener("change", wake); redraw.current = () => {}; rouse.current = () => {}; };
-  }, [arcs, links, mean, n, place, back, isFirst]);
+  }, [arcs, links, mean, n, place, back, isFirst, isNext]);
 
   // the ranked list beside the map lights its own lines: under the mouse, under the keyboard, and with a click or a finger for good
   useEffect(() => {
@@ -189,14 +189,14 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       <div className="f-map">
         <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of EIA's ${regions.length} regions of the Lower 48 and the power crossing between them, ${avg ? "the week's average" : `${c.day}, ${c.hour} Eastern`}`}>
           {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className={`m-ground${on && "r" in on && on.r === r.id ? " g-on" : r.id === story ? " g-story" : ""}`} />)}<path d={states} className="m-states" />{regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className="m-edge" />)}<path d={outline} className="m-outline" />
-          {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`${l.a}${l.b}`} d={arcs[i].d} className={isFirst(l) ? "m-arc m-first" : l.abroad ? "m-arc m-abroad" : "m-arc"} style={{ strokeWidth: width(v), opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }} />; })}
+          {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`${l.a}${l.b}`} d={arcs[i].d} className={isFirst(l) ? "m-arc m-first" : isNext(l) ? "m-arc m-next" : l.abroad ? "m-arc m-abroad" : "m-arc"} style={{ strokeWidth: width(v), opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }} />; })}
         </svg>
         <canvas ref={canvas} aria-hidden="true" />
         <svg viewBox={`0 ${TOP} ${W} ${H}`} aria-hidden="true" className="f-marks" onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }}>
           {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" data-g={r.id} className="m-field" onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onClick={() => { if (performance.now() - wired.current < 700) return; if (finger.current) { stop(); setOn(on && "r" in on && on.r === r.id ? null : { r: r.id }); } else window.location.assign(r.href); }} />)}
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ l: i }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onPointerUp={(e) => { if (e.pointerType === "touch") { wired.current = performance.now(); stop(); setOn({ l: i }); } }} />)}
-          {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
-          {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : touches(l, home) ? "m-say m-also" : "m-say m-also m-past"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }}>{gw(v)} GW</text>; })}
+          {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : isNext(l) ? "m-head h-next" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
+          {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? (story ? "m-say" : "m-say m-sole") : touches(l, home) ? `m-say m-also${isNext(l) ? " m-red" : ""}` : "m-say m-also m-past"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }}>{gw(v)} GW</text>; })}
           {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? -12 : l.b === "NE" ? -6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -6 : l.b === "NE" ? -4 : 4)} textAnchor={south || l.b === "NY" || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
           {links.map((l, i) => { const at = BESIDE[`${l.a}-${l.b}`], v = flow(i); return !at || !listed.includes(`${l.a}-${l.b}`) || Math.abs(v) < 500 ? null : <text key={`e${i}`} x={at[0]} y={at[1]} className="m-say m-also m-east" style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }}>{gw(v)} GW</text>; })}
           <g className="m-key" transform="translate(0 479)">
@@ -220,10 +220,11 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <li><i className="k-takes" />Takes in more</li>
         {regions.some((r) => Math.abs(net(r)) < 50) && <li><i className="k-even" />In balance</li>}
         <li>{dots("#F39A1F")}{story ? `${name(story)} and ${name(home)}` : "Largest exchange"}</li>
-        <li>{dots("#6FB1C9")}Canada and Mexico</li>
+        {other && <li>{dots("#F08A80")}{name(other)} and {name(home)}</li>}
+        <li className={other ? "k-land" : undefined}>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-tap">Tap any region</li>
         {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); rouse.current(); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
-        <li className="k-small">Widest line, {gw(Math.max(...links.map((_, i) => Math.abs(flow(i)))))} GW. Larger mark, more net.{story && ` Lighter ground, EIA\u2019s ${name(story)}.`}</li>
+        <li className="k-small">Thicker lines carry more, up to {gw(Math.max(...links.map((_, i) => Math.abs(flow(i)))))} GW. Bigger circles send or take more, net.{story && ` The lighter area is EIA\u2019s ${name(story)}.`}</li>
       </ul>
       <div className="f-scrub">
         <div className="f-demand">
