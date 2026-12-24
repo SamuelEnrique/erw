@@ -1,0 +1,462 @@
+{
+ "share": 1,
+ "question": null,
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Parallax: what it does in the niche: Developing a gas generator of about 10 MW made without exotic alloys, for AI campuses; none runs yet, and the first shipments are planned for 2028. (as of 2026-09-24)",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... intends to start shipping turbines to early customers in 2028."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Parallax: is Private, today",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Parallax: its named investors include Eclipse, Lux Capital, Founders Fund, Valor, Greylock, General Catalyst",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Parallax: its latest funding round is Series A, told on the day the firm first showed itself, USD 75 million, after a seed round of USD 42 million, 2026-09-24, from Greylock and General Catalyst led",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A."
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-09-24: Parallax, founded in early 2026, showed itself with USD 117 million raised to build a gas generator of about 10 MW without the scarce parts that hold back the big makers.",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... Parallax is emerging from stealth today with $117 million in funding to date ... Founded in early 2026"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Parallax, founded in early 2026, showed itself with USD 117 million raised to build a gas generator of about 10 MW without the scarce parts that hold back the big makers.\" is still open as of 2026-09-24: No turbine runs yet: a first prototype was aimed at for the end of 2026, and the first shipments for 2028.",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax aims to have its first prototype up and spinning by the end of the year, and intends to start shipping turbines to early customers in 2028."
+  },
+  {
+   "id": "k5.problem",
+   "claim": "Parallax: the problem it says it solves: Gas turbines are the fastest source of firm power, and nobody can get one in the time AI campuses need. (as of 2026-09-24)",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "gas turbines are the fastest deployable source of firm, dispatchable power. Unfortunately, you can’t get one on the timeline the AI buildout is actually moving."
+  },
+  {
+   "id": "k5.solution",
+   "claim": "Parallax: what it sells or builds: A new gas generator of about 10 MW, designed without the exotic alloys and blades that hold back the big makers. None runs yet: the first shipments are planned for 2028. (as of 2026-09-24)",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "The result is a clean-sheet, ~10 MW gas generator with no exotic materials in it, and a supply chain that can actually scale. ... intends to start shipping turbines to early customers in 2028."
+  },
+  {
+   "id": "k5.founders",
+   "claim": "Parallax: its founders: Carl Schoeller",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax CEO and Founder Carl Schoeller"
+  },
+  {
+   "id": "k5.raised",
+   "claim": "Parallax: the money it says it has raised: USD 117 million: a seed round of USD 42 million and a Series A of USD 75 million (as of 2026-09-24)",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax is emerging from stealth today with $117 million in funding to date, and Eclipse is proud to have co-led the $42M seed with Lux Capital, Founders Fund and Valor. Greylock and General Catalyst led the company's $75M Series A."
+  },
+  {
+   "id": "k5.founded",
+   "claim": "Parallax: the year it was founded: 2026",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Founded in early 2026 by serial hardware entrepreneur Carl Schoeller"
+  },
+  {
+   "id": "k5.place",
+   "claim": "Parallax: where its head office is: California; the page names no city",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax is currently building its manufacturing headquarters in California."
+  },
+  {
+   "id": "k5.now",
+   "claim": "Parallax: where it stands: Building its factory; it aimed to have a first prototype turning by the end of the year. (as of 2026-09-24)",
+   "url": "https://eclipse.capital/blog/building-turbines-on-ai-timelines",
+   "said": "Parallax aims to have its first prototype up and spinning by the end of the year"
+  },
+  {
+   "id": "c4.role",
+   "claim": "Exowatt: what it does in the niche: Makes a factory-built unit that stores the sun's heat and gives electricity day and night, so that a data center can stand where the grid does not reach. (as of 2026-12-24)",
+   "url": "https://www.atomic.vc/",
+   "said": "Exowatt’s P3 is a modular, factory-built in the U.S. power unit that captures the sun’s heat, stores it in a thermal battery, and delivers electricity on demand, 24 hours a day. Its software runs thousands of units as a single power plant, so data centers can deploy anywhere, even where the grid can’t reach."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Exowatt: is Private, today",
+   "url": "https://www.atomic.vc/",
+   "said": "Investors Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist, & other great investors"
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Exowatt: its named investors include Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist",
+   "url": "https://www.atomic.vc/",
+   "said": "Investors Atomic, Sam Altman, a16z, Felicis, 8090 Industries, Overmatch Ventures, Protagonist, & other great investors"
+  },
+  {
+   "id": "k22.problem",
+   "claim": "Exowatt: the problem it says it solves: AI needs power that is firm and clean, also where the grid cannot reach. (as of 2026-12-24)",
+   "url": "https://www.atomic.vc/",
+   "said": "We created Exowatt to power the AI era with firm, clean energy. ... so data centers can deploy anywhere, even where the grid can’t reach."
+  },
+  {
+   "id": "k22.solution",
+   "claim": "Exowatt: what it sells or builds: A factory-built unit that gathers the sun's heat, stores it in a heat battery and gives electricity day and night; software runs thousands of units as one plant. (as of 2026-12-24)",
+   "url": "https://www.atomic.vc/",
+   "said": "Exowatt’s P3 is a modular, factory-built in the U.S. power unit that captures the sun’s heat, stores it in a thermal battery, and delivers electricity on demand, 24 hours a day. Its software runs thousands of units as a single power plant"
+  },
+  {
+   "id": "k22.founders",
+   "claim": "Exowatt: its founders: Hannan Parvizian, with the fund Atomic",
+   "url": "https://www.atomic.vc/",
+   "said": "Hannan Parvizian, Co-Founder and CEO of Exowatt ... Hannan moved to Miami from the Bay Area to build Exowatt with Atomic."
+  },
+  {
+   "id": "k22.background",
+   "claim": "Exowatt: what its founders did before: Hannan Parvizian worked at Tesla, General Electric and Siemens, and founded and sold Volansi, a maker of delivery drones.",
+   "url": "https://www.atomic.vc/",
+   "said": "having worked at Tesla, General Electric, and Siemens. Previously, Hannan founded and sold a company specializing in advanced delivery drones, Volansi."
+  },
+  {
+   "id": "k42.problem",
+   "claim": "Rune: the problem it says it solves: Solar and wind farms make power that the grid cannot take, while computing needs more and more of it.",
+   "url": "https://lowercarbon.com/company/rune-energy/",
+   "said": "Solar and wind farms make more energy than the grid can handle. This surplus just goes to waste, even as the energy needs of computing are blowing up."
+  },
+  {
+   "id": "k42.founders",
+   "claim": "Rune: its founders: William Layden and Varun Palivela",
+   "url": "https://lowercarbon.com/company/rune-energy/",
+   "said": "WILLIAM LAYDEN CO-FOUNDER & CEO ... VARUN PALIVELA CO-FOUNDER & CTO"
+  },
+  {
+   "id": "k42.founded",
+   "claim": "Rune: the year it was founded: 2023",
+   "url": "https://lowercarbon.com/company/rune-energy/",
+   "said": "Founded: 2023"
+  },
+  {
+   "id": "k42.background",
+   "claim": "Rune: what its founders did before: William Layden led SoftBank Energy's work on datacenters run on clean power; Varun Palivela designed chips at Qualcomm, Nuvia and Arm.",
+   "url": "https://lowercarbon.com/company/rune-energy/",
+   "said": "Prior to Rune, William led development of SoftBank Energy’s clean power data center model ... leading firms including Qualcomm, Nuvia, and Arm"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Mechademy: what it does in the niche: Watches gas turbines and engines from afar and tells their owners what is failing; its page names oil, gas and power plants and no datacenter. (as of 2026-12-24)",
+   "url": "https://www.mechademy.com/",
+   "said": "Remote monitoring and diagnostics for turbines, compressors and engines in LNG, midstream and upstream. ... Operations and Maintenance teams at LNG, Upstream, Midstream and PowerGen facilities use Mechademy’s predictive and prescriptive analytics platform ... Engineers in Mechademy's Remote Diagnostics Lab validate each diagnosis"
+  },
+  {
+   "id": "k6.problem",
+   "claim": "Mechademy: the problem it says it solves: Turbines and engines fail with no spare beside them, and each stop costs dear. (as of 2026-12-24)",
+   "url": "https://www.mechademy.com/",
+   "said": "early detection alerts to enhance the performance and reliability of your unspared equipment in the oil and gas industry and avoid unplanned downtime losses"
+  },
+  {
+   "id": "k6.solution",
+   "claim": "Mechademy: what it sells or builds: Software and a staffed watch room that read the sensors of gas turbines and engines and say what is failing and what to do. Its page speaks of oil, gas and power plants and names no datacenter. (as of 2026-12-24)",
+   "url": "https://www.mechademy.com/",
+   "said": "Remote monitoring and diagnostics for turbines, compressors and engines in LNG, midstream and upstream. ... Operations and Maintenance teams at LNG, Upstream, Midstream and PowerGen facilities use Mechademy’s predictive and prescriptive analytics platform ... Engineers in Mechademy's Remote Diagnostics Lab validate each diagnosis"
+  },
+  {
+   "id": "k6.now",
+   "claim": "Mechademy: where it stands: It says it watches more than 1 gigawatt of machines. (as of 2026-12-24)",
+   "url": "https://www.mechademy.com/",
+   "said": "> 1 gigawatt Driver Power monitored, analyzed, and maintained by the Remote Monitoring Lab in Turbomechanica"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-10-01: Antora Energy announced a 5.8 gigawatt-hour heat battery for a biofuel plant in Pratt, Kansas, an industrial site and not a datacenter.",
+   "url": "https://www.antora.com/insights/pratt",
+   "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. Once complete, the project will be one of the largest battery storage systems in the world"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Antora Energy announced a 5.8 gigawatt-hour heat battery for a biofuel plant in Pratt, Kansas, an industrial site and not a datacenter.\" is still open as of 2026-10-01: The project is announced and not complete.",
+   "url": "https://www.antora.com/insights/pratt",
+   "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas. Once complete, the project will be one of the largest battery storage systems in the world"
+  },
+  {
+   "id": "k15.now",
+   "claim": "Antora Energy: where it stands: Announced a 5.8 gigawatt-hour heat battery at a biofuel plant in Pratt, Kansas: an industrial site, not a datacenter. (as of 2026-10-01)",
+   "url": "https://www.antora.com/insights/pratt",
+   "said": "today announced a 5.8 gigawatt-hour, multi-day thermal energy storage project at Pratt Energy's biorefinery in Pratt, Kansas."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-11-19: Radiant announced a new headquarters and factory in El Segundo, California, where it will put together its first reactors for sale, beside its campus in Oak Ridge, Tennessee.",
+   "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+   "said": "The expansion includes a new headquarters and manufacturing facility in El Segundo, California - where Radiant will assemble its first commercial reactors for delivery beginning in 2028 - coupled with the continued development of its 81-acre campus in Oak Ridge, Tennessee"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Radiant announced a new headquarters and factory in El Segundo, California, where it will put together its first reactors for sale, beside its campus in Oak Ridge, Tennessee.\" is still open as of 2026-11-19: The first deliveries are planned to begin in 2028.",
+   "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+   "said": "The expansion includes a new headquarters and manufacturing facility in El Segundo, California - where Radiant will assemble its first commercial reactors for delivery beginning in 2028"
+  },
+  {
+   "id": "k23.place",
+   "claim": "Radiant: where its head office is: El Segundo, California (as of 2026-11-19)",
+   "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+   "said": "The expansion includes a new headquarters and manufacturing facility in El Segundo, California"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-12-17: Valar Atomics said the Department of Energy authorized unrestricted operation of Ward 250, whose electricity now runs an AI model on one NVIDIA DGX Spark computer.",
+   "url": "https://www.valaratomics.com/docs/Valar-Atomics-Cleared-for-Unrestricted-Operations-Now-Powering-a-Large-Language-Model",
+   "said": "Valar Atomics has received authorization from the U.S. Department of Energy to conduct unrestricted operations within the reactor’s approved safety basis. ... Electricity generated by Ward 250 is now powering NVIDIA’s open-source Nemotron 3.5 Lightning large language model, hosted locally on an NVIDIA DGX Spark"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Valar Atomics said the Department of Energy authorized unrestricted operation of Ward 250, whose electricity now runs an AI model on one NVIDIA DGX Spark computer.\" is still open as of 2026-12-17: A real load is still to come: the company says it is exploring a 30 MW AI datacenter in Utah.",
+   "url": "https://www.valaratomics.com/docs/Valar-Atomics-Cleared-for-Unrestricted-Operations-Now-Powering-a-Large-Language-Model",
+   "said": "exploring the development of a 30 MW waterless AI factory in Utah"
+  },
+  {
+   "id": "k24.now",
+   "claim": "Valar Atomics: where it stands: The Department of Energy cleared Ward 250 for unrestricted operation within its safety basis, and its electricity runs an AI model on one desktop computer: a demonstration, not a datacenter. (as of 2026-12-17)",
+   "url": "https://www.valaratomics.com/docs/Valar-Atomics-Cleared-for-Unrestricted-Operations-Now-Powering-a-Large-Language-Model",
+   "said": "Valar Atomics has received authorization from the U.S. Department of Energy to conduct unrestricted operations within the reactor’s approved safety basis. ... Electricity generated by Ward 250 is now powering NVIDIA’s open-source Nemotron 3.5 Lightning large language model, hosted locally on an NVIDIA DGX Spark"
+  },
+  {
+   "id": "k10.place",
+   "claim": "Heron Power: where its head office is: Scotts Valley, California",
+   "url": "https://heronpower.com/company/about",
+   "said": "Scotts Valley ... Headquarters ... Our engineering and commercial home base, where we prototype and test our products."
+  },
+  {
+   "id": "k10.background",
+   "claim": "Heron Power: what its founders did before: Drew Baglino, the founder, spent 18 years at Tesla and ran its powertrain and energy work from 2019 to 2024.",
+   "url": "https://heronpower.com/company/about",
+   "said": "Drew Baglino is founder and CEO of Heron. He spent 18 years at Tesla ... As SVP of Powertrain and Energy from 2019 to 2024"
+  },
+  {
+   "id": "k14.buys",
+   "claim": "Peak Energy: what the last round is for: More factory capacity, for commercial deliveries that begin in 2027, and a pilot. (as of 2026-11-24)",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "The additional capital will accelerate manufacturing capacity to meet growing customer demand and support commercial deployments beginning in 2027. ... The new investment will accelerate the company's manufacturing buildout and support a pilot project"
+  },
+  {
+   "id": "k14.now",
+   "claim": "Peak Energy: where it stands: It says it holds more than USD 2.5 billion of customer agreements. (as of 2026-11-24)",
+   "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+   "said": "With more than $2.5 billion in customer agreements and growing commercial momentum"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Fluxco: is Private, today",
+   "url": "https://www.congruentvc.com/portfolio/fluxco",
+   "said": "FluxCo is building a marketplace for power distribution equipment"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Fluxco: its named investors include Congruent Ventures",
+   "url": "https://www.congruentvc.com/portfolio/fluxco",
+   "said": "FluxCo is building a marketplace for power distribution equipment"
+  },
+  {
+   "id": "k30.priced",
+   "claim": "Emerald AI: what a round or a sale valued it at: USD 1.05 billion, by its Series A (as of 2026-08-25)",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "at a valuation of $1.05 billion"
+  },
+  {
+   "id": "k30.buys",
+   "claim": "Emerald AI: what the last round is for: To put its software to work worldwide with AI firms, datacenter operators and utilities. (as of 2026-08-25)",
+   "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+   "said": "The company will use the new capital to scale commercial deployments worldwide with its customers, which include leading AI firms, data center operators, and electric power utilities."
+  },
+  {
+   "id": "k33.background",
+   "claim": "Verse: what its founders did before: Seyed Madaeni was digital chief at Fluence, the battery firm, and before that chief executive of AMS.",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "Before founding Verse, he was Chief Digital Officer at Fluence ... Before that, he was CEO of AMS"
+  },
+  {
+   "id": "k33.buys",
+   "claim": "Verse: what the last round is for: To develop its product, bring on more than 100 sites within 12 months and manage more batteries. (as of 2026-06-18)",
+   "url": "https://www.norrsken.vc/news/verse",
+   "said": "The funding will support continued product development and deployment as the company scales to meet growing demand, onboard more than 100 additional sites over the next 12 months, and expand the battery capacity managed through its platform."
+  },
+  {
+   "id": "k12.priced",
+   "claim": "Skeleton Technologies: what a round or a sale valued it at: More than USD 1 billion, by the investment that Siemens led (as of 2026-10-14)",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "today announced a strategic investment from Siemens, bringing Skeleton’s valuation to more than $1 billion."
+  },
+  {
+   "id": "k12.buys",
+   "claim": "Skeleton Technologies: what the last round is for: More making and research in the United States, for the largest datacenter owners. (as of 2026-10-14)",
+   "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+   "said": "The investment will primarily accelerate the expansion of Skeleton’s US manufacturing footprint and R&D activities in Silicon Valley to meet growing demand from hyperscalers for AI data-center power systems."
+  },
+  {
+   "id": "k21.background",
+   "claim": "Form Energy: what its founders did before: Mateo Jaramillo ran Tesla's drivetrain business and led the creation of its energy storage group.",
+   "url": "https://engineventures.com/companies/form-energy",
+   "said": "Mateo Jaramillo-a former Tesla executive who initially ran the company’s drivetrain business before leading the creation of Tesla’s Energy Storage group."
+  },
+  {
+   "id": "k10.now",
+   "claim": "Heron Power: where it stands: Intersect reserved 1.5 GW of its output, from the factory it plans in Morgan Hill, California, for delivery from 2028. (as of 2026-11-12)",
+   "url": "https://heronpower.com/news-stories/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar",
+   "said": "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement. Heron will build the units at Heron Factory One in Morgan Hill, California, with deliveries planned to begin in 2028."
+  },
+  {
+   "id": "k41.background",
+   "claim": "Crusoe: what its founders did before: Chase Lochmiller was a partner at Polychain Capital, a crypto fund; Cully Cavness was a finance vice president at an oil company.",
+   "url": "https://lowercarbon.com/company/crusoe/",
+   "said": "CHASE LOCHMILLER CEO & CO-FOUNDER Chase was previously a GP at Polychain Capital ... CULLY CAVNESS PRESIDENT & CO-FOUNDER Cully was previously VP of Finance at an oil exploration and production company."
+  },
+  {
+   "id": "k23.buys",
+   "claim": "Radiant: what the last round is for: To get ready to sell, as it prepares to break ground on its R-50 factory in Oak Ridge, Tennessee. (as of 2025-12-17)",
+   "url": "https://radiantnuclear.com/news/series-d-announcement",
+   "said": "will support the scaling of commercialization efforts as Radiant prepares to break ground early next year on its recently announced R-50 factory in Oak Ridge, Tennessee."
+  },
+  {
+   "id": "k35.raised",
+   "claim": "ThinkLabs AI: the money it says it has raised: USD 28 million, its Series A (as of 2026-12-24)",
+   "url": "https://thinklabs.ai/about",
+   "said": "Energy Impact Partners led our $28 million Series A, with participation from NVentures, NVIDIA's venture capital arm, and Edison International."
+  },
+  {
+   "id": "k4.buys",
+   "claim": "VoltaGrid: what the last round is for: To put its on-site power plants to work faster, for data centers, microgrids and industry. (as of 2026-05-11)",
+   "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+   "said": "Proceeds of the capital raise will be used to accelerate deployment of VoltaGrid's behind-the-meter power generation solutions for data centers, microgrids, and industrial applications."
+  },
+  {
+   "id": "k25.now",
+   "claim": "Aalo Atomics: where it stands: Its test reactor went critical on 4 July 2026; a second one, meant to make 10 MW of electricity for a data center beside it, is due in 2027. (as of 2026-07-04)",
+   "url": "https://www.aalo.com/post/aalo-achieves-first-criticality",
+   "said": "On July 4, 2026 at 12:20 a.m. MT, we brought a commercial-scale advanced reactor to criticality ... The new reactor will produce 10 MWe of electricity and power an on-site data center in 2027."
+  },
+  {
+   "id": "k9.solution",
+   "claim": "Amphiform: what it sells or builds: A fuel cell whose catalyst is grown one atomic layer at a time, to stand beside the racks and run on natural gas, methanol or hydrogen. It is at the laboratory stage: its claim of up to 85% cheaper is not a test result. (as of 2026-12-24)",
+   "url": "https://www.amphiform.com/",
+   "said": "We grow it one atomic layer at a time with atomic layer deposition ... Up to 85% cheaper ... Modular fuel cells deployed block by block beside the racks ... Natural gas ... Methanol ... Hydrogen"
+  },
+  {
+   "id": "k15.buys",
+   "claim": "Antora Energy: what the last round is for: Large projects across the country and a second American factory hub. (as of 2026-07-30)",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "The round will accelerate the deployment of large-scale projects across the country, enable Antora to expand production and establish a second U.S. manufacturing hub, and further strengthen the company’s domestic supply chain."
+  },
+  {
+   "id": "k29.now",
+   "claim": "Blue Energy: where it stands: Its release of 17 December expects first gas power in 2028 and first nuclear power in 2030, two years sooner than its own release of 9 December. (as of 2026-12-17)",
+   "url": "https://www.blueenergy.co/news/blue-energy-becomes-first-gas-to-nuclear-platform-accepted-into-institute-of-nuclear-power-operations",
+   "said": "First gas power is expected in 2028 and first nuclear power in 2030."
+  },
+  {
+   "id": "k34.now",
+   "claim": "Camus Energy: where it stands: PPL, a utility company, widened its work with Camus to flexible grid connections, for data centers among others. (as of 2026-12-15)",
+   "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+   "said": "announced an expansion of its partnership with PPL Corporation (NYSE: PPL), a leading U.S. energy company, to include flexible interconnection capabilities designed to help utilities accommodate growing electricity demand, including from data centers"
+  },
+  {
+   "id": "k16.background",
+   "claim": "Critical Loop: what its founders did before: Bala Ramamurthy led development of the crewed Falcon 9 rocket at SpaceX; Andrew Grinalds began at Andreessen Horowitz; Lydia Maher worked at Palantir.",
+   "url": "https://www.criticalloop.com/team",
+   "said": "Bala served as a key leader at SpaceX, where he led the development of the human-rated Falcon 9 rocket ... Andrew started his career on the deal team at Andreessen Horowitz ... Prior to founding Critical Loop, she led high-impact initiatives at Palantir"
+  },
+  {
+   "id": "k27.now",
+   "claim": "Deployable Energy: where it stands: Its full-power test at Idaho National Laboratory is now targeted for 2028, a year later than its release of October said. (as of 2026-12-11)",
+   "url": "https://www.deployable.energy/blog/post/deployable-energy-selected-for-7-87-million-texas-advanced-nuclear-energy-grant",
+   "said": "its selection to conduct a full-power reactor demonstration at Idaho National Laboratory’s Demonstration of Microreactor Experiments (DOME) facility, targeted for 2028."
+  },
+  {
+   "id": "k17.now",
+   "claim": "DG Matrix: where it stands: Showed a skid-mounted power unit for modular datacenters, built from one solid-state transformer block; no order is named. (as of 2026-10-13)",
+   "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+   "said": "A new solid-state transformer building block and real-time power-fabric software connect a single SST cell to a complete, skid-mounted power solution for modular datacenters."
+  },
+  {
+   "id": "k8.buys",
+   "claim": "Teragen Energy: what the last round is for: To go from prototypes to its first paid pilot projects. (as of 2026-08-26)",
+   "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+   "said": "This funding will advance Teragen Energy's fuel cell technology from prototypes toward its first commercial pilot projects."
+  },
+  {
+   "id": "k31.background",
+   "claim": "Giga Energy: what its founders did before: Brent Whitehead and Matt Lohstroh were students at Texas A&M when they welded their first data centers in 2019.",
+   "url": "https://www.gigaenergy.com/about",
+   "said": "In 2019, Brent Whitehead and Matt Lohstroh were Texas A&M students welding their first data centers."
+  },
+  {
+   "id": "k28.now",
+   "claim": "Kairos Power: where it stands: Reserved factory slots at Omterra, once Siemens Energy, for the steam turbine of its Hermes 2 plant in Oak Ridge, Tennessee. (as of 2026-12-17)",
+   "url": "https://www.kairospower.com/updates/kairos-power-and-omterra-sign-binding-agreement-for-hermes-2-steam-turbine-generator-package",
+   "said": "the signing of a slot reservation agreement with Omterra, (formerly Siemens Energy) that reserves engineering and manufacturing capacity for Kairos Power’s Hermes 2 plant in Oak Ridge, Tennessee."
+  },
+  {
+   "id": "k26.buys",
+   "claim": "Last Energy: what the last round is for: To see its pilot reactor for the Department of Energy through, and then to sell power plants. (as of 2025-12-16)",
+   "url": "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c",
+   "said": "We believe this financing will fully capitalize us through our DOE pilot project and position us to transition into commercialization of our production power plants"
+  },
+  {
+   "id": "k3.background",
+   "claim": "Mainspring Energy: what its founders did before: Tom Linebarger, its chief executive and not a founder, was chairman and chief executive of Cummins, the engine maker. (as of 2026-06-10)",
+   "url": "https://www.mainspringenergy.com/news/mainspring-energy-appoints-tom-linebarger-ceo-shannon-miller-president",
+   "said": "former Chairman and CEO of Cummins, Inc."
+  },
+  {
+   "id": "k3.buys",
+   "claim": "Mainspring Energy: what the last round is for: To expand its linear generator business: that is what its page says of the Series F, the last round a page of its own tells. (as of 2025-04-14)",
+   "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+   "said": "Mainspring Energy Inc. announced today that it has secured $258 Million in a Series F financing round to expand the company’s linear generator power business"
+  },
+  {
+   "id": "k36.background",
+   "claim": "Paces: what its founders did before: James McWalter was the first employee of an AI startup that Google bought; Charles Bai led AI efficiency at Meta.",
+   "url": "https://www.paces.com/about",
+   "said": "Our founders, James McWalter and Charles Bai, have built multiple data-intensive software companies. James was employee #1 at a Google-acquired AI startup, Charles led AI efficiency and sustainability at Meta."
+  },
+  {
+   "id": "k11.buys",
+   "claim": "Redwood Materials: what the last round is for: To speed up its energy storage business and strengthen its recycling and minerals business. (as of 2026-01-28)",
+   "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+   "said": "This capital will accelerate our energy storage platform while continuing to strengthen our integrated recycling and critical minerals business."
+  },
+  {
+   "id": "k38.now",
+   "claim": "Cardinal Data Power: where it stands: A letter of intent, not a contract, for a first datacenter of 750 MW in West Texas, with gas engines reserved from a maker it does not name.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+   "said": "the Company has entered into a letter of intent for a 750 MW Phase I data center campus. CDP has reserved supply of reciprocating engine generation capacity and services from a leading OEM"
+  },
+  {
+   "id": "k20.now",
+   "claim": "TAR: where it stands: Its pilot plant stands in West Texas; the page names no customer. (as of 2026-12-24)",
+   "url": "https://www.tar.com/",
+   "said": "Our pilot facility in West Texas"
+  },
+  {
+   "id": "k8.background",
+   "claim": "Teragen Energy: what its founders did before: Joshua Persky, the technology chief, has made fuel cell products for over 20 years; the page names no earlier firm.",
+   "url": "https://www.teragenenergy.com/about",
+   "said": "Joshua Persky CTO and Co-Founder With over 20 years in product engineering, prototyping, and manufacturing scale-up, Joshua has built multiple fuel cell products and the teams behind them."
+  },
+  {
+   "id": "k24.buys",
+   "claim": "Valar Atomics: what the last round is for: To go from showing that one reactor works to making them in fleets. (as of 2026-08-04)",
+   "url": "https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia",
+   "said": "Valar will transition from demonstrating the operability of an integrated reactor system to producing fleets of them en masse."
+  },
+  {
+   "id": "k1.now",
+   "claim": "Arbor Energy: where it stands: Its investor Voyager's page, undated, repeats a news summary that GridMarket ordered turbines for up to 5 gigawatts for data centers; no page of either company could be read. (as of 2026-12-24)",
+   "url": "https://www.voyagervc.com/portfolio",
+   "said": "Arbor's rocket-derived Halcyon turbines secured a multibillion-dollar order from GridMarket to supply up to 5 gigawatts of power for data centers, burning biomass or natural gas with carbon capture."
+  }
+ ]
+}

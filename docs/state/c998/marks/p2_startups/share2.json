@@ -1,0 +1,456 @@
+{
+ "share": 2,
+ "question": null,
+ "cells": [
+  {
+   "id": "c3.role",
+   "claim": "Amphiform: what it does in the niche: Developing a fuel cell with a catalyst grown one atomic layer at a time, first for AI data centers; it is at the laboratory stage. (as of 2026-05-14)",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "hybrid materials, assembled atomic layer by atomic layer ... Demand is most urgent in AI data centres, where build-out is outpacing grid expansion and alternatives. This is where Amphiform will deploy first. ... currently building its research lab in Oxford"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Amphiform: is Private, today",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Amphiform: its named investors include General Catalyst, Main Object, Thomas Wolf, Charlie Songhurst",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Amphiform: its latest funding round is pre-seed, USD 5.5 million, 2026-05-14, from General Catalyst led, with Main Object, Thomas Wolf and Charlie Songhurst",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-05-14: Amphiform, a firm founded by an Oxford student in 2026, raised USD 5.5 million for a new fuel cell catalyst, with AI data centers as its first market.",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "has closed a $5.5M pre-seed round led by General Catalyst ... Amphiform was founded by New College masters student Grisha Sheldunov in 2026 ... This is where Amphiform will deploy first."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Amphiform, a firm founded by an Oxford student in 2026, raised USD 5.5 million for a new fuel cell catalyst, with AI data centers as its first market.\" is done, and nothing later changed it: The round is closed; the firm was still building its laboratory.",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "currently building its research lab in Oxford"
+  },
+  {
+   "id": "k9.problem",
+   "claim": "Amphiform: the problem it says it solves: Most of the costly catalyst in a fuel cell does no work, so fuel cells are heavy and weak; and AI data centers are being built faster than the grid can grow. (as of 2026-05-14)",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "Today’s fuel cells are heavy and underpowered. ... Most of the “deep” expensive catalyst is never used. ... Demand is most urgent in AI data centres, where build-out is outpacing grid expansion and alternatives."
+  },
+  {
+   "id": "k9.founders",
+   "claim": "Amphiform: its founders: Grisha Sheldunov",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "Amphiform was founded by New College masters student Grisha Sheldunov in 2026"
+  },
+  {
+   "id": "k9.raised",
+   "claim": "Amphiform: the money it says it has raised: USD 5.5 million, a pre-seed round (as of 2026-05-14)",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "has closed a $5.5M pre-seed round led by General Catalyst, co-led by Main Object and with Thomas Wolf, Charlie Songhurst and other angel investors participating."
+  },
+  {
+   "id": "k9.founded",
+   "claim": "Amphiform: the year it was founded: 2026",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "Amphiform was founded by New College masters student Grisha Sheldunov in 2026"
+  },
+  {
+   "id": "k9.place",
+   "claim": "Amphiform: where its head office is: Oxford, England",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "Sheldunov's Oxford-based startup"
+  },
+  {
+   "id": "k9.background",
+   "claim": "Amphiform: what its founders did before: Its founder was a master's student at New College, Oxford.",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "Amphiform was founded by New College masters student Grisha Sheldunov in 2026"
+  },
+  {
+   "id": "k9.now",
+   "claim": "Amphiform: where it stands: Building its research laboratory in Oxford; no unit is sold. (as of 2026-05-14)",
+   "url": "https://www.new.ox.ac.uk/node/4010",
+   "said": "currently building its research lab in Oxford"
+  },
+  {
+   "id": "c6.role",
+   "claim": "Equiptra: what it does in the niche: Runs a resale platform for surplus high-voltage transformers and circuit breakers; it does not list turbines or engines. (as of 2026-12-24)",
+   "url": "https://www.equiptra.com/about",
+   "said": "Equiptra is a transaction platform for verified buyers and sellers of surplus and in-process energy equipment, starting with high voltage transformers and circuit breakers. We source real inventory from equipment owners, verify every listing and every counterparty, build the data rooms, and manage the transaction from listing to close."
+  },
+  {
+   "id": "k39.problem",
+   "claim": "Equiptra: the problem it says it solves: New high-voltage transformers and breakers take years to build, while finished ones stand idle in other firms' yards. (as of 2026-12-24)",
+   "url": "https://www.equiptra.com/about",
+   "said": "new high voltage transformers and breakers take years to build while finished equipment sits idle."
+  },
+  {
+   "id": "k39.solution",
+   "claim": "Equiptra: what it sells or builds: A resale platform for surplus transformers and circuit breakers: it checks the machine, the papers and both parties, and runs the sale to its close. It does not list turbines or engines. (as of 2026-12-24)",
+   "url": "https://www.equiptra.com/about",
+   "said": "Equiptra is a transaction platform for verified buyers and sellers of surplus and in-process energy equipment, starting with high voltage transformers and circuit breakers. We source real inventory from equipment owners, verify every listing and every counterparty, build the data rooms, and manage the transaction from listing to close."
+  },
+  {
+   "id": "k39.founders",
+   "claim": "Equiptra: its founders: Evan McCausland and Ben Combs",
+   "url": "https://www.equiptra.com/about",
+   "said": "Evan McCausland Co-founder ... Ben Combs Co-founder"
+  },
+  {
+   "id": "k39.founded",
+   "claim": "Equiptra: the year it was founded: 2026",
+   "url": "https://www.equiptra.com/about",
+   "said": "Prior to forming Equiptra in 2026"
+  },
+  {
+   "id": "k39.background",
+   "claim": "Equiptra: what its founders did before: Evan McCausland spent 7 years at Ørsted, where he sold surplus transformers; Ben Combs was a vice president at Hexagon Energy and before that at Ørsted.",
+   "url": "https://www.equiptra.com/about",
+   "said": "Evan previously spent 7 years at Ørsted ... divestment of onshore solar projects and 29 surplus high voltage transformers and circuit breakers. ... Ben was the Vice President of Project Execution at Hexagon Energy ... Before that, he served as Senior Director of Engineering at Ørsted Onshore"
+  },
+  {
+   "id": "c5.role",
+   "claim": "Rune: what it does in the niche: Places small data centers at solar plants, wired to the plant's own direct current; it says 80 MW or more is under contract and names no customer. (as of 2026-12-24)",
+   "url": "https://www.rune.energy/",
+   "said": "Bare-metal compute co-located on the DC bus of utility-scale solar. ... Contracted power 80 MW+"
+  },
+  {
+   "id": "c5.status",
+   "claim": "Rune: is Private, today",
+   "url": "https://www.rune.energy/",
+   "said": "Backed by Spark CapitalUnion Square VenturesLowercarbon CapitalActivate CapitalTimeless PartnersCommitted CapitalLogos FundVestas Ventures"
+  },
+  {
+   "id": "c5.owner",
+   "claim": "Rune: its named investors include Spark Capital, Union Square Ventures, Lowercarbon Capital, Activate Capital, Timeless Partners, Committed Capital, Logos Fund, Vestas Ventures",
+   "url": "https://www.rune.energy/",
+   "said": "Backed by Spark CapitalUnion Square VenturesLowercarbon CapitalActivate CapitalTimeless PartnersCommitted CapitalLogos FundVestas Ventures"
+  },
+  {
+   "id": "k42.solution",
+   "claim": "Rune: what it sells or builds: Small data centers placed at solar plants and wired to the plant's own direct current, so that they need no transformer. (as of 2026-12-24)",
+   "url": "https://www.rune.energy/",
+   "said": "Bare-metal compute co-located on the DC bus of utility-scale solar. ... Native 1500V DC on the plant bus ... Power electronics stack, skip transformers"
+  },
+  {
+   "id": "k42.place",
+   "claim": "Rune: where its head office is: Mountain View, California (as of 2026-12-24)",
+   "url": "https://www.rune.energy/",
+   "said": "480 Ellis St, Mountain View, CA 94043"
+  },
+  {
+   "id": "k42.now",
+   "claim": "Rune: where it stands: Its page says 80 MW or more of power is under contract, and names no customer or site. (as of 2026-12-24)",
+   "url": "https://www.rune.energy/",
+   "said": "Contracted power 80 MW+"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-10-22: Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
+   "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+   "said": "with first customer deliveries targeted for mid-2027 and annual production rates of 1GW (25 turbines) by 2028 and 2GW (50 turbines) by 2029. ... Spanning nearly 200,000 square feet across two buildings in Centennial, in the South Denver area, the Superpower Superfactory represents a $150 million investment in new manufacturing capacity."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.\" is still open as of 2026-10-22: The first firing was expected before Thanksgiving; the company's newsroom, read on 24 December 2026, shows no release after this one, so whether it was fired is not told.",
+   "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+   "said": "Published October 22, 2026 ... The next major milestone-firing the turbine for the first time-is expected before Thanksgiving."
+  },
+  {
+   "id": "k2.now",
+   "claim": "Boom Supersonic: where it stands: Its first turbine core is complete; the first firing was expected before Thanksgiving, and its newsroom, read on the day of this card, shows nothing later. (as of 2026-10-22)",
+   "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+   "said": "Boom Supersonic today unveiled its first complete supersonic turbine core ... The next major milestone-firing the turbine for the first time-is expected before Thanksgiving."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-12-09: Giga Energy announced USD 465 million of new financing, part of it an equity round led by CIV, to build data centers on its own powered land; the page does not say how much is equity.",
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Giga Energy announced USD 465 million of new financing, part of it an equity round led by CIV, to build data centers on its own powered land; the page does not say how much is equity.\" is done, and nothing later changed it: The financing is announced; its split between equity and debt is not on the company's page.",
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV"
+  },
+  {
+   "id": "k31.buys",
+   "claim": "Giga Energy: what the last round is for: To develop and build its own AI data centers and to make more of its factory-built parts. The page does not say how much of the money is equity. (as of 2026-12-09)",
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "said": "With this new funding, Giga will accelerate the development and construction of its AI data center portfolio and scale manufacturing capacity of its factory-built infrastructure lines."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Mechademy: is Private, today",
+   "url": "https://www.silvertonpartners.com/portfolio",
+   "said": "Mechademy is transforming reliability for rotating machinery with their flagship platform, Turbomechanica."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Mechademy: its named investors include Silverton Partners",
+   "url": "https://www.silvertonpartners.com/portfolio",
+   "said": "Mechademy is transforming reliability for rotating machinery with their flagship platform, Turbomechanica."
+  },
+  {
+   "id": "k6.place",
+   "claim": "Mechademy: where its head office is: Houston, Texas, as its investor lists it",
+   "url": "https://www.silvertonpartners.com/portfolio",
+   "said": "turning machine intelligence into measurable reliability and performance. Houston, TX"
+  },
+  {
+   "id": "k32.buys",
+   "claim": "GridCARE: what the last round is for: To make faster grid power for AI a trade of its own, by growing its Energize software. (as of 2026-05-15)",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "The new capital will establish Power Acceleration as a new category for delivering power to the Al economy, anchored by continued expansion of GridCARE Energize™"
+  },
+  {
+   "id": "k32.now",
+   "claim": "GridCARE: where it stands: With Portland General Electric it opened a path to over 400 MW in Hillsboro, Oregon, the first 80 MW due in 2026; no page read says that it arrived. (as of 2026-05-15)",
+   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+   "said": "a joint project with Portland General Electric validated the model in a top U.S. data center market - unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Fluxco: what it does in the niche: Runs a marketplace that links buyers of transformers to more than 150 makers around the world. (as of 2026-12-24)",
+   "url": "https://fluxco.com/",
+   "said": "We connect customers to a network of 150+ OEMs around the world"
+  },
+  {
+   "id": "k40.solution",
+   "claim": "Fluxco: what it sells or builds: A marketplace that links buyers of transformers to more than 150 makers around the world. (as of 2026-12-24)",
+   "url": "https://fluxco.com/",
+   "said": "We connect customers to a network of 150+ OEMs around the world"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-07-08: Peak Energy chose Sacramento, California, for a factory to make up to 4 GWh a year of sodium-ion batteries for the grid.",
+   "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+   "said": "today announced it has selected Sacramento, California as the home of its new manufacturing facility, becoming America's first dedicated to grid-scale sodium-ion energy storage systems. The 183,000-square-foot facility will produce up to 4 GWh of battery systems annually"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Peak Energy chose Sacramento, California, for a factory to make up to 4 GWh a year of sodium-ion batteries for the grid.\" is still open as of 2026-07-08: Production was to start in the first quarter of 2027.",
+   "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+   "said": "183,000 sq ft, up to 4 GWh a year, production starting Q1 2027."
+  },
+  {
+   "id": "k7.buys",
+   "claim": "Reverion: what the last round is for: A new plant in Germany able to make 250 megawatts a year, and the scaling of the technology. (as of 2026-09-29)",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "The capital will fund the further scaling of the technology, a new production site in Germany with 250 megawatts of annual manufacturing capacity and up to 800 jobs."
+  },
+  {
+   "id": "k7.now",
+   "claim": "Reverion: where it stands: Seven of its power plants are in regular operation at customers' sites; the page names no datacenter among them. (as of 2026-09-29)",
+   "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+   "said": "Seven power plants are already in regular operation at customer sites."
+  },
+  {
+   "id": "k41.priced",
+   "claim": "Crusoe: what a round or a sale valued it at: USD 30.9 billion after the money, by the first closing of its Series F (as of 2026-09-17)",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation"
+  },
+  {
+   "id": "k41.buys",
+   "claim": "Crusoe: what the last round is for: To grow the work it has and to build AI datacenters of its own. (as of 2026-09-17)",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+   "said": "the additional capital will help Crusoe scale its existing programs and support the build out of its own AI factories"
+  },
+  {
+   "id": "k6.founders",
+   "claim": "Mechademy: its founders: Ruzbeh Homji and Manav Bhargava",
+   "url": "https://www.mechademy.com/about",
+   "said": "Ruzbeh Homji Founder & CEO ... Manav Bhargava Co-Founder & COO"
+  },
+  {
+   "id": "k6.background",
+   "claim": "Mechademy: what its founders did before: Ruzbeh Homji spent over 14 years at Chevron as a specialist in large turbines and compressors.",
+   "url": "https://www.mechademy.com/about",
+   "said": "with over 14 years’ experience with Chevron Corporation as a turbomachinery specialist in the LNG Center of excellence"
+  },
+  {
+   "id": "k13.priced",
+   "claim": "ZincFive: what a round or a sale valued it at: USD 600,000,000, the value of the shares its owners are to get in the merger that would list it (as of 2026-12-08)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "the value of the aggregate consideration to be paid to Legacy ZincFive Securityholders will be $600,000,000"
+  },
+  {
+   "id": "k13.now",
+   "claim": "ZincFive: where it stands: The vote on the merger that would list it is set for 28 December 2026. (as of 2026-12-08)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+   "said": "will be held on December 28, 2026, at 12:00 p.m., Eastern Time"
+  },
+  {
+   "id": "k2.buys",
+   "claim": "Boom Supersonic: what the last round is for: To deliver both its engine and its airliner, in its chief executive's words. (as of 2025-12-09)",
+   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+   "said": "With this financing and our first order for Superpower, Boom is funded to deliver both our engine and our airliner."
+  },
+  {
+   "id": "k40.problem",
+   "claim": "Fluxco: the problem it says it solves: Transformers are one of the biggest bottlenecks of the grid. (as of 2026-12-24)",
+   "url": "https://fluxco.com/careers",
+   "said": "Transformer supply is one of the biggest bottlenecks on the grid today, and we help customers get through it."
+  },
+  {
+   "id": "k1.background",
+   "claim": "Arbor Energy: what its founders did before: Brad Hartwig, the founder, worked on propulsion at SpaceX and Kitty Hawk; Andres Garcia-Clark, the technology chief, was a lead turbomachinery engineer at SpaceX.",
+   "url": "https://lowercarbon.com/company/arbor/",
+   "said": "BRAD HARTWIG CEO & FOUNDER Brad has half a decade of experience in engineering complex propulsion systems, at SpaceX, Kitty Hawk, and USC’s Rocket Propulsion Lab. ANDRES GARCIA-CLARK CTO Andres was a lead turbomachinery engineer for propulsion at SpaceX for 5 years following 12 years working on GE Turbine modules."
+  },
+  {
+   "id": "k14.background",
+   "claim": "Peak Energy: what its founders did before: Landon Mossburg ran Northvolt in North America; Liam O'Connor was operations chief at Zipline, the drone delivery firm.",
+   "url": "https://peakenergy.com/company/about",
+   "said": "Landon is Co-Founder and CEO of Peak. He previously spent five years at Northvolt as President of North America and Chief Automation Officer ... Liam O'Connor ... He previously served as COO at Zipline, where he led global operations and scaled the world’s largest autonomous drone delivery network."
+  },
+  {
+   "id": "k35.background",
+   "claim": "ThinkLabs AI: what its founders did before: Josh Wong founded and led Opus One Solutions, a grid software firm, and ran a grid business at GE Vernova.",
+   "url": "https://thinklabs.ai/",
+   "said": "Josh founded ThinkLabs after more than 20 years in clean tech and grid modernization. He previously founded and led Opus One Solutions, rated the #1 grid DERMS by Guidehouse, and served as General Manager of Grid Orchestration at GE Vernova."
+  },
+  {
+   "id": "k35.now",
+   "claim": "ThinkLabs AI: where it stands: With Duquesne Light it screened connection requests on 6 feeders; the step from base case to screened violations took under 60 seconds. (as of 2026-12-17)",
+   "url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
+   "said": "6 DLC feeders in Phase 1 ... violations in under 60 seconds."
+  },
+  {
+   "id": "k25.background",
+   "claim": "Aalo Atomics: what its founders did before: Matt Loszak founded Humi, a firm he sold; Yasir Arafat led the MARVEL reactor at Idaho National Laboratory and founded Westinghouse's eVinci.",
+   "url": "https://www.aalo.com/company",
+   "said": "Matt Loszak CEO & Cofounder Nuclear engineering & physics degree, founded Humi with a 9-figure exit, YC alum. Yasir Arafat CTO, President, & Cofounder Former Lead of INL’s MARVEL, founded Westinghouse eVinci, 10 years on AP1000 R&D."
+  },
+  {
+   "id": "k19.background",
+   "claim": "Amperesand: what its founders did before: Brian Dow, the chief executive, whom the page does not call a founder, led Tesla's large battery products and was engineering chief at Generac.",
+   "url": "https://www.amperesand.io/about",
+   "said": "Brian Dow Chief Executive Officer Led Tesla's Powerpack and Megapack product lines ... Previously SVP Engineering at Generac"
+  },
+  {
+   "id": "k15.background",
+   "claim": "Antora Energy: what its founders did before: Andrew Ponec founded Dragonfly Systems, a solar power electronics firm that SunPower bought in 2014.",
+   "url": "https://www.antora.com/company",
+   "said": "Prior to founding Antora, Andrew founded the solar energy company Dragonfly Systems. Dragonfly developed and commercialized novel power electronics for utility-scale solar power plants, and was acquired by SunPower in 2014."
+  },
+  {
+   "id": "k29.background",
+   "claim": "Blue Energy: what its founders did before: Jake Jurewicz co-founded Entropy Power, a developer of loads placed beside power plants; Matt Slotkin co-founded Vowel, bought by Zapier.",
+   "url": "https://www.blueenergy.co/about",
+   "said": "He previously co-founded Entropy Power, a developer of behind-the-meter co-located industrial loads at wholesale generators ... Matt previously co-founded Vowel, a venture-backed AI/video company acquired by Zapier."
+  },
+  {
+   "id": "k34.background",
+   "claim": "Camus Energy: what its founders did before: Astrid Atkinson was a senior director of software engineering at Google.",
+   "url": "https://www.camus.energy/company",
+   "said": "Astrid Atkinson CEO ... Prior to founding Camus, she was a Senior Director of Software Engineering at Google."
+  },
+  {
+   "id": "k16.now",
+   "claim": "Critical Loop: where it stands: Its first large unit goes to an industrial campus in Southern California, 25 megawatts; the tenant is a manufacturer, not a datacenter. (as of 2026-10-27)",
+   "url": "https://www.criticalloop.com/news/blog/critical-loop-debuts-clb-5100-power-system-with-25-mw-srg-commercial-deployment",
+   "said": "The launch debuts with a 25 megawatt hybrid microgrid deployment across a SRG COMMERCIAL (SRG) campus in Southern California ... SRG’s tenant, an advanced manufacturer operating under an early 2027 deadline"
+  },
+  {
+   "id": "k41.now",
+   "claim": "Crusoe: where it stands: It says it has more than 6 GW under contract and over 40 GW in its pipeline, on the day it told that its Wyoming site was sold. (as of 2026-11-06)",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+   "said": "With more than 6 GW contracted and over 40 GW in our pipeline"
+  },
+  {
+   "id": "k17.background",
+   "claim": "DG Matrix: what its founders did before: Haroon Inam was technology chief of Smart Wires, a grid equipment firm, through its listing.",
+   "url": "https://www.dgmatrix.com/about",
+   "said": "Haroon Inam Co-Founder & Chief Executive Officer As Smart Wires CTO built product from zero to $60M+ rev & IPO"
+  },
+  {
+   "id": "k30.background",
+   "claim": "Emerald AI: what its founders did before: Varun Sivaram was an energy executive at a Fortune 500 company and a senior American diplomat; the page names neither post.",
+   "url": "https://www.emerald.ai/company",
+   "said": "Dr. Varun Sivaram CEO and Founder A former Fortune 500 C-suite energy executive, senior U.S. diplomat, Rhodes Scholar, physicist"
+  },
+  {
+   "id": "k39.now",
+   "claim": "Equiptra: where it stands: It says it has closed more than USD 100 million of deals in the last 18 months, a span that begins before the year its page gives for its forming. (as of 2026-12-24)",
+   "url": "https://www.equiptra.com/",
+   "said": "$100M+ in transactions closed in the last 18 months"
+  },
+  {
+   "id": "k31.now",
+   "claim": "Giga Energy: where it stands: A 10-year lease of USD 1 billion on Project Clay, a 60 MW datacenter in Hunt County, Texas, due in spring 2027. (as of 2026-11-17)",
+   "url": "https://www.gigaenergy.com/news/giga-news-hunt-county-deal",
+   "said": "Giga Energy Inks 10-Year, $1B Lease on Project Clay, a 60MW AI Data Center in Hunt County, TX ... The data center campus will be ready for service in spring 2027."
+  },
+  {
+   "id": "k26.background",
+   "claim": "Last Energy: what its founders did before: Bret Kugelmass founded the Energy Impact Center, a research institute, in 2017.",
+   "url": "https://www.lastenergy.com/about",
+   "said": "2017 Bret Kugelmass founded the Energy Impact Center (EIC), a research institute with a mission to identify the most scalable path to unlocking affordable clean energy."
+  },
+  {
+   "id": "k26.now",
+   "claim": "Last Energy: where it stands: Texas chose it for a grant of up to USD 7.87 million toward early work on a plant proposed in Caldwell County. (as of 2026-12-10)",
+   "url": "https://www.lastenergy.com/news-press/last-energy-awarded-up-to-7-87-million-through-texas-advanced-nuclear-development-fund",
+   "said": "it has been selected for a grant of up to $7.87 million in the first round of Texas Advanced Nuclear Development Fund (TANDF) awards. ... will support pre-construction activity for a proposed project in Caldwell County, Texas."
+  },
+  {
+   "id": "k3.now",
+   "claim": "Mainspring Energy: where it stands: American Electric Power, a utility, bought a first 190 MW, for delivery from 2027, under an agreement for up to 1.6 GW through 2034. (as of 2026-10-13)",
+   "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+   "said": "to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027."
+  },
+  {
+   "id": "k18.now",
+   "claim": "ON.energy: where it stands: Partner of Crusoe to deploy 5 gigawatts of battery backup at several campuses, with start-up of the first from 2026 into 2027. (as of 2026-07-21)",
+   "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+   "said": "deploying 5 gigawatts of AI UPS™ technology across multiple hyperscale campuses. Commissioning will commence in 2026 and extend into 2027."
+  },
+  {
+   "id": "k23.now",
+   "claim": "Radiant: where it stands: Its Kaleidos reactor went critical at Idaho National Laboratory; a run of 150 hours at full power comes next, and customer deliveries are planned for 2028. (as of 2026-12-16)",
+   "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+   "said": "The same unit that achieved criticality will be taken to full power and run for 150 hours without operator intervention, with customer deliveries planned in 2028 ... its Kaleidos microreactor has achieved first criticality at the National Reactor Innovation Center’s Demonstration of Microreactor Experiments (DOME) facility at Idaho National Laboratory (INL)."
+  },
+  {
+   "id": "k11.now",
+   "claim": "Redwood Materials: where it stands: Its 12 MW, 63 MWh plant of used car batteries and solar for Crusoe was available 99.2% of the time over its first seven months. (as of 2026-12-16)",
+   "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+   "said": "In March, our microgrid with Crusoe reached 99.2% operational availability over its first seven months ... The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs to deliver around the clock power to Crusoe Spark modular data centers."
+  },
+  {
+   "id": "k37.now",
+   "claim": "Splight: where it stands: It says its software runs on 4 GW of generation in commercial use; the page does not say how much of that is in the United States. (as of 2026-12-24)",
+   "url": "https://www.splight.com/",
+   "said": "4 GW Generation capacity with Splight DCM deployed in live commercial environments"
+  },
+  {
+   "id": "k20.priced",
+   "claim": "TAR: what a round or a sale valued it at: USD 1 billion, by the Series A: a press headline that its own news page lists, not a figure in its own words (as of 2026-12-24)",
+   "url": "https://www.tar.com/news",
+   "said": "TAR raises $120m at a $1bn valuation to build off-grid power for AI"
+  },
+  {
+   "id": "k8.now",
+   "claim": "Teragen Energy: where it stands: Named an advisory board of seven; no customer is named. (as of 2026-09-15)",
+   "url": "https://www.teragenenergy.com/news/seven-members-join-teragen-energys-advisory-board",
+   "said": "Seven Members Join Teragen Energy’s Advisory Board"
+  },
+  {
+   "id": "k24.background",
+   "claim": "Valar Atomics: what its founders did before: Isaiah, its founder, built and sold several industrial and car technology firms before; the page names none.",
+   "url": "https://www.valaratomics.com/mission",
+   "said": "Isaiah previously built and exited multiple companies across industrial technology and automotive sectors."
+  }
+ ]
+}
