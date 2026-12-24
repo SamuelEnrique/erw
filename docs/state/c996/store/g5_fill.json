@@ -1,0 +1,237 @@
+{
+ "key": "g5",
+ "by": "g5, gatherer of chain 996 (Claude session, pages read with warehouse/thesis/read_page.py)",
+ "day": "2026-12-24",
+ "startups": [
+  {
+   "name": "Quidnet Energy",
+   "in_niche": "Edge of the niche, the editor's call: it stores energy as pressurised water held in rock through drilled wells (geomechanical energy storage), with drilling supply chains, and does not use the rock's heat. Houston based; its own pages name Breakthrough Energy Ventures and Hunt Energy Network as backers and ARPA-E as a funder. Its home page now says Hunt Consolidated has acquired its technology, so it may no longer stand as a venture-backed company.",
+   "cells": {},
+   "rounds": [
+    {
+     "date": "2020-06-23",
+     "kind": "Series B",
+     "amount": "USD 10 million",
+     "lead": "",
+     "investors": [
+      "Breakthrough Energy Ventures",
+      "Evok Innovations",
+      "Trafigura",
+      "The Jeremy and Hannelore Grantham Environmental Trust"
+     ],
+     "url": "https://quidnetenergy.com/quidnet-energy-gears-up-for-commercial-deployment-of-long-duration-energy-storage",
+     "said": "June 23, 2020 ... Quidnet Energy today announced the closing of its $10 million Series B financing ... Existing investors Breakthrough Energy Ventures and Evok Innovations participated in the round, as well as new investors Trafigura and The Jeremy and Hannelore Grantham Environmental Trust.",
+     "publisher": "Quidnet Energy (its own release of 23 June 2020)"
+    }
+   ],
+   "not_found": {
+    "place": "in the store already",
+    "founded": "in the store already",
+    "founders": "in the store already",
+    "problem": "in the store already",
+    "solution": "in the store already",
+    "people": "in the store already",
+    "raised_total": "in the store already",
+    "status": "in the store already",
+    "us_work": "in the store already"
+   }
+  },
+  {
+   "name": "Eavor Technologies",
+   "in_niche": "Privately held Canadian developer of closed-loop geothermal, based in Calgary, backed by venture and strategic investors, with a US Air Force contract for Joint Base San Antonio in Texas.",
+   "cells": {},
+   "rounds": [
+    {
+     "date": "2023-10-25",
+     "kind": "equity round (the page's words are 'financing' and 'equity round'; it names no series; it adds that Chubu Electric Power completed the conversion of its debentures)",
+     "amount": "$182 million (the page does not say whether US or Canadian dollars)",
+     "lead": "OMV AG",
+     "investors": [
+      "OMV AG",
+      "Canada Growth Fund",
+      "Japan Energy Fund",
+      "Monaco Asset Management",
+      "Microsoft's Climate Innovation Fund",
+      "BDC",
+      "bp Ventures",
+      "Eversource Energy",
+      "Temasek",
+      "Vickers Venture Partners"
+     ],
+     "url": "https://www.eavor.com/press-releases/capital-raise-of-182-million-confirms-eavor-as-the-leader-in-scalable-geothermal/",
+     "said": "Oct 25, 2023 - Eavor Technologies Inc., (\"Eavor\") a pioneer in the field of advanced geothermal energy solutions today announces the successful completion of $182 million in financing. ... The equity round was led by OMV AG, with participation from Canada Growth Fund (\"CGF\"), Japan Energy Fund, Monaco Asset Management and Microsoft's Climate Innovation Fund. Existing investors BDC, bp Ventures, Eversource Energy, Temasek and Vickers Venture Partners contributed and supported the funding round, while Chubu Electric Power Co., Inc. completed the conversion of their debentures.",
+     "publisher": "Eavor Technologies (its own release of 25 October 2023)"
+    }
+   ],
+   "not_found": {
+    "place": "in the store already",
+    "founded": "in the store already",
+    "founders": "in the store already",
+    "problem": "in the store already",
+    "solution": "in the store already",
+    "people": "in the store already",
+    "raised_total": "in the store already",
+    "status": "in the store already",
+    "us_work": "in the store already"
+   }
+  },
+  {
+   "name": "Fervo Energy",
+   "in_niche": "Develops, owns and runs enhanced geothermal power plants in Utah and Nevada; venture backed until it listed on Nasdaq in May 2026.",
+   "cells": {},
+   "rounds": [
+    {
+     "date": "2025-12",
+     "kind": "Series E preferred stock (the lead is named on B Capital's own page; the other investors listed are only the related persons the prospectus names)",
+     "amount": "USD 462.0 million gross",
+     "investors": [
+      "B Capital",
+      "Devon Technology Ventures Holdings, L.L.C.",
+      "Breakthrough Energy Ventures Select Fund I, L.P.",
+      "Congruent Continuity Fund I, LP",
+      "DCVC Climate Select, L.P.",
+      "Technology Impact Growth Fund II, L.P."
+     ],
+     "lead": "B Capital",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "$462.0 million in gross proceeds from our Series E equity raise in 2025 ... Devon Technology Ventures Holdings, L.L.C. ... Dec 2025 6,118,752 (Series E-1) ... Breakthrough Energy Ventures Select Fund I, L.P. ... Dec 2025 2,141,563 (Series E-1) ... Congruent Continuity Fund I, LP ... Dec 2025 611,875 (Series E-1) ... DCVC Climate Select, L.P. ... Dec 2025 1,223,750 (Series E-1) ... Technology Impact Growth Fund II, L.P. ... Dec 2025 1,223,750 (Series E-1)",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "more": {
+      "url": "https://b.capital/insights/six-principles-for-energy-tech-investing/",
+      "said": "This is one of the reasons behind our investment leading Fervo Energy's Series E round. ... They are embedded in investment process at B Capital from Fervo Energy's rapid deployment of geothermal power",
+      "publisher": "B Capital (investor)"
+     }
+    }
+   ],
+   "not_found": {
+    "place": "in the store already",
+    "founded": "in the store already",
+    "founders": "in the store already",
+    "problem": "in the store already",
+    "solution": "in the store already",
+    "people": "in the store already",
+    "raised_total": "in the store already",
+    "status": "in the store already",
+    "us_work": "in the store already"
+   }
+  },
+  {
+   "name": "Quaise Energy",
+   "in_niche": "Privately held, venture-backed developer of superhot geothermal power and of millimeter wave drilling, based in Houston, with its first project in Oregon; Series B in 2026.",
+   "cells": {},
+   "rounds": [
+    {
+     "date": "2026-06-30",
+     "kind": "equity (Form D and its amendment: the notices name no series and no investor; the date is the first sale; by the SEC's list of the filer's filings the first notice is of 14 July 2026 and the amendment of 3 September 2026; the first notice gave USD 133,791,666 sold of USD 144,065,031 offered; the notices do not say that this offering is the Series B that Nabors's release names)",
+     "amount": "USD 179,265,022 sold of USD 180,065,017 offered",
+     "lead": "",
+     "investors": [],
+     "url": "https://www.sec.gov/Archives/edgar/data/1813993/000181399326000004/xslFormDX01/primary_doc.xml",
+     "said": "Name of Issuer Quaise Energy, Inc. ... Date of First Sale 2026-06-30 ... Total Offering Amount $180,065,017 USD ... Total Amount Sold $179,265,022 USD",
+     "publisher": "Quaise Energy (SEC Form D, amended)",
+     "more": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1813993/000181399326000003/xslFormDX01/primary_doc.xml",
+      "said": "Name of Issuer Quaise Energy, Inc. ... Date of First Sale 2026-06-30 ... Total Offering Amount $144,065,031 USD ... Total Amount Sold $133,791,666 USD",
+      "publisher": "Quaise Energy (SEC Form D, first notice)"
+     }
+    }
+   ],
+   "not_found": {
+    "place": "in the store already",
+    "founded": "in the store already",
+    "founders": "in the store already",
+    "problem": "in the store already",
+    "solution": "in the store already",
+    "people": "in the store already",
+    "raised_total": "in the store already",
+    "status": "in the store already",
+    "us_work": "in the store already"
+   }
+  },
+  {
+   "name": "Zanskar",
+   "in_niche": "Privately held, venture-backed company in Salt Lake City that uses artificial intelligence to find hidden geothermal resources and develops them into power plants in the western United States; Series C in January 2026.",
+   "cells": {},
+   "rounds": [
+    {
+     "date": "2026-01",
+     "kind": "Series C (the lead is named on the page of Foley Hoag, the law firm that advised it; Just Climate's investment enlarged the round after January)",
+     "amount": "USD 115 million",
+     "investors": [
+      "Spring Lane Capital",
+      "Just Climate"
+     ],
+     "lead": "Spring Lane Capital",
+     "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+     "said": "Spring Lane is excited to follow on our Series C investment in Zanskar by co-leading this groundbreaking geothermal industry development capital facility,” said Jason Scott, Partner and Entrepreneur in Residence, Spring Lane Capital. ... This announcement follows Zanskar’s recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate.",
+     "publisher": "Zanskar (company release on the page of its investor Just Climate)",
+     "more": {
+      "url": "https://foleyhoag.com/news-and-insights/news/2026/january/foley-hoag-advises-spring-lane-capital-as-lead-investor-in-a-$115-million-series-c-financing-of-zans/",
+      "said": "Foley Hoag Advises Spring Lane Capital as Lead Investor in a $115 Million Series C Financing of Zanskar Geothermal January 22, 2026 ... Foley Hoag advised Spring Lane Capital ... as lead investor in a $115 million Series C financing round in Zanskar Geothermal.",
+      "publisher": "Foley Hoag (law firm that advised the lead investor)"
+     }
+    }
+   ],
+   "not_found": {
+    "place": "in the store already",
+    "founded": "in the store already",
+    "founders": "in the store already",
+    "problem": "in the store already",
+    "solution": "in the store already",
+    "people": "in the store already",
+    "raised_total": "in the store already",
+    "status": "in the store already",
+    "us_work": "in the store already"
+   }
+  },
+  {
+   "name": "XGS Energy",
+   "in_niche": "Privately held, venture-backed developer of closed-loop geothermal systems that need no natural water, with a project in New Mexico; raised a Series B in February 2026.",
+   "cells": {},
+   "rounds": [
+    {
+     "date": "2024-05-21",
+     "kind": "capital raise (a headline, credited to Businesswire and dated May 21, 2024, on the news list of the XGS page of Valo Ventures, which lists XGS in its portfolio; the page names no kind of security, no lead and no investor of the round)",
+     "amount": "USD 20 million",
+     "lead": "",
+     "investors": [],
+     "url": "https://valoventures.org/portfolio/xgs-energy/",
+     "said": "May 21, 2024 Geothermal Innovator XGS Energy Completes Oversubscribed $20M Capital Raise",
+     "publisher": "Valo Ventures (investor)"
+    },
+    {
+     "date": "2025-03-27",
+     "kind": "financing (a headline dated Mar 27, 2025 on the same news list; the page names no kind, no lead and no investor; it may be the financing in which Aligned Climate Capital first invested in February 2025, which the store holds without a sum, but no page read says so)",
+     "amount": "USD 13 million",
+     "lead": "",
+     "investors": [],
+     "url": "https://valoventures.org/portfolio/xgs-energy/",
+     "said": "Mar 27, 2025 XGS Energy Secures $13M",
+     "publisher": "Valo Ventures (investor)"
+    }
+   ],
+   "not_found": {
+    "place": "in the store already",
+    "founded": "in the store already",
+    "founders": "in the store already",
+    "problem": "in the store already",
+    "solution": "in the store already",
+    "people": "in the store already",
+    "raised_total": "in the store already",
+    "status": "in the store already",
+    "us_work": "in the store already"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.omm.com/news/press-releases/o-melveny-advises-zanskar-on-us-115m-series-c-funding/",
+   "why": "the robots file could not be read (HTTP 403); the notice of the law firm that advised Zanskar on its Series C"
+  },
+  {
+   "url": "https://www.taylorwessing.com/de/insights-and-events/news/media-centre/press-releases/2026/03/taylor-wessing-advises-ga-drilling",
+   "why": "the robots file could not be read (HTTP 403); the notice of the law firm that advised GA Drilling on its round of 2026, which may give its day and its investors"
+  }
+ ],
+ "dropped": []
+}
