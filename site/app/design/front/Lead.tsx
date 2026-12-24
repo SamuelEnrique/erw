@@ -122,7 +122,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {regions.map((r) => { const v = r.net[h], rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
         {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(r.net[h]) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => setOn(null)} aria-label={`${r.name}: open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{r.name}</span></a>; })}
-        {note && <p className={`f-tip${note.x > W * 0.62 ? " t-left" : ""}${note.y < 170 ? " t-under" : ""}`} style={{ left: `${(100 * note.x) / W}%`, top: `${(100 * (note.y - TOP)) / H}%` }} role="status"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}</p>}
+        {note && <p className={`f-tip${note.x > W * 0.62 ? " t-left" : ""}${note.y < 170 ? " t-under" : ""}`} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} role="status"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}</p>}
       </div>
       <ul className="f-key">
         <li><i className="k-gives" />Sends out more than it takes in</li>

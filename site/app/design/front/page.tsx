@@ -3,6 +3,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans, Source_Serif_4 } from "next/font/google";
 import { todayPacific } from "@/lib/dailyrules";
+import { Board } from "./Board";
 import { Lead } from "./Lead";
 import { OneDay, YearStrips } from "./Features";
 import { HOURS, board14, counts, day, dayYear, exchanges, faults, hours, lead, links, map, mix, month, n0, n1, regions, stale, the, usDemand, week, weekday, years } from "./facts";
@@ -31,12 +32,6 @@ const TOOLS: { group: string; items: [string, string, string][] }[] = [
     ["/ai-energy", "What AI uses", "The published figures, side by side."], ["/play/battery", "The battery game", "Run a battery through a famous day."], ["/learn/bill", "What is on a bill", "Five real bills, line by line."]] },
 ];
 
-const UNIT: Record<string, string> = { "USD/MWh": "$ a MWh", "USD/MMBtu": "$ a million Btu", Bcf: "billion cubic feet", "USD/bbl": "$ a barrel", "USD/gal": "$ a gallon", "USD/t CO2e": "$ a ton", percent: "percent" };
-const figure = (v: number) => (Math.abs(v) >= 1000 ? n0(v) : v.toFixed(2));
-function Spark({ v }: { v: number[] }) {
-  const lo = Math.min(...v), hi = Math.max(...v), x = (i: number) => 2 + (i / (v.length - 1)) * 132, y = (q: number) => 32 - ((q - lo) / (hi - lo || 1)) * 28;
-  return <svg viewBox="0 0 140 36" className="f-spark" aria-hidden="true"><path d={v.map((q, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(q).toFixed(1)}`).join("")} /><circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" /></svg>;
-}
 const Mark = ({ color = "#8C1515", size = 18 }: { color?: string; size?: number }) => <svg viewBox="10 13 80 74" width={(size * 80) / 74} height={size} aria-hidden="true"><path fill={color} d="M10 13h80v17H10zM10 41.500h56v17H10zM10 70h80v17H10z" /></svg>;
 const Note = ({ n }: { n: number }) => <sup><a href={`#note-${n}`} aria-label={`Note ${n}`}>{n}</a></sup>;
 
@@ -84,15 +79,7 @@ export default function Front() {
       <section className="f-fog" aria-labelledby="board">
         <div className="f-wrap">
           <header className="f-sec"><h2 id="board">The price board</h2><p>Fourteen prices, each on the day it was last held, with its last ninety days and its move over a week.</p><a href="/board">Every price</a></header>
-          <ol className="f-board">{board14.map((r) => (
-            <li key={r.id}>
-              <h3>{r.name}</h3><p className="b-where">{r.where}</p>
-              <p className="b-value">{figure(r.last.v)}</p><p className="b-unit">{UNIT[r.unit] ?? r.unit}</p>
-              <Spark v={r.v} />
-              <p className="b-move">{r.week ? <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{figure(Math.abs(r.week.ch))} <span>in a week</span></> : null}</p>
-              <p className="b-date"><time dateTime={r.last.t}>{dayYear(r.last.t)}</time></p>
-            </li>))}
-          </ol>
+          <Board rows={board14} />
         </div>
       </section>
 
