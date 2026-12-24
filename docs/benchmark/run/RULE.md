@@ -49,4 +49,4 @@ For each arm and run: right, wrong with confidence, wrong without it, declined, 
 ## Changes after the first answer
 
 1. **The check of arm 3's steps** (24 December, before any answer was read or marked). It matched the connector's command letter for letter, and three readers had written the same command with a shell variable or a function. It now judges what is run: the connector's command and nothing else. A pipe, a sum in the shell, another program or another file still throws the page away. The rule itself is unchanged.
-2. **"Pipe its result into nothing"** was added to the connector page (24 December) for the last ten pages of the second run, after two readers cut a long result short with `head`. Both were thrown away as the rule says, and fresh readers took their pages.
+2. **"Pipe its result into nothing"** was added to the connector page (24 December) for the last ten pages of the second run, after two readers cut a long result short with `head`. They, and a third found later (page 1 of the second run), were thrown away as the rule says, and fresh readers took their pages.

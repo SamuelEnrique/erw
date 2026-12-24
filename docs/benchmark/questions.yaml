@@ -577,7 +577,7 @@ questions:
 - id: r42
   group: recent
   asker: investor
-  question: "In a model battery (86% round trip, at most one cycle a day, each day starting empty, day-ahead prices taken as given, reserves paid but never called on), how much would 4 hours of storage at California's southern hub (SP15) have earned from energy and ancillary services together in November 2026, in dollars per megawatt?"
+  question: "In a model battery that is scheduled against day-ahead energy and reserve prices and is paid them, with no real-time trading (86% round trip, at most one cycle a day, each day starting empty, reserves paid but never called on), how much would 4 hours of storage at California's southern hub (SP15) have earned from energy and ancillary services together in November 2026, in dollars per megawatt?"
   expected: [5943.01]
   text: []
   unit: "USD/MW"
@@ -591,7 +591,7 @@ questions:
 - id: r43
   group: recent
   asker: investor
-  question: "In a model battery (86% round trip, at most one cycle a day, each day starting empty, day-ahead prices taken as given, reserves paid but never called on), how many times as much per megawatt would 8 hours of storage have earned as 2 hours at California's southern hub (SP15) in November 2026, energy and ancillary services together?"
+  question: "In a model battery that is scheduled against day-ahead energy and reserve prices and is paid them, with no real-time trading (86% round trip, at most one cycle a day, each day starting empty, reserves paid but never called on), how many times as much per megawatt would 8 hours of storage have earned as 2 hours at California's southern hub (SP15) in November 2026, energy and ancillary services together?"
   expected: [1.88639]
   text: []
   unit: "ratio"
@@ -605,7 +605,7 @@ questions:
 - id: r44
   group: recent
   asker: investor
-  question: "In a model battery (86% round trip, at most one cycle a day, each day starting empty, day-ahead prices taken as given, reserves paid but never called on), what percentage of the revenue of 2 hours of storage at California's southern hub (SP15) would have come from ancillary services in November 2026?"
+  question: "In a model battery that is scheduled against day-ahead energy and reserve prices and is paid them, with no real-time trading (86% round trip, at most one cycle a day, each day starting empty, reserves paid but never called on), what percentage of the revenue of 2 hours of storage at California's southern hub (SP15) would have come from ancillary services in November 2026?"
   expected: [62.0457]
   text: []
   unit: "pct"

@@ -18,16 +18,19 @@ For a client with a settings file:
 
 It reads the live set's address and the public (anon) key from `ERW_LIVE_URL` and `ERW_LIVE_KEY`, or from the repository's `.env`. It needs the repository beside it: the publishers, the licenses and the list of held tables come from there.
 
-## The four tools
+## The five tools
 
 | Tool | What it answers |
 |---|---|
 | `find_tables` | Which tables match some words, with publisher, period, and whether the table is held |
 | `describe_table` | The series, units and steps a table holds, or its columns |
 | `get_figure` | One value, or a sum, mean, minimum, maximum or count, over whole days in a time zone you name |
+| `list_values` | The values a column holds, each as the publisher writes it, with its rows |
 | `count_rows` | How many projects or generators meet your conditions, and the total of one column |
 
 A figure that needs two tables takes two calls. The client does the arithmetic.
+
+**Publishers spell one thing several ways.** SPP's queue writes "Wind", "Wind - Wind", "WIND" and "wind - wind". `list_values` shows them all, so that `count_rows` can be given every one. It was added on 24 December 2026 after an AI model counted only the first. A wrong entity name (`TX`) is now answered with the right ones (`eia:retail_sales:TX:ALL` and the others).
 
 ## What comes with every figure
 
@@ -45,12 +48,12 @@ A figure that needs two tables takes two calls. The client does the arithmetic.
 
 ## Checked
 
-- `tests/test_c980_connector.py`: 16 tests, no network.
+- `tests/test_c980_connector.py`: 18 tests, no network.
 - `connector/ten_questions.py` starts the server as a client does and answers ten questions of the [context benchmark](../docs/benchmark/README.md). All ten agree with their keys (`docs/benchmark/connector_ten.json`). The script chose the calls; no AI model did.
 
 ## Limits
 
-- **It has not been tried with an AI model.** That is for the paid runs of January.
+- **It has been tried with one AI model only,** Claude Opus 5.6, on 24 December 2026, and called through a command line rather than a chat client ([the benchmark's run](../docs/benchmark/run/RULE.md)).
 - **It reads the live set only,** which keeps about the last 35 days of hourly tables and 100 days of most daily ones. The full history is on Redivis.
 - **It is not hosted.** Each user runs it on their own computer.
 - **It does not know the known faults** in a publisher's data. Table `known_data_faults` lists them.

@@ -97,7 +97,7 @@ def audit(work, run, folder):
             k[t] = k.get(t, 0) + 1
             ok = (t == "Read" and n(i.get("file_path")).endswith(f"/{run}/{b}.md")) or (t == "Write" and n(i.get("file_path")).endswith(f"/{run}/{b}.answers.json"))
             if arm == 2: ok = ok or t in ("WebSearch", "WebFetch") and not re.search(r"misoenergy\.org|scc\.virginia\.gov|erw-flame|energy-research-warehouse|github\.com/[^ ]*erw|Energy Research Warehouse", json.dumps(i), re.I) or (t == "ToolSearch" and "Web" in json.dumps(i))
-            if arm == 3: ok = ok or t == "Bash" and connector_only(n(i.get("command")))
+            if arm == 3: ok = ok or t == "Bash" and connector_only(re.sub(r"\\(?!\")", "/", i.get("command")))
             if not ok: out.append(f"{t} {json.dumps(i)[:200]}")
         seen.setdefault(b, []).append((a, out)); bad += bool(out); print(b, a, "/".join(sorted(filter(None, model))), k, "OUTSIDE THE RULE: " + " | ".join(out) if out else "ok")
     miss = [b for b in m["pages"] if b not in seen or not os.path.exists(f"{work}/{run}/{b}.answers.json")]; print("missing:", miss or "none"); return 1 if bad or miss else 0

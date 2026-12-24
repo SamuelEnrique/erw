@@ -86,12 +86,18 @@ def find_tables(w, words="", limit=20):
         out.append((-n, t, {"table": t, "publisher": "; ".join(p["publisher"] for p in w.terms(t)), "sector": c.get("sector"), "interval": c["interval"], "from": (c.get("ts_min") or "")[:10], "to": (c.get("ts_max") or "")[:10], "status": "held: license needed, no figure is given" if hold.license_needed(t) else "public"}))
     out.sort(key=lambda x: x[:2]); return {"found": len(out), "tables": [x[2] for x in out[:max(1, min(int(limit), 100))]]}
 
+def _near(w, table, entity):
+    """the entities of the table's latest rows whose name has the last part of the one asked for: ERCO or US-TX for eia930:ERCO or eia:TX"""
+    t = re.split(r"[^A-Za-z0-9]+", str(entity).strip())[-1].lower(); r = w.get("series", [("select", "entity"), ("table_name", f"eq.{table}"), ("order", "ts_utc.desc,entity,variable"), ("limit", str(PAGE))])
+    n = [e for e in sorted({x["entity"] for x in r}) if t and t in re.split(r"[^a-z0-9]+", e.lower()) and not hold.miso_own(e) and not hold.held_grid_of(table, e)][:20]
+    return f" Entities with {t.upper()} in their name: {', '.join(n)}." if n else ""
+
 def describe_table(w, table, entity=None):
     c = w.open(table, entity); s = _shape(c); f = [("select", "*"), ("table_name", f"eq.{table}")]
     if s == "series":
         if entity: f.append(("entity", f"eq.{entity}"))
         r = w.get("series", f + [("order", "ts_utc.desc,entity,variable"), ("limit", str(PAGE))]); r = [x for x in r if not hold.miso_own(x["entity"])]
-        if not r: raise Refusal(f"The live set holds no rows of {entity or 'any entity'} in {table}. describe_table without an entity shows what it holds, unless the table is held for some grids.")
+        if not r: raise Refusal(f"The live set holds no rows of {entity or 'any entity'} in {table}." + (_near(w, table, entity) if entity else "") + " describe_table without an entity shows what it holds, unless the table is held for some grids.")
         sees = {(x["entity"], x["variable"]): {"entity": x["entity"], "variable": x["variable"], "unit": x["unit"], "step": x["freq"], "latest": x["ts_utc"][:16]} for x in reversed(r)}
         body = {"series_in_the_latest_rows": [sees[k] for k in sorted(sees)][:300], "note": "Read from the latest 1,000 rows. Name an entity to see all of its series. ts_utc is UTC and the start of the step."}
     else:
@@ -161,12 +167,25 @@ def count_rows(w, table, where=None, sum_of=None):
         except ValueError: raise Refusal(f"{sum_of} is not a number in every row.") from None
     return {**out, "source": _terms(w, table, m or r)}
 
+def list_values(w, table, column, contains=None):
+    """the values one column of a table of things holds, each as it is written, with its rows: a publisher may write one fuel three ways"""
+    c = w.open(table); s = _shape(c)
+    if s == "series": raise Refusal(f"{table} is a series: describe_table lists its entities and variables.")
+    r = w.rows(s, [("select", "*"), ("table_name", f"eq.{table}")], "entity_id" if s == "entities" else "event_id"); r = [{**x, **(x.pop("extra", None) or {})} for x in r]
+    if column not in {k for x in r for k in x}: raise Refusal(f"{table} has no column {column}. describe_table lists them.")
+    n = {}
+    for x in r: v = x.get(column); v = "" if v is None else str(v); n[v] = n.get(v, 0) + 1
+    m = sorted(((v, k) for v, k in n.items() if v and (not contains or str(contains).lower() in v.lower())), key=lambda x: (-x[1], x[0]))
+    return {"column": column, "contains": contains, "values_found": len(m), "values": [{"value": v[:120], "rows": k} for v, k in m[:LIST_ROWS]], "rows_without_a_value": n.get("", 0), "rows_in_table": len(r), "note": "Values are as the publisher writes them. The same thing may stand under several spellings: give count_rows every one, with in.", "source": _terms(w, table, r)}
+
 S = lambda d, **k: {"type": "string", "description": d, **k}
 TOOLS = {
  "find_tables": (find_tables, "Find tables of the Energy Research Warehouse by words in their name, sector, grid or publisher. Says which are held for a license.", {"words": S("words, for example: battery california"), "limit": {"type": "integer", "description": "at most 100, 20 by default"}}, []),
  "describe_table": (describe_table, "What a table holds: its series (entity, variable, unit, step) or its columns, its period, publisher and license.", {"table": S("the table's name"), "entity": S("one entity, to see all of its series")}, ["table"]),
  "get_figure": (get_figure, "One figure from a series table, with its table, publisher, license, vintage and time of retrieval. Dates are whole days of the time zone given, both ends included. Daily and monthly rows are read in UTC (the default); a month is asked for by its first day.",
    {"table": S("the table's name"), "entity": S("the entity, as describe_table writes it"), "variable": S("the variable"), "start": S("first day, YYYY-MM-DD"), "end": S("last day, YYYY-MM-DD; the first day by default"), "aggregate": S("value for one row, or a sum, mean, min, max, count, or list", enum=AGG), "timezone": S("for hourly rows, for example America/Chicago")}, ["table", "entity", "variable", "start"]),
+ "list_values": (list_values, "The values one column of a table of things holds, with the rows of each. Use it before count_rows on a status, fuel or technology: publishers write one thing several ways.",
+   {"table": S("the table's name"), "column": S("the column, as describe_table writes it"), "contains": S("only values that contain this text, in any case, for example wind")}, ["table", "column"]),
  "count_rows": (count_rows, "Count the rows of a table of things (projects, generators) that meet every condition, and add up one column if asked.",
    {"table": S("the table's name"), "where": {"type": "array", "description": "conditions, all of which must hold", "items": {"type": "object", "properties": {"column": S("a column"), "op": S("eq, neq, gt, gte, lt, lte, like (contains) or in", enum=sorted(OPS)), "value": {"description": "a text, a number, or a list for in"}}, "required": ["column", "value"]}}, "sum_of": S("a column of numbers to add up, for example capacity_mw")}, ["table"]),
 }
@@ -177,7 +196,7 @@ def handle(msg, w):
     if not isinstance(msg, dict) or msg.get("jsonrpc") != "2.0" or not isinstance(msg.get("method"), str): return {"jsonrpc": "2.0", "id": msg.get("id") if isinstance(msg, dict) else None, "error": {"code": -32600, "message": "Invalid Request"}}
     if "id" not in msg: return None
     say = lambda r: {"jsonrpc": "2.0", "id": msg["id"], "result": r}; err = lambda c, m: {"jsonrpc": "2.0", "id": msg["id"], "error": {"code": c, "message": m}}; m, p = msg["method"], msg.get("params") or {}
-    if m == "initialize": v = p.get("protocolVersion"); return say({"protocolVersion": v if v in VERSIONS else VERSIONS[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "erw", "title": "Energy Research Warehouse", "version": "0.1.0"}, "instructions": INSTRUCTIONS})
+    if m == "initialize": v = p.get("protocolVersion"); return say({"protocolVersion": v if v in VERSIONS else VERSIONS[0], "capabilities": {"tools": {}}, "serverInfo": {"name": "erw", "title": "Energy Research Warehouse", "version": "0.2.0"}, "instructions": INSTRUCTIONS})
     if m == "ping": return say({})
     if m == "tools/list": return say({"tools": [{"name": n, "description": d, "inputSchema": {"type": "object", "properties": pr, "required": rq, "additionalProperties": False}, "annotations": {"readOnlyHint": True, "openWorldHint": True}} for n, (_, d, pr, rq) in TOOLS.items()]})
     if m != "tools/call": return err(-32601, f"Method not found: {m}")
