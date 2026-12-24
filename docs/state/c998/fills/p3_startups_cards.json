@@ -194,7 +194,7 @@
     "publisher": "Mavria"
    },
    "solution": {
-    "value": "Terrain, a datacenter made in a factory with its power gear, cooling and controls tested as one system. It does not make electricity.",
+    "value": "Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own.",
     "url": "https://mavria.com/terrain",
     "said": "Terrain, is a factory-built data center platform designed for high-density AI compute. ... Power, cooling, controls and IT pods are designed, integrated and tested as a standardized system before deployment.",
     "publisher": "Mavria",
@@ -277,9 +277,9 @@
     "publisher": "ReflowX"
    },
    "now": {
-    "value": "It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007 at USD 5,618,000 a unit: asking prices, not sales.",
-    "url": "https://www.reflowx.com/",
-    "said": "2 x Siemens SGT-500 Gas Turbine Packages – 18.47 MW each – 60 Hz – 2007 Per unit$ 5,618,000 ... Kawasaki L30A Gas Turbine – 34 MW – 60 Hz – 2020 Per unit$ 8,374,000",
+    "value": "It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007, sold without generators, at USD 5,618,000 a unit: asking prices, not sales.",
+    "url": "https://www.reflowx.com/gas-turbine/industrial/siemens-sgt-500-gas-turbine-package-1847-mw-50-hz-2007-new-unused",
+    "said": "2 x Siemens SGT-500 Gas Turbine Packages – 18.47 MW each – 60 Hz – 2007 ... Per Unit Price$ 5,618,000 ... Generators are not included. ... Kawasaki L30A Gas Turbine – 34 MW – 60 Hz – 2020 Per unit$ 8,374,000",
     "publisher": "ReflowX",
     "as_of": "2026-12-24"
    },
@@ -368,9 +368,9 @@
     "publisher": "Critical Energy"
    },
    "solution": {
-    "value": "Container-sized units that turn that heat into more power, for the on-site turbines and engines of data centers among others.",
+    "value": "Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat.",
     "url": "https://criticalenergy.com/why-waste-heat/",
-    "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity.",
+    "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers and install in weeks, not years ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust",
     "publisher": "Critical Energy",
     "as_of": "2026-12-24"
    },
@@ -654,15 +654,8 @@
    "name": "Aalo Atomics",
    "part": "Small reactors",
    "mend": true,
-   "stage": {
-    "value": "Series B",
-    "url": "https://www.aalo.com/post/aalo-closes-100m-series-b",
-    "said": "We are excited to announce that Aalo has closed a $100M Series B financing led by Valor Equity Partners",
-    "publisher": "Aalo Atomics",
-    "as_of": "2025-08-19"
-   },
    "buys": {
-    "value": "To build its first nuclear power plant, the Aalo-X.",
+    "value": "What its Series B was for, the last round its pages name: to build its first nuclear power plant, the Aalo-X. Its home page tells of more money raised since, and of no use for it.",
     "url": "https://www.aalo.com/post/aalo-closes-100m-series-b",
     "said": "We now have the capital to build our first nuclear power plant, the Aalo-X",
     "publisher": "Aalo Atomics",
@@ -684,26 +677,12 @@
   {
    "name": "Deployable Energy",
    "part": "Small reactors",
-   "mend": true,
-   "stage": {
-    "value": "corporate",
-    "url": "https://www.deployable.energy/blog/post/deployable-energy-welcomes-strategic-investment-and-commercialization-collaboration-with-solaris-ene",
-    "said": "Deployable Energy Welcomes Strategic Investment ... Solaris Energy Infrastructure, Inc. (NYSE: SEI) (“Solaris”) has made an equity investment in the company",
-    "publisher": "Deployable Energy",
-    "as_of": "2026-08-06"
-   }
+   "mend": true
   },
   {
    "name": "Kairos Power",
    "part": "Small reactors",
    "mend": true,
-   "stage": {
-    "value": "corporate",
-    "url": "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment",
-    "said": "today announced the signing of a binding term sheet for Samsung C&T to make a strategic investment in Kairos Power",
-    "publisher": "Kairos Power",
-    "as_of": "2026-09-21"
-   },
    "buys": {
     "value": "To deliver Hermes 2, its demonstration plant in Oak Ridge, Tennessee.",
     "url": "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment",
@@ -838,7 +817,7 @@
     "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
     "said": "We’re excited to lead Verse’s $54 million Series B",
     "publisher": "Bessemer Venture Partners, an investor in the company",
-    "as_of": "2026-06-18"
+    "as_of": "2026-06-16"
    }
   }
  ]

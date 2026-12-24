@@ -25,7 +25,15 @@ def save(p, x):
 
 
 def cells(part):
-    return fl.sheet(load(f"{D}/fills/{part}.json"))["cells"]
+    """The part's cells as combine.py makes them, cards and all, without writing over the sheet the first marks were given on."""
+    p = f"{D}/marks/{part}_sheet.json"
+    keep = open(p, encoding="utf-8").read()
+    try:
+        subprocess.run([sys.executable, f"{D}/combine.py", "partsheet", part], check=True, stdout=subprocess.DEVNULL)
+        return load(p)["cells"]
+    finally:
+        with open(p, "w", encoding="utf-8", newline="\n") as f:
+            f.write(keep)
 
 
 for part in sys.argv[2:]:
@@ -44,6 +52,9 @@ for part in sys.argv[2:]:
                 m["marks"][i] = v
             else:
                 print(part, i, "changed again: its mark is not taken")
+        gone = [i for i in m["marks"] if i not in now]          # a cell taken out of the part takes its mark with it
+        for i in gone:
+            del m["marks"][i]
         m["by"] += "" if late["by"] in m["by"] else "; " + late["by"]
         save(f"{D}/marks/{part}_marks.json", m)
         print(part, len(m["marks"]), "marks,", sum(v["mark"] != "right" for v in m["marks"].values()), "not right")

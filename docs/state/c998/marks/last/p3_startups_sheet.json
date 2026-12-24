@@ -1,0 +1,107 @@
+{
+ "part": "p3_startups",
+ "cells": [
+  {
+   "id": "c7.role",
+   "claim": "Critical Energy: what it does in the niche: Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/why-waste-heat/",
+   "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers and install in weeks, not years ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust"
+  },
+  {
+   "id": "k7.solution",
+   "claim": "Critical Energy: what it sells or builds: Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/why-waste-heat/",
+   "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers and install in weeks, not years ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust"
+  },
+  {
+   "id": "c4.round",
+   "claim": "Mavria: its latest funding round is seed; the page bears no day, and 24 December 2026 is only the day it was read, not told for this round; USD 130 million is the total over a pre-seed and a seed round, 2026-12-24, from Paradigm led the latest, with AMP PBC, Liquid 2, Critical Frontier and Dream Ventures",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-24: Mavria has raised USD 130 million over a pre-seed and a seed round, the latest at a value of USD 1 billion, to build datacenters in a factory. Its page bears no day: the date given here is only the day the page was read.",
+   "url": "https://mavria.com/introducing",
+   "said": "Our first product, Terrain, is a factory-built data center platform ... We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Mavria has raised USD 130 million over a pre-seed and a seed round, the latest at a value of USD 1 billion, to build datacenters in a factory. Its page bears no day: the date given here is only the day the page was read.\" is still open as of 2026-12-24: Its first unit is being made in Houston, and no customer is named.",
+   "url": "https://mavria.com/introducing",
+   "said": "Terrain 01 is in production in Houston right now."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Mavria: what it does in the niche: Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own. (as of 2026-12-24)",
+   "url": "https://mavria.com/terrain",
+   "said": "Terrain, is a factory-built data center platform designed for high-density AI compute. ... Power, cooling, controls and IT pods are designed, integrated and tested as a standardized system before deployment."
+  },
+  {
+   "id": "k4.solution",
+   "claim": "Mavria: what it sells or builds: Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own. (as of 2026-12-24)",
+   "url": "https://mavria.com/terrain",
+   "said": "Terrain, is a factory-built data center platform designed for high-density AI compute. ... Power, cooling, controls and IT pods are designed, integrated and tested as a standardized system before deployment."
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Aston Power: its named investors include Building Ventures, TDK Ventures, JLL Spark",
+   "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+   "said": "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Aston Power: its latest funding round is Series A, USD 20 million, a sum and a day that the company's own news page gives and this page does not, 2026-06-16, from Building Ventures and TDK Ventures co-led, with JLL Spark",
+   "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+   "said": "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures"
+  },
+  {
+   "id": "k25.buys",
+   "claim": "Aalo Atomics: what the last round is for: What its Series B was for, the last round its pages name: to build its first nuclear power plant, the Aalo-X. Its home page tells of more money raised since, and of no use for it. (as of 2025-08-19)",
+   "url": "https://www.aalo.com/post/aalo-closes-100m-series-b",
+   "said": "We now have the capital to build our first nuclear power plant, the Aalo-X"
+  },
+  {
+   "id": "k37.stage",
+   "claim": "Verse: the stage of its last round: Series B (as of 2026-06-16)",
+   "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+   "said": "We’re excited to lead Verse’s $54 million Series B"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-24: On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, two of them without a generator (the GE engines are bare, the Siemens units come with a gearbox only), and USD 689 to 873 for two new builds dated 2027 from a Chinese maker (computed): asking prices, not sales, and a few of its many listings.",
+   "url": "https://www.reflowx.com/",
+   "said": "Solar Centaur 40 Gas Turbine Package - 3.5 MW - 60 Hz - 2008 Per unit$ 930,850 ... 2 x Siemens SGT-500 Gas Turbine Packages - 18.47 MW each - 60 Hz - 2007 Per unit$ 5,618,000 ... HGT15 Industrial Gas Turbine Package - 16.4 MW - 50/60 Hz - 2027 Per unit$ 14,310,000 ... 3 x GE LM6000 PA Gas Turbine Core Engines - 42 MW each - 50 Hz - 1993-1995 Per unit$ 10,600,000 ... Kawasaki L30A Gas Turbine - 34 MW - 60 Hz - 2020 Per unit$ 8,374,000 ... HGT30 Aeroderivative Gas Turbine Package - 30 MW - 50/60 Hz - 2027 Per unit$ 20,670,000",
+   "computed": [
+    {
+     "figure": "246",
+     "how": "8,374,000 / (34 * 1000)"
+    },
+    {
+     "figure": "304",
+     "how": "5,618,000 / (18.47 * 1000)"
+    },
+    {
+     "figure": "689",
+     "how": "20,670,000 / (30 * 1000)"
+    },
+    {
+     "figure": "873",
+     "how": "14,310,000 / (16.4 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, two of them without a generator (the GE engines are bare, the Siemens units come with a gearbox only), and USD 689 to 873 for two new builds dated 2027 from a Chinese maker (computed): asking prices, not sales, and a few of its many listings.\" is still open as of 2026-12-24: The Siemens units come with a gearbox and a lube oil system and no generator, so their asking price is not that of a whole power plant.",
+   "url": "https://www.reflowx.com/gas-turbine/industrial/siemens-sgt-500-gas-turbine-package-1847-mw-50-hz-2007-new-unused",
+   "said": "supplied with gearbox and lube oil system only; generators are not included."
+  },
+  {
+   "id": "k5.now",
+   "claim": "ReflowX: where it stands: It lists a 34 MW Kawasaki gas turbine of 2020 at USD 8,374,000, and two Siemens units of 18.47 MW each of 2007, sold without generators, at USD 5,618,000 a unit: asking prices, not sales. (as of 2026-12-24)",
+   "url": "https://www.reflowx.com/gas-turbine/industrial/siemens-sgt-500-gas-turbine-package-1847-mw-50-hz-2007-new-unused",
+   "said": "2 x Siemens SGT-500 Gas Turbine Packages - 18.47 MW each - 60 Hz - 2007 ... Per Unit Price$ 5,618,000 ... Generators are not included. ... Kawasaki L30A Gas Turbine - 34 MW - 60 Hz - 2020 Per unit$ 8,374,000"
+  }
+ ]
+}

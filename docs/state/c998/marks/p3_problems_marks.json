@@ -1,0 +1,242 @@
+{
+ "by": "second reader, aipower p3_problems",
+ "day": "2026-12-24",
+ "marks": {
+  "e24": {
+   "mark": "wrong",
+   "why": "The page (14 May 2026) says Certarus \"is commissioning\" the hub and that it \"will come online this month\": not opened that day. Write: \"won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City, and was commissioning a supply hub there, due online that month\"."
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": "The datacenter part is the page's. Certarus' news list was read: its later items (6 August, 10 November, 15 December 2026) are on other subjects."
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The USD 140 million is, on the page, \"per policy for earthquake and hurricane risks\" in the U.S., not for any natural disaster. Write: \"launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter\"."
+  },
+  "e5.state": {
+   "mark": "wrong",
+   "why": "Done is right, but the cell repeats the USD 140 million as the limit for any natural disaster; the page gives it per policy for earthquake and hurricane risks in the U.S. only. Mend with e5."
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": "The page expects completion in the first quarter of 2028; the center replaces existing Houston operations."
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "Neither the page nor the home page calls Arbol the insurer: it says \"our risk models, underwriting team and reinsurer\", surplus lines, sold through brokers and the practice. Who carries the risk is not told. Write: \"Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force)\"."
+  },
+  "e6.state": {
+   "mark": "wrong",
+   "why": "Done is right, but the cell repeats \"the insurer Arbol\", which the page does not say. Mend with e6."
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": "The page is undated; 2026-12-24 is the day it was read."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "wrong",
+   "why": "The date is wrong: the report's page is dated 28 September 2026, not 2026-12-24 (that is the day it was read). The words are the page's; its text says US data centres and a quarter of sector demand, while its own figure box says US hyperscale data centres and a quarter of hyperscaler demand, which the cell should say. Write the date 2026-09-28."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": "Computed again: 50.88/34 = 1.50, 50.88/31 = 1.64. The unit is in Europe; the 34 listings include a spares package and engine cores."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "The page gives no megawatts, does not name the seller and does not say whether the machines are used."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "The prospectus is dated 11 June 2026 and filed 12 June. The two later 10-Qs (filed 4 August and 22 October 2026) do not mention the purchase in any passage found by turbine, asset purchase or asset acquisition, so whether it closed is not told."
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": "The page's condition is grid power \"readily available on more attractive terms\"."
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": "Signed 26 February 2026, filed 27 February."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": "Signed 26 February 2026, filed 27 February."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": "The prospectus is dated 3 June 2026 and filed 4 June. The page says a \"potential labor shortage and higher employee attrition\"."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": "2026-06-10 is the filing date; the prospectus is dated 9 June 2026."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": "2026-06-10 is the filing date; the prospectus is dated 9 June 2026."
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "Checked: the Anthropic Services Agreements are for the Monarch Compute Campus; S-1/A filed 12 November 2026. It is a warning of what could happen."
+  },
+  "e4.state": {
+   "mark": "wrong",
+   "why": "Something later did change it: many outlets (TechCrunch 10 December 2026, Bisnow, Silicon UK; found by search, their pages not opened) report that Nscale paused work on the Monarch campus about 9 December 2026 until its financing closes, aiming to start again in the first quarter of 2027. No later filing is on its SEC list. Write: \"done; in December 2026 the press reported that work on the campus was paused until financing closes\"."
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
