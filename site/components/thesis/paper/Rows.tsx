@@ -8,6 +8,7 @@ import { inline, type Inline } from "@/lib/thesis/reportmd";
 export function Marked({ x }: { x: Inline[] }) {
   return x.map((p, i) => {
     if (p.t === "bold") return <strong key={i} style={{ fontWeight: 600 }}>{p.s}</strong>;
+    if (p.t === "sections") return <Fragment key={i}>{p.s.split(/(\d+)/).map((q, j) => (j % 2 ? <a key={j} href={`#section-${q}`}>{q}</a> : q))}</Fragment>;
     if (p.t !== "mark") return <Fragment key={i}>{p.s}</Fragment>;
     return (
       <span key={i} className="mark" data-marks="1">
@@ -176,7 +177,20 @@ export function Profile({ c, top }: { c: Company; top: number }) {
   );
 }
 
-export type Belief = { claim: string; for: string[]; against: string[]; due: string };
+export type Belief = { claim: string; for: string[]; against: string[]; due: string; draw: { title: string; of?: number; rows: { name: string; v: number; say: string; color: string }[] } };
+/** The one measure a belief turns on: two or three bars on one scale, or a part of a whole. */
+function Measure({ d }: { d: Belief["draw"] }) {
+  const top = d.of ?? Math.max(...d.rows.map((r) => r.v));
+  return (
+    <figure style={{ margin: "18px 0 0" }}>
+      <figcaption style={{ fontSize: 13, color: "var(--grey)", paddingBottom: 8 }}>{d.title}</figcaption>
+      {d.rows.map((r) => <div key={r.name} style={{ paddingBottom: 9 }}>
+        <p style={{ display: "flex", justifyContent: "space-between", gap: 10, fontSize: 13, lineHeight: 1.35, paddingBottom: 3 }}><span>{r.name}</span><span className="fig" style={{ whiteSpace: "nowrap" }}>{r.say}</span></p>
+        <div style={d.of ? { background: "var(--fog)", outline: "1px solid var(--hair)", outlineOffset: -1 } : undefined}><div style={bar((100 * r.v) / top, COLOR[r.color], { height: 18 })} /></div>
+      </div>)}
+    </figure>
+  );
+}
 export function BeliefView({ b, n }: { b: Belief; n: number }) {
   const side = (name: string, of: string[]): ReactNode => (
     <div><p style={{ fontWeight: 600, fontSize: 14, borderBottom: "1px solid var(--ink)", paddingBottom: 4 }}>{name}</p>
@@ -184,7 +198,7 @@ export function BeliefView({ b, n }: { b: Belief; n: number }) {
   );
   return (
     <section className="belief" aria-label={b.claim}>
-      <div><p className="serif num-big">{n}</p><h2 className="subhead">{b.claim}</h2><p style={{ fontSize: 14, marginTop: 14 }}><span style={{ color: "var(--cardinal)", fontWeight: 600 }}>The answer is due:</span> <T s={b.due} /></p></div>
+      <div><h2 className="subhead" style={{ fontSize: 26 }}><span style={{ color: "var(--cardinal)", fontWeight: 400, marginRight: 10 }}>{n}</span>{b.claim}</h2><p style={{ fontSize: 14, marginTop: 14 }}><span style={{ color: "var(--cardinal)", fontWeight: 600 }}>The answer is due:</span> <T s={b.due} /></p><Measure d={b.draw} /></div>
       {side("What the record shows for it", b.for)}
       {side("What it shows against it", b.against)}
     </section>

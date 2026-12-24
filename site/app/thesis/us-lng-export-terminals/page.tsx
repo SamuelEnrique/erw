@@ -52,7 +52,7 @@ export default async function ReportPage() {
     { key: "sources", label: "Sources", body: <Sources {...p} /> },
     { key: "full", label: "Full text", body: (
       <>
-        <header style={{ padding: "26px 0 30px" }}><p className="kicker">{words.full.kicker}</p><h1 className="banner" style={{ marginTop: 8, maxWidth: "21ch" }}>{words.full.head}</h1><p className="deck" style={{ marginTop: 18, maxWidth: "64ch" }}>{READ}</p></header>
+        <header className="opening"><div><p className="kicker">{words.full.kicker}</p><h1 className="banner" style={{ marginTop: 8 }}>{words.full.head}</h1></div><div><p className="body">{READ}</p></div></header>
         {r.sections.filter((s) => FULL[0].of.includes(s.n)).map((s) => <Text key={s.n} s={s} />)}
       </>
     ) },

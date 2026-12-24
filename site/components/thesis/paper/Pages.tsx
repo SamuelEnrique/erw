@@ -4,7 +4,7 @@
 // report's own tables (lib/thesis/paper.ts).
 import type { ReactNode } from "react";
 import { Plate } from "@/components/news/News";
-import { inline, plain, type ReportText } from "@/lib/thesis/reportmd";
+import { plain, type ReportText } from "@/lib/thesis/reportmd";
 import * as D from "@/lib/thesis/paper";
 import type words from "@/data/thesis/us-lng-export-terminals.pages.json";
 import { Cost, Fleet, Gap, Share, Ships, Terminals, Volume } from "./Drawings";
@@ -14,11 +14,9 @@ export type W = typeof words;
 type P = { r: ReportText; w: W };
 
 const Opening = ({ kicker, head, deck, children }: { kicker: string; head: string; deck?: string; children?: ReactNode }) => (
-  <header style={{ padding: "26px 0 30px" }}>
-    <p className="kicker">{kicker}</p>
-    <h1 className="banner" style={{ marginTop: 8, maxWidth: "21ch" }}>{head}</h1>
-    {deck ? <p className="deck" style={{ marginTop: 18, maxWidth: "64ch" }}><T s={deck} /></p> : null}
-    {children}
+  <header className="opening">
+    <div><p className="kicker">{kicker}</p><h1 className="banner" style={{ marginTop: 8 }}>{head}</h1></div>
+    <div>{deck ? <p className="deck"><T s={deck} /></p> : null}{children}</div>
   </header>
 );
 const Story = ({ kicker, head, text, big }: { kicker: string; head: string; text: string | string[]; big?: boolean }) => (
@@ -35,14 +33,16 @@ export function Niche({ r, w }: P) {
   const n = w.niche, b = D.build(r);
   return (
     <>
-      <Opening kicker={n.kicker} head={n.head} deck={n.deck} />
-      <Plate id="fleet" title={n.hero.title} unit={n.hero.unit} source={<T s={n.hero.source} />}><Fleet running={b.running} starting={b.starting} due={b.due} words={n.hero} /></Plate>
+      <div className="front">
+        <header><p className="kicker">{n.kicker}</p><h1 className="banner" style={{ marginTop: 8 }}>{n.head}</h1>{n.deck.map((q) => <p key={q} className="deck"><T s={q} /></p>)}</header>
+        <Plate id="fleet" title={n.hero.title} unit={n.hero.unit} source={<T s={n.hero.source} />}><Fleet running={b.running} starting={b.starting} due={b.due} words={n.hero} /></Plate>
+        <Plate id="sold" title={n.sold.title} source={<T s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate>
+      </div>
       <Band><div className="cols ruled c-444">{n.stories.map((s) => <Story key={s.kicker} {...s} />)}</div></Band>
       <Band>
-        <div className="cols ruled c-444">
-          <Plate id="sold" title={n.sold.title} source={<T s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate>
+        <div className="cols ruled c-84">
           <nav aria-label="Inside this report"><p className="kicker">Inside</p>
-            <ul style={{ listStyle: "none", margin: "4px 0 0", padding: 0 }}>{n.inside.map((i) => <li key={i.to} style={{ borderBottom: "1px solid var(--hair)" }}><a href={`#${i.to}`} className="smallhead serif" style={{ display: "block", padding: "9px 0", textDecoration: "none", fontSize: 18 }}>{i.text}</a></li>)}</ul>
+            <ul className="inside">{n.inside.map((i) => <li key={i.to}><a href={`#${i.to}`} className="subhead serif">{i.text}</a></li>)}</ul>
           </nav>
           <div><p className="kicker">Words used here</p>
             <dl style={{ margin: "4px 0 0", fontSize: 14, lineHeight: 1.45 }}>{n.words.map(([k, v]) => <div key={k} style={{ padding: "8px 0", borderBottom: "1px solid var(--hair)" }}><dt style={{ fontWeight: 600, display: "inline" }}>{k}.</dt> <dd style={{ display: "inline", margin: 0 }}><T s={v} /></dd></div>)}</dl>
@@ -109,13 +109,13 @@ export function Unit({ r, w }: P) {
       <Opening kicker={u.kicker} head={u.head} deck={u.deck} />
       <Plate id="fees" title={u.fees.title} unit={u.fees.unit} source={<T s={u.fees.source} />}><Fees rows={u.fees.rows} top={29} /></Plate>
       <Band top={48}><div className="cols ruled c-66">
-        <div><Story {...u.income} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} source={<T s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div></div>
+        <div><Story {...u.income} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} source={<T s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div><div className="rule-hair" style={{ marginTop: 30, paddingTop: 18 }}><Story {...u.against} /></div></div>
         <div><Story {...u.cost} /><div style={{ marginTop: 20 }}><Plate id="cost" title={u.cost.title} unit={u.cost.unit} source={<T s={u.cost.source} />}><Cost of={D.costs(r)} /></Plate></div></div>
       </div></Band>
-      <Band top={48}><div className="cols ruled c-48">
-        <div><Story {...u.sales} /><div className="rule-hair" style={{ marginTop: 26, paddingTop: 18 }}><Story {...u.against} /></div></div>
+      <Band top={48}>
+        <div className="cols c-57" style={{ marginBottom: 26 }}><div><p className="kicker">{u.sales.kicker}</p><h2 className="head" style={{ marginTop: 5 }}>{u.sales.head}</h2></div><p className="body" style={{ maxWidth: "62ch", alignSelf: "end" }}><T s={u.sales.text} /></p></div>
         <Plate id="sales" title={u.sales.title} unit={u.sales.unit} source={<T s={u.sales.source} />}><Sales rows={D.agreements(r)} colors={seller} /></Plate>
-      </div></Band>
+      </Band>
     </>
   );
 }
@@ -205,4 +205,3 @@ export function Sources({ r, w }: P) {
     </>
   );
 }
-export { inline };
