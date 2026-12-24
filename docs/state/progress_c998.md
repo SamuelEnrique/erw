@@ -10,7 +10,7 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 |---|---|---|
 | 1 | Three fresh strangers score `aipower_v4_after.md` | done: 7 (seed), 7.5 (infrastructure), 7.5 (AI lab), all three would show it; verdicts in `agent/aipower/aipower_v4_after_a.md`, `_b.md`, `_c.md` |
 | 3 | What was missing: a national count, federal air rules, more states, lead investors; and late events the strangers named | done: 226 cells (`fills/p5_*.json`), each marked by a second reader (`marks/p5_*_marks.json`), joined by `p5_join.py` into `agent/aipower/store5.md` and `sources5.json` |
-| 2 | Three editions under eight pages from the one store (seed, infrastructure, AI lab), two strangers of its own kind each | written from 19:06 by three writers (`editions/brief.md`); then a proof each (`editions/proof.md`), then two strangers each (`editions/reader_brief.md`) |
+| 2 | Three editions under eight pages from the one store, two strangers of its own kind each | scored: seed 6.5 and 6.5; infrastructure 7 and 7.5; AI lab 7 and 6.5 (`editions/NAME_1.md`, `NAME_2.md`). Seven pages each. The faults are being put right in copies beside them, `editions/NAME_after.md` (`editions/mend.md`); the copies are not scored |
 | 4 | The best version in the format of `next-generation-geothermal.pages.json`, under `docs/state/c998/pages/` | brief and check written (`pages/brief.md`, `pages/check.py`); not begun |
 
 **If this window stops here:** read the table above and the last commit's message; the files named there say what is next. The sections below are of the first window (sessions 42000 to 42065), whose work is done.
@@ -65,5 +65,5 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 - The strangers were given `aipower_v4_after.md` as it stands, as asked, without the list of sums.
 - Two EPA cells (a47, a48) went out: the reader had been refused by name on EPA's snapshot host and read the same rule on another EPA host. No Texas host gave the text.
 - STL Partners is closed by the strict reading of its terms ("personal use", no incorporating): it sells research. Its source S615 stays in the scored copy and in nothing new. GE Vernova, Wärtsilä, Nscale and DCVC also restrict the reuse of their content, but bar no automated reader and tell of their own business: they stay. For Samuel to rule.
-- Argo's cost is not printed: Williams gives none, and two honest sums differ by USD 0.6 billion.
+- Argo's cost was first not printed, since Williams gives none and two honest sums differ by USD 0.6 billion. Both infrastructure readers then took it out of the cited papers by subtraction, so the mended copy tells the subtraction as a range and an inference.
 - No national total is printed as fact: 914 MW is what is documented, on different days; Cleanview's 2 GW is told as Cleanview's.

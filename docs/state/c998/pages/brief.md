@@ -8,6 +8,8 @@ You write `docs/state/c998/pages/on-site-power-for-ai-datacenters.pages.json`: t
 `docs/state/c998/agent/aipower/aipower_v4_after.md` (the checked report), `store5.md` in the same folder (the fifth pass, marked by second readers), the three short editions in `docs/state/c998/editions/` with their sums files (the newest, tightest wording), and
 the strangers' verdicts (`aipower_v4_after_a.md`, `_b.md`, `_c.md`; `docs/state/c998/editions/*_1.md`, `*_2.md`): what they praised leads, what they called dense or machine-made goes. `docs/state/c998/charts/*.csv` hold rows for the drawings. No web page is opened, no new fact is made.
 
+**What was found wrong after the report (these win over `aipower_v4_after.md`):** the mended editions `docs/state/c998/editions/*_after.md` with their `*_after_changes.md`, their sources in `store5.md` (parts p6). The proofs `*_proof.md` list older slips. Where the report and a mended edition differ, the edition holds. STL Partners' source S615 is closed: nothing from it.
+
 ## The pages, in the reader's order
 
 Keep geothermal's keys where this niche has the same thing, with the same shape inside, so that the same components can draw them; where it has none, a new key built from the same blocks (`head`, `deck`, `title`, `unit`, `legend`, `rows`, `cols`, `text`, `source`).
