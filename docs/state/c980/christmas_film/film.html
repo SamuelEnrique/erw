@@ -1,0 +1,82 @@
+<!doctype html><meta charset=utf-8><title>Christmas evening, the film</title>
+<!-- One page for every version of the film. film.mjs loads it, calls setup(shape, treatment, data) and then draw(second) for each frame.
+     Treatment a: the evening moves across the map from east to west. Treatment b: the regions in order, from the smallest fall to the largest. -->
+<style id=fonts></style>
+<style>*{box-sizing:border-box}body{margin:0;background:#F7F3EA;color:#2E2D29;font-family:P;position:relative;overflow:hidden}#kick{position:absolute;line-height:1;display:flex;align-items:baseline;gap:10px}#title,#legend,#foot,#rule{position:absolute}#title{font:600 62px/1.1 S}#legend{font-weight:400;display:flex;align-items:center;white-space:nowrap}#legend i{display:inline-block;margin-right:9px}#foot{color:#6B675F;font-weight:400;line-height:1.42}svg{position:absolute;overflow:visible}text{font-family:P}</style>
+<div id=kick></div><div id=title></div><svg id=map></svg><div id=legend></div><div id=rule></div><div id=foot></div>
+<script>
+const FOG = '#F7F3EA', INK = '#2E2D29', RAMP = ['#E3C5BF', '#BC6D69', '#8C1515'], BARE = '#E7E2D6', NS = 'http://www.w3.org/2000/svg', $ = (i) => document.getElementById(i)
+const FOOT = "The Energy Research Warehouse is a new live, harmonized reservoir of energy data built at Stanford's GSE, Doerr, and Engineering schools."
+const END = 8.0, clamp = (x) => Math.max(0, Math.min(1, x)), ease = (x) => { x = clamp(x); return x * x * (3 - 2 * x) }
+// each label: the middle of the name and of the number, in the map's own units; out = drawn outside, with a line from the label to the region
+const L = {
+  NW: { n: [240, 185] }, SW: { n: [247, 403] }, TEX: { n: [476, 462] }, CENT: { n: [461, 298] }, MIDW: { n: [614, 284] }, MIDA: { n: [782, 245] },
+  SE: { n: [722, 555], out: [716, 535, 710, 478] }, TEN: { n: [684, 365], name: 'Tenn.', d: [-3, 25], num: 30, size: 26 },
+  CAL: { n: [70, 470], out: [96, 446, 118, 378] }, NY: { n: [800, 62], out: [836, 100, 868, 142] }, NE: { n: [995, 239], out: [977, 217, 946, 152] },
+  CAR: { n: [975, 396], out: [902, 397, 862, 386] }, FLA: { n: [936, 512], out: [878, 517, 838, 530] } }
+let D, S, T, U = {}, SH
+const SHAPES = {
+  sq: { w: 1080, h: 1080, kick: [60, 56], title: [60, 114, 960, 62], map: [58, 268, 960], legend: [60, 884, 25, 28], rule: 934, foot: [60, 954, 960, 24], lines: 'Electricity use on Christmas<br>evening vs. a normal Sunday' },
+  ig: { w: 1080, h: 1920, kick: [60, 266], title: [60, 334, 960, 84], map: [34, 636, 1010], legend: [60, 1290, 27.5, 32], rule: 1362, foot: [60, 1390, 900, 32], lines: 'Electricity use on<br>Christmas evening<br>vs. a normal Sunday' } }
+SHAPES.x = SHAPES.sq   // X: the square again, written at 1080. A 16:9 frame was tried: 40% of it was empty and its names were 6 pixels high on a phone
+const el = (tag, a, up) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); up.append(e); return e }
+function setup(shape, treatment, data) {
+  D = data; T = treatment; SH = shape; S = SHAPES[shape]; document.body.style.width = S.w + 'px'; document.body.style.height = S.h + 'px'
+  const kk = shape === 'ig' ? 1.18 : 1
+  $('kick').innerHTML = `<span style="font:600 ${34 * kk}px/1 S;color:#8C1515">ERW</span><span style="font:400 ${32.5 * kk}px/1 P;position:relative;top:-2.5px">Research</span>`; $('kick').style.cssText = `left:${S.kick[0]}px;top:${S.kick[1]}px`
+  $('title').innerHTML = S.lines; $('title').style.cssText = `left:${S.title[0]}px;top:${S.title[1]}px;width:${S.title[2]}px;font-size:${S.title[3]}px`
+  const [lx, ly, lf, box] = S.legend, tiles = ['6 to 8', '9 to 10', '13 to 15'].map((w, i) => `<span style="display:flex;align-items:center;margin-left:22px"><i style="width:${box}px;height:${box}px;background:${RAMP[i]}"></i>${w}</span>`).join('')
+  $('legend').innerHTML = `<span>% less electricity used, 5 to 9 pm</span>${tiles}`; $('legend').style.cssText = `left:${lx}px;top:${ly}px;font-size:${lf}px`
+  $('rule').style.cssText = `left:60px;right:60px;top:${S.rule}px;height:2px;background:#E3DED1`
+  $('foot').textContent = FOOT; $('foot').style.cssText = `left:${S.foot[0]}px;top:${S.foot[1]}px;width:${S.foot[2]}px;font-size:${S.foot[3]}px`
+  // the frame is 1,070 units wide: the map is 1,000 and the labels in the Atlantic need the rest
+  const svg = $('map'), k = S.map[2] / 1070; svg.style.left = S.map[0] + 'px'; svg.style.top = S.map[1] + 'px'; svg.setAttribute('width', 1070 * k); svg.setAttribute('height', D.map.height * k); svg.setAttribute('viewBox', `0 0 1070 ${D.map.height}`)
+  const defs = el('defs', {}, svg), g = el('linearGradient', { id: 'front', gradientUnits: 'userSpaceOnUse', x1: 0, x2: 1, y1: 0, y2: 0 }, defs); U.grad = g; el('stop', { offset: 0, 'stop-color': '#000' }, g); el('stop', { offset: 1, 'stop-color': '#fff' }, g)
+  const m = el('mask', { id: 'm', maskUnits: 'userSpaceOnUse', x: -200, y: -50, width: 1500, height: 800 }, defs); el('rect', { x: -200, y: -50, width: 1500, height: 800, fill: 'url(#front)' }, m)
+  const base = el('g', {}, svg), col = el('g', T === 'a' ? { mask: 'url(#m)' } : {}, svg), st = el('path', { d: D.map.states, fill: 'none', stroke: '#fff', 'stroke-opacity': .4, 'stroke-width': .8 }, svg), top = el('g', {}, svg), lab = el('g', {}, svg)
+  const line = { stroke: FOG, 'stroke-width': 3, 'stroke-linejoin': 'round', 'fill-rule': 'evenodd' }; U.r = {}
+  const order = T === 'a' ? Object.keys(D.v).sort((a, b) => front(b) - front(a)) : Object.keys(D.v).sort((a, b) => D.v[b].exact - D.v[a].exact)
+  for (const r of order) {
+    const p = L[r], v = D.v[r], d = D.map.regions[r].d, ink = p.out || v.band === 0 ? INK : '#ffffff', u = U.r[r] = { i: order.indexOf(r), ink }
+    u.base = el('path', { d, fill: BARE, ...line }, base); u.fill = el('path', { d, fill: RAMP[v.band], ...line }, col)
+    if (p.out) u.lead = el('path', { d: `M${p.out[0]},${p.out[1]}L${p.out[2]},${p.out[3]}`, stroke: INK, 'stroke-width': 1.6 }, lab)
+    const f = p.size || 27, nm = { x: p.n[0], y: p.n[1] + f * .35, 'text-anchor': 'middle', 'font-size': f, 'font-weight': 400, 'paint-order': 'stroke', 'stroke-linejoin': 'round', 'stroke-width': p.out ? 0 : 7 }, e = p.d || [0, 32]
+    u.name = el('text', nm, lab); u.name.textContent = p.name || v.name; u.numAt = [p.n[0] + e[0], p.n[1] + e[1]]; u.num = el('text', { ...nm, x: 0, y: (p.num || 34) * .35, 'font-size': p.num || 34, 'font-weight': 500 }, lab); u.num.textContent = v.pct + '%'
+    u.x = front(r)
+  }
+  U.order = order; U.n = order.length; U.edge = el('path', { fill: 'none', stroke: INK, 'stroke-width': 4, 'stroke-linejoin': 'round' }, top)
+}
+const front = (r) => L[r].out ? L[r].out[2] : L[r].n[0]
+const mix = (a, b, t) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), p = h(a), q = h(b); return '#' + p.map((x, i) => Math.round(x + (q[i] - x) * t).toString(16).padStart(2, '0')).join('') }
+function draw(t) {
+  const end = ease((t - END) / .6)
+  if (T === 'a') {
+    const soft = 90, x = 905 - (905 + soft + 20) * clamp(t / (END - .3))   // at the first frame the edge is already in New England
+    U.grad.setAttribute('x1', x); U.grad.setAttribute('x2', x + soft)
+    for (const u of Object.values(U.r)) { const s = ease((u.x - x - 10) / 70); label(u, s, 1 + .22 * Math.sin(Math.PI * s)) }
+    U.edge.setAttribute('stroke-opacity', 0)
+  } else {
+    const per = (END - .35) / U.n, now = Math.min(U.n - 1, Math.floor(t / per)), left = 1 - ease((t - (END - .35)) / .5)
+    U.order.forEach((r, i) => { const u = U.r[r], s = ease((t + .1 - i * per) / .34), on = i === now ? ease((t + .1 - i * per) / .2) * (i === U.n - 1 ? left : 1 - ease((t - (i + 1) * per + .14) / .14)) : 0; u.fill.setAttribute('fill-opacity', s); u.fill.setAttribute('stroke-opacity', s ? 1 : 0); label(u, s, 1 + .3 * on); if (i === now) { U.edge.setAttribute('d', D.map.regions[r].d); U.edge.setAttribute('stroke-opacity', on) } })
+  }
+  for (const i of ['rule', 'foot']) { $(i).style.opacity = end; $(i).style.transform = i === 'foot' ? `translateY(${(1 - end) * 12}px)` : '' }
+}
+function label(u, s, big) {
+  const v = D.v[Object.keys(U.r).find((k) => U.r[k] === u)], out = !!u.lead, ink = out ? INK : mix(INK, u.ink, clamp((s - .42) / .16)), halo = mix(BARE, RAMP[v.band], s)
+  u.name.setAttribute('fill', ink); u.name.setAttribute('stroke', halo); u.num.setAttribute('fill', ink); u.num.setAttribute('stroke', halo); u.num.setAttribute('opacity', s); u.num.setAttribute('transform', `translate(${u.numAt[0]},${u.numAt[1]}) scale(${big})`)
+}
+// every label against every border: a label drawn inside must have all of its box, and m units around it, in its own region; one drawn outside must touch no region; no two labels may meet
+function clear(m) {
+  const bad = [], B = [], pt = $('map').createSVGPoint(), un = (e) => { const b = e.getBBox(), t = e === e ? e.getAttribute('transform') : 0, q = t ? t.match(/translate\(([-\d.]+),([-\d.]+)\)/).slice(1).map(Number) : [0, 0], f = +e.getAttribute('font-size'), w = b.width - 1; return { x: b.x + q[0], y: +e.getAttribute('y') + q[1] - f * .74, w, h: f * (/[gpqy]/.test(e.textContent) ? .96 : .76) } }
+  for (const [r, u] of Object.entries(U.r)) for (const e of [u.name, u.num]) { const b = un(e); B.push([r, b, e.textContent]); const wants = !u.lead; let worst = 0
+    for (let x = b.x - m; x <= b.x + b.w + m; x += 1.5) for (let y = b.y - m; y <= b.y + b.h + m; y += 1.5) { pt.x = x; pt.y = y; const own = u.base.isPointInFill(pt), any = own || Object.values(U.r).some((o) => o.base.isPointInFill(pt)); if (wants ? !own : any) worst++ }
+    if (worst) bad.push(`${r} ${e.textContent}: ${worst} points`) }
+  for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (B[i][0] !== B[j][0]) { const [p, q] = [B[i][1], B[j][1]]; if (p.x - m < q.x + q.w && q.x - m < p.x + p.w && p.y - m < q.y + q.h && q.y - m < p.y + p.h) bad.push(`${B[i][2]} meets ${B[j][2]}`) }
+  for (const [r, u] of Object.entries(U.r)) if (u.lead) { const [x1, y1, x2, y2] = L[r].out; pt.x = x2; pt.y = y2; if (!u.base.isPointInFill(pt)) bad.push(`${r}: its line ends outside the region`); for (let k = 0; k <= 1; k += .05) { const x = x1 + (x2 - x1) * k, y = y1 + (y2 - y1) * k; for (const [, b, w] of B) if (x > b.x - 3 && x < b.x + b.w + 3 && y > b.y - 3 && y < b.y + b.h + 3) { bad.push(`${r}: its line meets ${w}`); break } } }
+  const W = $('map').getBoundingClientRect(), f = [...document.querySelectorAll('text')].map((e) => e.getBoundingClientRect()); if (Math.max(...f.map((b) => b.right)) > S.w - 24 || Math.min(...f.map((b) => b.left)) < 24) bad.push('a label is too near the side')
+  const boxes = ['kick', 'title', 'legend', 'foot'].map((i) => [i, $(i).getBoundingClientRect()]).concat([['map', { top: Math.min(W.top, ...f.map((b) => b.top)), bottom: Math.max(W.bottom, ...f.map((b) => b.bottom)), left: W.left, right: W.right }]])
+  for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) { const [a, p] = boxes[i], [b, q] = boxes[j]; if (p.top < q.bottom && q.top < p.bottom && p.left < q.right && q.left < p.right) bad.push(`${a} meets ${b}`) }
+  if ($('foot').getBoundingClientRect().bottom > S.h - 24) bad.push('the footer runs off')
+  return bad
+}
+</script>
