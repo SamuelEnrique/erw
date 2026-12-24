@@ -1,0 +1,138 @@
+{
+ "by": "r8",
+ "day": "2026-12-24",
+ "marks": [
+  {
+   "id": "TerraFerno|place",
+   "mark": "right",
+   "reason": "",
+   "found": "Location: Calgary, Alberta, CA T2E 1P4. Recipient's Legal Name: Terraferno Geothermal Solutions Inc. (Canada's federal record of grants and contributions, National Research Council Canada)"
+  },
+  {
+   "id": "TerraFerno|founded",
+   "mark": "right",
+   "reason": "",
+   "found": "Well design TerraFerno ... Founded 2024 Founder Iain Hollan (CEO) (the investor's own portfolio page)"
+  },
+  {
+   "id": "TerraFerno|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "TerraFerno ... Founded 2024 Founder Iain Hollan (CEO)"
+  },
+  {
+   "id": "TerraFerno|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "our primary objective is to improve the economics of geothermal energy ... our FCDs ensure optimal flow distribution, effectively addressing challenges like heel dominance and short-circuiting in geothermal wells ... well integrity systems that push beyond legacy limits"
+  },
+  {
+   "id": "TerraFerno|solution",
+   "mark": "right",
+   "reason": "",
+   "found": "flow control devices, well integrity tools, and downhole monitoring systems specifically designed for high-temperature (300°C) and ultra-high-temperature (500°C) environments ... conventional, enhanced, and advanced geothermal systems ... patent-pending Autonomous Flow Control Devices (FCDs)"
+  },
+  {
+   "id": "TerraFerno|status",
+   "mark": "right",
+   "reason": "",
+   "found": "Agreement Date: May 2, 2025 - Dec 31, 2025 ... hire two youth mechanical engineers to assist with this mission and work towards the qualification for TerraFerno's first trial ... Agreement Type: Contribution"
+  },
+  {
+   "id": "TerraWave Energy|founded",
+   "mark": "right",
+   "reason": "",
+   "found": "Jul 2024 FOUNDED Founded Hagay Carmi, Michael Pechatnikov and Vadim Zlotnik set out to drill deep rock with directed energy."
+  },
+  {
+   "id": "TerraWave Energy|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "FOUNDERS Hagay Carmi Co-founder & CEO ... Michael Pechatnikov Co-founder & CTO, Chairman ... Vadim Zlotnik Co-founder & VP R&D"
+  },
+  {
+   "id": "TerraWave Energy|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "The heat beneath our feet could power the world around the clock, yet geothermal supplies less than 1% of global electricity, because reaching it is too slow and too costly."
+  },
+  {
+   "id": "TerraWave Energy|solution",
+   "mark": "right",
+   "reason": "",
+   "found": "building a high-power, laser-based drilling system ... designed to work through any hard rock, with no mechanical bit to wear out ... Our goals >20X Lower drilling cost than state-of-the-art mechanical drilling 5-10 km Target depth Up to 450°C Target rock temperature"
+  },
+  {
+   "id": "TerraWave Energy|status",
+   "mark": "right",
+   "reason": "",
+   "found": "WORLD FIRST · SEPTEMBER 2026 ... drilled a one-meter vertical bore through solid basalt using laser energy alone ... In separate short tests, TerraWave's laser-based technology reached a peak rate equivalent to 47.5 meters per hour. ... IN PROGRESS Field demonstration"
+  },
+  {
+   "id": "TerraWave Energy|round1",
+   "mark": "wrong",
+   "reason": "The page is the company's list of press coverage. Its headlines, dated 3 to 7 December 2026, say only that TerraWave raises or raised $22 million. The page does not say equity, does not say seed and does not say what the press calls the round; it names no lead and no investor. The kind the page bears is no more than a raise of $22 million.",
+   "found": "Dec 7, 2026 By: Carlo Cariaga TerraWave raises $22M to fund laser drilling technology for geothermal ... Dec 6, 2026 TerraWave Raises $22 Million to Drill for Deep Geothermal Energy with Lasers"
+  },
+  {
+   "id": "Criterion Energy Partners|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "3/8/2022 ... Danny Rehg, Criterion Energy Partners' Co-Founder and CEO, added (the investor's own release; no other founder is named)"
+  },
+  {
+   "id": "Criterion Energy Partners|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "positioning these customers to meet their energy demand and decarbonization goals ... The company's mission is to create a more sustainable future by making geothermal energy projects commercially viable everywhere."
+  },
+  {
+   "id": "Criterion Energy Partners|solution",
+   "mark": "right",
+   "reason": "",
+   "found": "plans to combine existing technology and processes from the drilling of oil and gas wells with proprietary designs to create clean, reliable energy from subsurface heat ... plans to develop distributed energy projects ... deliver direct heat and power to industrial customers"
+  },
+  {
+   "id": "Criterion Energy Partners|us_work",
+   "mark": "wrong",
+   "reason": "The page says \"its first of a kind project in Texas\", a claim that the project is new of its kind, not that it is the company's first project. The rest is on the page: the immediate focus is direct heat and power for industrial customers in the Texas Gulf Coast, as of 8 March 2022. Write \"a first of a kind project in Texas\".",
+   "found": "Criterion plans to use the proceeds from this investment to advance its first of a kind project in Texas ... Criterion's immediate focus is to deliver direct heat and power to industrial customers in the Texas Gulf Coast"
+  },
+  {
+   "id": "Criterion Energy Partners|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "3/8/2022 HOUSTON, TX / ACCESSWIRE / March 8, 2022 / PATTERSON-UTI ENERGY, INC. (NASDAQ:PTEN) today announced a strategic investment in Criterion Energy Partners, Inc. (no sum is given on the page)"
+  },
+  {
+   "id": "EnergySource Minerals|place",
+   "mark": "right",
+   "reason": "",
+   "found": "Address 2524 Gateway Road Carlsbad, CA 92009"
+  },
+  {
+   "id": "EnergySource Minerals|solution",
+   "mark": "wrong",
+   "reason": "The page speaks of the future: it calls the company a \"project that will use\" its extraction technology, where the value says \"uses\". The page also does not say in words that this technology is ILiAD: it names ILiAD separately as \"a one-of-a-kind technological breakthrough that is revolutionizing how lithium is produced\". The products (battery spec lithium, manganese and zinc coproducts, from brine after geothermal energy production) and ATLiS as the first are on the page.",
+   "found": "EnergySource Minerals is an American critical mineral processing and refining project that will use its innovative, proven extraction technology to make battery spec lithium products and extract manganese and zinc coproducts from brine after geothermal energy production."
+  },
+  {
+   "id": "EnergySource Minerals|status",
+   "mark": "wrong",
+   "reason": "The news page is a list of headlines and does not say that Project ATLiS is still in development. The second sentence is on the page: the newest item, dated January 25, 2025 and credited to the U.S. Department of Energy, is \"LPO Announces Conditional Commitment for Project ATLiS for Lithium Hydroxide Production in California\".",
+   "found": "U.S. Department of Energy (January 25, 2025) LPO Announces Conditional Commitment for Project ATLiS for Lithium Hydroxide Production in California"
+  },
+  {
+   "id": "EnergySource Minerals|us_work",
+   "mark": "wrong",
+   "reason": "The page does not say the project is beside the affiliate's operations. It says the company works \"in coordination with its EnergySource affiliate focused on geothermal power operations and development on the Salton Sea resource area\". Project ATLiS as a lithium project in Imperial County, California is on the page.",
+   "found": "leading the development of Project ATLiS, a premier lithium project located in Imperial County, California, United States. ... in coordination with its EnergySource affiliate focused on geothermal power operations and development on the Salton Sea resource area"
+  },
+  {
+   "id": "EnergySource Minerals|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "PRNewswire (May 3, 2022) EnergySource Minerals Raises Strategic Investment from Schlumberger and TechMet to Scale Lithium Extraction Technology (no sum is given on the page)"
+  }
+ ]
+}
