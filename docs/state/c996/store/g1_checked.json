@@ -1,0 +1,942 @@
+{
+ "key": "g1",
+ "filled_by": "gatherer g1, chain 996",
+ "checked_by": "r1",
+ "checked": "2026-12-24",
+ "startups": [
+  {
+   "name": "Fervo Energy",
+   "in_niche": "Develops, owns and runs enhanced geothermal power plants in Utah and Nevada; venture backed until it listed on Nasdaq in May 2026.",
+   "cells": {
+    "place": {
+     "value": "Houston, Texas",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "Our corporate headquarters are located at 811 Main Street, Suite 1700, Houston, TX 77002.",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "as_of": "2026-05"
+    },
+    "founded": {
+     "value": "2017 (incorporated in Delaware on 26 May 2017)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "Fervo Energy Company, the registrant and the issuer of the Class A common stock in this offering, was incorporated as a Delaware corporation on May 26, 2017.",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "as_of": "2026-05"
+    },
+    "founders": {
+     "value": "Tim Latimer, chief executive and chair of the board, and Jack Norbeck, chief technical officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "Tim Latimer, our Chief Executive Officer and Chair of our board of directors, and Jack Norbeck, PhD., our Chief Technical Officer ... “Co-Founders” means, together, Tim Latimer and Jack Norbeck, PhD.",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "as_of": "2026-05"
+    },
+    "problem": {
+     "value": "Traditional geothermal power relies on rare natural fracture networks underground, which has limited how far it can scale and made development risky.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "enabling predictable heat recovery without reliance on rare natural fracture networks. This standardized, repeatable approach addresses the scalability and development risks that have historically constrained traditional geothermal",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "as_of": "2026-05"
+    },
+    "solution": {
+     "value": "Builds, owns and operates enhanced geothermal plants: it applies horizontal drilling, multistage hydraulic fracturing and subsurface monitoring to design the flow paths in hot rock. Its first large project is the 500 megawatt Cape Station.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "We are a geothermal energy developer that builds, owns, and operates geothermal power facilities. ... We apply proven technologies, such as horizontal drilling, multistage hydraulic fracturing, and enhanced subsurface monitoring, to design and control subsurface flow pathways ... our 500-megawatt Cape Station project",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "as_of": "2026-05"
+    },
+    "people": {
+     "value": "199 full-time and part-time employees as of 31 December 2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "As of December 31, 2025, we employed 199 full-time employees and part-time employees.",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "as_of": "2025-12-31"
+    },
+    "raised_total": {
+     "value": "About USD 1.2 billion of corporate-level capital and USD 320.0 million of project-level debt and equity as of 31 December 2025, before its initial public offering",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "As of December 31, 2025, we have raised approximately $1.2 billion in corporate-level capital, while also raising $320.0 million in connection with project- level debt and equity.",
+     "publisher": "Fervo Energy (SEC filing, prospectus)",
+     "as_of": "2025-12-31"
+    },
+    "status": {
+     "value": "Listed on Nasdaq since its initial public offering of 14 May 2026. Its report for the quarter ended 30 September 2026 gives 36 megawatts online, 3 of them at its pilot Project Red, and 466 megawatts under construction at Cape Station, whose first plant block reached commercial operation on 30 September 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+     "said": "On May 14, 2026, the Company completed its IPO of Class A common stock of Fervo Energy Company ... common stock trades on the Nasdaq under the symbol ... On September 30, 2026, we declared commercial operation for the first standardized GeoBlock at Cape Station in Beaver County, Utah ... Operating: 36 megawatts are currently online and generating power, including 3 megawatts relating to our pilot project, Project Red. ... Under Construction: 466 megawatts are currently in construction at Cape Station",
+     "publisher": "Fervo Energy (SEC filing, quarterly report)",
+     "as_of": "2026-09-30"
+    },
+    "us_work": {
+     "value": "Cape Station in Beaver County, Utah: in August 2026 it signed a 15-year contract to sell Google the output of a 396 MW project there.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+     "said": "On August 26, 2026, Cape Generating Station 6 LLC, a wholly owned subsidiary of Fervo, entered into a 15-year PPA with Google Energy LLC (“Google”) for the sale of energy products from a 396 MW EGS project at Cape Station in Beaver County, Utah.",
+     "publisher": "Fervo Energy (SEC filing, quarterly report)",
+     "as_of": "2026-09-30"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2023-04-06",
+     "kind": "convertible note, from a principal owner holding more than 10% of the company whom the filing does not name; converted into Series D-2 preferred stock in February 2024",
+     "amount": "USD 10.0 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "On April 6, 2023, the Company entered into convertible notes (“2023 Notes”) with a principal owner owning greater than 10% of the Company, for a principal amount of $10.0 million in exchange for cash proceeds of $10.0 million. ... In February 2024, pursuant to the issuance of Series D-1 redeemable convertible preferred stock, a Qualified Financing Transaction occurred and the 2023 Notes converted to Series D-2 redeemable convertible preferred stock",
+     "publisher": "Fervo Energy (SEC filing, prospectus)"
+    },
+    {
+     "date": "2024",
+     "kind": "Series D preferred stock, sold in February and December 2024 (the investors listed are only the related persons the prospectus names; it names no lead)",
+     "amount": "USD 368.3 million gross",
+     "investors": [
+      "Congruent Continuity Fund I, LP",
+      "DCVC Climate Select L.P.",
+      "Technology Impact Growth Fund II, L.P.",
+      "Energy Climate Capital I, LLC",
+      "Breakthrough Energy Ventures Select Fund I, L.P."
+     ],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "$368.3 million in gross proceeds from our Series D preferred stock financing in 2024 ... Congruent Continuity Fund I, LP ... Feb 2024 2,961,734 (Series D-1) ... DCVC Climate Select L.P. ... Feb 2024 3,948,979 (Series D-1) ... Technology Impact Growth Fund II, L.P. ... Feb 2024 3,948,977 (Series D-1) ... Energy Climate Capital I, LLC ... Feb 2024 786,217 (Series D-1) ... Breakthrough Energy Ventures Select Fund I, L.P. ... Dec 2024 1,420,131 (Series D-3)",
+     "publisher": "Fervo Energy (SEC filing, prospectus)"
+    },
+    {
+     "date": "2025-12",
+     "kind": "Series E preferred stock (the investors listed are only the related persons the prospectus names; it names no lead)",
+     "amount": "USD 462.0 million gross",
+     "investors": [
+      "Devon Technology Ventures Holdings, L.L.C.",
+      "Breakthrough Energy Ventures Select Fund I, L.P.",
+      "Congruent Continuity Fund I, LP",
+      "DCVC Climate Select, L.P.",
+      "Technology Impact Growth Fund II, L.P."
+     ],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "$462.0 million in gross proceeds from our Series E equity raise in 2025 ... Devon Technology Ventures Holdings, L.L.C. ... Dec 2025 6,118,752 (Series E-1) ... Breakthrough Energy Ventures Select Fund I, L.P. ... Dec 2025 2,141,563 (Series E-1) ... Congruent Continuity Fund I, LP ... Dec 2025 611,875 (Series E-1) ... DCVC Climate Select, L.P. ... Dec 2025 1,223,750 (Series E-1) ... Technology Impact Growth Fund II, L.P. ... Dec 2025 1,223,750 (Series E-1)",
+     "publisher": "Fervo Energy (SEC filing, prospectus)"
+    },
+    {
+     "date": "2025",
+     "kind": "project finance (project-level preferred equity in Cape Station Phase I)",
+     "amount": "USD 100.0 million and USD 75.0 million",
+     "investors": [
+      "Catalyst",
+      "Centaurus"
+     ],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "Catalyst subscribed to 4,635 Class A Units in Cape Phase I HoldCo, LLC for a total capital contribution of $100.0 million. Centaurus subscribed to 7,500 Class A Units in Cape P1 Intermediate HoldCo for an initial contribution of $75.0 million. ... Net cash provided by financing activities during 2025 was attributable to significant equity and debt financing transactions completed during the year. Cash inflows included $461.4 million of net proceeds from our Series E preferred stock financing, $99.5 million of net proceeds from a preferred stock issuance with Catalyst, $74.5 million of net proceeds from a preferred stock and warrants issuance with Centaurus",
+     "publisher": "Fervo Energy (SEC filing, prospectus)"
+    },
+    {
+     "date": "2026-03-06",
+     "kind": "project finance (a credit facility for the first phase of Cape Station: debt, not equity)",
+     "amount": "about USD 421.4 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm",
+     "said": "on March 6, 2026, we closed an approximately $421.4 million project finance credit facility with a syndicate of nine lenders (the “Project Granite Facility”) for the first phase of our Cape Station development.",
+     "publisher": "Fervo Energy (SEC filing, prospectus)"
+    },
+    {
+     "date": "2026-05-14",
+     "kind": "IPO (Nasdaq: FRVO)",
+     "amount": "about USD 2.2 billion gross (80,500,000 shares at USD 27.00)",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+     "said": "On May 14, 2026, we completed our IPO of an aggregate of 80,500,000 shares of Class A common stock at a price of $27.00 per share, which includes 10,500,000 of the Class A common stock issued upon the underwriters’ full exercise of their option to purchase additional shares. The gross proceeds from the IPO were approximately $2.2 billion",
+     "publisher": "Fervo Energy (SEC filing, quarterly report)"
+    }
+   ],
+   "not_found": {
+    "rounds": "The Series A, and the names and leads the company gives its rounds of 2021 and 2022, stand on fervoenergy.com (robots file shuts the reader out by name) and businesswire.com (robots file timed out). Fervo first filed with the SEC in 2021, so no Form D covers an earlier round. The leads of the Series D and Series E are on the same refused pages; B Capital's own page on its investment (b.capital, January 2026) does not say that it led the round. The investor DCVC writes, at https://www.dcvc.com/news-insights/fervo-raises-462m-to-power-the-grids-zero-carbon-future/ , 'When we led Fervo's Series C in 2022': the Form D of 2022 names no series and no investor, so DCVC is not entered as that round's lead. The Series D of the prospectus (USD 368.3 million gross) also stands in two Forms D, first sales of 7 February and 13 December 2024, not entered twice."
+   }
+  },
+  {
+   "name": "Sage Geosystems",
+   "in_niche": "Privately held developer of geothermal power and underground energy storage in hot dry rock, with its office in Houston, a storage facility in Texas and a planned plant in Nevada; raised a Series B in January 2026.",
+   "cells": {
+    "place": {
+     "value": "Houston, Texas",
+     "url": "https://www.sagegeosystems.com/contact",
+     "said": "office 515 W Greens Road, Houston, TX 77067",
+     "publisher": "Sage Geosystems",
+     "as_of": "2026-12-24"
+    },
+    "founded": {
+     "value": "2020",
+     "url": "https://www.nabors.com/sage-geosystems-and-nabors-industries-team-accelerate-commercialization-geothermal-energy/",
+     "said": "Founded in 2020, Sage brings innovative geothermal technology and a team with a proven track record of action and delivery.",
+     "publisher": "Sage Geosystems and Nabors Industries (joint release on the page of the investor Nabors)",
+     "as_of": "2021-06-24"
+    },
+    "problem": {
+     "value": "The page states the problem only by implication: geothermal power and storage that are safe, scalable and cheap enough for mass commercial use, and that can be built almost anywhere because they use hot dry rock, which is abundant around the globe.",
+     "url": "https://www.sagegeosystems.com/technology",
+     "said": "Pressure Geothermal represents an evolution of traditional geothermal, leveraging breakthroughs in subsurface technologies to create power generation & energy storage systems that are safe, scalable, and cost-effective for mass commercial use. ... Allows for geothermal deployment in hot dry rock, an abundant resource around the globe, thus enabling power plants to be built just about anywhere.",
+     "publisher": "Sage Geosystems",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "Engineers fractures in hot dry rock that hold water under pressure: a two-well system generates power, and a single-well system (EarthStore) stores energy for 8 hours or more. The company models 25-50% more net power than traditional hot dry rock methods.",
+     "url": "https://www.sagegeosystems.com/technology",
+     "said": "Subsurface breakthroughs unlock 25-50% (modeled) greater net power output compared to traditional hot dry rock geothermal technologies ... Fractures that inflate and deflate in the engineered reservoir to store water under pressure and transfer heat from the earth's subsurface to the water. ... Uses thermal and mechanical energy from the Earth in a two-well system to generate sustainable, resilient, and affordable utility-scaled power. ... EarthStore™ uses mechanical energy from the Earth in a single-well system to charge and discharge energy for long-durations of 8+ hours to multi-day timescales.",
+     "publisher": "Sage Geosystems",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "Its first commercial energy storage facility, 3 MW at San Miguel Electric Cooperative in Christine, Texas, is listed with completion in 2026 (the page's label reads both estimated and completed); its first commercial power generation facility, with Ormat in Nevada, is to be completed in 2027.",
+     "url": "https://www.sagegeosystems.com/projects",
+     "said": "Nevada Est. Completion: Completed: 2027 Sage's first commercial power generation facility ... Christine, TX Est. Completion: Completed: 2026 Sage's first commercial energy storage facility – 3MW at San Miguel Electric Cooperative Inc. (SMECI) ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada, which will be completed in 2027.",
+     "publisher": "Sage Geosystems",
+     "as_of": "2026-12-24"
+    },
+    "us_work": {
+     "value": "Texas and Nevada: the energy storage facility at San Miguel Electric Cooperative in Christine, Texas, tests in Starr County, Texas, feasibility studies for the Army at Fort Bliss and the Navy at Corpus Christi, and a planned power plant with Ormat in Nevada.",
+     "url": "https://www.sagegeosystems.com/projects",
+     "said": "Geothermal Power Generation Feasibility Study for Army (Fort Bliss) and Navy (Naval Air Station Corpus Christi) ... Sage's first commercial energy storage facility – 3MW at San Miguel Electric Cooperative Inc. (SMECI) ... we tested our pressure geothermal technology in Starr County, TX ... Partnering with Ormat for a first-of-its-kind pressure geothermal power generation facility in Nevada",
+     "publisher": "Sage Geosystems",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2021-06-24",
+     "kind": "financing (the page does not name the series)",
+     "amount": "USD 12 million (USD 10 million from Nabors, USD 2 million from Virya)",
+     "investors": [
+      "Nabors",
+      "Virya"
+     ],
+     "lead": "Nabors",
+     "url": "https://www.nabors.com/sage-geosystems-and-nabors-industries-team-accelerate-commercialization-geothermal-energy/",
+     "said": "HOUSTON, June 24, 2021 ... Sage Geosystems Inc. (Sage), Nabors Industries (Nabors), and Virya, LLC (Virya) are excited to announce the signing of a $12 million financing led by Nabors. Nabors and Virya will invest $10 million and $2 million, respectively.",
+     "publisher": "Sage Geosystems and Nabors Industries (joint release on the page of the investor Nabors)"
+    },
+    {
+     "date": "2026-01-21",
+     "kind": "Series B",
+     "amount": "over USD 97 million",
+     "investors": [
+      "Ormat",
+      "Carbon Direct Capital"
+     ],
+     "lead": "Ormat and Carbon Direct Capital",
+     "url": "https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Announces-Co-Lead-of-Series-B-Investment-in-Sage-Geosystems-to-Advance-Next-Generation-Geothermal-Technology/default.aspx",
+     "said": "RENO, Nev., Jan. 21, 2026 ... today announced a $25 million equity investment in an over $97 million Series B funding round for Sage Geosystems Inc. (“Sage”), a pioneer in next-generation geothermal and energy storage technology. Ormat and Carbon Direct Capital co-led the Series B financing",
+     "publisher": "Ormat Technologies (investor)"
+    }
+   ],
+   "not_found": {
+    "founders": "sagegeosystems.com/company names the leadership (Cindy Taff, chief executive; Lev Ring, president and chief technology officer; Lance Cook, chief scientist) and calls no one a founder; the release of 2021 on nabors.com names Lev Ring as chief executive then, not as founder",
+    "people": "no count on sagegeosystems.com, in Ormat's release or in the release of 2021 on nabors.com",
+    "raised_total": "no total on sagegeosystems.com, in Ormat's release or in the release of 2021 on nabors.com",
+    "rounds": "The Series A (announced on businesswire.com in February 2024) could not be read: the host's robots file timed out. The other investors of the Series B are on a businesswire.com release too. sagegeosystems.com/company shows its investors as logos with descriptions, not names. An Air Force page on a contract with Sage (afmc.af.mil) could not be read: its robots file answered HTTP 403."
+   }
+  },
+  {
+   "name": "XGS Energy",
+   "in_niche": "Privately held, venture-backed developer of closed-loop geothermal systems that need no natural water, with a project in New Mexico; raised a Series B in February 2026.",
+   "cells": {
+    "problem": {
+     "value": "The investor's page states no problem outright: it says the technology works without fracking or water-intensive processes, which widens where geothermal can be deployed and lowers its environmental impact.",
+     "url": "https://alignedclimatecapital.com/portfolio/xgs-energy/",
+     "said": "Its patented Thermal Reach Enhancement (TRE) technology improves heat transfer efficiency without relying on fracking or water-intensive processes, enabling broader geographic deployment with reduced environmental impact.",
+     "publisher": "Aligned Climate Capital (investor)",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "Develops closed-loop geothermal systems with a patented Thermal Reach Enhancement technology that improves heat transfer, to supply firm power to utilities, hyperscalers and other energy-intensive users.",
+     "url": "https://alignedclimatecapital.com/portfolio/xgs-energy/",
+     "said": "XGS Energy is a geothermal technology company developing closed-loop systems that unlock consistent, baseload power from heat beneath the Earth’s surface. Its patented Thermal Reach Enhancement (TRE) technology improves heat transfer efficiency ... XGS aims to deliver scalable clean firm power for utilities, hyperscalers, and other energy-intensive operations.",
+     "publisher": "Aligned Climate Capital (investor)",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "In early 2026 it was scaling development of its New Mexico geothermal project with Meta and had signed partnerships with Baker Hughes for drilling and Vallourec for pipe supply.",
+     "url": "https://www.clear-sky.com/about/spring-2026-newsletter/",
+     "said": "In February 2026, ClearSky Fund IV co-led XGS Energy‘s Series B financing round. XGS is scaling development on its New Mexico geothermal project with Meta and has signed key partnerships with Baker Hughes for drilling and Vallourec for subsurface pipe supply.",
+     "publisher": "ClearSky (investor)",
+     "as_of": "2026-02"
+    },
+    "us_work": {
+     "value": "New Mexico: an agreement with Meta, announced by the governor on 12 June 2025, to develop 150 megawatts of geothermal power in two phases, expected to be fully operational by 2030.",
+     "url": "https://www.governor.state.nm.us/2025/06/12/governor-announces-xgs-energy-meta-geothermal-partnership-nation-leading-150-mw-geothermal-project-on-its-way-to-new-mexico/",
+     "said": "Jun 12, 2025 ... today announced that XGS Energy and Meta have entered into an agreement to develop 150 megawatts of advanced geothermal energy in New Mexico. ... The two-phase project is expected to be fully operational by 2030, with the first phase launching on a smaller scale and the second expanding to full capacity.",
+     "publisher": "Office of the Governor of New Mexico",
+     "as_of": "2025-06-12"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2026-02",
+     "kind": "Series B (ClearSky Fund IV co-led it; the other lead and the sum are not on the page)",
+     "amount": "not disclosed",
+     "investors": [
+      "ClearSky Fund IV"
+     ],
+     "lead": "",
+     "url": "https://www.clear-sky.com/about/spring-2026-newsletter/",
+     "said": "In February 2026, ClearSky Fund IV co-led XGS Energy‘s Series B financing round.",
+     "publisher": "ClearSky (investor)"
+    }
+   ],
+   "not_found": {
+    "founded": "xgsenergy.com could not be read (its robots file answered HTTP 403, twice); the investor and agency pages read give no year",
+    "founders": "xgsenergy.com could not be read; Aligned Climate Capital, ClearSky, VoLo Earth and the Department of Energy name no founder",
+    "people": "xgsenergy.com could not be read; no count on the investor and agency pages",
+    "raised_total": "xgsenergy.com could not be read; no total on the investor and agency pages",
+    "rounds": "The releases of 2023 (a Series A led by Anzu Partners), 2024 and March 2025 stand on businesswire.com (robots file timed out) and anzupartners.com (robots file answered HTTP 403). VoLo Earth's blog carries only the headline of the USD 20 million raise under a later date, so it is not used. The Department of Energy's list of geothermal projects it supports (energy.gov, updated 21 September 2026) gives XGS a deep vertical appraisal well in Socorro County, New Mexico, with no sum. An ARPA-E list gives XGS an award of USD 3,000,000 (SUPERHOT program) and places it in Houston, Texas; the list carries no year in its text, so the award is not entered as a round.",
+    "place": "a cell was filled and the second reader did not mark it right"
+   }
+  },
+  {
+   "name": "Mazama Energy",
+   "in_niche": "Privately held, venture-backed developer of superhot rock enhanced geothermal at Newberry, Oregon; raised a Series B in September 2026.",
+   "cells": {
+    "founders": {
+     "value": "No individual founder is named on the pages read. Khosla Ventures says it incubated the company; the chief executive is Sriram Vasantharajan.",
+     "url": "https://www.khoslaventures.com/posts/mazama-energy-unveils-the-worlds-hottest-enhanced-geothermal-system-a-629-degf-331-degc-breakthrough-at-newberry-oregon-ideal-for-powering-ai",
+     "said": "Mazama Energy, a company incubated by Khosla Ventures and backed by us and Gates Frontier ... said Sriram Vasantharajan, CEO of Mazama Energy.",
+     "publisher": "Khosla Ventures (investor)",
+     "as_of": "2025-10-28"
+    },
+    "problem": {
+     "value": "Superhot rock could give far more power per well, but using it means reaching extreme temperatures without ruining the equipment, creating a reservoir where none exists naturally, and extracting the heat efficiently enough to sustain power.",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+     "said": "Unlocking superhot rock geothermal requires solving three interconnected challenges: reaching extreme temperatures without compromising the equipment, creating a productive reservoir where none exists naturally, and efficiently extracting heat to generate and sustain power.",
+     "publisher": "Mazama Energy (company release on the Ritzau newswire)",
+     "as_of": "2026-09-17"
+    },
+    "solution": {
+     "value": "Builds engineered geothermal reservoirs in superhot rock: 629°F (331°C) achieved at Newberry in 2025, with a target of 750°F (400°C), which it says delivers up to 10 times the power of a conventional 390°F (200°C) well with 75% less water and 80% fewer wells.",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+     "said": "In 2025 at Newberry, Oregon, Mazama created an engineered geothermal system at 629°F (331°C), proving reservoir creation, connectivity and heat recovery. ... Reaching 750°F (400°C) delivers up to 10 times the power of a conventional 390°F (200°C) well, owing to the much higher energy density of supercritical water and improved reservoir productivity. This allows Mazama to deliver projects using 75% less water and drilling 80% fewer wells than conventional geothermal developments.",
+     "publisher": "Mazama Energy (company release on the Ritzau newswire)",
+     "as_of": "2026-09-17"
+    },
+    "status": {
+     "value": "Pilot stage: its second well at Newberry, Project Athena, reached 10,350 feet in 15 days in September 2026 and is drilling toward 750°F (400°C); Project Ceres is to demonstrate power generation in 2027, toward 15 MWe per well.",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+     "said": "DALLAS, Sept. 17, 2026 (GLOBE NEWSWIRE) ... Its second well, Project Athena, reached that same 10,350-foot depth in 15 days this month, about 80% faster than the 2025 well, and is drilling a mile further down toward 750°F (400°C). ... This financing funds Project Ceres, supported by the U.S. Department of Energy, which will advance horizontal well development in superhot rock toward a 15 MWe of capacity per well and demonstrate power generation in 2027.",
+     "publisher": "Mazama Energy (company release on the Ritzau newswire)",
+     "as_of": "2026-09-17"
+    },
+    "us_work": {
+     "value": "Newberry, Oregon: the 2025 pilot, the Athena well and Project Ceres, which the Department of Energy supports.",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+     "said": "In 2025 at Newberry, Oregon, Mazama created an engineered geothermal system ... Its second well, Project Athena ... This financing funds Project Ceres, supported by the U.S. Department of Energy",
+     "publisher": "Mazama Energy (company release on the Ritzau newswire)",
+     "as_of": "2026-09-17"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2026-09-17",
+     "kind": "Series B, within USD 135 million of new capital (the Series B alone is not stated); led by Centaurus Capital and Doerr Capital",
+     "amount": "USD 135 million of new capital",
+     "investors": [
+      "Centaurus Capital",
+      "Doerr Capital",
+      "ConocoPhillips",
+      "Shell Ventures",
+      "Khosla Ventures",
+      "Gates Frontier",
+      "SiteGround Capital",
+      "H. Barton Asset Management",
+      "Jeffrey and Marieke Rothschild Foundation"
+     ],
+     "lead": "Centaurus Capital, founded by John Arnold, and Doerr Capital",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15168685/mazama-energy?publisherId=90446",
+     "said": "DALLAS, Sept. 17, 2026 (GLOBE NEWSWIRE) ... Mazama Energy today announced $135 million in new capital to accelerate superhot rock geothermal commercial development, including an oversubscribed Series B led by Centaurus Capital, founded by John Arnold, and Doerr Capital. ConocoPhillips and Shell Ventures joined the round, with repeat investment from Khosla Ventures and Gates Frontier. Additional investors include SiteGround Capital, H. Barton Asset Management, and the Jeffrey and Marieke Rothschild Foundation.",
+     "publisher": "Mazama Energy (company release on the Ritzau newswire)"
+    }
+   ],
+   "not_found": {
+    "place": "The pages disagree and none settles it: the Department of Energy's page on its pilot gives the headquarters as Seattle, Washington; the company's release of 17 September 2026 is datelined Dallas; mazamaenergy.com's terms bar automated readers, so its pages are not used",
+    "founded": "no year in the release on the Ritzau newswire, on Khosla Ventures' post or on the Department of Energy's page; mazamaenergy.com's terms bar automated readers",
+    "people": "no count in the release, on Khosla Ventures' post or on the Department of Energy's page",
+    "raised_total": "the release gives the new capital of September 2026 only, no total to date",
+    "rounds": "Earlier backing by Khosla Ventures and Gates Frontier is stated on Khosla Ventures' post of 28 October 2025 without a date or a sum. The Department of Energy's page on the pilot at Newberry gives no sum for Mazama's award."
+   }
+  },
+  {
+   "name": "Quaise Energy",
+   "in_niche": "Privately held, venture-backed developer of superhot geothermal power and of millimeter wave drilling, based in Houston, with its first project in Oregon; Series B in 2026.",
+   "cells": {
+    "place": {
+     "value": "Houston, Texas",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "Quaise Energy (Houston, Texas)",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    },
+    "founded": {
+     "value": "2018, when it spun out of the MIT Plasma Science and Fusion Center",
+     "url": "https://standardindustries.com/articles/investments/quaise-energy-raises-21-million-to-accelerate-terawatt-scale-deep-geothermal-energy",
+     "said": "Quaise Energy spun out of the MIT Plasma Science and Fusion Center in 2018.",
+     "publisher": "Quaise Energy (company release on the page of its investor Standard Industries)",
+     "as_of": "2024-03-12"
+    },
+    "founders": {
+     "value": "Carlos Araque, chief executive, is a co-founder; the page names no other founder.",
+     "url": "https://standardindustries.com/articles/investments/quaise-energy-raises-21-million-to-accelerate-terawatt-scale-deep-geothermal-energy",
+     "said": "said Carlos Araque, CEO and co-founder of Quaise Energy.",
+     "publisher": "Quaise Energy (company release on the page of its investor Standard Industries)",
+     "as_of": "2024-03-12"
+    },
+    "solution": {
+     "value": "A drilling platform that pairs conventional rotary drilling with millimeter-wave energy from a gyrotron, sent down a waveguide to ablate rock. The company also develops and operates its own power projects.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926101937/tm2622350d4_ex99-1.htm",
+     "said": "Quaise’s hybrid platform combines conventional rotary drilling with high-power millimeter-wave technology designed to reach deeper, hotter geothermal resources that are otherwise inaccessible with conventional methods. ... Quaise’s gyrotron-powered drilling platform is designed to ablate rock using millimeter-wave energy transmitted downhole through a waveguide ... As both a technology innovator and project developer, Quaise builds and operates solutions that harness superhot geothermal energy far below the surface",
+     "publisher": "Nabors Industries (investor, SEC filing)",
+     "as_of": "2026-08-27"
+    },
+    "raised_total": {
+     "value": "over USD 95 million, a total the company stated before its Series B (see the date of the page)",
+     "url": "https://standardindustries.com/articles/investments/quaise-energy-raises-21-million-to-accelerate-terawatt-scale-deep-geothermal-energy",
+     "said": "The company has raised over $95M to date.",
+     "publisher": "Quaise Energy (company release on the page of its investor Standard Industries)",
+     "as_of": "2024-03-12"
+    },
+    "status": {
+     "value": "A Nabors rig was drilling at Project Obsidian in Oregon in August 2026. The planned first phase targets 50 megawatts, and later phases up to one gigawatt more.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926101937/tm2622350d4_ex99-1.htm",
+     "said": "Bermuda, August 27, 2026 ... rig is currently drilling at Quaise’s Project Obsidian in Oregon, providing Nabors with a direct role in the project’s field execution. The planned first phase targets 50 megawatts of reliable power, with subsequent phases targeting up to one gigawatt of additional capacity. Project Obsidian is intended to become the first commercial deployment of a superhot enhanced geothermal system.",
+     "publisher": "Nabors Industries (investor, SEC filing)",
+     "as_of": "2026-08-27"
+    },
+    "us_work": {
+     "value": "Oregon: a field-scale enhanced geothermal demonstration on the southern flank of Newberry Volcano, with bottomhole temperatures of 265 to 365°C, one of the projects the Department of Energy's Office of Geothermal supports.",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "The Office of Geothermal is supporting 21 projects to conduct field-scale tests of enhanced geothermal systems (EGS) technologies and exploration drilling ... Quaise Energy (Houston, Texas) ... Conduct field-scale EGS demonstration on southern flank of Newberry Volcano in central Oregon, with bottomhole temperatures of 265°–365°C",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2024-03-12",
+     "kind": "Series A1",
+     "amount": "USD 21 million",
+     "investors": [
+      "Prelude Ventures",
+      "Safar Partners",
+      "Mitsubishi Corporation",
+      "Standard Investments"
+     ],
+     "lead": "Prelude Ventures and Safar Partners",
+     "url": "https://standardindustries.com/articles/investments/quaise-energy-raises-21-million-to-accelerate-terawatt-scale-deep-geothermal-energy",
+     "said": "03.12.24 ... announced today the closing of a $21 Million Series A1 financing round led by Prelude Ventures and Safar Partners. Mitsubishi Corporation and Standard Investments are among several new investors participating in the round.",
+     "publisher": "Quaise Energy (company release on the page of its investor Standard Industries)"
+    },
+    {
+     "date": "2026-07-14",
+     "kind": "strategic investment (the page does not name the round)",
+     "amount": "not disclosed",
+     "investors": [
+      "JERA Ventures"
+     ],
+     "lead": "",
+     "url": "https://www.jera.co.jp/en/news/information/20260714_2472",
+     "said": "2026/07/14 ... today announced a strategic investment in Quaise Energy, a Houston-based company developing next-generation superhot geothermal technology. The investment, made through JERA’s corporate venture capital arm, JERA Ventures, reflects JERA’s support for Quaise’s efforts to develop its first commercial geothermal power plant, Project Obsidian, in Oregon.",
+     "publisher": "JERA (investor)"
+    },
+    {
+     "date": "2026-08-27",
+     "kind": "Series B: the part invested by Nabors, which became the largest shareholder with 14% fully diluted (the whole round's sum is not on the page)",
+     "amount": "USD 35 million",
+     "investors": [
+      "Nabors"
+     ],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926101937/tm2622350d4_ex99-1.htm",
+     "said": "Bermuda, August 27, 2026 ... today announced the completion of a $35 million strategic equity investment in Quaise Energy, Inc. (“Quaise”). The transaction positions Nabors as Quaise’s largest shareholder with a fully diluted ownership of 14%. ... The funding is part of Quaise’s Series B financing round",
+     "publisher": "Nabors Industries (investor, SEC filing)"
+    }
+   ],
+   "not_found": {
+    "people": "no count in the releases on the pages of Standard Industries, JERA and Nabors or on the Department of Energy's page; quaise.com's terms bar automated readers",
+    "rounds": "The Series A of 2022 and the totals of the Series B of 2026 (a first close in July and a final close in August) stand on businesswire.com (robots file timed out) and on quaise.com, whose terms of use bar any robot or automatic device. The investor TechEnergy Ventures carries the company's release on the Series A's expansion at https://www.techenergyventures.com/en/news/2022/geothermal-energy : 'it expanded its Series A financing round from $40M to $52M. The $12M incremental round was led by TechEnergy Ventures ... HostPlus, Prelude Ventures, Safar Partners and Xplorer Capital also participated in this financing ... The Company has raised $75M to date.' The page's text carries no year, so the checker's rule (the round's year on the round's page) keeps it out of the rounds. An earlier company release on nabors.com, https://www.nabors.com/nabors-continues-investment-energy-transition-quaise-inc/ , says 'it has raised $12 million in financing from Nabors Industries' and 'Quaise has raised a total of $18 million to date, which includes $6 million in Seed Funding led by The Engine, with participation from Collaborative Fund, Vinod Khosla and Safar Partners': that page carries no date at all, so neither round is entered. The other co-founders are named on quaise.com only. safar.partners could not be read (its robots file answered HTTP 202).",
+    "problem": "a cell was filled and the second reader did not mark it right"
+   }
+  },
+  {
+   "name": "Eavor Technologies",
+   "in_niche": "Privately held Canadian developer of closed-loop geothermal, based in Calgary, backed by venture and strategic investors, with a US Air Force contract for Joint Base San Antonio in Texas.",
+   "cells": {
+    "place": {
+     "value": "Calgary, Alberta, Canada",
+     "url": "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/",
+     "said": "Eavor’s continued growth will secure its innovation and employment footprint in Canada at its Calgary, Alberta headquarters.",
+     "publisher": "Eavor Technologies",
+     "as_of": "2025-06-03"
+    },
+    "founded": {
+     "value": "2017",
+     "url": "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/",
+     "said": "Founded in 2017, Eavor is an advanced geothermal technology company based in Calgary, Alberta.",
+     "publisher": "Eavor Technologies",
+     "as_of": "2025-06-03"
+    },
+    "founders": {
+     "value": "John Redfern, co-founder, chief executive when the page was written in June 2025. The page names no other founder.",
+     "url": "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/",
+     "said": "CALGARY, JUNE 3, 2025 ... said John Redfern, Co-founder and CEO of Eavor.",
+     "publisher": "Eavor Technologies",
+     "as_of": "2025-06-03"
+    },
+    "problem": {
+     "value": "Conventional geothermal needs rock that yields hot water: Eavor's first commercial site, in Bavaria, stands where a traditional project failed because the rock was hot but dry.",
+     "url": "https://eavor.com/blog/technical-update-from-geretsried-what-we-built-what-we-learned-and-what-comes-next/",
+     "said": "It is situated on the site of a failed traditional geothermal project in Bavaria, Germany. Wells were previously drilled attempting to produce hot water from the subsurface and found that the rock was “hot but dry”. This is a key benefit of Eavor-Loop technology in that it harvests geothermal energy in areas previously thought (or, in this case, previously shown) to be impossible.",
+     "publisher": "Eavor Technologies",
+     "as_of": "2026-05-21"
+    },
+    "solution": {
+     "value": "A closed loop (Eavor-Loop): a benign working fluid, kept apart from the environment, circulates through a large underground radiator of wells and collects the Earth's heat by conduction, for heat and power.",
+     "url": "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/",
+     "said": "Eavor’s solution (Eavor-Loop™) represents the world’s first truly scalable form of clean, dispatchable, baseload capable, and flexible heat and power. ... Eavor instead circulates a benign working fluid that is completely isolated from the environment in a closed-loop, through a massive subsurface radiator. This radiator simply collects heat from the natural geothermal gradient of the Earth via conduction.",
+     "publisher": "Eavor Technologies",
+     "as_of": "2025-06-03"
+    },
+    "status": {
+     "value": "Its first commercial plant, at Geretsried in Germany, began delivering power to the German grid in December 2025.",
+     "url": "https://eavor.com/press-releases/eavor-technologies-achieves-first-electricity-production-at-geretsried-site/",
+     "said": "December 4, 2025 ... Eavor has officially begun delivering power to the German grid from its facility at Geretsried, celebrating a historic milestone for geothermal and for Eavor’s technology",
+     "publisher": "Eavor Technologies",
+     "as_of": "2025-12-04"
+    },
+    "us_work": {
+     "value": "Texas: a US Air Force contract, awarded in October 2023, to supply Eavor-Loop geothermal energy to Joint Base San Antonio, with Chesapeake Energy as partner.",
+     "url": "https://eavor.com/press-releases/u-s-defense-department-awards-eavor-contract-to-power-military-base-through-advanced-geothermal-system/",
+     "said": "Oct. 3, 2023 ... has been awarded a contract with the U.S. Air Force to provide Eavor-Loop™ generated geothermal energy to the Joint Base San Antonio facility in Texas. Eavor will assume a leadership role in contract execution, guided by the oversight of the Air Force Office of Energy Assurance, and partner with Chesapeake Energy",
+     "publisher": "Eavor Technologies",
+     "as_of": "2023-10-03"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2021-02-16",
+     "kind": "funding round (the page does not name the series or a lead)",
+     "amount": "USD 40 million (CAD 50.7 million)",
+     "investors": [
+      "bp Ventures",
+      "Chevron Technology Ventures",
+      "Temasek",
+      "BDC Capital",
+      "Eversource",
+      "Vickers Venture Partners"
+     ],
+     "lead": "",
+     "url": "https://eavor.com/press-releases/global-energy-majors-lead-pivot-to-eavors-geothermal-solution-with-usd40-million-investment/",
+     "said": "Investors in this round Include: bp Ventures, Chevron Technology Ventures, Temasek, BDC Capital, Eversource and Vickers Venture Partners 16 February 2021, Calgary: Eavor Technologies Inc., the leader in scalable geothermal technology, has completed a USD$40 million (CAD$50.7 million) funding round.",
+     "publisher": "Eavor Technologies"
+    },
+    {
+     "date": "2022-10-14",
+     "kind": "strategic investment (the page says Chubu acquired shares in Eavor)",
+     "amount": "not disclosed",
+     "investors": [
+      "Chubu Electric Power Co., Inc."
+     ],
+     "lead": "",
+     "url": "https://eavor.com/press-releases/chubu-electric-power-co-inc-participating-in-worlds-first-commercial-eavor-loop/",
+     "said": "Chubu Electric Power Co., Inc. (“CHUBU”) has decided to participate in the world’s first geothermal power generation and district heat supply ... Eavor is a Canadian global startup company that leads the world in the research and development of closed loop geothermal technology ... CHUBU has acquired shares in the company (as announced on October 14, 2022).",
+     "publisher": "Eavor Technologies"
+    },
+    {
+     "date": "2025-06-03",
+     "kind": "follow-on financing commitment by an existing shareholder (the page does not say whether equity or debt)",
+     "amount": "up to about C$138 million (about C$89 million on financial close, about C$48 million on milestones)",
+     "investors": [
+      "Canada Growth Fund"
+     ],
+     "lead": "",
+     "url": "https://eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/",
+     "said": "CALGARY, JUNE 3, 2025 ... Canada Growth Fund Inc. (\"CGF\") and Eavor Technologies Inc. (“Eavor” or the “Company”) announced today a financing commitment by CGF of up to ~C$138 million ... CGF executed a definitive agreement committing it to invest up to ~C$138 million: ~C$89 million on financial close and ~C$48 million upon the achievement of certain milestones.",
+     "publisher": "Eavor Technologies"
+    }
+   ],
+   "not_found": {
+    "people": "no count on eavor.com (home, investors, the press releases read)",
+    "raised_total": "no total on eavor.com; the release of June 2025 lists its equity investors without a sum",
+    "rounds": "Rounds before February 2021 were not looked for beyond one search. The same June 2025 release says the Canada Growth Fund first invested C$90 million in October 2023. A company post of 2026 names Matt Toews co-founder and chief technology and operating officer."
+   }
+  },
+  {
+   "name": "Rodatherm Energy",
+   "in_niche": "Privately held, venture-backed developer of closed-loop geothermal power that uses a refrigerant in place of water, with offices in Calgary and Salt Lake City and a pilot near Milford, Utah.",
+   "cells": {
+    "place": {
+     "value": "Calgary, Alberta, Canada, and Salt Lake City, Utah: the company gives both locations and does not say which is the head office.",
+     "url": "https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/",
+     "said": "With locations in Calgary, Alberta, Canada and Salt Lake City, UT, Rodatherm Energy is a privately held geothermal power generation company",
+     "publisher": "Rodatherm Energy",
+     "as_of": "2025-09"
+    },
+    "founders": {
+     "value": "Curtis Cook, founder, president and chief executive",
+     "url": "https://rodatherm.com/about/",
+     "said": "After three decades building oil and gas companies, Rodatherm founder and CEO Curtis Cook came to geothermal with a different outlook. ... President & CEO Curtis Cook is the Founder and CEO of Rodatherm Energy.",
+     "publisher": "Rodatherm Energy",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Geothermal projects have been complex, water-intensive and slow to scale, which has limited their place on the grid.",
+     "url": "https://rodatherm.com/about/",
+     "said": "Geothermal projects were historically, by contrast, complex, water-intensive, and slow to scale ... limiting their impact on the grid despite Earth’s abundant heat.",
+     "publisher": "Rodatherm Energy",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A fully cased, pressurized, closed-loop system for hot sedimentary basins that circulates an isolated working fluid in place of water and sends it straight through a turbine. The company claims 50% higher efficiency than water-based binary-cycle systems and plans a 100 MW system at its Utah pilot site.",
+     "url": "https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/",
+     "said": "Rodatherm has developed a novel fully cased, pressurized, closed-loop geothermal system that is optimized for hot sedimentary basins, enabling both conductive and convective heat transfer from the reservoir. Rodatherm’s working fluid is fully isolated and used directly in a power-generating turbine, achieving 50% higher efficiency than water-based binary-cycle geothermal systems ... Its production data will enable the expansion to a full 100 MW system at the same site",
+     "publisher": "Rodatherm Energy",
+     "as_of": "2025-09"
+    },
+    "status": {
+     "value": "Pilot near Milford, Utah: the underground loop is running, with a refrigerant cycling through wells as deep as 9,000 feet. It makes no electricity yet: power generation is slated for the first quarter of 2027.",
+     "url": "https://rodatherm.com/rodatherm-achieves-major-geothermal-breakthrough-with-fully-operational-underground-waterless-geothermal-system/",
+     "said": "Rodatherm Energy Corporation has reached a major milestone at its geothermal pilot project near Milford, Utah, successfully establishing the continuous cycling of an organic refrigerant through its innovative underground energy system. The underground geothermal loop is now fully operational, extracting heat from the Earth and cycling as designed. This important technical achievement marks a major advancement for the geothermal industry, with electrical power generation slated for Q1, 2027. ... Extending as much as 9,000 feet underground",
+     "publisher": "Rodatherm Energy",
+     "as_of": "2026"
+    },
+    "us_work": {
+     "value": "Utah: the pilot near Milford in Beaver County, and a memorandum of understanding of July 2026 with Fulcrum Point Holdings for a project near Brigham City, 10 megawatts at first with the potential to reach 200.",
+     "url": "https://rodatherm.com/rodatherm-achieves-major-geothermal-breakthrough-with-fully-operational-underground-waterless-geothermal-system/",
+     "said": "BEAVER COUNTY, Utah ... its geothermal pilot project near Milford, Utah ... In July 2026, Rodatherm also announced a memorandum of understanding with Fulcrum Point Holdings to explore development of a geothermal energy project near Brigham City, Utah, with an initial 10-megawatt development planned and the potential to expand to 200 megawatts.",
+     "publisher": "Rodatherm Energy",
+     "as_of": "2026"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2025-09-17",
+     "kind": "Series A",
+     "amount": "USD 38 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://rodatherm.com/media/",
+     "said": "Rodatherm Secures USD 38 Million Oversubscribed Series A Funding to Pioneer Next-Generation Geothermal Energy September 17, 2025 Rodatherm, a pioneer in next-generation geothermal energy, has successfully closed an oversubscribed $38 million Series A funding round.",
+     "publisher": "Rodatherm Energy"
+    }
+   ],
+   "not_found": {
+    "founded": "rodatherm.com gives no founding year: its Series A release says only that it has been operating in stealth since 2022",
+    "people": "no count on rodatherm.com (home, about, media, contact, the releases read)",
+    "raised_total": "no total on rodatherm.com; its Series A release calls the USD 38 million its first venture raise",
+    "rounds": "The Series A's lead and investors are named on the release itself, https://rodatherm.com/rodatherm-secures-usd-38-million-oversubscribed-series-a-funding-to-pioneer-next-generation-geothermal-energy/ , in these words: 'The financing was led by Evok Innovations and included participation from TDK Ventures, Toyota Ventures, TechEnergy Ventures, MCJ, Active Impact Investments, Renewal Funds, Grantham Foundation for the Protection of the Environment, Giga Investments, and others.' That page carries no date, so the checker's rule (the round's year on the round's page) keeps the names out of the round, which stands on the dated media page. The investor TechEnergy Ventures carries the same release, also undated in its own text, at https://www.techenergyventures.com/en/news/2025/rodatherm-geothermal"
+   }
+  },
+  {
+   "name": "GreenFire Energy",
+   "in_niche": "Privately held US developer of closed-loop geothermal systems that retrofit existing wells, backed by Baker Hughes, Helmerich & Payne and Vallourec; selected by the Department of Energy for a well in California.",
+   "cells": {
+    "place": {
+     "value": "Oklahoma City, Oklahoma, as the Department of Energy's selection list gives it",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "GreenFire Energy Inc. (Oklahoma City, Oklahoma)",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    },
+    "founded": {
+     "value": "2014",
+     "url": "https://www.bakerhughes.com/company/news/baker-hughes-announces-investment-geothermal-technology-company-greenfire-energy",
+     "said": "GreenFire Energy, founded in 2014, develops AGS, also known as closed-loop geothermal energy systems.",
+     "publisher": "Baker Hughes (investor)",
+     "as_of": "2022-03-01"
+    },
+    "problem": {
+     "value": "Underperforming wells, degraded geothermal fields, and projects that conventional geothermal technology cannot reach economically.",
+     "url": "https://www.bakerhughes.com/company/news/baker-hughes-announces-investment-geothermal-technology-company-greenfire-energy",
+     "said": "The company’s primary innovation, known as GreenLoop™, addresses critical challenges in the geothermal industry, including underperforming wells, degraded geothermal fields, and economic projects not accessible with conventional geothermal technology.",
+     "publisher": "Baker Hughes (investor)",
+     "as_of": "2022-03-01"
+    },
+    "solution": {
+     "value": "Closed-loop geothermal systems (its GreenLoop technology) that retrofit existing non-producing geothermal wells and oil and gas wells into closed-loop wells producing heat for power and direct use.",
+     "url": "https://www.bakerhughes.com/company/news/baker-hughes-announces-investment-geothermal-technology-company-greenfire-energy",
+     "said": "Together, the companies plan to expand geothermal resources development by retrofitting both existing non-producing geothermal and oil and gas wells to closed loop heat producing wells for power generation and direct use applications. ... GreenFire Energy, founded in 2014, develops AGS, also known as closed-loop geothermal energy systems. The company’s primary innovation, known as GreenLoop™",
+     "publisher": "Baker Hughes (investor)",
+     "as_of": "2022-03-01"
+    },
+    "status": {
+     "value": "Siting and drilling a vertical well targeting 204°C at the Sierra Army Depot in California, to confirm a deep geothermal resource, as one of the projects the Department of Energy's Office of Geothermal supports. The pages read report no plant of its own.",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "The Office of Geothermal is supporting 21 projects to conduct field-scale tests of enhanced geothermal systems (EGS) technologies and exploration drilling ... GreenFire Energy Inc. (Oklahoma City, Oklahoma) ... Confirm and characterize deep geothermal resource potential in Sierra Army Depot (California) by siting and drilling a vertical well targeting 204°C and integrating legacy data, geophysical surveys, drilling, reservoir testing, and modeling",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    },
+    "us_work": {
+     "value": "California: a well to confirm a deep geothermal resource at the Sierra Army Depot, a project on the Department of Energy's list of those its Office of Geothermal supports.",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "GreenFire Energy Inc. (Oklahoma City, Oklahoma) ... Confirm and characterize deep geothermal resource potential in Sierra Army Depot (California) by siting and drilling a vertical well",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-03-01",
+     "kind": "Series A",
+     "amount": "not disclosed",
+     "investors": [
+      "Baker Hughes"
+     ],
+     "lead": "Baker Hughes",
+     "url": "https://www.bakerhughes.com/company/news/baker-hughes-announces-investment-geothermal-technology-company-greenfire-energy",
+     "said": "March 1, 2022 ... Baker Hughes, an energy technology company, has announced an investment in San Francisco-based GreenFire Energy Inc., an innovator in closed-loop geothermal technology. ... “We are honored that Baker Hughes has led our Series A financing and that Ajit Menon is joining our Board,” said Joseph Scherer, president and CEO at GreenFire Energy.",
+     "publisher": "Baker Hughes (investor)"
+    },
+    {
+     "date": "2022-05-03",
+     "kind": "strategic investment (the page does not say whether it belongs to the Series A)",
+     "amount": "not disclosed",
+     "investors": [
+      "Vallourec",
+      "Baker Hughes",
+      "Helmerich & Payne"
+     ],
+     "lead": "",
+     "url": "https://www.vallourec.com/app/uploads/2022/05/20220518-Vallourec-Press-Release-Q1-2022-results.pdf",
+     "said": "On May 3, 2022, Vallourec announced an investment in GreenFire Energy Inc., an American start-up developing Advanced Geothermal Systems based on its innovative technology called GreenFire’s GreenLoop™. This transaction was carried out alongside other major investors, Baker Hughes and Helmerich & Payne.",
+     "publisher": "Vallourec (investor)"
+    }
+   ],
+   "not_found": {
+    "founders": "greenfireenergy.com could not be read (its robots file answered HTTP 403); Baker Hughes' release names Joseph Scherer president and chief executive in 2022 and calls no one a founder",
+    "people": "greenfireenergy.com could not be read; no count on the pages of Baker Hughes, Vallourec or the Department of Energy",
+    "raised_total": "greenfireenergy.com could not be read; no sum on the pages of Baker Hughes or Vallourec",
+    "rounds": "No sum for the Series A, and no later round, on the pages read. Baker Hughes called the company San Francisco-based in March 2022; the Department of Energy's list of 2026 gives Oklahoma City."
+   }
+  },
+  {
+   "name": "Zanskar",
+   "in_niche": "Privately held, venture-backed company in Salt Lake City that uses artificial intelligence to find hidden geothermal resources and develops them into power plants in the western United States; Series C in January 2026.",
+   "cells": {
+    "place": {
+     "value": "Salt Lake City, Utah",
+     "url": "https://www.energy.gov/hgeo/geothermal/pilots-and-demonstrations-next-generation-field-tests-and-drilling-new-resources",
+     "said": "Zanskar Geothermal and Minerals (Salt Lake City, Utah)",
+     "publisher": "US Department of Energy",
+     "as_of": "2026-09-21"
+    },
+    "founded": {
+     "value": "2018",
+     "url": "https://lowercarbon.com/company/zanskar/",
+     "said": "Zanskar Slashing CO2 Founded: 2018 HQ: Salt Lake City, UT",
+     "publisher": "Lowercarbon Capital (investor)",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "Carl Hoiland and Joel Edwards, co-founders",
+     "url": "https://obvious.com/ideas/why-we-invested-in-zanskar/",
+     "said": "Co-founders Carl Hoiland and Joel Edwards have rare expertise at the intersection of digital AI technology and industrial geology and seismology.",
+     "publisher": "Obvious Ventures (investor)",
+     "as_of": "2024-05-06"
+    },
+    "problem": {
+     "value": "Geothermal development is risky and costly because heat underground is hard to measure: most conventional resources are still undiscovered, and high failure rates and drilling costs keep developers from exploring.",
+     "url": "https://www.usv.com/writing/2022/08/zanskar/",
+     "said": "Geothermal development has historically been risky and costly. Unlike solar and wind, which are easy to measure with publicly available data from satellites and weather stations, understanding variations in heat below the earth’s surface is significantly more difficult. The DOE estimates that the majority of conventional geothermal resources are still undiscovered ... High failure rates and expensive drilling costs have further limited the ability of geothermal developers to explore new projects",
+     "publisher": "Union Square Ventures (investor)",
+     "as_of": "2022-08-26"
+    },
+    "solution": {
+     "value": "Uses artificial intelligence, modern drilling and computational geoscience to find hidden or overlooked geothermal fields, then develops, builds, owns and operates plants on them. It turned around the Lightning Dock plant in New Mexico and reported discoveries at Pumpernickel and Big Blind in Nevada.",
+     "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+     "said": "Combining artificial intelligence, modern drilling and computational geoscience, Zanskar is expanding the frontier of American geothermal discovery, unlocking value from hidden, forgotten or underutilised geothermal fields. Following the turnaround of Lightning Dock in New Mexico, now the site of the most productive pumped geothermal well in the United States, and record-breaking discoveries at Pumpernickel and Big Blind in Nevada ... Zanskar is actively deploying this model across a growing portfolio of newly discovered or overlooked sites to develop, build, own and operate high-grade geothermal assets as a foundational component of the modern grid.",
+     "publisher": "Zanskar (company release on the page of its investor Just Climate)",
+     "as_of": "2026-04-16"
+    },
+    "status": {
+     "value": "As of April 2026 the Lightning Dock project in New Mexico was supplying utility customers and two discovery sites in Nevada had been announced; the company had closed a development capital facility to build several plants.",
+     "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+     "said": "16 April, 2026 ... will use the project financing to rapidly build multiple geothermal power plants across the US. ... With two discovery sites in Nevada announced last year, and the landmark Lightning Dock project in New Mexico already providing energy to utility customers, Zanskar is poised to deliver clean, firm geothermal energy at a time of high demand.",
+     "publisher": "Zanskar (company release on the page of its investor Just Climate)",
+     "as_of": "2026-04-16"
+    },
+    "us_work": {
+     "value": "Nevada: 100 MW of geothermal power that Amazon and the utility NV Energy are adding to the grid for Amazon's data centers in the Reno area.",
+     "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates",
+     "said": "Amazon is investing in new carbon-free energy projects in Nevada to help power its future data center operations in the Reno area. ... Amazon is working with local utility NV Energy to add 100 MWs of geothermal power from Zanskar",
+     "publisher": "Amazon (customer)",
+     "as_of": "2026-05-08"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-08-26",
+     "kind": "venture round (this investor's post names neither the series nor the sum; the news list of another investor, Munich Re Ventures, carries under its year 2022 the title 'Zanskar Announces $12M Series A Funding for Geothermal Discovery Tech', https://www.munichre.com/mrv/en/news.html )",
+     "amount": "not disclosed",
+     "investors": [
+      "Union Square Ventures",
+      "Lowercarbon Capital",
+      "Prime Impact Fund",
+      "Munich Re Ventures",
+      "Safar Partners",
+      "Grantham Foundation",
+      "First Star Ventures"
+     ],
+     "lead": "",
+     "url": "https://www.usv.com/writing/2022/08/zanskar/",
+     "said": "Union Square Ventures is a venture capital firm based in New York City. ... August 26, 2022 ... This data and discovery challenge is exactly what our newest investment, Zanskar, is working on. ... alongside a stellar group of co-investors: Lowercarbon Capital, Prime Impact Fund, Munich Re Ventures, Safar Partners, Grantham Foundation, and First Star Ventures.",
+     "publisher": "Union Square Ventures (investor)"
+    },
+    {
+     "date": "2024-05",
+     "kind": "Series B",
+     "amount": "USD 30 million",
+     "investors": [
+      "Obvious",
+      "Munich Re Ventures",
+      "Union Square Ventures",
+      "Lowercarbon Capital"
+     ],
+     "lead": "Obvious",
+     "url": "https://obvious.com/ideas/why-we-invested-in-zanskar/",
+     "said": "05/06/2024 ... Obvious recently led Zanskar’s $30M Series B round, with participation from Munich Re Ventures, Union Square Ventures, and Lowercarbon Capital, among others.",
+     "publisher": "Obvious Ventures (investor)"
+    },
+    {
+     "date": "2026-01",
+     "kind": "Series C (the page does not name the lead; Just Climate's investment enlarged the round after January)",
+     "amount": "USD 115 million",
+     "investors": [
+      "Spring Lane Capital",
+      "Just Climate"
+     ],
+     "lead": "",
+     "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+     "said": "Spring Lane is excited to follow on our Series C investment in Zanskar by co-leading this groundbreaking geothermal industry development capital facility,” said Jason Scott, Partner and Entrepreneur in Residence, Spring Lane Capital. ... This announcement follows Zanskar’s recent $115 million Series C raise in January 2026, which has since been expanded with an additional investment from Just Climate.",
+     "publisher": "Zanskar (company release on the page of its investor Just Climate)"
+    },
+    {
+     "date": "2026-04-16",
+     "kind": "project finance (a non-recourse development capital facility, structured to grow to USD 100 million)",
+     "amount": "USD 40 million",
+     "investors": [
+      "Just Climate",
+      "Spring Lane Capital",
+      "Tierra Adentro Growth Capital"
+     ],
+     "lead": "Just Climate and Spring Lane Capital",
+     "url": "https://www.justclimate.com/news/news/zanskar-closes-40m-in-novel-development-capital-financing-structured-to-scale-to-100m/",
+     "said": "16 April, 2026 ... today announced the closing of $40 million in a development capital facility, co-led by Just Climate and Spring Lane Capital, with additional capital committed by Tierra Adentro Growth Capital. ... The non-recourse facility covers key pre-construction activities, bridging projects to traditional bank project financing, and is structured to upsize to $100 million as the portfolio scales.",
+     "publisher": "Zanskar (company release on the page of its investor Just Climate)"
+    }
+   ],
+   "not_found": {
+    "people": "zanskar.com and its Substack could not be read; no count on the investor and agency pages",
+    "raised_total": "The company's total of equity raised stands in its Series C release, on globenewswire.com (robots file answered HTTP 403) and on its Substack (terms need permission); the pages read give no total",
+    "rounds": "The lead and the full list of investors of the Series C are on the same refused pages. The round of 2022 stands on Union Square Ventures' post, which gives its date and investors but not its sum; the sum (USD 12 million) and the name Series A stand only as a title in Munich Re Ventures' news list, quoted under that round's kind, so the round's amount field stays not disclosed. No round before 2022 was found."
+   }
+  }
+ ],
+ "refused": [
+  {
+   "id": "Fervo Energy|round1",
+   "value": "2021-03-18 | equity (Form D; the filing does not name the series) | USD 26,323,996 sold of USD 28,250,000 offered | lead:  | investors: ",
+   "mark": "wrong",
+   "reason": "The kind is not on the page as it can be read: the kept text lists every type of security (Equity, Debt, Option, Warrant and the rest) and shows no tick, so 'equity' cannot be read from it. The date of first sale and the sums are right. What the page bears: securities sold under a Form D notice, type not readable. The prospectus on this sheet lists Series B preferred stock at USD 28,324 thousand, undated, which may be this sale."
+  },
+  {
+   "id": "Fervo Energy|round2",
+   "value": "2022-08-08 | equity (Form D; the filing does not name the series) | USD 138,220,593 | lead:  | investors: ",
+   "mark": "wrong",
+   "reason": "The kind is not on the page as it can be read: the kept text lists every type of security (Equity, Debt, Option, Warrant and the rest) and shows no tick, so 'equity' cannot be read from it. The date of first sale and the sums are right. What the page bears: securities sold under a Form D notice, type not readable. The prospectus on this sheet lists Series C-1, C-2 and C-3 preferred stock at USD 110,100, 12,665 and 18,021 thousand, undated, which may be this sale."
+  },
+  {
+   "id": "XGS Energy|place",
+   "value": "Palo Alto, California, per its investor Aligned Climate Capital and the Department of Energy's project list; a later ARPA-E award list gives Houston, Texas, so the head office may have moved.",
+   "mark": "wrong",
+   "reason": "The page says only 'Palo Alto, CA'. It names neither the Department of Energy's list nor an ARPA-E list, gives no Houston, and does not say the head office may have moved. The Department of Energy's list on this sheet does give 'XGS Energy Inc. (Palo Alto, California)'; no page of this sheet gives Houston."
+  },
+  {
+   "id": "XGS Energy|round1",
+   "value": "2025-02 | equity investment by Aligned Climate Capital, whose portfolio page this is (the page names no round and no sum) | not disclosed | lead:  | investors: ",
+   "mark": "wrong",
+   "reason": "The page says only 'Initial Investment: February 2025'. It does not say that the investment was equity. What the page bears: 2025-02, an investment by Aligned Climate Capital, kind and sum not stated."
+  },
+  {
+   "id": "Quaise Energy|problem",
+   "value": "The hottest geothermal resources, at 300°C to 500°C, lie at depths that conventional drilling cannot reach economically.",
+   "mark": "wrong",
+   "reason": "One word too strong: the page speaks of 'geothermal resources at temperatures of 300°C to 500°C, at depths that are not economically accessible with conventional drilling' and calls them high-temperature or superhot; it does not call them 'the hottest'. Without that word the cell is right."
+  },
+  {
+   "id": "Eavor Technologies|round3",
+   "value": "2023-10-25 | equity round (a later company release calls it the Series B preferred equity fundraise) | $182 million (the page does not say whether US or Canadian dollars) | lead: OMV AG | investors: OMV AG, Canada Growth Fund, Japan Energy Fund, Monaco Asset Management, Microsoft’s Climate Innovation Fund, BDC, bp Ventures, Eversource Energy, Temasek, Vickers Venture Partners, Chubu Electric Power Co., Inc.",
+   "mark": "wrong",
+   "reason": "All is on the page but Chubu's part: the page sets Chubu apart from those who put money into the round, saying it 'completed the conversion of their debentures'. Right would be the same line with Chubu left out of the investors, or named as converting its debentures."
+  },
+  {
+   "id": "Rodatherm Energy|round2",
+   "value": "2026-07-08 | grant (funding from an agency of the province of Alberta) | $8 million (the page does not say whether US or Canadian dollars) | lead:  | investors: Emissions Reduction Alberta",
+   "mark": "wrong",
+   "reason": "The page does not call it a grant: its words are 'Alberta Invests $8 Million' and '$8 million in funding'. Right would be: funding announced by Emissions Reduction Alberta, kind not stated. Date, sum and name are on the page."
+  }
+ ],
+ "dropped": [],
+ "permission": [
+  {
+   "url": "https://fervoenergy.com/fervo-energy-raises-462-million-series-e-to-accelerate-geothermal-development-and-meet-surging-energy-demand-with-clean-firm-power/",
+   "why": "robots.txt shuts claudebot out by name; the company's releases on its Series A to E, with leads and investors, are on this host"
+  },
+  {
+   "url": "https://www.xgsenergy.com/",
+   "why": "robots.txt cannot be read (HTTP 403), tried twice; the company's own pages"
+  },
+  {
+   "url": "https://www.zanskar.com/",
+   "why": "robots.txt shuts claudebot out by name; the company's own pages"
+  },
+  {
+   "url": "https://zanskargeothermal.substack.com/p/zanskar-selected-for-two-us-department",
+   "why": "the reader refuses Substack: its terms need permission; Zanskar publishes its releases there, the Series C among them"
+  },
+  {
+   "url": "https://www.quaise.com/terms-of-use",
+   "why": "the terms of use bar any robot, spider or other automatic device from the site; nothing from quaise.com is used; its news pages carry the Series A and Series B releases and its company page the founders"
+  },
+  {
+   "url": "https://mazamaenergy.com/terms-of-use",
+   "why": "the terms of use bar any robot, spider or other automatic device from the sites; nothing from mazamaenergy.com is used"
+  },
+  {
+   "url": "https://www.greenfireenergy.com/",
+   "why": "robots.txt cannot be read (HTTP 403); the company's own pages"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20260121330914/en/Sage-Geosystems-Raises-Over-$97-Million-To-Deploy-Worlds-First-Commercial-Pressure-Geothermal-Power-Generation-Facility",
+   "why": "robots.txt cannot be read (TimeoutError); the host carries the round releases of Sage Geosystems, Quaise Energy, XGS Energy and Fervo Energy"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/01/21/3222733/0/en/zanskar-raises-115m-series-c-following-record-setting-year-of-geothermal-discoveries.html",
+   "why": "robots.txt cannot be read (HTTP 403); Zanskar's Series C release, and Mazama Energy's releases"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sage-geosystems-and-nabors-industries-team-up-to-accelerate-commercialization-of-geothermal-energy-301319832.html",
+   "why": "the reader refuses the host: its terms need permission; the 2021 financing of Sage Geosystems by Nabors, since read on nabors.com"
+  },
+  {
+   "url": "https://www.anzupartners.com/2023/03/06/xgs-energy-secures-19m-in-financing-and-adds-industry-leaders-to-board-of-directors-to-advance-next-generation-geothermal-power/",
+   "why": "robots.txt cannot be read (HTTP 403); the investor's copies of XGS Energy's round releases of 2023 to 2025"
+  },
+  {
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=sage+geosystems&type=D&dateb=&owner=include&count=40",
+   "why": "robots.txt disallows it; without a name search the Forms D of the private companies could not be found"
+  },
+  {
+   "url": "https://www.safar.partners/portfolio-companies/quaise-energy-secures-additional-12m-from-series-a-funding/",
+   "why": "robots.txt cannot be read (HTTP 202); an investor's page on Quaise Energy's Series A"
+  },
+  {
+   "url": "https://www.afmc.af.mil/News/Article-Display/Article/3915653/air-force-awards-contract-to-test-clean-power-plant-technology/",
+   "why": "robots.txt cannot be read (HTTP 403); an Air Force page on a contract with Sage Geosystems"
+  }
+ ]
+}

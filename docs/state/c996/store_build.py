@@ -22,7 +22,8 @@ FIRST = 201
 # the words). A robots file may allow what terms forbid, and a host's first page is read before its terms are seen:
 # a cell that rests on such a page is not kept.
 BARRED = ("dandelionenergy.com", "cthermal.com", "elementalimpact.com", "primary.vc", "bvp.com", "collabfund.com",
-          "quaise.com", "mazamaenergy.com", "thinkgeoenergy.com", "substack.com", "prnewswire.com")
+          "quaise.com", "mazamaenergy.com", "thinkgeoenergy.com", "substack.com", "prnewswire.com",
+          "blog.humbaventures.com")      # the last is a Substack under its own name: the same terms, not read
 
 
 def barred(url):
