@@ -19,7 +19,7 @@ export function Steps({ today, years, words }: { today: number; years: { year: n
           <text x={x + w / 2} y={Y(c.to) - 7} textAnchor="middle" className="n" style={{ fontSize: small ? 12 : 14 }}>{c.to.toFixed(2)}</text>
           <text x={x + w / 2} y={H - 7} textAnchor="middle" className="g">{c.name}</text>
         </g>); })}
-      <text x={10} y={Y(today) + 21} className="b" style={{ fill: "#fff" }}>{small ? "" : words.today}</text>
+      {small ? null : [words.today.replace(/ or .*/, " or"), words.today.replace(/.* or /, "")].map((l, i) => <text key={l} x={9} y={Y(today) + 21 + i * 16} style={{ fill: "#fff" }}>{l}</text>)}
       <text x={small ? 0 : w + gap} y={small ? 12 : Y(cols[1].to) - 30} className="b" style={{ fill: RED, ...HALO }}>{words.built}</text>
     </svg></div>
   );

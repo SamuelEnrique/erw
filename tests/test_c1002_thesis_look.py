@@ -19,6 +19,7 @@ MARK = re.compile(r"\[((?:a|[ST]\d+)(?:, (?:a|[ST]\d+))*)\]")
 
 # figures no line of the report holds as they stand: each is a sum or a remainder of figures the report does hold
 WORKED = {
+    "21.06": 14.27 + 6.79,                   # running and starting up, EIA's file
     "38.71": 14.27 + 6.79 + 17.65,          # running, starting up and under construction, EIA's file
     "100": 3.0 * 1000 / 30,                 # Rio Grande's fees a year over all it can make, USD a tonne of capacity
     "2000": 3.0 * 1000 / 30 * 20,           # the same over the twenty years of its contracts

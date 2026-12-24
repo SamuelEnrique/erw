@@ -421,3 +421,12 @@ body:has(.np) > main { max-width: none; padding: 0; }
   .np .trail-band .trail { padding-left: 0; } .np .leg { display: block; padding: 16px 0 18px 18px; } .np .leg > * + * { margin-top: 14px; } .np .trail-sum { padding-left: 18px; } .np .leg::before { width: 11px; }
   .np .tales { display: block; } .np .tale { padding: 12px 0 28px; } .np .tale::before { display: none; } .np .tale[data-lead] h3 { font-size: 28px; } .np .tale .six { columns: 1; } .np .its-row th, .np .its-row td { padding-left: 4px; padding-right: 8px; }
 }
+
+/* ---- session 44012: pass 4's mends */
+.np .tale .split-under { display: none; } .np .tale .split-list { display: block; margin-top: 8px; } .np .tale .split-list p { display: grid; grid-template-columns: 13px minmax(0, 1fr) auto; gap: 0 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--hair); font-size: 14px; }
+.np .its-line a { overflow-wrap: anywhere; }
+.np .split-under b { white-space: nowrap; } .np .near { font-family: var(--font-sans); color: var(--grey); font-size: 13px; }
+.np .own-no { display: block; text-align: center; font-size: 13px; }
+.np .events { list-style: none; counter-reset: ev; margin: 8px 0 0; font-size: 13px; line-height: 1.5; } .np .events li { counter-increment: ev; } .np .events li::before { content: counter(ev); font-family: var(--font-mono); display: inline-block; width: 18px; }
+.np .investor dl, .np .stair .investor dl { font-size: 15px; }
+@media (min-width: 900px) { .np .cols.ruled > div:has(> div > .plate) { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; } .np .cols.ruled:has(> div > div > .plate) { row-gap: 0; } }

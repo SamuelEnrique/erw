@@ -44,12 +44,12 @@ export function Niche({ r, w }: P) {
         <Fleet running={b.running} starting={b.starting} due={b.due} words={n.hero}
           caption={<><h2 className="plate-title">{n.hero.title}</h2><p className="plate-unit">{n.hero.unit}</p></>}
           lead={n.deck.map((q) => <p key={q} className="deck"><T s={q} /></p>)}
-          source={<p className="plate-src"><T s={n.hero.source} /></p>}
+          source={<p className="plate-src"><T keep s={n.hero.source} /></p>}
           foot={<section aria-label={n.investor.title} className="investor"><h2 className="kicker">{n.investor.title}</h2>
             <dl>{n.investor.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><T s={v} /></dd></div>)}</dl></section>} />
       </figure>
       <Band><div className="cols ruled c-66">{n.stories.slice(0, 2).map((s) => <Story key={s.kicker} {...s} />)}</div></Band>
-      <Band><div className="cols c-57"><Story {...n.stories[2]} /><Plate id="sold" title={n.sold.title} source={<T s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate></div></Band>
+      <Band><div className="cols c-57"><Story {...n.stories[2]} /><Plate id="sold" title={n.sold.title} source={<T keep s={n.sold.source} />}><Sold rows={n.sold.rows} /></Plate></div></Band>
       <Band><nav aria-label="Inside this report"><h2 className="kicker">Inside this report</h2>
         <ul className="inside">{n.inside.map((i) => <li key={i.to}><a href={`#${i.to}`}><span className="to">{i.name}</span><span className="t">{i.text}</span></a></li>)}</ul></nav></Band>
       <Band><h2 className="kicker">Words used here</h2>
@@ -70,19 +70,19 @@ export function Trends({ r, w }: P) {
   return (
     <>
       <Opening head={t.head} deck={t.deck} />
-      <Plate id="gap" head title={t.price.title} unit={t.price.unit} source={<T s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} /></Plate>
+      <Plate id="gap" head title={t.price.title} unit={t.price.unit} source={<T keep s={t.price.source} />}><Gap {...p} gapWord={t.price.gap} closes={t.price.closes} events={t.price.events} /></Plate>
       <div className="cols c-66 under">{t.price.text.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
-      <Band><div className="cols c-48"><Story head={t.capacity.head} text={t.capacity.text} /><Plate id="volume" title={t.capacity.title} unit={t.capacity.unit} source={<T s={t.capacity.source} />}><Volume exports={v.exports} running={v.running} withStarting={v.withStarting} /></Plate></div></Band>
+      <Band><div className="cols c-48"><Story head={t.capacity.head} text={t.capacity.text} /><Plate id="volume" title={t.capacity.title} unit={t.capacity.unit} source={<T keep s={t.capacity.source} />}><Volume exports={v.exports} running={v.running} withStarting={v.withStarting} /></Plate></div></Band>
       <Band>
         <Wide {...t.terminals} />
-        <Plate id="terminals" title={t.terminals.title} unit={t.terminals.unit} source={<T s={t.terminals.source} />}><Rise of={D.terminals(r)} /></Plate>
+        <Plate id="terminals" title={t.terminals.title} unit={t.terminals.unit} source={<T keep s={t.terminals.source} />}><Rise of={D.terminals(r)} /></Plate>
         <p className="plate-title" style={{ marginTop: 30 }}>{t.terminals.years.title}</p><p className="plate-unit" style={{ marginBottom: 14 }}>{t.terminals.years.unit}</p>
         <Terminals of={D.terminals(r)} />
       </Band>
       <Band>
         <div className="cols ruled c-66">
-          <div><Story head={t.qatar.head} text={t.qatar.text} /><div style={{ marginTop: 22 }}><Plate id="qatar" title={t.qatar.title} unit={t.qatar.unit} source={<T s={t.qatar.source} />}><Loadings rows={t.qatar.rows} before={t.qatar.before} /></Plate></div></div>
-          <div><Story head={t.share.head} text={t.share.text} /><div style={{ marginTop: 22 }}><Plate id="share" title={t.share.title} unit={t.share.unit} source={<T s={t.share.source} />}><Share of={v.share} /></Plate></div></div>
+          <div><Story head={t.qatar.head} text={t.qatar.text} /><div style={{ marginTop: 22 }}><Plate id="qatar" title={t.qatar.title} unit={t.qatar.unit} source={<T keep s={t.qatar.source} />}><Loadings rows={t.qatar.rows} before={t.qatar.before} /></Plate></div></div>
+          <div><Story head={t.share.head} text={t.share.text} /><div style={{ marginTop: 22 }}><Plate id="share" title={t.share.title} unit={t.share.unit} source={<T keep s={t.share.source} />}><Share of={v.share} /></Plate></div></div>
         </div>
       </Band>
       <Band>
@@ -107,16 +107,16 @@ export function Unit({ r, w }: P) {
   return (
     <>
       <Opening head={u.head} deck={u.deck} />
-      <Plate id="years" head title={u.years.title} unit={u.years.unit} source={<T s={u.years.source} />}><Years {...u.years.v} words={u.years} /></Plate>
+      <Plate id="years" head title={u.years.title} unit={u.years.unit} source={<T keep s={u.years.source} />}><Years {...u.years.v} words={u.years} /></Plate>
       <div className="cols c-66 under">{u.against.text.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
-      <Band><div className="cols c-57"><Story {...u.fee} /><Plate id="fees" title={u.fees.title} unit={u.fees.unit} source={<T s={u.fees.source} />}><Wall rows={u.fees.rows} /></Plate></div></Band>
+      <Band><div className="cols c-57"><Story {...u.fee} /><Plate id="fees" title={u.fees.title} unit={u.fees.unit} source={<T keep s={u.fees.source} />}><Wall rows={u.fees.rows} /></Plate></div></Band>
       <Band><div className="cols ruled c-66">
-        <div><Story head={u.income.head} text={u.income.text} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} source={<T s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div></div>
-        <div><Story head={u.cost.head} text={u.cost.text} /><div style={{ marginTop: 20 }}><Plate id="cost" title={u.cost.title} unit={<T s={u.cost.unit} />} source={<T s={u.cost.source} />}><Cost of={D.costs(r)} /></Plate></div></div>
+        <div><Story head={u.income.head} text={u.income.text} /><div style={{ marginTop: 20 }}><Plate id="income" title={u.income.title} unit={u.income.unit} source={<T keep s={u.income.source} />}><Income rows={D.income(r)} /></Plate></div></div>
+        <div><Story head={u.cost.head} text={u.cost.text} /><div style={{ marginTop: 20 }}><Plate id="cost" title={u.cost.title} unit={<T s={u.cost.unit} />} source={<T keep s={u.cost.source} />}><Cost of={D.costs(r)} /></Plate></div></div>
       </div></Band>
       <Band>
         <Wide {...u.sales} />
-        <Plate id="sales" title={u.sales.title} unit={u.sales.unit} source={<T s={u.sales.source} />}><Sales rows={D.agreements(r)} lead="QatarEnergy" /></Plate>
+        <Plate id="sales" title={u.sales.title} unit={u.sales.unit} source={<T keep s={u.sales.source} />}><Sales rows={D.agreements(r)} lead="QatarEnergy" /></Plate>
       </Band>
     </>
   );
@@ -128,16 +128,16 @@ export function Capital({ r, w }: P) {
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
-      <Plate id="split" head title={c.split.title} unit={<T s={c.split.unit} />} source={<T s={c.split.source} />}><Split parts={c.split.parts} /></Plate>
+      <Plate id="split" head title={c.split.title} unit={<T s={c.split.unit} />} source={<T keep s={c.split.source} />}><Split parts={c.split.parts} /></Plate>
       <Band>
         <Wide {...c.deals} />
         <Plate id="rates" title={c.rates.title} unit={c.rates.unit} source={c.rates.source}><Rates of={D.rates(r)} above={c.rates.above} /></Plate>
         <div style={{ height: 40 }} />
-        <Plate id="deals" title={c.deals.title} unit={c.deals.unit} source={<T s={c.deals.source} />}><Deals groups={c.deals.groups} deals={D.deals(r)} /></Plate>
+        <Plate id="deals" title={c.deals.title} unit={c.deals.unit} source={<T keep s={c.deals.source} />}><Deals groups={c.deals.groups} deals={D.deals(r)} /></Plate>
       </Band>
       <Band>
         <Wide {...c.owners} />
-        <Plate id="owners" title={c.owners.title} unit={c.owners.unit} source={<T s={c.owners.source} />}><Owners plants={c.owners.plants} kinds={c.owners.kinds} /></Plate>
+        <Plate id="owners" title={c.owners.title} unit={c.owners.unit} source={<T keep s={c.owners.source} />}><Owners plants={c.owners.plants} kinds={c.owners.kinds} /></Plate>
       </Band>
     </>
   );
@@ -149,8 +149,8 @@ export function Companies({ r, w }: P) {
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
-      <Plate id="shares" head title={c.strip.title} unit={c.strip.unit} source={<T s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" /></Plate>
-      <Band><Plate id="capacities" head title={c.scale.title} unit={c.scale.unit} source={<T s={c.scale.source} />}><Capacities groups={groups} /></Plate></Band>
+      <Plate id="shares" head title={c.strip.title} unit={c.strip.unit} source={<T keep s={c.strip.source} />}><Split parts={c.strip.parts} name="shares" /></Plate>
+      <Band><Plate id="capacities" head title={c.scale.title} unit={c.scale.unit} source={<T keep s={c.scale.source} />}><Capacities groups={groups} /></Plate></Band>
       <Band><div className="cols ruled c-66">{lead.map((q) => <Profile key={q.name} c={q} />)}</div></Band>
       {groups.map((g) => <section key={g.name} style={{ marginTop: 44 }}><CompanyTable name={g.name} of={g.of.filter((q) => !q.lead)} /></section>)}
       <Band>
