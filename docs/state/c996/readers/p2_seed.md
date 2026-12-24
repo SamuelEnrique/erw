@@ -1,0 +1,105 @@
+# Reader P2, seed: a general partner at a seed-stage climate and deep-technology fund
+
+Read alone on 24 December 2026 (clock read 11:53 UTC before writing). The thesis, its annex and the data files in `charts/` were the only files of the repository opened. Ten web searches were made, all ten answered; three pages were opened with the house reader (two read, one refused by its host's terms).
+
+## 1. Would I pay
+
+**Yes if.** As it stands I would pay for one report with its data files, USD 300 to 800, from the management company's research and data line (the line that pays for our private-market database). I would not take a subscription as it stands. I would take one, USD 3,000 to 5,000 a year, if page 10 were kept within ninety days and carried the leads and sums the trade press already gives, marked as reported: the page written for me is the one the house's open-page rule has emptied.
+
+What I am paying for is not the round data (my database has more of it, with leads). It is the work on Fervo's filings (pages 6, 7, 14, 15), the supplier's market in wells (page 10), Helmerich & Payne's own figures for its geothermal stakes (page 9) and the supplier's chain (page 16). No venture firm's published thesis I have read sets out a toolmaker's beliefs apart from a developer's.
+
+Forward to: my partner who sits on the board of our subsurface company, and the associate who ran the three geothermal toolmaker pitches this year. The note above it:
+
+> Read pages 10 and 16 only, then page 5 for what the wells have shown. The supplier's chain (V1 to V5) is the best list of questions I have seen for the three toolmakers we met, and it is honest that one developer is the whole US market today. Do not use its round table as a cap table: it misses Critical Energy's seed and files GA Drilling's March round as undated, so check every row against our database.
+
+## 2. The first five minutes
+
+1. **Title, 10 seconds.** "USD 2.1 billion of private money, 36 megawatts running." I read it as a developer's story and expected little for a first cheque.
+2. **Page 1, the argument in five sentences, 50 seconds.** Landed on "one company holds 47.5%" and on the last clause, "whether anyone but the leader gets to build". Skipped the table under it. The line "Three facts and no view" told me what kind of house this is.
+3. **Page 2, 20 seconds.** Found my row at once ("A first cheque, pre-seed to Series A: start with page 10"). This table is the best piece of form in the document. I did what it said.
+4. **Page 10, about 100 seconds.** Ran my eye down "To whom": "none named" six times, "not on a page open to us" once. Ran down "Last round": no column for who led. Ran down "Private money": eight zeros in fourteen rows. Then the wells table: "64 to 80 wells" and "USD 10.9 to 17.3 million a well" against "under USD 5 million". I read the paragraph under it twice, because it is the one place where the thesis catches two public figures that do not meet. Then: "No company of this thesis is named as its supplier."
+5. **Page 16, the supplier's chain, 60 seconds.** V2 ("the developer buys its tools from a supplier and does not build them") and V4 ("a drilling contractor on the cap table is a way out, not a ceiling"). These are my partnership's two arguments from last quarter, stated better than we stated them.
+6. **Page 9, 30 seconds.** "Nabors Industries, 4". "Helmerich & Payne ... liquidated one for USD 27.1 million." I wanted the name of that company and the page does not have it.
+7. **Where I stopped, at about four and a half minutes:** page 10, "The table's empty cells are the diligence list". That sentence is true and it is where I left the document: I opened my database to look up who led Hephae's round, because the page I was told to start with would not tell me. The annex would have (row R4), but nothing on page 10 sent me to it except one clause about two of the fourteen.
+
+What I did not do in five minutes: open a data file, read page 12's cards, or look at pages 6, 7, 13, 14, 15.
+
+## 3. What I can decide with it
+
+**A first meeting with a toolmaker (I have had three this year).** It gives: the five beliefs with what would settle each; the three questions that are the page's "diligence list" (a named paying customer, a price a well, the share of a well's cost the product replaces); Fervo's named suppliers (Liberty, Helmerich & Payne, Vallourec, Turboden, Baker Hughes) to put to a founder as "why you and not them"; the dates when the market gets larger or does not (page 17). It leaves me: the founder's customer list, the price list, and whether the tool's rating matches the wells being drilled (the thesis holds both sets of temperatures and never sets them side by side, item 4 below).
+
+**A seed check of USD 1 to 3 million.** It gives: a ceiling on the US market in wells (169 to 211 for the one book under contract), a range for dollars a well that is honest about not closing, and the plain statement that one company has blocks under construction. It gives the mark history of the one exit, which is useful to me in one way: the last private round was under water six weeks after the lock-up, so a seed position is the only one that was never in doubt. It leaves me: every term of every round (no valuation, no round size by stage in a usable form, no ownership), the comparable prices for a downhole tool company, and the unit a toolmaker is paid in.
+
+**A co-investment, or building a syndicate.** It gives the strategics well: Nabors in four, Helmerich & Payne with its own annual report figures, Baker Hughes and Vallourec at GreenFire. It leaves me the financial seed syndicate, which is the thing I need: Underground Ventures, alfa8, Susquehanna Sustainable Investments and the Grantham Foundation recur across Hephae, TerraFerno, GA Drilling, Ignis and Critical Energy, and that pattern is visible only by joining the annex to `geothermal_2026_rounds_investor.csv` by hand.
+
+**Saying no to a developer.** It helps most here. Pages 7 and 15 show a kilowatt at USD 7,000, a first project carrying USD 175 million of preferred equity and a royalty ahead of the shareholder, and a yield two points over project debt before credits. A USD 120 million fund does not belong in that stack, and I can now say why in one paragraph with cited figures.
+
+**Helping the subsurface company already in the portfolio.** Pages 5 and 17 give a dated customer calendar: who drills when. That is worth an hour of a board meeting.
+
+**Not a decision it helps:** which of the fourteen on page 10 to call first. The table does not rank, sort or group them by anything a seed investor acts on.
+
+## 4. What is missing
+
+Ranked, most valuable first.
+
+1. **Page 10 and page 9: who led each seed and Series A, and the syndicate that recurs.** The annex and the investor file hold the names (Underground Ventures and Susquehanna at Hephae; Underground Ventures and alfa8 at TerraFerno; alfa8 at Ignis; TomEnterprise at GA Drilling; Grantham in at least five) and no page joins them; page 9's table shows Grantham at three and does not show alfa8 or Susquehanna at all. *argument*
+2. **Page 10: what a first cheque buys.** No valuation, no ownership, no typical round size by stage for the niche; page 17 admits "a valuation for any private round" is on no page. A reported tier would do. *facts*
+3. **Page 10: the unit a toolmaker is paid in and its price.** Day rate for a high-temperature measurement tool, price a stage for a completion sleeve, dollars a kilowatt for a containerised power unit. Without one the "supplier's market" is wells, not revenue. *facts*
+4. **Pages 5, 10 and 12: tool ratings against well temperatures.** The thesis has Fervo's newest well at 460°F (238°C), Mazama at 331°C, FORGE at 196°C, and tools rated 210°C (Hephae), 300°C and 500°C (TerraFerno), 600°C (400C Energy), 800°C (Ozark). One table would show which tool is needed by which developer now and which waits for superhot rock. Fervo's 238°C well is already above Hephae's 210°C rating, and the thesis does not notice. *argument*
+5. **Page 10: rig-days and stages, not only wells.** The thesis gives 169 to 211 wells and 20 to 35 days a well; that is about 3,400 to 7,400 rig-days for one company's whole book (my arithmetic from its figures), which is the market for anything rented by the day. Stages a well are not given at all. *argument, then facts*
+6. **Pages 3 and 12: companies I expected and did not find, in the 33 or in the 19 left out.** GTO Technologies (a Colorado School of Mines spin-out, cemented frac sleeves for engineered reservoirs, a USD 5 million seed led by the Grantham Foundation) and Birch Geothermal (a second engineered-reservoir developer, launched June 2026, seeded by Montauk Capital, and the party that modelled TerraFerno's tools). Both bear on V3. *facts*
+7. **Page 16: the chain does not sort the companies.** V1 to V5 are stated for "a supplier" and the fourteen of page 10 are never set against them: which sell something Fervo says it buys from outside, which sell something Fervo designs itself, which need a second developer. The house rule forbids advice; it does not forbid a table of which belief each kind of company rests on. *argument*
+8. **Page 13: what a tool company sells for.** No comparable from oilfield technology (what Nabors, Helmerich & Payne, Baker Hughes or NOV have paid for a downhole tool maker, at what multiple of revenue); the one data point, USD 27.1 million for an unnamed stake, has no name, no cost and no multiple. *facts*
+9. **Page 10: buyers other than Fervo.** The 164 operating units of page 13 need workovers and make-up wells; hot oil and gas wells buy the same tools; Geretsried, Oman and Norway appear in the cards. The supplier's market is sized on one US developer only. *facts, and argument on the fleet the thesis already holds*
+10. **Page 12: status lines older than a seed investor can use.** Eden GeoPower's status is of October 2023, TerraFerno's of May 2025 (its seed closed 16 December 2026), ICE Thermal Harvesting's of 2023; headcount is absent on 18 of 20 cards. *facts*
+11. **Page 9: what a strategic's stake carries.** Whether Nabors's or Helmerich & Payne's investments come with exclusivity on rigs, a right of first refusal or a commercial agreement. V4 turns on it and has only the totals. *facts*
+12. **Page 10: the surface plant as a supplier's market.** Fervo's binding contracts for 500 MW of turbines are on the page; the share of USD 7,000 a kilowatt that is surface plant is not, so Critical Energy's market cannot be sized. *facts*
+13. **Page 8: how many seeded companies raised again.** The round file could give, for each company first funded 2020 to 2023, whether and when a next round came, and the time between. That is the graduation rate a seed fund prices on. *argument*
+14. **Form: no picture anywhere.** A folder named `charts` holds 35 data files and not one chart; the map of page 3 is a table; the money by year is a table. One drawn map with a sum in each box and one drawn ladder of temperature would have held me past minute five. *form*
+15. **Form: page 10's fourteen are not page 1's fourteen.** "14 core" on page 1 and "14 companies at or before a Series A" on page 10 are different sets (seven of page 10's are edge), and "first check" includes a company founded in 2008 with USD 52.1 million raised and a USD 38 million Series A. A seed reader wants the rows under USD 15 million first. *form*
+
+## 5. What is wrong
+
+**Checked on the web.**
+
+- **Critical Energy, pages 10 and 12 ("none on a page open to us", USD 0.0) and the annex (no row).** Found: USD 22 million announced 17 to 18 June 2026, led by Susa Ventures and Upfront Ventures, with MaC Venture Capital, Susquehanna Sustainable Investments, Humba Ventures, Scribble Ventures and Underground Ventures, and venture debt from Silicon Valley Bank. Read on ThinkGeoEnergy's page of 18 June 2026 (https://www.thinkgeoenergy.com/critical-energy-raises-22m-seed-funding-for-modular-geothermal-power-plants/). Search summaries of TechCrunch and Dealroom split it as USD 19 million of seed and USD 3 million of debt; I did not read that split on a page. This is a core company's largest round, six months old, in neither the first tier nor the annex. "Convert and store" in 2026 (USD 97.0 million) and "eight of the 14 show no private sum" both rest on its absence.
+- **GA Drilling, pages 3, 7, 8 and 10 ("undated on its page", USD 44.1 million in the undated column).** The sum, its two parts (USD 24.7 million fresh, USD 19.4 million converted) and the lead in annex row R3 (TomEnterprise) stood. The date is known: the company's release on Business Wire is of 12 March 2026 (search result, https://www.businesswire.com/news/home/20260312189265/en/). With it the toolmakers' 2026 is USD 77.6 million, not USD 33.5 million, and the twelve months' private rounds USD 627.9 million, not USD 583.8 million. The annex says as much in its "both ways" paragraph; the thesis's page 3 table, which a seed reader quotes, does not. The annex dates Inspenet's report 7 March 2026, five days before the release the search shows: not resolved.
+- **Hephae Energy Technology, pages 10 and 12 and annex R4.** The sum (USD 17.8 million) and the leads in the annex (Susquehanna Sustainable Investments and Underground Ventures, co-leads) stood; announced 9 July 2026. Two things differ. The company states total capital raised of USD 24.7 million; the thesis's first tier gives it USD 17.8 million, so about USD 6.9 million of earlier money is not accounted for and the card has no "total it states" line. And the investor list read on the page includes Centaurus Capital, which would put Centaurus in three companies of the thesis (Fervo, Mazama, Hephae), not the two of page 9. Read on https://www.thinkgeoenergy.com/hephae-energy-closes-17-8m-series-a-funding-round-to-support-superhot-geothermal-drilling/. A search summary also says Hephae rents its systems to developers at day rates and that Fervo's director of drilling and completions is quoted on their collaboration; I could not read that on a page (the release's host refused the reader), so I hold it as unconfirmed. If true it is the first evidence for V2 and page 10's "to whom: not on a page open to us" is behind the press.
+- **TerraFerno, page 12 and annex R16.** The annex row stood (co-led by Underground Ventures and alfa8). The currency the annex could not name is Canadian: CAD 15.5 million, about USD 10.8 million, announced 16 December 2026 (ThinkGeoEnergy headline read on its page list; Dealroom and BetaKit in search results). The thesis's card still gives a status of 2 May 2025, "before its first trial".
+- **GTO Technologies and Birch Geothermal.** In neither the 33 nor the 19 left out (checked in `geothermal_2026_companies_leftout.csv`). Found by search: Colorado School of Mines' news pages on GTO's seed (https://www.mines.edu/news/all-news/2026/gto-technologies-receives-final-27-million-of-5-million-seed-funding-round.html) and ThinkGeoEnergy on Birch. Not opened with the reader.
+- **Underground Ventures, page 9 ("lists four of the 33 on its portfolio page").** Stood, and thin: secondary sources describe a Copenhagen firm founded in 2024 with one backer and up to USD 40 million over three to five years, which led Canopus (left out on page 3) and co-led two rounds of the fourteen. The most active seed investor of the toolmakers gets one sentence.
+- **Eden GeoPower, page 12 (seed of USD 12 million, October 2023, USD 21.3 million with grants).** Stood. No later round found; one aggregator's headline of a Series A could not be confirmed.
+- **Fervo Energy, pages 4, 5 and 10.** First block's commercial operation on 30 September 2026, the 1 January 2027 date for the other two Phase I blocks, and eight blocks of 50 MW for 2028: all stood (Power Magazine, Energy Global, ThinkGeoEnergy in search results).
+
+**Checked against the thesis itself.**
+
+- The sums I reworked stood: segments by year against page 8's years, the first tier's 35 rows, the twelve months' USD 3,218.7 million, the first check's USD 155.5 million, the wells arithmetic, and every figure of the annex's "both ways" paragraph.
+- **Page 10 against page 15.** Page 10 counts wells on "eight blocks" for 396 MW (about 50 MW a block); page 15 says "Fervo counts a block as 33 MW". Only the data file says that Phase II blocks are 50 MW. Not a contradiction, but the page reads as one.
+- **Page 9 against page 16.** Helmerich & Payne "bought USD 18.2 million of geothermal investments ... in its 2022 year" (page 9); its "holdings fell from USD 23.7 million in 2022" (page 16). The two figures are not reconciled on either page.
+- **`geothermal_2026_wells_ladder.csv`.** Mazama's first well and its second, Project Athena, both carry a depth of 10,350 feet; the thesis gives that depth for the second only. Possibly one figure copied to two rows.
+- **Annex R6.** The Sage Geosystems row cites a Canary Media article whose address is about Fervo going public. It may mention the round; I did not open it.
+- **Page 10, "No company of this thesis is named as its supplier".** True of Fervo's filing as cited. Read with the Hephae note above, it should say "in Fervo's prospectus" in the sentence itself.
+
+## 6. Thesis or report
+
+A market report with two pages of thesis in it. It does not read as a venture firm's published thesis does: those begin with a claim about where value will collect and defend it; this begins with a scope rule and a count.
+
+**Pages that carry an argument:** page 10's paragraph on the two public well costs that do not meet; page 16, both chains, and its closing sentence that the supplier's chain "can break while the developer's holds"; page 13's reading of Coso (a seller wrote an option on enhanced geothermal into the price of an old field, and a buyer accepted it), which is the one sentence I will repeat to my partners; page 15's yield against the cost of project debt; page 5's "what they do not show"; page 6's cost of each series on the listed share's basis.
+
+**Pages that only list:** 3 (a map as a table), 8 (classes of round, careful and inert), 9 (names and counts; the Nabors paragraph is good, the rest is a roll), 11 (twenty of thirty-three "not given"), 12 (cards).
+
+**The voice.** It reads like a person who knows filings very well and the field at one remove. The filings work is better than any broker note I have seen on Fervo: the preferred stack, the royalty to Centaurus, the three figures for the same preferred stock reconciled. The field knowledge is thinner: someone who had rented a measurement tool would have set 210°C against a 238°C well, and would have known a toolmaker is paid by the day or the stage.
+
+**Does it say what it could not check.** Yes, to a fault. Page 17 is a model of it. But "not on a page open to us" appears so often on page 10 that the rule has become the content: the house would not read nine company sites or three newswires, and so the table for the first cheque is emptier than a free trade site's. The annex is the right instrument for that and it stops at 17 rows; Critical Energy's seed shows the cost.
+
+## 7. Score and the next point
+
+**6.5 out of 10.**
+
+I would forward it, with the note of caution in part 1, and that note is why it is not an 8. For a growth investor the Fervo pages might earn more; for my seat, the page I am sent to has no leads, no valuations, no prices, a missed USD 22 million seed in a core company and a March round filed as undated, and two companies of my stage are absent. What keeps it well above a 5 is the supplier's chain, the wells arithmetic, the candour, and that every sum I reworked stood.
+
+**Three changes that would raise it one point.**
+
+1. **Rebuild page 10 as a seed investor's table.** Put the reported tier beside the first tier in the same rows (sum, date, lead, co-investors, each marked by whose page says it), refresh every status to within ninety days, add Critical Energy's seed, GTO Technologies and Birch Geothermal, sort by money raised with the rows under USD 15 million first, and add one small table of the investors who led or co-led two or more of these rounds.
+2. **Add the engineer's table.** Each toolmaker's rating and unit of sale against each developer's well: temperature, depth, days a well, wells and stages planned, with rig-days worked out. From figures already cited it would show which products are needed at 200 to 240°C today and which wait on superhot rock in 2027 and after.
+3. **Close the supplier's chain on the companies.** For each kind of supplier (rented measurement tools, completion hardware, stimulation, drilling systems with no bit, surface power units, exploration software): which of V1 to V5 it rests on, what Fervo's filing says it buys or builds in that line, who the second customer would be, and the nearest price paid for a company of that kind. No advice is needed for that; it is the "what you would have to believe" the house says it sells, carried down to the level at which a small fund writes a cheque.
