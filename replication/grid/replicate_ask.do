@@ -545,10 +545,6 @@ display "ask|s267:q26|0|0: the answer states 267.44; the query gives " v_value "
 
 * ask|s302:q17|2: query with group_by month; replicate.py only
 
-* ask|s267:q21|0: query with group_by entity; replicate.py only
-
-* ask|s267:q21|1: query with group_by month; replicate.py only
-
 * ask|s267:q22|0: query with group_by variable; replicate.py only
 
 * ask|s267:q23|0: carbon_intensity_monthly, aggregation=min, entity=eia930:SWPP, variable=intensity_generation
