@@ -1,0 +1,13 @@
+# Load waiting for ERCOT's first joint study, Batch Zero, by class and day (MW of load, projects)
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v1.md
+# figures as in the report; a figure worked out there is named so in its column or its note
+# S11: https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+class,day,mw,projects,basis,source
+Brings its own generation,2026-09-03,11960,18,as published,S11
+Brings its own generation,2026-12-10,7278,9,as published,S11
+Can cut its draw when told,2026-09-03,8515,11,as published,S11
+Can cut its draw when told,2026-12-10,11665,15,as published,S11
+"Firm, does neither",2026-09-03,107428,129,as published,S11
+"Firm, does neither",2026-12-10,88353,112,as published,S11
+All that wait,2026-09-03,127903,158,worked out,S11
+All that wait,2026-12-10,107296,136,as published,S11
