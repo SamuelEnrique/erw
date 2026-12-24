@@ -55,8 +55,8 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
   const o = f.rows.find((x) => x[at("place")] === "region-tex" && x[at("series")] === "demand" && x[at("method")] === "operator" && x[at("cut")] === "last_2_years");
   if (r && o && o[at("hours")] === r[at("hours")]) index["/forecast"].operator = `${o[at("mape")].toFixed(1)}%`; }   // the same hours, or not at all
 { const c = read("curtailment/shares.json").grids.caiso, m = Array.isArray(c.months) ? c.months.at(-1) : last(c.months); console.log("curtailment month", JSON.stringify(m).slice(0, 200), JSON.stringify(c.months[m] ?? null).slice(0, 300)); }
-{ const s = read("design985/infra.json").waste.share.caiso, y = "2026"; const ms = Object.keys(s).filter((m) => m.startsWith(y)).sort(); const cut = ms.reduce((a, m) => a + s[m][1], 0);
-  put("/curtailment", `${n1(cut / 1e6)} million MWh`, "of California's sun and wind switched off this year", `${month(ms[0])} to ${month(ms.at(-1))}`, "site/data/design985/infra.json (iso_curtailment_monthly)"); }
+{ const s = read("design985/infra.json").waste.share.caiso, y = Object.keys(s).sort().at(-1).slice(0, 4); const ms = Object.keys(s).filter((m) => m.startsWith(y)).sort(); const cut = ms.reduce((a, m) => a + s[m][1], 0);
+  put("/curtailment", `${n1(cut / 1e6)} million MWh`, "of California's sun and wind switched off in the newest year held", `${month(ms[0]).replace(/ \d{4}$/, "")} to ${month(ms.at(-1))}`, "site/data/design985/infra.json (iso_curtailment_monthly)"); }
 { const m = read("industry.json").monthly, k = m.by_source.end_use_total?.length ? m.by_source.end_use_total.at(-1) : null;   // what industry itself used; the losses of making its electricity are apart
   console.log("industry", JSON.stringify(k)); if (typeof k === "number") put("/industry", `${n0(k)} trillion Btu`, "of energy used by American industry in a month", month(m.months.at(-1)), "site/data/industry.json"); }
 
@@ -67,7 +67,9 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 { const s = read("states/index.json"), us = s.states.find((x) => x.state === "US"); put("/states", `${n1(us.largest_source_share_pct)}%`, `of the country's power came from ${us.largest_source_last12.replace("_", " ")} in twelve months`, `to ${month(s.generation_months[1])}`, "site/data/states/index.json"); }
 { const q = read("queue_places.json"), mw = q.owners.reduce((a, o) => a + (o.by_status.active?.mw ?? 0), 0); put("/queues/places", `${n0(mw / 1000)} GW`, "waiting to connect, outside the seven big grids", "through 2025", "site/data/queue_places.json"); }
 
-{ const c = read("findings/catalogue.json"); put("/research", n0(c.length), "studies, each with its data and its code", "to date", "site/data/findings/catalogue.json"); }
+{ const line = fs.readFileSync(path.join(DATA, "..", "lib", "reviewer.ts"), "utf-8").split(/\r?\n/).find((l) => l.startsWith("export const NEVER = /")), z = line.lastIndexOf("/"), never = new RegExp(line.slice(line.indexOf("/") + 1, z), line.slice(z + 1).replace(/\W/g, ""));
+  // the studies a visitor is shown (site/lib/researchhide.ts, cardShown), less the form that measures an event of the reader's choosing
+  const c = read("findings/catalogue.json").filter((e) => e.id !== "impact_study" && ![e.id, e.title, (e.tables ?? []).join(" ")].some((w) => never.test(w))); console.log("studies shown", c.map((e) => e.id).join(", ")); put("/research", n0(c.length), "studies, each with its data and its code", "to date", "site/data/findings/catalogue.json"); }
 { const a = read("design985/ask.json").asked[0]; put("/ask", `${n1(a.total / 1e6)} million MWh`, "the answer to: how much solar did California switch off in 2024?", `asked ${day(a.asked)}`, "site/data/design985/ask.json"); }
 { const m = read("policy/monitor.json"); put("/policy", n0(m.records), "records followed, federal and state", day(m.built), "site/data/policy/monitor.json"); }
 { const a = read("ai_energy.json").rows; const ds = a.map((r) => r.event_date).sort(); put("/ai-energy", n0(a.length), "published figures of what AI uses, side by side", `newest ${day(ds.at(-1))}`, "site/data/ai_energy.json"); }
@@ -86,6 +88,10 @@ const out = { about: "Chain 1001's front page: each region's demand in the week 
 { const s = read("findings/peak_hour_moved.json"), n = s.numbers, of = (y) => s.chart.series.find((q) => q.name === `ERCOT ${y}`).values;
   out.peak_hour = { from: n.ercot_first_year, to: n.ercot_last_year, then: of(n.ercot_first_year), now: of(n.ercot_last_year), median_then: n.ercot_first_median_hour, median_now: n.ercot_last_median_hour, file: "site/data/findings/peak_hour_moved.json" };
   if (![out.peak_hour.median_then, out.peak_hour.median_now].every(Number.isFinite) || out.peak_hour.then.length !== 24 || out.peak_hour.now.length !== 24) throw new Error("peak hour"); }
+// the year's cold spell, dated by the warehouse's own event record (docs/methods/events.md), and which of the three strips' grids that record covers
+{ const e = read("conditions/index.json").events.find((q) => q.id === "cold_2026"), src = fs.readFileSync(path.join(DATA, "..", "..", "warehouse", "derived", "event_window.py"), "utf-8"), a = src.indexOf("COLD_2026 = dict("), bas = src.slice(a, a + 700).match(/bas=\{[^}]*for k in \(([^)]*)\)/);
+  if (!e || a < 0 || !bas) throw new Error("the cold spell's record");
+  out.cold = { from: e.start, to: e.end, on: [["erco", "ercot"], ["swpp", "spp"], ["ciso", "caiso"]].filter(([k]) => bas[1].includes(`"${k}"`)).map(([, k]) => k) }; console.log("cold", JSON.stringify(out.cold)); }
 fs.mkdirSync(path.join(DATA, "design1001"), { recursive: true });
 fs.writeFileSync(path.join(DATA, "design1001", "front.json"), JSON.stringify(out) + "\n");
 

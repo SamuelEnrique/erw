@@ -1,7 +1,7 @@
 "use client";
 // Chain 1001 (session 43000): the two features under the board. YearStrips: a year of hourly prices at three hubs, one cell an hour, 365 days
 // across and 24 hours down. OneDay: a day's generation by source, stacked, beside its table. Both answer the pointer, the finger and the keyboard.
-import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent } from "react";
 import type { Mix, Year } from "./facts";
 
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -20,7 +20,7 @@ export const useAlong = () => { const from = useRef<[number, number] | null>(nul
   down: (e: PointerEvent) => { from.current = e.pointerType === "touch" ? [e.clientX, e.clientY] : null; },
   along: (e: PointerEvent) => { if (e.pointerType !== "touch") return true; const a = from.current; if (!a) return false; const dx = Math.abs(e.clientX - a[0]), dy = Math.abs(e.clientY - a[1]); return dx > 8 && dx > dy; } }; };
 
-export function YearStrips({ years }: { years: Year[] }) {
+export function YearStrips({ years, cold }: { years: Year[]; cold: { from: string; to: string; on: string[] } }) {
   const finger = useAlong();
   const data = useMemo(() => years.map((y) => unpack(y.data)), [years]);
   const [y0, m0] = [Number(years[0].from.slice(0, 4)), Number(years[0].from.slice(5, 7)) - 1];
@@ -37,6 +37,7 @@ export function YearStrips({ years }: { years: Year[] }) {
   const read = (s: number) => (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); const d = Math.max(0, Math.min(364, Math.floor(((e.clientX - b.left) / b.width) * 365))), h = Math.max(0, Math.min(23, Math.floor(((e.clientY - b.top) / b.height) * 24))); setAt({ s, k: d * 24 + h }); setTouched(true); };
   const keys = (s: number) => (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; const step: Record<string, number> = { ArrowRight: 24, ArrowLeft: -24, ArrowDown: 1, ArrowUp: -1 }; if (!(e.key in step)) return; e.preventDefault(); setTouched(true); setAt((a) => ({ s, k: Math.max(0, Math.min(8759, (a.s === s ? a.k : years[s].topAt) + step[e.key])) })); };
   const months = Array.from({ length: 12 }, (_, i) => { const d = new Date(Date.UTC(y0, m0 + i, 1)); return { at: Math.round((d.getTime() - Date.UTC(y0, m0, 1)) / 864e5), name: MON[d.getUTCMonth()] }; });
+  const dayOf = (t: string) => Math.round((Date.parse(t) - Date.UTC(y0, m0, 1)) / 864e5), dm = (t: string) => `${Number(t.slice(8, 10))} ${MON[Number(t.slice(5, 7)) - 1]}`, a0 = dayOf(cold.from), a1 = dayOf(cold.to) + 1, chill = a0 >= 0 && a1 <= 300 ? [a0, a1] : null;
   const v = data[at.s][at.k], d = dateOf(Math.floor(at.k / 24)), h = at.k % 24, y = years[at.s];
   return (
     <div className="f-year">
@@ -47,7 +48,8 @@ export function YearStrips({ years }: { years: Year[] }) {
       </p>
       {years.map((q, s) => (
         <div key={q.id} className="f-strip">
-          <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. <span className="h-br">Dearest hour {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]}</span></em></h4>
+          <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. <span className="h-br">Highest {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]}</span></em></h4>
+          {chill && cold.on.includes(q.id) && <p className="f-cold" style={{ left: 0, marginLeft: `${(100 * chill[0]) / 365}%`, "--w": `${(100 * (chill[1] - chill[0])) / (365 - chill[0])}%` } as CSSProperties}><i />Cold spell, {dm(cold.from)} to {dm(cold.to)}</p>}
           <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={(e) => { if (finger.along(e)) read(s)(e); }} onPointerDown={(e) => { finger.down(e); if (e.pointerType !== "touch") read(s)(e); }} onPointerUp={read(s)} onKeyDown={keys(s)}>
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
             {at.s === s && <i data-rest={!touched || undefined} style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={`${at.k > 5500 ? "u-l" : ""}${h < 6 ? " u-d" : ""}`}>{v === NONE ? "missing" : usd(v / 10)}, {d.getUTCDate()} {MON[d.getUTCMonth()].slice(0, 3)}, {hourWords(h)}</u></i>}
@@ -66,6 +68,7 @@ export function OneDay({ mix }: { mix: Mix }) {
   const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0));
   // what fills is drawn below zero, so the bands above it are each as tall as what they made
   const up = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + Math.max(0, s.mw[h]), 0)), top = Math.ceil(Math.max(...up) / 2e4) * 2e4, fill = mix.sources.find((s) => s.id === "storage")!, low = Math.floor(Math.min(0, ...fill.mw) / 2e4) * 2e4;
+  const out = Math.max(...fill.mw) > 0 ? fill.mw.indexOf(Math.max(...fill.mw)) : 0;
   const marks = [0, 1, 2, 3, 4, 5].map((k) => k * 1e5).filter((v) => v < top);
   const X = (h: number) => (h / (n - 1)) * 400, Y = (v: number) => (260 * (top - v)) / (top - low);
   const base = tot.map(() => 0);
@@ -88,6 +91,7 @@ export function OneDay({ mix }: { mix: Mix }) {
         </svg>
         {names.map((q) => <b key={q.s.id} aria-hidden="true" className={`s-name s-${q.s.id}${q.h === 2 ? " s-in" : ""}`} style={{ left: q.h === 2 ? "12px" : `${(100 * q.h) / (n - 1)}%`, top: `calc(${(q.y / 100).toFixed(4)} * var(--tall))` }}>{q.s.name}</b>)}
         {low < 0 && <b aria-hidden="true" className="s-name s-fills" style={{ left: `${(100 * fill.mw.indexOf(Math.min(...fill.mw))) / (n - 1)}%`, top: "calc(var(--tall) + 3px)" }}>Storage, filling</b>}
+        {out > 0 && <b aria-hidden="true" className="s-name s-gives" style={{ left: `${(100 * out) / (n - 1)}%`, top: `calc(${(Y(up[out]) / 260).toFixed(4)} * var(--tall) - 4px)` }}>Storage, emptying</b>}
         <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{v / 1000}{i === marks.length - 1 && <><br />GW</>}</li>)}</ul>
         <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
       </div>

@@ -476,3 +476,34 @@ row that arrives under the mouse (mended from the code, not reproduced).
 Not done: the "so what". No file of the page shows what the Northwest's fall did to prices or gas use, and a sentence that implied a cause would be a guess.
 
 Before: `stills/p15_1440.jpg`, `stills/p15_390.jpg`. After: `stills/p16_1440.jpg`, `stills/p16_390.jpg`.
+
+## Pass 17 (sessions 43000)
+
+Readers' verdicts on pass 16. Graphics editor: "Nothing stops the page", yes, with seven refinements. Venture partner: yes, "a serious institution, close to
+a newspaper's data desk". Designer: seven faults and one matter of taste. Impeccable review: 30 of 40.
+
+What a reader sees:
+
+1. Under the price board and the year strips, the page says why New York, New England, the Mid-Atlantic and the Midwest have no prices: we do not hold a
+   license or permission to publish them. The list is read from the site's license record and shortens itself when one is recorded. PJM's hold is fixed in the code.
+2. January's dark stripe has its name on the chart: "Cold spell, 23 January to 2 February", on the two grids that the warehouse's event record covers. California
+   is not among that record's six, so its strip carries no label.
+3. "1,130 hours" has its yardstick: 13% of the hours. The day's chart names storage emptying as well as filling.
+4. "3 months" no longer stands twelve times on the board. It is said once, and only the two year-long lines are marked.
+5. "Dearest" is gone: "highest", or the hour when "the price peaked".
+6. On a phone the sections stand in three columns and the edition strip has two even lines. At 700 the strip no longer collides and "About" is not left alone.
+7. New England's and Texas's names are clear of the Canadian and Mexican lines. The map's key has its figures nearer their marks.
+8. On a tablet the confession has the full width; it had been a column of 21 short lines.
+9. The index entries that ended in a date stamp are rewritten as sentences.
+
+What was untrue or about to be:
+
+- "This year, January to October" would have been false on 1 January. The year now comes from the newest month held.
+- "One of eleven studies": a visitor is shown six. The rest are battery studies the site holds back, and one is a form, not a study.
+- Note 3 said prices are as their publishers post them. Power's are our mean of the day's hours.
+- "7 of 168 hours missing" on the Northwest's note now says what is missing: the region's own use, not the lead's figure.
+
+Not done: the first exchange's bar stays cardinal (the spec asks for it; the editor wants grey). The hover range stays 60 days (the spec). A price's days
+can be read with a mouse, not by touch or arrow keys. Tennessee's name still touches one line.
+
+Before: `stills/p16_1440.jpg`, `stills/p16_390.jpg`. After: `stills/p17_1440.jpg`, `stills/p17_390.jpg`.

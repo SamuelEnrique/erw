@@ -147,7 +147,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     if (!on) return null;
     if ("r" in on) {
       const r = regions.find((q) => q.id === on.r)!, held = r.demand.flatMap((q, i) => (q === null ? [] : [i])), d = avg ? (held.length ? mid(r.demand) : null) : r.demand[h], v = avg && held.length ? held.reduce((a, i) => a + r.net[i], 0) / held.length : net(r);   // an average over the hours that are held, the same ones for both
-      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${!avg ? "" : held.length < n ? " on average" : " on average"}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`${n - held.length} of ${n} hours missing`] : [])] };
+      return { x: r.x, y: r.y, head: r.name, lines: [d === null ? "Use missing for this hour" : `${gw(d)} GW in use${!avg ? "" : held.length < n ? " on average" : " on average"}`, Math.abs(v) < 50 ? "Sends out what it takes in" : `${v >= 0 ? "Sends out" : "Takes in"} ${gw(v)} GW net${avg ? "" : " this hour"}${d ? `, ${Math.round((100 * Math.abs(v)) / d)}% of its use` : ""}`, ...(avg && d !== null && held.length < n ? [`Its own use is missing for ${n - held.length} of ${n} hours`] : [])] };
     }
     const l = links[on.l], v = flow(on.l), a = arcs[on.l], k = 2 * Math.floor(a.len / 2), most = l.mw.reduce<number>((m, q) => Math.max(m, Math.abs(q ?? 0)), 0);
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW ${avg ? "on average" : "this hour"}`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
@@ -193,12 +193,12 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
           {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
           {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : touches(l, home) ? "m-say m-also" : "m-say m-also m-past"}>{gw(v)} GW</text>; })}
           {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "CAN-CENT", "CAN-NY", "CAN-NE", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : l.b === "NY" ? -12 : l.b === "NE" ? -6 : 10)} y={p[1] + (south ? 16 : l.b === "NY" ? -6 : l.b === "NE" ? -4 : 4)} textAnchor={south || l.b === "NY" || l.b === "NE" ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
-          <g className="m-key" transform="translate(0 488)">
+          <g className="m-key" transform="translate(0 479)">
             <text y="0">Gigawatts crossing</text>
-            {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="29">{v / 1000}</text></g>)}
-            <text y="75">Net, in or out</text>
-            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="97" r={rad} />; })}
-            {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="127" className="k-n">{v / 1000}</text>)}
+            {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="23">{v / 1000}</text></g>)}
+            <text y="78">Net, in or out</text>
+            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="102" r={rad} />; })}
+            {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="136" className="k-n">{v / 1000}</text>)}
           </g>
           {regions.map((r) => { const v = net(r), rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>

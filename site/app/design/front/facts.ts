@@ -5,6 +5,7 @@ import home from "@/data/design985/home.json";
 import board from "@/data/design1001/board.json";
 import tables from "@/data/design985/tables.json";
 import extra from "@/data/design1001/front.json";
+import { licenseHeldGrids } from "@/lib/license";
 import ground from "@/data/design1001/regions.json";
 
 export const HOURS = home.flows.hours.length;
@@ -91,10 +92,15 @@ const PLACE: Record<string, string> = { ercot: "North Texas", caiso: "Southern C
 const pack = (p: (number | null)[]) => Buffer.from(Int16Array.from(p, (v) => (v === null ? -32768 : Math.max(-32767, Math.min(32767, Math.round(v * 10))))).buffer).toString("base64");
 export const years = (Object.keys(PLACE) as (keyof typeof home.years)[]).map((k) => {
   const y = home.years[k], p = y.price as (number | null)[], held = p.filter((v): v is number => v !== null), top = Math.max(...held);
-  return { id: k as string, place: PLACE[k], grid: y.grid, node: y.place, clock: y.clock, from: y.from, to: y.to, data: pack(p), mean: mean(held), below: held.filter((v) => v < 0).length, over: held.filter((v) => v >= 200).length, top, topAt: p.indexOf(top), low: Math.min(...held), lowAt: p.indexOf(Math.min(...held)), noon: held.length ? p.filter((v, k) => v !== null && v < 0 && k % 24 >= 8 && k % 24 < 17).length / held.filter((v) => v < 0).length : 0, missing: p.length - held.length };
+  return { id: k as string, place: PLACE[k], grid: y.grid, node: y.place, clock: y.clock, from: y.from, to: y.to, data: pack(p), mean: mean(held), held: held.length, below: held.filter((v) => v < 0).length, over: held.filter((v) => v >= 200).length, top, topAt: p.indexOf(top), low: Math.min(...held), lowAt: p.indexOf(Math.min(...held)), noon: held.length ? p.filter((v, k) => v !== null && v < 0 && k % 24 >= 8 && k % 24 < 17).length / held.filter((v) => v < 0).length : 0, missing: p.length - held.length };
 });
 export type Year = (typeof years)[number];
 /** The three hubs, the one with the most hours below zero first: the feature's headline is about it. */
+/** The grids whose prices we may not publish on the day, by the regions they serve. PJM's need a license (lib/board3.ts); the others stand in the license record. */
+const shut = new Set(["pjm", ...licenseHeldGrids()]), without = ([["nyiso", "New York"], ["isone", "New England"], ["pjm", "the Mid-Atlantic"], ["miso", "the Midwest"]] as const).filter(([g]) => shut.has(g)).map(([, n]) => n);
+export const unseen = without.length > 1 ? `${without.slice(0, -1).join(", ")} and ${without.at(-1)}` : "";
+/** The year's cold spell, as the warehouse's own event record dates it, on the strips of the grids it names. */
+export const cold = extra.cold;
 export const cheapFirst = [...years].sort((a, b) => b.below - a.below);
 
 // ---- one day's generation, by source, in the order it is stacked: the steady ones first, so wind has a flat base and gas shows the sun's dent
