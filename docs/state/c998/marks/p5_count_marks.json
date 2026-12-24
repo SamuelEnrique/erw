@@ -1,0 +1,130 @@
+{
+ "by": "second reader, p5_count",
+ "day": "2026-12-24",
+ "marks": {
+  "n1": {
+   "mark": "wrong",
+   "why": "The two conditions stand in the instructions (1 MW or more in all; generators, or the facility they stand in, connected to the local or regional grid and able to draw power from it or deliver power to it). But the text says who is REQUIRED to answer: it does not say that EIA does not ask, nor that others may not answer, and it has no word on plants without a tie or on plants that serve only their own site. The test is the tie, not the way the plant runs: a plant that runs as an island but whose facility has a grid connection must answer, and so must every plant behind the meter at a connected datacenter. So the rule explains the gap for off-grid plants only; it is not 'the reason' why no federal count exists. EIA's page on Form EIA-860M gives only the 1 MW line and says that it adds its own research on new units; it says nothing of the grid tie. Alaska, Hawaii and Puerto Rico have a rule of their own (a tie to a system that supplies the public).",
+   "right_claim": "The instructions to EIA's yearly census of power plants, Form EIA-860, require an existing plant to answer only if it has 1 megawatt or more in all and its generators, or the facility they stand in, are connected to the local or regional grid and can draw power from it or deliver power to it. A datacenter's plant with no tie to the grid therefore need not report; one behind the meter at a connected site must.",
+   "limit": "May be said: a plant with no grid tie is not required to report, so the census cannot be relied on to hold it. May not be said: that EIA leaves out on-site or behind-the-meter plants, that EIA excludes off-grid plants from its files, that EIA gives this as a reason, or that it is the only reason. The second reason is ours, from the file: it has no field that says a plant serves a datacenter, only a purpose code the respondent chooses."
+  },
+  "n2": {
+   "mark": "right",
+   "why": "Stands in the instructions, also the 1 MW line for planned plants. The 31 December state is for existing equipment; planned units are told as known on the day of filing."
+  },
+  "n3": {
+   "mark": "wrong",
+   "why": "Counted again with own code: 16 of 17,349 plants, 10 with operable units, 131.8 MW, and no gas or fuel cell unit in service: all agree. But of the 83.0 MW of solar, 21.0 MW (Apple Data Center PV, status OA) was out of service too, and the biomass plant's code (OS) means that it is not expected back in the next year, so 'can still be operated' says too much.",
+   "right_claim": "In EIA's final file for 2025, 16 of 17,349 plants give data processing and hosting (code 518) as their main purpose, and none of the 16 has a gas turbine, gas engine or fuel cell in service: 62.0 MW of solar was operating, 26.3 MW of oil engines stood by, and 21.0 MW of solar and a 22.5 MW biomass plant were out of service (our count; the code is the respondent's own choice)."
+  },
+  "n4": {
+   "mark": "wrong",
+   "why": "The count by the spelled-out names is right (9 plants, 14 units, 26.5 MW; Equinix 8 plants, 22.9 MW; CoreSite 3.6 MW). But the same sheet has six more fuel cell plants in service named with the maker's customer code EQX (EQX002, 003, 010, 011, 012, 015), 10 units, 17.6 MW, with the same operator as five of the nine; EQX015 has the very address of the plant called Equinix San Jose (9 Great Oaks Blvd.). That EQX means Equinix is our reading of names and addresses. With them the file holds 15 plants, 24 units, 44.1 MW, and New Jersey joins the states. No gas turbine or gas engine in service under a datacenter's name: confirmed with a wider list of names.",
+   "right_claim": "Looked for by name instead, the same file shows 15 fuel cell plants in service at datacenters, 44.1 MW in all: 14 of Equinix (40.5 MW, six of them listed only under the code EQX) and one of CoreSite (3.6 MW), in California, Massachusetts, New Jersey and New York; no gas turbine or gas engine in service was found under a datacenter's name (our count; plants whose name does not tell are missed)."
+  },
+  "n5": {
+   "mark": "wrong",
+   "why": "The sum is right for the nine (183,017 MWh; 20.9 MW on average, 79% of 26.5 MW), but the set is short by the six EQX plants, which made 128,271 MWh.",
+   "right_claim": "Those 15 fuel cell plants made about 311,000 MWh in 2025, or 35.5 MW on average over the year, about 81% of their 44.1 MW (computed from Form EIA-923, final 2025)."
+  },
+  "n6": {
+   "mark": "right",
+   "why": "Counted again: 11 plants, 103 engines, 246.4 MW, all status SB on distillate oil. CoreSite 51 engines, 132.5 MW at seven plants (two of them in San Jose and Milpitas), Xeres Ventures' SC 1 44 engines, 99.6 MW; in the city of Santa Clara 86 engines, 219.1 MW. The last clause (EIA on what is missing) stands not in this file but in the Federal Register notice of 6 March 2026 ('many are inconsistently reported or omitted') and needs that link. Not a full count: Epic Hosting's two plants (code 519, 20 engines, 51.2 MW) are outside it."
+  },
+  "n7": {
+   "mark": "wrong",
+   "why": "The three plants under construction are right (702, 79.2 and 25 MW, 806.2 in all, code V, February 2027). The first half repeats the short count of n4: the November list too holds the six EQX plants in service.",
+   "right_claim": "EIA's monthly list for November 2026 shows no more in service at datacenters found by code or name than the yearly file (15 fuel cell plants, 44.1 MW), but three fuel cell plants more than half built, 806.2 MW together: Cheyenne, Wyoming (702 MW), Hilliard, Ohio (79.2 MW) and Cologix at South Charleston, West Virginia (25 MW), each with February 2027 as its start (sums computed)."
+  },
+  "n8": {
+   "mark": "right",
+   "why": "Counted again: 35 gas units, 456.5 MW, all status P. The state's permits stand on the state's own page (des.sc.gov: 24 gas generators on 17 September 2025, 11 turbines on 18 September 2026), not in the list, and need that link; the state calls the 24 units of 2 MW generators, not turbines. The second permit is contested in the state's administrative court."
+  },
+  "n9": {
+   "mark": "wrong",
+   "why": "True of the notice of March, but EIA's later notice of 21 July 2026 (https://www.govinfo.gov/content/pkg/FR-2026-07-21/pdf/2026-14660.pdf) changed it: 150 respondents in place of 56, voluntary in place of mandatory, and air permits for all power generators, not only backup. No page read says whether the three more years were granted.",
+   "right_claim": "In 2026 EIA began a yearly survey of air permits for generators, Form EIA-860S, because many backup generators above 1 megawatt are left out of its census or reported unevenly. In July 2026 it asked for three more years, as a voluntary survey of about 150 permit agencies that covers all power generators; whether that was approved is not known.",
+   "right_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-21/pdf/2026-14660.pdf",
+   "right_date": "2026-07-21"
+  },
+  "n10": {
+   "mark": "right",
+   "why": "The sentence stands; the notes to its load and generation figures say that they do not include behind-the-meter generation. No count of on-site power at datacenters found in the text."
+  },
+  "n11": {
+   "mark": "right",
+   "why": "Cleanview's own count, all of it as the page says: about 2 GW operating at four projects as of mid-2026, 2.2% of roughly 90 GW at 59 datacenters, 1.2% under construction, 36% permitted, 60% announced or in early plans. The publisher line is wrong: 'no terms of use shown on its site' must go. Cleanview has a page of licence terms, https://cleanview.co/data-license, which governs bought data and reports, does not bar automated readers, and lets a buyer quote figures with credit; no general terms were found (footer, /terms, /legal, /privacy, /tos and others answer 404; robots file allows the page)."
+  },
+  "n12": {
+   "mark": "right",
+   "why": "Words and number stand; it is operating turbine capacity, temporary machines included. Publisher line: as n11."
+  },
+  "n13": {
+   "mark": "right",
+   "why": "Sums done again: 3,675.8 MW operating and 7,277.3 MW under construction for the page's 'top eight' makers; 183 plants, 159 GW. That these are ratings, bridge power included, stands in its data dictionary, not on this page. The makers outside the eight are missing, so it is no total. Publisher line: as n11."
+  },
+  "n14": {
+   "mark": "right",
+   "why": "Both the status and the scope stand in the dictionary. Publisher line: as n11."
+  },
+  "n15": {
+   "mark": "right",
+   "why": "Stands ('at least 130'); 191 GW as of 16 November, 74 plants on 30 April. Proposed plants only."
+  },
+  "n16": {
+   "mark": "right",
+   "why": "Stands: 189 GW announced, before construction or being built, behind the meter or dedicated; 16.9 GW under construction; no figure for what runs."
+  },
+  "n17": {
+   "mark": "right",
+   "why": "Stands. The report is by the Better Data Center Project with Earthjustice staff; its own table of fuel cell projects counts Equinix's units still being built."
+  },
+  "n18": {
+   "mark": "right",
+   "why": "Stands. The court sets out what the complaint alleges and finds no fact. 495 MW is the sum of ratings (14 x 13, 25, 4 x 22, 5 x 25, 3 x 25), done again. 'Temporary' is the company's and the state's word; the order says combustion turbines. The 59 machines are in the plaintiffs' brief of November 2026 ('at least 59 now'), also without megawatts."
+  },
+  "n19": {
+   "mark": "wrong",
+   "why": "The sentence on Tennessee stands, but the sheet does give megawatts: about 1.2 gigawatts for the permanent plant at Southaven, Mississippi. It gives none for Memphis. The same sheet says temporary turbines remain in Mississippi until July 2027 at the latest.",
+   "right_claim": "SpaceX says no temporary turbine is left in Tennessee: at COLOSSUS in Memphis all were removed or turned into permanent ones under the county health department's permit. Its fact sheet of August 2026 gives no size for the turbines that stay in Memphis."
+  },
+  "n20": {
+   "mark": "wrong",
+   "why": "247.5 MW operating, and 15 turbines of about 247.2 MW valid through January 2027 (the page: 2 January 2027), stand on the page. But it does not say that the county's address is dead, and its text on the permit is drawn from press reports, with a copy of the permit on a private weblog behind the size. The page also says the turbines were to become backup once a second substation was connected, so 'operating' is not proof of steady running.",
+   "right_claim": "Global Energy Monitor's wiki lists the gas plant at COLOSSUS in Memphis as operating with 247.5 MW, and says the county's permit of July 2025 covers up to 15 turbines of about 247.2 MW and runs out on 2 January 2027. It rests on press reports and a copy of the permit, and it expected the turbines to turn into backup."
+  },
+  "n21": {
+   "mark": "right",
+   "why": "Both sentences stand; COLOSSUS II 'is expected to be primarily powered by a dedicated natural gas power plant, supplemented over time by additional grid capacity'. No megawatts for the plants found. The prospectus is dated 11 June 2026. It adds that COLOSSUS buys grid power as available and falls back on its own power when the grid is curtailed."
+  },
+  "n22": {
+   "mark": "right",
+   "why": "Row 177263 stands in the file (issued list): 10 turbines, 360 MW, issued 21 August 2024, amended 22 January 2025. That it is the first campus is read from the company's name. A second, far larger application for Abilene (182126, Crusoe, 39 turbines, 1,330 MW) is on the pending list."
+  },
+  "n23": {
+   "mark": "right",
+   "why": "The three rows stand, received 8, 16 and 17 September 2026. 274.94 MW is the list's project figure; the machines named in that row would add up to about 1,407 MW, so call it 'by the list'."
+  },
+  "n24": {
+   "mark": "wrong",
+   "why": "The notice of 22 September stands and the paper gives no megawatts, but it does tell of permits: two of the three plants it names, not saying which, already held a minor-source permit from 2025. It ends before the major-source permit was issued. A page of terms exists at citizen.org/terms-of-use, but it shows no text, so no bar was found.",
+   "right_claim": "The Texas agency mailed the notice of its preliminary decision on VoltaGrid's major-source air permit for the Frontier campus in Shackelford County on 22 September 2026, by Public Citizen's reading of the agency's records; the paper, with events to 16 October 2026, gives no megawatts and does not say that this permit was issued."
+  }
+ },
+ "bound": "Public documents show about 914 MW of on-site power put to use at US datacenters: xAI's Southaven turbines (at least 495 MW on 7 April 2026, by the complaint against it), Socrates South in Ohio (200 MW approved, in service since late July 2026), Vantage's VA2 in Virginia (132 MW, by the report Earthjustice published), Equinix's fuel cells (about 75 MW in February 2025, by their maker) and Crusoe's solar and battery site in Nevada (12 MW). The sum is ours: it adds rated or approved sizes from different days and leaves out what we could not document, so it is neither a national total nor a figure for today.",
+ "bound_notes": [
+  "Sums done again: 495 + 132 + 75 + 12 = 714; + 200 = 914. Use 914: Socrates South is as well documented as any other part (Williams' 10-Q for the third quarter of 2026: placed in service in late July 2026, lease income booked). No part is counted twice; EIA's 44.1 MW must not be added, since 40.5 MW of it is Equinix's.",
+  "'Floor' and 'at least' are not honest for today. The parts are of different days (February 2025 to July 2026) and nothing shows that all ran at once; say 'documented' and give the days.",
+  "Southaven: 495 MW is the plaintiffs' figure for 27 machines on site, by ratings, not a finding of the court and not measured output. Their brief of November 2026 counts at least 59 machines and gives no megawatts; do not scale 495 up. The state's order (up to 69 temporary turbines) retires them by set dates, and 13 of the 14 SMT-130 only had leave to run to 31 December 2026, so the figure can also fall.",
+  "Socrates South: 200 MW is the size approved by Ohio's siting board on 5 June 2025 (its 2025 annual report, case 25-0185-EL-BLN) and Williams' own project page; the report Earthjustice published gives 308 MW of gas machines, and Williams expects 556 MW from North and South together.",
+  "Vantage VA2: rated size of the turbines; the authors estimate about 70% use in 2025. No government page was read for it.",
+  "Equinix: the fuel cells add to grid power at 19 sites; on site, but not off the grid.",
+  "Crusoe's 12 MW are solar and batteries, not gas: if the sentence is about gas or fuel cells, leave it out (902 MW).",
+  "Beside it Cleanview's count for mid-2026 is about 2 GW at four projects, 1,498 MW of it at COLOSSUS and COLOSSUS II; the two overlap and may not be added."
+ ],
+ "hosts_checked": {
+  "cleanview.co": "not closed. Licence terms at https://cleanview.co/data-license (missed by the gatherer) bind buyers of data and reports and forbid passing on bought data; no word on robots, crawling or scraping there or in the API guide; no general terms page found by the footer, the usual addresses or a search.",
+  "citizen.org": "terms page exists (https://www.citizen.org/terms-of-use/) but shows no text; no bar found",
+  "earthjustice.org, environmentalintegrity.org, globalenergymonitor.org, gem.wiki": "no terms page found again; no bar found"
+ }
+}

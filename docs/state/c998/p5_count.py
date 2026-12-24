@@ -21,7 +21,7 @@ import zipfile
 
 import openpyxl
 
-NAMES = re.compile(r"data ?cent(er|re)|compute cent(er|re)|equinix|coresite|digital fairfield|\bebay\b|cologix|\bqts\b|cyrusone|vantage data|\bxai\b|coreweave|crusoe|project matador|aep - hilliard|tallgrass - cheyenne", re.I)
+NAMES = re.compile(r"data ?cent(er|re)|compute cent(er|re)|equinix|\beqx|coresite|digital fairfield|\bebay\b|cologix|\bqts\b|cyrusone|vantage data|\bxai\b|coreweave|crusoe|project matador|aep - hilliard|tallgrass - cheyenne", re.I)
 KIND = {"PV": "solar", "BA": "battery", "FC": "fuel cell"}
 
 
