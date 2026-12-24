@@ -5,13 +5,13 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 22 (the last at 22:20 UTC, 22 December); 23 merged at 22:49.
+0. Live, each with 0 differences in 29 pages: landings 1 to 26 (the last at 02:08 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 23 to 61,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land61` holds the
+0b. **In order: 27 to 63,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land63` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
-   gated from its own branch (`task/c970-land-23` to `-61` on the data machine; the session numbers are below).
+   gated from its own branch (`task/c970-land-27` to `-63` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -296,3 +296,14 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   normal while it ran (`runs/c970/prio.ps1`, nothing stopped), it read 753 MB in the next 15 seconds. The script that registers the task now
   asks for normal priority. Still to do: register it once tonight's run has ended.
 - 23:00 Redivis: `eia_nuclear_outages_generator_daily` was archived and not uploaded, its free 10 GB being full. As on earlier nights; Samuel's to settle.
+
+## 23 December
+
+- 02:12 Landings 23 to 26 live (23:07, 00:20, 01:24, 02:08), 0 differences each. `/supply` moves again after 26: weeks to 11 December.
+- 02:17 **Row C975-16** (session 30072, landing 62): EIA prints the closing of seven coal units (4,102.8 MW) as a year with no month, and the year
+  was lost. The connector keeps it in a new column, and the states page, the authorities' facts and Research now count it. The row's
+  own branch still sent the browser's name EIA has refused since 19 December (mended in 30001), so only its additions were taken. The column
+  arrives with EIA's next issue; the codebook's line for it is to be written then.
+- 02:28 30073, landing 63: `/supply` promised the CFTC's report for Christmas Day. A standing day on a holiday now says "a holiday, may move".
+  The same holds for 1 January. No new day is worked out: the CFTC names it.
+- Row C975-15 takes in C975-14 and goes with C975-6, which is not asked to land yet.
