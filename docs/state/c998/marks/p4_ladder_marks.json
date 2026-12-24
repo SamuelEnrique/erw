@@ -35,8 +35,8 @@
    "why": "Right; the second agreement, with Vantage, is in Heron's release of 2026-10-21."
   },
   "L17.customer": {
-   "mark": "right",
-   "why": "Right; this page bears Vantage only. Intersect is in the release of 2026-11-12."
+   "mark": "wrong",
+   "why": "This page, the state's staff report, does not name RWE; the investor's page does. And Vantage is missing. It should read: \"Vantage (reserved); RWE (intended)\". Pages: https://baxtel.com/news/vantage-secures-1gw-of-heron-solid-state-transformers-for-ai-campuses for Vantage and https://a16z.com/why-texas-is-making-data-centers-wait/ for RWE."
   },
   "L30.rung": {
    "mark": "right",
@@ -56,13 +56,9 @@
   },
   "L24.rung": {
    "mark": "right",
-   "why": ""
+   "why": "As the page says. Note: the host is an address of JLL, and jll.com is on the closed list; its own terms should be read before the page is cited."
   },
   "L33.rung": {
-   "mark": "right",
-   "why": ""
-  },
-  "L33.customer": {
    "mark": "right",
    "why": ""
   },
@@ -80,7 +76,7 @@
   },
   "L11.rung": {
    "mark": "right",
-   "why": ""
+   "why": "Note: Canary Media (30 July 2026) writes that the firm claims signed agreements with datacenter operators, unnamed, and that the system was to be fully operating later in 2026."
   },
   "L11.customer": {
    "mark": "right",
@@ -116,7 +112,7 @@
   },
   "L27.rung": {
    "mark": "right",
-   "why": ""
+   "why": "Borne by the founder's word, \"runs commercially at full data center scale\", and the cell says that it is his word. The other lead investor writes on its own page that a first commercial deployment of several megawatts was launched this year (https://energizecap.com/insights/why-we-invested-in-emerald-ai). The Manassas site was still to open."
   },
   "L9.rung": {
    "mark": "right",
@@ -136,7 +132,7 @@
   },
   "L5.customer": {
    "mark": "right",
-   "why": "Right; this page bears AEP only. EdgeConneX is on Mainspring's datacenter page."
+   "why": ""
   },
   "L6.rung": {
    "mark": "right",
@@ -188,7 +184,7 @@
   },
   "L21.rung": {
    "mark": "right",
-   "why": ""
+   "why": "The filing says deployed, and enrolled in the utility's programs. No page read says where the chips stand, so the lower rung is the careful one."
   },
   "L21.customer": {
    "mark": "right",

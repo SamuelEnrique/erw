@@ -1,0 +1,22 @@
+{
+ "by": "second reader, aipower s2_events",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "ERock's release of 3 December 2026 says 486 MW of load, first phase, RockBlock gas generators and added storage, and gives no price, no storage size and no generator capacity. Note: the partners' own announcement of 2 December, as reported, speaks of 486 MW of modular gas generation and about USD 2.3 billion for the first phase: https://constructionreviewonline.com/2-3b-bryant-ranch-ai-data-center-and-486-mw-power-project-planned-near-midland-texas/"
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "written word for word as this reader gave it (session 42056): 'Part of the generators' is not what the release says: it says the agreement includes generators that were in the backlog, and that what it adds to the backlog is balance of plant and installation work, not machines. It should read: Agreed, not built. The agreement includes generators that were already in ERock's order book at the end of the third quarter; what it adds to that book is balance of plant and installation work."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "The release gives mid-2027 and mid-2028 for installation only, and no first power, no full running, no customer. Note: the partners, as reported, aim at commercial operation in the fourth quarter of 2027 with power rising through the second quarter of 2028: https://constructionreviewonline.com/2-3b-bryant-ranch-ai-data-center-and-486-mw-power-project-planned-near-midland-texas/"
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The release calls it bridge power to the first phase, and backup and dispatchable power if the campus later connects; it gives no year and no size. Note: the partners, as reported, say up to 800 MW of grid connection as early as 2029, if ERCOT's Batch Zero study and the grid work are done: https://constructionreviewonline.com/2-3b-bryant-ranch-ai-data-center-and-486-mw-power-project-planned-near-midland-texas/"
+  }
+ }
+}

@@ -47,7 +47,7 @@
  {
   "name": "Mainspring Energy",
   "rung": "runs elsewhere",
-  "why": "Its investor tells of units that power a charging site for electric trucks, and of hundreds of units in the field. Its letter to a California agency counts datacenters among those it serves or plans to serve, but no page that may be read names one where a unit runs.",
+  "why": "Its investor DCVC tells of units that power a charging site for electric trucks at the ports of Los Angeles and Long Beach, and of hundreds of field deployments. It speaks of what units could give at a datacenter and names none where one runs.",
   "source": null,
   "url": "https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/",
   "said": "When Prologis needed to power EV chargers for 96 electric trucks at the Los Angeles and Long Beach ports, the utility timeline stretched three years. Mainspring delivered power in nine months. The generators run on natural gas today",
@@ -191,15 +191,15 @@
  {
   "name": "Heron Power",
   "rung": "reserved or intended",
-  "why": "Its investor says it is to install its transformers at a battery site of RWE in West Texas. The factory is leased and not yet built out, so nothing sold can be running. No page that may be read tells of a datacenter's order.",
+  "why": "Its investor says it is to install its transformers at a battery site of RWE in West Texas; no day is given. No primary page that may be read tells of a datacenter's order; the press tells of a reservation by one datacenter company.",
   "source": null,
   "url": "https://a16z.com/why-texas-is-making-data-centers-wait/",
   "said": "Heron Power, which is set to install its solid-state transformers at a West Texas battery site with RWE.",
   "as_of": "2026-10-07",
   "customer": "RWE (intended)",
   "customer_is": "intended, not a datacenter",
-  "url_customer": "https://www.treasurer.ca.gov/sites/default/files/caeatfa/2026-09-15-CAEATFA-4A15-Heron-Power-Electronics-Company.pdf",
-  "said_customer": "Pilot line commissioning and prototype builds will begin in Q2 2027 ... Initial full-scale production will begin ramping in Q4 2027"
+  "url_customer": "https://a16z.com/why-texas-is-making-data-centers-wait/",
+  "said_customer": "Heron Power, which is set to install its solid-state transformers at a West Texas battery site with RWE."
  },
  {
   "name": "Peak Energy",
@@ -385,7 +385,7 @@
  {
   "name": "ThinkLabs AI",
   "rung": "prototype or test",
-  "why": "Microsoft tells of simulations shown to utilities. No page that may be read names a utility that uses the software; Edison International, the parent of a utility, is an investor.",
+  "why": "Microsoft tells how the firm's chief executive showed its simulations. No primary page that may be read names a utility that uses the software; the press tells of a first phase with one.",
   "source": null,
   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2025/07/28/driving-the-grid-of-the-future-how-microsoft-and-our-partners-are-reenvisioning-energy-with-ai/",
   "said": "Josh Wong, CEO of ThinkLabs AI, showcased how his team is pushing the boundaries of grid planning through physics-informed, AI-powered grid simulations.",

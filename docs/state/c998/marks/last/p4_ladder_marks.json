@@ -1,90 +1,54 @@
 {
- "by": "second reader, aipower p4_ladder",
+ "by": "second reader, aipower ladder 3",
  "day": "2026-12-24",
  "marks": {
-  "L3.rung": {
-   "mark": "right",
-   "why": "Right under the rule that only a primary page sets a rung: Boom's pages bear a sale and no unit delivered. The release of 2026-10-22 bears the core and mid-2027, and the press is told as press."
+  "L17.rung": {
+   "mark": "wrong",
+   "why": "The rung is right, but a page that may be read does tell of a datacenter company's reservation. It should read: \"reserved or intended. The datacenter company Vantage has reserved more than 1 GW of its manufacturing capacity, for transformers at Vantage's campuses, by an agreement announced on 21 October 2026. The page tells of none delivered.\" As of 2026-10-22. Page: https://baxtel.com/news/vantage-secures-1gw-of-heron-solid-state-transformers-for-ai-campuses"
   },
-  "L3.customer": {
+  "L11.rung": {
    "mark": "right",
-   "why": ""
+   "why": "Note: Canary Media (30 July 2026) writes that the firm claims signed agreements with datacenter operators, unnamed, and that the system was to be fully operating later in 2026."
   },
-  "L12.rung": {
+  "L21.rung": {
    "mark": "right",
-   "why": "Right, on thin ground that the row states. A second page bears it: Voltus's release of 2024-09-25 (voltus.co/press/branch-energy-voltus-energy-storage-demand-response) says in the present tense that Branch's software charges and discharges its batteries at Texas businesses, and that 15 customers' batteries were to be installed by the end of 2024. Worth citing beside the investor."
-  },
-  "L16.customer": {
-   "mark": "right",
-   "why": "Right; this page bears Great River Energy only. Crusoe is on its own release of 2026-03-24."
-  },
-  "L17.customer": {
-   "mark": "right",
-   "why": "Right; this page bears Vantage only. Intersect is in the release of 2026-11-12."
-  },
-  "L18.customer": {
-   "mark": "right",
-   "why": ""
-  },
-  "L33.customer": {
-   "mark": "right",
-   "why": ""
-  },
-  "L33.rung": {
-   "mark": "right",
-   "why": ""
-  },
-  "L10.rung": {
-   "mark": "right",
-   "why": ""
-  },
-  "L10.customer": {
-   "mark": "right",
-   "why": ""
+   "why": "The filing says deployed, and enrolled in the utility's programs. No page read says where the chips stand, so the lower rung is the careful one."
   },
   "L11.customer": {
    "mark": "right",
    "why": ""
   },
-  "L13.customer": {
-   "mark": "right",
-   "why": "Right; this page bears SRG COMMERCIAL only. The other three are in the release of 2026-04-13."
-  },
-  "L14.rung": {
+  "L7.rung": {
    "mark": "right",
    "why": ""
   },
-  "L14.customer": {
+  "L24.rung": {
    "mark": "right",
-   "why": ""
+   "why": "As the page says. Note: the host is an address of JLL, and jll.com is on the closed list; its own terms should be read before the page is cited."
   },
-  "L28.rung": {
+  "L27.rung": {
    "mark": "right",
-   "why": "Right, and it corrects my earlier 'runs elsewhere', which rested on the fact page alone. This page says 'data center sites online' and counts among them a 40 MW site that Giga says it built itself in 60 days. It does not say in so many words that its own modules run there."
+   "why": "Borne by the founder's word, \"runs commercially at full data center scale\", and the cell says that it is his word. The other lead investor writes on its own page that a first commercial deployment of several megawatts was launched this year (https://energizecap.com/insights/why-we-invested-in-emerald-ai). The Manassas site was still to open."
+  },
+  "L5.rung": {
+   "mark": "wrong",
+   "why": "The rung is right, the words are not: the page says \"hundreds of field deployments\" and not hundreds of units, and the letter to a California agency is on no page of this sheet, so it cannot be checked. It should read: \"runs elsewhere. Its investor DCVC tells of units that power a charging site for electric trucks at the ports of Los Angeles and Long Beach, and of hundreds of field deployments. It speaks of what units could give at a datacenter and names none where one runs.\" The page stays."
   },
   "L5.customer": {
    "mark": "right",
-   "why": "Right; this page bears AEP only. EdgeConneX is on Mainspring's datacenter page."
+   "why": ""
   },
-  "L29.rung": {
+  "L21.customer": {
    "mark": "right",
    "why": ""
   },
-  "L29.customer": {
-   "mark": "right",
-   "why": ""
-  },
-  "L32.rung": {
+  "L33.rung": {
    "mark": "wrong",
-   "why": "Too low on the firm's own page, press left aside: rune.energy counts 'Fleet operating hours 40,000+ Across three continents' and says 'Compute today' and 'Available today', so machines have run, and 'sold, not yet running' contradicts it. Right rung: runs elsewhere, borne by https://www.rune.energy/. Not 'runs at a datacenter': the page names no site and calls none a datacenter. Suggested words: Its page counts more than 40,000 hours run by its fleet on three continents and describes machines set beside large solar plants; it does not name a site or a customer, or say whether those hours were at a customer's. Keep the press sentence on Texas as it is."
+   "why": "The rung is right, but a page that may be read names a utility. It should read: \"prototype or test. The firm's release of 6 January 2026 tells of a first phase with the utility Southern California Edison, shown on a part of that utility's grid. It does not say that the utility uses the software in daily work.\" As of 2026-01-06. Page: https://www.techdogs.com/tech-news/globe-newswire/thinklabs-ai-achieves-results-in-ai-powered-grid-analytics"
   },
-  "L22.customer": {
-   "mark": "right",
-   "why": ""
-  },
-  "L20.rung": {
-   "mark": "right",
-   "why": ""
+  "L17.customer": {
+   "mark": "wrong",
+   "why": "This page, the state's staff report, does not name RWE; the investor's page does. And Vantage is missing. It should read: \"Vantage (reserved); RWE (intended)\". Pages: https://baxtel.com/news/vantage-secures-1gw-of-heron-solid-state-transformers-for-ai-campuses for Vantage and https://a16z.com/why-texas-is-making-data-centers-wait/ for RWE."
   }
  }
 }

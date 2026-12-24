@@ -1,0 +1,306 @@
+{
+ "by": "second reader, aipower s_startups",
+ "day": "2026-12-24",
+ "marks": {
+  "k5.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.raised": {
+   "mark": "wrong",
+   "why": "A page that may be read does give the size of the Series C. It should read: \"$550 million in its Series C, co-led by G2 Venture Partners and Eclipse; the firm says that this brings all its company and project money to about $1 billion.\" As of 2026-07-30. Page: https://www.canarymedia.com/articles/climatetech-finance/antora-550m-heat-batteries"
+  },
+  "k4.now": {
+   "mark": "right",
+   "why": "As the page says. Note: Canary Media (30 July 2026) writes that the firm claims signed agreements with some of the largest datacenter operators, and names none."
+  },
+  "k7.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": "One round, as the cell says; the firm had raised $43 million before it."
+  },
+  "k5.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": "One round, as the cell says, and not the total."
+  },
+  "k2.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": "As the page says. Note: the host is an address of JLL, and jll.com is on the closed list; its own terms should be read before the page is cited."
+  },
+  "k7.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.now": {
+   "mark": "wrong",
+   "why": "The founder says on this same page that the technology \"runs commercially at full data center scale\"; \"is at work on its first whole datacenter\" says less and goes against L27.rung. It should read: \"After tests at five datacenters its software is in commercial use, its founder says, at the scale of a whole datacenter; the page does not name the place. A datacenter of nearly 100 MW in Manassas, Virginia, was to open with it later in 2026. A program with the utility Silicon Valley Power has begun.\""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": "Note: \"built in a factory\" is in DCVC's other post, of 16 July 2026 (\"modular, factory-built\"); the rest is on this page."
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.background": {
+   "mark": "wrong",
+   "why": "Linebarger is no founder: he came to the board in 2025 and became chief executive in 2026. What Miller does now is not what she did before. It should read: \"All three founders took their doctorates in mechanical engineering at Stanford.\" Page: https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf (\"The three co-founders earned their PhDs in mechanical engineering from Stanford University\")."
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": "As the page says. Note: a web search points to pages we may not open that name datacenter firms as customers; they were not read, so the sentence stands as it is worded."
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "wrong",
+   "why": "The page gives $258 million, but DCVC's post of 4 November 2025 (https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/) calls the same round $290 million, and the cell hides that sum behind \"a larger size\". It should read: \"$258 million in its Series F, led by General Catalyst, by that investor's post of April 2025. Another investor, DCVC, wrote in November 2025 of a $290 million Series F; no page read explains the difference.\""
+  },
+  "k1.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": "The page calls it growth capital and a round; it does not say how much is debt. It is not the total: a Series A of $67 million came before."
+  },
+  "k3.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.place": {
+   "mark": "right",
+   "why": "As the release says; the firm's filing with the state says South Salt Lake."
+  },
+  "k3.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.now": {
+   "mark": "wrong",
+   "why": "The storage systems at business sites in Utah are not on this page (they are in the firm's filing with the state), and the page's own word for the chips is left out. It should read: \"It launched its datacenter units in November 2026, with Hydra Host as a first customer. It says that thousands of AI chips are deployed in them today and plans more than 47,000 by the end of 2027; the release names no site.\""
+  },
+  "k6.now": {
+   "mark": "wrong",
+   "why": "A page that may be read, the firm's own release of 6 January 2026, does name a utility. It should read: \"In a first phase with the utility Southern California Edison its software was shown on a part of that utility's grid: a year of hourly power flows on over 100 circuits in under three minutes. The release does not say that the utility uses it in daily work.\" As of 2026-01-06. Page: https://www.techdogs.com/tech-news/globe-newswire/thinklabs-ai-achieves-results-in-ai-powered-grid-analytics"
+  },
+  "k9.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

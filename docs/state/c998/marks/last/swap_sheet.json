@@ -1,0 +1,41 @@
+{
+ "part": "swap, mended",
+ "cells": [
+  {
+   "id": "k4.raised",
+   "claim": "Antora Energy: the money it says it has raised: $150 million in its Series B, led by Decarbonization Partners, and $50 million before it. A Series C followed; the press gives its size, and no primary page that may be read does. (as of 2026-05-25)",
+   "url": "https://activate.org/news/from-the-activate-fellowship-to-the-worlds-largest-energy-storage-projects",
+   "said": "a $50M raise from Breakthrough Energy Ventures and Lowercarbon Capital, a $14.5M ARPA-E award, $150M in Series B funding led by Decarbonization Partners"
+  },
+  {
+   "id": "k2.now",
+   "claim": "Emerald AI: where it stands: After tests at five datacenters its software is in commercial use, its founder says, at the scale of a whole datacenter; the page does not name the place. A program with the utility Silicon Valley Power has begun. (as of 2026-08-25)",
+   "url": "https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets",
+   "said": "Today that technology runs commercially at full data center scale ... Emerald AI partnered with Silicon Valley Power to launch the nation's first Flexible Load Interconnection Program"
+  },
+  {
+   "id": "k1.background",
+   "claim": "Mainspring Energy: what its founders did before: All three founders took their doctorates in mechanical engineering at Stanford. (as of 2024-05)",
+   "url": "https://www.energy.ca.gov/sites/default/files/2024-05/CEC-500-2024-037.pdf",
+   "said": "The three co-founders earned their PhDs in mechanical engineering from Stanford University."
+  },
+  {
+   "id": "k1.raised",
+   "claim": "Mainspring Energy: the money it says it has raised: $258 million in its Series F, by the post of its lead, General Catalyst. DCVC's later post gives the same round a larger sum, which stands beside DCVC in the investors' list. (as of 2025-04-14)",
+   "url": "https://www.generalcatalyst.com/stories/our-investment-in-mainspring",
+   "said": "whose $258M Series F we are thrilled to have led, joined by many of the world’s leading energy investors"
+  },
+  {
+   "id": "k3.now",
+   "claim": "Torus: where it stands: It has launched its datacenter units, with Hydra Host as a first customer. It says that thousands of AI chips are deployed in them today and plans more than 47,000 by the end of 2027; the release names no site. (as of 2026-11-11)",
+   "url": "https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m",
+   "said": "Torus is launching Foundry with its first customers, Hydra Host and another AI cloud provider. ... Torus Foundry has thousands of GPUs deployed today, with plans to have more than 47,000 GPUs deployed in Foundry units by the end of 2027."
+  },
+  {
+   "id": "k6.now",
+   "claim": "ThinkLabs AI: where it stands: Microsoft tells of simulations that cover over 100 circuits in under five minutes. No primary page that may be read names a utility that uses the software; the press tells of a first phase with one. (as of 2025-07-28)",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2025/07/28/driving-the-grid-of-the-future-how-microsoft-and-our-partners-are-reenvisioning-energy-with-ai/",
+   "said": "ThinkLabs’ solutions can simulate multi-year 8760 (hourly for the year) power flow analysis on over 100 distribution circuits in under five minutes"
+  }
+ ]
+}
