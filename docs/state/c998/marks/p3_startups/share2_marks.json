@@ -1,0 +1,262 @@
+{
+ "by": "second reader, aipower p3_startups 2",
+ "day": "2026-12-24",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "The page tells of a growth capital round and no listing; it does not use the word private."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "The page tells of a Series B and no listing; it does not use the word private."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "Its own home page now says 'energized in 2 years' beside '2-3 Yrs'; the claim is dated to the June page."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": "Its own home page now says 'energized in 2 years' beside '2-3 Yrs'; the claim is dated to the June page."
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "Prices, years and sums are right, but not 'one of them a bare engine' as the only incomplete one: ReflowX's own listing says the two Siemens SGT-500 units, which set the USD 304 a kilowatt, come with gearbox and lube oil system only, 'generators are not included' (https://www.reflowx.com/gas-turbine/industrial/siemens-sgt-500-gas-turbine-package-1847-mw-50-hz-2007-new-unused). Write: two of the four without a generator (the GE engines bare, the Siemens units with gearbox only); the two of 2027 are new builds from a Chinese maker, 12 months from order."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": "Both prices as on the page; the listing adds that the Siemens units come without generators, which is worth saying."
+  },
+  "c4.role": {
+   "mark": "wrong",
+   "why": "No Mavria page read says 'It does not make electricity': the page says it is a factory-built data center whose power, cooling, controls and IT pods are tested as one system, and that Mavria does not operate a cloud or sell compute. Write instead that the page tells of no power plant of its own."
+  },
+  "k4.solution": {
+   "mark": "wrong",
+   "why": "No Mavria page read says 'It does not make electricity': the page says it is a factory-built data center whose power, cooling, controls and IT pods are tested as one system, and that Mavria does not operate a cloud or sell compute. Write instead that the page tells of no power plant of its own."
+  },
+  "k4.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k25.buys": {
+   "mark": "wrong",
+   "why": "Aalo's home page (https://www.aalo.com/, read 2026-12-24) now says '$300M+ raised', while its named rounds are a $6M seed, a $30M Series A and the $100M Series B, and its page of 30 July 2026 still said 'over $136M': money came in after July 2026 that its pages do not name. The use told is that of the Series B of August 2025, so say 'what the Series B was for', not 'the last round'."
+  },
+  "k25.stage": {
+   "mark": "wrong",
+   "why": "Aalo's home page (https://www.aalo.com/, read 2026-12-24) now says '$300M+ raised', while its named rounds are a $6M seed, a $30M Series A and the $100M Series B, and its page of 30 July 2026 still said 'over $136M': money came in after July 2026 that its pages do not name. Series B (August 2025) is the last round it names, not shown to be its last round: say so, or 'not told'."
+  },
+  "k19.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k19.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.stage": {
+   "mark": "right",
+   "why": "Empery's 10-Q for September 2026 also calls it Series A preferred stock and names no later round."
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": "Only the headline is on the page; it gives no stage and does not say equity or debt."
+  },
+  "k14.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k21.stage": {
+   "mark": "right",
+   "why": "The later USD 60 million of September 2026 is a credit facility, debt, not a round."
+  },
+  "k8.stage": {
+   "mark": "right",
+   "why": "The page's text gives the round no letter: it says it came six months after closing the Series C (only the page's address says series-d). 'Series C or later' holds; 'Series D' would not."
+  },
+  "k36.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.stage": {
+   "mark": "right",
+   "why": "Its About page says more than $100M in total funding, a little above the $80M and the $12.45M seed it lists; no later round is named."
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k26.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k27.stage": {
+   "mark": "wrong",
+   "why": "The page gives the round no stage and never calls it corporate: it says Solaris, a listed company, made an equity investment (a 'strategic investment'), with no sum. Write 'not told', and tell the strategic equity investment in words."
+  },
+  "k33.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.buys": {
+   "mark": "right",
+   "why": "The firm's own words are 'to expand Branch's Arc battery system'; 'place more' is a fair reading, closer would be 'to expand its Arc battery system'."
+  },
+  "k13.stage": {
+   "mark": "right",
+   "why": "The page calls it Series F; no later round on its newsroom."
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.buys": {
+   "mark": "right",
+   "why": "Korea Hydro & Nuclear Power joined as an investor on 20 January 2026; TerraPower's page gives no sum and does not call it a new round."
+  }
+ }
+}
