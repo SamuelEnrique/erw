@@ -267,10 +267,10 @@ export function Calendar({ of }: { of: Due[] }) {
         <b style={{ left: 0 }}>2027</b><b className="wide-only" style={{ left: `${B0}%` }}>2028 to 2031</b>
         {quarters.map(([m, x]) => <span key={m} style={{ left: `${x}%` }}>{m.slice(0, 3)}<span className="wide-only">{m.slice(3)}</span></span>)}{years.map(([y, x]) => <span key={y} style={{ left: `${x}%` }}><span className="wide-only">{y}</span><span className="narrow-only">’{String(y).slice(2)}</span></span>)}
         <i style={{ left: 0, width: `${A}%` }} /><i style={{ left: `${B0}%`, right: 0 }} /></div></div>
-      {of.map((q) => { const x1 = X(q.from), x2 = X(q.to, true), wide = Math.max(1.2, x2 - x1); return (
+      {of.map((q) => { const x1 = X(q.from), x2 = X(q.to, true), wide = Math.max(1.2, x2 - x1), left = Math.max(0, x2 - wide); return (
         <div key={q.text} className="cal-row">
           <p><b>{q.when}</b><span><T s={q.text} /><span className="sr">, {WHAT[q.kind][1].toLowerCase()}</span></span></p>
-          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${x2 - wide}%`, width: `${wide}%`, background: WHAT[q.kind][0] }} /></div>
+          <div>{lines.map((x) => <u key={x} style={{ left: `${x}%` }} />)}<div className="cal-bar" style={{ left: `${left}%`, width: `${wide}%`, background: WHAT[q.kind][0] }} /></div>
         </div>); })}
     </div>
   );

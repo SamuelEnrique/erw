@@ -1,16 +1,15 @@
 // Energy Research Warehouse (ERW) site, chain 1002 (session 44013): the pages of the geothermal thesis, each one composed argument. The
 // words are data/thesis/next-generation-geothermal.pages.json; the figures come from the thesis's own data files; the
 // profiles, the beliefs and the references are the thesis's own text (lib/thesis/reportmd.ts, readThesis).
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { Plate } from "@/components/news/News";
 import { plain, type Card, type ReportText } from "@/lib/thesis/reportmd";
 import { tableOf } from "@/lib/thesis/paper";
 import data from "@/data/thesis/next-generation-geothermal.data.json";
 import type words from "@/data/thesis/next-generation-geothermal.pages.json";
 import { Years } from "../Drawings";
-import { Fold } from "../Fold";
 import { Band, Opening, Story, Wide } from "../Pages";
-import { Bar, Calendar, Measure, Split, T } from "../Rows";
+import { Bar, Calendar, curly, Measure, Split, T } from "../Rows";
 import { Contracts, Dates, Kilowatt, Lengths, Matrix, Money, OneOf, Queue, Rounds, Shares, Wells, type Well } from "./Drawings";
 
 export type G = typeof words;
@@ -20,6 +19,9 @@ const Src = ({ s }: { s: string }) => <T keep s={s} />;
 const sum = (v: number[]) => Math.round(v.reduce((a, b) => a + b, 0) * 10) / 10;
 const slug = (n: string) => `co-${n.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
 const board = (what: string) => { const q = data.niche_scoreboard.find((x) => x.what.startsWith(what)); if (!q) throw new Error(`the scoreboard has no ${what}`); return Number(q.value); };
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+/** a thesis's "(page 9)" opens that section of the full text */
+const Paged = ({ s }: { s: string }) => <>{s.split(/\(page (\d+)\)/).map((q, i) => (i % 2 ? <Fragment key={i}>(<a href={`#section-${q}`}>page {q}</a>)</Fragment> : <T key={i} s={q} />))}</>;
 const Co = ({ n }: { n: string }) => <a href={`#${slug(n)}`}>{n}</a>;
 /** a page's headline, as the first page's index prints it */
 const headOf = (w: G, k: string) => (w as unknown as Record<string, { head: string }>)[k].head;
@@ -42,13 +44,13 @@ export function Niche({ w }: P) {
 
 export function Map({ w }: P) {
   const m = w.map, places = [...new Set(data.map_segments.map((q) => q.segment))], money = (s: string) => sum(data.rounds_company.filter((q) => q.segment === s).map((q) => q.venture_equity_usd_million)), top = Math.max(...places.map(money));
-  const of = (s: string, scope: string) => data.map_segments.filter((q) => q.segment === s && q.scope === scope).map((q) => q.company), list = (a: string[]) => a.map((n) => <span key={n} className="co"><Co n={n} /></span>);
+  const of = (s: string, scope: string) => data.map_segments.filter((q) => q.segment === s && q.scope === scope).map((q) => q.company), list = (a: string[]) => a.map((n) => <span key={n} className="nm"><Co n={n} /></span>);
   return (
     <>
       <Opening head={m.head} deck={m.deck} />
       <Plate id="map" head title={m.title} unit={m.unit} source={<Src s={m.source} />}>
         <div className="chain" data-scale="chain"><div className="chain-row chain-heads" aria-hidden="true">{m.cols.map((c) => <span key={c}>{c}</span>)}</div>
-          {places.map((s) => { const v = money(s), [head, kind] = s.split(": "), near = (m.around as Record<string, string>)[s], core = of(s, "core"), edge = of(s, "edge"); return (
+          {places.map((s) => { const v = money(s), [head, low] = s.split(": "), kind = low ? cap(low) : "", near = (m.around as Record<string, string>)[s], core = of(s, "core"), edge = of(s, "edge"); return (
             <div key={s} className="chain-row"><div><h3>{kind ? <><span className="note">{head}: </span>{kind}</> : head}</h3>{near ? <p className="note">{near}</p> : null}</div>
               <p className="core" data-none={core.length ? undefined : 1}>{list(core)}</p><p className="edge" data-none={edge.length ? undefined : 1}>{edge.length ? <span className="only">At the edge: </span> : null}{list(edge)}</p>
               <div className="chain-bar">{v ? <><div className="track"><Bar v={v} top={top} h={26} c={head.startsWith("Build and run") ? "cardinal" : "ink"} /></div><span className="fig">{v.toLocaleString("en-US", { minimumFractionDigits: 1 })}</span></> : <span className="note">{m.none}</span>}</div></div>); })}
@@ -131,7 +133,7 @@ function Profile({ c }: { c: Card }) {
   const Gap = () => <span className="none" title="No page read gives it">not published</span>;
   return (
     <article className="co-card" id={slug(c.name)} tabIndex={-1}>
-      <p className="co-place">{place.replace(/^Build and run the wells: /, "")}</p><h3>{c.name}</h3><p className="co-says">{says}</p>
+      <p className="co-place">{cap(place.replace(/^Build and run the wells: /, ""))}</p><h3>{c.name}</h3><p className="co-says">{says}</p>
       {["Problem", "Solution"].map((k) => { const x = field(c, k); return x ? <p key={k} className="co-p"><b>{k}</b>{NONE.test(x) ? <Gap /> : <span><T s={x} /></span>}</p> : null; })}
       <dl>{facts.map(([k, x]) => <div key={k}><dt>{k}</dt><dd>{!x || NONE.test(x) ? <Gap /> : <T s={x.replace(/^No total\. /, "")} />}</dd></div>)}</dl>
       <p className="co-p"><b>Now</b>{(() => { const x = field(c, "Where it stands"); return !x || NONE.test(x) ? <Gap /> : <span><T s={x} /></span>; })()}</p>
@@ -141,7 +143,7 @@ function Profile({ c }: { c: Card }) {
 export function Startups({ r, w }: P) {
   const s = w.startups, groups = [...new Set(data.origins_place.map((q) => q.place_group))].map((g) => ({ g, of: data.origins_place.filter((q) => q.place_group === g) })).sort((a, b) => b.of.length - a.of.length || a.g.localeCompare(b.g)), big = groups.filter((q) => q.of.length > 1 && !/^(not given|outside)/i.test(q.g)), late = groups.filter((q) => !big.includes(q));
   const core = r.cards.filter((c) => !c.edge), edge = r.cards.filter((c) => c.edge);
-  const Row = ({ g, of }: { g: string; of: typeof data.origins_place }) => <div className="where"><p><b>{g}</b></p><p className="fig">{of.length}</p><div>{[...of].sort((a, b) => a.scope.localeCompare(b.scope)).map((q) => <a key={q.company} href={`#${slug(q.company)}`} data-core={q.scope === "core" ? 1 : undefined}>{q.company}</a>)}</div></div>;
+  const Row = ({ g, of }: { g: string; of: typeof data.origins_place }) => <div className="where"><p><b>{(w.startups.groups as Record<string, string>)[g] ?? g}</b></p><p className="fig">{of.length}</p><div>{[...of].sort((a, b) => a.scope.localeCompare(b.scope)).map((q) => <a key={q.company} href={`#${slug(q.company)}`} data-core={q.scope === "core" ? 1 : undefined}>{q.company}</a>)}</div></div>;
   return (
     <>
       <Opening head={s.head} deck={s.deck} />
@@ -149,7 +151,7 @@ export function Startups({ r, w }: P) {
         <aside><h2 className="smallhead">{s.from.head}</h2><dl className="came">{s.from.of.map(([k, v]) => <div key={k}><dt><Co n={k} /></dt><dd><T s={v} /></dd></div>)}</dl><p className="note" style={{ marginTop: 10 }}>{s.from.note}</p></aside></div>
       <section className="band"><h2 className="head">{s.coreHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.coreNote}</p><div className="co-cards">{core.map((c) => <Profile key={c.name} c={c} />)}</div></section>
       <section className="band"><h2 className="head" style={{ marginBottom: 20 }}>{s.edgeHead}</h2><div className="co-edge">{edge.map((c) => { const [place, why, ...rest] = c.tag.split(/(?<=\.) /); return (
-        <article key={c.name} id={slug(c.name)} tabIndex={-1}><p className="co-place">{place.replace(/\.$/, "")}</p><h3>{c.name}</h3><p className="co-why">{[why, ...rest].join(" ")}</p>{c.fields.filter((f) => !NONE.test(f.x)).map((f) => <p key={f.k} className="co-line"><b>{f.k === "Problem and solution" ? "What it does" : f.k === "Where it stands" ? "Now" : f.k}</b> <T s={f.x} /></p>)}</article>); })}</div></section>
+        <article key={c.name} id={slug(c.name)} tabIndex={-1}><p className="co-place">{cap(place.replace(/\.$/, "").replace(/^Build and run the wells: /, ""))}</p><h3>{c.name}</h3><p className="co-why">{[why, ...rest].join(" ")}</p>{c.fields.filter((f) => !NONE.test(f.x)).map((f) => <p key={f.k} className="co-line"><b>{f.k === "Problem and solution" ? "What it does" : f.k === "Where it stands" ? "Now" : f.k}</b> <T s={f.x} /></p>)}</article>); })}</div></section>
     </>
   );
 }
@@ -171,7 +173,7 @@ export function Believe({ r, w }: P) {
   return (
     <><Opening head={b.head} deck={b.deck} />
       <div><div className="belief four heads" aria-hidden="true" data-heads="1">{b.cols.map((c) => <span key={c}>{c}</span>)}</div>
-        {t.rows.map((q, i) => { const name = plain(q[0]).replace(/^\d+\. /, "").replace(/\.$/, ""); return <section key={name} className="belief four" aria-label={name}><div><h2 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{name}</h2></div>{col(b.cols[1], <T s={q[1]} />)}{col(b.cols[2], <T s={q[2]} />)}{col(b.cols[3], <T s={q[3]} />)}</section>; })}</div>
+        {t.rows.map((q, i) => { const name = curly(plain(q[0]).replace(/^\d+\. /, "").replace(/\.$/, "")); return <section key={name} className="belief four" aria-label={name}><div><h2 className="subhead" style={{ fontSize: 22 }}><span className="n">{i + 1}</span>{name}</h2></div>{col(b.cols[1], <Paged s={q[1]} />)}{col(b.cols[2], <Paged s={q[2]} />)}{col(b.cols[3], <Paged s={q[3]} />)}</section>; })}</div>
       <p className="body" style={{ marginTop: 22 }}>{b.note}</p></>
   );
 }
@@ -188,4 +190,3 @@ export function Unknown({ w }: P) {
     </>
   );
 }
-export { Fold };
