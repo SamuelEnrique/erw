@@ -24,13 +24,14 @@
  {
   "name": "Boom Supersonic",
   "rung": "sold, not yet running",
-  "why": "Crusoe ordered 29 turbines in December 2025; the first deliveries are aimed at mid-2027 and only a first turbine core is built. The press of autumn 2026 says Crusoe is no longer the first customer; Boom's own pages do not say so.",
+  "why": "By its own pages Crusoe ordered 29 turbines in December 2025; its release of October 2026 tells of a first turbine core built and of first deliveries aimed at mid-2027. The press tells of a step back: TechCrunch, in September 2026, as Baxtel and TechRepublic repeat it, that Crusoe has left the order. Boom's own pages do not say so and name no other buyer.",
   "source": "S270",
   "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
   "said": "Crusoe, an energy-first AI infrastructure leader, has ordered 29 Superpower turbines to power its advanced AI data centers.",
   "as_of": "2025-12-09",
-  "customer": "Crusoe",
-  "customer_is": "ordered"
+  "customer": "Crusoe (ordered in December 2025; the press says it has left the order)",
+  "customer_is": "ordered, by Boom's own page; left since, by the press",
+  "press": true
  },
  {
   "name": "Critical Energy",
@@ -53,8 +54,8 @@
   "as_of": "2026-04-02",
   "customer": "EdgeConneX; American Electric Power",
   "customer_is": "buys",
-  "customer_url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
-  "customer_said": "AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027."
+  "url_customer": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+  "said_customer": "AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027."
  },
  {
   "name": "Mechademy",
@@ -103,16 +104,16 @@
  },
  {
   "name": "VoltaGrid",
-  "rung": "sold, not yet running",
-  "why": "It has a large order book and plants under construction, but no page read says that one of its plants runs a datacenter. Its site speaks of an existing fleet and names no place for it, so the lower rung is taken.",
-  "source": "S205",
-  "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
-  "said": "The transaction is expected to materially reduce execution risk across VoltaGrid’s ~7.5 GW order book between now and 2030",
-  "as_of": "2026-05-11",
-  "customer": "Oracle; Vantage Data Centers",
+  "rung": "runs at a datacenter",
+  "why": "Its own case study tells of a datacenter in the Southwest of the United States that its gas microgrid powers. The page does not name the datacenter and gives no megawatts and no date; the plants for the customers it names are not told of as running.",
+  "source": null,
+  "url": "https://voltagrid.com/data-centers/case-study",
+  "said": "VoltaGrid’s rapid deployment ensured that the data center was up and running quickly, avoiding delays that could have been caused by relying on diesel generators. ... The data center now benefits from a cleaner energy source",
+  "as_of": "2026-12-24",
+  "customer": "Oracle (agreement); Vantage Data Centers (partnership)",
   "customer_is": "agreements signed",
-  "customer_url": "https://voltagrid.com/news",
-  "customer_said": "VoltaGrid LLC will deploy 2,300 megawatts (MW) of cutting-edge, ultra-low-emissions infrastructure, supplied by Energy Transfer’s pipeline network, to support the energy demands of Oracle Cloud Infrastructure’s (OCI) next-generation artificial intelligence (AI) data centers. ... Vantage Data Centers and VoltaGrid Establish Partnership to Deploy More Than One Gigawatt of Power Generation"
+  "url_customer": "https://voltagrid.com/news",
+  "said_customer": "VoltaGrid LLC will deploy 2,300 megawatts (MW) of cutting-edge, ultra-low-emissions infrastructure, supplied by Energy Transfer’s pipeline network, to support the energy demands of Oracle Cloud Infrastructure’s (OCI) next-generation artificial intelligence (AI) data centers. ... Vantage Data Centers and VoltaGrid Establish Partnership to Deploy More Than One Gigawatt of Power Generation"
  },
  {
   "name": "Antora Energy",
@@ -124,16 +125,16 @@
   "as_of": "2026-07-30",
   "customer": "POET; Pratt Energy (from 2027)",
   "customer_is": "buys, neither a datacenter",
-  "customer_url": "https://www.antora.com/insights/pratt",
-  "customer_said": "Starting next year, Antora will deliver competitively priced, around-the-clock energy to Pratt Energy under a long-term heat offtake agreement. ... Antora and POET Commission 5 Gigawatt-Hour Thermal Battery Project to Power South Dakota Industry with Affordable Energy"
+  "url_customer": "https://www.antora.com/insights/pratt",
+  "said_customer": "Starting next year, Antora will deliver competitively priced, around-the-clock energy to Pratt Energy under a long-term heat offtake agreement. ... Antora and POET Commission 5 Gigawatt-Hour Thermal Battery Project to Power South Dakota Industry with Affordable Energy"
  },
  {
   "name": "Branch Energy",
-  "rung": "sold, not yet running",
-  "why": "The page tells how its batteries are placed at shops and hotels and what the host is promised; it gives no site and no count of batteries. It says neither that any runs nor that none does, so the lower rung is taken.",
+  "rung": "runs elsewhere",
+  "why": "Its release tells of batteries placed at shops, hotels and factories, and an investor says there that the fleet already lowers costs. That it runs rests on the investor's words: no page read gives a site or a count of batteries in service, and none is told of at a datacenter.",
   "source": "S120",
   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
-  "said": "Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... The company is now expanding its services from Texas to Illinois, among other markets.",
+  "said": "Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... The company is now expanding its services from Texas to Illinois, among other markets. ... their optimized battery fleet reduces system-wide costs for all of us",
   "as_of": "2026-09-15",
   "customer": "none named",
   "customer_is": "customers told of, none named"
@@ -148,19 +149,19 @@
   "as_of": "2026-04-13",
   "customer": "SRG COMMERCIAL; San Diego International Airport; Cover; Terawatt Infrastructure",
   "customer_is": "buys, none a datacenter",
-  "customer_url": "https://www.criticalloop.com/news/blog/critical-loop-debuts-clb-5100-power-system-with-25-mw-srg-commercial-deployment",
-  "customer_said": "SRG has named Critical Loop its preferred microgrid partner across Southern California for the next 2 years."
+  "url_customer": "https://www.criticalloop.com/news/blog/critical-loop-debuts-clb-5100-power-system-with-25-mw-srg-commercial-deployment",
+  "said_customer": "SRG has named Critical Loop its preferred microgrid partner across Southern California for the next 2 years."
  },
  {
   "name": "DG Matrix",
-  "rung": "prototype or test",
-  "why": "It showed its unit and finished a year of tests with NVIDIA; the page speaks of a commercial launch and names no order and no site.",
-  "source": "S311",
-  "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
-  "said": "from prototype through the commercial launch of its Interport products, and has completed a yearlong program testing energy storage solutions for smoothing rapid changes in AI workload power demand in collaboration with NVIDIA",
-  "as_of": "2026-10-13",
-  "customer": "none named",
-  "customer_is": "none named"
+  "rung": "reserved or intended",
+  "why": "It has a commercial agreement with TerraFlow Energy, a battery maker, to put its unit to work on a live computing cluster. The page gives no site, no size, no date and no purchase, and does not say that the unit runs.",
+  "source": "S111",
+  "url": "https://www.dgmatrix.com/news-and-media/press-release/terraflow-energy-and-dg-matrix-to-deploy-first-u-s-vrfb-and-solid-state-transformer-architecture-to-power-live-high-performance-compute/1235",
+  "said": "today announced a commercial agreement to deploy the first integrated vanadium redox flow battery (VRFB) and solid-state transformer (SST) architecture in the United States to directly power a live high-performance computing cluster.",
+  "as_of": "2026-09-28",
+  "customer": "TerraFlow Energy (partner)",
+  "customer_is": "partner in a first deployment; no purchase told"
  },
  {
   "name": "Equiptra",
@@ -181,10 +182,10 @@
   "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
   "said": "Crusoe has secured reserved volume, pricing, and delivery terms ... commenced delivery of its first commercial pilot system in Minnesota, with the full project expected to come online in 2026. The company has over 75 GWh of commercial projects under agreement",
   "as_of": "2026-03-24",
-  "customer": "Great River Energy; Crusoe (reserved)",
-  "customer_is": "pilot; reserved",
-  "customer_url": "https://greatriverenergy.com/what-we-do/cambridge-energy-storage-project",
-  "customer_said": "In 2020 Great River Energy and Form Energy entered a partnership to jointly develop the Cambridge Energy Storage Project, a 1.5-megawatt, grid-connected storage system"
+  "customer": "Crusoe (reserved); Great River Energy (pilot partner)",
+  "customer_is": "reserved; partner in a pilot",
+  "url_customer": "https://greatriverenergy.com/what-we-do/cambridge-energy-storage-project",
+  "said_customer": "In 2020 Great River Energy and Form Energy entered a partnership to jointly develop the Cambridge Energy Storage Project, a 1.5-megawatt, grid-connected storage system"
  },
  {
   "name": "Heron Power",
@@ -194,10 +195,10 @@
   "url": "https://heronpower.com/news-stories/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar",
   "said": "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement.",
   "as_of": "2026-11-12",
-  "customer": "Vantage Data Centers; Intersect",
+  "customer": "Vantage Data Centers (reserved); Intersect (reserved)",
   "customer_is": "reserved",
-  "customer_url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
-  "customer_said": "Vantage has secured over 1GW of manufacturing capacity of Heron Link, Heron’s solid-state transformer (SST), to deploy in its hyperscale data center campuses."
+  "url_customer": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+  "said_customer": "Vantage has secured over 1GW of manufacturing capacity of Heron Link, Heron’s solid-state transformer (SST), to deploy in its hyperscale data center campuses."
  },
  {
   "name": "Peak Energy",
@@ -207,10 +208,10 @@
   "url": "https://peakenergy.com/",
   "said": "Peak has already deployed in partnership with nine of the largest IPPs and utilities in the United States, with grid operation for over 15 months.",
   "as_of": "2026-12-24",
-  "customer": "RWE Americas",
-  "customer_is": "pilot agreement",
-  "customer_url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
-  "customer_said": "an agreement with RWE Americas, a leading global energy company with approximately 13 GW of operating assets in the U.S., to pilot Peak Energy's proprietary passively cooled sodium-ion grid storage battery technology"
+  "customer": "Jupiter Power; Energy Vault; RWE Americas (pilot)",
+  "customer_is": "customer agreements, by its own page; RWE Americas for a pilot",
+  "url_customer": "https://peakenergy.com/news/latest/gigafactory-announcement",
+  "said_customer": "To date, Peak has secured customer agreements with Jupiter Power, Energy Vault and RWE Americas ... an agreement with RWE Americas, a leading global energy company with approximately 13 GW of operating assets in the U.S., to pilot Peak Energy's proprietary"
  },
  {
   "name": "Redwood Materials",
@@ -225,12 +226,12 @@
  },
  {
   "name": "Skeleton Technologies",
-  "rung": "sold, not yet running",
-  "why": "Its chief executive says its products are being delivered to AI datacenter customers in Europe and Asia; no page read says that one runs, and none names a customer.",
-  "source": "S315",
-  "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
-  "said": "our solutions are being delivered to AI data center customers in Europe and Asia, as well",
-  "as_of": "2026-05-07",
+  "rung": "runs at a datacenter",
+  "why": "Its own page says its units are installed in AI datacenters, and in power grids, and that deliveries to the largest datacenter owners began in 2025. This is the firm's word alone: the page names no site and no customer, and does not say how much of the total stands at datacenters.",
+  "source": "S350",
+  "url": "https://www.skeletontech.com/about",
+  "said": "Hundreds of MW installed in power grids and AI data centers worldwide ... starts deliveries to AI data center hyperscalers.",
+  "as_of": "2026-12-24",
   "customer": "none named",
   "customer_is": "customers told of, none named"
  },
@@ -253,10 +254,10 @@
   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
   "said": "are deployed across a variety of operating environments, including data centers, industrial facilities and outdoor installations",
   "as_of": "2026-12-08",
-  "customer": "Vertiv; ABB; Corscale",
-  "customer_is": "commercial relationships, by its filing",
-  "customer_url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
-  "customer_said": "we have established commercial relationships with leading UPS OEMs, including ABB and Vertiv, and with data center developers and operators such as Corscale"
+  "customer": "Corscale; ABB and Vertiv (sales partners)",
+  "customer_is": "customer; makers of backup systems that sell its batteries on",
+  "url_customer": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+  "said_customer": "we have established commercial relationships with leading UPS OEMs, including ABB and Vertiv ... our products through our channel partners that include resellers, UPS OEMs and system integrators. ... Among direct end-user customers, we count Corscale Data Centers"
  },
  {
   "name": "AGent Energy",
@@ -302,8 +303,8 @@
   "as_of": "2026-09-17",
   "customer": "Cognition; Figure; Perplexity",
   "customer_is": "buys computing",
-  "customer_url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
-  "customer_said": "Today, customers including Cognition, Figure, and Perplexity are already innovating on Crusoe Cloud."
+  "url_customer": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+  "said_customer": "Today, customers including Cognition, Figure, and Perplexity are already innovating on Crusoe Cloud."
  },
  {
   "name": "Emerald AI",
@@ -319,27 +320,25 @@
  },
  {
   "name": "Giga Energy",
-  "rung": "sold, not yet running",
-  "why": "Its AI datacenter in Texas is leased for ten years and due in spring 2027. Its fact page counts 258 MW of sites operational and does not say of what kind, so the lower rung is taken.",
-  "source": "S42",
-  "url": "https://www.gigaenergy.com/news/giga-news-hunt-county-deal",
-  "said": "today announced a $1 billion lease agreement with an undisclosed U.S.-based AI cloud provider. ... The data center campus will be ready for service in spring 2027.",
-  "as_of": "2026-11-17",
+  "rung": "runs at a datacenter",
+  "why": "Its own page of July 2026 says it has 175 MW of datacenter sites online in the United States. It names none of them, and does not say who uses them or that any is for AI; its fact page and its release of November 2026 count differently. Its AI datacenter in Texas is leased and due only in spring 2027.",
+  "source": null,
+  "url": "https://www.gigaenergy.com/news/introducing-gigabase",
+  "said": "Giga currently has 175 MW of data center sites online across the U.S. right now, with 500+ MW in active development.",
+  "as_of": "2026-07-13",
   "customer": "none named",
   "customer_is": "a lease signed, the tenant not named"
  },
  {
   "name": "GridCARE",
-  "rung": "prototype or test",
-  "why": "A joint project with a utility validated its model and found capacity; no page read says that the first 80 MW reached a datacenter. A finished project with a utility could also be read as use elsewhere; the page calls it a validation, so the lower rung is taken.",
-  "source": "S201",
-  "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
-  "said": "a joint project with Portland General Electric validated the model in a top U.S. data center market – unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026.",
-  "as_of": "2026-05-15",
-  "customer": "Portland General Electric",
-  "customer_is": "partner; payment not told",
-  "customer_url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
-  "customer_said": "PGE partnered with GridCARE to uncover more than 80MW of capacity in our existing grid",
+  "rung": "runs elsewhere",
+  "why": "A utility in Oregon told a state committee that its work with GridCARE uncovered more than 80 MW in the grid it already has, so the work was done for a utility and not only tried. No page read says that a datacenter draws that power yet.",
+  "source": null,
+  "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+  "said": "PGE partnered with GridCARE to uncover more than 80MW of capacity in our existing grid by better understanding how data center flexibility impacts the system",
+  "as_of": "2026-05-29",
+  "customer": "Portland General Electric (partner)",
+  "customer_is": "partner; no page read calls it a customer",
   "used_at": "Portland General Electric, a utility in Oregon"
  },
  {
@@ -363,34 +362,35 @@
   "as_of": "2026-12-24",
   "customer": "Qcells; Demeter Land Development; onCORE Origination",
   "customer_is": "users quoted on its page",
-  "customer_url": "https://www.paces.com/",
-  "customer_said": "Those sites ultimately moved into development and are being sold today - a huge win for us.” Eric Smith ESS Project Development Manager at Qcells",
-  "used_at": "Qcells and other developers of power projects"
+  "used_at": "Qcells and other developers of power projects",
+  "url_customer": "https://www.paces.com/",
+  "said_customer": "Those sites ultimately moved into development and are being sold today - a huge win for us.” Eric Smith ESS Project Development Manager at Qcells"
  },
  {
   "name": "Rune",
   "rung": "sold, not yet running",
-  "why": "Its page counts contracted power and hours its machines have run, and says neither where they run, nor for whom, nor that they stand at a solar plant, so the lower rung is taken.",
+  "why": "Its page offers computing machines set beside large solar plants, and counts contracted power and hours its fleet has run. It does not say where a machine stands, for whom, or whether those hours were at a customer's, so the lower rung is taken. The press tells of a later step: SiliconANGLE and TechRadar, in September 2026, that a first unit is in place at a solar plant in Texas.",
   "source": "S438",
   "url": "https://www.rune.energy/",
   "said": "Contracted power 80 MW+ 1 GW+ coming soon. Fleet operating hours 40,000+ Across three continents.",
   "as_of": "2026-12-24",
   "customer": "none named",
-  "customer_is": "none named"
+  "customer_is": "none named",
+  "press": true
  },
  {
   "name": "ThinkLabs AI",
-  "rung": "sold, not yet running",
-  "why": "It names a utility among its first customers; the one use told in detail is a first phase of screening for another utility. A first phase could also be called a test and a named customer a sale; no page says that the software is in daily use.",
-  "source": "S372",
-  "url": "https://thinklabs.ai/about",
-  "said": "with Southern California Edison among our first customers",
+  "rung": "runs elsewhere",
+  "why": "A utility, Southern California Edison, ran its studies for new connections on the software, on about 120 circuits and inside its own systems. The page gives no date and does not say that the software is in daily use.",
+  "source": null,
+  "url": "https://thinklabs.ai/case-studies/sce-energization-studies",
+  "said": "Southern California Edison ran automated energization studies on ThinkLabs’ physics-informed AI digital twin, evaluating 3-year, 8760 forecasts and generating solutions inside its own secure Azure environment. ... Distribution and sub-transmission co-simulation deployment, ~120 circuits.",
   "as_of": "2026-12-24",
-  "customer": "Southern California Edison; Duquesne Light Company",
-  "customer_is": "customer; first phase of an engagement",
-  "customer_url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
-  "customer_said": "On six DLC feeders, interconnection requests were screened across all 8,760 hours of the year.",
-  "used_at": "Duquesne Light Company, six feeders, first phase; Southern California Edison, use not described"
+  "customer": "Southern California Edison; Duquesne Light Company (first phase of a project)",
+  "customer_is": "customer; first phase of a project",
+  "used_at": "Southern California Edison, about 120 circuits; Duquesne Light Company, six feeders, first phase",
+  "url_customer": "https://thinklabs.ai/about",
+  "said_customer": "with Southern California Edison among our first customers ... Phase 1 results from DLC and ThinkLabs"
  },
  {
   "name": "Verse",
