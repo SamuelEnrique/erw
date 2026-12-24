@@ -26,7 +26,8 @@ form of a page, the voice, the data files, the sums), `docs/state/c996/a_thesis_
    rows; every sum against `sums.py`.
 3. **Mend.** Facts first, then argument, then form. A fact a reader found on the web never enters from the verdict:
    open a primary page on an open host and read it there (only with `warehouse/thesis/read_page.py`; a host's terms
-   before its second page; 10 seconds between two requests to one host; never a closed host, never a way round a
+   before its second page, and from version 4 on before any other page of that host, alone in their own command;
+   10 seconds between two requests to one host, one page a command; never a closed host, never a way round a
    refusal). What only the press or a closed host tells is listed in your note and stays out of the thesis, which
    then says where it stands: "reported elsewhere; not on a page open to us".
 4. **Every fact you add is listed** in `thesis/v<N>_added.md`, one row each: an id (A1, A2, ...), the sentence of

@@ -24,6 +24,14 @@ do not find. To open a page, use only
 run from `C:/Users/Shared/Documents/erw-c996` (it obeys each host's robots file); never WebFetch, curl, a browser, an
 archive or a cache. If web search is refused, say so and judge from the page. Today is 24 December 2026.
 
+From pass 4 on (the owner's word of 24 December), three rules bind every page you open. First read
+`docs/state/c996/hosts_closed.md`: open nothing on a host listed there, and report what a search result shows of
+such a page as "by search result; not opened". Before any other page of a host, read that host's terms of use,
+alone in their own command (`--links "terms|legal|conditions"` on its home page finds them); where they bar
+robots, scrapers or automated access, open nothing more there and say so in part 5 (sec.gov and other .gov hosts
+need no terms). And one page a command, at least ten seconds between two requests to one host. A thing you could
+not open is still worth a line: say what the search result showed and mark it as not opened.
+
 ## What you write
 
 One file, at the path your task names, plain markdown, no em dashes, in these parts:
