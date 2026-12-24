@@ -1,0 +1,33 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower p2b_startups",
+ "day": "2026-12-24",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Boom Supersonic showed its first complete turbine core and a USD 150 million",
+   "date": "2026-10-22",
+   "what": "Boom Supersonic showed its first complete turbine core and a USD 150 million factory in Centennial, Colorado, planned to make 1 GW of turbines a year by 2028 and 2 GW by 2029.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Boom Supersonic",
+   "law": false,
+   "rank": 2,
+   "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+   "title": "Boom Supersonic Completes First Turbine Core, Unveils 2GW Superpower Superfactory, Launches World's Most Advanced All-Digital Casting Platform",
+   "said": "with first customer deliveries targeted for mid-2027 and annual production rates of 1GW (25 turbines) by 2028 and 2GW (50 turbines) by 2029. ... Spanning nearly 200,000 square feet across two buildings in Centennial, in the South Denver area, the Superpower Superfactory represents a $150 million investment in new manufacturing capacity.",
+   "publisher": "Boom Supersonic",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "The factory was still being built while it already made parts, and first customer deliveries were targeted for mid-2027.",
+    "url": "https://boomsupersonic.com/news/boom-completes-first-turbine-core-unveils-superpower-superfactory",
+    "said": "Published October 22, 2026 ... the Superpower Superfactory is already manufacturing turbine parts as construction continues. ... with first customer deliveries targeted for mid-2027",
+    "publisher": "Boom Supersonic"
+   }
+  }
+ ],
+ "permission": []
+}

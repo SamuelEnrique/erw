@@ -1,0 +1,125 @@
+{
+ "part": "p2b_plants",
+ "cells": [
+  {
+   "id": "e8",
+   "claim": "on 2026-11-19: The Ohio Power Siting Board approved PowerConneX's 800 MW Ashville gas plant in Pickaway County, Ohio, to serve the data center beside it with no connection to the grid.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25",
+   "said": "Nov. 19, 2026) - The Ohio Power Siting Board (OPSB) today approved the construction of natural gas-fired electric generation facilities in Fairfield and Pickaway counties. Each facility will operate \"behind-the-meter\" to serve the electric load of an adjacent data center and will not be connected to the electric power grid. ... PowerConneX, Inc. will construct and operate the 800 MW Ashville Energy Center on 110 acres in the Village of Ashville, Pickaway County."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The Ohio Power Siting Board approved PowerConneX's 800 MW Ashville gas plant in Pickaway County, Ohio, to serve the data center beside it with no connection to the grid.\" is done, and nothing later changed it: Approved with 41 conditions, and PowerConneX must keep its money promises to the Ashville community.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25",
+   "said": "requires PowerConneX to adhere to 41 conditions designed to minimize potential impacts during construction and operation. PowerConneX must also honor the financial commitments it has made to the Ashville community."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11-19: The Ohio Power Siting Board approved the Fairfield Energy Center at Millersport, Ohio, 1,350 MW of gas generation with 1,040 MW of batteries, to serve the data center beside it with no connection to the grid.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25",
+   "said": "Nov. 19, 2026) - The Ohio Power Siting Board (OPSB) today approved the construction of natural gas-fired electric generation facilities in Fairfield and Pickaway counties. Each facility will operate \"behind-the-meter\" to serve the electric load of an adjacent data center and will not be connected to the electric power grid. ... Fairfield Energy Center, LLC will construct and operate a 1,350 megawatt (MW) generation facility and a 1,040 MW battery energy storage facility on 122 acres in the Village of Millersport"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The Ohio Power Siting Board approved the Fairfield Energy Center at Millersport, Ohio, 1,350 MW of gas generation with 1,040 MW of batteries, to serve the data center beside it with no connection to the grid.\" is done, and nothing later changed it: Approved with 36 conditions; the board has no say over the data center itself.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25",
+   "said": "it has no authority over the approval of the data centers. ... requires Fairfield Energy Center to adhere to 36 conditions designed to minimize potential impacts during construction and operation."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Mississippi's environmental agency reported to its commission an agreed order it had issued, under which xAI's unit MZX, which had run up to 69 temporary turbines at Southaven since mid-2025, must stop each by a set date and bring no more; the 41 permanent turbines were delayed.\" was followed on 2026-09-11: The commission amended the order on 11 September 2026, with turbines to stay on site for nearly 24 months in all, by the brief of the groups suing over them.",
+   "url": "https://earthjustice.org/document/naacp-opposition-brief-to-xais-motion-for-interlocutory-appeal-and-stay-pending-appeal",
+   "said": "Amendment to Agreed Order, In re MZX Tech LLC, Miss. Comm'n Env't Quality, Order No. 7739-26 (Sept. 11, 2026) (scheduling turbines to remain on-site for nearly 24 months)"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-08-27: Mississippi's environmental agency reported to its commission an agreed order it had issued, under which xAI's unit MZX, which had run up to 69 temporary turbines at Southaven since mid-2025, must stop each by a set date and bring no more; the 41 permanent turbines were delayed.",
+   "url": "https://www.ms.gov/dfa/pmn/Home/DownloadAttachmentFile/608360f3-084a-4f1a-a529-341ebd81eea9",
+   "said": "Staff has issued 42 agreed Orders since the last report, and they should be added to the minutes. ... MZX Tech LLC Order No. 7739 26 ... all mobile turbines ... must cease operations at the ... Beginning in mid-2025 than the retirement dates ... began operating up to 69 no addition mobile turbines may portable, temporary turbines ... with 41 permanent for the 14 SMT-130 turbines ... delayed."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Oracle said, as of January 2026, that its Abilene, Texas AI data center is connected directly to the ERCOT grid and that the GE Vernova gas turbines on the campus are for backup power.\" is still open as of 2026-01: Oracle's data center page, whose footer says January 2026, says 75% of the site's capacity was delivered, the rest to follow in later quarters.",
+   "url": "https://www.oracle.com/data-centers/",
+   "said": "Delivered 75% of total capacity with the remainder delivering in the subsequent quarters. ... All information in this presentation is current as of January 2026"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-01: Oracle said, as of January 2026, that its Abilene, Texas AI data center is connected directly to the ERCOT grid and that the GE Vernova gas turbines on the campus are for backup power.",
+   "url": "https://www.oracle.com/data-centers/abilene/",
+   "said": "The Abilene AI data center connects directly to the ERCOT grid, allowing us to draw from the region's robust and growing supply of renewable energy ... To support grid stability, the Abilene campus uses GE Vernova's modern natural gas turbines for backup power. ... All information in this presentation is current as of January 2026"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-01: Oracle said, as of January 2026, that its data center campus in Shackelford County, Texas, 10 buildings on 1,200 acres, will rely on its own on-site power system, a microgrid of reciprocating engines.",
+   "url": "https://www.oracle.com/data-centers/shackelford-county/",
+   "said": "The campus will rely on its own onsite power system, providing a steady and reliable source of electricity. The microgrid is built using ultra low emission, reciprocating engines. ... The campus will include 10 buildings on 1,200 acres ... All information in this presentation is current as of January 2026"
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Oracle said, as of January 2026, that its data center campus in Shackelford County, Texas, 10 buildings on 1,200 acres, will rely on its own on-site power system, a microgrid of reciprocating engines.\" is still open as of 2026-01: As of January 2026 the page spoke of the campus and its power in the future and gave no megawatts and no start date.",
+   "url": "https://www.oracle.com/data-centers/shackelford-county/",
+   "said": "The campus will rely on its own onsite power system ... All information in this presentation is current as of January 2026"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-07-13: Williams put the cost of its partners' equity in the five power projects at about 6.35%, the partners' target return, with no share for them in the long-term gain. Blackstone's credit arm gives 59% of the capital for 49% of the venture; its USD 4.4 billion share of growth spending puts the five at about USD 9.0 billion (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "Blackstone Credit & Insurance (\"BXCI\") provides 59% of expected Power Innovation JV project capital, excluding capitalized interest, in exchange for 49% ownership interest. The commitment includes $4.4 billion, representing 49% of expected total growth capital expenditures, and approximately $0.9 billion of additional consideration to Williams. ... $5.34B1 raised at ~6.35% cost of equity ... Partner has a target return of 6.35% with no participation in long-term upside",
+   "computed": [
+    {
+     "figure": "9.0",
+     "how": "4.4 / 49 * 100"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Williams put the cost of its partners' equity in the five power projects at about 6.35%, the partners' target return, with no share for them in the long-term gain. Blackstone's credit arm gives 59% of the capital for 49% of the venture; its USD 4.4 billion share of growth spending puts the five at about USD 9.0 billion (computed).\" is done, and nothing later changed it: Williams may buy the partner out after the seventh year; its illustration has the price falling from 2.3 times the partner's own share of yearly EBITDA in year 8 to nothing in year 11.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "2.3x 1.6x 0.8x 0.0x ... EBITDA multiple calculated as implied optional repurchase price divided by JV partner proportional EBITDA. WMB's buyout right commences after the 7th anniversary of closing, expected to be July 2033."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-09-30: TeraWulf's rents due on data center leases already begun rise from USD 141,925 thousand in 2029 to USD 146,183 thousand in 2030, a step of 3.0% (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+   "said": "commenced minimum operating lease payments expected to be received as of September 30, 2026, and thereafter (in thousands): Operating Lease Remainder of 2026 $ 21,162 2027 92,412 2028 129,972 2029 141,925 2030 146,183 Thereafter 906,481 $ 1,438,135",
+   "computed": [
+    {
+     "figure": "3.0",
+     "how": "(146,183 - 141,925) / 141,925 * 100"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"TeraWulf's rents due on data center leases already begun rise from USD 141,925 thousand in 2029 to USD 146,183 thousand in 2030, a step of 3.0% (computed).\" is done, and nothing later changed it: The report says the extra rent on some Fluidstack leases amended in July 2026 also rises yearly, without giving the size.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+   "said": "In July 2026, the Company amended certain of the Fluidstack HPC Leases ... In connection with certain tenant-requested scope changes, the Company will receive additional base rent per kilowatt of tenant critical power beginning on the applicable data hall commencement date, subject to annual escalation."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-10-21: Liberty Energy agreed to develop 1.2 GW of on-site power for a leading frontier AI lab, with a dedicated infrastructure platform as third party, a significant part of the capacity fees paid ahead and a first contract of about 500 MW aimed for December 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "said": "Liberty Power Innovations (\"LPI\") entered into a strategic development agreement with a leading frontier AI lab and a dedicated infrastructure platform for 1.2 GW of integrated power services at data center campuses. The agreement includes a significant prepayment of capacity fees and targeted execution of the first energy service agreement (\"ESA\") contract for approximately 500 megawatts (\"MW\") by December 2026."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Liberty Energy agreed to develop 1.2 GW of on-site power for a leading frontier AI lab, with a dedicated infrastructure platform as third party, a significant part of the capacity fees paid ahead and a first contract of about 500 MW aimed for December 2026.\" is still open as of 2026-10-21: A development agreement: power is to start in phases from the fourth quarter of 2027 to the first quarter of 2029, and the main terms of the later contracts are set.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/q32026-earningsrelease.htm",
+   "said": "The agreement also establishes a phased energization schedule from Q4 2027 through Q1 2029 and includes the substantive commercial terms for the additional long-term ESAs."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The Texas environmental agency's staff gave notice of its preliminary decision and draft air permit for the Kilby gas plant of Energy Forge One in Reeves County, six months after the application of 17 October 2025.\" was followed on 2026-11-20: The agency's lawyer filed the plant's papers for the commissioners' meeting: about 2,869 MW from 2 combined cycle and 44 simple cycle gas turbines, with the staff's advice that the permits be issued.",
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2026/2026-1292-air-info.pdf",
+   "said": "Date: November 20, 2026 ... Backup Documents Filed for Consideration of Hearing Requests and Requests for Reconsideration at Agenda ... The proposed site operations consist of two (2) natural gas-fired combined cycle combustion turbines and 44 natural gas-fired simple cycle combustion turbines. The proposed Kilby Power Plant's nominal power generation capacity will be approximately 2,869 megawatts (MW) ... The Executive Director's preliminary determination is that the permits should be issued."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-04-15: The Texas environmental agency's staff gave notice of its preliminary decision and draft air permit for the Kilby gas plant of Energy Forge One in Reeves County, six months after the application of 17 October 2025.",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/181895-napd-english.pdf",
+   "said": "NOTICE OF APPLICATION AND PRELIMINARY DECISION FOR AIR QUALITY PERMITS ... Energy Forge One LLC ... which would authorize construction of the Kilby Power Plant ... to reach the site in Reeves County ... This application was submitted to the TCEQ on October 17, 2025. ... The executive director has completed the technical review of the application and prepared a draft permit ... Notice Issuance Date: April 15, 2026"
+  }
+ ]
+}

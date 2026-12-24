@@ -1,10 +1,13 @@
 # p2_permits: what only the press tells
 
-Seen in search results, or named by a reader's verdict, and not on a page we opened, so none of it stands in the fill. No figures are given.
+Seen in search results, or named by a reader's verdict, and not opened unless the row says so. None of it stands in the fill. No figures are given.
 
 | Address | Day | What it tells |
 |---|---|---|
 | https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026 | 10 December 2026 | Nscale is pausing the Monarch campus in West Virginia, with Anthropic named as tenant and the financing not closed. |
+| https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/ | 10 December 2026 | Quotes Nscale's statement of the day before: a managed ramp-down of work at Monarch until project financing closes. Opened and read. |
+| https://wvpublic.org/story/energy-environment/mason-county-data-center-reportedly-nets-muli-billion-dollar-client/ | 2026, day not seen | Microsoft's letter of intent for Monarch reportedly fell through. Named by the second reader, not opened. |
+| https://energynewsbeat.co/ai/texas-approves-air-permits-for-chevrons-kilby-gas-plant-to-power-a-microsoft-data-center-off-the-grid/ | 17 December 2026 | The Texas commissioners approved Kilby's air permits the day before. Named by the second reader, not opened. |
 | https://www.newsfromthestates.com/node/442100 | December 2026 | A second report of the pause at Monarch. |
 | https://cryptobriefing.com/nscale-west-virginia-gas-data-center-methane/ | December 2026 | West Virginia issued Monarch's air permit early in the month. |
 | https://mississippitoday.org/2026/11/12/spacexai-air-permits-data-center-southaven/ (refuses our reader) | 12 November 2026 | Mississippi's permit board upheld xAI's Southaven air permit after a hearing. |
