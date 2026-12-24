@@ -8,10 +8,10 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 
 | Pass | What | State |
 |---|---|---|
-| 1 | Three fresh strangers score `aipower_v4_after.md` | running |
-| 2 | Three editions under eight pages from the one store (seed, infrastructure, AI lab), two strangers of its own kind each | waits for pass 3, so that the editions have its facts |
-| 3 | What was missing: a national count, federal air rules, more states, lead investors | gathering (`pass5_gather.md`), then a second reader (`pass5_mark.md`), then `p5_join.py` |
-| 4 | The best version in the format of `next-generation-geothermal.pages.json`, under `docs/state/c998/pages/` | not begun |
+| 1 | Three fresh strangers score `aipower_v4_after.md` | done: 7 (seed), 7.5 (infrastructure), 7.5 (AI lab), all three would show it; verdicts in `agent/aipower/aipower_v4_after_a.md`, `_b.md`, `_c.md` |
+| 3 | What was missing: a national count, federal air rules, more states, lead investors; and late events the strangers named | done: 226 cells (`fills/p5_*.json`), each marked by a second reader (`marks/p5_*_marks.json`), joined by `p5_join.py` into `agent/aipower/store5.md` and `sources5.json` |
+| 2 | Three editions under eight pages from the one store (seed, infrastructure, AI lab), two strangers of its own kind each | written from 19:06 by three writers (`editions/brief.md`); then a proof each (`editions/proof.md`), then two strangers each (`editions/reader_brief.md`) |
+| 4 | The best version in the format of `next-generation-geothermal.pages.json`, under `docs/state/c998/pages/` | brief and check written (`pages/brief.md`, `pages/check.py`); not begun |
 
 **If this window stops here:** read the table above and the last commit's message; the files named there say what is next. The sections below are of the first window (sessions 42000 to 42065), whose work is done.
 
@@ -58,3 +58,12 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 - The last readers' faults were put right in a copy and not in version 4, so that the scores stay with the text that was scored (chain 975 did the same). Ten new cells were marked by a second reader: nine right, one brought up to date (Hallador owns the machines since October).
 - A reader asked for Giga under Spark Capital. This session added it and took it out again: Giga's page says "Spark" only, and the investors' file had left the pair out for that reason.
 - The failure at the VA2 plant is told from the press in one sentence, with paper and month and no figure.
+
+## Decisions made without a person, second window (sessions 42100 on)
+
+- Pass 3 ran beside pass 1 and before pass 2, so that the three editions have the new facts.
+- The strangers were given `aipower_v4_after.md` as it stands, as asked, without the list of sums.
+- Two EPA cells (a47, a48) went out: the reader had been refused by name on EPA's snapshot host and read the same rule on another EPA host. No Texas host gave the text.
+- STL Partners is closed by the strict reading of its terms ("personal use", no incorporating): it sells research. Its source S615 stays in the scored copy and in nothing new. GE Vernova, Wärtsilä, Nscale and DCVC also restrict the reuse of their content, but bar no automated reader and tell of their own business: they stay. For Samuel to rule.
+- Argo's cost is not printed: Williams gives none, and two honest sums differ by USD 0.6 billion.
+- No national total is printed as fact: 914 MW is what is documented, on different days; Cleanview's 2 GW is told as Cleanview's.
