@@ -1,51 +1,29 @@
 # Megawatts of on-site power by state, a firm a block; never to be added across states or firms (MW)
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v2.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
 # figures as in the report; a figure worked out there is named so in its column or its note
-# S29: https://erock.com/newsroom/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus/
 # S34: https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/
 # S37: https://www.aepohio.com/community/projects/scioto-darby-creek/
 # S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
-# S46: https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm
-# S47: https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm
-# S52: https://www.sec.gov/Archives/edgar/data/2071778/000121390026122877/ea0313210-8k_fermi.htm
 # S60: https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
-# S73: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm
 # S98: https://www.aep.com/news/stories/view/12314/
-# S138: https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm
 # S202: https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm
 # S203: https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm
-# S211: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000058/exhibit994-catframeagree.htm
-# S212: https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/
 # S219: https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/
 # S285: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed
 # S296: https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm
-# S309: https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm
-# T4: ERW table `eia860m_planned_generators`: EIA-860M, inventory of planned generators as of November 2026; retrieved 23 December 2026. https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx
 firm,state,as_told,mw,sources_of_the_firm
-Bloom Energy,announced or optioned,"Oracle's Jupiter campus in New Mexico, up to 2,450",2450,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,announced or optioned,"Oracle, up to 2,800 in all",2800,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,announced or optioned,"NTT DATA, 900 worldwide",900,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,contracted or ordered,"Oracle, 1,200, deployment begun",1200,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,contracted or ordered,"Cheyenne, 702",702,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,contracted or ordered,"Nebius, 328",328,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,being built,"Hilliard, 72.9",72.9,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,running,Oracle's first system,,"S212, S219, S60, S98, S202, S37, S203"
-Bloom Energy,running,first Nebius units in New Jersey,,"S212, S219, S60, S98, S202, S37, S203"
-ERock,contracted or ordered,"Bryant Ranch, 486",486,"S29, S138, S46"
-ERock,contracted or ordered,"Anthropic, 470",470,"S29, S138, S46"
-ERock,being built,"McCloud, 366",366,"S29, S138, S46"
-ERock,running,"1,104 installed, all customers",1104,"S29, S138, S46"
-Fermi America,announced or optioned,"about 17,000, if customers sign binding agreements",17000,"S309, S47, S52, T4"
-Fermi America,announced or optioned,"a letter of intent for 600 of powered land, with USD 200 million prepaid",600,"S309, S47, S52, T4"
-Fermi America,contracted or ordered,its lease with TensorWave ended,,"S309, S47, S52, T4"
-Fermi America,being built,"300, by EIA's list",300,"S309, S47, S52, T4"
-ProPetro,announced or optioned,"2,600 of machines, options included",2600,"S211, S73"
-ProPetro,contracted or ordered,510,510,"S211, S73"
-ProPetro,running,one datacenter site,,"S211, S73"
+Bloom Energy,announced or optioned,"Oracle, up to 2,800 in all",2800,"S219, S60, S98, S202, S37, S203"
+Bloom Energy,announced or optioned,"NTT DATA, 900 worldwide",900,"S219, S60, S98, S202, S37, S203"
+Bloom Energy,contracted or ordered,"Oracle, 1,200",1200,"S219, S60, S98, S202, S37, S203"
+Bloom Energy,contracted or ordered,"Cheyenne, 702",702,"S219, S60, S98, S202, S37, S203"
+Bloom Energy,contracted or ordered,"Nebius, 328",328,"S219, S60, S98, S202, S37, S203"
+Bloom Energy,being built,"Hilliard, 72.9",72.9,"S219, S60, S98, S202, S37, S203"
+Bloom Energy,running,Oracle's first system,,"S219, S60, S98, S202, S37, S203"
+Bloom Energy,running,first Nebius units,,"S219, S60, S98, S202, S37, S203"
 Solaris,announced or optioned,"3,600",3600,"S38, S296"
 Solaris,contracted or ordered,"3,200",3200,"S38, S296"
-Solaris,running,"820 earning, on average, third quarter",820,"S38, S296"
+Solaris,running,about 820 earning on average,820,"S38, S296"
 Williams,announced or optioned,"over 5,000 in all",5000,"S34, S65, S285"
 Williams,contracted or ordered,"first five plants, 2,588",2588,"S34, S65, S285"
 Williams,contracted or ordered,"Argo, 2,500",2500,"S34, S65, S285"

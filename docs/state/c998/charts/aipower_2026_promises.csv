@@ -1,5 +1,5 @@
 # On-site plants whose first promise and later word can both be read on their firms' own pages; not a fair sample
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v2.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S46: https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm
 # S48: https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm
@@ -34,4 +34,4 @@ plant,mw_as_told,first_told,told_now_or_done,so_far,source
 "ERock for El Paso Electric, McCloud",366,mid-2027,on track for mid-2027,not yet due,"S190, S46"
 "Solaris, Stateline, for xAI",900,through the first quarter of 2027,no lease begun by 30 September 2026,not yet due,"S112, S59"
 "AEP, Cheyenne, Wyoming",702,end of 2028,end of 2028,not yet due,"S98, S99"
-"Pacifico, GW Ranch, Texas","1,000, first phase",first half of 2027,first quarter of 2027,not yet due,"S249, S250"
+"Pacifico, GW Ranch, Texas","1,000, first phase",first power in the first half of 2027,"first power in the first quarter of 2027, 1,000 MW in 2028",not yet due,"S249, S250"

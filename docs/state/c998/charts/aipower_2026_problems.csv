@@ -1,0 +1,35 @@
+# Seven problems around an on-site plant that two to seven searches each on 24 December 2026 found open; the last two columns before the source are the report's readings, not advice
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
+# figures as in the report; a figure worked out there is named so in its column or its note
+# S59: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
+# S190: https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm
+# S316: https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection
+# S369: https://www.paces.com/data-center-developers
+# S410: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
+# S465: https://www.reflowx.com/gas-turbine
+# S466: https://www.emerson.com/en/automation-systems/ovation/data-center-energy-management/hyperscale-data-center-power-generation-control
+# S467: https://www.nplan.io/solutions/data-centers
+# S471: https://power.mhi.com/regions/amer/news/261211
+# S472: https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected
+# S474: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm
+# S477: https://www.arbol.io/ai-infrastructure
+# S484: https://www.einpresswire.com/article/938728722
+# S485: https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors
+# S494: https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/
+# S495: https://www.power-champions.com/news/powerchampions-asta-strategic-partnership-skilled-trades-workforce
+# S496: https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm
+# S498: https://www.naes.com/microgrid-testing-for-gw-scale-data-centers/
+# S499: https://certarus.com/certarus-utah-expansion-and-data-center-project
+# S503: https://www.foresight.works/blog/foresight-raises-25m-series-a-to-close-the-execution-gap-in-the-global-infrastructure-supercycle
+# S504: https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm
+# S505: https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm
+# S507: https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers
+# S522: https://www.reflowx.com/about-us
+problem,who_names_it,sold_today,young_firms_found,what_is_missing,a_new_firm_would_need,no_company_in_it_if,source
+Cover for late power,"Nscale may owe damages; in a survey paid for by a seller, 79 percent say cover and contracts meet less than half of their exposure","Descartes pays for natural disasters, Arbol for a government halt","Foresight, Series A, 25 million, and nPlan forecast schedules","cover that pays when a turbine, pipe or permit is late",an insurer's balance sheet; a record of dates promised and met,"makers accept damages, or landlords keep settling without cash","S410, S472, S507, S477, S503, S467"
+Worth and state of used machines,Solaris may struggle to place Stateline's turbines if the lease ends early,"ReflowX lists 34 turbines, one at USD 1.50 to 1.64 million a megawatt asked","ReflowX, no round told",prices paid; an independent guarantee of condition,"fired hours from owners, a repair shop, capital","new machines arrive on time, or makers buy back their own","S504, S465, S522"
+Proving a plant of several makers' machines,"NAES, which sells such work, says the parts must be proven as one system",Emerson sells the controls,"Aston Power, Critical Loop, for their own plants",an independent test,the makers' own machine models,one seller supplies the whole plant,"S498, S505, S466, S494, S316"
+People to run it,INNIO warns that too few technicians could delay deliveries,Solaris bought a service firm for USD 263.1 million; Mitsubishi Power is building a school,"Mechademy in part; PowerChampions, for backup sets",crews for on-site gas plants,"technicians the makers accept, and an owner of several sites",upkeep comes bundled with the machines,"S496, S504, S59, S471, S495"
+The air permit,ERock says the time has grown and certainty fallen,"consultants; AirComply's software, launched in September 2026","AirComply, Paces",a named datacenter customer,a licensed engineer's name; past filings,"fast routes stay at weeks, or the delay is the agency's","S190, S484, S369"
+The plant after the grid arrives,Liberty may miss its returns if customers leave,ERock's market desk; Liberty's own offering,"AGent, for backup sets",a firm that turns another owner's bridge plant into a grid plant,a permit for the hours; a two-way connection,the grid comes so late that the bridge is the plant,"S505, S190, S485"
+Fuel without a firm pipe,Anthropic says a site may be dropped for want of gas,Certarus hauls gas to a 60 MW site in Utah,none,a young firm; a price on a primary page,"trailers, tanks and safety approvals: capital more than software",the pipe arrives,"S474, S499"

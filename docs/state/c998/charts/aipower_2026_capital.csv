@@ -1,9 +1,9 @@
-# Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v2.md
+# Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 70 stand in the report's section 7
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
 # figures as in the report; a figure worked out there is named so in its column or its note
-# S9: https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/
 # S24: https://www.gigaenergy.com/news/giga-energy-raises-465m
 # S39: https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million
+# S47: https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm
 # S59: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
 # S81: https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility
 # S84: https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm
@@ -11,7 +11,6 @@
 # S117: https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding
 # S121: https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board
 # S126: https://www.tar.com/
-# S128: https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries
 # S130: https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a
 # S133: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Guarantees-SB-Energys-PORTS-Pike-Technology-Campus-in-Ohio-to-Exclusively-Host-NVIDIA-AI-Compute/default.aspx
 # S134: https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm
@@ -24,50 +23,43 @@
 # S170: https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm
 # S176: https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm
 # S177: https://www.sec.gov/Archives/edgar/data/1004315/000165495426009528/a8672b.htm
-# S201: https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/
 # S205: https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell
 # S214: https://www.blueenergy.co/news/blue-energy-raises-380m-to-build-worlds-first-project-financeable-nuclear-plant
 # S228: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm
-# S246: https://www.dgmatrix.com/news-and-media/page/3
 # S248: https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/
 # S255: https://openai.com/index/stargate-sb-energy-partnership/
 # S259: https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm
-# S306: https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse
-# S316: https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection
 # S396: https://eclipse.capital/blog/building-turbines-on-ai-timelines
 # S398: https://www.pipersandler.com/investment-banking-transactions/onepwr-solutions-20260901
-# S405: https://www.new.ox.ac.uk/node/4010
+# S475: https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry
+# S486: https://www.davispolk.com/experience/form-energy-750-million-series-g-financing
 kind,who,usd_million,qualifier,date_2026,from_whom_and_state,value_of_the_firm_usd_million_where_told,source
-Equity in young companies,"Crusoe, Series F",3900,,17 September,"first closing of an anticipated sum; valued at 30,900 after the money",30900,S117
-Equity in young companies,"Valar Atomics, Series B",1000,,4 August,Sequoia; closed,,S147
-Equity in young companies,VoltaGrid,1000,,11 May,"Blackstone funds, Halliburton; signed; 775 of it new capital",,S205
-Equity in young companies,"Form Energy, Series G",750,,12 August,its investor's page names no lead,,S137
-Equity in young companies,"Antora Energy, Series C",550,,30 July,"G2, Eclipse; closed",,S151
-Equity in young companies,"Redwood Materials, Series E",425,,January,final close; Google joined,,S248
-Equity in young companies,Blue Energy,380,,21 April,"VXI Capital; its page says ""financing"", not equity",,S214
-Equity in young companies,"Reverion, Series B",175,,29 September,Kembara; second closing in December,,"S110, S9"
-Equity in young companies,"Emerald AI, Series A",150,,25 August,"Energize, DCVC; valued at 1,050",1050,S130
-Equity in young companies,"Heron Power, Series B",140,,February,"Andreessen Horowitz, Breakthrough",,S121
-Equity in young companies,"Peak Energy, Series B",132,,24 November,General Motors Ventures; 25 of debt beside it,,S39
-Equity in young companies,"TAR, Series A",120,,September,Spark Capital,,S126
-Equity in young companies,"Parallax, seed and Series A",117,,told 24 September,"Eclipse, Lux; Greylock, General Catalyst",,S396
-Equity in young companies,"Cardinal Data Power, Series A",70,,July,"Hood River; 20 of it bought about 8 percent, or 250 for the whole [a]",,S155
-Equity in young companies,"GridCARE, Series A",64,,May,"Sutter Hill, John Doerr",,S201
-Equity in young companies,"DG Matrix, Series A",60,,February,Engine Ventures,,S246
-Equity in young companies,"Verse, Series B",54,,June,Bessemer,,S306
-Equity in young companies,"Critical Loop, Series A",26,,13 April,"Conifer, Hanover",,S316
-Equity in young companies,"Teragen, pre-seed",6,,26 August,"BEVC, Energy Capital Ventures",,S128
-Equity in young companies,"Amphiform, pre-seed",5.5,,14 May,General Catalyst,,S405
-Equity and debt in one sum,Giga Energy,465,,9 December,an equity round led by CIV is part of it; the split is left out,,S24
-"Equity, tax equity and debt in one sum",Fuel cells for Nebius,1700,,July,"Oaktree, Morgan Stanley for the tax equity, MUFG for the senior debt; the split is left out",,S159
-Equity in projects and larger firms,Alphabet buys Intersect,5900,,10 March,whole company,,S228
-Equity in projects and larger firms,Williams sells 49 percent of five plants,5340,,13 July,group led by Blackstone,,S170
-Equity in projects and larger firms,A frontier AI lab buys OnePWR's power platform,3400,,September,the adviser's page names neither the lab nor the megawatts,,S398
-Equity in projects and larger firms,SB Energy,3000,,17 August,"NVIDIA; half prepaid, shares and the rest wait on a public offering",,"S133, S134"
-Equity in projects and larger firms,"Joulent, 35 percent",1750,,1 July,"National Grid; 1,263 of it paid in by 30 September",,"S176, S177"
-Equity in projects and larger firms,SB Energy,1000,,9 January,"OpenAI and SoftBank, half each",,S255
-Equity in projects and larger firms,"ERock, public offering",400,,11 June,new shares,,S138
+Young companies,"Crusoe, Series F",3900,,17 September,first closing of an anticipated sum,,S117
+Young companies,"Valar Atomics, Series B",1000,,4 August,Sequoia,,S147
+Young companies,VoltaGrid,1000,,11 May,"Blackstone funds, Halliburton; signed",,S205
+Young companies,"Form Energy, Series G",750,,7 August,"T. Rowe Price, by its counsel",,"S137, S486"
+Young companies,"Antora, Series C",550,,30 July,"G2, Eclipse",,S151
+Young companies,Torus,500,,11 November,"Magnetar; ""growth capital"", split not told",,S475
+Young companies,Giga Energy,465,,9 December,"equity led by CIV, debt beside it",,S24
+Young companies,"Redwood, Series E",425,,January,final close,,S248
+Young companies,Blue Energy,380,,21 April,"VXI Capital; ""financing""",,S214
+Young companies,"Reverion, Series B",175,,29 September,Kembara,,S110
+Young companies,"Emerald AI, Series A",150,,25 August,"Energize, DCVC; valued at 1,050",1050,S130
+Young companies,"Heron, Series B",140,,February,"Andreessen Horowitz, Breakthrough",,S121
+Young companies,"Peak, Series B",132,,24 November,General Motors Ventures; 25 of debt beside it,,S39
+Young companies,"TAR, Series A",120,,September,Spark Capital,,S126
+Young companies,"Parallax, seed and Series A",117,,told 24 September,"Eclipse, Lux; Greylock, General Catalyst",,S396
+Young companies,"Cardinal, Series A",70,,July,"Hood River; 20 of it bought about 8 percent, or 250 for the whole [a]",,S155
+"Whole firms, projects and public offerings",Alphabet buys Intersect,5900,,10 March,whole company,,S228
+"Whole firms, projects and public offerings","Williams, 49 percent of five plants",5340,,13 July,"Blackstone and partners; 4,400 to build",,S170
+"Whole firms, projects and public offerings",An AI lab buys OnePWR's platform,3400,,September,the adviser leaves the lab unnamed,,S398
+"Whole firms, projects and public offerings",SB Energy,3000,,17 August,NVIDIA; half prepaid,,"S133, S134"
+"Whole firms, projects and public offerings","Joulent, 35 percent",1750,,1 July,"National Grid; 1,263 paid in by 30 September",,"S176, S177"
+"Whole firms, projects and public offerings",Fuel cells for Nebius,1700,,July,"equity, tax equity and debt in one sum",,S159
+"Whole firms, projects and public offerings",SB Energy,1000,,9 January,"OpenAI, SoftBank",,S255
+"Whole firms, projects and public offerings","ERock, public offering",400,,11 June,new shares,,S138
 Debt,"Solaris, 7.000 percent notes",1250,,1 October,noteholders,,S59
-Debt,"Crusoe, secured on gas generators",700,,22 October,Neuberger,,S81
-Orders for equipment,"AEP, fuel cells for Cheyenne",2650,,4 January,unconditional purchase,,S259
-Orders for equipment,"Liberty Energy, power equipment",2100,,to 30 September,"several makers; 1,600 still to pay",,S84
+Debt,Crusoe,700,,22 October,"Neuberger, on gas generators",,S81
+Debt,Fermi,500,up to,10 February,"MUFG, on turbines; due 10 August 2027",,S47
+Orders for equipment,"AEP, fuel cells",2650,,4 January,"from Bloom, unconditional",,S259
+Orders for equipment,"Liberty, power equipment",2100,,to 30 September,"several makers; 1,600 still to pay",,S84
