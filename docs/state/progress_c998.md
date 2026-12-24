@@ -4,14 +4,14 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (13:38 UTC, 24 December) version 3 is the best that stands: `docs/state/c998/agent/aipower/aipower_v3.md` (6.5, 6.5, 6.5). The last pass is gathered and marked: 158 of 159 cells, 19 card cells, the ladder of 34 startups; store 4 is built (`store4.md`, 589 sources with the cards). Next: version 4 by the writer
-(`agent/aipower/mend4.md` with `mend4_extra.md`), its proof, three last readers, the designer's brief in line, the review page. Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
+**If this window stops here:** (14:11 UTC, 24 December) version 4 is written (`agent/aipower/aipower_v4.md`) and proofed (32 points, `aipower_v4_proof.md`), **and it may not be shown as it stands**: 53 of its 303 sources stand on hosts whose terms of use bar automated readers (`hosts_closed.md`, found 14:03). Three gatherers are finding those facts on open pages (`swap.md`; `fills/s_startups*`, `s_events*`, `s_reactors*`, `s_pairs.json`, `s_ladder.json`).
+Next: a second reader on every new cell; everything that stood only on a closed host out of the store and the cards; store 4 built again; the writer mends version 4 (`agent/aipower/answer4.md`, `answer4_extra.md`); `closed.py scan` at 0 on the report, the store, the cards and the charts; three last readers; the designer's brief in line; the review page. Push with `push.sh > runs/c998/push.out; echo $?`, never through a pipe.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | four gatherings: 1,205 cells, then 285, then 206 events' cells and 91 of cards, then 159 and 19 of cards with a ladder of 34 startups, each marked by a second reader; what was marked wrong was written again and marked again, or left out |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
-| C | The thesis by the course | versions 1, 2 and 3 written, proofed and mended; the last pass being gathered |
+| C | The thesis by the course | versions 1, 2 and 3 written, proofed and mended; version 4 written and proofed, not mended |
 | D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2: 6.5, 6.5, 6.5; version 3: 6.5, 6.5, 6.5; each time new readers and new faults |
 | E | The designer's brief | written, `docs/state/c998/brief.md`; to be brought into line with the last version |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
@@ -40,3 +40,5 @@ is changed, the warehouse's tables are read only, no npm, no build. Model spend:
 - Four cells were still wrong after the last round of marks (the used turbines of Puerto Rico and what followed, Rune's rung, the pause at Monarch); a fifth, Branch Energy's rung, was right and gained one sentence from a second page the reader named. The first three were written word for word as the second reader gave them and counted as right for that reason; the turbines' 410 MW were counted again by the editor from the contract's schedule. The pause at Monarch has no primary page and stays out.
 - The store had dated a fact sheet of SpaceXAI by the figures in its file name. Two readers saw it; the store now says that the sheet bears no date.
 - The state's records on two Texas plants did not answer (error 522, on two tries), and Siemens Energy's call papers were left unopened at a second address, because their first had refused the reader.
+- At 14:03 UTC this session found that 29 host names it had read and cited bar automated readers in their terms of use. The task forbids such sources, and nobody had looked: the page reader obeys robots files and says that it does not read terms, and the gatherers' instructions did not say so. All cells were gathered under that fault. The terms of the 153 hosts that are not a government's were then looked for. What stood only on a closed host leaves the report; unclear terms (two hosts) are read the strict way; some 48 hosts show no terms page to this reader and stay.
+- The same hosts stand in stores of other chains. Those files are not this chain's: they are counted for Samuel and not changed.
