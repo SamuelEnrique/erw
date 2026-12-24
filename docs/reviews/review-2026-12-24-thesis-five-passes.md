@@ -1,6 +1,6 @@
 # Five more passes on the geothermal thesis
 
-Chain 996, second window, 24 December 2026 (last written 20:38 UTC; **the chain is still running**, and this
+Chain 996, second window, 24 December 2026 (last written 20:52 UTC; **the chain is still running**, and this
 page is kept current as each pass ends). Internal. Nothing is landed: every file is on the branch
 `wip/c996-thesis-best`. No file under `site/` or `warehouse/` was changed. Model spend USD 0.
 
@@ -8,12 +8,12 @@ The page before this one is `docs/reviews/review-2026-12-23-thesis-best.md` (ver
 
 ## Where it stands
 
-**Pass 1 of five is being read.** Version 4 is written and whole; its three readers have not yet handed in.
+**Pass 1 of five is read: no 8. Pass 2 (version 5) is being made.** All three readers of version 4 would pay; none would forward it without a note of caution. Every sum each rebuilt was right. The verdicts are `docs/state/c996/readers/p4_seed.md`, `p4_growth.md` and `p4_map.md`; what version 5 must do is `docs/state/c996/v5_directions.md`.
 
 | Pass | Version | Seed climate investor | Growth infrastructure investor | Market-map analyst |
 |---|---|---|---|---|
 | (first window) | 3 | 6.0 | 7.0 | 7.0 |
-| 1 | 4 | | | |
+| 1 | 4 | 6.0 | 6.5 | 7 |
 
 The scale is the first window's: 8 means "I would pay, and forward it with no note of caution". The chain stops
 when all three give 8 or more on two versions running, or after version 8.
