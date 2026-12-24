@@ -178,7 +178,7 @@
   }
  ],
  "why": "Over 68,159 hours from 2019-01-01 to 2026-12-03, CAISO's batteries charged in 53.9 percent of hours, and 88.9 percent of all curtailed energy fell in those hours: the fleet keeps the same hours as the surplus. Hour by hour the two correlate at r = 0.39 (R2 0.15, charging alone). Net load with its square, the hour of the day and the month explains R2 0.44 of hourly curtailment without knowing anything about batteries; in the charging hours of 2025 it predicts 913 MW and the record shows 812 MW, 101 MW below. The sign is not a law: that residual is above zero in 4 of the 8 years and below it in 4, and in 2026 to date it is 102 MW above. Charging alone goes with 0.217 MW of curtailment per MW charged; with net load held fixed, -0.133; with the hour and the month too, -0.096 (standard error 0.010, p < 0.001, R2 0.45). That number is not what batteries prevent: they charge when prices are low, and prices are low when solar is being turned down. On the ceiling: in 2025 charging reached 90 percent of its trailing 30-day maximum in 175 hours, 171 of them with curtailment still on (171,897 MWh, 4.6 percent of the year's). Against the EIA-860M nameplate the fleet was never there: no hour of the sample charged at 90 percent of it, and the largest hour of 2025 was 9,289 MW, 70.1 percent of that month's fleet. The batteries are at the table when the surplus is served; this design cannot count what they ate. The day-by-day finding (BY HOW MUCH DO BATTERIES CUT CURTAILMENT) holds other things fixed (solar output and the month, by the day) and finds days with more charging have more curtailment: the two can differ without either being wrong.",
- "footnote": "Data: CAISO, hourly, Pacific time (America/Los_Angeles; daylight saving by time zone conversion of the UTC hour), 2019-01-01 to 2026-12-03: 68,159 hours on 2,840 days in 96 calendar months. Curtailment: caiso_curtailment_intervals, solar plus wind, 5-minute MW to 2025-12-31 (each interval's MW times 5/60, summed in the hour) and hourly MWh from 2026-01-01 (the six categories summed); CAISO lists only intervals with a curtailment, so an hour not listed on a day the table covers is zero. Summed by day, the hours differ from the table's own day totals by at most 0.001 MWh over 2,840 days (2,840 within 1 MWh). Charging and net load: caiso_fuel_supply_history and caiso_fuel_supply (Today's Outlook, the mean of the hour's twelve 5-minute values). Charging is the batteries column below zero, as a positive MW; an hour is a charging hour when the fleet took in more than it gave back. Demand is the sum of the thirteen sources (batteries net, imports net), which is the load served other than charging; net load is demand less solar and wind. A day is left out when it holds fewer than 23 hours (0 days) or when any hour reads natural gas or wind below -100 MW, small hydro above 2,000 MW or demand under 10,000 MW (4 days: 2019-10-01, 2019-10-02, 2020-10-17, 2022-01-14); nothing is filled. Regressions: OLS of hourly curtailment (MW) on charging (MW); on charging, net load (GW) and its square; on those with 23 hour-of-day and 95 month-of-sample dummies; and the last without charging, whose residual is 'what net load alone predicts' (a linear fit, so its prediction is not bounded at zero and reads below it at night). Net load is measured after curtailment, as published: delivered solar and wind are lower by what was curtailed. With the curtailed MW added back (net load before curtailment) the full model's charging coefficient is -0.234 (standard error 0.010, p < 0.001, R2 0.66). Standard errors are cluster-robust by Pacific day (2,840 clusters, Stata's vce(cluster) with its small-sample factor, p from Student's t on clusters less one), because the hours of one day share its weather and prices and are not independent draws. r is the Pearson correlation of hourly curtailment with charging over all hours. The ceiling: an hour is at it when charging is at or above 90 percent of (a) the largest charging hour of the 30 Pacific days before its day (at least 20 held) or (b) the fleet's nameplate MW of its month (storage_buildout_monthly, iso:caiso battery_operating_mw, EIA-860M, held to 2026-10); curtailment is on from 1 MW and rising when above the hour before. By year, measure (a): 2019: 30 hours at the ceiling, 19 with curtailment on (3,432 MWh, 0.4 percent of the year's; rising in 14), peak hour 86 MW or 50.9 percent of nameplate, residual in charging hours -6 MW; 2020: 44 hours at the ceiling, 32 with curtailment on (16,994 MWh, 1.1 percent of the year's; rising in 18), peak hour 202 MW or 37.1 percent of nameplate, residual in charging hours 18 MW; 2021: 77 hours at the ceiling, 76 with curtailment on (20,976 MWh, 1.4 percent of the year's; rising in 51), peak hour 1,206 MW or 65.2 percent of nameplate, residual in charging hours -3 MW; 2022: 103 hours at the ceiling, 99 with curtailment on (58,453 MWh, 2.6 percent of the year's; rising in 73), peak hour 2,143 MW or 45.8 percent of nameplate, residual in charging hours 103 MW; 2023: 83 hours at the ceiling, 78 with curtailment on (49,289 MWh, 1.9 percent of the year's; rising in 65), peak hour 4,295 MW or 57.7 percent of nameplate, residual in charging hours 67 MW; 2024: 146 hours at the ceiling, 142 with curtailment on (165,011 MWh, 4.9 percent of the year's; rising in 105), peak hour 7,164 MW or 66.9 percent of nameplate, residual in charging hours -9 MW; 2025: 175 hours at the ceiling, 171 with curtailment on (171,897 MWh, 4.6 percent of the year's; rising in 111), peak hour 9,289 MW or 70.1 percent of nameplate, residual in charging hours -101 MW; 2026: 204 hours at the ceiling, 202 with curtailment on (306,616 MWh, 5.5 percent of the year's; rising in 124), peak hour 11,548 MW or 66.9 percent of nameplate, residual in charging hours 102 MW. Measure (b): 0 hours in the sample. No instrument, no event window: an association.",
+ "footnote": "Data: CAISO, hourly, Pacific time (America/Los_Angeles; daylight saving by time zone conversion of the UTC hour), 2019-01-01 to 2026-12-03: 68,159 hours on 2,840 days in 96 calendar months. Curtailment: caiso_curtailment_intervals, solar plus wind, 5-minute MW to 2025-12-31 (each interval's MW times 5/60, summed in the hour) and hourly MWh from 2026-01-01 (the six categories summed); CAISO lists only intervals with a curtailment, so an hour not listed on a day the table covers is zero. Summed by day, the hours differ from the table's own day totals by at most 0.001 MWh over 2,840 days (2,840 within 1 MWh). Charging and net load: caiso_fuel_supply_history and caiso_fuel_supply (Today's Outlook, the mean of the hour's twelve 5-minute values). Charging is the batteries column below zero, as a positive MW; an hour is a charging hour when the fleet took in more than it gave back. Demand is the sum of the thirteen sources (batteries net, imports net), which is the load served other than charging; net load is demand less solar and wind. A day is left out when it holds fewer than 23 hours (0 days) or when any hour reads natural gas or wind below -100 MW, small hydro above 2,000 MW or demand under 10,000 MW (4 days: 2019-10-01, 2019-10-02, 2020-10-17, 2022-01-14); nothing is filled. Regressions: OLS of hourly curtailment (MW) on charging (MW); on charging, net load (GW) and its square; on those with 23 hour-of-day and 95 month-of-sample dummies; and the last without charging, whose residual is 'what net load alone predicts' (a linear fit, so its prediction is not bounded at zero and reads below it at night). Net load is measured after curtailment, as published: delivered solar and wind are lower by what was curtailed. With the curtailed MW added back (net load before curtailment) the full model's charging coefficient is -0.234 (standard error 0.010, p < 0.001, R2 0.66). Standard errors are cluster-robust by Pacific day (2,840 clusters, Stata's vce(cluster) with its small-sample factor, p from Student's t on clusters less one), because the hours of one day share its weather and prices and are not independent draws. r is the Pearson correlation of hourly curtailment with charging over all hours. The ceiling: an hour is at it when charging is at or above 90 percent of (a) the largest charging hour of the 30 Pacific days before its day (at least 20 held) or (b) the fleet's nameplate MW of its month (storage_buildout_monthly, iso:caiso battery_operating_mw, EIA-860M, held to 2026-11); curtailment is on from 1 MW and rising when above the hour before. By year, measure (a): 2019: 30 hours at the ceiling, 19 with curtailment on (3,432 MWh, 0.4 percent of the year's; rising in 14), peak hour 86 MW or 45.8 percent of nameplate, residual in charging hours -6 MW; 2020: 44 hours at the ceiling, 32 with curtailment on (16,994 MWh, 1.1 percent of the year's; rising in 18), peak hour 202 MW or 35.8 percent of nameplate, residual in charging hours 18 MW; 2021: 77 hours at the ceiling, 76 with curtailment on (20,976 MWh, 1.4 percent of the year's; rising in 51), peak hour 1,206 MW or 64.7 percent of nameplate, residual in charging hours -3 MW; 2022: 103 hours at the ceiling, 99 with curtailment on (58,453 MWh, 2.6 percent of the year's; rising in 73), peak hour 2,143 MW or 45.7 percent of nameplate, residual in charging hours 103 MW; 2023: 83 hours at the ceiling, 78 with curtailment on (49,289 MWh, 1.9 percent of the year's; rising in 65), peak hour 4,295 MW or 57.7 percent of nameplate, residual in charging hours 67 MW; 2024: 146 hours at the ceiling, 142 with curtailment on (165,011 MWh, 4.9 percent of the year's; rising in 105), peak hour 7,164 MW or 66.9 percent of nameplate, residual in charging hours -9 MW; 2025: 175 hours at the ceiling, 171 with curtailment on (171,897 MWh, 4.6 percent of the year's; rising in 111), peak hour 9,289 MW or 70.1 percent of nameplate, residual in charging hours -101 MW; 2026: 204 hours at the ceiling, 202 with curtailment on (306,616 MWh, 5.5 percent of the year's; rising in 124), peak hour 11,548 MW or 66.9 percent of nameplate, residual in charging hours 102 MW. Measure (b): 0 hours in the sample. No instrument, no event window: an association.",
  "numbers": {
   "n_hours": 68159,
   "n_days": 2840,
@@ -238,8 +238,8 @@
   "y2019_sat_curt_share_pct": 0.36354144751742434,
   "y2019_fleet_hours_held": 8472,
   "y2019_fleet_sat_hours": 0,
-  "y2019_peak_pct_fleet": 50.948991696322665,
-  "y2019_fleet_mw_last": 185.7,
+  "y2019_peak_pct_fleet": 45.81333333333333,
+  "y2019_fleet_mw_last": 204.6,
   "y2020_hours": 8640,
   "y2020_charging_hours": 5184,
   "y2020_curtailed_mwh": 1566558.2000000002,
@@ -257,8 +257,8 @@
   "y2020_sat_curt_share_pct": 1.0847985092414696,
   "y2020_fleet_hours_held": 8640,
   "y2020_fleet_sat_hours": 0,
-  "y2020_peak_pct_fleet": 37.0852428964253,
-  "y2020_fleet_mw_last": 546.8,
+  "y2020_peak_pct_fleet": 35.8433734939759,
+  "y2020_fleet_mw_last": 565.7,
   "y2021_hours": 8520,
   "y2021_charging_hours": 4897,
   "y2021_curtailed_mwh": 1476409.2999999998,
@@ -276,8 +276,8 @@
   "y2021_sat_curt_share_pct": 1.420751007190215,
   "y2021_fleet_hours_held": 8520,
   "y2021_fleet_sat_hours": 0,
-  "y2021_peak_pct_fleet": 65.16273849607184,
-  "y2021_fleet_mw_last": 2492.9,
+  "y2021_peak_pct_fleet": 64.69441194495515,
+  "y2021_fleet_mw_last": 2505.3,
   "y2022_hours": 8496,
   "y2022_charging_hours": 3833,
   "y2022_curtailed_mwh": 2271650.6,
@@ -295,8 +295,8 @@
   "y2022_sat_curt_share_pct": 2.573159798430269,
   "y2022_fleet_hours_held": 8496,
   "y2022_fleet_sat_hours": 0,
-  "y2022_peak_pct_fleet": 45.84806661343675,
-  "y2022_fleet_mw_last": 4985.7,
+  "y2022_peak_pct_fleet": 45.6865196635599,
+  "y2022_fleet_mw_last": 4990.1,
   "y2023_hours": 8712,
   "y2023_charging_hours": 4783,
   "y2023_curtailed_mwh": 2631989.9000000004,
@@ -314,8 +314,8 @@
   "y2023_sat_curt_share_pct": 1.8726705600200062,
   "y2023_fleet_hours_held": 8712,
   "y2023_fleet_sat_hours": 0,
-  "y2023_peak_pct_fleet": 57.74158952359449,
-  "y2023_fleet_mw_last": 8107.4,
+  "y2023_peak_pct_fleet": 57.72204040176052,
+  "y2023_fleet_mw_last": 8109.8,
   "y2024_hours": 8616,
   "y2024_charging_hours": 4744,
   "y2024_curtailed_mwh": 3364181.8000000003,
@@ -333,7 +333,7 @@
   "y2024_sat_curt_share_pct": 4.904934091255115,
   "y2024_fleet_hours_held": 8616,
   "y2024_fleet_sat_hours": 0,
-  "y2024_peak_pct_fleet": 66.89815380853406,
+  "y2024_peak_pct_fleet": 66.87852934705553,
   "y2024_fleet_mw_last": 11746.3,
   "y2025_hours": 8712,
   "y2025_charging_hours": 4390,
@@ -369,10 +369,10 @@
   "y2026_sat_rising_hours": 124,
   "y2026_sat_curt_mwh": 306615.60000000003,
   "y2026_sat_curt_share_pct": 5.475760731717288,
-  "y2026_fleet_hours_held": 7247,
+  "y2026_fleet_hours_held": 7919,
   "y2026_fleet_sat_hours": 0,
-  "y2026_peak_pct_fleet": 66.88772407402045,
-  "y2026_fleet_mw_last": 17265.5,
+  "y2026_peak_pct_fleet": 66.87997683509484,
+  "y2026_fleet_mw_last": 17502.1,
   "gw_year": 2021,
   "resid_years": 8,
   "resid_years_above": 4,
@@ -435,8 +435,8 @@
    "sat_curt_share_pct": 0.36354144751742434,
    "fleet_hours_held": 8472,
    "fleet_sat_hours": 0,
-   "peak_pct_fleet": 50.948991696322665,
-   "fleet_mw_last": 185.7
+   "peak_pct_fleet": 45.81333333333333,
+   "fleet_mw_last": 204.6
   },
   {
    "year": 2020,
@@ -457,8 +457,8 @@
    "sat_curt_share_pct": 1.0847985092414696,
    "fleet_hours_held": 8640,
    "fleet_sat_hours": 0,
-   "peak_pct_fleet": 37.0852428964253,
-   "fleet_mw_last": 546.8
+   "peak_pct_fleet": 35.8433734939759,
+   "fleet_mw_last": 565.7
   },
   {
    "year": 2021,
@@ -479,8 +479,8 @@
    "sat_curt_share_pct": 1.420751007190215,
    "fleet_hours_held": 8520,
    "fleet_sat_hours": 0,
-   "peak_pct_fleet": 65.16273849607184,
-   "fleet_mw_last": 2492.9
+   "peak_pct_fleet": 64.69441194495515,
+   "fleet_mw_last": 2505.3
   },
   {
    "year": 2022,
@@ -501,8 +501,8 @@
    "sat_curt_share_pct": 2.573159798430269,
    "fleet_hours_held": 8496,
    "fleet_sat_hours": 0,
-   "peak_pct_fleet": 45.84806661343675,
-   "fleet_mw_last": 4985.7
+   "peak_pct_fleet": 45.6865196635599,
+   "fleet_mw_last": 4990.1
   },
   {
    "year": 2023,
@@ -523,8 +523,8 @@
    "sat_curt_share_pct": 1.8726705600200062,
    "fleet_hours_held": 8712,
    "fleet_sat_hours": 0,
-   "peak_pct_fleet": 57.74158952359449,
-   "fleet_mw_last": 8107.4
+   "peak_pct_fleet": 57.72204040176052,
+   "fleet_mw_last": 8109.8
   },
   {
    "year": 2024,
@@ -545,7 +545,7 @@
    "sat_curt_share_pct": 4.904934091255115,
    "fleet_hours_held": 8616,
    "fleet_sat_hours": 0,
-   "peak_pct_fleet": 66.89815380853406,
+   "peak_pct_fleet": 66.87852934705553,
    "fleet_mw_last": 11746.3
   },
   {
@@ -587,10 +587,10 @@
    "sat_rising_hours": 124,
    "sat_curt_mwh": 306615.60000000003,
    "sat_curt_share_pct": 5.475760731717288,
-   "fleet_hours_held": 7247,
+   "fleet_hours_held": 7919,
    "fleet_sat_hours": 0,
-   "peak_pct_fleet": 66.88772407402045,
-   "fleet_mw_last": 17265.5
+   "peak_pct_fleet": 66.87997683509484,
+   "fleet_mw_last": 17502.1
   }
  ],
  "source_line": "Source: CAISO production and curtailments data and Daily Renewable Report; CAISO Today's Outlook (supply); EIA-860M; ERW tables caiso_curtailment_intervals, caiso_fuel_supply_history, caiso_fuel_supply, storage_buildout_monthly.",
@@ -600,11 +600,11 @@
   "caiso_fuel_supply",
   "storage_buildout_monthly"
  ],
- "computed_at": "2026-12-23T08:35:33Z",
+ "computed_at": "2026-12-23T23:30:16Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding batteries_curtailment_hourly, BY HOW MUCH DO BATTERIES CUT CURTAILMENT, HOUR BY HOUR",
-  "Computed 2026-12-23T08:35:33Z by warehouse/analysis/findings/batteries_curtailment_hourly.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-23T23:30:16Z by warehouse/analysis/findings/batteries_curtailment_hourly.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per hour held (day and hour are Pacific): curtailed MW (solar plus wind), battery charging MW, net load MW (demand less solar and wind), the fleet's EIA-860M MW of the month, the largest charging hour of the 30 days before the day; a blank is not held",
   "Sources: caiso_curtailment_intervals, caiso_fuel_supply_history, caiso_fuel_supply, storage_buildout_monthly"
  ],
@@ -623,7 +623,7 @@
    "2020-10-17",
    "2022-01-14"
   ],
-  "fleet_last_month": "2026-10",
+  "fleet_last_month": "2026-11",
   "reconcile_days": 2840,
   "reconcile_max_abs_mwh": 0.0009843333336903015,
   "reconcile_days_within_1_mwh": 2840,
@@ -635,13 +635,13 @@
   "python": "batteries_curtailment_hourly.py",
   "stata": "batteries_curtailment_hourly.do"
  },
- "csv_sha256": "42054e339c018ee305b4cdee02de4e29c8ea811b46e1062f7fd8f3a1bbbcb28e",
+ "csv_sha256": "2d5103ff0d0ce1c115ae7abbcfe4aa15bc7d46f0bd1bc534dd7aa2782f30a11f",
  "statistics": {
   "session": 361,
   "round": {
    "name": "the findings library's cards as computed by 2026-12-23",
    "claims_tested": 20,
-   "claims_passing": 13,
+   "claims_passing": 14,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",
