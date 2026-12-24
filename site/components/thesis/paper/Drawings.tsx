@@ -126,7 +126,7 @@ function wrap(s: string, n: number): string[] {
 /* ---------------------------------------------------------------- volume: columns, and the capacity as a step over them */
 export function Volume({ exports, running, withStarting }: { exports: Point[]; running: Point[]; withStarting: Point[] }) {
   const [box, W] = useWidth<HTMLDivElement>(800);
-  const H = W < 560 ? 320 : 380, T = 34, B = 26, n = exports.length, M = W < 560 ? 46 : 118, slot = (W - M) / n, bw = slot * 0.62, Y = (v: number) => T + (H - T - B) * (1 - v / 18.6);
+  const H = W < 560 ? 320 : 380, T = 34, B = W < 560 ? 44 : 26, n = exports.length, M = W < 560 ? 46 : 118, slot = (W - M) / n, bw = slot * 0.62, Y = (v: number) => T + (H - T - B) * (1 - v / 18.6);
   const step = (p: Point[]) => p.map((q, i) => `${i ? "L" : "M"}${slot * i},${Y(q.v!)}L${slot * (i + 1)},${Y(q.v!)}`).join("");
   const small = W < 560;
   return (
@@ -137,7 +137,7 @@ export function Volume({ exports, running, withStarting }: { exports: Point[]; r
       <path d={step(withStarting)} fill="none" stroke={INK} strokeWidth="1.5" strokeDasharray="4 3" />
       {exports.map((q, i) => (i > n - 3 ? <g key={q.x} stroke="#fff">{[running, withStarting].map((p, k) => (p[i].v! < q.v! ? <line key={k} x1={slot * i + (slot - bw) / 2} x2={slot * i + (slot + bw) / 2} y1={Y(p[i].v!)} y2={Y(p[i].v!)} strokeWidth={k ? 1.5 : 2.5} strokeDasharray={k ? "4 3" : undefined} /> : null))}</g> : null))}
       <line x1={0} x2={W} y1={Y(0)} y2={Y(0)} stroke={INK} />
-      {exports.map((q, i) => { const top = Y(q.v!), cross = [running, withStarting].map((p) => Y(p[i].v!)).filter((y) => y > top + 2 && y < top + 30); return <text key={q.x} x={slot * (i + 0.5)} y={(cross.length ? Math.max(...cross) : top) + 19} textAnchor="middle" className="n" style={{ fontSize: small ? 12 : 14, fill: i > n - 3 ? "#fff" : INK }}>{q.say}</text>; })}
+      {exports.map((q, i) => { if (small) return <text key={q.x} x={slot * (i + 0.5)} y={H - 26} textAnchor="middle" className="n" style={{ fontSize: 12 }}>{q.say}</text>; const top = Y(q.v!), cross = [running, withStarting].map((p) => Y(p[i].v!)).filter((y) => y > top + 2 && y < top + 30); return <text key={q.x} x={slot * (i + 0.5)} y={(cross.length ? Math.max(...cross) : top) + 19} textAnchor="middle" className="n" style={{ fontSize: small ? 12 : 14, fill: i > n - 3 ? "#fff" : INK }}>{q.say}</text>; })}
       {[{ p: withStarting, a: "with trains", b: "starting up" }, { p: running, a: "capacity", b: "running" }].map(({ p, a, b }, k) => { const y = Y(p[n - 1].v!) + (k ? 9 : 1); return <g key={a}><text x={slot * n + 6} y={y} className="n" style={{ fontSize: small ? 12.5 : 15 }}>{p[n - 1].say.split(" ")[0]}</text>{small ? null : <><text x={slot * n + 6} y={y + 16}>{a}</text><text x={slot * n + 6} y={y + 31}>{b}</text></>}</g>; })}
       {small ? <><path d={`M0,8h18`} stroke={INK} strokeWidth="2.5" /><text x={24} y={12}>Capacity running</text><path d="M150,8h18" stroke={INK} strokeWidth="1.5" strokeDasharray="4 3" /><text x={174} y={12}>with trains starting up</text></> : <text x={0} y={12} className="b"><tspan>The lines are capacity, the bars exports</tspan></text>}
     </svg></div>
@@ -148,7 +148,7 @@ export function Volume({ exports, running, withStarting }: { exports: Point[]; r
 export function Gap({ dock, home, europe, asia, gapWord, closes, events = [] }: { events?: { at: number; day: string; say: string }[]; dock: Point[]; home: Point[]; europe: Point[]; asia: Point[]; gapWord: string; closes: string }) {
   const [box, W] = useWidth<HTMLDivElement>(1240);
   const [at, setAt] = useState<number | null>(null);
-  const small = W < 640, B = 28 + (events.length ? (small ? 20 : 78) : 0), H = (small ? 352 : 442) + B, T = 14, R = small ? 108 : 176, L = 30, n = europe.length;
+  const small = W < 640, B = 28 + (events.length ? (small ? 22 : 78) : 0), H = (small ? 352 : 442) + B, T = 14, R = small ? 108 : 176, L = 30, n = europe.length;
   const X = (i: number) => L + 8 + ((W - L - R - 8) * i) / (n - 1), Y = (v: number) => T + (H - T - B) * (1 - v / 31);
   const line = (p: Point[]) => p.map((q, i) => (q.v === null ? "" : `${i && p[i - 1].v !== null ? "L" : "M"}${X(i).toFixed(1)},${Y(q.v).toFixed(1)}`)).join("");
   const last = dock.reduce((a, q, i) => (q.v === null ? a : i), 0), from = 2;
@@ -168,7 +168,7 @@ export function Gap({ dock, home, europe, asia, gapWord, closes, events = [] }: 
         {europe.map((q, i) => (small && i % 2 ? null : <text key={q.x} x={X(i)} y={H - B + 21} textAnchor="middle" className={i === at ? "b" : "g"}>{q.x.slice(0, 3)}</text>))}
         {at !== null ? <line x1={X(at)} x2={X(at)} y1={T} y2={H - B} stroke={INK} /> : null}
         {S.slice().reverse().map((s) => <path key={s.name} d={line(s.p)} fill="none" stroke={s.c} strokeWidth={s.w} strokeLinejoin="round" />)}
-        {events.map((q, i) => { const px = X(q.at); return <g key={q.day}><line x1={px} x2={px} y1={H - B - 7} y2={H - B + (small ? 28 : 34)} stroke={INK} />{small ? <text x={px} y={H - 7} textAnchor="middle" className="n b">{i + 1}</text> : <><text x={px} y={H - B + 48} textAnchor="middle" className="b" style={HALO}>{q.day}</text>{wrap(q.say, 17).map((l, m) => <text key={l} x={px} y={H - B + 64 + m * 15} textAnchor="middle" style={{ fontSize: 12.5 }}>{l}</text>)}</>}</g>; })}
+        {events.map((q, i) => { const px = X(q.at); return <g key={q.day}><path d={`M${px},${H - B - 7}V${H - B + 7}M${px},${H - B + 26}v7`} stroke={INK} />{small ? <text x={px} y={H - 3} textAnchor="middle" className="n b">{i + 1}</text> : <><text x={px} y={H - B + 48} textAnchor="middle" className="b" style={HALO}>{q.day}</text>{wrap(q.say, 17).map((l, m) => <text key={l} x={px} y={H - B + 64 + m * 15} textAnchor="middle" style={{ fontSize: 12.5 }}>{l}</text>)}</>}</g>; })}
         {/* the gap, measured on the last month that has both */}
         <line x1={X(last)} x2={X(last)} y1={Y(europe[last].v!) + 5} y2={Y(dock[last].v!) - 5} stroke={INK} />
         <text x={X(last) + (small ? 7 : -9)} y={mid - (small ? 22 : 30)} textAnchor={small ? "start" : "end"} className="s" style={{ fontSize: small ? 13.5 : 18, fontWeight: 640 }}>{gapWord}</text>
@@ -299,10 +299,10 @@ export function Years({ cost, fee, n, words }: { cost: number; fee: number; n: n
   const small = W < 700, S = W / (fee * n), h = small ? 34 : 46, y1 = 24, y2 = y1 + h + 40, x = cost * S, note = wrap(words.cross, small ? 26 : 60), half = Math.ceil(cost / fee);
   return (
     <div ref={box}><svg width={W} height={y2 + h + 30 + note.length * 17 + 14} role="img" aria-label={`USD billion. ${words.cost} ${cost}. ${words.fees} ${n} years of ${fee.toFixed(1)}, ${(fee * n).toFixed(0)} in all. ${words.cross}`}>
-      <text x={0} y={y1 - 9} className="b">{words.cost}</text><rect x={0} y={y1} width={x} height={h} fill={INK} /><text x={x - 10} y={y1 + h / 2 + 8} textAnchor="end" className="n" style={{ fontSize: small ? 20 : 26, fill: "#fff" }}>{cost}</text>
+      <text x={0} y={y1 - 9} className="b">{words.cost}</text><rect x={0} y={y1} width={x} height={h} fill={INK} /><text x={x - 10} y={y1 + h / 2 + 8} textAnchor="end" className="n" style={{ fontSize: small ? 20 : 26, fill: "#fff" }}>{cost.toLocaleString("en-US")}</text>
       {Array.from({ length: n }, (_, i) => <g key={i}><rect x={i * fee * S} y={y2} width={fee * S - 2} height={h} fill={RED} opacity={i < half ? 1 : 0.42} />
         {!small || [0, 4, 9, 14, 19].includes(i) ? <text x={(i + 0.5) * fee * S - 1} y={y2 + h + 17} textAnchor="middle" className="n g" style={{ fontSize: 12 }}>{i + 1}</text> : null}</g>)}
-      {small ? null : <text x={(fee * S - 2) / 2} y={y2 + h / 2 + 5} textAnchor="middle" className="n" style={{ fill: "#fff", fontSize: 14 }}>{fee.toFixed(1)}</text>}
+      {small ? null : <text x={(fee * S - 2) / 2} y={y2 + h / 2 + 5} textAnchor="middle" className="n" style={{ fill: "#fff", fontSize: 14 }}>{fee > 100 ? fee : fee.toFixed(1)}</text>}
       <line x1={x} x2={x} y1={y1 + h} y2={y2 + h} stroke={INK} strokeWidth="1.5" />
       <text x={0} y={y2 - 9} className="b" style={HALO}>{words.fees}</text>
       {note.map((l, i) => <text key={l} x={small ? Math.max(x, 190) : x} textAnchor={small ? "end" : "start"} y={y2 + h + 40 + i * 17}>{l}</text>)}

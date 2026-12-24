@@ -87,3 +87,30 @@ export function readReport(md: string): ReportText {
   }
   return { title: title.replace(/^# /, ""), geography: geo.replace(/^Geography /, ""), written: written.replace(/^written /, ""), count: count.replace(/ sources cited$/, ""), rule, sections, sources };
 }
+
+/** A company's card in a thesis: "#### Name", a line in italics, then its fields. */
+export type Card = { name: string; edge: boolean; tag: string; fields: { k: string; x: string }[] };
+/** A thesis of chain 996's form: "## Page n. Title", cards under "####", and its references as "- S1 | title | address". */
+export function readThesis(md: string): ReportText & { cards: Card[] } {
+  const [top, ...parts] = md.replace(/\r\n/g, "\n").split(/^## /m), [title, meta] = top.trim().split("\n"), [geo, written, count, rule] = meta.split(" | ");
+  const sections: Section[] = [], sources: SourceGroup[] = [], cards: Card[] = [];
+  for (const p of parts) {
+    const at = p.indexOf("\n"), name = p.slice(0, at).trim(), m = /^Page (\d+)\. (.*)$/.exec(name), lines = p.slice(at + 1).split("\n");
+    if (name === "References") {
+      const tables: SourceLine[] = [], pages: SourceLine[] = [];
+      for (const l of lines) { const q = /^- ([ST]\d+) \| (.*)$/.exec(l); if (q) (q[1][0] === "T" ? tables : pages).push({ id: q[1], x: inline(q[2]), plain: q[2].replace(/`/g, "").split(" | ").filter((w) => !/^https?:|^retrieved /.test(w)).join(". ").replace(/ ; method .*$/, "") }); }
+      sources.push({ title: "Tables of the Energy Research Warehouse", lines: tables }, { title: "Pages read", lines: pages }); continue;
+    }
+    const heads = lines.map((l) => l.replace(/^#{3,4} (.*)$/, "**$1**"));
+    sections.push({ n: m ? Number(m[1]) : sections.length + 1, title: m ? m[2] : name.replace(/^Appendix\. /, ""), blocks: blocks(heads) });
+    let edge = false;
+    for (const l of lines) {
+      if (/^### At the edge/.test(l)) edge = true;
+      const h = /^#### (.*)$/.exec(l), last = cards[cards.length - 1];
+      if (h) cards.push({ name: h[1], edge, tag: "", fields: [] });
+      else if (last && /^\*.*\*$/.test(l) && !last.tag) last.tag = l.slice(1, -1);
+      else if (last && l.startsWith("- **")) for (const f of l.slice(2).split(/ (?=\*\*[A-Z])/)) { const q = /^\*\*([^*]+)\.\*\* (.*)$/.exec(f); if (q) last.fields.push({ k: q[1], x: q[2] }); }
+    }
+  }
+  return { title: title.replace(/^# /, ""), geography: geo.replace(/^Geography /, ""), written: written.replace(/^written /, ""), count: count.replace(/ sources cited$/, ""), rule, sections, sources, cards };
+}

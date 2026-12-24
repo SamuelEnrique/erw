@@ -1,0 +1,2033 @@
+{
+ "about": "The data files of the geothermal thesis, version 1 (docs/state/c996/thesis/charts/), row for row, written by docs/state/c1002/tools/geo_import.mjs.",
+ "additions_annual": [
+  {
+   "year": 2001,
+   "added_nameplate_mw": 0,
+   "units": 0,
+   "table": "T1"
+  },
+  {
+   "year": 2002,
+   "added_nameplate_mw": 7.3,
+   "units": 2,
+   "table": "T1"
+  },
+  {
+   "year": 2003,
+   "added_nameplate_mw": 24,
+   "units": 2,
+   "table": "T1"
+  },
+  {
+   "year": 2004,
+   "added_nameplate_mw": 0,
+   "units": 0,
+   "table": "T1"
+  },
+  {
+   "year": 2005,
+   "added_nameplate_mw": 26,
+   "units": 2,
+   "table": "T1"
+  },
+  {
+   "year": 2006,
+   "added_nameplate_mw": 52.5,
+   "units": 5,
+   "table": "T1"
+  },
+  {
+   "year": 2007,
+   "added_nameplate_mw": 51,
+   "units": 5,
+   "table": "T1"
+  },
+  {
+   "year": 2008,
+   "added_nameplate_mw": 64,
+   "units": 4,
+   "table": "T1"
+  },
+  {
+   "year": 2009,
+   "added_nameplate_mw": 209.8,
+   "units": 15,
+   "table": "T1"
+  },
+  {
+   "year": 2010,
+   "added_nameplate_mw": 23.5,
+   "units": 2,
+   "table": "T1"
+  },
+  {
+   "year": 2011,
+   "added_nameplate_mw": 6.8,
+   "units": 5,
+   "table": "T1"
+  },
+  {
+   "year": 2012,
+   "added_nameplate_mw": 206,
+   "units": 13,
+   "table": "T1"
+  },
+  {
+   "year": 2013,
+   "added_nameplate_mw": 91,
+   "units": 10,
+   "table": "T1"
+  },
+  {
+   "year": 2014,
+   "added_nameplate_mw": 20,
+   "units": 1,
+   "table": "T1"
+  },
+  {
+   "year": 2015,
+   "added_nameplate_mw": 71.7,
+   "units": 5,
+   "table": "T1"
+  },
+  {
+   "year": 2016,
+   "added_nameplate_mw": 0,
+   "units": 0,
+   "table": "T1"
+  },
+  {
+   "year": 2017,
+   "added_nameplate_mw": 37,
+   "units": 1,
+   "table": "T1"
+  },
+  {
+   "year": 2018,
+   "added_nameplate_mw": 161.2,
+   "units": 11,
+   "table": "T1"
+  },
+  {
+   "year": 2019,
+   "added_nameplate_mw": 26,
+   "units": 1,
+   "table": "T1"
+  },
+  {
+   "year": 2020,
+   "added_nameplate_mw": 47.6,
+   "units": 3,
+   "table": "T1"
+  },
+  {
+   "year": 2021,
+   "added_nameplate_mw": 24.8,
+   "units": 1,
+   "table": "T1"
+  },
+  {
+   "year": 2022,
+   "added_nameplate_mw": 134.3,
+   "units": 9,
+   "table": "T1"
+  },
+  {
+   "year": 2023,
+   "added_nameplate_mw": 116.5,
+   "units": 5,
+   "table": "T1"
+  },
+  {
+   "year": 2024,
+   "added_nameplate_mw": 29.2,
+   "units": 2,
+   "table": "T1"
+  },
+  {
+   "year": 2025,
+   "added_nameplate_mw": 23,
+   "units": 2,
+   "table": "T1"
+  },
+  {
+   "year": "2026 to November",
+   "added_nameplate_mw": 43,
+   "units": 1,
+   "table": "T4"
+  }
+ ],
+ "beliefs_table": [
+  {
+   "belief": "An engineered reservoir holds its heat and its water for a contract's life",
+   "what_would_settle_it": "Fervo's reports on its first blocks through 2027"
+  },
+  {
+   "belief": "The cost of a kilowatt falls from about USD 7,000 to USD 5,500 by 2028",
+   "what_would_settle_it": "the cost Fervo reports for the eight blocks that serve Google, due in 2028"
+  },
+  {
+   "belief": "Buyers pay a premium for firm power, for 15 years",
+   "what_would_settle_it": "a published contract price, or Google's answer on the option of about 600 MW"
+  },
+  {
+   "belief": "Wires arrive when the plant does",
+   "what_would_settle_it": "first power to Google in the middle of 2028"
+  },
+  {
+   "belief": "Hotter rock gives more power a well",
+   "what_would_settle_it": "Mazama's power demonstration in 2027"
+  },
+  {
+   "belief": "The value collects in the developer, not the toolmaker",
+   "what_would_settle_it": "the first sale of a toolmaker in the niche, or a developer's first profit"
+  },
+  {
+   "belief": "Federal support outlasts the build",
+   "what_would_settle_it": "the closing of the loan to Fervo; 30 September 2027"
+  },
+  {
+   "belief": "There is an exit after Fervo's",
+   "what_would_settle_it": "16 January 2027, the deadline of the shell that would list Controlled Thermal Resources"
+  }
+ ],
+ "capital_category": [
+  {
+   "category": "listed shares",
+   "who": "Fervo Energy, initial public offering",
+   "usd_million": 2173.5,
+   "date": "2026-05-14",
+   "where_it_stands": "completed; gross",
+   "source": "S202",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "project debt",
+   "who": "Fervo Energy, credit facility for Cape Station Phase I",
+   "usd_million": 421.4,
+   "date": "2026-03-06",
+   "where_it_stands": "at its commitment; USD 287.5 million outstanding on 30 September 2026",
+   "source": "S201, S202",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "project debt",
+   "who": "Zanskar, development capital facility",
+   "usd_million": 40,
+   "date": "2026-04-16",
+   "where_it_stands": "closed; structured to grow to USD 100 million",
+   "source": "S234",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "venture rounds",
+   "who": "Sage Geosystems, Series B",
+   "usd_million": 97,
+   "date": "2026-01-21",
+   "where_it_stands": "the page says over USD 97 million",
+   "source": "S209",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "venture rounds",
+   "who": "Zanskar, Series C",
+   "usd_million": 115,
+   "date": "2026-01",
+   "where_it_stands": "closed",
+   "source": "S234",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "venture rounds",
+   "who": "Quaise Energy, Series B, the part of one investor",
+   "usd_million": 35,
+   "date": "2026-08-27",
+   "where_it_stands": "the whole round's sum is not on an open page",
+   "source": "S218",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "venture rounds",
+   "who": "Mazama Energy, new capital with a Series B",
+   "usd_million": 135,
+   "date": "2026-09-17",
+   "where_it_stands": "the Series B alone is not stated",
+   "source": "S214",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "venture rounds",
+   "who": "Bedrock Energy, financing (heat for buildings)",
+   "usd_million": 24,
+   "date": "2026-11-16",
+   "where_it_stands": "closed",
+   "source": "S263",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "Form D offerings",
+   "who": "Hephae Energy Technology, less converted SAFEs",
+   "usd_million": 11.5,
+   "date": "2026-06-30",
+   "where_it_stands": "first sale; USD 17.8 million sold, USD 6.3 million of it converted SAFEs",
+   "source": "S259",
+   "in_niche_total": "yes"
+  },
+  {
+   "category": "federal commitment, not closed",
+   "who": "Department of Energy to Fervo Energy, a loan of up to this sum",
+   "usd_million": 4800,
+   "date": "2026-12-16",
+   "where_it_stands": "conditional; not closed",
+   "source": "S1, S2",
+   "in_niche_total": "no"
+  },
+  {
+   "category": "grants and awards",
+   "who": "Department of Energy, 21 projects selected, up to this sum for the first budget period",
+   "usd_million": 99,
+   "date": "2026-09-21",
+   "where_it_stands": "selections, not awards",
+   "source": "S27",
+   "in_niche_total": "no"
+  },
+  {
+   "category": "convertible debt",
+   "who": "Controlled Thermal Resources, notes held by strategic investors",
+   "usd_million": 245,
+   "date": "2026-10-01",
+   "where_it_stands": "the date is the release's; expected to convert when its merger closes",
+   "source": "S280",
+   "in_niche_total": "no"
+  },
+  {
+   "category": "incumbent, outside the niche",
+   "who": "Ormat Technologies, convertible notes due 2031",
+   "usd_million": 1000,
+   "date": "2026-03-20",
+   "where_it_stands": "completed",
+   "source": "S47",
+   "in_niche_total": "no"
+  },
+  {
+   "category": "incumbent, outside the niche",
+   "who": "Ormat Technologies, 7,117,438 shares at USD 84.30",
+   "usd_million": 600,
+   "date": "2026-12-08",
+   "where_it_stands": "priced",
+   "source": "S3",
+   "in_niche_total": "no"
+  }
+ ],
+ "contracts_buyers": [
+  {
+   "seller": "Fervo Energy",
+   "buyer": "Google",
+   "mw": 396,
+   "term": "15 years",
+   "what_it_is": "power contract, take-or-pay, signed 26 August 2026",
+   "where_it_stands": "eight blocks under construction; first power expected in the middle of 2028",
+   "source": "S14, S202",
+   "in_niche_sum": "yes"
+  },
+  {
+   "seller": "Fervo Energy",
+   "buyer": "Shell, Southern California Edison, NV Energy for Google, Clean Power Alliance and others",
+   "mw": 658,
+   "term": "15 years on average",
+   "what_it_is": "power contracts signed before the Google contract",
+   "where_it_stands": "33 MW delivering since 30 September 2026; timing of some Phase II contracts under renegotiation",
+   "source": "S14, S201, S202",
+   "in_niche_sum": "yes"
+  },
+  {
+   "seller": "Zanskar",
+   "buyer": "NV Energy, for Amazon's data centers",
+   "mw": 100,
+   "term": "not given on the pages open to us",
+   "what_it_is": "power that Amazon and NV Energy say they are adding",
+   "where_it_stands": "NV Energy's agreements with large customers wait for Nevada's commission",
+   "source": "S235, S42",
+   "in_niche_sum": "yes"
+  },
+  {
+   "seller": "Quaise Energy",
+   "buyer": "Google",
+   "mw": 50,
+   "term": "not published",
+   "what_it_is": "power contract, from as early as 2030",
+   "where_it_stands": "a rig was drilling at Project Obsidian in August 2026",
+   "source": "S144, S218",
+   "in_niche_sum": "yes"
+  },
+  {
+   "seller": "XGS Energy",
+   "buyer": "Meta",
+   "mw": 150,
+   "term": "not given",
+   "what_it_is": "agreement to develop, two phases, fully operational by 2030",
+   "where_it_stands": "development under way in early 2026",
+   "source": "S212, S211",
+   "in_niche_sum": "no"
+  },
+  {
+   "seller": "Sage Geosystems",
+   "buyer": "Meta",
+   "mw": 150,
+   "term": "not given",
+   "what_it_is": "partnership for up to 150 MW",
+   "where_it_stands": "first plant, with Ormat in Nevada, to be completed in 2027",
+   "source": "S136, S208",
+   "in_niche_sum": "no"
+  },
+  {
+   "seller": "Fervo Energy",
+   "buyer": "Google",
+   "mw": 600,
+   "term": "not given",
+   "what_it_is": "an option Fervo will offer, about 600 MW",
+   "where_it_stands": "not a contract",
+   "source": "S14",
+   "in_niche_sum": "no"
+  },
+  {
+   "seller": "Rodatherm Energy",
+   "buyer": "Fulcrum Point Holdings",
+   "mw": 10,
+   "term": "not given",
+   "what_it_is": "memorandum of understanding, 10 MW at first",
+   "where_it_stands": "pilot loop running; power slated for the first quarter of 2027",
+   "source": "S227",
+   "in_niche_sum": "no"
+  },
+  {
+   "seller": "Ormat Technologies (incumbent)",
+   "buyer": "NV Energy, for Google",
+   "mw": 150,
+   "term": "15 years after the last project",
+   "what_it_is": "portfolio agreement for up to 150 MW",
+   "where_it_stands": "needs Nevada's commission",
+   "source": "S50",
+   "in_niche_sum": "no"
+  }
+ ],
+ "cost_kw": [
+  {
+   "what": "Fervo, GeoBlocks 1 to 3, expected total cost",
+   "usd_per_kw": 7000,
+   "basis": "reported 9 November 2026",
+   "source": "S14",
+   "modelled_cost_usd_per_mwh": "",
+   "modelled_fixed_operating_cost_usd_per_kw_year": ""
+  },
+  {
+   "what": "Fervo, the eight blocks for Google",
+   "usd_per_kw": 5500,
+   "basis": "a target",
+   "source": "S14",
+   "modelled_cost_usd_per_mwh": "",
+   "modelled_fixed_operating_cost_usd_per_kw_year": ""
+  },
+  {
+   "what": "Fervo, long term",
+   "usd_per_kw": 3000,
+   "basis": "a target",
+   "source": "S14",
+   "modelled_cost_usd_per_mwh": "",
+   "modelled_fixed_operating_cost_usd_per_kw_year": ""
+  },
+  {
+   "what": "NLR baseline 2026, conventional flash plant",
+   "usd_per_kw": 6943,
+   "basis": "modelled, moderate case, dollars of 2023, no tax credit",
+   "source": "T3",
+   "modelled_cost_usd_per_mwh": 64.1,
+   "modelled_fixed_operating_cost_usd_per_kw_year": 121.2
+  },
+  {
+   "what": "NLR baseline 2026, near-field enhanced binary plant",
+   "usd_per_kw": 10962,
+   "basis": "modelled, moderate case, dollars of 2023, no tax credit",
+   "source": "T3",
+   "modelled_cost_usd_per_mwh": 113.7,
+   "modelled_fixed_operating_cost_usd_per_kw_year": 189.9
+  },
+  {
+   "what": "NLR baseline 2026, deep enhanced binary plant",
+   "usd_per_kw": 13544,
+   "basis": "modelled, moderate case, dollars of 2023, no tax credit",
+   "source": "T3",
+   "modelled_cost_usd_per_mwh": 136,
+   "modelled_fixed_operating_cost_usd_per_kw_year": 203.2
+  },
+  {
+   "what": "NLR baseline, lowest geothermal capital cost in any case and year to 2060 (deepegsflash, 2060)",
+   "usd_per_kw": 3834,
+   "basis": "modelled, advanced case, dollars of 2023",
+   "source": "T3",
+   "modelled_cost_usd_per_mwh": "",
+   "modelled_fixed_operating_cost_usd_per_kw_year": ""
+  }
+ ],
+ "fervo_shareprice": [
+  {
+   "series_or_price": "Series A",
+   "when": "not given in the passage read",
+   "issue_price_usd": 0.77,
+   "price_on_listed_share_basis_usd": 1.07,
+   "carrying_value_usd_thousand": 11250,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series A-1",
+   "when": "not given in the passage read",
+   "issue_price_usd": 0.05,
+   "price_on_listed_share_basis_usd": 0.07,
+   "carrying_value_usd_thousand": 1897,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series B",
+   "when": "not given in the passage read",
+   "issue_price_usd": 1.15,
+   "price_on_listed_share_basis_usd": 1.6,
+   "carrying_value_usd_thousand": 28324,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series C-1",
+   "when": "not given in the passage read",
+   "issue_price_usd": 2.53,
+   "price_on_listed_share_basis_usd": 3.52,
+   "carrying_value_usd_thousand": 110100,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series C-2",
+   "when": "not given in the passage read",
+   "issue_price_usd": 2.03,
+   "price_on_listed_share_basis_usd": 2.82,
+   "carrying_value_usd_thousand": 12665,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series C-3",
+   "when": "not given in the passage read",
+   "issue_price_usd": 1.69,
+   "price_on_listed_share_basis_usd": 2.35,
+   "carrying_value_usd_thousand": 18021,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series D-1",
+   "when": "February 2024",
+   "issue_price_usd": 2.53,
+   "price_on_listed_share_basis_usd": 3.52,
+   "carrying_value_usd_thousand": 232753,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series D-2",
+   "when": "February 2024",
+   "issue_price_usd": 2.15,
+   "price_on_listed_share_basis_usd": 2.99,
+   "carrying_value_usd_thousand": 12025,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series D-3",
+   "when": "December 2024",
+   "issue_price_usd": 5.28,
+   "price_on_listed_share_basis_usd": 7.34,
+   "carrying_value_usd_thousand": 133873,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series D-4",
+   "when": "not given in the passage read",
+   "issue_price_usd": 4.49,
+   "price_on_listed_share_basis_usd": 6.24,
+   "carrying_value_usd_thousand": 592,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "Series E-1",
+   "when": "December 2025",
+   "issue_price_usd": 8.17,
+   "price_on_listed_share_basis_usd": 11.36,
+   "carrying_value_usd_thousand": 461442,
+   "source": "S201"
+  },
+  {
+   "series_or_price": "offering price",
+   "when": "2026-05-14",
+   "issue_price_usd": "",
+   "price_on_listed_share_basis_usd": 27,
+   "carrying_value_usd_thousand": "",
+   "source": "S202"
+  },
+  {
+   "series_or_price": "lowest close",
+   "when": "2026-11-05",
+   "issue_price_usd": "",
+   "price_on_listed_share_basis_usd": 7.79,
+   "carrying_value_usd_thousand": "",
+   "source": "S106"
+  },
+  {
+   "series_or_price": "close",
+   "when": "2026-12-23",
+   "issue_price_usd": "",
+   "price_on_listed_share_basis_usd": 17.64,
+   "carrying_value_usd_thousand": "",
+   "source": "S106"
+  }
+ ],
+ "fleet_operators": [
+  {
+   "operator": "Geysers Power Co LLC",
+   "net_summer_mw": 812,
+   "units": 17
+  },
+  {
+   "operator": "Ormat Nevada Inc",
+   "net_summer_mw": 515.4,
+   "units": 49
+  },
+  {
+   "operator": "CalEnergy Operating Corporation",
+   "net_summer_mw": 354.1,
+   "units": 13
+  },
+  {
+   "operator": "Coso Operating Co LLC",
+   "net_summer_mw": 229.3,
+   "units": 9
+  },
+  {
+   "operator": "Northern California Power Agny",
+   "net_summer_mw": 125,
+   "units": 4
+  },
+  {
+   "operator": "ORCAL Geothermal, Inc",
+   "net_summer_mw": 115.6,
+   "units": 9
+  },
+  {
+   "operator": "Hudson Ranch Power I LLC",
+   "net_summer_mw": 49.9,
+   "units": 1
+  },
+  {
+   "operator": "Puna Geothermal Venture",
+   "net_summer_mw": 43,
+   "units": 12
+  },
+  {
+   "operator": "Tungsten Mountain",
+   "net_summer_mw": 41.4,
+   "units": 2
+  },
+  {
+   "operator": "Ormat Stillwater LLC",
+   "net_summer_mw": 40.4,
+   "units": 4
+  },
+  {
+   "operator": "PacifiCorp",
+   "net_summer_mw": 31.7,
+   "units": 2
+  },
+  {
+   "operator": "NGP Blue Mountain I LLC",
+   "net_summer_mw": 30,
+   "units": 3
+  },
+  {
+   "operator": "Cape HoldCo LLC",
+   "net_summer_mw": 30,
+   "units": 1
+  },
+  {
+   "operator": "Patua Acquisition Company, LLC",
+   "net_summer_mw": 30,
+   "units": 3
+  },
+  {
+   "operator": "CD4",
+   "net_summer_mw": 29.6,
+   "units": 1
+  },
+  {
+   "operator": "US Geothermal Inc.",
+   "net_summer_mw": 28.4,
+   "units": 4
+  },
+  {
+   "operator": "Steamboat Development Corp",
+   "net_summer_mw": 27.6,
+   "units": 4
+  },
+  {
+   "operator": "Ormat Cove Fort LLC",
+   "net_summer_mw": 25,
+   "units": 2
+  },
+  {
+   "operator": "Star Peak Geothermal LLC.",
+   "net_summer_mw": 21.9,
+   "units": 5
+  },
+  {
+   "operator": "North Valley",
+   "net_summer_mw": 21,
+   "units": 1
+  },
+  {
+   "operator": "Ormat Salt Wells LLC",
+   "net_summer_mw": 20.2,
+   "units": 2
+  },
+  {
+   "operator": "AMOR IX, LLC",
+   "net_summer_mw": 20,
+   "units": 1
+  },
+  {
+   "operator": "Thermo No 1 BE 01 LLC",
+   "net_summer_mw": 14,
+   "units": 1
+  },
+  {
+   "operator": "ORNI 47, LLC",
+   "net_summer_mw": 13.3,
+   "units": 1
+  },
+  {
+   "operator": "ORNI 37 LLC",
+   "net_summer_mw": 13.3,
+   "units": 1
+  },
+  {
+   "operator": "Mayacma Geothermal",
+   "net_summer_mw": 9,
+   "units": 1
+  },
+  {
+   "operator": "Lightning Dock Geothermal HI-01, LLC",
+   "net_summer_mw": 8.6,
+   "units": 5
+  },
+  {
+   "operator": "Open Mountain Energy LLC.",
+   "net_summer_mw": 6.4,
+   "units": 4
+  },
+  {
+   "operator": "USG Nevada LLC",
+   "net_summer_mw": 6,
+   "units": 1
+  },
+  {
+   "operator": "Surprise Valley Electrification",
+   "net_summer_mw": 1.8,
+   "units": 1
+  }
+ ],
+ "fleet_states": [
+  {
+   "state": "CA",
+   "net_summer_mw": 1877.9,
+   "units": 76
+  },
+  {
+   "state": "NV",
+   "net_summer_mw": 653.5,
+   "units": 60
+  },
+  {
+   "state": "UT",
+   "net_summer_mw": 100.7,
+   "units": 6
+  },
+  {
+   "state": "HI",
+   "net_summer_mw": 43,
+   "units": 12
+  },
+  {
+   "state": "OR",
+   "net_summer_mw": 19.5,
+   "units": 4
+  },
+  {
+   "state": "ID",
+   "net_summer_mw": 10.7,
+   "units": 1
+  },
+  {
+   "state": "NM",
+   "net_summer_mw": 8.6,
+   "units": 5
+  }
+ ],
+ "investors_multi": [
+  {
+   "investor": "US Department of Energy",
+   "companies": 6,
+   "rounds_or_awards": 6,
+   "which_companies": "Ozark Integrated Circuits; 400C Energy; Gradient Geothermal; Geothermix; ICE Thermal Harvesting; Darcy Solutions",
+   "which_rounds": "Ozark Integrated Circuits 2024-09-03 (grant or award); 400C Energy 2026-09-22 (grant or award); Gradient Geothermal 2022-01-12 (grant or award); Geothermix 2022-01-12 (grant or award); ICE Thermal Harvesting 2022-01-12 (grant or award); Darcy Solutions 2024 (grant or award)",
+   "kind_of_money": "a government",
+   "sources": "S215, S250, S258, S273, S277"
+  },
+  {
+   "investor": "Nabors Industries",
+   "companies": 4,
+   "rounds_or_awards": 4,
+   "which_companies": "Ignis Energy; GA Drilling; Quaise Energy; Sage Geosystems",
+   "which_rounds": "Ignis Energy 2025-06-10 (venture equity); GA Drilling 2022-03-30 (strategic investment); Quaise Energy 2026-08-27 (venture equity); Sage Geosystems 2021-06-24 (venture equity)",
+   "kind_of_money": "a listed drilling contractor (NYSE: NBR)",
+   "sources": "S206, S218, S240, S293"
+  },
+  {
+   "investor": "Grantham Foundation",
+   "companies": 3,
+   "rounds_or_awards": 3,
+   "which_companies": "Zanskar; Eden GeoPower; Rodatherm Energy",
+   "which_rounds": "Zanskar 2022-08-26 (venture equity); Eden GeoPower 2023-10 (venture equity); Rodatherm Energy 2025-09-17 (venture equity)",
+   "kind_of_money": "a foundation, by its name; no page of its own was read",
+   "sources": "S228, S233, S243"
+  },
+  {
+   "investor": "ARPA-E",
+   "companies": 2,
+   "rounds_or_awards": 4,
+   "which_companies": "Eden GeoPower; Quidnet Energy",
+   "which_rounds": "Eden GeoPower 2022-05-25 (grant or award); Eden GeoPower 2022-11 (grant or award); Eden GeoPower 2024-02 (grant or award); Quidnet Energy 2022-11-29 (grant or award)",
+   "kind_of_money": "a government agency for advanced energy research",
+   "sources": "S242, S244, S245, S298"
+  },
+  {
+   "investor": "Aligned Climate Capital",
+   "companies": 2,
+   "rounds_or_awards": 2,
+   "which_companies": "XGS Energy; Darcy Solutions",
+   "which_rounds": "XGS Energy 2025-02 (initial investment); Darcy Solutions undated (Series B, co-lead (the company's release carries no date))",
+   "kind_of_money": "an investor with a portfolio page of its own; kind not stated there",
+   "sources": "S210, S272"
+  },
+  {
+   "investor": "Centaurus Capital",
+   "companies": 2,
+   "rounds_or_awards": 2,
+   "which_companies": "Fervo Energy; Mazama Energy",
+   "which_rounds": "Fervo Energy 2025 (project finance); Mazama Energy 2026-09-17 (venture equity)",
+   "kind_of_money": "an investment firm founded by John Arnold",
+   "sources": "S201, S214"
+  },
+  {
+   "investor": "Helmerich & Payne",
+   "companies": 2,
+   "rounds_or_awards": 2,
+   "which_companies": "Eden GeoPower; GreenFire Energy",
+   "which_rounds": "Eden GeoPower 2023-10 (venture equity); GreenFire Energy 2022-05-03 (strategic investment)",
+   "kind_of_money": "an oilfield services provider, as Fervo's prospectus calls it",
+   "sources": "S201, S230, S243"
+  },
+  {
+   "investor": "Safar Partners",
+   "companies": 2,
+   "rounds_or_awards": 2,
+   "which_companies": "Zanskar; Quaise Energy",
+   "which_rounds": "Zanskar 2022-08-26 (venture equity); Quaise Energy 2024-03-12 (venture equity)",
+   "kind_of_money": "not stated on the pages read; its own site could not be read",
+   "sources": "S216, S233"
+  },
+  {
+   "investor": "TechEnergy Ventures",
+   "companies": 2,
+   "rounds_or_awards": 2,
+   "which_companies": "Eden GeoPower; Rodatherm Energy",
+   "which_rounds": "Eden GeoPower 2023-10 (venture equity); Rodatherm Energy 2025-09-17 (venture equity)",
+   "kind_of_money": "not stated on the pages read",
+   "sources": "S228, S243"
+  }
+ ],
+ "map_segments": [
+  {
+   "company": "Zanskar",
+   "segment": "Find the resource",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Ignis Energy",
+   "segment": "Find the resource",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "TLS Geothermics",
+   "segment": "Find the resource",
+   "scope": "edge",
+   "why_at_the_edge": "French parent; rounds in euros; hidden hydrothermal targets"
+  },
+  {
+   "company": "GA Drilling",
+   "segment": "Drill and measure",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Hephae Energy Technology",
+   "segment": "Drill and measure",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Eden GeoPower",
+   "segment": "Drill and measure",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Ozark Integrated Circuits",
+   "segment": "Drill and measure",
+   "scope": "edge",
+   "why_at_the_edge": "grants only; no venture round on an open page"
+  },
+  {
+   "company": "Teverra",
+   "segment": "Drill and measure",
+   "scope": "edge",
+   "why_at_the_edge": "grants and contracts only; no venture round on an open page"
+  },
+  {
+   "company": "Fervo Energy",
+   "segment": "Build and run the wells: enhanced",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "400C Energy",
+   "segment": "Build and run the wells: enhanced",
+   "scope": "edge",
+   "why_at_the_edge": "a federal selection only; no round on an open page"
+  },
+  {
+   "company": "AlterG Resources",
+   "segment": "Build and run the wells: enhanced",
+   "scope": "edge",
+   "why_at_the_edge": "a federal selection only; no investor named on an open page"
+  },
+  {
+   "company": "Mazama Energy",
+   "segment": "Build and run the wells: superhot",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Quaise Energy",
+   "segment": "Build and run the wells: superhot",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "XGS Energy",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Eavor Technologies",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Rodatherm Energy",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "GreenFire Energy",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Critical Energy",
+   "segment": "Convert and store",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Sage Geosystems",
+   "segment": "Convert and store",
+   "scope": "core",
+   "why_at_the_edge": ""
+  },
+  {
+   "company": "Quidnet Energy",
+   "segment": "Convert and store",
+   "scope": "edge",
+   "why_at_the_edge": "stores pressure, not heat; Hunt Consolidated has acquired its technology"
+  },
+  {
+   "company": "Gradient Geothermal",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "why_at_the_edge": "a federal selection only; no venture round on an open page"
+  },
+  {
+   "company": "Geothermix",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "why_at_the_edge": "a federal selection only; no site of its own found"
+  },
+  {
+   "company": "ICE Thermal Harvesting",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "why_at_the_edge": "no item on its news page after October 2023"
+  },
+  {
+   "company": "CeraPhi Energy",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "why_at_the_edge": "British; US work is unnamed consulting"
+  },
+  {
+   "company": "Controlled Thermal Resources",
+   "segment": "Minerals beside power",
+   "scope": "edge",
+   "why_at_the_edge": "a hydrothermal field; lithium beside power"
+  },
+  {
+   "company": "Bedrock Energy",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "why_at_the_edge": "ground-source heat, not power"
+  },
+  {
+   "company": "Dandelion Energy",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "why_at_the_edge": "ground-source heat, not power"
+  },
+  {
+   "company": "Darcy Solutions",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "why_at_the_edge": "ground-source heat, not power"
+  },
+  {
+   "company": "Dig Energy",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "why_at_the_edge": "ground-source heat, not power"
+  }
+ ],
+ "niche_scoreboard": [
+  {
+   "what": "companies in the thesis",
+   "value": 29,
+   "unit": "count",
+   "source": "the checked startup records"
+  },
+  {
+   "what": "of them core",
+   "value": 14,
+   "unit": "count",
+   "source": "charts/geothermal_2026_map_segments.csv"
+  },
+  {
+   "what": "venture equity rounds with a sum in USD",
+   "value": 1423.4,
+   "unit": "USD million",
+   "source": "charts/geothermal_2026_rounds_class.csv"
+  },
+  {
+   "what": "of it Fervo Energy",
+   "value": 830.3,
+   "unit": "USD million",
+   "source": "charts/geothermal_2026_rounds_class.csv"
+  },
+  {
+   "what": "raised or committed in the twelve months, the niche",
+   "value": 3052.4,
+   "unit": "USD million",
+   "source": "charts/geothermal_2026_capital_category.csv"
+  },
+  {
+   "what": "contracted to named buyers, the niche",
+   "value": 1204,
+   "unit": "MW",
+   "source": "charts/geothermal_2026_contracts_buyers.csv"
+  },
+  {
+   "what": "in operation at Fervo Energy",
+   "value": 36,
+   "unit": "MW",
+   "source": "S14"
+  },
+  {
+   "what": "built in the United States, 2001 to 2025",
+   "value": 1453.2,
+   "unit": "MW nameplate",
+   "source": "T1"
+  },
+  {
+   "what": "cost of the first blocks",
+   "value": 7000,
+   "unit": "USD per kW",
+   "source": "S14"
+  }
+ ],
+ "open_dates": [
+  {
+   "date": "2027-01-01",
+   "question": "Do GeoBlocks 2 and 3 of Cape Station reach commercial operation by the date in their contract?",
+   "source": "S14"
+  },
+  {
+   "date": "2027-01-16",
+   "question": "Does Plum Acquisition Corp. IV merge with Controlled Thermal Resources or extend its deadline?",
+   "source": "S138"
+  },
+  {
+   "date": "2027-03-31",
+   "question": "Does Rodatherm's pilot near Milford make power in the first quarter of 2027?",
+   "source": "S227"
+  },
+  {
+   "date": "2027-03-31",
+   "question": "What does Nevada's commission decide on the agreements behind Zanskar's 100 MW and Ormat's up to 150 MW?",
+   "source": "S42, S51"
+  },
+  {
+   "date": "2027-09-30",
+   "question": "Does Fervo elect the expansion's part of the federal loan by the date set, and does the loan close?",
+   "source": "S148"
+  },
+  {
+   "date": "2027-12-31",
+   "question": "Does Mazama's Project Ceres demonstrate power in 2027, and does Sage's plant with Ormat in Nevada finish?",
+   "source": "S214, S208"
+  },
+  {
+   "date": "2028-06-30",
+   "question": "Does first power reach Google from Cape Station in the middle of 2028, with transmission for all 396 MW?",
+   "source": "S14, S202"
+  },
+  {
+   "date": "2029-03-31",
+   "question": "Does Controlled Thermal Resources' 50 MW Stage 1 reach commercial operation in the first quarter of 2029?",
+   "source": "S278"
+  },
+  {
+   "date": "2030-12-31",
+   "question": "Do Quaise's 50 MW, Zanskar's 100 MW and XGS Energy's 150 MW stand by 2030?",
+   "source": "S144, S235, S212"
+  }
+ ],
+ "origins_place": [
+  {
+   "company": "Zanskar",
+   "scope": "core",
+   "place": "Salt Lake City, Utah",
+   "place_group": "Utah",
+   "founded": "2018",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Ignis Energy",
+   "scope": "core",
+   "place": "Houston, Texas",
+   "place_group": "Texas",
+   "founded": "2021",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "TLS Geothermics",
+   "scope": "edge",
+   "place": "Reno, Nevada (US subsidiary of a French company)",
+   "place_group": "one company in the state",
+   "founded": "2012",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "GA Drilling",
+   "scope": "core",
+   "place": "Bratislava, Slovakia",
+   "place_group": "outside the US",
+   "founded": "2008",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Hephae Energy Technology",
+   "scope": "core",
+   "place": "Spring, Texas",
+   "place_group": "Texas",
+   "founded": "2020",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Eden GeoPower",
+   "scope": "core",
+   "place": "Somerville, Massachusetts",
+   "place_group": "one company in the state",
+   "founded": "2017",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Ozark Integrated Circuits",
+   "scope": "edge",
+   "place": "Fayetteville, Arkansas",
+   "place_group": "one company in the state",
+   "founded": "2011",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Teverra",
+   "scope": "edge",
+   "place": "Atlanta",
+   "place_group": "one company in the state",
+   "founded": "",
+   "came_out_of": "formerly named Petrolern",
+   "source_of_origin": "S248"
+  },
+  {
+   "company": "Fervo Energy",
+   "scope": "core",
+   "place": "Houston, Texas",
+   "place_group": "Texas",
+   "founded": "2017",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "400C Energy",
+   "scope": "edge",
+   "place": "Denver, Colorado",
+   "place_group": "Colorado",
+   "founded": "",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "AlterG Resources",
+   "scope": "edge",
+   "place": "Salt Lake City, Utah",
+   "place_group": "Utah",
+   "founded": "",
+   "came_out_of": "a team drawn from oil and gas, geothermal development and capital formation",
+   "source_of_origin": "S303"
+  },
+  {
+   "company": "Mazama Energy",
+   "scope": "core",
+   "place": "not given",
+   "place_group": "not given",
+   "founded": "",
+   "came_out_of": "incubated by Khosla Ventures",
+   "source_of_origin": "S213"
+  },
+  {
+   "company": "Quaise Energy",
+   "scope": "core",
+   "place": "Houston, Texas",
+   "place_group": "Texas",
+   "founded": "2018",
+   "came_out_of": "spun out of the MIT Plasma Science and Fusion Center",
+   "source_of_origin": "S216"
+  },
+  {
+   "company": "XGS Energy",
+   "scope": "core",
+   "place": "Palo Alto, California",
+   "place_group": "California",
+   "founded": "",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Eavor Technologies",
+   "scope": "core",
+   "place": "Calgary, Alberta, Canada",
+   "place_group": "outside the US",
+   "founded": "2017",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Rodatherm Energy",
+   "scope": "core",
+   "place": "Calgary, Alberta, and Salt Lake City, Utah",
+   "place_group": "two countries",
+   "founded": "",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "GreenFire Energy",
+   "scope": "core",
+   "place": "Oklahoma City, Oklahoma",
+   "place_group": "one company in the state",
+   "founded": "2014",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Critical Energy",
+   "scope": "core",
+   "place": "not given",
+   "place_group": "not given",
+   "founded": "2024",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Sage Geosystems",
+   "scope": "core",
+   "place": "Houston, Texas",
+   "place_group": "Texas",
+   "founded": "2020",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Quidnet Energy",
+   "scope": "edge",
+   "place": "Houston, Texas",
+   "place_group": "Texas",
+   "founded": "",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Gradient Geothermal",
+   "scope": "edge",
+   "place": "Denver, Colorado",
+   "place_group": "Colorado",
+   "founded": "",
+   "came_out_of": "formed from Transitional Energy and X Machina Sustainable Technologies",
+   "source_of_origin": "S276"
+  },
+  {
+   "company": "Geothermix",
+   "scope": "edge",
+   "place": "Austin, Texas",
+   "place_group": "Texas",
+   "founded": "",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "ICE Thermal Harvesting",
+   "scope": "edge",
+   "place": "Houston, Texas",
+   "place_group": "Texas",
+   "founded": "2021",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "CeraPhi Energy",
+   "scope": "edge",
+   "place": "Great Yarmouth, United Kingdom",
+   "place_group": "outside the US",
+   "founded": "2020",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Controlled Thermal Resources",
+   "scope": "edge",
+   "place": "Imperial, California",
+   "place_group": "California",
+   "founded": "",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Bedrock Energy",
+   "scope": "edge",
+   "place": "Austin, Texas",
+   "place_group": "Texas",
+   "founded": "2022",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  },
+  {
+   "company": "Dandelion Energy",
+   "scope": "edge",
+   "place": "Mount Kisco, New York",
+   "place_group": "one company in the state",
+   "founded": "2017",
+   "came_out_of": "left X, Alphabet's laboratory, as an independent company",
+   "source_of_origin": "S266"
+  },
+  {
+   "company": "Darcy Solutions",
+   "scope": "edge",
+   "place": "New Brighton, Minnesota",
+   "place_group": "one company in the state",
+   "founded": "2018",
+   "came_out_of": "a University of Minnesota spin-out, established by geologists",
+   "source_of_origin": "S273, S274"
+  },
+  {
+   "company": "Dig Energy",
+   "scope": "edge",
+   "place": "not given",
+   "place_group": "not given",
+   "founded": "",
+   "came_out_of": "not given on its pages",
+   "source_of_origin": ""
+  }
+ ],
+ "planned_units": [
+  {
+   "plant": "Fish Lake Geothermal",
+   "operator": "Fish Lake Geothermal LLC",
+   "state": "NV",
+   "nameplate_mw": 6.2,
+   "status": "Planned for installation, but regulatory approvals not initiated",
+   "planned_operation": "2027-12"
+  },
+  {
+   "plant": "Fish Lake Geothermal",
+   "operator": "Fish Lake Geothermal LLC",
+   "state": "NV",
+   "nameplate_mw": 4.7,
+   "status": "Planned for installation, but regulatory approvals not initiated",
+   "planned_operation": "2027-12"
+  },
+  {
+   "plant": "Fish Lake Geothermal",
+   "operator": "Fish Lake Geothermal LLC",
+   "state": "NV",
+   "nameplate_mw": 3.3,
+   "status": "Planned for installation, but regulatory approvals not initiated",
+   "planned_operation": "2027-12"
+  },
+  {
+   "plant": "Cape Generating Station",
+   "operator": "Cape HoldCo LLC",
+   "state": "UT",
+   "nameplate_mw": 43,
+   "status": "Construction complete, but not yet in commercial operation",
+   "planned_operation": "2027-01"
+  },
+  {
+   "plant": "Cape Generating Station",
+   "operator": "Cape HoldCo LLC",
+   "state": "UT",
+   "nameplate_mw": 43,
+   "status": "Construction complete, but not yet in commercial operation",
+   "planned_operation": "2027-01"
+  },
+  {
+   "plant": "Rodatherm Milford 1",
+   "operator": "Rodatherm Energy Corporation",
+   "state": "UT",
+   "nameplate_mw": 1.8,
+   "status": "Under construction, less than or equal to 50 percent complete",
+   "planned_operation": "2028-01"
+  },
+  {
+   "plant": "Fish Lake Geothermal",
+   "operator": "Fish Lake Geothermal LLC",
+   "state": "NV",
+   "nameplate_mw": 3.3,
+   "status": "Planned for installation, but regulatory approvals not initiated",
+   "planned_operation": "2027-12"
+  },
+  {
+   "plant": "Fish Lake Geothermal",
+   "operator": "Fish Lake Geothermal LLC",
+   "state": "NV",
+   "nameplate_mw": 9,
+   "status": "Planned for installation, but regulatory approvals not initiated",
+   "planned_operation": "2027-12"
+  }
+ ],
+ "queue_entered": [
+  {
+   "entered": "2001 to 2005",
+   "requests": 12,
+   "mw_requested": 1072,
+   "mw_operating": 25,
+   "mw_withdrawn": 1047,
+   "mw_still_open": 0,
+   "requests_operating": 2,
+   "requests_withdrawn": 10
+  },
+  {
+   "entered": "2006 to 2010",
+   "requests": 49,
+   "mw_requested": 2433,
+   "mw_operating": 61.3,
+   "mw_withdrawn": 2333.2,
+   "mw_still_open": 38.5,
+   "requests_operating": 3,
+   "requests_withdrawn": 45
+  },
+  {
+   "entered": "2011 to 2015",
+   "requests": 29,
+   "mw_requested": 1141.3,
+   "mw_operating": 53.8,
+   "mw_withdrawn": 1029.6,
+   "mw_still_open": 58,
+   "requests_operating": 5,
+   "requests_withdrawn": 22
+  },
+  {
+   "entered": "2016 to 2020",
+   "requests": 25,
+   "mw_requested": 892,
+   "mw_operating": 230.5,
+   "mw_withdrawn": 369.2,
+   "mw_still_open": 292.3,
+   "requests_operating": 5,
+   "requests_withdrawn": 12
+  },
+  {
+   "entered": "2021 to 2024",
+   "requests": 34,
+   "mw_requested": 2657.6,
+   "mw_operating": 0,
+   "mw_withdrawn": 1628.3,
+   "mw_still_open": 1029.3,
+   "requests_operating": 0,
+   "requests_withdrawn": 19
+  },
+  {
+   "entered": 2025,
+   "requests": 26,
+   "mw_requested": 3451.2,
+   "mw_operating": 0,
+   "mw_withdrawn": 20,
+   "mw_still_open": 3431.2,
+   "requests_operating": 0,
+   "requests_withdrawn": 1
+  }
+ ],
+ "rounds_company": [
+  {
+   "company": "Zanskar",
+   "segment": "Find the resource",
+   "scope": "core",
+   "venture_equity_usd_million": 145,
+   "rounds_counted": 2,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2026-01"
+  },
+  {
+   "company": "Ignis Energy",
+   "segment": "Find the resource",
+   "scope": "core",
+   "venture_equity_usd_million": 13.6,
+   "rounds_counted": 1,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2025-06-10"
+  },
+  {
+   "company": "TLS Geothermics",
+   "segment": "Find the resource",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 2,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": 2016
+  },
+  {
+   "company": "GA Drilling",
+   "segment": "Drill and measure",
+   "scope": "core",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Hephae Energy Technology",
+   "segment": "Drill and measure",
+   "scope": "core",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 24.1,
+   "latest_round_or_offering": "2026-06-30"
+  },
+  {
+   "company": "Eden GeoPower",
+   "segment": "Drill and measure",
+   "scope": "core",
+   "venture_equity_usd_million": 12,
+   "rounds_counted": 1,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2023-10"
+  },
+  {
+   "company": "Ozark Integrated Circuits",
+   "segment": "Drill and measure",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Teverra",
+   "segment": "Drill and measure",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Fervo Energy",
+   "segment": "Build and run the wells: enhanced",
+   "scope": "core",
+   "venture_equity_usd_million": 830.3,
+   "rounds_counted": 2,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 164.5,
+   "latest_round_or_offering": "2025-12"
+  },
+  {
+   "company": "400C Energy",
+   "segment": "Build and run the wells: enhanced",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "AlterG Resources",
+   "segment": "Build and run the wells: enhanced",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Mazama Energy",
+   "segment": "Build and run the wells: superhot",
+   "scope": "core",
+   "venture_equity_usd_million": 135,
+   "rounds_counted": 1,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2026-09-17"
+  },
+  {
+   "company": "Quaise Energy",
+   "segment": "Build and run the wells: superhot",
+   "scope": "core",
+   "venture_equity_usd_million": 56,
+   "rounds_counted": 2,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2026-08-27"
+  },
+  {
+   "company": "XGS Energy",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 2,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2026-02"
+  },
+  {
+   "company": "Eavor Technologies",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "venture_equity_usd_million": 40,
+   "rounds_counted": 1,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2021-02-16"
+  },
+  {
+   "company": "Rodatherm Energy",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "venture_equity_usd_million": 38,
+   "rounds_counted": 1,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2025-09-17"
+  },
+  {
+   "company": "GreenFire Energy",
+   "segment": "Build and run the wells: closed loop",
+   "scope": "core",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2022-03-01"
+  },
+  {
+   "company": "Critical Energy",
+   "segment": "Convert and store",
+   "scope": "core",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Sage Geosystems",
+   "segment": "Convert and store",
+   "scope": "core",
+   "venture_equity_usd_million": 109,
+   "rounds_counted": 2,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2026-01-21"
+  },
+  {
+   "company": "Quidnet Energy",
+   "segment": "Convert and store",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Gradient Geothermal",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Geothermix",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "ICE Thermal Harvesting",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": "2021-03-15"
+  },
+  {
+   "company": "CeraPhi Energy",
+   "segment": "Reuse old wells",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": 2022
+  },
+  {
+   "company": "Controlled Thermal Resources",
+   "segment": "Minerals beside power",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Bedrock Energy",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "venture_equity_usd_million": 44.5,
+   "rounds_counted": 3,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 5.3,
+   "latest_round_or_offering": "2026-11-16"
+  },
+  {
+   "company": "Dandelion Energy",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 133.4,
+   "latest_round_or_offering": "2022-07-20"
+  },
+  {
+   "company": "Darcy Solutions",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  },
+  {
+   "company": "Dig Energy",
+   "segment": "Heat for buildings",
+   "scope": "edge",
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "latest_round_or_offering": ""
+  }
+ ],
+ "rounds_year": [
+  {
+   "year": 2012,
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 0,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 0,
+   "form_d_offerings": 0
+  },
+  {
+   "year": 2016,
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 0,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 0,
+   "form_d_offerings": 0
+  },
+  {
+   "year": 2017,
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 1,
+   "form_d_offerings": 1
+  },
+  {
+   "year": 2018,
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 3.6,
+   "form_d_offerings": 1
+  },
+  {
+   "year": 2019,
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 16.1,
+   "form_d_offerings": 1
+  },
+  {
+   "year": 2020,
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 0,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 12,
+   "form_d_offerings": 1
+  },
+  {
+   "year": 2021,
+   "venture_equity_usd_million": 52,
+   "rounds_counted": 2,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 52,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 57.3,
+   "form_d_offerings": 2
+  },
+  {
+   "year": 2022,
+   "venture_equity_usd_million": 0,
+   "rounds_counted": 0,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 0,
+   "venture_rounds_with_no_usd_sum": 3,
+   "form_d_usd_million": 213.3,
+   "form_d_offerings": 3
+  },
+  {
+   "year": 2023,
+   "venture_equity_usd_million": 20.5,
+   "rounds_counted": 2,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 20.5,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 0,
+   "form_d_offerings": 0
+  },
+  {
+   "year": 2024,
+   "venture_equity_usd_million": 419.3,
+   "rounds_counted": 3,
+   "of_which_fervo_usd_million": 368.3,
+   "without_fervo_usd_million": 51,
+   "venture_rounds_with_no_usd_sum": 0,
+   "form_d_usd_million": 6.3,
+   "form_d_offerings": 1
+  },
+  {
+   "year": 2025,
+   "venture_equity_usd_million": 525.6,
+   "rounds_counted": 4,
+   "of_which_fervo_usd_million": 462,
+   "without_fervo_usd_million": 63.6,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 0,
+   "form_d_offerings": 0
+  },
+  {
+   "year": 2026,
+   "venture_equity_usd_million": 406,
+   "rounds_counted": 5,
+   "of_which_fervo_usd_million": 0,
+   "without_fervo_usd_million": 406,
+   "venture_rounds_with_no_usd_sum": 1,
+   "form_d_usd_million": 17.8,
+   "form_d_offerings": 1
+  }
+ ],
+ "wells_ladder": [
+  {
+   "company": "Fervo Energy",
+   "well_or_project": "Project Red, its pilot",
+   "year": "",
+   "depth_feet": 7500,
+   "kind_of_depth": "vertical",
+   "temperature": "about 350 F",
+   "days_to_depth": "",
+   "what_it_is": "built",
+   "source": "S201"
+  },
+  {
+   "company": "Fervo Energy",
+   "well_or_project": "Cape Station Phase I, Utah",
+   "year": "",
+   "depth_feet": 9000,
+   "kind_of_depth": "vertical",
+   "temperature": "about 400 F",
+   "days_to_depth": "",
+   "what_it_is": "built",
+   "source": "S201"
+  },
+  {
+   "company": "Fervo Energy",
+   "well_or_project": "Sawtooth 7, its 3.0 design",
+   "year": 2026,
+   "depth_feet": 19500,
+   "kind_of_depth": "measured",
+   "temperature": "460 F",
+   "days_to_depth": 21,
+   "what_it_is": "drilled",
+   "source": "S38"
+  },
+  {
+   "company": "Mazama Energy",
+   "well_or_project": "Newberry, Oregon, first well",
+   "year": 2025,
+   "depth_feet": 10350,
+   "kind_of_depth": "not stated",
+   "temperature": "629 F (331 C)",
+   "days_to_depth": "",
+   "what_it_is": "reservoir created",
+   "source": "S214"
+  },
+  {
+   "company": "Mazama Energy",
+   "well_or_project": "Newberry, Project Athena",
+   "year": 2026,
+   "depth_feet": 10350,
+   "kind_of_depth": "not stated",
+   "temperature": "target 750 F (400 C)",
+   "days_to_depth": 15,
+   "what_it_is": "drilling on",
+   "source": "S214"
+  },
+  {
+   "company": "Rodatherm Energy",
+   "well_or_project": "pilot near Milford, Utah",
+   "year": 2026,
+   "depth_feet": 9000,
+   "kind_of_depth": "as deep as",
+   "temperature": "not given",
+   "days_to_depth": "",
+   "what_it_is": "loop running, no power yet",
+   "source": "S227"
+  },
+  {
+   "company": "Quaise Energy",
+   "well_or_project": "Project Obsidian, Oregon",
+   "year": 2026,
+   "depth_feet": "",
+   "kind_of_depth": "",
+   "temperature": "265 to 365 C at the bottom of the hole",
+   "days_to_depth": "",
+   "what_it_is": "drilling",
+   "source": "S215, S218"
+  },
+  {
+   "company": "GreenFire Energy",
+   "well_or_project": "Sierra Army Depot, California",
+   "year": 2026,
+   "depth_feet": "",
+   "kind_of_depth": "",
+   "temperature": "target 204 C",
+   "days_to_depth": "",
+   "what_it_is": "selected, to be drilled",
+   "source": "S215"
+  }
+ ]
+}

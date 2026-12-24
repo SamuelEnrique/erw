@@ -12,7 +12,7 @@ const SOURCE = /^[ST]\d+$/;
 
 export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines: Record<string, string>; dagger: string }) {
   const hash = useSyncExternalStore(listen, hashNow, () => "");
-  const pageOf = useCallback((h: string) => (SOURCE.test(h) ? "sources" : /^section-\d+$/.test(h) ? "full" : pages.find((p) => p.key === h)?.key ?? pages[0].key), [pages]);
+  const pageOf = useCallback((h: string) => (SOURCE.test(h) ? "sources" : /^section-\d+$/.test(h) ? "full" : /^co-/.test(h) ? "startups" : pages.find((p) => p.key === h)?.key ?? pages[0].key), [pages]);
   const page = pageOf(hash), source = SOURCE.test(hash) ? hash : null;
   const bar = useRef<HTMLDivElement>(null), root = useRef<HTMLDivElement>(null), left = useRef(new Map<string, number>()), asked = useRef(false);
   const [from, setFrom] = useState<string | null>(null);
@@ -29,7 +29,7 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
     if (source && el) el.setAttribute("data-lit", "1");
     if (!byLink && was !== undefined) { scrollTo({ top: was }); return; }
     if (source && el) { el.scrollIntoView({ block: "start" }); el.focus({ preventScroll: true }); return; }
-    if (el && hash.startsWith("section-")) { el.scrollIntoView({ block: "start" }); return; }
+    if (el && /^(section|co)-/.test(hash)) { el.scrollIntoView({ block: "start" }); return; }
     const top = root.current?.getBoundingClientRect().top ?? 0;
     if (top < 0) scrollTo({ top: scrollY + top });
     if (inPanel.current) document.querySelector<HTMLElement>(`#panel-${page} h1`)?.focus({ preventScroll: true });

@@ -14,11 +14,11 @@ import { Fold } from "./Fold";
 export type W = typeof words;
 type P = { r: ReportText; w: W };
 
-const Opening = ({ head, deck }: { head: string; deck?: string }) => (
+export const Opening = ({ head, deck }: { head: string; deck?: string }) => (
   <header className="opening cols c-84"><h1 className="banner" tabIndex={-1}>{head}</h1>{deck ? <p className="deck"><T s={deck} /></p> : null}</header>
 );
 /** a kicker stands over a story on the front page only: inside, the page's own name is the kicker */
-const Story = ({ kicker, head, text, small }: { kicker?: string; head: string; text: string | string[]; small?: boolean }) => (
+export const Story = ({ kicker, head, text, small }: { kicker?: string; head: string; text: string | string[]; small?: boolean }) => (
   <div>
     {kicker ? <p className="kicker" style={{ marginBottom: 5 }}>{kicker}</p> : null}
     <h2 className={small ? "subhead" : "head"}>{head}</h2>
@@ -26,13 +26,13 @@ const Story = ({ kicker, head, text, small }: { kicker?: string; head: string; t
   </div>
 );
 /** A story over the whole width: its headline at the left, its words in the columns beside it. */
-const Wide = ({ head, text }: { head: string; text: string | string[] }) => (
+export const Wide = ({ head, text }: { head: string; text: string | string[] }) => (
   <div className="cols c-57" style={{ marginBottom: 28 }}>
     <h2 className="head">{head}</h2>
     {Array.isArray(text) ? <div className="cols c-66 beside">{text.map((t) => <p key={t} className="body"><T s={t} /></p>)}</div> : <p className="body beside"><T s={text} /></p>}
   </div>
 );
-const Band = ({ children }: { children: ReactNode }) => <section className="band">{children}</section>;
+export const Band = ({ children }: { children: ReactNode }) => <section className="band">{children}</section>;
 
 /* ---- the niche on one page */
 export function Niche({ r, w }: P) {
@@ -189,7 +189,7 @@ export function Unknown({ r, w }: P) {
 }
 
 /* ---- the sources */
-export function Sources({ r, w }: P) {
+export function Sources({ r, w }: { r: ReportText; w: { sources: { head: string; deck?: string } } }) {
   const host = (s: string) => /https?:\/\/(?:www\.)?([^/\s]+)/.exec(s)?.[1] ?? "";
   return (
     <>
