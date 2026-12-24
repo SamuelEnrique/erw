@@ -1,0 +1,23 @@
+# What the filings of nine companies say happens when a datacenter is late because the utility is; a reading, not legal advice, and no sample of all leases
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
+# figures as in the report; a figure worked out there is named so in its column or its note
+# S134: https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm
+# S410: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
+# S541: https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm
+# S542: https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm
+# S544: https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm
+# S545: https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm
+# S560: https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1028-sx1a3.htm
+# S570: https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm
+# S571: https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm
+# S572: https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm
+# S584: https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/ex10-1.htm
+parties,if_the_utility_is_late,what_is_owed_or_allowed,source
+"SB Energy, Pike County, Ohio; an OpenAI affiliate; 17 leases on one form",the date moves day for day,"for a delay that is not excused, a day of base rent for each of the first 90 days, then two; no right to leave for a missed milestone","S134, S542"
+"SB Energy, Milam County, Texas; an OpenAI affiliate",the date does not move,the tenant may buy the building at fair market value once its first hall is 365 days late,"S134, S560"
+"SB Energy, Cosmos; a SoftBank affiliate",left out; force majeure moves it,rent is to begin by 11 December 2026 even if the building is not ready,S134
+"Riot, Corsicana, Texas; Anthropic, by Riot's summary","left out; force majeure moves it, up to 365 days","rent credits after 60 days, up to 270 days of base rent; past 270 days the tenant may leave that phase",S545
+"TeraWulf and Cipher, their leases in general",left out; force majeure moves it,the tenant may be able to leave if building runs far behind,"S570, S572"
+"Nscale, Monarch, West Virginia; Anthropic; computing, not a lease",not an excuse; an industry-wide shortage of chips is,Anthropic may drop a late part without paying,S410
+Applied Digital; CoreWeave,what counts as force majeure is blacked out,"rent credits, then a right to leave",S584
+"Hut 8, CleanSpark and WhiteFiber",left open,lower rent or an ended lease; WhiteFiber's damages stop at 5 percent of the contract,"S571, S541, S544"

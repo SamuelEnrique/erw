@@ -1,4 +1,4 @@
-"""The data files a designer draws from, for the visuals of aipower_v3.md that charts.py does not cover.
+"""The data files a designer draws from, for the visuals of aipower_v4.md that charts.py does not cover.
 
 Each file is read out of the report's own table, so its figures are the report's. Run after the report is built:
     python docs/state/c998/thesis_charts.py
@@ -7,18 +7,19 @@ import csv, io, json, pathlib, re
 
 HERE = pathlib.Path(__file__).resolve().parent
 A = HERE / "agent" / "aipower"
-V3 = (A / "aipower_v3.md").read_text(encoding="utf-8")
-V2 = (A / "aipower_v2.md").read_text(encoding="utf-8")      # only for the classes of ERCOT's study, which version 3 tells in a paragraph
-SRC = json.loads((A / "sources3.json").read_text(encoding="utf-8"))
-REFS = dict(re.findall(r"(?m)^- ([ST]\d+)\. (.+)$", V3))
+V4 = (A / "aipower_v4.md").read_text(encoding="utf-8")
+V3 = (A / "aipower_v3.md").read_text(encoding="utf-8")      # only for the list of investors in two companies, which version 4 leaves to the data file
+V2 = (A / "aipower_v2.md").read_text(encoding="utf-8")      # only for the classes of ERCOT's study, which version 4 tells in a paragraph
+SRC = json.loads((A / "sources4.json").read_text(encoding="utf-8"))
+REFS = dict(re.findall(r"(?m)^- ([ST]\d+)\. (.+)$", V3 + "\n" + V4))
 DAY = "2026-12-24"
 
 
-def table(caption, text=V3):
+def table(caption, text=V4):
     """The rows of the table under a bold caption or an annex heading: a head, then lists of cells."""
-    i = re.search(r"(?:\*\*|## Annex \w\. )" + re.escape(caption), text).start()
+    i = text.index(caption) if caption.startswith("|") else re.search(r"(?:\*\*|## Annex \w\. )" + re.escape(caption), text).start()
     rows = []
-    for line in text[i:].split("\n")[1:]:
+    for line in text[i:].split("\n")[0 if caption.startswith("|") else 1:]:
         if line.startswith("|"):
             rows.append([c.strip() for c in line.strip().strip("|").split("|")])
         elif rows:
@@ -36,7 +37,7 @@ def clean(s):
     return re.sub(r"\s*\[a\]", "", s).replace("*", "").strip()
 
 
-def write(word, what, head, rows, version="aipower_v3.md"):
+def write(word, what, head, rows, version="aipower_v4.md"):
     ids = sorted({i for r in rows for c in r for i in re.findall(r"\b[ST]\d+\b", str(c))}, key=lambda x: (x[0], int(x[1:])))
     out = io.StringIO()
     out.write(f"# {what}\n# written {DAY} by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/{version}\n")
@@ -62,23 +63,6 @@ for name, a, b in t:
         rows.append([clean(name), day, m.group(1).replace(",", ""), m.group(2), "worked out" if "[a]" in cell else "as published", "S11"])
 write("batchzero", "Load to go through ERCOT's first joint study, Batch Zero, by class and day (MW of load, projects); the September total is the slide's own, 125.4 GW, and its classes add to more",
       ["class", "day", "mw", "projects", "basis", "source"], rows, "aipower_v2.md")
-
-# 4.1 the waits, in months, low and high, with the clock of each
-DAYS = 30.4375
-MONTHS = {"91, then 64 days": (64 / DAYS, 91 / DAYS), "55 days": (55 / DAYS, 55 / DAYS), "under four months": (None, 4), "under 14 months": (None, 14), "about 14 to 19 months": (14, 19),
-          "12 to 18 months": (12, 18), "about 12 months": (12, 12), "about 10 to 19 months": (10, 19), "about two years, and up to four": (24, 48), "about three years": (36, 36),
-          "687 days median (22.6 months), 825 average": (687 / DAYS, 825 / DAYS), "about 220 days late, on average": (220 / DAYS, 220 / DAYS),
-          "1 to 5 years": (12, 60), "24 to 48 months": (24, 48)}
-_, t = table("How long power took, or is meant to take")
-rows, side = [], ""
-for who, size, how, clock, basis, src in t:
-    if not how:
-        side = clean(who).lower()
-        continue
-    lo, hi = MONTHS[clean(how)]
-    rows.append([side, who, size, clean(how), "" if lo is None else round(lo, 1), "" if hi is None else round(hi, 1), clock, basis, src])
-write("waits", "How long power took or is meant to take, on site and from the grid; the clocks start in different places, and SpaceX's days run to computing, not to a power plant",
-      ["side", "who", "size", "as_told", "months_low", "months_high", "clock", "measured_or_meant", "source"], rows)
 
 # 3.1 what a megawatt costs
 _, t = table("What a megawatt costs")
@@ -111,8 +95,8 @@ for plant, wait, lab in t:
 write("earns", "What one megawatt brings in a year, and the months of rent put off, or of a seller of computing's revenue, that pay for the dearer plants behind a megawatt of computing; all worked out in the report",
       ["measure", "who_or_plant", "set_against", "value", "unit", "basis", "source"], rows)
 
-# annex D: the capital
-_, t = table("The year's deals")
+# annex G: the capital
+_, t = table("The year's largest deals")
 rows, kind = [], ""
 for who, usd, day, note, src in t:
     if not usd:
@@ -120,7 +104,7 @@ for who, usd, day, note, src in t:
         continue
     value = re.search(r"valued at ([\d,]+)", note)
     rows.append([kind, who, num(usd), "up to" if "up to" in usd else "", day, note, value.group(1).replace(",", "") if value else "", src])
-write("capital", "Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 7",
+write("capital", "Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 8",
       ["kind", "who", "usd_million", "qualifier", "date_2026", "from_whom_and_state", "value_of_the_firm_usd_million_where_told", "source"], rows)
 
 # annex B: the investors and their companies, one row a pair
@@ -134,35 +118,41 @@ for inv, which, src in re.findall(r"(?m)^- ([^:]+): (.+) \[([^\]]+)\]$", two):
 write("investors", "Investors named by a company or by themselves in two or more of the report's companies, any round; companies counted, not money",
       ["investor", "companies", "which_with_round", "source"], rows)
 
-# annex H: the four states of a megawatt
-_, t = table("Three firms' megawatts, by state")
-rows = []
-for firm, *cells, src in t:
-    for state, cell in zip(("announced or optioned", "contracted or ordered", "being built", "running"), cells):
-        if cell != "-":
-            rows += [[firm, state, clean(p), num(re.sub(r"^first five plants", "", p)), src] for p in cell.split(";") if re.search(r"\w", p) and "not a part of" not in p]
-write("states", "Megawatts of on-site power by state, a firm a block; never to be added across states or firms (MW)",
-      ["firm", "state", "as_told", "mw", "sources_of_the_firm"], rows)
-
-# 3.2 one plant, the delay that pays for it, counted as lost and as put off
-_, t = table("One bare gas plant at USD 1.4 to 2.00 million a megawatt")
+# 3.1 one plant, the delay that pays for it, counted as lost and as put off
+_, t = table("Months of delay that pay for a bare gas plant")
 rows, asks = [], ""
 for who, basis, lost, off, out_, src in t:
     asks = who or asks
-    for way, cell in (("lost", lost), ("put off", off)):
-        m = re.fullmatch(r"([^(]+) \(([^)]+)\)", cell)
-        for case, part in (("the campuses' plans", m.group(1)), ("the dear case", m.group(2))):
-            v = re.findall(r"\d[\d.]*", part.replace("eight", "8"))
-            open_ = "or more" in part
-            rows.append([asks, basis, way, case, v[0], "" if open_ else v[1], "years" if open_ else "months", "or more" if open_ else "", out_, src])
-own = re.search(r"\*\*The owner with a contract\*\* counts years, not delay: ([\d.]+) to ([\d.]+) of .+?, and ([\d.]+) to ([\d.]+) with new cores", V3)
-for lo, hi, note in ((own[1], own[2], ""), (own[3], own[4], "with new engine cores every five years")):
-    rows.append(["Owner with a contract", "Solaris' own estimate of operating profit, 0.44 a year", "earned", "one megawatt of plant", lo, hi, "years", note, "interest, tax, and the machine's worth afterwards", "S73, S38, S112"])
-write("three_sums", "One bare gas plant at USD 1.4 to 2.00 million a megawatt, and the delay (or, for an owner, the years) that pays for it, counted as time lost and as a contract put off in value today at 10 percent; all worked out in the report",
-      ["who_asks", "what_is_counted", "way_of_counting", "case", "low", "high", "unit", "note", "left_out", "source"], rows)
+    for way, cell in (("the time is lost", lost), ("the contract only starts later", off)):
+        v = re.findall(r"\d[\d.]*", cell.replace("eight", "8"))
+        open_ = "or more" in cell
+        rows.append([asks, basis, way, v[0], "" if open_ else v[1], "years" if open_ else "months", "or more" if open_ else "", out_, src])
+write("three_sums", "Months of delay that pay for a bare gas plant at USD 1.4 to 2.00 million a megawatt, from the day it would start, on the campuses' own plans; a contract that starts later is counted in today's value at 10 percent a year; the plant is worth nothing at the end; worked out in the report",
+      ["who_asks", "what_the_delay_costs", "way_of_counting", "low", "high", "unit", "note", "left_out", "source"], rows)
+
+# annex A: the same with a share of the plant's cost back
+_, t = table("Months from the order until the grid at which rent pays for the plant")
+rows = []
+for share, *cells in t:
+    pc = {"nothing": 0, "a fifth": 20, "half": 50, "four fifths": 80}.get(share) or num(share) or 0
+    for case, cell in zip(("the campuses' plans", "the dear case, with spare machines"), cells):
+        lo, hi = re.findall(r"\d+", cell)
+        rows.append([pc, share, case, lo, hi, "S73, S38, S179, S191, S190" + (", S587" if pc == "37" else "")])
+write("worth", "Months from the order until the grid arrives at which a landlord's earlier rent pays for a gas plant, by the share of its cost that comes back on that day; the shares are cases and not forecasts; worked out in the report",
+      ["percent_of_cost_back", "as_told", "case", "months_low", "months_high", "source"], rows)
+
+# 3.2 what used machines have fetched
+_, t = table("What such machines have fetched")
+rows = []
+for what, size, per, know, src in t:
+    m = re.match(r"(?:over )?([\d,]+(?: to [\d,]+)?) MW, ([\d,.]+)$", size)
+    lo, _, hi = clean(per).replace("at most ", "").partition(" to ")
+    rows.append([what, m[1], m[2], lo, hi or lo, "asked" if "asked" in know else "at most" if "most" in per else "paid", know, src])
+write("used", "What used turbines and working gas plants have fetched, or are offered at (USD million a megawatt); different things, sold in different years; worked out in the report from sum and size",
+      ["what_was_sold", "mw", "usd_million", "usd_million_per_mw_low", "usd_million_per_mw_high", "kind", "what_to_know", "source"], rows)
 
 # 3.3 a megawatt-hour, all in
-_, t = table("A megawatt-hour, all in")
+_, t = table("A megawatt-hour for a load that runs all year")
 rows = []
 for plant, before, mid, jan, inputs, src in t:
     for what, cell in (("before gas", before), ("with gas at July 2026's price or the year's mean", mid), ("with gas at January 2026's price", jan)):
@@ -171,11 +161,11 @@ for plant, before, mid, jan, inputs, src in t:
             continue
         what = "gas alone, July 2026" if cell.startswith("gas adds") else ("delivered price, October 2026" if cell == mid else "delivered price, January 2026") if src == "T6" else what
         rows.append([clean(plant), what, v[0], v[1] if len(v) > 1 else v[0], inputs, src])
-write("mwh", "What a megawatt-hour of on-site gas power costs, all in, for a load that runs at 100 (low) or 80 (high) percent all year, beside a fuel cell contract and what Texas industry pays (USD a megawatt-hour); worked out in the report but for the industry's price",
-      ["plant", "what_is_in_it", "low", "high", "main_inputs", "source"], rows)
+write("mwh", "What a megawatt-hour of on-site gas power costs, all in, for a load that runs at 100 (low) or 80 (high) percent all year, beside two signed contracts and what Texas industry pays (USD a megawatt-hour); worked out in the report but for the industry's price",
+      ["plant", "what_is_in_it", "low", "high", "what_it_is", "source"], rows)
 
 # 3.4 the three returns
-_, t = table("Returns told on plants of the same kind")
+_, t = table("Returns on plants of this kind")
 rows = []
 for what, rate, kind, terms, src in t:
     v = re.findall(r"\d[\d.]*", rate)
@@ -198,7 +188,38 @@ _, t = table("What was promised, and what the same firm says now")
 write("promises", "On-site plants whose first promise and later word can both be read on their firms' own pages; not a fair sample",
       ["plant", "mw_as_told", "first_told", "told_now_or_done", "so_far", "source"], [[clean(c) for c in r] for r in t])
 
-# annex G: what the text of each state's law allows
+# annex E: what the text of each state's law allows
 _, t = table("What the text of each state's law allows")
 write("states_allow", "What the text of each state's law or rule says of a datacenter's own plant, a third party's plant and a plant without the grid; a reading, not legal advice",
       ["state", "its_own_plant", "a_third_partys_plant_beside_it", "with_no_tie_to_the_grid", "source"], t)
+
+# 2 what runs, is being built and is planned
+_, t = table("What runs, is being built and is planned")
+rows = []
+for site, mw, machine, state, word, src in t:
+    group = "runs" if re.search(r"\bruns?\b|\bran\b|available|add to", state) else "in place, as backup" if "in place" in state else "being built" if "being built" in state else "planned"
+    rows.append([group, site, num(mw) if re.match(r"(about |up to )?[\d,]", mw) and "machines" not in mw and " and " not in mw else "", mw, machine, state, word, src])
+write("running", "On-site power for datacenters: what is shown running, being built and planned on the pages read, and by whose word; megawatts in different states are not to be added, and other plants may run",
+      ["group", "site", "mw", "mw_as_told", "machine", "state", "by_whose_word", "source"], rows)
+
+# 4 the lease clauses
+_, t = table("What nine companies' filings say of a late utility")
+write("clauses", "What the filings of nine companies say happens when a datacenter is late because the utility is; a reading, not legal advice, and no sample of all leases",
+      ["parties", "if_the_utility_is_late", "what_is_owed_or_allowed", "source"], t)
+
+# 6.1 orders and whole plants
+_, t = table("Signed orders and whole plants, and when they run")
+write("orders", "Signed orders and whole plants for on-site power, and when they are to run, by the word of maker, seller or owner",
+      ["order", "mw", "ordered_or_told", "delivered", "fully_running", "source"], t)
+
+# 8 the startups by how far each has got
+_, t = table("| Company | What it sells")
+rows, rung = [], ""
+for name, sells, cust, last, stands, ask in t:
+    if not sells:
+        rung = clean(name).split(":")[0]
+        continue
+    m = re.match(r"(.+?) \[(.+)\]$", name)
+    rows.append([rung, m[1], sells, cust, last, stands, ask, m[2]])
+write("startups", "The report's 34 startups by how far each has got by its own pages; an order of progress and not of merit",
+      ["how_far", "company", "what_it_sells", "customer_it_names", "last_round_usd", "where_it_stands", "a_hard_question", "source"], rows)

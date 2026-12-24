@@ -1,23 +1,28 @@
 # What one megawatt brings in a year, and the months of rent put off, or of a seller of computing's revenue, that pay for the dearer plants behind a megawatt of computing; all worked out in the report
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S35: https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas
 # S54: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 # S98: https://www.aep.com/news/stories/view/12314/
+# S112: https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm
 # S179: https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm
 # S191: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm
 # S220: https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure
 # S273: https://www.sec.gov/Archives/edgar/data/107263/000010726325000143/wmb_20250930xer.htm
 # S279: https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm
+# S285: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed
 # S410: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
 measure,who_or_plant,set_against,value,unit,basis,source
-earned in a year,"Williams, Apollo and Aquila",,0.61,USD million a megawatt,"operating profit before interest, tax and depreciation: it says the cost is about five times it","S279, S65"
+earned in a year,"Williams, Apollo and Aquila",,0.61,USD million a megawatt,EBITDA: it says the cost is about five times it,"S279, S65"
+earned in a year,"Williams, Socrates South",,0.74,USD million a megawatt,"on 278 MW, its fixed payments","S65, S285"
+earned in a year,"Williams, Socrates South",,1.02,USD million a megawatt,"on 200 MW, its fixed payments","S65, S285"
+earned in a year,Solaris,,0.44,USD million a megawatt,"its own estimate of EBITDA on about 1,850 MW; it pays for a plant in 3.2 to 4.5 years",S112
 earned in a year,"Applied Digital, 210 MW leased for 15 years",,1.65,USD million a megawatt,average rent on computing load,S191
 earned in a year,"TeraWulf, 401 MW leased to Anthropic for 20 years",,2.37,USD million a megawatt,the same,S179
 earned in a year,"CoreWeave, selling computing",,8.6,USD million a megawatt,"revenue, third quarter of 2026 times four, over 1,700 MW active at its end",S54
-earned in a year,"CoreWeave, selling computing",,5.3,USD million a megawatt,"adjusted EBITDA, before the wear of its chips, third quarter of 2026 times four, over 1,700 MW active at its end",S54
-earned in a year,"CoreWeave, selling computing",,0.9,USD million a megawatt,"adjusted operating income, after it, third quarter of 2026 times four, over 1,700 MW active at its end",S54
+earned in a year,"CoreWeave, selling computing",,5.3,USD million a megawatt,"adjusted EBITDA, third quarter of 2026 times four, over 1,700 MW active at its end",S54
+earned in a year,"CoreWeave, selling computing",,0.9,USD million a megawatt,"adjusted operating income, third quarter of 2026 times four, over 1,700 MW active at its end",S54
 months that pay for the plant,"Gas plant with pipelines, 3.07 to 3.60; low","rent put off, 1.65 to 2.37 a year, in value today at 10 percent",31,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S279, S273, S65, S179, S191"
 months that pay for the plant,"Gas plant with pipelines, 3.07 to 3.60; high","rent put off, 1.65 to 2.37 a year, in value today at 10 percent",64,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S279, S273, S65, S179, S191"
 months that pay for the plant,"Gas plant with pipelines, 3.07 to 3.60; low","revenue of a seller of computing, CoreWeave's, 8.6 a year",5.7,months,"1.34 to 1.46 MW of plant for each megawatt of computing, S220, S410","S279, S273, S65, S54"

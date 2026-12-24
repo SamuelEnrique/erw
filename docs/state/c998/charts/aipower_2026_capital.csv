@@ -1,5 +1,5 @@
-# Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 7
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
+# Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 8
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S24: https://www.gigaenergy.com/news/giga-energy-raises-465m
 # S47: https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm
@@ -28,6 +28,7 @@
 # S398: https://www.pipersandler.com/investment-banking-transactions/onepwr-solutions-20260901
 # S475: https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry
 # S486: https://www.davispolk.com/experience/form-energy-750-million-series-g-financing
+# S573: https://www.jpmorgan.com/insights/banking/investment-banking/voltagrid-natural-gas
 kind,who,usd_million,qualifier,date_2026,from_whom_and_state,value_of_the_firm_usd_million_where_told,source
 Young companies,"Crusoe, Series F",3900,,17 September,first closing of an anticipated sum,,S117
 Young companies,"Valar Atomics, Series B",1000,,4 August,Sequoia,,S147
@@ -48,6 +49,7 @@ Young companies,"Emerald AI, Series A",150,,25 August,"Energize, DCVC; valued at
 "Whole firms, projects and public offerings",Fuel cells for Nebius,1700,,July,"equity, tax equity and debt in one sum",,S159
 "Whole firms, projects and public offerings",SB Energy,1000,,9 January,"OpenAI, SoftBank",,S255
 "Whole firms, projects and public offerings","ERock, public offering",400,,11 June,new shares,,S138
+Debt,VoltaGrid,5000,,open,"3,000 of loan and 2,000 of notes, by the bank that arranged it",,S573
 Debt,"Solaris, 7.000 percent notes",1250,,1 October,noteholders,,S59
 Debt,Crusoe,700,,22 October,"Neuberger, on gas generators",,S81
 Debt,Fermi,500,up to,10 February,"MUFG, on turbines; due 10 August 2027",,S47

@@ -1,5 +1,5 @@
 # On-site plants whose first promise and later word can both be read on their firms' own pages; not a fair sample
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S46: https://www.sec.gov/Archives/edgar/data/2110029/000119312526456998/eroc-ex99_1.htm
 # S48: https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm
@@ -19,6 +19,7 @@
 # S275: https://www.crusoe.ai/resources/newsroom/blue-energy-and-crusoe-partner-to-develop-nuclear-powered-ai-data-center
 # S279: https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm
 # S420: https://www.sec.gov/Archives/edgar/data/2071778/000121390025094424/ea0252333-11.htm
+# S421: https://content.govdelivery.com/accounts/OHPUC/bulletins/3f348f9
 # S422: https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm
 # S424: https://www.williams.com/wp-content/uploads/sites/8/2025/08/1355-Socrates-North-Fact-Sheet_v6.pdf
 # S425: https://www.williams.com/expansion-project/socrates-power-solution-facilities/
@@ -26,7 +27,7 @@
 plant,mw_as_told,first_told,told_now_or_done,so_far,source
 "Bloom for Oracle, first system",-,90 days to deliver,55 days,early,S219
 "Williams, Socrates South, Ohio",200,second half of 2026,in service late July 2026,on time,"S433, S65"
-"Williams, Socrates North, Ohio",200,second half of 2026; a later fact sheet said the third quarter,fourth quarter of 2026,"not yet due by the first word, a quarter late by the second","S433, S424, S425"
+"Williams, Socrates North, Ohio",200,second half of 2026; a later fact sheet said the third quarter,fourth quarter of 2026,"not yet due by the first word, a quarter late by the second","S421, S433, S424, S425"
 "Williams, Apollo and Aquila",490 and 520,first half of 2027,second half of 2027 to first half of 2028,six months to a year late,"S279, S65"
 "Nebius' computing in New Jersey, now to run on Bloom's cells",250 guaranteed,computing in 2025 and 2026,the rest in the second quarter of 2027,"a late datacenter, not a promise of Bloom's","S422, S203, S202"
 "Fermi, Project Matador, Texas","about 1,100, 200 of it the utility's",end of 2026,600 of its own at the end of 2027,"a year late, and smaller","S420, S48"

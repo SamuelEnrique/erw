@@ -1,0 +1,4394 @@
+{
+ "tables": [
+  {
+   "name": "fc_plan",
+   "t": "T4",
+   "table": "eia860m_planned_generators",
+   "by": "name",
+   "how": "sum",
+   "where": {
+    "prime_mover": "FC"
+   },
+   "column": "capacity_mw"
+  },
+  {
+   "name": "gas_plan",
+   "t": "T4",
+   "table": "eia860m_planned_generators",
+   "by": "name",
+   "how": "sum",
+   "where": {
+    "energy_source": "NG"
+   },
+   "column": "capacity_mw"
+  },
+  {
+   "name": "ind_tx",
+   "t": "T6",
+   "table": "eia_retail_electricity_prices",
+   "entity": "eia:retail_price:TX:IND",
+   "variable": "retail_price",
+   "by": "month",
+   "how": "value",
+   "from": "2026-01-01"
+  },
+  {
+   "name": "gas_tx",
+   "t": "T7",
+   "table": "eia_gas_prices_state_monthly",
+   "entity": "eia_gas_price:PEU:STX",
+   "variable": "price_electric_power",
+   "by": "month",
+   "how": "value",
+   "from": "2025-08-01"
+  },
+  {
+   "name": "heat_tx",
+   "t": "T8",
+   "table": "eia_gas_heat_content_monthly",
+   "entity": "eia_gas_heat_content:NGA_EPG0_VGTH_STX_BTUCF",
+   "variable": "heat_content",
+   "by": "month",
+   "how": "value",
+   "from": "2025-08-01"
+  }
+ ],
+ "sums": [
+  {
+   "name": "byog",
+   "figure": "6.8",
+   "what": "load of the projects that bring their own generation, as a share of the load that waits for the study, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     7278,
+     "S11"
+    ],
+    "b": [
+     107296,
+     "S11"
+    ]
+   }
+  },
+  {
+   "name": "oncor_m",
+   "figure": "22.6",
+   "what": "Oncor's median wait, days turned into months",
+   "how": "a / b",
+   "in": {
+    "a": [
+     687,
+     "days, the median Oncor states (large_load_public, Docket 58306)"
+    ],
+    "b": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "c_cat",
+   "figure": "0.60",
+   "what": "Caterpillar generation reserved by Atlas Energy, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     840,
+     "S231"
+    ],
+    "b": [
+     1400,
+     "S231"
+    ]
+   }
+  },
+  {
+   "name": "c_sol7",
+   "figure": "0.82",
+   "what": "seven turbines, over 200 MW, secured by Solaris, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     163.0,
+     "S59"
+    ],
+    "b": [
+     200,
+     "S59"
+    ]
+   }
+  },
+  {
+   "name": "c_mcc",
+   "figure": "1.51",
+   "what": "the McCloud plant, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     551.8,
+     "S187"
+    ],
+    "b": [
+     366,
+     "S187"
+    ]
+   }
+  },
+  {
+   "name": "c_samp",
+   "figure": "2.00",
+   "what": "Solaris' sample project, first outlay, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     600,
+     "S38"
+    ],
+    "b": [
+     300,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "ap_mw",
+   "figure": "1,010",
+   "what": "megawatts of Apollo and Aquila",
+   "how": "a + b",
+   "in": {
+    "a": [
+     490,
+     "S65"
+    ],
+    "b": [
+     520,
+     "S65"
+    ]
+   }
+  },
+  {
+   "name": "c_apo",
+   "figure": "3.07",
+   "what": "Apollo and Aquila, USD million a megawatt",
+   "how": "k * a / b",
+   "in": {
+    "a": [
+     3.1,
+     "S279"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ],
+    "b": [
+     "ap_mw"
+    ]
+   }
+  },
+  {
+   "name": "c_neo",
+   "figure": "3.37",
+   "what": "Neo, pipelines included, USD million a megawatt",
+   "how": "k * a / b",
+   "in": {
+    "a": [
+     2.3,
+     "S208"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ],
+    "b": [
+     682,
+     "S208"
+    ]
+   }
+  },
+  {
+   "name": "neo_m",
+   "figure": "2,300",
+   "what": "the same project, USD million",
+   "how": "k * a",
+   "in": {
+    "a": [
+     2.3,
+     "S208"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "c_two",
+   "figure": "1.73",
+   "what": "two turbines of over 66 MW bought by Solaris from a private party, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     114.0,
+     "S112"
+    ],
+    "b": [
+     66,
+     "S112"
+    ]
+   }
+  },
+  {
+   "name": "c_pr",
+   "figure": "0.75",
+   "what": "the used turbines Puerto Rico's power authority bought, at the contract's ratings, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     306.6,
+     "S587"
+    ],
+    "b": [
+     410,
+     "S587"
+    ]
+   }
+  },
+  {
+   "name": "c_far",
+   "figure": "0.24",
+   "what": "four gas plants in Ontario sold by Hut 8, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     75.4,
+     "S576"
+    ],
+    "b": [
+     310,
+     "S576"
+    ]
+   }
+  },
+  {
+   "name": "book",
+   "figure": "0.78",
+   "what": "what was left of the book value of New Fortress's turbines after the loss on their sale",
+   "how": "(a - b) / a",
+   "in": {
+    "a": [
+     368799,
+     "S579"
+    ],
+    "b": [
+     80207,
+     "S579"
+    ]
+   }
+  },
+  {
+   "name": "sh_pr",
+   "figure": "37",
+   "what": "the Puerto Rico price as a share of the sample's first outlay, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "c_pr"
+    ],
+    "b": [
+     "c_samp"
+    ]
+   }
+  },
+  {
+   "name": "c_soc",
+   "figure": "3.60",
+   "what": "Socrates, pipelines included, USD million a megawatt",
+   "how": "k * a / b",
+   "in": {
+    "a": [
+     2,
+     "S273"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ],
+    "b": [
+     556,
+     "S65"
+    ]
+   }
+  },
+  {
+   "name": "c_bry",
+   "figure": "4.73",
+   "what": "the first phase at Bryant Ranch, storage included, on the gas megawatts, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2300,
+     "S35"
+    ],
+    "b": [
+     486,
+     "S35"
+    ]
+   }
+  },
+  {
+   "name": "c_che",
+   "figure": "5.70",
+   "what": "the Cheyenne fuel cell plant, USD million a megawatt",
+   "how": "k * a / b",
+   "in": {
+    "a": [
+     4,
+     "S98"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ],
+    "b": [
+     702,
+     "S98"
+    ]
+   }
+  },
+  {
+   "name": "che_m",
+   "figure": "4,000",
+   "what": "what AEP plans to invest in Cheyenne, USD million",
+   "how": "k * a",
+   "in": {
+    "a": [
+     4,
+     "S98"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "r_low",
+   "figure": "1.65",
+   "what": "average rent of the 210 MW lease, USD million a megawatt a year",
+   "how": "a / b / c",
+   "in": {
+    "a": [
+     5200,
+     "S191"
+    ],
+    "b": [
+     210,
+     "S191"
+    ],
+    "c": [
+     15,
+     "S191"
+    ]
+   }
+  },
+  {
+   "name": "r_high",
+   "figure": "2.37",
+   "what": "average rent of the 401 MW lease, USD million a megawatt a year",
+   "how": "a / b / c",
+   "in": {
+    "a": [
+     19000,
+     "S179"
+    ],
+    "b": [
+     401,
+     "S179"
+    ],
+    "c": [
+     20,
+     "S179"
+    ]
+   }
+  },
+  {
+   "name": "e_sol",
+   "figure": "0.44",
+   "what": "Solaris' own estimate of yearly adjusted EBITDA, USD million a megawatt",
+   "how": "a / b",
+   "in": {
+    "a": [
+     820,
+     "S112"
+    ],
+    "b": [
+     1850,
+     "S112"
+    ]
+   }
+  },
+  {
+   "name": "e_apo",
+   "figure": "0.61",
+   "what": "yearly operating profit of Apollo and Aquila by Williams' multiple of about five, USD million a megawatt",
+   "how": "k * a / m / b",
+   "in": {
+    "a": [
+     3.1,
+     "S279"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ],
+    "m": [
+     5,
+     "S279"
+    ],
+    "b": [
+     "ap_mw"
+    ]
+   }
+  },
+  {
+   "name": "e_cw",
+   "figure": "8.6",
+   "what": "CoreWeave revenue of the quarter, times four, USD million a megawatt active at its end",
+   "how": "4 * a / b",
+   "in": {
+    "a": [
+     3661,
+     "S54"
+    ],
+    "b": [
+     1700,
+     "S54"
+    ]
+   }
+  },
+  {
+   "name": "e_cwe",
+   "figure": "5.3",
+   "what": "the same of its adjusted EBITDA",
+   "how": "4 * a / b",
+   "in": {
+    "a": [
+     2256,
+     "S54"
+    ],
+    "b": [
+     1700,
+     "S54"
+    ]
+   }
+  },
+  {
+   "name": "e_cwo",
+   "figure": "0.9",
+   "what": "the same of its adjusted operating income",
+   "how": "4 * a / b",
+   "in": {
+    "a": [
+     379,
+     "S54"
+    ],
+    "b": [
+     1700,
+     "S54"
+    ]
+   }
+  },
+  {
+   "name": "abil_it",
+   "figure": "672",
+   "what": "megawatts of critical IT at Abilene",
+   "how": "n * b",
+   "in": {
+    "n": [
+     2,
+     "buildings, as the same sentence of S220 says"
+    ],
+    "b": [
+     336,
+     "S220"
+    ]
+   }
+  },
+  {
+   "name": "q_ab",
+   "figure": "1.34",
+   "what": "megawatts of plant for each of computing, Crusoe at Abilene",
+   "how": "a / b",
+   "in": {
+    "a": [
+     900,
+     "S220"
+    ],
+    "b": [
+     "abil_it"
+    ]
+   }
+  },
+  {
+   "name": "q_mo",
+   "figure": "1.46",
+   "what": "the same, Nscale at Monarch",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2,
+     "S410"
+    ],
+    "b": [
+     1.37,
+     "S410"
+    ]
+   }
+  },
+  {
+   "name": "rt_neb",
+   "figure": "1.31",
+   "what": "megawatts installed for each guaranteed at Nebius",
+   "how": "a / b",
+   "in": {
+    "a": [
+     328,
+     "S202"
+    ],
+    "b": [
+     250,
+     "S202"
+    ]
+   }
+  },
+  {
+   "name": "rt_jup",
+   "figure": "1.54",
+   "what": "megawatts built for each allowed to run at Jupiter",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2462,
+     "S100"
+    ],
+    "b": [
+     1600,
+     "S100"
+    ]
+   }
+  },
+  {
+   "name": "q_dlo",
+   "figure": "1.80",
+   "what": "the dear case, low: site overhead times Nebius' spare machines",
+   "how": "a * b",
+   "in": {
+    "a": [
+     1.37,
+     "S48"
+    ],
+    "b": [
+     "rt_neb"
+    ]
+   }
+  },
+  {
+   "name": "q_dhi",
+   "figure": "2.11",
+   "what": "the dear case, high: site overhead times Jupiter's spare machines",
+   "how": "a * b",
+   "in": {
+    "a": [
+     1.37,
+     "S48"
+    ],
+    "b": [
+     "rt_jup"
+    ]
+   }
+  },
+  {
+   "name": "hi",
+   "figure": "9.5",
+   "what": "months of rent that equal the plant behind one megawatt of computing: cheapest bare plant, campuses' plans, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo",
+   "figure": "21.2",
+   "what": "months of rent that equal the plant behind one megawatt of computing: dearest bare plant, campuses' plans, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "rev1",
+   "figure": "2.6",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: cheapest bare plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "rev2",
+   "figure": "4.1",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: dearest bare plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "ebd1",
+   "figure": "4.2",
+   "what": "months of CoreWeave's adjusted EBITDA that equal the plant behind one megawatt of computing: cheapest bare plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "ebd2",
+   "figure": "6.6",
+   "what": "months of CoreWeave's adjusted EBITDA that equal the plant behind one megawatt of computing: dearest bare plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "ebd3",
+   "figure": "5.7",
+   "what": "months of CoreWeave's adjusted EBITDA that equal the plant behind one megawatt of computing: cheapest bare plant, dear case",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "ebd4",
+   "figure": "9.5",
+   "what": "months of CoreWeave's adjusted EBITDA that equal the plant behind one megawatt of computing: dearest bare plant, dear case",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "opi1",
+   "figure": "25",
+   "what": "months of CoreWeave's adjusted operating income that equal the plant behind one megawatt of computing: cheapest bare plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cwo"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "opi2",
+   "figure": "39",
+   "what": "months of CoreWeave's adjusted operating income that equal the plant behind one megawatt of computing: dearest bare plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cwo"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "opi3",
+   "figure": "34",
+   "what": "months of CoreWeave's adjusted operating income that equal the plant behind one megawatt of computing: cheapest bare plant, dear case",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "e_cwo"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "owed",
+   "figure": "0.36",
+   "what": "owed to a tenant in the study's illustration, USD million a megawatt a month",
+   "how": "a / b / d * y / m",
+   "in": {
+    "a": [
+     86,
+     "S472"
+    ],
+    "b": [
+     60,
+     "S472"
+    ],
+    "d": [
+     120,
+     "S472"
+    ],
+    "y": [
+     365,
+     "days in a year"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "ow1",
+   "figure": "5",
+   "what": "months of what is owed that equal the plant: cheapest bare plant, campuses' plans",
+   "how": "a * q / o",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "o": [
+     "owed"
+    ]
+   }
+  },
+  {
+   "name": "ow2",
+   "figure": "8",
+   "what": "months of what is owed that equal the plant: dearest bare plant, campuses' plans",
+   "how": "a * q / o",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "o": [
+     "owed"
+    ]
+   }
+  },
+  {
+   "name": "ow3",
+   "figure": "7",
+   "what": "months of what is owed that equal the plant: cheapest bare plant, dear case",
+   "how": "a * q / o",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "o": [
+     "owed"
+    ]
+   }
+  },
+  {
+   "name": "ow4",
+   "figure": "12",
+   "what": "months of what is owed that equal the plant: dearest bare plant, dear case",
+   "how": "a * q / o",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "o": [
+     "owed"
+    ]
+   }
+  },
+  {
+   "name": "g8",
+   "figure": "0.0770",
+   "what": "natural logarithm of 1 + 8 percent",
+   "how": "n * ((1 + i) ** (1 / n) - 1)",
+   "in": {
+    "n": [
+     100000,
+     "a large number: n times (the n-th root of y, less 1) is the natural logarithm of y"
+    ],
+    "i": [
+     0.08,
+     "the yearly rate at which later rent is worth less"
+    ]
+   }
+  },
+  {
+   "name": "w8",
+   "figure": "8.90",
+   "what": "value today of 15 years of level rent of 1 a year, at 8 percent",
+   "how": "(1 - (1 + i) ** (0 - y)) / g",
+   "in": {
+    "i": [
+     0.08,
+     "the same yearly rate"
+    ],
+    "y": [
+     15,
+     "S191"
+    ],
+    "g": [
+     "g8"
+    ]
+   }
+  },
+  {
+   "name": "g10",
+   "figure": "0.0953",
+   "what": "natural logarithm of 1 + 10 percent",
+   "how": "n * ((1 + i) ** (1 / n) - 1)",
+   "in": {
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "i": [
+     0.1,
+     "the yearly rate at which later rent is worth less"
+    ]
+   }
+  },
+  {
+   "name": "w10",
+   "figure": "7.98",
+   "what": "value today of 15 years of level rent of 1 a year, at 10 percent",
+   "how": "(1 - (1 + i) ** (0 - y)) / g",
+   "in": {
+    "i": [
+     0.1,
+     "the same yearly rate"
+    ],
+    "y": [
+     15,
+     "S191"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "g12",
+   "figure": "0.1133",
+   "what": "natural logarithm of 1 + 12 percent",
+   "how": "n * ((1 + i) ** (1 / n) - 1)",
+   "in": {
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "i": [
+     0.12,
+     "the yearly rate at which later rent is worth less"
+    ]
+   }
+  },
+  {
+   "name": "w12",
+   "figure": "7.21",
+   "what": "value today of 15 years of level rent of 1 a year, at 12 percent",
+   "how": "(1 - (1 + i) ** (0 - y)) / g",
+   "in": {
+    "i": [
+     0.12,
+     "the same yearly rate"
+    ],
+    "y": [
+     15,
+     "S191"
+    ],
+    "g": [
+     "g12"
+    ]
+   }
+  },
+  {
+   "name": "d10a",
+   "figure": "13",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: cheapest bare plant, campuses' plans, highest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "d10b",
+   "figure": "32",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: dearest bare plant, campuses' plans, lowest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "d10c",
+   "figure": "18",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: cheapest bare plant, dear case, highest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "d10d",
+   "figure": "49",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: dearest bare plant, dear case, lowest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "d8a",
+   "figure": "15",
+   "what": "months of delay whose cost in value today equals the plant, at 8 percent a year: cheapest bare plant, campuses' plans, highest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w8"
+    ],
+    "g": [
+     "g8"
+    ]
+   }
+  },
+  {
+   "name": "d8b",
+   "figure": "35",
+   "what": "months of delay whose cost in value today equals the plant, at 8 percent a year: dearest bare plant, campuses' plans, lowest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w8"
+    ],
+    "g": [
+     "g8"
+    ]
+   }
+  },
+  {
+   "name": "d12a",
+   "figure": "12",
+   "what": "months of delay whose cost in value today equals the plant, at 12 percent a year: cheapest bare plant, campuses' plans, highest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w12"
+    ],
+    "g": [
+     "g12"
+    ]
+   }
+  },
+  {
+   "name": "d12b",
+   "figure": "30",
+   "what": "months of delay whose cost in value today equals the plant, at 12 percent a year: dearest bare plant, campuses' plans, lowest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w12"
+    ],
+    "g": [
+     "g12"
+    ]
+   }
+  },
+  {
+   "name": "or_lo",
+   "figure": "25",
+   "what": "months from the order until the grid at which rent pays for the plant: shortest build, cheapest plant",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "d10a"
+    ]
+   }
+  },
+  {
+   "name": "or_hi",
+   "figure": "50",
+   "what": "the same: longest build, dearest plant",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "d10b"
+    ]
+   }
+  },
+  {
+   "name": "od_lo",
+   "figure": "30",
+   "what": "the same in the dear case, low",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "d10c"
+    ]
+   }
+  },
+  {
+   "name": "od_hi",
+   "figure": "67",
+   "what": "the same in the dear case, high",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "d10d"
+    ]
+   }
+  },
+  {
+   "name": "xp1",
+   "figure": "31",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: plants with pipelines, campuses' plans, highest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_apo"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "xp2",
+   "figure": "64",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: plants with pipelines, campuses' plans, lowest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_soc"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "xy1",
+   "figure": "51",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: Bryant Ranch, campuses' plans, highest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "xy2",
+   "figure": "94",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: Bryant Ranch, campuses' plans, lowest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "xf1",
+   "figure": "65",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: the Cheyenne fuel cell plant, campuses' plans, highest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "xf2",
+   "figure": "126",
+   "what": "months of delay whose cost in value today equals the plant, at 10 percent a year: the Cheyenne fuel cell plant, campuses' plans, lowest rent",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "zp1",
+   "figure": "5.7",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: plants with pipelines, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_apo"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "zp2",
+   "figure": "7.3",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: plants with pipelines, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_soc"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "zy1",
+   "figure": "8.8",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: Bryant Ranch, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "zy2",
+   "figure": "9.6",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: Bryant Ranch, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "zf1",
+   "figure": "10.6",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: the Cheyenne fuel cell plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "zf2",
+   "figure": "11.6",
+   "what": "months of CoreWeave's revenue that equal the plant behind one megawatt of computing: the Cheyenne fuel cell plant, campuses' plans",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "oncor_a",
+   "figure": "27.1",
+   "what": "Oncor's average wait, days turned into months",
+   "how": "a / b",
+   "in": {
+    "a": [
+     825,
+     "days, the average Oncor states (large_load_public, Docket 58306)"
+    ],
+    "b": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "w5",
+   "figure": "3.98",
+   "what": "value today of five years of level income of 1 a year, at 10 percent",
+   "how": "(1 - (1 + i) ** (0 - y)) / g",
+   "in": {
+    "i": [
+     0.1,
+     "the same yearly rate"
+    ],
+    "y": [
+     5,
+     "years, about, the average length of CoreWeave contracts that S530 states"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "w20",
+   "figure": "8.93",
+   "what": "value today of 20 years of level rent of 1 a year, at 10 percent",
+   "how": "(1 - (1 + i) ** (0 - y)) / g",
+   "in": {
+    "i": [
+     0.1,
+     "the same yearly rate"
+    ],
+    "y": [
+     20,
+     "S179"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lrev0",
+   "figure": "7",
+   "what": "months a five-year contract must be brought forward for CoreWeave's revenue to pay for the plant: cheapest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lrev1",
+   "figure": "11",
+   "what": "months a five-year contract must be brought forward for CoreWeave's revenue to pay for the plant: dearest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lrev2",
+   "figure": "10",
+   "what": "months a five-year contract must be brought forward for CoreWeave's revenue to pay for the plant: cheapest bare plant, dear case",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lrev3",
+   "figure": "17",
+   "what": "months a five-year contract must be brought forward for CoreWeave's revenue to pay for the plant: dearest bare plant, dear case",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "e_cw"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lebd0",
+   "figure": "12",
+   "what": "months a five-year contract must be brought forward for CoreWeave's adjusted EBITDA to pay for the plant: cheapest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lebd1",
+   "figure": "19",
+   "what": "months a five-year contract must be brought forward for CoreWeave's adjusted EBITDA to pay for the plant: dearest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lebd2",
+   "figure": "16",
+   "what": "months a five-year contract must be brought forward for CoreWeave's adjusted EBITDA to pay for the plant: cheapest bare plant, dear case",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lebd3",
+   "figure": "28",
+   "what": "months a five-year contract must be brought forward for CoreWeave's adjusted EBITDA to pay for the plant: dearest bare plant, dear case",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "e_cwe"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lopi0",
+   "figure": "8",
+   "what": "years, about, a five-year contract must be brought forward for CoreWeave's adjusted operating income to pay for the plant: cheapest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g / 12",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "e_cwo"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "lopi2",
+   "figure": "13",
+   "what": "the same in the dear case",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g / 12",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "e_cwo"
+    ],
+    "w": [
+     "w5"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "d20",
+   "figure": "12",
+   "what": "months of delay at the highest rent, valued over its own 20 years: cheapest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w20"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "do_lo",
+   "figure": "15",
+   "what": "months of delay that pay for a plant paid for on the day of the order, 12 months before it starts: cheapest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q * (1 + i) ** b / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "i": [
+     0.1,
+     "the same yearly rate"
+    ],
+    "b": [
+     1,
+     "years of building, 12 months"
+    ]
+   }
+  },
+  {
+   "name": "do_hi",
+   "figure": "37",
+   "what": "the same with 18 months of building: dearest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q * (1 + i) ** b / (r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "i": [
+     0.1,
+     "the same yearly rate"
+    ],
+    "b": [
+     1.5,
+     "years of building, 18 months"
+    ]
+   }
+  },
+  {
+   "name": "bo1",
+   "figure": "4",
+   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: cheapest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "o": [
+     "owed"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "bo2",
+   "figure": "6",
+   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: dearest bare plant, campuses' plans",
+   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "o": [
+     "owed"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "bo3",
+   "figure": "5",
+   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: cheapest bare plant, dear case",
+   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "o": [
+     "owed"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "bo4",
+   "figure": "9",
+   "what": "months at which what is owed, with the rent put off beside it, both in value today, equals the plant: dearest bare plant, dear case",
+   "how": "m * n * ((1 - a * q / (o * m / g + r * w)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "o": [
+     "owed"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ]
+   }
+  },
+  {
+   "name": "b20_0",
+   "figure": "11",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, campuses' plans, 20 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.2,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b20_1",
+   "figure": "26",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, campuses' plans, 20 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.2,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b20_2",
+   "figure": "15",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, dear case, 20 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.2,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b20_3",
+   "figure": "40",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, dear case, 20 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.2,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "shr",
+   "figure": "0.374",
+   "what": "the Puerto Rico price over the sample's first outlay",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "c_pr"
+    ],
+    "b": [
+     "c_samp"
+    ]
+   }
+  },
+  {
+   "name": "b37_0",
+   "figure": "8",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, campuses' plans, 37 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     "shr"
+    ]
+   }
+  },
+  {
+   "name": "b37_1",
+   "figure": "21",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, campuses' plans, 37 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     "shr"
+    ]
+   }
+  },
+  {
+   "name": "b37_2",
+   "figure": "12",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, dear case, 37 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     "shr"
+    ]
+   }
+  },
+  {
+   "name": "b37_3",
+   "figure": "33",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, dear case, 37 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     "shr"
+    ]
+   }
+  },
+  {
+   "name": "b50_0",
+   "figure": "7",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, campuses' plans, 50 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.5,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b50_1",
+   "figure": "17",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, campuses' plans, 50 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.5,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b50_2",
+   "figure": "9",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, dear case, 50 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.5,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b50_3",
+   "figure": "27",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, dear case, 50 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.5,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b80_0",
+   "figure": "3",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, campuses' plans, 80 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.8,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b80_1",
+   "figure": "7",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, campuses' plans, 80 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.8,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b80_2",
+   "figure": "4",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: cheapest bare plant, dear case, 80 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_dlo"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.8,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "b80_3",
+   "figure": "11",
+   "what": "months of delay that pay for the plant when a share of its cost comes back as the grid arrives: dearest bare plant, dear case, 80 percent back",
+   "how": "m * n * (((r * w - a * q) / (r * w - a * q * s)) ** (0 - 1 / n) - 1) / g",
+   "in": {
+    "m": [
+     12,
+     "months in a year"
+    ],
+    "n": [
+     100000,
+     "the same large number"
+    ],
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_dhi"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "w": [
+     "w10"
+    ],
+    "g": [
+     "g10"
+    ],
+    "s": [
+     0.8,
+     "the share that comes back, a case"
+    ]
+   }
+  },
+  {
+   "name": "bo20_0",
+   "figure": "23",
+   "what": "the same from the order, 20 percent back, campuses' plans, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b20_0"
+    ]
+   }
+  },
+  {
+   "name": "bo20_1",
+   "figure": "44",
+   "what": "the same from the order, 20 percent back, campuses' plans, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b20_1"
+    ]
+   }
+  },
+  {
+   "name": "bo20_2",
+   "figure": "27",
+   "what": "the same from the order, 20 percent back, dear case, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b20_2"
+    ]
+   }
+  },
+  {
+   "name": "bo20_3",
+   "figure": "58",
+   "what": "the same from the order, 20 percent back, dear case, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b20_3"
+    ]
+   }
+  },
+  {
+   "name": "bo37_0",
+   "figure": "20",
+   "what": "the same from the order, 37 percent back, campuses' plans, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b37_0"
+    ]
+   }
+  },
+  {
+   "name": "bo37_1",
+   "figure": "39",
+   "what": "the same from the order, 37 percent back, campuses' plans, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b37_1"
+    ]
+   }
+  },
+  {
+   "name": "bo37_2",
+   "figure": "24",
+   "what": "the same from the order, 37 percent back, dear case, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b37_2"
+    ]
+   }
+  },
+  {
+   "name": "bo37_3",
+   "figure": "51",
+   "what": "the same from the order, 37 percent back, dear case, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b37_3"
+    ]
+   }
+  },
+  {
+   "name": "bo50_0",
+   "figure": "19",
+   "what": "the same from the order, 50 percent back, campuses' plans, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b50_0"
+    ]
+   }
+  },
+  {
+   "name": "bo50_1",
+   "figure": "35",
+   "what": "the same from the order, 50 percent back, campuses' plans, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b50_1"
+    ]
+   }
+  },
+  {
+   "name": "bo50_2",
+   "figure": "21",
+   "what": "the same from the order, 50 percent back, dear case, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b50_2"
+    ]
+   }
+  },
+  {
+   "name": "bo50_3",
+   "figure": "45",
+   "what": "the same from the order, 50 percent back, dear case, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b50_3"
+    ]
+   }
+  },
+  {
+   "name": "bo80_0",
+   "figure": "15",
+   "what": "the same from the order, 80 percent back, campuses' plans, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b80_0"
+    ]
+   }
+  },
+  {
+   "name": "bo80_1",
+   "figure": "25",
+   "what": "the same from the order, 80 percent back, campuses' plans, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b80_1"
+    ]
+   }
+  },
+  {
+   "name": "bo80_2",
+   "figure": "16",
+   "what": "the same from the order, 80 percent back, dear case, 12 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     12,
+     "S190"
+    ],
+    "b": [
+     "b80_2"
+    ]
+   }
+  },
+  {
+   "name": "bo80_3",
+   "figure": "29",
+   "what": "the same from the order, 80 percent back, dear case, 18 months of building",
+   "how": "a + b",
+   "in": {
+    "a": [
+     18,
+     "S190"
+    ],
+    "b": [
+     "b80_3"
+    ]
+   }
+  },
+  {
+   "name": "half",
+   "figure": "278",
+   "what": "half of the megawatts Williams files for Socrates South and North together",
+   "how": "a / 2",
+   "in": {
+    "a": [
+     556,
+     "S65"
+    ]
+   }
+  },
+  {
+   "name": "so_lo",
+   "figure": "84",
+   "what": "fixed payments for Socrates South over a full load of half of the 556 MW filed for two plants, USD a megawatt-hour before gas and usage",
+   "how": "a * million / (b * h)",
+   "in": {
+    "a": [
+     205,
+     "S65"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "b": [
+     "half"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ]
+   }
+  },
+  {
+   "name": "so_hi",
+   "figure": "117",
+   "what": "fixed payments for Socrates South over a full load of the 200 MW Ohio approved, USD a megawatt-hour before gas and usage",
+   "how": "a * million / (b * h)",
+   "in": {
+    "a": [
+     205,
+     "S65"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "b": [
+     200,
+     "S285"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ]
+   }
+  },
+  {
+   "name": "sm_lo",
+   "figure": "0.74",
+   "what": "the same payments, USD million a megawatt a year, on half of the 556 MW",
+   "how": "a / b",
+   "in": {
+    "a": [
+     205,
+     "S65"
+    ],
+    "b": [
+     "half"
+    ]
+   }
+  },
+  {
+   "name": "sm_hi",
+   "figure": "1.02",
+   "what": "the same on 200 MW",
+   "how": "a / b",
+   "in": {
+    "a": [
+     205,
+     "S65"
+    ],
+    "b": [
+     200,
+     "S285"
+    ]
+   }
+  },
+  {
+   "name": "eb_y",
+   "figure": "135",
+   "what": "Solaris' sample, EBITDA a year if spread evenly, USD million",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2025,
+     "S38"
+    ],
+    "b": [
+     15,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "eb_10",
+   "figure": "1,350",
+   "what": "the same by the end of ten years",
+   "how": "a * b",
+   "in": {
+    "a": [
+     "eb_y"
+    ],
+    "b": [
+     10,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "ti_10",
+   "figure": "1.6",
+   "what": "ten years of it over all spending, times",
+   "how": "a / b",
+   "in": {
+    "a": [
+     "eb_10"
+    ],
+    "b": [
+     850,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "ti_15",
+   "figure": "2.4",
+   "what": "fifteen years of it over all spending, times",
+   "how": "a / b",
+   "in": {
+    "a": [
+     2025,
+     "S38"
+    ],
+    "b": [
+     850,
+     "S38"
+    ]
+   }
+  },
+  {
+   "name": "card",
+   "figure": "250",
+   "what": "value of Cardinal Data Power that a purchase of about 8 percent for USD 20 million implies, USD million",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     20,
+     "S155"
+    ],
+    "b": [
+     8,
+     "S155"
+    ]
+   }
+  },
+  {
+   "name": "crn",
+   "figure": "30,900",
+   "what": "value of Crusoe after its round, USD million",
+   "how": "k * a",
+   "in": {
+    "a": [
+     30.9,
+     "S117"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "vg",
+   "figure": "5,000",
+   "what": "loan and notes of VoltaGrid, USD million",
+   "how": "k * (a + b)",
+   "in": {
+    "a": [
+     3,
+     "S573"
+    ],
+    "b": [
+     2,
+     "S573"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "ow_lo",
+   "figure": "3.2",
+   "what": "years of Solaris' own estimate of operating profit that pay for a plant at USD 1.4 million a megawatt",
+   "how": "a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "r": [
+     "e_sol"
+    ]
+   }
+  },
+  {
+   "name": "ow_hi",
+   "figure": "4.5",
+   "what": "the same at Solaris' sample price",
+   "how": "a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "r": [
+     "e_sol"
+    ]
+   }
+  },
+  {
+   "name": "core",
+   "figure": "0.065",
+   "what": "new engine cores every five years, the middle of Solaris' range, USD million a megawatt a year",
+   "how": "(a + b) / 2 / y / k",
+   "in": {
+    "a": [
+     300,
+     "S38"
+    ],
+    "b": [
+     350,
+     "S38"
+    ],
+    "y": [
+     5,
+     "years between new cores, S38"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "ow_hi2",
+   "figure": "5.3",
+   "what": "years, dearest bare plant, with new engine cores taken off each year",
+   "how": "a / (r - u)",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "r": [
+     "e_sol"
+    ],
+    "u": [
+     "core"
+    ]
+   }
+  },
+  {
+   "name": "crf",
+   "figure": "0.1315",
+   "what": "yearly payment that returns 1 at 10 percent over 15 years",
+   "how": "i * (1 + i) ** y / ((1 + i) ** y - 1)",
+   "in": {
+    "i": [
+     0.1,
+     "the yearly rate assumed"
+    ],
+    "y": [
+     15,
+     "years, the life assumed"
+    ]
+   }
+  },
+  {
+   "name": "gas_y",
+   "figure": "2.94",
+   "what": "mean price Texas power plants paid for gas, August 2025 to July 2026, USD a thousand cubic feet",
+   "how": "(a + b + c + d + e + f + g + h + i + j + k + l) / 12",
+   "in": {
+    "a": [
+     "gas_tx",
+     "2025-08"
+    ],
+    "b": [
+     "gas_tx",
+     "2025-09"
+    ],
+    "c": [
+     "gas_tx",
+     "2025-10"
+    ],
+    "d": [
+     "gas_tx",
+     "2025-11"
+    ],
+    "e": [
+     "gas_tx",
+     "2025-12"
+    ],
+    "f": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "g": [
+     "gas_tx",
+     "2026-02"
+    ],
+    "h": [
+     "gas_tx",
+     "2026-03"
+    ],
+    "i": [
+     "gas_tx",
+     "2026-04"
+    ],
+    "j": [
+     "gas_tx",
+     "2026-05"
+    ],
+    "k": [
+     "gas_tx",
+     "2026-06"
+    ],
+    "l": [
+     "gas_tx",
+     "2026-07"
+    ]
+   }
+  },
+  {
+   "name": "heat_y",
+   "figure": "1,014",
+   "what": "mean heat content over the same months, Btu a cubic foot",
+   "how": "(a + b + c + d + e + f + g + h + i + j + k + l) / 12",
+   "in": {
+    "a": [
+     "heat_tx",
+     "2025-08"
+    ],
+    "b": [
+     "heat_tx",
+     "2025-09"
+    ],
+    "c": [
+     "heat_tx",
+     "2025-10"
+    ],
+    "d": [
+     "heat_tx",
+     "2025-11"
+    ],
+    "e": [
+     "heat_tx",
+     "2025-12"
+    ],
+    "f": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "g": [
+     "heat_tx",
+     "2026-02"
+    ],
+    "h": [
+     "heat_tx",
+     "2026-03"
+    ],
+    "i": [
+     "heat_tx",
+     "2026-04"
+    ],
+    "j": [
+     "heat_tx",
+     "2026-05"
+    ],
+    "k": [
+     "heat_tx",
+     "2026-06"
+    ],
+    "l": [
+     "heat_tx",
+     "2026-07"
+    ]
+   }
+  },
+  {
+   "name": "ml100",
+   "figure": "37",
+   "what": "a megawatt-hour before gas, gas engines at the lower price the contracts here pay, load at 100 percent, USD",
+   "how": "(o * million * sp * r + fx * k * sp) / (h * u) + v",
+   "in": {
+    "o": [
+     1.4,
+     "S73"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "sp": [
+     1.19,
+     "S502"
+    ],
+    "r": [
+     "crf"
+    ],
+    "fx": [
+     39.57,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "kilowatts in a megawatt"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ],
+    "u": [
+     1.0,
+     "the part of the year's hours at full load that the load fills"
+    ],
+    "v": [
+     6.4,
+     "S513"
+    ]
+   }
+  },
+  {
+   "name": "ml100j",
+   "figure": "59",
+   "what": "the same with gas, gas engines at the lower price the contracts here pay, load at 100 percent, at July 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "ml100"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-07"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-07"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "ml100w",
+   "figure": "88",
+   "what": "the same with gas, gas engines at the lower price the contracts here pay, load at 100 percent, at January 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "ml100"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "mh80",
+   "figure": "47",
+   "what": "a megawatt-hour before gas, gas engines at the higher price the contracts here pay, load at 80 percent, USD",
+   "how": "(o * million * sp * r + fx * k * sp) / (h * u) + v",
+   "in": {
+    "o": [
+     "c_mcc"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "sp": [
+     1.19,
+     "S502"
+    ],
+    "r": [
+     "crf"
+    ],
+    "fx": [
+     39.57,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "kilowatts in a megawatt"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ],
+    "u": [
+     0.8,
+     "the part of the year's hours at full load that the load fills"
+    ],
+    "v": [
+     6.4,
+     "S513"
+    ]
+   }
+  },
+  {
+   "name": "mh80y",
+   "figure": "71",
+   "what": "the same with gas, gas engines at the higher price the contracts here pay, load at 80 percent, at the twelve months' mean price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "mh80"
+    ],
+    "p": [
+     "gas_y"
+    ],
+    "c": [
+     "heat_y"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "mh80w",
+   "figure": "98",
+   "what": "the same with gas, gas engines at the higher price the contracts here pay, load at 80 percent, at January 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "mh80"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "me100",
+   "figure": "52",
+   "what": "a megawatt-hour before gas, gas engines, load at 100 percent, USD",
+   "how": "(o * million * sp * r + fx * k * sp) / (h * u) + v",
+   "in": {
+    "o": [
+     2.24,
+     "USD million a megawatt: 2,240 a kilowatt, S513"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "sp": [
+     1.19,
+     "S502"
+    ],
+    "r": [
+     "crf"
+    ],
+    "fx": [
+     39.57,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "kilowatts in a megawatt"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ],
+    "u": [
+     1.0,
+     "the part of the year's hours at full load that the load fills"
+    ],
+    "v": [
+     6.4,
+     "S513"
+    ]
+   }
+  },
+  {
+   "name": "me80",
+   "figure": "63",
+   "what": "a megawatt-hour before gas, gas engines, load at 80 percent, USD",
+   "how": "(o * million * sp * r + fx * k * sp) / (h * u) + v",
+   "in": {
+    "o": [
+     2.24,
+     "USD million a megawatt: 2,240 a kilowatt, S513"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "sp": [
+     1.19,
+     "S502"
+    ],
+    "r": [
+     "crf"
+    ],
+    "fx": [
+     39.57,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "kilowatts in a megawatt"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ],
+    "u": [
+     0.8,
+     "the part of the year's hours at full load that the load fills"
+    ],
+    "v": [
+     6.4,
+     "S513"
+    ]
+   }
+  },
+  {
+   "name": "me100j",
+   "figure": "74",
+   "what": "the same with gas, gas engines, load at 100 percent, at July 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "me100"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-07"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-07"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "me80y",
+   "figure": "87",
+   "what": "the same with gas, gas engines, load at 80 percent, at the twelve months' mean price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "me80"
+    ],
+    "p": [
+     "gas_y"
+    ],
+    "c": [
+     "heat_y"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "me100w",
+   "figure": "103",
+   "what": "the same with gas, gas engines, load at 100 percent, at January 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "me100"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "me80w",
+   "figure": "115",
+   "what": "the same with gas, gas engines, load at 80 percent, at January 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "me80"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     8295,
+     "S513"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "ma100",
+   "figure": "61",
+   "what": "a megawatt-hour before gas, aeroderivative turbines, load at 100 percent, USD",
+   "how": "(o * million * sp * r + fx * k * sp) / (h * u) + v",
+   "in": {
+    "o": [
+     2.275,
+     "USD million a megawatt: 2,275 a kilowatt, S501"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "sp": [
+     1.55,
+     "S502"
+    ],
+    "r": [
+     "crf"
+    ],
+    "fx": [
+     9.99,
+     "S501"
+    ],
+    "k": [
+     1000,
+     "kilowatts in a megawatt"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ],
+    "u": [
+     1.0,
+     "the part of the year's hours at full load that the load fills"
+    ],
+    "v": [
+     5.97,
+     "S501"
+    ]
+   }
+  },
+  {
+   "name": "ma80",
+   "figure": "74",
+   "what": "a megawatt-hour before gas, aeroderivative turbines, load at 80 percent, USD",
+   "how": "(o * million * sp * r + fx * k * sp) / (h * u) + v",
+   "in": {
+    "o": [
+     2.275,
+     "USD million a megawatt: 2,275 a kilowatt, S501"
+    ],
+    "million": [
+     1000000,
+     "dollars in a million"
+    ],
+    "sp": [
+     1.55,
+     "S502"
+    ],
+    "r": [
+     "crf"
+    ],
+    "fx": [
+     9.99,
+     "S501"
+    ],
+    "k": [
+     1000,
+     "kilowatts in a megawatt"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ],
+    "u": [
+     0.8,
+     "the part of the year's hours at full load that the load fills"
+    ],
+    "v": [
+     5.97,
+     "S501"
+    ]
+   }
+  },
+  {
+   "name": "ma100j",
+   "figure": "86",
+   "what": "the same with gas, aeroderivative turbines, load at 100 percent, at July 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "ma100"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-07"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-07"
+    ],
+    "h": [
+     9447,
+     "S501"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "ma80y",
+   "figure": "102",
+   "what": "the same with gas, aeroderivative turbines, load at 80 percent, at the twelve months' mean price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "ma80"
+    ],
+    "p": [
+     "gas_y"
+    ],
+    "c": [
+     "heat_y"
+    ],
+    "h": [
+     9447,
+     "S501"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "ma100w",
+   "figure": "119",
+   "what": "the same with gas, aeroderivative turbines, load at 100 percent, at January 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "ma100"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     9447,
+     "S501"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "ma80w",
+   "figure": "133",
+   "what": "the same with gas, aeroderivative turbines, load at 80 percent, at January 2026's price, USD",
+   "how": "b + p / (c / k) * h / k",
+   "in": {
+    "b": [
+     "ma80"
+    ],
+    "p": [
+     "gas_tx",
+     "2026-01"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-01"
+    ],
+    "h": [
+     9447,
+     "S501"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "neb",
+   "figure": "119",
+   "what": "what Nebius pays Bloom at most, if every guaranteed megawatt ran every hour, USD a megawatt-hour",
+   "how": "a * u / (b * y * h)",
+   "in": {
+    "a": [
+     2.6,
+     "S202"
+    ],
+    "u": [
+     1000000000,
+     "dollars in a billion"
+    ],
+    "b": [
+     250,
+     "S202"
+    ],
+    "y": [
+     10,
+     "S202"
+    ],
+    "h": [
+     8760,
+     "hours in a year"
+    ]
+   }
+  },
+  {
+   "name": "fu1",
+   "figure": "15",
+   "what": "gas for one megawatt-hour in Bloom's cells at 5,811 Btu a kilowatt-hour, at July 2026's price, USD",
+   "how": "p / (c / k) * h / k",
+   "in": {
+    "p": [
+     "gas_tx",
+     "2026-07"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-07"
+    ],
+    "h": [
+     5811,
+     "S247"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "fu2",
+   "figure": "19",
+   "what": "gas for one megawatt-hour in Bloom's cells at 7,127 Btu a kilowatt-hour, at July 2026's price, USD",
+   "how": "p / (c / k) * h / k",
+   "in": {
+    "p": [
+     "gas_tx",
+     "2026-07"
+    ],
+    "c": [
+     "heat_tx",
+     "2026-07"
+    ],
+    "h": [
+     7127,
+     "S247"
+    ],
+    "k": [
+     1000,
+     "cubic feet in a thousand, and kilowatt-hours in a megawatt-hour"
+    ]
+   }
+  },
+  {
+   "name": "it_lo",
+   "figure": "1.9",
+   "what": "plant behind one megawatt of computing, USD million: cheapest bare plant",
+   "how": "a * q",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     "q_ab"
+    ]
+   }
+  },
+  {
+   "name": "it_hi",
+   "figure": "2.9",
+   "what": "plant behind one megawatt of computing, USD million: dearest bare plant",
+   "how": "a * q",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     "q_mo"
+    ]
+   }
+  },
+  {
+   "name": "sh_lo",
+   "figure": "19",
+   "what": "cheapest bare plant as a share of TeraWulf's dearer building, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "it_lo"
+    ],
+    "b": [
+     10,
+     "USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW"
+    ]
+   }
+  },
+  {
+   "name": "sh_hi",
+   "figure": "36",
+   "what": "dearest bare plant as a share of TeraWulf's cheaper building, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "it_hi"
+    ],
+    "b": [
+     8,
+     "USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW"
+    ]
+   }
+  },
+  {
+   "name": "rounds",
+   "figure": "3,900",
+   "what": "twenty-two rounds in young companies, USD million, to the nearest hundred",
+   "how": "1000 * valar + form + antora + blue + reverion + emerald + heron + peak + tar + parallax + cardinal + gridcare + dgm + verse + karman + branch + cloop + aston + agent + beebop + teragen + amphi",
+   "in": {
+    "valar": [
+     1,
+     "S147"
+    ],
+    "form": [
+     750,
+     "S137"
+    ],
+    "antora": [
+     550,
+     "S151"
+    ],
+    "blue": [
+     380,
+     "S214"
+    ],
+    "reverion": [
+     175,
+     "S110"
+    ],
+    "emerald": [
+     150,
+     "S130"
+    ],
+    "heron": [
+     140,
+     "S121"
+    ],
+    "peak": [
+     132,
+     "S39"
+    ],
+    "tar": [
+     120,
+     "S126"
+    ],
+    "parallax": [
+     117,
+     "S396"
+    ],
+    "cardinal": [
+     70,
+     "S155"
+    ],
+    "gridcare": [
+     64,
+     "S201"
+    ],
+    "dgm": [
+     60,
+     "S246"
+    ],
+    "verse": [
+     54,
+     "S306"
+    ],
+    "karman": [
+     40,
+     "S497"
+    ],
+    "branch": [
+     33,
+     "S120"
+    ],
+    "cloop": [
+     26,
+     "S316"
+    ],
+    "aston": [
+     20,
+     "S493"
+    ],
+    "agent": [
+     11,
+     "S485"
+    ],
+    "beebop": [
+     20,
+     "S540"
+    ],
+    "teragen": [
+     6,
+     "S128"
+    ],
+    "amphi": [
+     5.5,
+     "S405"
+    ]
+   }
+  },
+  {
+   "name": "top5",
+   "figure": "73",
+   "what": "the rounds of Valar, Form, Antora, Blue Energy and Reverion as a share of the twenty-two, percent",
+   "how": "100 * (1000 * a + b + c + d + e) / t",
+   "in": {
+    "a": [
+     1,
+     "S147"
+    ],
+    "b": [
+     750,
+     "S137"
+    ],
+    "c": [
+     550,
+     "S151"
+    ],
+    "d": [
+     380,
+     "S214"
+    ],
+    "e": [
+     175,
+     "S110"
+    ],
+    "t": [
+     "rounds"
+    ]
+   }
+  },
+  {
+   "name": "nvsb",
+   "figure": "3,000",
+   "what": "what NVIDIA has prepaid and agreed to put into SB Energy, USD million",
+   "how": "k * (a + b)",
+   "in": {
+    "a": [
+     1.5,
+     "S134"
+    ],
+    "b": [
+     1.5,
+     "S133"
+    ],
+    "k": [
+     1000,
+     "thousands in a million, millions in a billion"
+    ]
+   }
+  }
+ ],
+ "counts": [
+  {
+   "figure": "687",
+   "of": "days: Oncor's median as large_load_public gives it (row llpub, Docket 58306, item 210, page 64; the field duration_as_stated is text)"
+  },
+  {
+   "figure": "825",
+   "of": "days: Oncor's average, the same document and page, large_load_public"
+  },
+  {
+   "figure": "79",
+   "of": "finished transmission connections behind Oncor's median and average, large_load_statements, the same document"
+  },
+  {
+   "figure": "44.6",
+   "of": "USD billion: whole page of S410, \"The Anthropic Services Agreements provide for aggregate payments to us of up to approximately $44.6 billion\""
+  },
+  {
+   "figure": "500",
+   "of": "USD million: whole page of S47, \"a total commitment of up to $500,000\", in thousands of dollars, the MUFG facility of 10 February 2026"
+  }
+ ],
+ "answers": []
+}

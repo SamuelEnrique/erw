@@ -1,20 +1,28 @@
-# What a megawatt-hour of on-site gas power costs, all in, for a load that runs at 100 (low) or 80 (high) percent all year, beside a fuel cell contract and what Texas industry pays (USD a megawatt-hour); worked out in the report but for the industry's price
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
+# What a megawatt-hour of on-site gas power costs, all in, for a load that runs at 100 (low) or 80 (high) percent all year, beside two signed contracts and what Texas industry pays (USD a megawatt-hour); worked out in the report but for the industry's price
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
+# S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
+# S73: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm
+# S187: https://www.elpasotexas.gov/assets/Press-Releases/2026.06.18-NEWS-RELEASE_City-Opposes-Proposed-McCloud-Generation-CCN-Cites-Deficient-Analysis-and-Risks-to-Ratepayers.pdf
 # S202: https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm
 # S247: https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf
+# S285: https://content.govdelivery.com/accounts/OHPUC/bulletins/3e43bed
 # S501: https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf
 # S502: https://www.wartsila.com/docs/default-source/investors/financial-materials/other-ir-presentations/data-centre-seminar-presentation.pdf?sfvrsn=fff81242_1
 # S513: https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf
 # T6: ERW table `eia_retail_electricity_prices`: EIA, Electric Power Monthly, average retail price of electricity to industry, by state and month; retrieved 23 December 2026. https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
-plant,what_is_in_it,low,high,main_inputs,source
-"Gas engines, cost by EIA, the federal energy statistics agency",before gas,52,63,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
-"Gas engines, cost by EIA, the federal energy statistics agency",with gas at July 2026's price or the year's mean,74,87,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
-"Gas engines, cost by EIA, the federal energy statistics agency",with gas at January 2026's price,103,115,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
-"Small turbines built from aircraft engines (aeroderivatives), EIA's cost",before gas,61,74,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
-"Small turbines built from aircraft engines (aeroderivatives), EIA's cost",with gas at July 2026's price or the year's mean,86,102,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
-"Small turbines built from aircraft engines (aeroderivatives), EIA's cost",with gas at January 2026's price,119,133,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
-"Fuel cells, Nebius' contract with Bloom",before gas,119,119,up to USD 2.6 billion over ten years for 250 MW,"S202, S247"
-"Fuel cells, Nebius' contract with Bloom","gas alone, July 2026",15,19,up to USD 2.6 billion over ten years for 250 MW,"S202, S247"
-"Beside them: industry in Texas, delivered","delivered price, October 2026",71.9,71.9,"average price in October, and in January 2026",T6
-"Beside them: industry in Texas, delivered","delivered price, January 2026",72.4,72.4,"average price in October, and in January 2026",T6
+plant,what_is_in_it,low,high,what_it_is,source
+Gas engines at the prices contracts here pay,before gas,37,47,"our sum, at USD 1,400 to 1,510 a kilowatt","S73, S187, S513, S502"
+Gas engines at the prices contracts here pay,with gas at July 2026's price or the year's mean,59,71,"our sum, at USD 1,400 to 1,510 a kilowatt","S73, S187, S513, S502"
+Gas engines at the prices contracts here pay,with gas at January 2026's price,88,98,"our sum, at USD 1,400 to 1,510 a kilowatt","S73, S187, S513, S502"
+Gas engines at EIA's cost,before gas,52,63,"our sum, at USD 2,240 a kilowatt in dollars of 2022","S513, S502"
+Gas engines at EIA's cost,with gas at July 2026's price or the year's mean,74,87,"our sum, at USD 2,240 a kilowatt in dollars of 2022","S513, S502"
+Gas engines at EIA's cost,with gas at January 2026's price,103,115,"our sum, at USD 2,240 a kilowatt in dollars of 2022","S513, S502"
+"Small turbines built from aircraft engines, at EIA's cost",before gas,61,74,"our sum, at USD 2,275 in dollars of 2025","S501, S502"
+"Small turbines built from aircraft engines, at EIA's cost",with gas at July 2026's price or the year's mean,86,102,"our sum, at USD 2,275 in dollars of 2025","S501, S502"
+"Small turbines built from aircraft engines, at EIA's cost",with gas at January 2026's price,119,133,"our sum, at USD 2,275 in dollars of 2025","S501, S502"
+"Socrates South, Ohio",before gas,84,117,"a signed contract's fixed payments, pipeline included; fuel is charged on top","S65, S285"
+"Fuel cells, Nebius with Bloom",before gas,119,119,"a signed contract, up to USD 2.6 billion over ten years for 250 MW","S202, S247"
+"Fuel cells, Nebius with Bloom","gas alone, July 2026",15,19,"a signed contract, up to USD 2.6 billion over ten years for 250 MW","S202, S247"
+Beside them: industry in Texas,"delivered price, October 2026",71.9,71.9,"average delivered price, October and January 2026",T6
+Beside them: industry in Texas,"delivered price, January 2026",72.4,72.4,"average delivered price, October and January 2026",T6

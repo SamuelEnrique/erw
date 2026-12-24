@@ -1,0 +1,20 @@
+# Months from the order until the grid arrives at which a landlord's earlier rent pays for a gas plant, by the share of its cost that comes back on that day; the shares are cases and not forecasts; worked out in the report
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
+# figures as in the report; a figure worked out there is named so in its column or its note
+# S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
+# S73: https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm
+# S179: https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm
+# S190: https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm
+# S191: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm
+# S587: https://energia.pr.gov/wp-content/uploads/sites/7/2024/03/20240315-AP20240001-Exhibit-C-Execution-Version.pdf
+percent_of_cost_back,as_told,case,months_low,months_high,source
+0,nothing,the campuses' plans,25,50,"S73, S38, S179, S191, S190"
+0,nothing,"the dear case, with spare machines",30,67,"S73, S38, S179, S191, S190"
+20,a fifth,the campuses' plans,23,44,"S73, S38, S179, S191, S190"
+20,a fifth,"the dear case, with spare machines",27,58,"S73, S38, S179, S191, S190"
+37,"37 percent, the Puerto Rico price against Solaris' sample",the campuses' plans,20,39,"S73, S38, S179, S191, S190, S587"
+37,"37 percent, the Puerto Rico price against Solaris' sample","the dear case, with spare machines",24,51,"S73, S38, S179, S191, S190, S587"
+50,half,the campuses' plans,19,35,"S73, S38, S179, S191, S190"
+50,half,"the dear case, with spare machines",21,45,"S73, S38, S179, S191, S190"
+80,four fifths,the campuses' plans,15,25,"S73, S38, S179, S191, S190"
+80,four fifths,"the dear case, with spare machines",16,29,"S73, S38, S179, S191, S190"

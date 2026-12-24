@@ -1,12 +1,12 @@
 # Returns told on on-site gas plants (percent a year); different things and not one market's price for one thing
-# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
+# written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
 # S59: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
 # S165: https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm
 # S170: https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm
 what_is_priced,percent_low,percent_high,as_told,what_it_is,terms,source
-"A whole 300 MW plant, to its owner",18,20,18 to 20,"a hypothetical sample and a target, before debt","USD 600 million at the start, 850 over its life; a 10-year contract with its 5-year option used",S38
-Solaris' present and planned spending on power,,,mid to high teens,"return on capital, another measure; its own claim",the figure nearest a real plant,S38
-A loan on the Stateline venture's machines,9.85,9.85,9.85,a signed loan from Stonebriar,"up to USD 550 million or 80 percent of cost; 72 months, the last 20 percent at the end; no claim on Solaris",S59
-49 percent of Williams' five plants,6.35,6.35,6.35,"a sold share, its return a target","USD 5,340 million; no part in the long-term gain; Williams may buy the partners out between years 7 and 14 for the balance left","S165, S170"
+"A whole 300 MW plant, to its owner",18,20,18 to 20,"a hypothetical sample and a target, before debt","USD 600 million at the start, 850 over its life; 10 years with a 5-year option used",S38
+Solaris' present and planned spending on power,,,mid to high teens,"return on capital, its own claim",the figure nearest a real plant,S38
+A loan on the Stateline venture's machines,9.85,9.85,9.85,a signed loan from Stonebriar,"up to USD 550 million or 80 percent of cost, over 72 months",S59
+49 percent of Williams' five plants,6.35,6.35,6.35,"a sold share, its return a target","USD 5,340 million; Williams may buy the partners out between years 7 and 14","S165, S170"
