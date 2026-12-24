@@ -28,9 +28,9 @@
    "state": {
     "is": "final",
     "date": "2026-09-30",
-    "what": "In its first quarter of service Williams booked USD 35 million of fixed and USD 5 million of variable lease income; the contract runs 10 years with no right to cancel, and the customer may add five.",
+    "what": "From late July 2026, when Socrates South went into service, to 30 September Williams booked USD 35 million of fixed and USD 5 million of variable lease income; the contract runs 10 years with no right to cancel, and the customer may add five.",
     "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
-    "said": "In the third quarter of 2026, the Socrates South power generation facility was placed in service. The related power purchase agreement has an initial noncancellable term of 10 years with an option for the customer to extend the term by an additional five years. ... Lease income - fixed $ 35 $ - $ 35 $ - Lease income - variable 5 - 5 -",
+    "said": "The related power purchase agreement has an initial noncancellable term of 10 years with an option for the customer to extend the term by an additional five years. ... Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 (Millions) Lease income - fixed $ 35 $ - $ 35 $ - Lease income - variable 5 - 5 - ... Socrates South was placed into service in late July 2026.",
     "publisher": "Williams"
    }
   },
@@ -205,10 +205,10 @@
    "publisher": "INNIO",
    "state": {
     "is": "followed",
-    "date": "2026-10-27",
-    "what": "The customer added 620 MW and signed a long service agreement for the first 500 MW.",
-    "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/ex991.htm",
-    "said": "620 MW follow-on order - adding to the 1.1 GW booked in Q2 2026 - and a long-term lifecycle service agreement for the first 500 MW of previously ordered capacity",
+    "date": "2026-10-22",
+    "what": "The customer added 620 MW, booked in September 2026, and signed a long-term full maintenance agreement for the first 500 MW.",
+    "url": "https://www.innio.com/en/news-media/press-releases/innio-secures-620-mw-data-center-follow-on-order/",
+    "said": "The 620 MW equipment order was booked in September 2026. ... Separately, the customer has signed a long-term full maintenance agreement covering the first 500 MW of the previously ordered capacity.",
     "publisher": "INNIO"
    }
   },
@@ -248,9 +248,9 @@
    "state": {
     "is": "followed",
     "date": "2026-03-16",
-    "what": "Nscale, which bought the campus, set two gigawatts for the first half of 2028.",
+    "what": "Nscale announced on 16 March 2026 that it had bought the campus, and set two gigawatts of Caterpillar gas generation there for the first half of 2028.",
     "url": "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory",
-    "said": "Nscale Acquires the Monarch Compute Campus ... Nscale will deploy Caterpillar G3500 series natural gas generator sets at sufficient scale to achieve two gigawatts of power generation by the first half of 2028",
+    "said": "March 16, 2026 Share Nscale Acquires the Monarch Compute Campus ... Nscale will deploy Caterpillar G3500 series natural gas generator sets at sufficient scale to achieve two gigawatts of power generation by the first half of 2028",
     "publisher": "Nscale"
    }
   },
@@ -462,6 +462,27 @@
     "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
     "said": "has signed a landmark sales agreement with American Electric Power (AEP), one of North America's largest electric utilities, to provide up to 1.6 gigawatts (GW) of Mainspring Linear Generators through 2034. As part of the agreement, AEP purchased its first tranche of the Mainspring products, at 190 megawatts (MW), for delivery beginning in 2027.",
     "publisher": "Mainspring Energy"
+   }
+  },
+  {
+   "gap": "Ohio's siting board approved Socrates the Younger, a 250 MW gas plant",
+   "date": "2026-06-26",
+   "what": "Ohio's siting board approved Socrates the Younger, a 250 MW gas plant with 116 MW of batteries in Licking County that Will-Power OH, LLC is to build for the data center of a Meta affiliate, with no physical connection to the grid. The board counts the gas plant and the batteries apart.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Ohio Power Siting Board; Will-Power OH; Sidecat, a Meta affiliate",
+   "law": false,
+   "rank": 1,
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/41dd5f2",
+   "title": "OPSB authorizes construction of Licking County power plant",
+   "said": "approved the construction of a 250 megawatt natural gas fired electric generation facility in Licking County. The Socrates the Younger (STY) Power Generation Facility will operate \"behind-the-meter\" to serve the electric load of an adjacent data center and will not be physically connected to the electric power grid. ... Will-Power OH, LLC will construct and operate the power plant ... The project will incorporate 116 MW of battery energy storage ... Sidecat, LLC, an affiliate of Meta Platforms, Inc. will consume the power generated by the facility.",
+   "publisher": "Ohio Power Siting Board",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-02",
+    "what": "Williams' quarterly report gives the project 340 MW of capacity, its own count and not the board's, with no word on what it takes in, and expects it in service in the second half of 2028 if permits come in time.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "The Socrates the Younger project, in Ohio, has a term of 10 years, and Williams expects the project to be placed into service the second half of 2028 and to provide 340 MW of capacity. ... All expected in-service dates assume timely receipt of permits.",
+    "publisher": "Williams"
    }
   }
  ],
