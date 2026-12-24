@@ -109,6 +109,25 @@ Not done, on purpose: **the map.** The director's first bold move was a map of t
 warehouse or page of the thesis gives a plant's place more exactly than its state, and a place put in from memory would be the one
 thing on these pages with no source under it. If a source with coordinates is read later (FERC's or EIA's), the map is the first drawing to add.
 
+## Pass 5
+
+Stills read: `stills/pass5/`. Scores: venture partner 7.5 of 10; design director 8.4 (desk 8.6, phone 8.0); machine-made reader 7
+(`readers/p5_*.md`).
+
+The three worst, and what was done (stills after: `stills/pass6-desk.jpg`, `stills/pass6-phone.jpg`):
+
+1. **Red and black traded places on the same three numbers.** Loans, owners' money and the part nobody breaks down now keep one color
+   each on every page.
+2. **A partner could not tell who keeps the 18.78.** The front page has a ruler of it: 6.71 at the dock, 18.78 for the voyage and whoever
+   held the cargo, and under it, on the same scale, what a plant takes for the fee and for its last unsold cargoes. The headline
+   says it: none of it reached a plant that had sold its cargoes.
+3. **Every fact was printed, often twice, at one weight.** The companies are one ledger, by what they have running, being built and
+   planned; the ownership shares stand once, on the capital page. A phone shows the first rows of a long list and a button that names
+   how many more there are.
+
+Not taken: the partner asks for a view ("declining to weigh is evasive"). The thesis's rule is that it recommends nothing, so the page
+says which belief is judged first and when. Whether it should weigh them is Samuel's.
+
 ## The geothermal thesis, pass 1
 
 Chain 996 pushed version 1 of a geothermal thesis in the morning, so the same view was built for it: thirteen pages, one drawing
@@ -256,3 +275,19 @@ The three worst, and what was done (stills after: `stills/landing/pass5.jpg`):
 Also mended: names and shares inside the blocks of the two companies' chart; what one block of the payback chart is worth; the note on † and
 T stands before their first use; two beliefs whose "against" was only a caveat have evidence; who checked the thesis is said as the record says
 it. Left for Samuel: a contact, a name, and whether the source numbers are renumbered when a thesis is finished.
+
+## The landing page, pass 5
+
+Scores: venture partner 7 of 10; design director 8.3 (desk 8.5, phone 8.1); machine-made reader 7.5 (`readers/b5_*.md`).
+
+The three worst, and what was done (stills after: `stills/landing/pass6.jpg`):
+
+1. **Nobody is behind it.** Not mended: a name and a contact are the owner's to give. The block now says where the facts come from, who
+   checked them and what was not checked, and claims nothing more.
+2. **The capacity chart seemed to deny its headline.** The increase is solid red over a line at the 2027 level, with "7.82 by 2027" under it
+   and "9.83 after" above it.
+3. **The proof was described before it was shown.** The red line now runs out of the chart, from the September gap, through the axis and down
+   to the September cell of each of the two published rows it was read from. A block beside it says so in two sentences.
+
+Also mended: the page lists what is inside the thesis, each a link; three beliefs in place of six, each with its date; the draft's section
+has a drawing under every headline; the niche list is two a sector.

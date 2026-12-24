@@ -181,7 +181,7 @@ export const costs = () => data.cost_kw.map((q) => q.usd_per_kw);
 export const coreOf = () => [...new Set(data.map_segments.map((q) => q.segment))].map((g) => ({ place: g, of: data.map_segments.filter((q) => q.segment === g && q.scope === "core").map((q) => q.company) })).filter((q) => q.of.length);
 const Tag = ({ n, c }: { n: string; c?: string }) => <a className="tag" data-c={c} href={`#${slug(n)}`}>{n}</a>;
 export function Investors({ w }: P) {
-  const v = w.investors, kinds = v.kinds as Record<string, string>, rows = data.investors_multi.filter((q) => q.two_or_more_in_the_first_tier === "yes").map((q) => ({ name: q.investor, kind: kinds[q.investor], pub: /^(US Department|ARPA)/.test(q.investor), pages: q.which_rounds, of: q.which_companies.split("; ") })).sort((a, b) => b.of.length - a.of.length);
+  const v = w.investors, kinds = v.kinds as Record<string, string>, rows = data.investors_multi.filter((q) => q.two_or_more_in_the_first_tier === "yes").map((q) => ({ name: q.investor, kind: kinds[q.investor], pub: /^(US Department|ARPA)/.test(q.investor), pages: q.which_rounds, of: q.which_companies.split("; ") })).sort((a, b) => b.of.length - a.of.length || Number(b.name === "Nabors Industries") - Number(a.name === "Nabors Industries"));
   const List = ({ pub }: { pub: boolean }) => <div className="named">{rows.filter((q) => q.pub === pub).map((q, i) => <div key={q.name} data-lead={!pub && !i ? 1 : undefined}><p><b>{q.name}</b>{q.kind ? <span className="note">{q.kind}</span> : null}</p><p className="fig">{q.of.length}</p><p className="tags">{q.of.map((n) => <Tag key={n} n={n} c={/round page/.test((q.pages.split(`${n} `)[1] ?? "").split(")")[0]) ? (!pub && !i ? "red" : "ink") : "open"} />)}</p></div>)}</div>;
   return (
     <>

@@ -44,7 +44,7 @@ await withBrowser(async (h) => {
   const tabs = await h.evaluate("[...document.querySelectorAll('[role=tab]')].map((t) => t.id.slice(4))");
   say(tabs.length === (/geothermal/.test(PAGE) ? 17 : 9), `${tabs.length} pages: ${tabs.join(", ")}`);
   for (const t of tabs) {
-    await h.evaluate(`location.hash = '${t}'; scrollTo(0, 0); 1`); await sleep(260);
+    await h.evaluate(`location.hash = '${t}'; scrollTo(0, 0); 1`); await sleep(t === tabs[0] ? 2500 : 260);
     const r = await h.evaluate(`(() => { const p = document.getElementById('panel-${t}'), W = document.documentElement.clientWidth, N = document.querySelector('.np'), cs = getComputedStyle(N), nb = N.getBoundingClientRect(), lo = nb.left + parseFloat(cs.paddingLeft), hi = nb.right - parseFloat(cs.paddingRight), vis = (e) => e.getClientRects().length > 0;
       const small = new Set(), raw = [], q = document.createTreeWalker(document.querySelector('.np'), NodeFilter.SHOW_TEXT);
       while (q.nextNode()) { const e = q.currentNode.parentElement, s = q.currentNode.data; if (!s.trim() || !vis(e)) continue; if (parseFloat(getComputedStyle(e).fontSize) < 12) small.add(s.slice(0, 24)); if ('${t}' !== 'sources' && /\\[(a|[ST]\\d+)[\\],]/.test(s)) raw.push(s.slice(0, 60)); }

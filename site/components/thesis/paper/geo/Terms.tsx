@@ -20,7 +20,7 @@ function Choice<V extends string | number>({ name, of, value, set }: { name: str
 
 /** the cash of one kilowatt, year on year from the day it is paid for, and what is left at the contract's end */
 function Curve({ q, words }: { q: Terms; words: TermsWords }) {
-  const [box, W] = useWidth<HTMLDivElement>(716), small = W < 520, L = small ? 46 : 62, R = small ? 12 : 20, T = 16, H = small ? 270 : 330, B = 30;
+  const [box, W] = useWidth<HTMLDivElement>(716), small = W < 520, L = small ? 58 : 62, R = small ? 12 : 20, T = 16, H = small ? 270 : 330, B = 30;
   const s = running(flows(q)), hi = Math.max(5000, Math.ceil(Math.max(...s) / 5000) * 5000), lo = -10000, X = (t: number) => L + ((W - L - R) * t) / 30, Y = (v: number) => T + ((H - T - B) * (hi - v)) / (hi - lo);
   const paid = back(flows(q)), end = s[s.length - 1], ticks = Array.from({ length: (hi - lo) / 5000 + 1 }, (_, i) => lo + i * 5000).filter((v) => hi <= 10000 || v % 10000 === 0), right = X(q.years) + 90 > W;
   return (

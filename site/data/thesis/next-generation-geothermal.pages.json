@@ -592,8 +592,8 @@
   }
  },
  "investors": {
-  "head": "The private name in the most rounds is a drilling contractor",
-  "deck": "Nabors Industries is named in the rounds of four companies [S207, S220, S244, S297]. Two of them, GA Drilling and Quaise, are building new ways to drill hard rock. By a press report it is in a fifth, Hephae [R4].",
+  "head": "A drilling contractor and a foundation are each named in the rounds of four companies",
+  "deck": "Nabors Industries, the contractor, is in Ignis, GA Drilling, Quaise and Sage [S207, S220, S244, S297]. GA Drilling and Quaise are building new ways to drill hard rock. By a press report it is in a fifth, Hephae [R4].",
   "title": "Who stands behind two or more of the 36",
   "unit": "Dark: a round's own page names the investor. Outlined: only the investor's list, a filing or a company's page does. Red is Nabors.",
   "kinds": {
