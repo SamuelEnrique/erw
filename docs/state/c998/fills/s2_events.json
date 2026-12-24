@@ -1,0 +1,63 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower s2_events",
+ "day": "2026-12-24",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "Vistra, Diamondback and Helix formed a venture to power an AI campus near",
+   "date": "2026-12-03",
+   "what": "A joint venture of Vistra, Diamondback and Helix Digital Infrastructure is to power the first phase of an AI data center campus at Bryant Ranch near Midland, Texas: 486 MW of load, carried by ERock's modular gas generators with added energy storage. ERock, the supplier, gives no price, no size for the storage and no capacity of the generators themselves.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Vistra; Diamondback Energy; Helix Digital Infrastructure; ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+   "title": "ERock Announces 486 MW Agreement to Supply Onsite Power for West Texas AI Data Center Campus",
+   "said": "today announced an agreement with a joint venture of Vistra (NYSE: VST), Diamondback (NASDAQ: FANG) and Helix Digital Infrastructure for the delivery and installation of ERock generators to support 486 megawatts (MW) of load for an AI data center campus at Bryant Ranch near Midland, Texas. ... The ERock power system will provide bridge power to the first phase of the campus. ... The 486 MW of load will be covered by ERock's modular natural gas RockBlock generators, supported by additional energy storage.",
+   "publisher": "ERock",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "Agreed, not built. Part of the generators already stood in ERock's order book at the end of the third quarter.",
+    "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+    "said": "This agreement includes generators that were in the backlog at the end of the third quarter and represents an incremental backlog addition for balance of plant and installation work.",
+    "publisher": "ERock"
+   }
+  },
+  {
+   "gap": "A frontier AI lab, which the sellers do not name, signed a 15-year",
+   "date": "2026-12-03",
+   "what": "ERock expects to begin installing the generators for the Bryant Ranch campus in Texas in mid-2027 and to finish by mid-2028. These are dates of installation: the release gives no day of first power or of full running, and does not name the campus's customer or its contract.",
+   "kind": "construction, first operation or restart step",
+   "parties": "ERock; Vistra; Diamondback Energy; Helix Digital Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+   "title": "ERock Announces 486 MW Agreement to Supply Onsite Power for West Texas AI Data Center Campus",
+   "said": "ERock expects to begin installation activities in mid-2027 and to complete installation by mid-2028.",
+   "publisher": "ERock",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-03",
+    "what": "The plant is a bridge: if the campus later connects to the grid, the generators are expected to turn to backup and dispatchable power. The release gives neither a year nor a size for that connection.",
+    "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+    "said": "If the campus later connects to the grid, the systems are expected to transition to backup power and dispatchable power.",
+    "publisher": "ERock"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.diamondbackenergy.com/news-releases/news-release-details/vistra-diamondback-energy-and-helix-digital-infrastructure",
+   "why": "not fetched: robots.txt cannot be read (HTTP 403); the partner's copy of the venture's release, would give the cost, the contract, the grid connection and the start"
+  },
+  {
+   "url": "https://www.helixdi.com/",
+   "why": "not fetched: robots.txt shuts claudebot out by name; the other partner's news page"
+  }
+ ]
+}

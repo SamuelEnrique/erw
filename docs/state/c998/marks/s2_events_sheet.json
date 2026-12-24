@@ -1,0 +1,29 @@
+{
+ "part": "s2_events",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-12-03: A joint venture of Vistra, Diamondback and Helix Digital Infrastructure is to power the first phase of an AI data center campus at Bryant Ranch near Midland, Texas: 486 MW of load, carried by ERock's modular gas generators with added energy storage. ERock, the supplier, gives no price, no size for the storage and no capacity of the generators themselves.",
+   "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+   "said": "today announced an agreement with a joint venture of Vistra (NYSE: VST), Diamondback (NASDAQ: FANG) and Helix Digital Infrastructure for the delivery and installation of ERock generators to support 486 megawatts (MW) of load for an AI data center campus at Bryant Ranch near Midland, Texas. ... The ERock power system will provide bridge power to the first phase of the campus. ... The 486 MW of load will be covered by ERock's modular natural gas RockBlock generators, supported by additional energy storage."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"A joint venture of Vistra, Diamondback and Helix Digital Infrastructure is to power the first phase of an AI data center campus at Bryant Ranch near Midland, Texas: 486 MW of load, carried by ERock's modular gas generators with added energy storage. ERock, the supplier, gives no price, no size for the storage and no capacity of the generators themselves.\" is still open as of 2026-12-03: Agreed, not built. Part of the generators already stood in ERock's order book at the end of the third quarter.",
+   "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+   "said": "This agreement includes generators that were in the backlog at the end of the third quarter and represents an incremental backlog addition for balance of plant and installation work."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-12-03: ERock expects to begin installing the generators for the Bryant Ranch campus in Texas in mid-2027 and to finish by mid-2028. These are dates of installation: the release gives no day of first power or of full running, and does not name the campus's customer or its contract.",
+   "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+   "said": "ERock expects to begin installation activities in mid-2027 and to complete installation by mid-2028."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"ERock expects to begin installing the generators for the Bryant Ranch campus in Texas in mid-2027 and to finish by mid-2028. These are dates of installation: the release gives no day of first power or of full running, and does not name the campus's customer or its contract.\" is still open as of 2026-12-03: The plant is a bridge: if the campus later connects to the grid, the generators are expected to turn to backup and dispatchable power. The release gives neither a year nor a size for that connection.",
+   "url": "https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus",
+   "said": "If the campus later connects to the grid, the systems are expected to transition to backup power and dispatchable power."
+  }
+ ]
+}
