@@ -654,3 +654,4 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .co-card .co-src .mark, .np .co-card .co-src .mark * { font-size: inherit; line-height: inherit; position: static; top: auto; vertical-align: baseline; }
 @media (max-width: 899px) { .np .span15 p:has(.ran) { display: grid; grid-template-columns: 1fr auto; } .np .span15 .ran { grid-column: 1 / -1; order: 3; } }
 .np [data-plate="sixteen"] { margin-bottom: 34px; } @media (min-width: 900px) { .np .span15 p:has(.ran) { justify-content: flex-start; gap: 0 28px; } .np .span15 p:has(.ran) > :last-child { margin-left: auto; text-align: right; } }
+@media (max-width: 899px) { .np .under-sixteen { grid-template-columns: minmax(0, 1fr) !important; gap: 6px 0; } }

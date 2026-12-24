@@ -168,10 +168,10 @@
 /* ==== session 44050: a fourth pass, from three new readers (readers/t2_*.md) ==== */
 /* ---- a fold that says what is set in it: its name, and under it the setting */
 .np.look .brand-a details > summary:has(> [data-fold-summary]) { display: block; }
-/* ---- a choice looks like one: a line under it, a thick one under what is chosen. A button that waits for words is an outline, not a gray block */
+/* ---- a choice looks like one: a line under it, a thick one under what is chosen. A button that waits for words is not a gray block */
 .np.look .brand-a [data-choices] a.no-underline { text-decoration: underline; text-decoration-color: var(--quiet); text-decoration-thickness: 1px; text-underline-offset: 4px; } .np.look .brand-a [data-choices] a.no-underline:hover { text-decoration-color: var(--cardinal); }
 .np.look .brand-a [data-choices] a.no-underline:is([aria-current], .font-semibold) { color: var(--ink); text-decoration-color: var(--ink); text-decoration-thickness: 2px; }
-.np.look .brand-a button:disabled:is(.bg-accent, [data-ask-send], [type="submit"]) { background: #FFFFFF; border: 1px solid var(--ink); color: var(--ink); opacity: 1; }
+.np.look .brand-a button:disabled:is(.bg-accent, [data-ask-send], [type="submit"]) { background: var(--ink); border: 1px solid var(--ink); color: #FFFFFF; opacity: 1; }
 /* ---- one head for a drawing: the section's name, one rule, the title. The key at the right goes where the drawing names its own series */
 .np.look .brand-a section > h2.border-b + figure > figcaption { border-top: 0; padding-top: 0; } .np.look .brand-a figure:has(svg[data-plot-left]) > figcaption > span.flex.text-xs { display: none; }
 /* ---- one red figure a page, and four figures stand in one row */
@@ -185,3 +185,33 @@
 .np.look .brand-a fieldset.border { border: 0; border-top: 1px solid var(--ink); gap: 14px; padding: 10px 0 0; } .np.look .brand-a fieldset.border > legend { float: left; font-size: 16px; padding: 0; width: 100%; } .np.look .brand-a :has(> fieldset.border) { column-gap: 40px; }
 .np.look .brand-a fieldset.border label.flex { align-items: stretch; } .np.look .brand-a fieldset.border :is(select, input:not([type="checkbox"], [type="radio"])) { font-size: 15px; width: 100%; }
 .np.look .brand-a fieldset.border label:has(> input[type="checkbox"]:first-child) { padding-left: 24px; position: relative; } .np.look .brand-a fieldset.border label > input[type="checkbox"]:first-child { left: 0; margin: 0; position: absolute; top: 3px; }
+/* ==== session 44060: a fifth pass, from three new readers (readers/t3_*.md) ==== */
+/* ---- a table that goes on past its frame ends in one upright hairline, not in a gray blur */
+.np.look .brand-a .overflow-x-auto { background: linear-gradient(#FFFFFF, #FFFFFF) left center / 3px 100% no-repeat local, linear-gradient(#FFFFFF, #FFFFFF) right center / 3px 100% no-repeat local, linear-gradient(var(--quiet), var(--quiet)) left center / 1px 100% no-repeat scroll, linear-gradient(var(--quiet), var(--quiet)) right center / 1px 100% no-repeat scroll; scrollbar-color: var(--quiet) transparent; scrollbar-width: thin; }
+/* ---- every table starts at the margin, whatever the tool's own padding; a name set in from its group is set in whole */
+.np.look .brand-a table tr > :first-child { padding-left: 0; } .np.look .brand-a table th > .pl-4 { display: block; }
+.np.look .brand-a thead th { vertical-align: bottom; }
+/* ---- the price board's rows are one height: the last column's 7 and 30 days stand on its line and not under it */
+.np.look [data-board] td [data-ext-window] { display: inline; margin-left: 14px; }
+/* ---- one button for the act that gets the answer */
+.np.look .brand-a form button[type="submit"] { background: var(--ink) !important; border-color: var(--ink); color: #FFFFFF !important; font-weight: 600; } .np.look .brand-a form button[type="submit"]:not(:disabled):hover { background: var(--cardinal) !important; border-color: var(--cardinal); }
+/* ---- a figure of the first rank is in the serif wherever it stands */
+.np.look .brand-a :is(.text-2xl, .text-3xl).tabular-nums, .np.look .brand-a .text-2xl > span[data-check] { font-family: var(--font-serif); font-weight: 600; } .np.look .brand-a .text-2xl > .text-sm { font-family: var(--font-sans); font-weight: 400; }
+/* ---- a list of choices is quiet: only what is chosen has a line, and the pointer draws one */
+.np.look .brand-a [data-choices] a.no-underline:not([aria-current], .font-semibold, :hover, :focus-visible) { text-decoration-color: transparent; } .np.look .brand-a [data-choices] li:has(> a.no-underline) { padding: 2px 0; }
+/* ---- the browser's own leavings: a group's border through its name, a tick that shrinks, a sample cut by its field */
+.np.look .brand-a fieldset:has(> legend) { min-width: 0; } .np.look .brand-a fieldset.border-t { border-top: 0; padding-top: 0; } .np.look .brand-a fieldset.border-t > legend { border-top: 1px solid var(--hair); float: left; padding-top: 12px; width: 100%; } .np.look .brand-a fieldset.border-t > legend + * { clear: both; }
+.np.look .brand-a input:is([type="checkbox"], [type="radio"]) { flex: none; height: 14px; width: 14px; } .np.look .brand-a ::placeholder { font-size: 13px; }
+/* ---- the last of one block and the first of the next share a rule */
+.np.look .brand-a details.border-y { border-bottom-width: 0; } .np.look .brand-a :has(> details.border-y:last-child):not(:has(+ * > details.border-y)) > details.border-y:last-child { border-bottom-width: 1px; } .np.look .brand-a :has(> details.border-y:only-child):has(+ * > details.border-y) { margin-bottom: 0; } .np.look .brand-a :has(> details.border-y) + :has(> details.border-y:first-child) { margin-top: 0; }
+/* ---- on a phone: a row of tabs and the line of sections start on a whole word, and tables of sentences are read down and not across */
+@media (max-width: 899px) {
+  .np .paper-mast nav { scroll-snap-type: x proximity; } .np .paper-mast nav a { scroll-snap-align: start; }
+  .np.look .brand-a :is(nav[data-tabs], nav[data-ask-views], nav[data-views], h1 + div > nav[aria-label="Views"]) { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .np.look .brand-a :is(nav[data-tabs], nav[data-ask-views], nav[data-views], h1 + div > nav[aria-label="Views"]) > * { flex: none; white-space: nowrap; }
+  .np.look .brand-a .research-from-table, .np.look .brand-a .research-from-table :is(tbody, tr, th, td) { display: block; min-width: 0; width: 100%; } .np.look .brand-a .research-from-table thead { display: none; } .np.look .brand-a .research-from-table tr { border-top: 1px solid var(--hair); padding: 10px 0; } .np.look .brand-a .research-from-table :is(th, td) { border: 0 !important; padding: 0 0 3px !important; white-space: normal; } .np.look .brand-a .research-from-table td:last-child { color: var(--grey); font-size: 13px; }
+  .np[data-design="look-policy"] .brand-a table:has([data-week-row]), .np[data-design="look-policy"] .brand-a table:has([data-week-row]) :is(tbody, tr, td) { display: block; min-width: 0; width: 100%; } .np[data-design="look-policy"] .brand-a table:has([data-week-row]) thead { display: none; } .np[data-design="look-policy"] .brand-a tr[data-week-row] { border-top: 1px solid var(--ink); padding: 10px 0 12px; } .np[data-design="look-policy"] .brand-a tr[data-week-row] > td { border: 0 !important; padding: 0 0 5px !important; }
+}
+
+/* the phone's price board: a hub's name takes two lines, so its price and day are in sight */
+@media (max-width: 899px) { .np.look [data-board] table :is(tbody th[scope="row"], thead th:first-child) { max-width: 148px; min-width: 148px; white-space: normal; width: 148px; } .np.look [data-board] table tbody th[scope="row"] > button { line-height: 1.25; } }
+@media (min-width: 900px) { .np[data-design="look-companies"] .brand-a td:nth-child(4) { white-space: nowrap; } }

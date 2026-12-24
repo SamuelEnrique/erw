@@ -14,7 +14,7 @@ export type Block =
 export type Section = { n: number; title: string; blocks: Block[] };
 const MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 /** A source's line as a reader wants it: a day in words, once, a publisher once, and no point after a point. */
-export const sourceLine = (s: string) => s.replace(/\b(20\d\d)-(\d\d)(?:-(\d\d))?\b/g, (_, y, m, d) => `${d ? `${Number(d)} ` : ""}${MONTH[Number(m) - 1]} ${y}`).replace(/^(.*?)(\d{1,2} [A-Z][a-z]+ 20\d\d)(.*?), \2\.?$/, "$1$2$3").replace(/^(.+?)([.,:]) \1(?=[.,:]|$)/, "$1").replace(/^([^,]+), (Form \S+|Exhibit [\d.]+) of \1(?:'s?)?/, "$1, $2").replace(/\.+$/, (q) => (/(Inc|Corp)\.+$/.test(s) ? "." : q ? "" : q));
+export const sourceLine = (s: string) => s.replace(/\b(20\d\d)-(\d\d)(?:-(\d\d))?\b/g, (_, y, m, d) => `${d ? `${Number(d)} ` : ""}${MONTH[Number(m) - 1]} ${y}`).replace(/^(.*?)(\d{1,2} [A-Z][a-z]+ 20\d\d)(.*?), \2\.?$/, "$1$2$3").replace(/^(.+?)([.,:]) \1(?=[.,:]|$)/, "$1").replace(/^([^,]+), (Form \S+|Exhibit [\d.]+) of \1(?:'s?)?/, "$1, $2").replace(/[,;.]?\s*[Mm]ethod at\s*$/, "").replace(/,\s*$/, "").replace(/\.+$/, (q) => (/(Inc|Corp)\.+$/.test(s) ? "." : q ? "" : q));
 export type SourceLine = { id: string; x: Inline[]; plain: string };
 export type SourceGroup = { title: string; lines: SourceLine[] };
 export type ReportText = { title: string; geography: string; written: string; count: string; rule: string; sections: Section[]; sources: SourceGroup[] };
