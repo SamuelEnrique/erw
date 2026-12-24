@@ -1,0 +1,306 @@
+{
+ "by": "second reader, aipower p2_startups 2",
+ "day": "2026-12-24",
+ "marks": {
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.now": {
+   "mark": "wrong",
+   "why": "The page says only that the firm is 'currently building its research lab in Oxford'; it does not say that no unit is sold. Write: building its research laboratory in Oxford; the page names no customer and no unit."
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.now": {
+   "mark": "right",
+   "why": "Right of its own page, which also claims 40,000+ fleet operating hours; SiliconANGLE (16 September 2026) says a unit stands at a 200 MW solar plant in Texas."
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "wrong",
+   "why": "The turbine core was fired for the first time on Saturday 21 November 2026 at the Colorado Air and Space Port (AVweb, 23 November 2026, https://avweb.com/aviation-news/boom-supersonic-fires-proptype-engine/), so 'whether it was fired is not told' is no longer so; still open are the further core tests, the whole engine, and the first deliveries, targeted for mid-2027."
+  },
+  "k2.now": {
+   "mark": "wrong",
+   "why": "A later page answers it: the first firing of the core took place on 21 November 2026 (AVweb, 23 November 2026, https://avweb.com/aviation-news/boom-supersonic-fires-proptype-engine/). It is a test of a prototype core; the whole engine is still to be built and tested, and first deliveries are targeted for mid-2027."
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "Right of the company's page. Traded.co, citing Bisnow, gives USD 155 million of equity and USD 310 million of debt (https://traded.co/vc/articles/giga-energy-raises-465m-series-b-including-155m-in-equity-led-by-civ/)."
+  },
+  "k31.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k40.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k41.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k41.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k13.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k13.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k40.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k14.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k35.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k35.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k25.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k19.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k15.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k29.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k34.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k16.now": {
+   "mark": "wrong",
+   "why": "The page does not call it the firm's first large unit, and 25 MW is the whole temporary supply, not a unit: about 9 MW comes from the grid (7 firm, 2 flexible), batteries of 12 MW and 60 MWh and onsite generation give the rest. Write: it is deploying an 18-month hybrid supply of 25 MW, grid power included, at an industrial campus in Southern California for a manufacturer with an early 2027 deadline."
+  },
+  "k41.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k17.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k39.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k31.now": {
+   "mark": "right",
+   "why": "Right; Giga is the owner that leases it out, to an undisclosed AI cloud provider, and it broke ground in July 2026."
+  },
+  "k26.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k26.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k18.now": {
+   "mark": "wrong",
+   "why": "The page does not say 'of the first': commissioning of the 5 GW across several campuses 'will commence in 2026 and extend into 2027'. Write: start-up was to begin in 2026 and run into 2027; no page read says that it has begun."
+  },
+  "k23.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.now": {
+   "mark": "wrong",
+   "why": "The 99.2% is a figure of March 2026 ('In March, our microgrid with Crusoe reached 99.2% operational availability over its first seven months'), not of 16 December 2026, the day of the page. Write: by March 2026 it had been available 99.2% of the time over its first seven months."
+  },
+  "k37.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k20.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k24.background": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

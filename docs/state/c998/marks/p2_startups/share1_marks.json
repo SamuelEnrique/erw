@@ -1,0 +1,310 @@
+{
+ "by": "second reader, aipower p2_startups 1",
+ "day": "2026-12-24",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k42.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k15.now": {
+   "mark": "right",
+   "why": "right as far as it goes, but the same page says Antora already commissioned a 5 GWh system in Big Stone City, South Dakota, this year: a running unit, which the cell should say"
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "right; since then the test unit reached first criticality at Idaho National Laboratory (release of 2026-12-16), deliveries still planned for 2028"
+  },
+  "k23.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k24.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k14.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k14.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k33.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k33.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k21.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.now": {
+   "mark": "right",
+   "why": "right; the factory is a chosen building under renovation, mass production planned for late 2027"
+  },
+  "k41.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k23.buys": {
+   "mark": "right",
+   "why": "right for its day; the page's 'early next year' is early 2026, and the release of 2026-11-19 has hundreds of contractors on the Oak Ridge site"
+  },
+  "k35.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.buys": {
+   "mark": "right",
+   "why": "right; the page's title also names the purchase of Propell, and USD 225 million of the USD 1 billion buys shares from existing holders"
+  },
+  "k25.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.solution": {
+   "mark": "wrong",
+   "why": "the page gives no stage at all: the words laboratory, prototype and test are nowhere on it, so 'at the laboratory stage' is the writer's inference; the page says only 'Up to 85% cheaper, through more efficient use of catalyst' and shows no test, product or customer behind it (it also names ethanol as a fuel)"
+  },
+  "k15.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k29.now": {
+   "mark": "right",
+   "why": "right; the release of 9 December, read, says first power by 2030 and first nuclear power by 2032"
+  },
+  "k34.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k16.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k27.now": {
+   "mark": "right",
+   "why": "right; the October release says 2027, read. The page also says a first criticality in June 2026"
+  },
+  "k17.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k31.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k28.now": {
+   "mark": "right",
+   "why": "right; the page adds that the supply agreement is still being negotiated and that ground was broken in April 2026"
+  },
+  "k26.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.buys": {
+   "mark": "right",
+   "why": "right as worded; Latitude Media speaks of a later Series G of about USD 250 million, to expand factory capacity, seen in a search result and not opened; the company's newsroom shows no release of it"
+  },
+  "k36.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k38.now": {
+   "mark": "right",
+   "why": "right; the page is of 2026-07-21, and one search found no signed lease since"
+  },
+  "k20.now": {
+   "mark": "wrong",
+   "why": "the page says pilot facility, not pilot plant, and its own page on it (tar.com/terminal-one) says Terminal One near Odessa is a logistics and manufacturing hub with a finished hall and a pilot field of solar arrays; no running power plant is claimed. The home page also calls its deployment ongoing, and The Next Web (2026-09-10) reports a project of several hundred megawatts for a data center customer in Texas it does not name"
+  },
+  "k8.background": {
+   "mark": "wrong",
+   "why": "the page gives Joshua Persky over 20 years in product engineering, prototyping and manufacturing scale-up, and says he has built multiple fuel cell products; it does not say he made fuel cell products for over 20 years"
+  },
+  "k24.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
