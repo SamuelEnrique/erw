@@ -4,6 +4,6 @@ Work in `C:/Users/Shared/Documents/erw-c998`; begin every shell command with a c
 
 Follow `warehouse/thesis/course/reader.md` whole.
 
-- the report: `runs/course_read/94347b65/report.md`
-- write your verdict: `runs/course_read/94347b65/verdict.md`
+- the report: `runs/course_read/588933ea/report.md`
+- write your verdict: `runs/course_read/588933ea/verdict.md`
 - read nothing else in this folder or the one above it.

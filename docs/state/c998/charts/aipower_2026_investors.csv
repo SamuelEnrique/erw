@@ -4,6 +4,7 @@
 # S13: https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/
 # S20: https://www.antaresindustries.com/updates/series-d
 # S24: https://www.gigaenergy.com/news/giga-energy-raises-465m
+# S110: https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/
 # S117: https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding
 # S120: https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years
 # S126: https://www.tar.com/
@@ -25,6 +26,8 @@
 # S322: https://www.terrapower.com/terrapower-announces-650-million-fundraise
 # S374: https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-e-funding
 # S377: https://www.dcvc.com/news-insights/radiant-raises-300-million-series-d-toward-portable-nuclear-energy-at-scale
+# S378: https://peakenergy.com/news/latest/peak-raises-108-million-new-capital
+# S380: https://www.crusoe.ai/resources/newsroom/crusoe-closes-series-d-funding
 # S381: https://labusinessjournal.com/technology/turbine-tech-firm-arbor-lands-55-million-series-a/
 # S383: https://peakenergy.com/news/latest/xora-innovation-leads-55m-series-a-funding-round-in-us-battery-maker-peak-energy
 # S405: https://www.new.ox.ac.uk/node/4010
@@ -38,10 +41,14 @@
 # S621: https://www.gevernova.com/news/press-releases/blue-energy-texas-gas-plus-nuclear-project-nrc-review
 # S623: https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/
 # S625: https://www.generalcatalyst.com/stories/our-investment-in-mainspring
+# S626: https://sites.psu.edu/gtreo/2026/11/15/gtreo-seminar-carl-schoeller-parallax/
+# S627: https://salesforceventures.com/perspectives/the-future-of-industrial-energy/
 # S631: https://capricornllc.com/news/heron-power-raises-140-million-to-build-a-next-generation-power-grid-in-series-b-co-led-by-andreessen-horowitz-breakthrough-energy-ventures/
 # S634: https://www.magnetar.com/insights/torus-launches-modular-ai-infrastructure-secures-500m
 # S641: https://a16z.com/announcement/investing-in-radiant/
 # S642: https://www.felicis.com/portfolio
+# S645: https://salesforceventures.com/perspectives/welcome-emerald-ai/
+# S646: https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids
 # S652: https://marunouchi-innovation.com/fund/portfolio/
 # S653: https://www.dcvc.com/news-insights/dcvc-co-leads-emerald-ais-150-million-series-a-round-to-transform-data-centers-into-intelligent-grid-responsive-assets/
 # S654: https://www.dcvc.com/news-insights/radiant-raises-300-million-series-d-toward-portable-nuclear-energy-at-scale/
@@ -49,13 +56,18 @@
 # S656: https://lowercarbon.com/company/antora/
 # S657: https://activatecap.com/portfolio
 investor,companies,which_with_round,source
-NVIDIA and its arm NVentures,7,"Cloverleaf, Crusoe F, Lancium, Redwood E, SB Energy, TerraPower, Verse B","S132, S117, S131, S13, S134, S322, S183"
-Lowercarbon Capital,5,"Antora, Arbor A, Crusoe E, Giga, Rune","S656, S381, S374, S24, S438"
+NVIDIA and its arm NVentures,9,"Cloverleaf, Crusoe F, Emerald AI, Lancium, Redwood E, SB Energy, TerraPower, ThinkLabs A, Verse B","S132, S117, S645, S131, S13, S134, S322, S646, S183"
+Lowercarbon Capital,6,"Antora, Arbor A, Crusoe E, Emerald AI, Giga, Rune","S656, S381, S374, S645, S24, S438"
 Valor Equity Partners,4,"Aalo, Crusoe E and F, Heron B, Valar B","S617, S374, S117, S631, S147"
 Activate Capital,3,"Antora, Crusoe E, Rune","S657, S374, S438"
 Andreessen Horowitz,3,"Exowatt, Heron B, Radiant B","S437, S631, S641"
+Capricorn,3,"Form G, Heron B, Redwood E","S486, S631, S248"
 DCVC,3,"Emerald A, Mainspring F, Radiant C and D","S653, S623, S654, S377"
+Energy Impact Partners,3,"Heron B, Reverion B, ThinkLabs A","S631, S110, S646"
+Engine Ventures,3,"Blue Energy, DG Matrix A, Form G","S621, S246, S486"
+General Catalyst,3,"Amphiform pre-seed, Mainspring F, Parallax","S405, S625, S626"
 Gigascale Capital,3,"Arbor A, Heron, Radiant","S381, S194"
+Salesforce Ventures,3,"Antora C, Crusoe E, Emerald AI","S627, S374, S645"
 Spark Capital,3,"Crusoe E, Rune, TAR A","S374, S438, S126"
 Active Impact Investments,2,"Branch Energy: Series B, 2026-09-15; ThinkLabs AI: not said (list read 2026-12-24)","S120, S303"
 Altimeter Capital,2,"Boom: Series B, 2025-12-09; Crusoe: Series E, initial closing, 2025-10-24","S270, S374"
@@ -66,9 +78,9 @@ CIV,2,"AGent Energy: Series Seed, 2026-08-13; Giga Energy: equity in a USD 465 m
 Charlie Songhurst,2,"Amphiform: Pre-seed, 2026-05-14; TAR: round not said (list read 2026-12-24)","S405, S126"
 Congruent Ventures,2,Camus: round not said (list read 2026-12-24); Fluxco: round not said (list read 2026-12-24),"S302, S441"
 Dream Ventures,2,"Mavria: latest round, value USD 1 billion; its page gives no day; Valar Atomics: Series B, 2026-08-04","S462, S147"
-Engine Ventures,2,"Blue Energy: round not said, told 2026-09-16; DG Matrix: Series A, 2026-02","S621, S246"
+Eclipse,2,"Parallax: round not said (page of 2026-11-15); Peak Energy: Series A, 2024-07; Peak Energy: Series B, 2026-10-21, expanded 2026-11-24","S626, S383, S378"
 Felicis,2,Exowatt: round not said (list read 2026-12-24); Radiant: round not said; its list gives the stage as Series C,"S437, S642"
-General Catalyst,2,"Amphiform: Pre-seed, 2026-05-14; Mainspring: Series F, 2025-04-14","S405, S625"
+Founders Fund,2,"Crusoe: Series D, 2024-12-12; Crusoe: Series F, initial closing, 2026-09-17; Parallax: round not said (page of 2026-11-15)","S380, S117, S626"
 Google,2,"Redwood Materials: Series E, final close, told 2026-01-28 (the company's news list; the page gives no day); Verse: Series B, told 2026-06-18","S248, S183"
 MCJ,2,"Crusoe: Series E, initial closing, 2025-10-24; Paces: Series A, 2024-07-24","S374, S308"
 Magnetar,2,"Giga Energy: equity in a USD 465 million financing, 2026-12-09; Torus: USD 500 million of growth capital, 2026-11-11","S24, S634"

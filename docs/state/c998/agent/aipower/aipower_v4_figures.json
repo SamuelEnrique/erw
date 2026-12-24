@@ -3831,8 +3831,8 @@
   {
    "name": "rounds",
    "figure": "3,400",
-   "what": "nineteen rounds in young companies, USD million, to the nearest hundred",
-   "how": "1000 * valar + form + antora + reverion + emerald + heron + peak + tar + cardinal + gridcare + dgm + verse + branch + cloop + aston + agent + beebop + teragen + amphi",
+   "what": "twenty rounds in young companies, USD million, to the nearest hundred",
+   "how": "1000 * valar + form + antora + reverion + emerald + heron + peak + tar + cardinal + gridcare + dgm + verse + branch + cloop + aston + agent + beebop + teragen + amphi + foresight",
    "in": {
     "valar": [
      1,
@@ -3909,13 +3909,17 @@
     "amphi": [
      5.5,
      "S405"
+    ],
+    "foresight": [
+     25,
+     "S607"
     ]
    }
   },
   {
    "name": "top5",
-   "figure": "78",
-   "what": "the rounds of Valar, Form, Antora, Reverion and Emerald AI as a share of the nineteen, percent",
+   "figure": "77",
+   "what": "the rounds of Valar, Form, Antora, Reverion and Emerald AI as a share of the twenty, percent",
    "how": "100 * (1000 * a + b + c + d + e) / t",
    "in": {
     "a": [

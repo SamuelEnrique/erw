@@ -66,10 +66,13 @@
 # S646: https://uwaterloo.ca/engineering/news/alum-startup-raises-39m-modernize-aging-power-grids
 # S649: https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2025/07/28/driving-the-grid-of-the-future-how-microsoft-and-our-partners-are-reenvisioning-energy-with-ai/
 # S650: https://buildingventures.com/investments/our-investment-in-aston-power/
+# S658: https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/
+# S659: https://pscdocs.utah.gov/electric/26docs/2603530/346330RplyCmntsTorus8-4-2026.pdf
+# S660: https://www.gigaenergy.com/news/introducing-gigabase
 how_far,company,what_it_sells,customer_it_names,last_round_usd,where_it_stands,a_hard_question,source
 Runs at a datacenter,Crusoe,"builds datacenters from the power up, and rents the computing","Cognition, Figure, Perplexity","Series F, 3,900 million, first closing","1 GW of datacenters runs, over 6 contracted",How much of the 6 has its power secured?,S117
 Runs at a datacenter,Emerald AI,software that lowers computing when the grid is full,-,"Series A, 150 million","in commercial use at the scale of a whole datacenter, by its founder's word",What does a site earn for bending?,"S643, S644"
-Runs at a datacenter,Giga,factory-built datacenters on land with power,-,"465 million, debt and equity","175 to 258 MW of sites running: its pages disagree, and none says any is for AI; its AI site is due in spring 2027","How much is debt, and secured on what?","S43, S42, S24"
+Runs at a datacenter,Giga,factory-built datacenters on land with power,-,"465 million, debt and equity","175 to 258 MW of sites running: its pages disagree, and none says any is for AI; its AI site is due in spring 2027","How much is debt, and secured on what?","S660, S43, S42, S24"
 Runs at a datacenter,Redwood,storage built from used car batteries,Crusoe,"Series E, 425 million","12 MW run, with seven months of record",How many used packs can it get a year?,"S13, S248"
 Runs at a datacenter,Skeleton,supercapacitors for racks whose load swings,-,"nine digits, led by Siemens",says units stand in AI datacenters,"Which datacenter, and how many megawatts?","S350, S97"
 Runs at a datacenter,VoltaGrid,gas engines in blocks; sites are built in phases,"Oracle, Vantage","1,000 million signed, 775 of it new","powers a datacenter in the Southwest, by an undated case study; a book of about 7.5 GW to 2030",How much of the book is paid for?,"S593, S336, S205"
@@ -79,13 +82,13 @@ Runs elsewhere,Antora,batteries that hold power for days as heat,"POET, a biofue
 Runs elsewhere,Branch,batteries at shops and hotels,-,"Series B, 33 million","fleet in Texas, by an investor's word",Which datacenter owner buys from it?,S120
 Runs elsewhere,Critical Loop,"movable batteries with generators, until the grid is upgraded","SRG Commercial, San Diego airport","Series A, 26 million",ran a factory for eight months,What do they earn after the upgrade?,"S316, S75"
 Runs elsewhere,GridCARE,finds unused capacity in the grid,"Portland General Electric, partner","Series A, 64 million","over 80 MW found in Oregon, by the utility",Does a datacenter draw it yet?,"S201, S563"
-Runs elsewhere,Mainspring,linear generators; a grid connection takes years,"Prologis; Utah Municipal Power Agency, 48 MW from 2027","Series F, 258 million, April 2025; a later round, by the press","units power a truck charging site at California ports, by its investor",What does an installed megawatt cost?,"S623, S622, S625"
+Runs elsewhere,Mainspring,linear generators; a grid connection takes years,"Prologis; Utah Municipal Power Agency, 48 MW from 2027","Series F, 258 million in April 2025, 290 by an investor's November 2025 page; a later round, by the press","units power a truck charging site at California ports, by its investor",What does an installed megawatt cost?,"S623, S622, S625"
 Runs elsewhere,Mechademy,watches turbines from afar for faults,-,"a round, by the press","in use at oil, gas and power plants",Why not the engine maker's own service?,S435
 Runs elsewhere,Paces,site search and permit reports in days,"Qcells, Demeter, onCORE","Series A, 11 million, 2024",nearly 200 developers use it,How often does the utility disagree?,"S307, S308"
 Runs elsewhere,Peak,sodium-ion batteries with no active cooling,"Jupiter Power, Energy Vault","Series B, 157 million, 25 of it debt",on the grid since August 2025,How firm are its customer agreements?,"S592, S39"
 Runs elsewhere,Reverion,500 kW fuel cell plants that also run in reverse,-,"Series B, 175 million",seven commercial plants run,Who services a unit in the United States?,S110
 Runs elsewhere,Rune,small datacenters wired to solar plants,-,"a round, by the press","over 40,000 hours run, by its page, which leaves the site open; 80 MW or more contracted",What runs the computers at night?,S438
-Runs elsewhere,Torus,datacenter units on existing buildings' spare grid,Hydra Host,"500 million, ""growth capital""","storage works at business sites in Utah, by its state filing; thousands of chips deployed, by its release",How much of the 500 is debt?,S634
+Runs elsewhere,Torus,datacenter units on existing buildings' spare grid,Hydra Host,"500 million, ""growth capital""","storage works at business sites in Utah, by its state filing; thousands of chips deployed, by its release",How much of the 500 is debt?,"S659, S634"
 Runs elsewhere,Verse,runs a site's batteries to flex its load,-,"Series B, 54 million",large firms use its contract software,How many datacenters have signed?,S183
 "Sold, not yet running",Boom,42 MW gas turbine that keeps its power in heat,"Crusoe, 29 ordered; it has left, by the press","Series B, 300 million",first core built; deliveries aimed at mid-2027,Who takes the first turbine?,"S270, S82"
 "Sold, not yet running",Equiptra,resale of surplus transformers and breakers,-,-,over 100 million of deals closed,How many came after the firm was formed?,"S439, S451"
@@ -93,7 +96,7 @@ Runs elsewhere,Verse,runs a site's batteries to flex its load,-,"Series B, 54 mi
 Reserved or intended,Arbor,gas turbine that holds back its carbon,GridMarket,"a round, by the press","up to 5 GW, by an investor's page",What may GridMarket cancel?,"S290, S291"
 Reserved or intended,Cardinal,"campuses with land, gas and engines in one deal",-,"Series A, 70 million","letter of intent, 750 MW",What turns the letter into a lease?,S155
 Reserved or intended,DG Matrix,solid-state transformer; a usual one takes years,"TerraFlow, partner","Series A, 60 million",to be tried on a live computing cluster,Who has certified it?,"S111, S246, S311"
-Reserved or intended,Heron,electronic converter in place of a transformer,Vantage,"Series B, 140 million","over 1 GW of its output reserved, by Vantage's release; full production from the end of 2027",Does a reservation bind the buyer?,"S630, S631, S632"
+Reserved or intended,Heron,electronic converter in place of a transformer,Vantage,"Series B, 140 million","over 1 GW of its output reserved, by Vantage's release; full production from the end of 2027",Does a reservation bind the buyer?,"S630, S631, S632, S658"
 Prototype,Critical Energy,power from geothermal heat and engines' exhaust,-,"22 million, by a headline its page lists",test unit made over 50 kW,Which on-site plant takes the first unit?,"S517, S520, S521"
 Prototype,Teragen,modular fuel cells,-,"pre-seed, 6 million",first paid pilots ahead,Which customer pays for the pilot?,S128
 Prototype,ThinkLabs,runs the grid study every project waits for,-,"Series A, 39 million, which dollar is open","simulations of over 100 circuits, told by Microsoft",Will a utility sign a study it did not redo?,"S646, S649"

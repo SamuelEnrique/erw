@@ -1,6 +1,6 @@
 # A gas plant beside an AI datacenter is a bet on the day the grid arrives: if it is worth nothing then, earlier rent covers its cost when the grid is two to four years away
 
-Geography United States | written 24 December 2026 | 299 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
+Geography United States | written 24 December 2026 | 305 sources cited | every figure is from a cited page or an ERW table; a figure marked [a] is worked out here, and the sum is at the end
 
 **The belief a backer must hold:** when a plant ordered today starts up, in 12 to 18 months or more, the grid will still be one to nearly three years away, and somebody will have agreed to pay for the time saved.
 
@@ -27,7 +27,7 @@ Power on site is made at or beside a datacenter, on the customer's side of the m
 |---|---|---|---|---|---|
 | Socrates South, New Albany, Ohio, for a Meta affiliate | 200 approved | gas | runs since late July 2026; no tie to the grid | its owner, Williams | S65, S285 |
 | Vantage VA2, Loudoun County, Virginia | 132 | simple-cycle turbines | runs; to be removed when the grid comes | a report published by Earthjustice, which opposes such plants | S550 |
-| COLOSSUS, Memphis, Tennessee, of SpaceX's xAI | open | turbines | tied to the grid since; those left run beside it by one account, and are a second backup by the other | the same report; the chamber of commerce | S550, S583 |
+| COLOSSUS, Memphis, Tennessee, of SpaceX's xAI | open | turbines | tied to the grid since; the turbines left run beside it, by a report of October 2026; the chamber said in July 2025 they would be a second backup | the same report; the chamber of commerce | S550, S583 |
 | COLOSSUS II's plant, Southaven, Mississippi | 59 machines in September 2026 | temporary turbines | run; all to leave by July 2027 | the plaintiffs; the company | S69, S403 |
 | Equinix, 19 datacenters in six states | about 75 | fuel cells | ran in February 2025, beside the grid | the maker, Bloom | S586 |
 | Nebius, Vineland, New Jersey | 328 ordered | fuel cells | the first units run | the buyer | S202, S203 |
@@ -42,7 +42,7 @@ Power on site is made at or beside a datacenter, on the customer's side of the m
 | Stateline, for xAI | 900 | turbines | no lease begun by 30 September 2026 | the owner, Solaris | S59, S112 |
 | GW Ranch, Pecos County, Texas | 7,650 | gas | permitted; first power planned early in 2027 | the developer, Pacifico | S249, S250 |
 | Frontier, Shackelford County, Texas | 1,400, the campus | gas | first building due 11 August 2027 | Vantage; a state register | S510, S511 |
-| Jupiter, New Mexico, for Oracle | 2,462 applied for | fuel cells | planned; air permit pending | the project's site, where Oracle speaks; the state | S603, S100, S5 |
+| Jupiter, New Mexico, for Oracle | 2,462 to be built, no more than 1,600 to run at once, by the applicant's October offer | fuel cells | planned; air permit pending | the project's site, where Oracle speaks; the state | S603, S100, S5 |
 
 "Runs" means that a page says the plant gives a site power, as its main supply or beside the grid; backup alone stands under its own word. An entry can be several places: Equinix is one. *Drawn from* `aipower_2026_running.csv`. Data Center Dynamics reported in August that Amazon's campus in Pecos County is GW Ranch.
 
@@ -102,7 +102,7 @@ The months above give the plant no value on that day. If 37 percent of its cost 
 | Four working gas plants in Ontario, by Hut 8 | 310 MW, 75.4 | 0.24 | a firm with plants and sites | S576 |
 | One used mobile turbine of 2025, on ReflowX | 31 to 34 MW, 50.88 | 1.50 to 1.64 | asked, not sold | S465 |
 
-*Drawn from* `aipower_2026_used.csv`. The first is no market price: one public buyer in need, no move to pay, at prices of 2024. Today's prices are of a year in which makers are sold out. Solaris writes a turbine off over 25 years but its engine core over 30,000 hours, about three and a half years at full load [a], so a machine set free when the grid arrives may soon need a new core, at USD 300,000 to 350,000 a megawatt [S504, S38]. It warns that it may struggle to place Stateline's elsewhere [S504].
+*Drawn from* `aipower_2026_used.csv`. The first is no market price: one public buyer in need, no move to pay, at prices of 2024. Today's prices are of a year of sold-out makers. Solaris writes a turbine off over 25 years but its engine core over 30,000 hours, about three and a half years at full load [a]; its slides plan a new core every five years, at USD 300,000 to 350,000 a megawatt, so a machine set free when the grid arrives may be near one [S504, S38].
 
 The value left belongs to whoever owns the plant. ERock and Solaris say that their machines can stay on beside the grid, as backup [S190, S558].
 
@@ -160,9 +160,9 @@ If the landlord's date moves when the utility is late, the loss is the tenant's,
 
 **The Ohio clause has limits.** What counts as a utility's delay is blacked out, and either side may end a lease if early steps, grid approval usually among them, miss their dates [S134, S542].
 
-**Tenants already pay for speed.** Meta bears the McCloud plant's whole cost [S32]. Oracle says on Jupiter's site that it will pay all the project's power costs [S603].
+**Tenants already pay for speed.** Meta bears the McCloud plant's whole cost [S32]. Oracle says on Jupiter's site that it will pay for the project's power costs [S603].
 
-**Insurance leaves the gap open, on the pages read.** The usual cover for a late start needs insured physical damage, Marsh writes [S538]. Munich Re insures the gap between what an owner owes his tenant and what a contractor at fault pays him [S539]. Neither page names a late utility; section 9 has a young insurer, told of by the press.
+**Insurance leaves the gap open, on the pages read.** The usual cover for a late start needs insured physical damage, Marsh writes [S538]. Munich Re insures the gap between what an owner owes his tenant and what a contractor at fault pays him [S539]. Neither page names a late utility; section 9 has Corgi.
 
 ## 5. The contracts run 5 to 20 years, and a customer who leaves Solaris early owes half or more of the revenue left
 
@@ -192,7 +192,7 @@ If the landlord's date moves when the utility is late, the loss is the tenant's,
 
 ## 6. Small sites are offered power in 12 to 18 months; larger orders are due in one and a half to four years
 
-### 6.1 For 500 MW to 2 GW, the date hangs on the maker's slot
+### 6.1 For 500 MW to 2 GW, the date hangs on the maker's slot, the permit and the money
 
 **What a buyer of 500 MW to 2 GW can order**
 
@@ -201,7 +201,7 @@ If the landlord's date moves when the utility is late, the loss is the tenant's,
 | Gas engines | Wärtsilä delivers in 2028, one order through 2030; INNIO by 2028, its slots cannot be cancelled | Monarch, 2,000 ordered; Wärtsilä's Texas order, 790; Frontier's plant (section 2) | 1.19, a maker; 1.12 to 1.32, a dealer | 1.4 to 1.51 | S565, S562, S553, S547, S578, S455, S502, S460 |
 | Small gas turbines | GE Vernova is "sold out so far" ahead; ProEnergy tells of one order of 400 MW delivered in 12 months | Stateline, 900, no lease begun | 1.55, a rival maker | 2.00 with batteries, a sample | S72, S534, S59, S454, S502, S38 |
 | Large gas turbines | GE Vernova sells slots for 2030 and 2031, and several for 2032; Mitsubishi speaks of 2030 to 2031 | GW Ranch, 7,650 permitted, its mix of machines open; Kilby, 2,670 | 1.70, a rival maker, with use of exhaust heat | open | S30, S556, S249, S139, S454, S502 |
-| Fuel cells | Bloom delivered one system in 55 days | Jupiter, 2,462 applied for; Cheyenne, 702 | 1.31 to 1.54, two plans [a] | 5.70 | S219, S98, S202, S100 |
+| Fuel cells | Bloom delivered one system in 55 days | Jupiter, 2,462 to be built, 1,600 at most at once; Cheyenne, 702 | 1.31 to 1.54, two plans [a] | 5.70 | S219, S98, S202, S100 |
 
 **Signed orders and whole plants, and when they run**
 
@@ -210,7 +210,7 @@ If the landlord's date moves when the utility is late, the loss is the tenant's,
 | Caterpillar engines, Monarch | 2,000 | January 2026 | September 2026 to August 2027 | 2027, by the release; first half of 2028, by its owner in November | S578, S410 |
 | Wärtsilä, 42 engines, off grid in Texas | 790 | second quarter of 2026 | 2028 | late 2029 | S565 |
 | Wärtsilä, 15 engines, on site | 282 | October 2026 | 2028 | 2029 | S107 |
-| INNIO, two orders from one campus developer | 1,720 | second quarter and September 2026 | in phases | open | S602, S553 |
+| INNIO, two orders from one campus developer | 1,720 | second and third quarters of 2026 | in phases | open | S602, S553 |
 | INNIO, for Liberty Energy | 450 | third quarter of 2026 | by 2028 | open | S553, S547 |
 | ProEnergy, 13 turbine sets for Crusoe | 650 | April 2026 | open | open | S217 |
 | Bloom fuel cells for AEP, Cheyenne | 702, by AEP's later page | January 2026 | open | end of 2028 | S259, S98, S99 |
@@ -273,7 +273,7 @@ Every private young firm found whose pages give at least four of seven facts, or
 | **Runs at a datacenter: 7** | | | | | |
 | Crusoe [S117] | builds datacenters from the power up, and rents the computing | Cognition, Figure, Perplexity | Series F, 3,900 million, first closing | 1 GW of datacenters runs, over 6 contracted | How much of the 6 has its power secured? |
 | Emerald AI [S643, S644] | software that lowers computing when the grid is full | - | Series A, 150 million | in commercial use at the scale of a whole datacenter, by its founder's word | What does a site earn for bending? |
-| Giga [S43, S42, S24] | factory-built datacenters on land with power | - | 465 million, debt and equity | 175 to 258 MW of sites running: its pages disagree, and none says any is for AI; its AI site is due in spring 2027 | How much is debt, and secured on what? |
+| Giga [S660, S43, S42, S24] | factory-built datacenters on land with power | - | 465 million, debt and equity | 175 to 258 MW of sites running: its pages disagree, and none says any is for AI; its AI site is due in spring 2027 | How much is debt, and secured on what? |
 | Redwood [S13, S248] | storage built from used car batteries | Crusoe | Series E, 425 million | 12 MW run, with seven months of record | How many used packs can it get a year? |
 | Skeleton [S350, S97] | supercapacitors for racks whose load swings | - | nine digits, led by Siemens | says units stand in AI datacenters | Which datacenter, and how many megawatts? |
 | VoltaGrid [S593, S336, S205] | gas engines in blocks; sites are built in phases | Oracle, Vantage | 1,000 million signed, 775 of it new | powers a datacenter in the Southwest, by an undated case study; a book of about 7.5 GW to 2030 | How much of the book is paid for? |
@@ -284,13 +284,13 @@ Every private young firm found whose pages give at least four of seven facts, or
 | Branch [S120] | batteries at shops and hotels | - | Series B, 33 million | fleet in Texas, by an investor's word | Which datacenter owner buys from it? |
 | Critical Loop [S316, S75] | movable batteries with generators, until the grid is upgraded | SRG Commercial, San Diego airport | Series A, 26 million | ran a factory for eight months | What do they earn after the upgrade? |
 | GridCARE [S201, S563] | finds unused capacity in the grid | Portland General Electric, partner | Series A, 64 million | over 80 MW found in Oregon, by the utility | Does a datacenter draw it yet? |
-| Mainspring [S623, S622, S625] | linear generators; a grid connection takes years | Prologis; Utah Municipal Power Agency, 48 MW from 2027 | Series F, 258 million, April 2025; a later round, by the press | units power a truck charging site at California ports, by its investor | What does an installed megawatt cost? |
+| Mainspring [S623, S622, S625] | linear generators; a grid connection takes years | Prologis; Utah Municipal Power Agency, 48 MW from 2027 | Series F, 258 million in April 2025, 290 by an investor's November 2025 page; a later round, by the press | units power a truck charging site at California ports, by its investor | What does an installed megawatt cost? |
 | Mechademy [S435] | watches turbines from afar for faults | - | a round, by the press | in use at oil, gas and power plants | Why not the engine maker's own service? |
 | Paces [S307, S308] | site search and permit reports in days | Qcells, Demeter, onCORE | Series A, 11 million, 2024 | nearly 200 developers use it | How often does the utility disagree? |
 | Peak [S592, S39] | sodium-ion batteries with no active cooling | Jupiter Power, Energy Vault | Series B, 157 million, 25 of it debt | on the grid since August 2025 | How firm are its customer agreements? |
 | Reverion [S110] | 500 kW fuel cell plants that also run in reverse | - | Series B, 175 million | seven commercial plants run | Who services a unit in the United States? |
 | Rune [S438] | small datacenters wired to solar plants | - | a round, by the press | over 40,000 hours run, by its page, which leaves the site open; 80 MW or more contracted | What runs the computers at night? |
-| Torus [S634] | datacenter units on existing buildings' spare grid | Hydra Host | 500 million, "growth capital" | storage works at business sites in Utah, by its state filing; thousands of chips deployed, by its release | How much of the 500 is debt? |
+| Torus [S659, S634] | datacenter units on existing buildings' spare grid | Hydra Host | 500 million, "growth capital" | storage works at business sites in Utah, by its state filing; thousands of chips deployed, by its release | How much of the 500 is debt? |
 | Verse [S183] | runs a site's batteries to flex its load | - | Series B, 54 million | large firms use its contract software | How many datacenters have signed? |
 | **Sold, not yet running: 3** | | | | | |
 | Boom [S270, S82] | 42 MW gas turbine that keeps its power in heat | Crusoe, 29 ordered; it has left, by the press | Series B, 300 million | first core built; deliveries aimed at mid-2027 | Who takes the first turbine? |
@@ -300,7 +300,7 @@ Every private young firm found whose pages give at least four of seven facts, or
 | Arbor [S290, S291] | gas turbine that holds back its carbon | GridMarket | a round, by the press | up to 5 GW, by an investor's page | What may GridMarket cancel? |
 | Cardinal [S155] | campuses with land, gas and engines in one deal | - | Series A, 70 million | letter of intent, 750 MW | What turns the letter into a lease? |
 | DG Matrix [S111, S246, S311] | solid-state transformer; a usual one takes years | TerraFlow, partner | Series A, 60 million | to be tried on a live computing cluster | Who has certified it? |
-| Heron [S630, S631, S632] | electronic converter in place of a transformer | Vantage | Series B, 140 million | over 1 GW of its output reserved, by Vantage's release; full production from the end of 2027 | Does a reservation bind the buyer? |
+| Heron [S630, S631, S632, S658] | electronic converter in place of a transformer | Vantage | Series B, 140 million | over 1 GW of its output reserved, by Vantage's release; full production from the end of 2027 | Does a reservation bind the buyer? |
 | **Prototype: 3** | | | | | |
 | Critical Energy [S517, S520, S521] | power from geothermal heat and engines' exhaust | - | 22 million, by a headline its page lists | test unit made over 50 kW | Which on-site plant takes the first unit? |
 | Teragen [S128] | modular fuel cells | - | pre-seed, 6 million | first paid pilots ahead | Which customer pays for the pilot? |
@@ -324,22 +324,22 @@ Two to seven web searches on each, on 24 December 2026, turned up no young firm 
 | Problem, and who names it | Sold today | Young firms found | What is missing | A new firm would need | No company in it if | Source |
 |---|---|---|---|---|---|---|
 | **Worth and state of used machines.** Solaris may struggle to place Stateline's turbines if the lease ends early | ReflowX lists 34 turbines | ReflowX | a public record of prices; an independent guarantee of condition | fired hours from owners, a repair shop, capital | new machines arrive on time, or makers buy back their own | S504, S465, S587 |
-| **Cover for a late grid or plant.** STL Partners, a research firm, puts a typical late 60 MW site at up to USD 14.2 million a month to its developer | Marsh and Munich Re cover what contractors owe; Descartes natural disasters; Arbol a government halt | Foresight and nPlan forecast schedules | cover for a late utility, turbine or pipe when nothing is broken | an insurer's balance sheet; a record of dates promised and met | makers' damages for lateness, as in Solaris' contract with Baker Hughes, grow to cover it | S615, S538, S539, S507, S477, S607, S467, S59 |
-| **Proving a plant of several makers' machines.** RTDS, which sells grid simulators, says faults between makers are hard to find; Fermi warns of it | RTDS and EdgeTunePower test controls in a laboratory; Emerson sells the controls | Aston Power and Critical Loop, for their own plants | a whole gas plant off the grid shown to be tested so | the makers' machine models | one seller supplies the whole plant | S594, S611, S466, S494, S316 |
+| **Cover for a late grid or plant.** STL Partners, a research firm, puts a typical late 60 MW site at up to USD 14.2 million a month to its developer | Marsh and Munich Re cover what contractors owe; Descartes natural disasters; Arbol a government halt | Foresight and nPlan forecast schedules; Corgi, an insurer, sells cover for delay, by Coverager, October 2026 | cover for a late utility, turbine or pipe when nothing is broken | an insurer's balance sheet; a record of dates promised and met | makers' damages for lateness, as in Solaris' contract with Baker Hughes, grow to cover it | S615, S538, S539, S507, S477, S607, S467, S59 |
+| **Proving a plant of several makers' machines.** RTDS, which sells grid simulators, says faults between makers can be hard to find; Fermi told investors many vendors make building and start-up harder to coordinate | RTDS and EdgeTunePower test controls in a laboratory; Emerson sells the controls | Aston Power and Critical Loop, for their own plants | a whole gas plant off the grid shown to be tested so | the makers' machine models | one seller supplies the whole plant | S594, S611, S466, S494, S316 |
 | **People to run it.** INNIO warns that too few technicians could delay deliveries | the makers, and Solaris' new service arm; Mitsubishi Power is building a school | Mechademy in part | a young firm that trains or supplies crews | technicians the makers accept | upkeep comes bundled with the machines | S496, S59, S471 |
 | **The air permit.** ERock says the wait has grown and certainty fallen | consultants | AirComply, AiPermit and Paces, with software | a datacenter customer any of them can name | a licensed engineer's name; past filings | fast routes stay at weeks, or the delay is the agency's | S190, S605, S606, S529, S369 |
 | **The plant after the grid arrives.** Liberty may miss its returns if customers leave | ERock's market desk; Liberty's own offering | AGent, for backup sets | a firm that turns others' bridge plants into plants for the grid | a permit for more hours, and a connection that can send power out | the grid comes so late that the bridge is the plant | S505, S190, S485 |
 | **Fuel without a firm pipe.** Anthropic says a site may be dropped for want of gas | Certarus hauls gas to a 60 MW site in Utah | open | a young firm; a price on the seller's page | trailers, tanks and safety approvals | the pipe arrives | S474, S499 |
 
-*Drawn from* `aipower_2026_problems.csv`. Coverager reported in October 2026 that Corgi, a young insurer, launched a datacenter program with cover for delay.
+*Drawn from* `aipower_2026_problems.csv`. Whether Corgi pays when only the utility is late is open.
 
-**Crowded already:** smoothing a training load's swings, and finding or proving sites, with six young firms named here each.
+**Crowded already:** smoothing a training load's swings, and finding or proving sites, with several young firms each.
 
-## 10. Nineteen rounds in young firms make USD 3.4 billion in a year, and larger sums went into platforms, debt and machines
+## 10. Twenty rounds in young firms make USD 3.4 billion in a year, and larger sums went into platforms, debt and machines
 
-Nineteen rounds, 24 December 2025 to 24 December 2026, make USD 3,400 million, and five of them took 78 percent [a]: Valar Atomics' 1,000, Form Energy's 750, Antora's 550, Reverion's 175 and Emerald AI's 150 [S147, S137, S628, S110, S644]. Counted are rounds whose sum and day stand on a primary page that may be read, so the sum is a floor. Left out are Crusoe, VoltaGrid and Redwood, whose sums are anticipated, signed or partly older; Torus and Giga, with debt inside; Antares, 935 over two rounds [a], debt included, which names no datacenter [S153, S20]; Mavria, Parallax, Skeleton and ThinkLabs, for want of a day, a sum or a currency; and the later rounds of Mainspring, Arbor, Mechademy and Rune, told by the press. Prices are told for a few: Crusoe at 30,900 after its round, Skeleton at more than 1,000, Mavria at 1,000 [S117, S97, S462].
+Twenty rounds in the year to 24 December 2026 make USD 3,400 million; five took 77 percent [a]: Valar Atomics' 1,000, Form Energy's 750, Antora's 550, Reverion's 175 and Emerald AI's 150 [S147, S137, S628, S110, S644]. Counted are rounds whose sum and month stand on a readable primary page; the sum is a floor. Left out are Crusoe, VoltaGrid and Redwood, whose sums are anticipated, signed or partly older; Torus and Giga, with debt inside; Antares, 935 over two rounds [a], debt included, which names no datacenter [S153, S20]; Mavria, Parallax, Skeleton and ThinkLabs, for want of a month, a sum or a currency; and the later rounds of Mainspring, Arbor, Mechademy and Rune, told by the press.
 
-VoltaGrid closed USD 5 billion of loan and notes in November 2025, before this year began [S509]. GE Vernova expects 2026's gas orders to be about 50 percent dearer a kilowatt than 2025's [S72]. NVIDIA stands in at least seven of the companies here (annex B). It has agreed to guarantee up to USD 105.0 billion on about half of SB Energy's Ohio leases, each from the day its lease starts, payable only if the tenant defaults [S76, S134].
+VoltaGrid closed USD 5 billion of loan and notes in November 2025 [S509]. GE Vernova expects 2026's gas orders about 50 percent dearer a kilowatt than 2025's [S72]. NVIDIA stands in at least nine of the companies here (annex B), and agreed to guarantee up to USD 105.0 billion on about half of SB Energy's Ohio leases, each from its lease's start, payable only if the tenant defaults [S76, S134].
 
 ## 11. The case for needs a long wait; the case against says the tenant bargains again when it ends
 
@@ -418,21 +418,26 @@ The shares are cases, not forecasts. 12 months of building stand in the low end 
 | Gas plant with pipelines, 3.07 to 3.60 | 31 to 64 | 5.7 to 7.3 |
 | Fuel cell plant, 5.70 | 65 to 126 | 10.6 to 11.6 |
 
-## Annex B. Eight investors stand in three or more of these companies
+## Annex B. At least thirteen investors stand in three or more of these companies
 
-Counted in any round, from the companies', investors' and counsel's own pages, so each count is a least one. Those in two are in the data file.
+Counted in any round, from pages of the companies, their investors, counsel, two universities and a laboratory, and one newspaper. Those in two are in the data file.
 
 **Investors in three or more of the companies here**
 
 | Investor | Companies | Which, with the round where told | Source |
 |---|---|---|---|
-| NVIDIA and its arm NVentures | 7 | Cloverleaf, Crusoe F, Lancium, Redwood E, SB Energy, TerraPower, Verse B | S132, S117, S131, S13, S134, S322, S183 |
-| Lowercarbon Capital | 5 | Antora, Arbor A, Crusoe E, Giga, Rune | S656, S381, S374, S24, S438 |
+| NVIDIA and its arm NVentures | 9 | Cloverleaf, Crusoe F, Emerald AI, Lancium, Redwood E, SB Energy, TerraPower, ThinkLabs A, Verse B | S132, S117, S645, S131, S13, S134, S322, S646, S183 |
+| Lowercarbon Capital | 6 | Antora, Arbor A, Crusoe E, Emerald AI, Giga, Rune | S656, S381, S374, S645, S24, S438 |
 | Valor Equity Partners | 4 | Aalo, Crusoe E and F, Heron B, Valar B | S617, S374, S117, S631, S147 |
 | Activate Capital | 3 | Antora, Crusoe E, Rune | S657, S374, S438 |
 | Andreessen Horowitz | 3 | Exowatt, Heron B, Radiant B | S437, S631, S641 |
+| Capricorn | 3 | Form G, Heron B, Redwood E | S486, S631, S248 |
 | DCVC | 3 | Emerald A, Mainspring F, Radiant C and D | S653, S623, S654, S377 |
+| Energy Impact Partners | 3 | Heron B, Reverion B, ThinkLabs A | S631, S110, S646 |
+| Engine Ventures | 3 | Blue Energy, DG Matrix A, Form G | S621, S246, S486 |
+| General Catalyst | 3 | Amphiform pre-seed, Mainspring F, Parallax | S405, S625, S626 |
 | Gigascale Capital | 3 | Arbor A, Heron, Radiant | S381, S194 |
+| Salesforce Ventures | 3 | Antora C, Crusoe E, Emerald AI | S627, S374, S645 |
 | Spark Capital | 3 | Crusoe E, Rune, TAR A | S374, S438, S126 |
 
 *Drawn from* `aipower_2026_investors.csv`.
@@ -446,7 +451,7 @@ Counted in any round, from the companies', investors' and counsel's own pages, s
 | Deployable Energy | Solaris bought in, no sum on its page | critical at under one watt; full power now 2028 | S140, S26, S174 |
 | Kairos Power | up to 100 million promised by Samsung C&T | 500 MW for Google by 2035 agreed | S358, S215, S115 |
 | Last Energy | open | a 5 MW pilot is being built in Texas; early work on a 20 MW unit is under federal review | S597, S89 |
-| Radiant | over 300 million, Series D, December 2025, by its law firm | critical in December 2026 at zero power; first deployment 2028, by its investor; Equinix preordered 20; one of five makers sharing up to USD 2.2 billion of Army money, paid by milestones | S608, S16, S595, S612, S600 |
+| Radiant | over 300 million, Series D, December 2025, by its law firm | critical in December 2026 at zero power; first deployment 2028, by its investor; Equinix preordered 20; one of five makers sharing up to USD 2.2 billion of Army money, paid by milestones; 750 million of it for 15 units, by its investor | S608, S16, S595, S612, S600, S598 |
 | TerraPower | 650 million, June 2025 | building in Wyoming | S322, S234 |
 | Valar Atomics | 1 billion Series B, 2026 | 100 kW of heat; its power runs one desktop computer | S147, S8, S174 |
 
@@ -489,7 +494,7 @@ Counted in any round, from the companies', investors' and counsel's own pages, s
 | VoltaGrid | Nathan Ough | 2020, Houston | - | to place plants faster | S205 |
 | ZincFive | Tim Hysell | 2016, Tualatin, Oregon; 494 staff | - | - | S351, S27 |
 
-**Whose word it is.** In section 8 the rows of Antora, Aston, Branch, Emerald, Heron, Mainspring, Torus and Verse rest at least in part on pages of their backers; those of Parallax and ThinkLabs on universities' and Microsoft's.
+**Whose word it is.** In section 8 the rows of Antora, Arbor, Aston, Branch, Cardinal, Emerald, Form, GridCARE, Heron, Mainspring, Teragen, Torus and Verse rest at least in part on pages of their backers; that of Amphiform on an Oxford college's, and those of Parallax and ThinkLabs on universities' and Microsoft's.
 
 **Found late, so not placed in section 8.** Beebop's software pools spare power at industrial sites near a datacenter; it raised USD 20 million in December 2026, and utilities use it, no datacenter by name [S540, S590].
 
@@ -522,7 +527,7 @@ Counted in any round, from the companies', investors' and counsel's own pages, s
 | Valara, Spartanburg, South Carolina | 24 engines, then 11 turbines | minor source | 4 March 2026, the turbines | 18 September 2026; a court is asked to review it | S551, S552 |
 | Frontier, Vantage, Texas | open | open | open | issued in November 2026, by the press | S510 |
 
-## Annex G. The year's largest deals, 24 December 2025 to 24 December 2026 (USD million)
+## Annex G. Large deals of the year, a selection, 24 December 2025 to 24 December 2026 (USD million)
 
 | Who | Sum | Date in 2026 | From whom, or in what state | Source |
 |---|---|---|---|---|
@@ -545,6 +550,7 @@ Counted in any round, from the companies', investors' and counsel's own pages, s
 | Joulent, 35 percent | 1,750 | 1 July | National Grid; 1,263 paid in by 30 September | S176, S177 |
 | Fuel cells for Nebius | 1,700 | July | equity, tax equity and debt in one sum | S159 |
 | SB Energy | 1,000 | 9 January | OpenAI, SoftBank | S255 |
+| Kodiak buys Distributed Power Solutions | about 675 | 1 April | whole company; closed | S245, S172 |
 | ERock, public offering | 400 | 11 June | new shares | S138 |
 | **Debt** | | | | |
 | Solaris, 7.000 percent notes | 1,250 | 1 October | noteholders | S59 |
@@ -554,8 +560,9 @@ Counted in any round, from the companies', investors' and counsel's own pages, s
 | **Orders for equipment** | | | | |
 | AEP, fuel cells | 2,650 | 4 January | from Bloom, unconditional | S259 |
 | Liberty, power equipment | 2,100 | to 30 September | several makers; 1,600 still to pay | S84 |
+| SpaceX, mobile turbines | about 2,000 | 30 April | seller left unnamed; agreed, and whether it closed is open | S188 |
 
-Rounds under 150 are in section 8, Antares in section 10. *Drawn from* `aipower_2026_capital.csv`.
+Rounds under 150 are in section 8, Antares in section 10. *Drawn from* `aipower_2026_capital.csv`. The price of the whole firm is told for a few: Crusoe at 30,900 after its round, Skeleton at more than 1,000, Mavria at 1,000 [S117, S97, S462].
 
 ## References
 
@@ -634,6 +641,7 @@ Rounds under 150 are in section 8, Antares in section 10. *Drawn from* `aipower_
 - S164. Fermi Inc. Form 8-K, 15 July 2026. https://www.sec.gov/Archives/edgar/data/2071778/000121390026078366/ea0298074-8k_fermi.htm
 - S165. Williams power joint venture slides, 13 July 2026. https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm
 - S170. Williams announces power joint venture led by Blackstone, 13 July 2026. https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm
+- S172. Kodiak Gas Services Form 10-Q for the third quarter of 2026. https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm
 - S174. U.S. Department of Energy (its slides of July 2026, in the NRC's public record): Office of Nuclear Energy Reactor Pilot Program Update. https://www.nrc.gov/docs/ML2619/ML26198A212.pdf
 - S176. National Grid Ventures to invest $1.75 billion in Joulent. https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm
 - S177. National Grid plc: Form 6-K, half-year results to 30 September 2026. https://www.sec.gov/Archives/edgar/data/1004315/000165495426009528/a8672b.htm
@@ -661,6 +669,7 @@ Rounds under 150 are in section 8, Antares in section 10. *Drawn from* `aipower_
 - S231. Atlas Energy Solutions Form 8-K, March 2026. https://www.sec.gov/Archives/edgar/data/1984060/000119312526099341/aesi-20260304.htm
 - S234. TerraPower: start of construction in Wyoming. https://www.terrapower.com/TerraPower-Commences-Construction-on-Americas-First-Utility-Scale-Advanced-Nuclear-Power-Plant
 - S243. Will-Power UT (Williams): amended and restated power purchase agreement, Eagle Mountain, Utah, redacted. https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf
+- S245. Kodiak Gas Services: agreement to buy Distributed Power Solutions. https://www.sec.gov/Archives/edgar/data/1767042/000119312526039600/d109879dex991.htm
 - S246. DG Matrix: news and media page, Series A. https://www.dgmatrix.com/news-and-media/page/3
 - S247. Bloom Energy Server data sheet, February 2026. https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf
 - S248. Redwood Materials Announces Final Close of $425M Series E. https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/
@@ -816,6 +825,7 @@ Rounds under 150 are in section 8, Antares in section 10. *Drawn from* `aipower_
 - S595. DCVC, an investor: A great day for energy, on Radiant. https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2
 - S596. ERock: 486 MW agreement for a West Texas AI data center campus. https://ir.erock.com/news-events/press-releases/detail/140/erock-announces-486-mw-agreement-to-supply-onsite-power-for-west-texas-ai-data-center-campus
 - S597. Texas A&M: the future of nuclear energy at RELLIS. https://stories.tamu.edu/stories/the-future-of-nuclear-energy-can-be-found-at-texas-am-rellis/
+- S598. DCVC, an investor: the Army award to Radiant. https://www.dcvc.com/news-insights/radiant-receives-750-million-army-award/
 - S600. US Army: agreements for nuclear micro-reactors. https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors
 - S601. GE Vernova: agreement with Blue Energy on the next phase of a Texas gas-plus-nuclear project. https://www.gevernova.com/news/press-releases/blue-energy-ge-vernova-hitachi-launch-next-phase-gas-plus-nuclear-project
 - S602. INNIO second quarter 2026 results, slides, exhibit 99.2. https://www.sec.gov/Archives/edgar/data/2109150/000119312526318820/d174544dex992.htm
@@ -858,5 +868,6 @@ Rounds under 150 are in section 8, Antares in section 10. *Drawn from* `aipower_
 - S654. DCVC, an investor: Series D of Radiant. https://www.dcvc.com/news-insights/radiant-raises-300-million-series-d-toward-portable-nuclear-energy-at-scale/
 - S656. Lowercarbon Capital, an investor: page on Antora. https://lowercarbon.com/company/antora/
 - S657. Activate Capital, an investor: portfolio. https://activatecap.com/portfolio
-
-Three pages behind section 8 that carry no number: Giga Energy, introducing GigaBase, July 2026, https://www.gigaenergy.com/news/introducing-gigabase; Vantage Data Centers, agreement with Heron Power, October 2026, https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/; Torus, reply comments to Utah's Public Service Commission, 4 August 2026, https://pscdocs.utah.gov/electric/26docs/2603530/346330RplyCmntsTorus8-4-2026.pdf
+- S658. Vantage Data Centers: agreement with Heron Power. https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/
+- S659. Torus: reply comments to Utah's Public Service Commission, 4 August 2026. https://pscdocs.utah.gov/electric/26docs/2603530/346330RplyCmntsTorus8-4-2026.pdf
+- S660. Giga Energy: introducing GigaBase, July 2026. https://www.gigaenergy.com/news/introducing-gigabase

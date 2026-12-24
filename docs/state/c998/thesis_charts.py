@@ -96,14 +96,14 @@ write("earns", "What one megawatt brings in a year, and the months of rent put o
       ["measure", "who_or_plant", "set_against", "value", "unit", "basis", "source"], rows)
 
 # annex G: the capital
-_, t = table("The year's largest deals")
+_, t = table("Large deals of the year")
 rows, kind = [], ""
 for who, usd, day, note, src in t:
     if not usd:
         kind = clean(who)
         continue
     rows.append([kind, who, num(usd), "up to" if "up to" in usd else "", day, note, src])
-write("capital", "Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 8",
+write("capital", "Large deals of the year, a selection: where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 8",
       ["kind", "who", "usd_million", "qualifier", "date_2026", "from_whom_and_state", "source"], rows)
 
 # annex B: the investors and their companies, one row a pair

@@ -34,7 +34,7 @@
 group,site,mw,mw_as_told,machine,state,by_whose_word,source
 runs,"Socrates South, New Albany, Ohio, for a Meta affiliate",200,200 approved,gas,runs since late July 2026; no tie to the grid,"its owner, Williams","S65, S285"
 runs,"Vantage VA2, Loudoun County, Virginia",132,132,simple-cycle turbines,runs; to be removed when the grid comes,"a report published by Earthjustice, which opposes such plants",S550
-runs,"COLOSSUS, Memphis, Tennessee, of SpaceX's xAI",,open,turbines,"tied to the grid since; those left run beside it by one account, and are a second backup by the other",the same report; the chamber of commerce,"S550, S583"
+runs,"COLOSSUS, Memphis, Tennessee, of SpaceX's xAI",,open,turbines,"tied to the grid since; the turbines left run beside it, by a report of October 2026; the chamber said in July 2025 they would be a second backup",the same report; the chamber of commerce,"S550, S583"
 runs,"COLOSSUS II's plant, Southaven, Mississippi",,59 machines in September 2026,temporary turbines,run; all to leave by July 2027,the plaintiffs; the company,"S69, S403"
 runs,"Equinix, 19 datacenters in six states",75,about 75,fuel cells,"ran in February 2025, beside the grid","the maker, Bloom",S586
 runs,"Nebius, Vineland, New Jersey",328,328 ordered,fuel cells,the first units run,the buyer,"S202, S203"
@@ -49,4 +49,4 @@ being built,"McCloud, El Paso, Texas, for Meta",366,366,gas engines,"being built
 planned,"Stateline, for xAI",900,900,turbines,no lease begun by 30 September 2026,"the owner, Solaris","S59, S112"
 planned,"GW Ranch, Pecos County, Texas",7650,"7,650",gas,permitted; first power planned early in 2027,"the developer, Pacifico","S249, S250"
 planned,"Frontier, Shackelford County, Texas",1400,"1,400, the campus",gas,first building due 11 August 2027,Vantage; a state register,"S510, S511"
-planned,"Jupiter, New Mexico, for Oracle",2462,"2,462 applied for",fuel cells,planned; air permit pending,"the project's site, where Oracle speaks; the state","S603, S100, S5"
+planned,"Jupiter, New Mexico, for Oracle",2462,"2,462 to be built, no more than 1,600 to run at once, by the applicant's October offer",fuel cells,planned; air permit pending,"the project's site, where Oracle speaks; the state","S603, S100, S5"

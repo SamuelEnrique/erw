@@ -1,4 +1,4 @@
-# Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 8
+# Large deals of the year, a selection: where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 8
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v4.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S24: https://www.gigaenergy.com/news/giga-energy-raises-465m
@@ -15,10 +15,13 @@
 # S159: https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/
 # S164: https://www.sec.gov/Archives/edgar/data/2071778/000121390026078366/ea0298074-8k_fermi.htm
 # S170: https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm
+# S172: https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm
 # S176: https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm
 # S177: https://www.sec.gov/Archives/edgar/data/1004315/000165495426009528/a8672b.htm
+# S188: https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm
 # S205: https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell
 # S228: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm
+# S245: https://www.sec.gov/Archives/edgar/data/1767042/000119312526039600/d109879dex991.htm
 # S248: https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/
 # S255: https://openai.com/index/stargate-sb-energy-partnership/
 # S259: https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm
@@ -47,6 +50,7 @@ Young companies,"Emerald AI, Series A",150,,25 August,"Energize, DCVC","S644, S6
 "Whole firms, projects and public offerings","Joulent, 35 percent",1750,,1 July,"National Grid; 1,263 paid in by 30 September","S176, S177"
 "Whole firms, projects and public offerings",Fuel cells for Nebius,1700,,July,"equity, tax equity and debt in one sum",S159
 "Whole firms, projects and public offerings",SB Energy,1000,,9 January,"OpenAI, SoftBank",S255
+"Whole firms, projects and public offerings",Kodiak buys Distributed Power Solutions,675,,1 April,whole company; closed,"S245, S172"
 "Whole firms, projects and public offerings","ERock, public offering",400,,11 June,new shares,S138
 Debt,"Solaris, 7.000 percent notes",1250,,1 October,noteholders,S59
 Debt,Crusoe,700,,22 October,"Neuberger, on gas generators",S81
@@ -54,3 +58,4 @@ Debt,Fermi,500,up to,10 February,"MUFG, on turbines; due 10 August 2027",S47
 Debt,"Fermi, 5.00 percent convertible notes",431,,14 July,noteholders,S164
 Orders for equipment,"AEP, fuel cells",2650,,4 January,"from Bloom, unconditional",S259
 Orders for equipment,"Liberty, power equipment",2100,,to 30 September,"several makers; 1,600 still to pay",S84
+Orders for equipment,"SpaceX, mobile turbines",2000,,30 April,"seller left unnamed; agreed, and whether it closed is open",S188
