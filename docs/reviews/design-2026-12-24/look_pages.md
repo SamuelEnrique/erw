@@ -85,12 +85,21 @@ All three said the masthead reads as one paper and the pages under it as fifteen
 Also: one red figure a page; the queue's four figures in one row; one rule and not two between a section's name and its chart; the key printed once where the drawing names its own
 series; the choices stay beside the answer at the desk as the page moves; a button that waits for words is an outline and not a gray block.
 
-**Fifth pass, from three more readers** (`readers/t3_*.md`, 16:41 to 17:02 UTC): venture partner 7 of 10; design director 7.5 at the desk and 6.5 on a phone; machine-made reader 6.5. The stills in `stills/look-latest/` are now of this pass.
+**Fifth pass, from three more readers** (`readers/t3_*.md`, 16:41 to 17:02 UTC): venture partner 7 of 10; design director 7.5 at the desk and 6.5 on a phone; machine-made reader 6.5. The stills in `stills/look-latest/` were taken again after the sixth.
 
 1. **A gray blur cut the figures at a table's edge.** It is the site's own mark for "more this way". In the look it is one upright hairline. On a phone, two tables that were sentences (Research's findings, Policy's actions) are read down and not across, and the price board shows
    each price and its day whole.
 2. **The price board's rows were of two heights.** The last column, out of sight at the right, held two more lines in some rows. They stand on the row's own line.
 3. **Five small things that differed from page to page.** Every table starts at the margin. The button that gets the answer is black, Ask's included. A figure of the first rank is in the serif. A list of choices has a line only under what is chosen. A rule is not doubled where one block ends and the next begins.
+
+**Sixth pass, from two more readers** (`readers/t4_*.md`, 17:25 to 17:33 UTC): design director 7.5 at the desk and 6.5 on a phone; machine-made reader 7. The stills in `stills/look-latest/` are of this pass.
+
+1. **Two grids were one red.** On Storage, ERCOT and ISO-NE had the same color in the lines and in their names, because the tool gives New England the color of gas and that is this look's own red. ISO-NE is plum there.
+2. **A phone table showed its labels and none of its figures.** On Datacenters the first column folds, and the counts are in sight.
+3. **Marks that did not look meant.** Notes under a wide table ran 200 characters to a line and now keep the width of every other note. The rule beside the grid page's column ends with the column. The price board has one rule under its title. Its small lines are ink with a red last day. A bar that slides on a phone has its track.
+
+What the two readers left for the tools themselves, because the frame cannot reach it: Curtailment's months are 90 pixels wide on a phone; the queue's phone charts lose their unit as they slide; Research's first chart is empty until it has drawn itself; the battery and generator forms cut a price year
+through its figure; and words from the workshop show on the page ("(internal)", "tag rule version 3", "license needed actions", a file's path). With those mended the director puts the pages at 8.5 at the desk and 7.5 on a phone.
 
 ## What a landing would have to do properly
 

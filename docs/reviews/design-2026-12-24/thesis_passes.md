@@ -429,3 +429,20 @@ After the readers: the six cases of a kilowatt's return are in two parts, "If th
 
 Not mended, with the reason: the ladder of wells draws depth under a headline about days, because no source gives days for every well; the values on Exit follow the prices, because the share count changed between them and that is the point; a headline at the left with its text at the
 right is the form of most bands, and a different form for its own sake would be decoration.
+
+## Pass 9: geothermal, read a third time today (sessions 44062 to 44063, 17:10 to 17:25 UTC)
+
+Three new readers (`readers/s9_*.md`): venture partner 7.5, design director 7.5 (7.5 at the desk, 7 on a phone), machine-made reader 7.5. Before: `stills/geothermal/pass10-*.jpg`. After: `stills/geothermal/pass11-*.jpg`.
+
+The three worst:
+
+1. **Return gave the first three blocks Google's price, and Google does not buy from them.** At the earlier contracts' price a plant at USD 7,000 a kilowatt returns 2.6% a year over 15 years, 6.3% with the production credit and 7.9% with the investment credit; the loan costs 6.9%.
+   The page says so beside its first figures, and a test works the three out again with the page's own code.
+2. **Two headlines had no drawing under them, and one had the wrong one.** Companies opens on 36 marks, nineteen of them red, for the nineteen that publish a sum. "A well that took 71 days now takes about 20" stands over the days of each well, and the depths come after. Contracts, the niche's headline, is its first bar.
+3. **Sentences from the software's point of view.** "No page gives a tool's price" is "We found no published price". "By a press report" puts the speaker first. The stub at the foot of Return is a list of what the sum assumes and what it leaves out. The three tests of the core are set out once, on Map, and named from Companies.
+
+A fault of mine, found while mending: a figure set beside a bar had made the longest bars shorter, so the bars of one drawing were no longer on one scale. They are again, and the browser check that measures every drawing's scale passes at both widths.
+
+Not mended, with the reason: a well said to give 8 to 10 MW does not match 64 to 80 wells for 396 MW, and the thesis gives no reason; the federal loan is sized at 1.40 and its first part is 1,750 of 4,800, with nothing on record that explains either; the loan's line on Return is in pieces on a phone,
+because each case has its own block there; one headline mold ("a statement, and a turn") is still on five pages.
+
