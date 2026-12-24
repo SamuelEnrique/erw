@@ -1,4 +1,6 @@
-# The context benchmark: 150 questions. Written by build.py from questions.py; keys.json holds each key's full record. Do not edit here.
+# The context benchmark: 145 questions. Written by build.py from questions.py; keys.json holds each key's full record. Do not edit here.
+# preamble: given to every model with every question
+preamble: "The figures asked for are those of EIA, CAISO, ERCOT or SPP as they stood on 21 December 2026, after any revision, not as first published. US stocks, retail fuel prices and spot prices are EIA's. Carbon intensity is EIA's hourly estimate of CO2 emissions over megawatt-hours. California's curtailment counts every reason, economic and ordered by the operator. A percentage change is from the earlier figure."
 questions:
 - id: r01
   group: recent
@@ -35,7 +37,7 @@ questions:
   expected: [423.4]
   text: []
   unit: "GW"
-  tolerance: 2.12
+  tolerance: 4.3
   tables: ["eia930_all_demand"]
   publishers: ["EIA"]
   license: public
@@ -49,7 +51,7 @@ questions:
   expected: [2.36579]
   text: []
   unit: "pct"
-  tolerance: 0.0118
+  tolerance: 0.05
   tables: ["eia930_all_demand"]
   publishers: ["EIA"]
   license: public
@@ -59,7 +61,7 @@ questions:
 - id: r05
   group: recent
   asker: developer
-  question: "On 16 December 2026, Central time, how many times larger was ERCOT's highest hour of demand than its lowest?"
+  question: "On 16 December 2026, Central time, what was the ratio of ERCOT's highest hour of demand to its lowest?"
   expected: [1.25934]
   text: []
   unit: "ratio"
@@ -73,16 +75,16 @@ questions:
 - id: r06
   group: recent
   asker: lab energy team
-  question: "What was the load factor (average demand over peak hourly demand) of the Southwest Power Pool from 6 to 12 December 2026, Central time, in percent?"
-  expected: [86.1745]
+  question: "What was the load factor (average demand over peak hourly demand) of the Southwest Power Pool's main (eastern) area, EIA's code SWPP, from 13 to 19 December 2026, Central time, in percent?"
+  expected: [87.3144]
   text: []
   unit: "pct"
-  tolerance: 0.431
+  tolerance: 0.437
   tables: ["eia930_all_demand"]
   publishers: ["EIA"]
   license: public
   retrieved: "2026-12-21T15:19"
-  stands_until: "2027-01-10"
+  stands_until: "2027-01-17"
   how: "eia930:SWPP demand_mw, mean of 168 hours over their maximum"
 - id: r07
   group: recent
@@ -91,7 +93,7 @@ questions:
   expected: [-0.15]
   text: []
   unit: "GW"
-  tolerance: 0.005
+  tolerance: 0.02
   tables: ["eia930_all_demand"]
   publishers: ["EIA"]
   license: public
@@ -105,7 +107,7 @@ questions:
   expected: [-2.074]
   text: []
   unit: "million bbl"
-  tolerance: 0.0104
+  tolerance: 0.05
   tables: ["eia_petroleum_stocks_weekly"]
   publishers: ["EIA"]
   license: public
@@ -133,7 +135,7 @@ questions:
   expected: [8.04473]
   text: []
   unit: "pct"
-  tolerance: 0.0402
+  tolerance: 0.05
   tables: ["eia_petroleum_stocks_weekly"]
   publishers: ["EIA"]
   license: public
@@ -157,7 +159,7 @@ questions:
 - id: r12
   group: recent
   asker: trader
-  question: "What was the average level of US jet fuel stocks over the four weekly readings of November 2026, in million barrels?"
+  question: "What was the average level of US jet fuel stocks over the four weeks ending 6, 13, 20 and 27 November 2026, in million barrels?"
   expected: [43.6893]
   text: []
   unit: "million bbl"
@@ -283,17 +285,17 @@ questions:
 - id: r21
   group: recent
   asker: developer
-  question: "Of all the wind and solar energy California's grid operator curtailed in November 2026, what percentage was wind?"
-  expected: [36.0695]
+  question: "Of all the wind and solar energy California's grid operator curtailed from 1 to 29 November 2026, what percentage was wind?"
+  expected: [29.3059]
   text: []
   unit: "pct"
-  tolerance: 0.18
+  tolerance: 0.147
   tables: ["caiso_curtailment_daily"]
   publishers: ["CAISO"]
   license: public
   retrieved: "2026-12-21T15:38"
   stands_until: "2027-02-08"
-  how: "caiso:ISO curtailed_wind_mwh over curtailed_wind_mwh plus curtailed_solar_mwh, sums of 30 days"
+  how: "caiso:ISO curtailed_wind_mwh over curtailed_wind_mwh plus curtailed_solar_mwh, sums of 29 days (30 November left out: 32 GWh of wind, twice any other day, with no output figures)"
 - id: r22
   group: recent
   asker: developer
@@ -338,7 +340,7 @@ questions:
 - id: r25
   group: recent
   asker: investor
-  question: "What share of the wind and solar energy that could have been produced did the Southwest Power Pool curtail in November 2026, in percent?"
+  question: "What share of the wind and solar energy that could have been produced did the Southwest Power Pool curtail in its main (eastern) area in November 2026, in percent?"
   expected: [10.2273]
   text: []
   unit: "pct"
@@ -356,7 +358,7 @@ questions:
   expected: [7.72763]
   text: []
   unit: "pct"
-  tolerance: 0.0386
+  tolerance: 0.05
   tables: ["ercot_wind_solar_hsl_daily"]
   publishers: ["ERCOT"]
   license: public
@@ -380,7 +382,7 @@ questions:
 - id: r28
   group: recent
   asker: trader
-  question: "On 10 December 2026, how many times more energy did ERCOT get from wind than from solar?"
+  question: "On 10 December 2026, what was the ratio of ERCOT's wind generation to its solar generation?"
   expected: [1.14284]
   text: []
   unit: "ratio"
@@ -436,7 +438,7 @@ questions:
 - id: r32
   group: recent
   asker: investor
-  question: "How many times more energy did batteries discharge in California than in ERCOT over 1 to 17 December 2026?"
+  question: "Over 1 to 17 December 2026, what was the ratio of the energy batteries discharged in California (CAISO's own battery total, hybrid plants included) to that in ERCOT (EIA's hourly grid data)?"
   expected: [1.8655]
   text: []
   unit: "ratio"
@@ -509,7 +511,7 @@ questions:
   expected: [-3.75902]
   text: []
   unit: "pct"
-  tolerance: 0.0188
+  tolerance: 0.2
   tables: ["carbon_intensity_monthly"]
   publishers: ["EIA"]
   license: public
@@ -519,7 +521,7 @@ questions:
 - id: r38
   group: recent
   asker: trader
-  question: "What was ERCOT's evening premium in November 2026: the median evening-peak price less the median midday price at the hub average (HB_HUBAVG), real time?"
+  question: "What was ERCOT's evening premium in November 2026: the median 15-minute real-time price from 4 to 9 pm less the median from noon to 4 pm, Central time, every day of the month, at the hub average (HB_HUBAVG)?"
   expected: [23.53]
   text: []
   unit: "USD/MWh"
@@ -575,7 +577,7 @@ questions:
 - id: r42
   group: recent
   asker: investor
-  question: "On a day-ahead schedule, not with perfect foresight, how much did a 4-hour battery at California's southern hub (SP15) earn from energy and ancillary services together in November 2026, in dollars per megawatt?"
+  question: "In a model battery (86% round trip, at most one cycle a day, each day starting empty, day-ahead prices taken as given, reserves paid but never called on), how much would 4 hours of storage at California's southern hub (SP15) have earned from energy and ancillary services together in November 2026, in dollars per megawatt?"
   expected: [5943.01]
   text: []
   unit: "USD/MW"
@@ -589,7 +591,7 @@ questions:
 - id: r43
   group: recent
   asker: investor
-  question: "How many times as much per megawatt did an 8-hour battery earn as a 2-hour battery at California's southern hub (SP15) in November 2026, on a day-ahead schedule, all services?"
+  question: "In a model battery (86% round trip, at most one cycle a day, each day starting empty, day-ahead prices taken as given, reserves paid but never called on), how many times as much per megawatt would 8 hours of storage have earned as 2 hours at California's southern hub (SP15) in November 2026, energy and ancillary services together?"
   expected: [1.88639]
   text: []
   unit: "ratio"
@@ -603,7 +605,7 @@ questions:
 - id: r44
   group: recent
   asker: investor
-  question: "What percentage of a 2-hour battery's day-ahead revenue at California's southern hub (SP15) came from ancillary services in November 2026?"
+  question: "In a model battery (86% round trip, at most one cycle a day, each day starting empty, day-ahead prices taken as given, reserves paid but never called on), what percentage of the revenue of 2 hours of storage at California's southern hub (SP15) would have come from ancillary services in November 2026?"
   expected: [62.0457]
   text: []
   unit: "pct"
@@ -617,7 +619,7 @@ questions:
 - id: r45
   group: recent
   asker: developer
-  question: "How many requests in ERCOT's interconnection queue, as it stood on 21 December 2026, carry a queue date in November 2026?"
+  question: "In ERCOT's latest interconnection report held on 21 December 2026, how many requests carry a queue date in November 2026?"
   expected: [36.0]
   text: []
   unit: "count"
@@ -631,7 +633,7 @@ questions:
 - id: r46
   group: recent
   asker: developer
-  question: "How many megawatts do the requests in ERCOT's interconnection queue dated November 2026 add up to, as it stood on 21 December 2026?"
+  question: "In ERCOT's latest interconnection report held on 21 December 2026, how many megawatts do the requests with a queue date in November 2026 add up to?"
   expected: [15675.2]
   text: []
   unit: "MW"
@@ -645,7 +647,7 @@ questions:
 - id: r47
   group: recent
   asker: developer
-  question: "How many megawatts of projects does the Southwest Power Pool's interconnection queue date as withdrawn between 23 October and 21 December 2026?"
+  question: "How many megawatts of projects does the Southwest Power Pool's interconnection queue date as withdrawn between 23 October and 21 December 2026, counting only requests that carry a withdrawal date?"
   expected: [142.55]
   text: []
   unit: "MW"
@@ -659,7 +661,7 @@ questions:
 - id: r48
   group: recent
   asker: investor
-  question: "What was the largest share of California's evening peak met by batteries on any day from 1 to 13 December 2026, in percent?"
+  question: "Take each day's highest hour of demand between 5 and 9 pm Pacific on California's grid (CAISO). What was the largest share of that hour's demand met by batteries on any day from 1 to 13 December 2026, in percent?"
   expected: [29.6026]
   text: []
   unit: "pct"
@@ -719,7 +721,7 @@ questions:
   expected: [2.72052]
   text: []
   unit: "pct"
-  tolerance: 0.0136
+  tolerance: 0.05
   tables: ["storage_daily_cycle", "eia930_all_demand"]
   publishers: ["CAISO", "EIA"]
   license: public
@@ -733,7 +735,7 @@ questions:
   expected: [7.67625]
   text: []
   unit: "pct"
-  tolerance: 0.0384
+  tolerance: 0.05
   tables: ["storage_daily_cycle", "eia930_all_demand"]
   publishers: ["CAISO", "EIA"]
   license: public
@@ -911,7 +913,7 @@ questions:
 - id: j16
   group: join
   asker: investor
-  question: "Texas solar generation in August 2026 equaled what percentage of all the electricity sold in the state that month?"
+  question: "Solar generation at power plants in Texas in August 2026 equaled what percentage of all the electricity sold in the state that month?"
   expected: [17.7999]
   text: []
   unit: "pct"
@@ -1149,11 +1151,11 @@ questions:
 - id: j33
   group: join
   asker: lab energy team
-  question: "What was the average capacity factor of Illinois nuclear plants in August 2026, against the net summer capacity EIA lists as operating (status OP)? It can pass 100."
+  question: "What was the average capacity factor of Illinois nuclear plants in August 2026, against the net summer capacity EIA lists as operating (status OP)?"
   expected: [100.467]
   text: []
   unit: "pct"
-  tolerance: 0.502
+  tolerance: 0.2
   tables: ["state_generation_mix_monthly", "eia860m_operating_generators"]
   publishers: ["EIA"]
   license: public
@@ -1163,11 +1165,11 @@ questions:
 - id: j34
   group: join
   asker: lab energy team
-  question: "What was the average capacity factor of Pennsylvania's nuclear plants in September 2026, against the net summer capacity EIA lists as operating (status OP)? It can pass 100."
+  question: "What was the average capacity factor of Pennsylvania's nuclear plants in September 2026, against the net summer capacity EIA lists as operating (status OP)?"
   expected: [98.9638]
   text: []
   unit: "pct"
-  tolerance: 0.495
+  tolerance: 0.2
   tables: ["state_generation_mix_monthly", "eia860m_operating_generators"]
   publishers: ["EIA"]
   license: public
@@ -1177,17 +1179,17 @@ questions:
 - id: j35
   group: join
   asker: investor
-  question: "What was the average capacity factor of Texas wind in March 2026, against the nameplate capacity EIA lists there as operating (status OP)?"
-  expected: [45.7547]
+  question: "What was the average capacity factor of Texas wind in March 2026, against the nameplate capacity on EIA's October 2026 inventory (status OP) that entered service before March 2026?"
+  expected: [46.5981]
   text: []
   unit: "pct"
-  tolerance: 0.229
+  tolerance: 0.233
   tables: ["state_generation_mix_monthly", "eia860m_operating_generators"]
   publishers: ["EIA"]
   license: public
   retrieved: "2026-12-18T15:37"
   stands_until: "2029-01-26"
-  how: "eia:TX net_generation_wind_mwh over (nameplate_mw of TX wind units of EIA status OP times 744 hours)"
+  how: "eia:TX net_generation_wind_mwh over (nameplate_mw of TX wind units of EIA status OP with an operating date before 2026-03 times 743 hours, the clocks having changed)"
 - id: j36
   group: join
   asker: investor
@@ -1209,7 +1211,7 @@ questions:
   expected: [1.46166]
   text: []
   unit: "pct"
-  tolerance: 0.00731
+  tolerance: 0.05
   tables: ["eia860m_retired_generators", "eia860m_operating_generators"]
   publishers: ["EIA"]
   license: public
@@ -1233,31 +1235,31 @@ questions:
 - id: j39
   group: join
   asker: investor
-  question: "The batteries on New England's grid (ISO-NE) that the ERW's storage list marks as operating, at nameplate power, could supply what percentage of the region's highest hour of demand from 13 to 19 December 2026 (Eastern time), at full power?"
-  expected: [6.30938]
+  question: "The batteries on New England's grid (ISO-NE) that EIA's October 2026 inventory lists as operating (status OP), at nameplate power, could supply what percentage of the region's highest hour of demand from 13 to 19 December 2026 (Eastern time), at full power?"
+  expected: [6.28787]
   text: []
   unit: "pct"
-  tolerance: 0.0315
-  tables: ["storage_capacity", "eia930_all_demand"]
+  tolerance: 0.05
+  tables: ["eia860m_operating_generators", "eia930_all_demand"]
   publishers: ["EIA"]
   license: public
   retrieved: "2026-12-21T15:19"
   stands_until: "2027-01-17"
-  how: "storage_capacity rows with iso ISO-NE and status operating, capacity_mw, over the maximum of eia930:ISNE demand_mw"
+  how: "batteries (prime_mover BA) of EIA status OP with balancing_authority ISNE, capacity_mw (nameplate), over the maximum of eia930:ISNE demand_mw"
 - id: j40
   group: join
   asker: trader
-  question: "The wind energy the Southwest Power Pool curtailed in its main (eastern) area from 1 to 14 December 2026 would have met what percentage of its demand over those days (Central time)?"
-  expected: [5.67613]
+  question: "The wind energy the Southwest Power Pool curtailed in its main (eastern) area from 10 to 19 December 2026 would have met what percentage of its demand over those days (Central time)?"
+  expected: [5.51427]
   text: []
   unit: "pct"
-  tolerance: 0.0284
+  tolerance: 0.05
   tables: ["spp_curtailment_daily", "eia930_all_demand"]
   publishers: ["EIA", "SPP"]
   license: public
   retrieved: "2026-12-21T15:38"
-  stands_until: "2027-01-05"
-  how: "spp:SPP curtailed_wind_mwh, 14 days, over the sum of eia930:SWPP demand_mw, 336 local hours"
+  stands_until: "2027-01-14"
+  how: "spp:SPP curtailed_wind_mwh, 10 days, over the sum of eia930:SWPP demand_mw, 240 local hours"
 - id: j41
   group: join
   asker: trader
@@ -1286,34 +1288,6 @@ questions:
   retrieved: "2026-12-21T15:38"
   stands_until: "2027-01-16"
   how: "ercot:system solar_generation_mwh over the sum of the 24 local hours of eia930:ERCO demand_mw"
-- id: j43
-  group: join
-  asker: investor
-  question: "Between October 2025 and October 2026, by how many dollars did ERCOT's evening premium (median evening-peak price less median midday price, HB_HUBAVG) change for each gigawatt of batteries added? A fall is negative."
-  expected: [-0.304008]
-  text: []
-  unit: "USD/MWh per GW"
-  tolerance: 0.005
-  tables: ["ercot_peak_premium_monthly", "storage_buildout_monthly"]
-  publishers: ["EIA", "ERCOT"]
-  license: public
-  retrieved: "2026-12-20T17:55"
-  stands_until: "2027-09-03"
-  how: "change of ercot:HB_HUBAVG peak_minus_midday_median, 2025-10-01 to 2026-10-01, over the change of iso:ercot battery_operating_mw in GW"
-- id: j44
-  group: join
-  asker: investor
-  question: "If every megawatt of batteries operating in California (CAISO) at the end of October 2026 had earned what a 4-hour battery could at the southern hub (SP15) day-ahead that month, energy and ancillary services together, how many millions of dollars would the fleet have made?"
-  expected: [129.981]
-  text: []
-  unit: "million USD"
-  tolerance: 0.65
-  tables: ["battery_stack_monthly", "storage_buildout_monthly"]
-  publishers: ["CAISO", "EIA", "ERCOT"]
-  license: public
-  retrieved: "2026-12-21T16:03"
-  stands_until: "2028-09-02"
-  how: "caiso:TH_SP15_GEN-APND dayahead_4h_revenue_total_usd_per_mw times iso:caiso battery_operating_mw, both 2026-10-01"
 - id: j45
   group: join
   asker: lab energy team
@@ -1342,20 +1316,6 @@ questions:
   retrieved: "2026-12-21T15:24"
   stands_until: "2029-07-26"
   how: "72,000 MWh times (TX:COM retail_price plus 50 times eia930:ERCO intensity_demand / 1000), 2026-09-01"
-- id: j47
-  group: join
-  asker: investor
-  question: "Electricity supplied what percentage of all the energy US commercial customers used on site in August 2026 (sales to commercial customers, at 3.412 million Btu a megawatt-hour, over the sector's end-use total)?"
-  expected: [69.4163]
-  text: []
-  unit: "pct"
-  tolerance: 0.347
-  tables: ["eia_retail_sales_monthly", "eia_sector_energy_consumption_monthly"]
-  publishers: ["EIA"]
-  license: public
-  retrieved: "2026-12-03T15:13"
-  stands_until: "2028-10-27"
-  how: "US:COM retail_sales times 3.412e-6 (TBtu) over eia:TNCCBUS energy_consumption"
 - id: j48
   group: join
   asker: investor
@@ -1525,7 +1485,7 @@ questions:
   expected: [6.97582]
   text: []
   unit: "pct"
-  tolerance: 0.0349
+  tolerance: 0.05
   before_revision: 2.06345
   tables: ["eia_retail_sales_monthly"]
   publishers: ["EIA"]
@@ -1540,7 +1500,7 @@ questions:
   expected: [-1.1027]
   text: []
   unit: "pct"
-  tolerance: 0.00551
+  tolerance: 0.05
   before_revision: -7.40162
   tables: ["eia_retail_sales_monthly"]
   publishers: ["EIA"]
@@ -1566,17 +1526,17 @@ questions:
 - id: v12
   group: revised
   asker: investor
-  question: "What was the average price of electricity for homes in California in April 2025, in cents per kilowatt-hour?"
-  expected: [27.76]
+  question: "What was the average price of electricity for homes in California in June 2025, in cents per kilowatt-hour?"
+  expected: [32.43]
   text: []
   unit: "cents/kWh"
-  tolerance: 0.139
-  before_revision: 33.82
+  tolerance: 0.162
+  before_revision: 33.59
   tables: ["eia_retail_electricity_prices"]
   publishers: ["EIA"]
   license: public
   retrieved: "2026-11-25T14:59"
-  stands_until: "2028-02-24"
+  stands_until: "2028-04-25"
   how: "CA:RES retail_price over 10"
 - id: v13
   group: revised
@@ -1743,21 +1703,6 @@ questions:
   retrieved: "2026-11-25T14:59"
   stands_until: "2028-07-26"
   how: "IL:IND retail_price over 10"
-- id: v24
-  group: revised
-  asker: investor
-  question: "What did 500 kilowatt-hours cost a California home in April 2025, at the state's average residential price?"
-  expected: [138.8]
-  text: []
-  unit: "USD"
-  tolerance: 0.694
-  before_revision: 169.1
-  tables: ["eia_retail_electricity_prices"]
-  publishers: ["EIA"]
-  license: public
-  retrieved: "2026-11-25T14:59"
-  stands_until: "2028-02-24"
-  how: "500 kWh times CA:RES retail_price (USD/MWh) over 1000"
 - id: v25
   group: revised
   asker: investor
@@ -1776,32 +1721,17 @@ questions:
 - id: v26
   group: revised
   asker: investor
-  question: "In which of the 48 contiguous states did homes pay the highest average price for electricity in March 2026?"
+  question: "In which of the 48 contiguous states did homes pay the second-highest average price for electricity in March 2026?"
   expected: []
-  text: ["California"]
+  text: ["Connecticut"]
   unit: "name"
-  before_revision: "Maryland"
+  before_revision: "California"
   tables: ["eia_retail_electricity_prices"]
   publishers: ["EIA"]
   license: public
   retrieved: "2026-11-25T14:59"
   stands_until: "2029-01-23"
-  how: "the state with the highest RES retail_price for 2026-03-01, the 48 contiguous states, without the District of Columbia"
-- id: v27
-  group: revised
-  asker: investor
-  question: "How many times the average price of US homes did California homes pay for a kilowatt-hour in April 2025?"
-  expected: [1.61395]
-  text: []
-  unit: "ratio"
-  tolerance: 0.00807
-  before_revision: 1.92707
-  tables: ["eia_retail_electricity_prices"]
-  publishers: ["EIA"]
-  license: public
-  retrieved: "2026-11-25T14:59"
-  stands_until: "2028-02-24"
-  how: "CA:RES over US:RES retail_price, 2025-04-01"
+  how: "the state with the second-highest RES retail_price for 2026-03-01, the 48 contiguous states, without the District of Columbia"
 - id: v28
   group: revised
   asker: investor

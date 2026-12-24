@@ -149,6 +149,9 @@ above says otherwise, this section is the newer one.
   - Trigger: the daily trigger alone, and only while `Shared` is logged on (logon type `Interactive`).
   - The twenty-hour stop: the task is ended after twenty hours (`ExecutionTimeLimit` `PT20H`; six until 21 December
     2026, ruling 24 of `docs/reviews/rulings-2026-12-17.md`).
+  - Normal priority (`Priority` 5, session 30071, 22 December 2026). Task Scheduler's default, 7, gives a task and all it starts low
+    disk and memory priority: beside a gate and three other windows, one archive step read 712 MB in 55 minutes, and 753 MB in the
+    15 seconds after it was set to normal. It takes hold when the task is registered again.
   - What it runs: `warehouse/lock.py run --task 'data machine daily' --wait 240 -- bash warehouse/run_data_machine.sh`,
     with `GCM_INTERACTIVE=never` and `GIT_TERMINAL_PROMPT=0`, its output added to `runs/data_machine_daily.out`.
   - Last run: 11 October 2026, 17:00 UTC, result 0; 14 steps, all `ok` (`runs/data_machine_status.txt`); its commit

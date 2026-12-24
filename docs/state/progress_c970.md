@@ -5,11 +5,13 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 17 (the last at 12:17 UTC, 22 December).
-0b. **In order: 18 to 59,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land59` holds the
+0. Live, each with 0 differences in 29 pages: landings 1 to 22 (the last at 22:20 UTC, 22 December); 23 merged at 22:49.
+0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
+   22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
+0b. **In order: 23 to 61,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land61` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
-   gated from its own branch (`task/c970-land-18` to `-59` on the data machine; the session numbers are below).
+   gated from its own branch (`task/c970-land-23` to `-61` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -17,7 +19,9 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 3. **The health gate is open** since GitHub's run of 22 December (0 failed tables; `python warehouse/metadata/build_status.py --gate`
    exit 0 at 18:09 UTC). Look again after each day's push, about 18:10 UTC.
 4. `warehouse/thesis/warehouse_catalog.csv.gz` (`runs/c905/dump_catalog.py`).
-5. The oil reserve (Part 1, item 1) on or after 23 December.
+5. **Register the nightly task again after a run has ended** (session 30071, normal priority): from the data machine,
+   `powershell -ExecutionPolicy Bypass -File <this branch's checkout>/scripts/register_data_machine_daily.ps1 -Root <the main checkout>`.
+6. The oil reserve (Part 1, item 1): no fetch by hand is needed (below); read the table again before the post of 30 December.
 
 ## 21 December
 
@@ -270,3 +274,25 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   CAISO's own report was last revised on 9 October (read on 20 December). The peak premium's "computed on 12 December" was the
   repository's list, eight days behind until 21 December; the table itself was built on 20 December.
 - 18:40 Landing 18's gate on the new main: clean. Pushed 18:42.
+- 18:48 GitHub's second push of the day: yesterday's health summary, two files, half an hour after the day's data. It moves main's tree
+  too, so gate 19 (clean on the tree before it) was made again, and GitHub ran its suite twice for landing 18. From tomorrow the first
+  gate after the daily run starts after this second push, about 18:50 UTC.
+- 19:12 The nightly run's sync: 40 tables restored, 0 failed. Its first try met another fetch of the same moment; its own second try passed.
+- 19:15 **The oil reserve needs no fetch by hand.** `eia_petroleum_stocks_weekly` (weekly since 1982) is asked every day by GitHub's run:
+  retrieved today, newest week 11 December, 263.108 million barrels in the reserve. The ruling's "ends 4 December" was its state on
+  17 December. The week of 18 December comes with the run after EIA publishes it.
+- 19:30 30069, landing 60: the Learn pages told file paths of this repository; now words, and a link to the method.
+- 20:19 The driver started: it lands and gates by itself, one gate ahead of each landing. Landings 19 to 22 live at 20:25, 21:10, 21:45 and
+  22:20, 0 differences each.
+- 22:25 **Rows C980-8 and C980-9** (documents only: thirty findings for the Research page, and the benchmark after a hostile reader) merged
+  into landing 61 with these notes. Rows C975-10 to C975-14 say they go with C975-6, which is not asked to land yet.
+- 22:31 The driver stopped: drive C fell under 14 GB for some minutes while the nightly run, a gate and a list of 207 test files ran together.
+  23 GB again at 22:33. It now waits out a short dip and stops only after 40 minutes of one. Started again 22:37.
+- 22:40 30070, landing 61: session 30047 stopped telling a total for a region that holds under nine tenths of an event's hours, and the public
+  replication of those pages still told it. The method note now states the rule and the replication follows it: every figure agrees
+  again. The gate cannot see this one: its tests run before the site's packages are installed.
+- 22:47 30071, landing 61: **a second reason the nightly run is slow.** Task Scheduler's default priority gives the run and all it starts low
+  disk and memory priority. Beside this chain's gate and three other windows, the archive step of one table read 712 MB in 55 minutes; set to
+  normal while it ran (`runs/c970/prio.ps1`, nothing stopped), it read 753 MB in the next 15 seconds. The script that registers the task now
+  asks for normal priority. Still to do: register it once tonight's run has ended.
+- 23:00 Redivis: `eia_nuclear_outages_generator_daily` was archived and not uploaded, its free 10 GB being full. As on earlier nights; Samuel's to settle.

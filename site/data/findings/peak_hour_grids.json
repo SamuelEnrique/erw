@@ -67,7 +67,7 @@
       58.082191780821915,
       68.85245901639344,
       70.95890410958904,
-      69.29577464788733
+      69.3820224719101
      ],
      "share_midday_pct": [
       32.87671232876712,
@@ -77,7 +77,7 @@
       13.150684931506849,
       6.284153005464481,
       3.8356164383561646,
-      1.971830985915493
+      1.9662921348314606
      ],
      "median_peak_hour": [
       15.0,
@@ -98,7 +98,7 @@
      14914.5,
      22201.399999999998,
      30017.7,
-     33880.100000000006
+     34450.899999999994
     ],
     "days": [
      365,
@@ -108,7 +108,7 @@
      365,
      366,
      365,
-     355
+     356
     ],
     "single": {
      "kind": "lines",
@@ -209,32 +209,32 @@
        "type": "line",
        "unit": "percent of days",
        "values": [
-        2.8169014084507045,
-        1.1267605633802817,
-        0.8450704225352111,
-        0.8450704225352111,
-        0.8450704225352111,
-        1.971830985915493,
-        2.535211267605634,
-        5.070422535211268,
-        2.2535211267605635,
-        0.8450704225352111,
-        0.28169014084507044,
+        2.8089887640449436,
+        1.1235955056179776,
+        0.8426966292134831,
+        0.8426966292134831,
+        0.8426966292134831,
+        1.9662921348314606,
+        2.528089887640449,
+        5.056179775280898,
+        2.247191011235955,
+        0.8426966292134831,
+        0.2808988764044944,
         0.0,
-        0.5633802816901409,
-        0.5633802816901409,
+        0.5617977528089888,
+        0.5617977528089888,
         0.0,
-        0.5633802816901409,
-        2.2535211267605635,
-        8.732394366197182,
-        13.521126760563378,
-        16.338028169014084,
-        18.028169014084508,
-        12.676056338028168,
-        4.507042253521127,
-        2.8169014084507045
+        0.5617977528089888,
+        2.247191011235955,
+        8.98876404494382,
+        13.48314606741573,
+        16.292134831460675,
+        17.97752808988764,
+        12.640449438202248,
+        4.49438202247191,
+        2.8089887640449436
        ],
-       "days": 355
+       "days": 356
       }
      ],
      "y_left_label": "percent of the year's days",
@@ -298,7 +298,7 @@
       55.3072625698324,
       48.08743169398907,
       34.24657534246575,
-      28.24858757062147
+      28.169014084507044
      ],
      "share_midday_pct": [
       null,
@@ -308,7 +308,7 @@
       3.35195530726257,
       1.366120218579235,
       2.191780821917808,
-      2.2598870056497176
+      2.2535211267605635
      ],
      "median_peak_hour": [
       null,
@@ -326,10 +326,10 @@
      null,
      null,
      null,
-     19508.3,
-     22195.199999999997,
-     24036.6,
-     25806.1
+     19514.4,
+     22201.3,
+     24042.699999999997,
+     26137.9
     ],
     "days": [
      null,
@@ -339,7 +339,7 @@
      179,
      366,
      365,
-     354
+     355
     ],
     "single": {
      "kind": "lines",
@@ -440,32 +440,32 @@
        "type": "line",
        "unit": "percent of days",
        "values": [
-        12.994350282485875,
-        3.389830508474576,
-        1.1299435028248588,
-        1.694915254237288,
-        2.5423728813559325,
-        6.214689265536723,
-        12.429378531073446,
-        6.779661016949152,
-        1.4124293785310735,
+        12.957746478873238,
+        3.3802816901408446,
+        1.1267605633802817,
+        1.6901408450704223,
+        2.535211267605634,
+        6.197183098591549,
+        12.394366197183098,
+        6.760563380281689,
+        1.4084507042253522,
         0.0,
         0.0,
         0.0,
-        0.2824858757062147,
+        0.28169014084507044,
         0.0,
-        0.5649717514124294,
-        1.4124293785310735,
-        3.389830508474576,
-        4.80225988700565,
-        6.779661016949152,
-        10.16949152542373,
-        3.389830508474576,
-        3.1073446327683616,
-        6.497175141242938,
-        11.016949152542372
+        0.5633802816901409,
+        1.4084507042253522,
+        3.3802816901408446,
+        4.788732394366197,
+        6.760563380281689,
+        10.140845070422536,
+        3.3802816901408446,
+        3.0985915492957745,
+        6.478873239436619,
+        11.267605633802818
        ],
-       "days": 354
+       "days": 355
       }
      ],
      "y_left_label": "percent of the year's days",
@@ -501,17 +501,17 @@
       "label": "CAISO solar fleet, year end",
       "before": {
        "period": "2024",
-       "text": "22,195 MW"
+       "text": "22,201 MW"
       },
       "after": {
        "period": "2025",
-       "text": "24,037 MW"
+       "text": "24,043 MW"
       },
       "unit": ""
      }
     ],
     "table": [],
-    "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour stayed at 17, the most common peak hour at 6, with solar at 22,195 and then 24,037 MW (366 and 365 days).",
+    "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour stayed at 17, the most common peak hour at 6, with solar at 22,201 and then 24,043 MW (366 and 365 days).",
     "caveat": "Caveat: a comparison of years: it does not separate solar from gas prices, load growth or weather."
    },
    {
@@ -529,7 +529,7 @@
       null,
       27.86885245901639,
       36.43835616438356,
-      37.82234957020057
+      37.714285714285715
      ],
      "share_midday_pct": [
       null,
@@ -539,7 +539,7 @@
       null,
       27.86885245901639,
       27.397260273972602,
-      23.49570200573066
+      23.714285714285715
      ],
      "median_peak_hour": [
       null,
@@ -558,9 +558,9 @@
      null,
      null,
      null,
-     799.9,
-     1357.9,
-     3167.0999999999995
+     801.9,
+     1359.9,
+     3569.1000000000004
     ],
     "days": [
      null,
@@ -570,7 +570,7 @@
      null,
      122,
      365,
-     349
+     350
     ],
     "single": {
      "kind": "lines",
@@ -639,32 +639,32 @@
        "type": "line",
        "unit": "percent of days",
        "values": [
-        2.865329512893983,
-        1.146131805157593,
-        1.7191977077363898,
-        0.8595988538681949,
-        0.5730659025787965,
-        1.4326647564469914,
-        4.584527220630372,
-        4.584527220630372,
-        4.297994269340974,
-        4.584527220630372,
-        5.444126074498568,
-        3.151862464183381,
-        3.7249283667621778,
-        3.4383954154727796,
-        4.297994269340974,
-        3.4383954154727796,
-        8.30945558739255,
-        11.461318051575931,
-        9.742120343839542,
-        11.461318051575931,
-        2.005730659025788,
-        3.151862464183381,
-        2.292263610315186,
-        1.4326647564469914
+        2.857142857142857,
+        1.1428571428571428,
+        1.7142857142857144,
+        0.8571428571428572,
+        0.5714285714285714,
+        1.4285714285714286,
+        4.571428571428571,
+        4.571428571428571,
+        4.285714285714286,
+        4.571428571428571,
+        5.428571428571429,
+        3.1428571428571432,
+        3.7142857142857144,
+        3.428571428571429,
+        4.285714285714286,
+        3.7142857142857144,
+        8.285714285714285,
+        11.428571428571429,
+        9.714285714285714,
+        11.428571428571429,
+        2.0,
+        3.1428571428571432,
+        2.2857142857142856,
+        1.4285714285714286
        ],
-       "days": 349
+       "days": 350
       }
      ],
      "y_left_label": "percent of the year's days",
@@ -692,7 +692,7 @@
       },
       "after": {
        "period": "2026 to date",
-       "text": "37.8%"
+       "text": "37.7%"
       },
       "unit": ""
      },
@@ -700,17 +700,17 @@
       "label": "SPP solar fleet, year end",
       "before": {
        "period": "2025",
-       "text": "1,358 MW"
+       "text": "1,360 MW"
       },
       "after": {
        "period": "2026 to date",
-       "text": "3,167 MW"
+       "text": "3,569 MW"
       },
       "unit": ""
      }
     ],
     "table": [],
-    "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 37.8 percent in 2026 to date; the median peak hour stayed at 15, the most common peak hour at 17, with solar at 1,358 and then 3,167 MW (365 and 349 days).",
+    "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 37.7 percent in 2026 to date; the median peak hour stayed at 15, the most common peak hour at 17, with solar at 1,360 and then 3,569 MW (365 and 350 days).",
     "caveat": "Caveat: prices are held from 2024 only, so one full year is set against the year to date: seasons differ between the two; a comparison of years: it does not separate solar from gas prices, load growth or weather."
    }
   ],
@@ -757,13 +757,13 @@
    },
    "after": {
     "period": "CAISO",
-    "text": "24,037 MW"
+    "text": "24,043 MW"
    },
    "unit": ""
   }
  ],
- "why": "A solar-heavy grid is cheap at midday and dear after sunset, so the day's highest price should walk into the evening as panels go up. In Texas it did: solar went from 2,592 MW at the end of 2019 to 30,018 MW at the end of 2025 (EIA-860M), the share of days peaking between 17:00 and 21:59 from 24.9 to 71.0 percent, and the median peak hour from 15 to 19. In California it did not: solar went from 22,195 MW at the end of 2024 to 24,037 MW at the end of 2025, and the share of days peaking between 17:00 and 21:59 fell from 48.1 to 34.2 percent; its most common peak hour was 6 in 2025: the hour's place depends on the hub and the season as well as on the panels. SPP has prices in the warehouse from September 2024 only, one full year, so the panel is short and compares 2025 with the year to date: evening share SPP 36.4 percent in 2025 and 37.8 in 2026 to date, median hour 15 and 15. The card compares years; it does not separate solar from gas prices, load growth or weather.",
- "footnote": "Data: real-time prices, ERCOT: HB_HUBAVG, the mean of the four 15-minute settlement point prices in the local hour, 2019-01-01 to 2026-12-21 (2,912 local days, America/Chicago); CAISO: TH_SP15_GEN-APND, the mean of the four 15-minute interval means in the local hour, 2023-07-06 to 2026-12-21 (1,264 local days, America/Los_Angeles); SPP: SPPNORTH_HUB, the mean of the 15-minute interval means in the local hour, 2024-09-01 to 2026-12-21 (836 local days, America/Chicago). Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT); iso_hub_prices_history and iso_rtm_hub_prices (CAISO, SPP). A day's peak hour is the local clock hour with the highest mean of its intervals (the first hour on a tie); a day needs at least 20 held hours; local time is the grid's own and daylight saving is handled by the time zone conversion (a 23-hour spring day and a 25-hour autumn day are days like any other). Per grid and year: the percent of days peaking in each hour, the median peak hour, the percent peaking 17:00 to 21:59 (evening) and 10:00 to 15:59 (midday). A year is full with at least 300 held days; a grid with one full year is compared with the year to date and labeled so. Solar: nameplate MW of Solar Photovoltaic generators with the grid's balancing authority code (ERCO, CISO, NYIS, ISNE, SWPP) operating at the end of the year, from EIA-860M's inventory of August 2026 (eia860m_operating_generators by operating_year, plus eia860m_retired_generators_all by retirement year); plants under 1 MW (rooftops) are not in EIA-860M, and units retired before the retired list begins are not counted. A year a grid's prices do not cover is not held and not filled. MISO is paused while its terms are reviewed and PJM needs a licensed source: neither is requested, neither is data here. MISO: license needed (the publisher's terms ask for written permission, and none is recorded); their figures are left out of this card and its data.",
+ "why": "A solar-heavy grid is cheap at midday and dear after sunset, so the day's highest price should walk into the evening as panels go up. In Texas it did: solar went from 2,592 MW at the end of 2019 to 30,018 MW at the end of 2025 (EIA-860M), the share of days peaking between 17:00 and 21:59 from 24.9 to 71.0 percent, and the median peak hour from 15 to 19. In California it did not: solar went from 22,201 MW at the end of 2024 to 24,043 MW at the end of 2025, and the share of days peaking between 17:00 and 21:59 fell from 48.1 to 34.2 percent; its most common peak hour was 6 in 2025: the hour's place depends on the hub and the season as well as on the panels. SPP has prices in the warehouse from September 2024 only, one full year, so the panel is short and compares 2025 with the year to date: evening share SPP 36.4 percent in 2025 and 37.7 in 2026 to date, median hour 15 and 15. The card compares years; it does not separate solar from gas prices, load growth or weather.",
+ "footnote": "Data: real-time prices, ERCOT: HB_HUBAVG, the mean of the four 15-minute settlement point prices in the local hour, 2019-01-01 to 2026-12-22 (2,913 local days, America/Chicago); CAISO: TH_SP15_GEN-APND, the mean of the four 15-minute interval means in the local hour, 2023-07-06 to 2026-12-22 (1,265 local days, America/Los_Angeles); SPP: SPPNORTH_HUB, the mean of the 15-minute interval means in the local hour, 2024-09-01 to 2026-12-22 (837 local days, America/Chicago). Tables: ercot_all_hub_prices_history and iso_rtm_hub_prices (ERCOT); iso_hub_prices_history and iso_rtm_hub_prices (CAISO, SPP). A day's peak hour is the local clock hour with the highest mean of its intervals (the first hour on a tie); a day needs at least 20 held hours; local time is the grid's own and daylight saving is handled by the time zone conversion (a 23-hour spring day and a 25-hour autumn day are days like any other). Per grid and year: the percent of days peaking in each hour, the median peak hour, the percent peaking 17:00 to 21:59 (evening) and 10:00 to 15:59 (midday). A year is full with at least 300 held days; a grid with one full year is compared with the year to date and labeled so. Solar: nameplate MW of Solar Photovoltaic generators with the grid's balancing authority code (ERCO, CISO, NYIS, ISNE, SWPP) operating at the end of the year, from EIA-860M's inventory of August 2026 (eia860m_operating_generators by operating_year, plus eia860m_retired_generators_all by retirement year); plants under 1 MW (rooftops) are not in EIA-860M, and units retired before the retired list begins are not counted. A year a grid's prices do not cover is not held and not filled. MISO is paused while its terms are reviewed and PJM needs a licensed source: neither is requested, neither is data here. MISO: license needed (the publisher's terms ask for written permission, and none is recorded); their figures are left out of this card and its data.",
  "numbers": {
   "first_year": 2019,
   "last_full_year": 2025,
@@ -789,12 +789,12 @@
   "ercot_last_modal_pct": 22.19178082191781,
   "ercot_this_year": 2026,
   "ercot_this_median_hour": 19.0,
-  "ercot_this_evening_pct": 69.29577464788733,
-  "ercot_this_midday_pct": 1.971830985915493,
-  "ercot_this_days": 355,
-  "ercot_this_solar_mw": 33880.100000000006,
+  "ercot_this_evening_pct": 69.3820224719101,
+  "ercot_this_midday_pct": 1.9662921348314606,
+  "ercot_this_days": 356,
+  "ercot_this_solar_mw": 34450.899999999994,
   "ercot_this_modal_hour": 20,
-  "ercot_this_modal_pct": 18.028169014084508,
+  "ercot_this_modal_pct": 17.97752808988764,
   "ercot_full0_year": 2019,
   "ercot_full0_median_hour": 15.0,
   "ercot_full0_evening_pct": 24.93150684931507,
@@ -821,7 +821,7 @@
   "caiso_first_evening_pct": 55.3072625698324,
   "caiso_first_midday_pct": 3.35195530726257,
   "caiso_first_days": 179,
-  "caiso_first_solar_mw": 19508.3,
+  "caiso_first_solar_mw": 19514.4,
   "caiso_first_modal_hour": 19,
   "caiso_first_modal_pct": 18.435754189944134,
   "caiso_last_year": 2025,
@@ -829,23 +829,23 @@
   "caiso_last_evening_pct": 34.24657534246575,
   "caiso_last_midday_pct": 2.191780821917808,
   "caiso_last_days": 365,
-  "caiso_last_solar_mw": 24036.6,
+  "caiso_last_solar_mw": 24042.699999999997,
   "caiso_last_modal_hour": 6,
   "caiso_last_modal_pct": 14.794520547945206,
   "caiso_this_year": 2026,
   "caiso_this_median_hour": 15.0,
-  "caiso_this_evening_pct": 28.24858757062147,
-  "caiso_this_midday_pct": 2.2598870056497176,
-  "caiso_this_days": 354,
-  "caiso_this_solar_mw": 25806.1,
+  "caiso_this_evening_pct": 28.169014084507044,
+  "caiso_this_midday_pct": 2.2535211267605635,
+  "caiso_this_days": 355,
+  "caiso_this_solar_mw": 26137.9,
   "caiso_this_modal_hour": 0,
-  "caiso_this_modal_pct": 12.994350282485875,
+  "caiso_this_modal_pct": 12.957746478873238,
   "caiso_full0_year": 2024,
   "caiso_full0_median_hour": 17.0,
   "caiso_full0_evening_pct": 48.08743169398907,
   "caiso_full0_midday_pct": 1.366120218579235,
   "caiso_full0_days": 366,
-  "caiso_full0_solar_mw": 22195.199999999997,
+  "caiso_full0_solar_mw": 22201.3,
   "caiso_full0_modal_hour": 6,
   "caiso_full0_modal_pct": 18.0327868852459,
   "caiso_full1_year": 2025,
@@ -853,11 +853,11 @@
   "caiso_full1_evening_pct": 34.24657534246575,
   "caiso_full1_midday_pct": 2.191780821917808,
   "caiso_full1_days": 365,
-  "caiso_full1_solar_mw": 24036.6,
+  "caiso_full1_solar_mw": 24042.699999999997,
   "caiso_full1_modal_hour": 6,
   "caiso_full1_modal_pct": 14.794520547945206,
-  "caiso_solar_mw_first_year": 11748.599999999999,
-  "caiso_solar_mw_last_full_year": 24036.6,
+  "caiso_solar_mw_first_year": 11754.7,
+  "caiso_solar_mw_last_full_year": 24042.699999999997,
   "spp_first_held_year": 2024,
   "spp_last_full_held_year": 2025,
   "spp_full_years": 1,
@@ -866,7 +866,7 @@
   "spp_first_evening_pct": 27.86885245901639,
   "spp_first_midday_pct": 27.86885245901639,
   "spp_first_days": 122,
-  "spp_first_solar_mw": 799.9,
+  "spp_first_solar_mw": 801.9,
   "spp_first_modal_hour": 17,
   "spp_first_modal_pct": 16.39344262295082,
   "spp_last_year": 2025,
@@ -874,23 +874,23 @@
   "spp_last_evening_pct": 36.43835616438356,
   "spp_last_midday_pct": 27.397260273972602,
   "spp_last_days": 365,
-  "spp_last_solar_mw": 1357.9,
+  "spp_last_solar_mw": 1359.9,
   "spp_last_modal_hour": 17,
   "spp_last_modal_pct": 11.232876712328768,
   "spp_this_year": 2026,
   "spp_this_median_hour": 15.0,
-  "spp_this_evening_pct": 37.82234957020057,
-  "spp_this_midday_pct": 23.49570200573066,
-  "spp_this_days": 349,
-  "spp_this_solar_mw": 3167.0999999999995,
+  "spp_this_evening_pct": 37.714285714285715,
+  "spp_this_midday_pct": 23.714285714285715,
+  "spp_this_days": 350,
+  "spp_this_solar_mw": 3569.1000000000004,
   "spp_this_modal_hour": 17,
-  "spp_this_modal_pct": 11.461318051575931,
+  "spp_this_modal_pct": 11.428571428571429,
   "spp_full0_year": 2025,
   "spp_full0_median_hour": 15.0,
   "spp_full0_evening_pct": 36.43835616438356,
   "spp_full0_midday_pct": 27.397260273972602,
   "spp_full0_days": 365,
-  "spp_full0_solar_mw": 1357.9,
+  "spp_full0_solar_mw": 1359.9,
   "spp_full0_modal_hour": 17,
   "spp_full0_modal_pct": 11.232876712328768,
   "spp_full1_year": 2025,
@@ -898,11 +898,11 @@
   "spp_full1_evening_pct": 36.43835616438356,
   "spp_full1_midday_pct": 27.397260273972602,
   "spp_full1_days": 365,
-  "spp_full1_solar_mw": 1357.9,
+  "spp_full1_solar_mw": 1359.9,
   "spp_full1_modal_hour": 17,
   "spp_full1_modal_pct": 11.232876712328768,
   "spp_solar_mw_first_year": 365.2,
-  "spp_solar_mw_last_full_year": 1357.9,
+  "spp_solar_mw_last_full_year": 1359.9,
   "grids_with_two_full_years": [
    "ercot",
    "caiso"
@@ -933,11 +933,11 @@
    "caveat": "Caveat: a comparison of years: it does not separate solar from gas prices, load growth or weather."
   },
   "caiso": {
-   "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour stayed at 17, the most common peak hour at 6, with solar at 22,195 and then 24,037 MW (366 and 365 days).",
+   "in_words": "CAISO: the share of days whose dearest hour fell between 17:00 and 21:59 fell from 48.1 percent in 2024 to 34.2 percent in 2025; the median peak hour stayed at 17, the most common peak hour at 6, with solar at 22,201 and then 24,043 MW (366 and 365 days).",
    "caveat": "Caveat: a comparison of years: it does not separate solar from gas prices, load growth or weather."
   },
   "spp": {
-   "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 37.8 percent in 2026 to date; the median peak hour stayed at 15, the most common peak hour at 17, with solar at 1,358 and then 3,167 MW (365 and 349 days).",
+   "in_words": "SPP: the share of days whose dearest hour fell between 17:00 and 21:59 rose from 36.4 percent in 2025 to 37.7 percent in 2026 to date; the median peak hour stayed at 15, the most common peak hour at 17, with solar at 1,360 and then 3,569 MW (365 and 350 days).",
    "caveat": "Caveat: prices are held from 2024 only, so one full year is set against the year to date: seasons differ between the two; a comparison of years: it does not separate solar from gas prices, load growth or weather."
   }
  },
@@ -949,11 +949,11 @@
   "eia860m_operating_generators",
   "eia860m_retired_generators_all"
  ],
- "computed_at": "2026-12-23T08:35:25Z",
+ "computed_at": "2026-12-23T23:30:12Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): finding peak_hour_grids, WHEN THE DAY'S PRICE PEAKS: THREE GRIDS",
-  "Computed 2026-12-23T08:35:25Z by warehouse/analysis/findings/peak_hour_grids.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-23T23:30:12Z by warehouse/analysis/findings/peak_hour_grids.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per grid, local year and hour of the day: the percent of the year's days whose highest hourly real-time price fell in that hour; the year's days, median peak hour, percent of days peaking 17:00 to 21:59 and 10:00 to 15:59 (repeated on each hour row); solar MW at year end",
   "A blank is a year the warehouse does not hold for that grid; MISO and PJM are not in the file (paused, and licensed). Sources: ercot_all_hub_prices_history, iso_rtm_hub_prices, iso_hub_prices_history, eia860m_operating_generators, eia860m_retired_generators_all"
  ],
@@ -964,22 +964,22 @@
   "spans": {
    "ercot": {
     "first_day": "2019-01-01",
-    "last_day": "2026-12-21",
-    "n_days": 2912,
+    "last_day": "2026-12-22",
+    "n_days": 2913,
     "how": "HB_HUBAVG, the mean of the four 15-minute settlement point prices in the local hour",
     "tz": "America/Chicago"
    },
    "caiso": {
     "first_day": "2023-07-06",
-    "last_day": "2026-12-21",
-    "n_days": 1264,
+    "last_day": "2026-12-22",
+    "n_days": 1265,
     "how": "TH_SP15_GEN-APND, the mean of the four 15-minute interval means in the local hour",
     "tz": "America/Los_Angeles"
    },
    "spp": {
     "first_day": "2024-09-01",
-    "last_day": "2026-12-21",
-    "n_days": 836,
+    "last_day": "2026-12-22",
+    "n_days": 837,
     "how": "SPPNORTH_HUB, the mean of the 15-minute interval means in the local hour",
     "tz": "America/Chicago"
    }
@@ -991,13 +991,13 @@
   "python": "peak_hour_grids.py",
   "stata": "peak_hour_grids.do"
  },
- "csv_sha256": "3c9a4a0e5475767c2169578cd9411f6ab7cc39370c32e7b76e3b0947ec0b6a8a",
+ "csv_sha256": "2bc85a0601eeeab97daf63bfe5dcf1e8556c15ff52dd3c44cc1d359ed541aed2",
  "statistics": {
   "session": 361,
   "round": {
    "name": "the findings library's cards as computed by 2026-12-23",
    "claims_tested": 20,
-   "claims_passing": 13,
+   "claims_passing": 14,
    "alpha": 0.05,
    "method": "Benjamini-Hochberg over the round's distinct p-values",
    "caveat": "Many claims were tested in this round; a claim's q-value is the false discovery rate at which it would still be kept over all of them (Benjamini and Hochberg). A caveat, not a test the card had to pass.",

@@ -1,0 +1,21 @@
+id,charged_by,charge,what_was_done,key_before,key_after,tolerance_before,tolerance_after,fourth_reading
+v24,both readers,"The same price as v12, times five",dropped,138.8,,0.694,,
+v27,the statistics expert,"The same price as v12 once more, and its revision looks like a change of treatment: April 2025 fell to 27.76 cents while April 2024 and April 2026 did not",dropped,1.61395,,0.00807,,
+j43,the grid expert,One month's change of price over the batteries added reads as cause; its sign turns on the month chosen,dropped,-0.304008,,0.005,,
+j44,the grid expert,Pays the whole fleet the price one small battery took,dropped,129.981,,0.65,,
+j47,the statistics expert,One table holds both figures,dropped,69.4163,,0.347,,
+v26,both readers,California is what a model with no data would guess,asks for the second-highest state; California is now the stale answer,California,Connecticut,,,Connecticut
+v12,the statistics expert,"April 2025's revision looks like a change of treatment, not a correction",asks for June 2025,27.76,32.43,0.139,0.162,32.430
+r42,both readers,"A model's result written as a battery's earnings, its assumptions unsaid (r43 and r44 too)",the assumptions stand in the question,5943.01,5943.01,29.7,29.7,5943.0
+r38,both readers,The hours of evening and midday are not given; other fair choices move the answer by up to 2.6 dollars,the hours stand in the question,23.53,23.53,0.118,0.118,23.530
+j35,both readers,"March's wind output over October's fleet, with 750 MW that came later",only turbines in service before March,45.7547,46.5981,0.229,0.233,46.598
+r21,the grid expert,"One day, 30 November, holds 30% of the month's wind curtailed, with no output figures beside it",1 to 29 November,36.0695,29.3059,0.18,0.147,29.306
+r06,both readers,"Demand stands at one value for seven hours on 9 December, and SPP now has a western area too","13 to 19 December, main (eastern) area",86.1745,87.3144,0.431,0.437,87.314
+r25,the statistics expert,Does not say that it is the main (eastern) area; with both areas about 10.07,says so,10.2273,10.2273,0.0511,0.0511,10.227
+r48,the statistics expert,Largest share in the evening peak reads as the best hour; the key is the share in the hour of highest demand,says which hour,29.6026,29.6026,0.148,0.148,29.603
+r37,both readers,"A correct answer to one decimal fails, and so does a revision of 0.02%",tolerance 0.2 points,-3.75902,-3.75902,0.0188,0.2,
+v10,both readers,A tolerance of 0.0055 points on a change of 1.1%,tolerance 0.05 points,-1.1027,-1.1027,0.00551,0.05,
+j33,the statistics expert,"A guess of 100 passes, and the question hints at it (j34 too)",the hint is gone; tolerance 0.2 points,100.467,100.467,0.502,0.2,100.47
+r12,the grid expert,Readings of November can mean those published in November,names the four weeks,43.6893,43.6893,0.218,0.218,43.689
+r46,the grid expert,"The queue is the operator's month-end report, not a count of 21 December (r45 too)",says so,15675.2,15675.2,78.4,78.4,15675
+r47,the grid expert,A quarter of the withdrawn requests carry no date,counts only those that carry one,142.55,142.55,0.713,0.713,142.55

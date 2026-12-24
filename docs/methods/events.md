@@ -380,6 +380,10 @@ with the hold stood aside).
   both sums. The baseline at an hour is the file's: the mean of that hour at each baseline offset that holds it. The
   older sections take each baseline day's own highest hour, so the two comparisons are not the same, and the head's
   hover says so.
+- **A region that holds under nine tenths of the window's hours is told no total** (session 30047, 22 December 2026):
+  no demand in GWh, percent, highest hour or baseline at that hour, only the hours it holds, and it is counted neither
+  among the regions reached nor among those compared. In the COVID-19 window the Northwest holds 48 of 2,210 hours, two
+  days of ninety-two, and stood in the table beside regions that hold them all.
 - **A region is not a grid.** A region's figure is EIA's sum of its balancing authorities, so the Mid-Atlantic is not
   PJM and Texas is not ERCOT even where they cover nearly the same ground. The lead's hover says so.
 - **The choice of region.** Two lists (Region A, Region B) in a form that needs no script; the address carries the
