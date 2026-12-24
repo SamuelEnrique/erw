@@ -35,3 +35,30 @@ Mended:
 
 Checked and left: Brent's fall of $18.03 in a week looked like an error to two readers. EIA's own table has 101.36 on 8 December and the
 board 83.33 on 15 December, so it is what EIA published. The confession is now about our forecast's error, since the late prices are owned above.
+
+## Pass 2
+
+Before: `stills/p1_1440.jpg`, `stills/p1_390.jpg`. After: `stills/p2_1440.jpg`, `stills/p2_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | The generation chart has lines and no numbers; the price strips lead with Texas under a headline about California; late prices hold the first place on the board | No, for the generation chart alone |
+| Venture partner | Late prices under "live"; nobody named as the maker; no stake for a reader at the top | Yes, to one energy partner |
+| Designer | The index still sounds stamped; three faces for figures; a blank row under every price | (not asked) |
+| Impeccable critique | The board names no source; Pause is below the first screen; two charts with no scale. 25 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+Mended:
+
+1. **The two features carry their own scales.** Generation stands beside its table, as the spec asked, with gigawatts up the side. The price
+   strips open on Southern California, its cheapest hour marked; each says how many hours fell below zero and its dearest hour; the key is above.
+2. **The board says where its prices come from**, late prices go last, a span that crosses a year prints both years, and the blank row is gone:
+   the sixty-day range now takes the weekly move's place under the pointer.
+3. **Who makes it.** "Built at Stanford" under the title and the three names in the last band, in the About page's own words. The index lost its
+   stamped dates (this year goes without saying), and Pause sits beside the clock, on the first screen.
+
+Also: the exchange bars clear their rules; the week's demand line prints its low and high, since it does not start at zero; one note says which clock
+is which; the last shadow and the last gradient are gone; the phone's menu no longer runs off the side.
+
+Not taken: moving the lead to datacenters (the spec sets the lead), dropping the mascot (the spec keeps its place), figures out of IBM Plex Mono
+(the spec asks for it; units are now in the text face).

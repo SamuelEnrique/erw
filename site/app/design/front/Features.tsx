@@ -19,7 +19,7 @@ export function YearStrips({ years }: { years: Year[] }) {
   const data = useMemo(() => years.map((y) => unpack(y.data)), [years]);
   const [y0, m0] = [Number(years[0].from.slice(0, 4)), Number(years[0].from.slice(5, 7)) - 1];
   const dateOf = useCallback((d: number) => new Date(Date.UTC(y0, m0, 1 + d)), [y0, m0]);
-  const [at, setAt] = useState<{ s: number; k: number }>({ s: 0, k: years[0].topAt }), [touched, setTouched] = useState(false);
+  const [at, setAt] = useState<{ s: number; k: number }>({ s: 0, k: years[0].lowAt }), [touched, setTouched] = useState(false);
   const refs = useRef<(HTMLCanvasElement | null)[]>([]);
   useEffect(() => { data.forEach((p, s) => {
     const c = refs.current[s], g = c?.getContext("2d"); if (!c || !g) return;
@@ -34,12 +34,13 @@ export function YearStrips({ years }: { years: Year[] }) {
   const v = data[at.s][at.k], d = dateOf(Math.floor(at.k / 24)), h = at.k % 24, y = years[at.s];
   return (
     <div className="f-year">
+      <ul className="f-steps" aria-label="Price of a MWh">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} />{x.words}</li>)}</ul>
       <p className="f-read" aria-live="polite">
-        <b>{v === NONE ? "not held" : usd(v / 10)}</b> a MWh in {y.place === "The northern Plains" ? "the northern Plains" : y.place}, {d.getUTCDate()} {MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": the dearest hour of the three years below."}
+        <b>{v === NONE ? "not held" : usd(v / 10)}</b> a MWh in {y.place === "The northern Plains" ? "the northern Plains" : y.place}, {d.getUTCDate()} {MON[d.getUTCMonth()]} {d.getUTCFullYear()}, {hourWords(h)} to {hourWords((h + 1) % 24)}{touched ? "." : ": the cheapest hour of its year."}
       </p>
       {years.map((q, s) => (
         <div key={q.id} className="f-strip">
-          <h4>{q.place} <span>{q.grid}</span></h4>
+          <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. Dearest hour {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]}</em></h4>
           <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={read(s)} onPointerDown={read(s)} onKeyDown={keys(s)}>
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
             {at.s === s && <i style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }} />}
@@ -48,7 +49,6 @@ export function YearStrips({ years }: { years: Year[] }) {
         </div>
       ))}
       <div className="f-months" aria-hidden="true">{months.map((m) => <span key={m.at} style={{ left: `${(100 * m.at) / 365}%` }}>{m.name.slice(0, 3)}</span>)}</div>
-      <ul className="f-steps">{STEPS.map((x) => <li key={x.words}><i style={{ background: x.color }} />{x.words}</li>)}</ul>
     </div>
   );
 }
@@ -57,6 +57,7 @@ const FILL: Record<string, string> = { nuclear: "#620059", coal: "#2E2D29", gas:
 export function OneDay({ mix }: { mix: Mix }) {
   const [at, setAt] = useState<number | null>(null);
   const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0)), top = Math.ceil(Math.max(...tot) / 1e5) * 1e5;
+  const marks = [1, 2, 3, 4, 5].map((k) => k * 1e5).filter((v) => v < top);
   const X = (h: number) => (h / (n - 1)) * 400, Y = (v: number) => 260 - (v / top) * 260;
   const base = tot.map(() => 0);
   const bands = mix.sources.map((s) => { const under = [...base]; s.mw.forEach((v, h) => { base[h] += v; }); return { s, d: `M${under.map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L${[...base].map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).reverse().join("L")}Z` }; });
@@ -68,16 +69,17 @@ export function OneDay({ mix }: { mix: Mix }) {
       <div className="f-stack" role="application" tabIndex={0} aria-label="Generation by source through the day. Left and right arrows move the hour; the table beside it gives the figures." onPointerMove={pick} onPointerDown={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys} onBlur={() => setAt(null)}>
         <svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
           {bands.map((b) => <path key={b.s.id} d={b.d} fill={FILL[b.s.id]} />)}
-          {[1, 2, 3, 4].filter((k) => k * 1e5 < top).map((k) => <line key={k} x1="0" x2="400" y1={Y(k * 1e5)} y2={Y(k * 1e5)} className="s-grid" />)}
+          {marks.map((v) => <line key={v} x1="0" x2="400" y1={Y(v)} y2={Y(v)} className="s-grid" />)}
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="260" className="s-at" />}
         </svg>
-        <p aria-hidden="true"><span>midnight</span><span>6 am</span><span>noon</span><span>6 pm</span><span>11 pm</span></p>
+        <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{v / 1000}{i === marks.length - 1 && <><br />GW</>}</li>)}</ul>
+        <p aria-hidden="true"><span>midnight</span><span>noon</span><span>11 pm</span></p>
       </div>
       <table>
         <caption>{at === null ? "The whole day" : `${hourWords(at)} to ${hourWords((at + 1) % 24)}`}</caption>
         <thead><tr><th scope="col">Source</th><th scope="col">{at === null ? "GWh" : "GW"}</th><th scope="col">Share</th></tr></thead>
         <tbody>{[...mix.sources].reverse().map((s) => { const v = at === null ? s.gwh : s.mw[at] / 1000; return <tr key={s.id}><th scope="row"><i style={{ background: FILL[s.id] }} />{s.name}</th><td>{Math.round(v).toLocaleString("en-US")}</td><td>{((100 * v) / all).toFixed(0)}%</td></tr>; })}</tbody>
-        <tfoot><tr><th scope="row">All</th><td>{Math.round(all).toLocaleString("en-US")}</td><td /></tr></tfoot>
+        <tfoot><tr><th scope="row">All</th><td>{Math.round(all).toLocaleString("en-US")}</td><td>100%</td></tr></tfoot>
       </table>
     </div>
   );

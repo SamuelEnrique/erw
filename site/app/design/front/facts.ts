@@ -54,7 +54,7 @@ export const lead = (() => {
 
 // ---- the board
 const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "low-carbon standard, weekly" };
-export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source }));
+export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late));   // a late price does not lead
 export type Row = (typeof board14)[number];
 export const boardBuilt = board.built;
 /** The oldest prices on the board, for the page to own up to: a daily row whose last value is more than two weeks older than the board. */
@@ -65,9 +65,11 @@ const PLACE: Record<string, string> = { ercot: "North Texas", caiso: "Southern C
 const pack = (p: (number | null)[]) => Buffer.from(Int16Array.from(p, (v) => (v === null ? -32768 : Math.max(-32767, Math.min(32767, Math.round(v * 10))))).buffer).toString("base64");
 export const years = (Object.keys(PLACE) as (keyof typeof home.years)[]).map((k) => {
   const y = home.years[k], p = y.price as (number | null)[], held = p.filter((v): v is number => v !== null), top = Math.max(...held);
-  return { id: k as string, place: PLACE[k], grid: y.grid, node: y.place, clock: y.clock, from: y.from, to: y.to, data: pack(p), mean: mean(held), below: held.filter((v) => v < 0).length, over: held.filter((v) => v >= 200).length, top, topAt: p.indexOf(top), missing: p.length - held.length };
+  return { id: k as string, place: PLACE[k], grid: y.grid, node: y.place, clock: y.clock, from: y.from, to: y.to, data: pack(p), mean: mean(held), below: held.filter((v) => v < 0).length, over: held.filter((v) => v >= 200).length, top, topAt: p.indexOf(top), low: Math.min(...held), lowAt: p.indexOf(Math.min(...held)), hours: held.length, missing: p.length - held.length };
 });
 export type Year = (typeof years)[number];
+/** The three hubs, the one with the most hours below zero first: the feature's headline is about it. */
+export const cheapFirst = [...years].sort((a, b) => b.below - a.below);
 
 // ---- one day's generation, by source, in the order it is stacked
 const g = home.day.by as Record<string, (number | null)[]>;

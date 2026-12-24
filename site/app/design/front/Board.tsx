@@ -18,6 +18,7 @@ function Cell({ r, today }: { r: Row; today: string }) {
   const t0 = Date.parse(days[0]), t1 = Date.parse(days[days.length - 1]);
   const x = (i: number) => 3 + ((Date.parse(days[i]) - t0) / (t1 - t0)) * 131, y = (q: number) => 32 - ((q - lo) / (hi - lo || 1)) * 28;
   const old = Math.round((Date.parse(today) - Date.parse(r.last.t.slice(0, 10))) / 864e5);
+  const span = (t: string) => (days[0].slice(0, 4) === r.last.t.slice(0, 4) ? short(t) : `${short(t)} ${t.slice(0, 4)}`);   // a line that crosses a year says so
   const path = (a: number, b: number) => v.slice(a, b).map((q, i) => `${i ? "L" : "M"}${x(a + i).toFixed(1)},${y(q).toFixed(1)}`).join("");
   return (
     <li tabIndex={0} data-late={r.late || undefined} data-open={open || undefined} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOpen(true); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOpen(false); }} onClick={() => setOpen(true)} onFocus={() => setOpen(true)} onBlur={() => setOpen(false)}>
@@ -31,13 +32,13 @@ function Cell({ r, today }: { r: Row; today: string }) {
         <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />
       </svg>
         <p className="b-ends"><span>{fig(hi, whole)}</span><span>{fig(lo, whole)}</span></p>
-        <p className="b-span"><span>{short(days[0])}</span><time dateTime={r.last.t}>{r.late ? `${short(r.last.t)}, ${old} days old` : short(r.last.t)}</time></p>
+        <p className="b-span"><span>{span(days[0])}</span><time dateTime={r.last.t}>{r.late ? `${short(r.last.t)}, ${old} days old` : span(r.last.t)}</time></p>
       </div>
       {open ? (
-        <p className="b-range" role="status"><span>60-day low <b>{fig(v[kl], whole)}</b> {short(days[kl])}</span><span>60-day high <b>{fig(v[kh], whole)}</b> {short(days[kh])}</span></p>
+        <p className="b-range" role="status">60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></p>
       ) : (
         <p className="b-range">
-          <span className="b-move">{r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg><b>{fig(Math.abs(r.week.ch), whole)}</b> in a week</>}</span>
+          <span className="b-move">{r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg><b>{fig(Math.abs(r.week.ch), whole)}</b> in {r.late ? `the week to ${short(r.last.t)}` : "a week"}</>}</span>
         </p>
       )}
     </li>
