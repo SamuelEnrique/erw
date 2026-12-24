@@ -1,0 +1,828 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower p4_leases",
+ "day": "2026-12-24",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "The dates in SB Energy's leases for its campus in Pike County, Ohio, move day for day when the utility is late, its draft prospectus says; for a delay that is not excused the tenant may claim damages, rent credits and the right to do the work itself, but may not leave for a missed construction milestone.",
+   "kind": "record or published count",
+   "parties": "SB Energy; VELA I Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "title": "SB Energy, Form S-1/A, Amendment No. 3, draft prospectus",
+   "said": "Under the leases for the PORTS-Pike Technology Campus, we are subject to specified construction milestones and deadlines, and failure to meet these requirements may entitle the tenant to remedies including liquidated damages, rent credits, and self-help rights. However, the tenant does not have termination rights under the leases for failure to achieve the specified construction milestones. Furthermore, the deadlines are extendable on a day-for-day basis for tenant delays, force majeure events, and utility delays.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-19",
+    "what": "The dates in SB Energy's leases for its campus in Pike County, Ohio, move day for day when the utility is late, its draft prospectus says; for a delay that is not excused the tenant may claim damages, rent credits and the right to do the work itself, but may not leave for a missed construction milestone.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+    "said": "Under the leases for the PORTS-Pike Technology Campus, we are subject to specified construction milestones and deadlines, and failure to meet these requirements may entitle the tenant to remedies including liquidated damages, rent credits, and self-help rights. However, the tenant does not have termination rights under the leases for failure to achieve the specified construction milestones. Furthermore, the deadlines are extendable on a day-for-day basis for tenant delays, force majeure events, and utility delays.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "The dates in SB Energy's leases for its Milam County campus in Texas do not move when the utility is late, its draft prospectus says; after a long delay the OpenAI tenant may buy the building at fair market value.",
+   "kind": "record or published count",
+   "parties": "SB Energy; OpenAI",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "title": "SB Energy, Form S-1/A, Amendment No. 3, draft prospectus",
+   "said": "Under the leases for the Milam County Data Center, we are subject to similar tenant contractual protections, with the differences that the tenant has buy-out rights (at fair market value) following substantial delays beyond construction deadlines and there are no extensions for utility delays.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-19",
+    "what": "The dates in SB Energy's leases for its Milam County campus in Texas do not move when the utility is late, its draft prospectus says; after a long delay the OpenAI tenant may buy the building at fair market value.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+    "said": "Under the leases for the Milam County Data Center, we are subject to similar tenant contractual protections, with the differences that the tenant has buy-out rights (at fair market value) following substantial delays beyond construction deadlines and there are no extensions for utility delays.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says: a year late, if nothing excuses it, costs 640 days of base rent (computed).",
+   "kind": "record or published count",
+   "parties": "SB Energy; VELA I Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "title": "SB Energy, Form S-1/A, Amendment No. 3, draft prospectus",
+   "said": "If we fail to satisfy the RFS conditions by the applicable target RFS dates, tenant will be entitled to a credit against base rent in an amount equal to one day of base rent per day for the first 90 days of delay, and two days of base rent per day starting on the 91st day of delay, such credits classified as liquidated damages under each lease.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "computed": [
+    {
+     "figure": "640",
+     "how": "90 + 2 x (365 - 90), days of base rent for a delay of 365 days"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-11-19",
+    "what": "For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says: a year late, if nothing excuses it, costs 640 days of base rent (computed).",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+    "said": "If we fail to satisfy the RFS conditions by the applicable target RFS dates, tenant will be entitled to a credit against base rent in an amount equal to one day of base rent per day for the first 90 days of delay, and two days of base rent per day starting on the 91st day of delay, such credits classified as liquidated damages under each lease.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+    "computed": [
+     {
+      "figure": "640",
+      "how": "90 + 2 x (365 - 90), days of base rent for a delay of 365 days"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, are not done 12 months before the building's target date, its draft prospectus says; that deadline moves for force majeure and the tenant's own delays, and the utility's are not named.",
+   "kind": "record or published count",
+   "parties": "SB Energy; VELA I Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "title": "SB Energy, Form S-1/A, Amendment No. 3, draft prospectus",
+   "said": "each lease requires completion of specified development events ... typically including grid approval, procurement of competitive retail electric service agreements ... by deadlines tied to the date that is 12 months prior to the target commencement date for the first phase of the applicable building, subject to extension for force majeure and tenant delays. If any development event is not timely completed, either party may terminate the applicable lease upon prior written notice.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-19",
+    "what": "Either side may end one of SB Energy's Pike County leases if set steps, grid approval usually among them, are not done 12 months before the building's target date, its draft prospectus says; that deadline moves for force majeure and the tenant's own delays, and the utility's are not named.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+    "said": "each lease requires completion of specified development events ... typically including grid approval, procurement of competitive retail electric service agreements ... by deadlines tied to the date that is 12 months prior to the target commencement date for the first phase of the applicable building, subject to extension for force majeure and tenant delays. If any development event is not timely completed, either party may terminate the applicable lease upon prior written notice.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-17",
+   "what": "Once a building in Pike County, Ohio, is leased and running, a shortfall of power is the landlord's to bear even when a utility causes it: SB Energy's lease of Building 1 cuts the rent in proportion while it lasts. The number of days after which the tenant may leave is blacked out.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "PORTS Building 1; VELA I Holdings",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "title": "SB Energy, exhibit 10.46, lease of Building 1 of the PORTS-Pike Technology Campus",
+   "said": "Tenant shall be entitled to an equitable abatement of Base Rent with respect to the Building proportionate to the reduction in usable electrical capacity relative to the IT Capacity required to be made available ... Landlord shall remain responsible for the delivery of the contracted IT Capacity notwithstanding that any such condition arises from the acts or omissions of any third party or utility provider",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-08-17",
+    "what": "Once a building in Pike County, Ohio, is leased and running, a shortfall of power is the landlord's to bear even when a utility causes it: SB Energy's lease of Building 1 cuts the rent in proportion while it lasts. The number of days after which the tenant may leave is blacked out.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+    "said": "Tenant shall be entitled to an equitable abatement of Base Rent with respect to the Building proportionate to the reduction in usable electrical capacity relative to the IT Capacity required to be made available ... Landlord shall remain responsible for the delivery of the contracted IT Capacity notwithstanding that any such condition arises from the acts or omissions of any third party or utility provider",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-17",
+   "what": "SB Energy's lease of Building 1 in Pike County, Ohio, moves the delivery dates for a \"Utility Delay\", but what counts as one stands in an exhibit that is blacked out in the filing.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "PORTS Building 1; VELA I Holdings",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+   "title": "SB Energy, exhibit 10.46, lease of Building 1 of the PORTS-Pike Technology Campus",
+   "said": "which dates shall be extended to the extent of any delays resulting from any Force Majeure, Tenant Delay, or Utility Delay.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-08-17",
+    "what": "SB Energy's lease of Building 1 in Pike County, Ohio, moves the delivery dates for a \"Utility Delay\", but what counts as one stands in an exhibit that is blacked out in the filing.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1046-sx1a3.htm",
+    "said": "which dates shall be extended to the extent of any delays resulting from any Force Majeure, Tenant Delay, or Utility Delay.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-22",
+   "what": "SB Energy's amended lease of Building 1 in Milam County, Texas, moves the delivery dates only for force majeure and the tenant's own delays; it names no delay by the utility.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Milam County DC; Orion DC I",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1028-sx1a3.htm",
+   "title": "SB Energy, exhibit 10.28, amended lease of Building 1 of the Milam County campus",
+   "said": "which dates shall be extended to the extent of any delays resulting from any Force Majeure Event or Tenant Delay.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-07-22",
+    "what": "SB Energy's amended lease of Building 1 in Milam County, Texas, moves the delivery dates only for force majeure and the tenant's own delays; it names no delay by the utility.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/exhibit1028-sx1a3.htm",
+    "said": "which dates shall be extended to the extent of any delays resulting from any Force Majeure Event or Tenant Delay.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "OpenAI's affiliate may buy an SB Energy building in Milam County, Texas, once its first data hall is 365 days or more late, which ends the lease; the draft prospectus says the price could be well below what owning the building long would be worth.",
+   "kind": "record or published count",
+   "parties": "SB Energy; OpenAI",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "title": "SB Energy, Form S-1/A, Amendment No. 3, draft prospectus",
+   "said": "For the Milam County leases, the tenant holds a buy-out option that may become exercisable if delays in meeting applicable RFS conditions persist for 365 days or more, and exercise of such option could result in a transfer of project assets at a price materially below long-term ownership value. ... the lease with respect to such building would terminate upon consummation of the purchase. Tenant may only elect to exercise the buy-out option in the event that the first data hall of the applicable data center building is delayed beyond the target delivery date set forth in the applicable lease by 365 days or more.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-19",
+    "what": "OpenAI's affiliate may buy an SB Energy building in Milam County, Texas, once its first data hall is 365 days or more late, which ends the lease; the draft prospectus says the price could be well below what owning the building long would be worth.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+    "said": "For the Milam County leases, the tenant holds a buy-out option that may become exercisable if delays in meeting applicable RFS conditions persist for 365 days or more, and exercise of such option could result in a transfer of project assets at a price materially below long-term ownership value. ... the lease with respect to such building would terminate upon consummation of the purchase. Tenant may only elect to exercise the buy-out option in the event that the first data hall of the applicable data center building is delayed beyond the target delivery date set forth in the applicable lease by 365 days or more.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-19",
+   "what": "SB Energy's lease of its Cosmos data center to a SoftBank affiliate sets rent to begin by 11 December 2026 even if the building is not ready, its draft prospectus says; that day moves only for force majeure and the tenant's own delays.",
+   "kind": "record or published count",
+   "parties": "SB Energy; SoftBank Group",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "title": "SB Energy, Form S-1/A, Amendment No. 3, draft prospectus",
+   "said": "For Cosmos, rent commencement for each phase is structured to occur on the earlier of December 11, 2026 or the date the applicable phase achieves RFS, so rent is scheduled to begin by December 11, 2026 even if RFS is delayed, subject to extension for force majeure and tenant-caused delays.",
+   "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-19",
+    "what": "SB Energy's lease of its Cosmos data center to a SoftBank affiliate sets rent to begin by 11 December 2026 even if the building is not ready, its draft prospectus says; that day moves only for force majeure and the tenant's own delays.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+    "said": "For Cosmos, rent commencement for each phase is structured to occur on the earlier of December 11, 2026 or the date the applicable phase achieves RFS, so rent is scheduled to begin by December 11, 2026 even if RFS is delayed, subject to extension for force majeure and tenant-caused delays.",
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-04",
+   "what": "In Riot's Corsicana, Texas, lease to a leading AI lab, power over 60 days late costs Riot rising rent credits of up to 270 days of base rent for what is missing; past 270 days the tenant may leave that phase. Only force majeure, up to 365 days, and the tenant's own delays move that last date; a late utility is not named.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Riot Platforms; an unnamed frontier AI lab",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+   "title": "Riot Platforms Form 10-Q for the third quarter of 2026",
+   "said": "If Riot Corsicana delivers capacity more than 60 days late, the Frontier AI Lab is entitled to escalating rent credits, capped at 270 days of base rent for the undelivered blocks in the applicable phase. If a phase is not delivered within 270 days after its target date, the Frontier AI Lab may terminate the Corsicana Lease as to that phase on 30 days’ notice, subject to Riot Corsicana’s right to cure during that notice period; this deadline is extended for force majeure (for up to 365 days) and for delays caused by the Frontier AI Lab.",
+   "publisher": "Riot Platforms, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "In Riot's Corsicana, Texas, lease to a leading AI lab, power over 60 days late costs Riot rising rent credits of up to 270 days of base rent for what is missing; past 270 days the tenant may leave that phase. Only force majeure, up to 365 days, and the tenant's own delays move that last date; a late utility is not named.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
+    "said": "If Riot Corsicana delivers capacity more than 60 days late, the Frontier AI Lab is entitled to escalating rent credits, capped at 270 days of base rent for the undelivered blocks in the applicable phase. If a phase is not delivered within 270 days after its target date, the Frontier AI Lab may terminate the Corsicana Lease as to that phase on 30 days’ notice, subject to Riot Corsicana’s right to cure during that notice period; this deadline is extended for force majeure (for up to 365 days) and for delays caused by the Frontier AI Lab.",
+    "publisher": "Riot Platforms, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Nscale's contract to deliver computing to Anthropic at its Monarch campus excuses a late start only when the whole industry is short of the GPU systems, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a late part without paying.",
+   "kind": "record or published count",
+   "parties": "Nscale; Anthropic",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "title": "Nscale, Form S-1/A of 12 November 2026",
+   "said": "Delays in delivery are excused only to the extent caused by industry‑wide supply constraints affecting the GPU systems to be provided and only if we have placed binding orders with our supplier within a specified period after the effective date; if such excused delays exceed a specified threshold, Anthropic may terminate the affected tranche. If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability.",
+   "publisher": "Nscale, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-12",
+    "what": "Nscale's contract to deliver computing to Anthropic at its Monarch campus excuses a late start only when the whole industry is short of the GPU systems, its draft prospectus says; a late utility is not among the excuses, and Anthropic may drop a late part without paying.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "said": "Delays in delivery are excused only to the extent caused by industry‑wide supply constraints affecting the GPU systems to be provided and only if we have placed binding orders with our supplier within a specified period after the effective date; if such excused delays exceed a specified threshold, Anthropic may terminate the affected tranche. If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability.",
+    "publisher": "Nscale, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-27",
+   "what": "TeraWulf told its investors that tenants may be able to end a datacenter lease if building runs far behind; the date moves for force majeure, and a late utility is not named.",
+   "kind": "record or published count",
+   "parties": "TeraWulf",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+   "title": "TeraWulf Form 10-K for 2025, risk factors",
+   "said": "Under certain circumstances, lessees may have the right to terminate applicable leases if there are significant delays in construction, subject to extension for force majeure events.",
+   "publisher": "TeraWulf, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-27",
+    "what": "TeraWulf told its investors that tenants may be able to end a datacenter lease if building runs far behind; the date moves for force majeure, and a late utility is not named.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+    "said": "Under certain circumstances, lessees may have the right to terminate applicable leases if there are significant delays in construction, subject to extension for force majeure events.",
+    "publisher": "TeraWulf, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-24",
+   "what": "Cipher told its investors that tenants will be able in some cases to end a datacenter lease if building runs far behind; the date moves for force majeure and some delays by the tenant, and a late utility is not named.",
+   "kind": "record or published count",
+   "parties": "Cipher Digital",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+   "title": "Cipher Form 10-K for 2025, risk factors",
+   "said": "Under certain circumstances, our lessees will have the right to terminate the lease if there are significant delays in the completion of construction, subject to extension for force majeure events and certain tenant delays.",
+   "publisher": "Cipher, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-24",
+    "what": "Cipher told its investors that tenants will be able in some cases to end a datacenter lease if building runs far behind; the date moves for force majeure and some delays by the tenant, and a late utility is not named.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000009/cifr-20251231.htm",
+    "said": "Under certain circumstances, our lessees will have the right to terminate the lease if there are significant delays in the completion of construction, subject to extension for force majeure events and certain tenant delays.",
+    "publisher": "Cipher, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-25",
+   "what": "Hut 8 told its investors that its datacenter leases usually require a set delivery of power, and that too little power when a lease is to begin could delay the rent or end the lease.",
+   "kind": "record or published count",
+   "parties": "Hut 8",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm",
+   "title": "Hut 8 Form 10-K for 2025, risk factors",
+   "said": "our customer lease agreements for data centers typically include specific power delivery requirements and lease commencement conditions. If sufficient power is not available at or prior to lease commencement, we may be unable to satisfy such conditions, which could delay the commencement of leases, defer or eliminate expected revenues, or result in the termination of customer agreements.",
+   "publisher": "Hut 8, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-25",
+    "what": "Hut 8 told its investors that its datacenter leases usually require a set delivery of power, and that too little power when a lease is to begin could delay the rent or end the lease.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm",
+    "said": "our customer lease agreements for data centers typically include specific power delivery requirements and lease commencement conditions. If sufficient power is not available at or prior to lease commencement, we may be unable to satisfy such conditions, which could delay the commencement of leases, defer or eliminate expected revenues, or result in the termination of customer agreements.",
+    "publisher": "Hut 8, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-05-28",
+   "what": "In CoreWeave's lease of a building at Ellendale, North Dakota, a late delivery gives the tenant rent credits and, past an outside date, the right to leave, and nothing more. Applied Digital blacked out the days, the sums and what may move the date.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Applied Digital; CoreWeave",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/ex10-1.htm",
+   "title": "Applied Digital, exhibit 10.1 of May 2025, lease of Building 2 at Ellendale, North Dakota",
+   "said": "Tenant shall have the right to terminate this Lease (the “Late Delivery Termination Right”) ... Tenant’s entitlement to Late Delivery Date Credits and to the Late Delivery Termination Right shall be Tenant’s sole and exclusive remedies, as it relates to Landlord’s late delivery of the Tenant Space.",
+   "publisher": "Applied Digital, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2025-05-28",
+    "what": "In CoreWeave's lease of a building at Ellendale, North Dakota, a late delivery gives the tenant rent credits and, past an outside date, the right to leave, and nothing more. Applied Digital blacked out the days, the sums and what may move the date.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/ex10-1.htm",
+    "said": "Tenant shall have the right to terminate this Lease (the “Late Delivery Termination Right”) ... Tenant’s entitlement to Late Delivery Date Credits and to the Late Delivery Termination Right shall be Tenant’s sole and exclusive remedies, as it relates to Landlord’s late delivery of the Tenant Space.",
+    "publisher": "Applied Digital, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-24",
+   "what": "CleanSpark told its investors that missing the financing, building or delivery dates in its Sandersville, Georgia, lease could cut the rent or end the lease.",
+   "kind": "record or published count",
+   "parties": "CleanSpark",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm",
+   "title": "CleanSpark Form 10-K for the year to 30 September 2026, risk factors",
+   "said": "which could result in rent abatements or termination of the relevant leases. The Sandersville Lease requires us to satisfy specified financing, construction and delivery milestones, as well as other covenants and conditions.",
+   "publisher": "CleanSpark, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-24",
+    "what": "CleanSpark told its investors that missing the financing, building or delivery dates in its Sandersville, Georgia, lease could cut the rent or end the lease.",
+    "url": "https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/clsk-20260930.htm",
+    "said": "which could result in rent abatements or termination of the relevant leases. The Sandersville Lease requires us to satisfy specified financing, construction and delivery milestones, as well as other covenants and conditions.",
+    "publisher": "CleanSpark, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-10",
+   "what": "WhiteFiber's October 2026 contract to deliver computing caps what it owes for being late at 5% of the contract's value; the filing does not say whether a late utility moves the date.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "WhiteFiber",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+   "title": "WhiteFiber Form 10-Q for the third quarter of 2026",
+   "said": "Under the customer agreement we are subject to customary delivery milestones, including liquidated damages capped at 5% of total contract value for late delivery, and we are required to provide a performance guarantee of $8.75 million.",
+   "publisher": "WhiteFiber, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-10",
+    "what": "WhiteFiber's October 2026 contract to deliver computing caps what it owes for being late at 5% of the contract's value; the filing does not say whether a late utility moves the date.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "said": "Under the customer agreement we are subject to customary delivery milestones, including liquidated damages capped at 5% of total contract value for late delivery, and we are required to provide a performance guarantee of $8.75 million.",
+    "publisher": "WhiteFiber, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "Fermi America signed a lease with a subsidiary of TensorWave for a",
+   "date": "2026-08-09",
+   "what": "Fermi America signed a lease with a subsidiary of TensorWave for a data center to be built at Project Matador.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fermi America; TensorWave",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "title": "Fermi Inc. Form 10-Q for the quarter to 30 September 2026",
+   "said": "On August 9, 2026, Fermi Campus 1 LLC (the “Landlord”), a wholly owned subsidiary of the Company, entered into a Data Center Lease and Services Agreement (the “TensorWave Lease”) with TensorWave TEX1, LLC",
+   "publisher": "Fermi, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-10",
+    "what": "The lease ended on 10 November 2026: its closing date of 31 October passed without being extended.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+    "said": "The closing date under the TensorWave Lease passed without extension on October 31, 2026, and on November 10, 2026, the TensorWave Lease was terminated in accordance with its terms.",
+    "publisher": "Fermi, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-01",
+   "what": "New Fortress sold nine turbines to Macquarie for about USD 265.9 million and leased them back for 10 years; the price stood about 32% above what it carried them at (both computed). The filing does not give their megawatts.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "New Fortress Energy; Macquarie Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "title": "New Fortress Energy Form 10-Q for the third quarter of 2026",
+   "said": "pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
+   "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
+   "computed": [
+    {
+     "figure": "265.9",
+     "how": "265,883 / 1,000; the page counts in thousands of dollars"
+    },
+    {
+     "figure": "32",
+     "how": "66,964 / 206,920, the gain over the carrying amount"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-07-01",
+    "what": "New Fortress sold nine turbines to Macquarie for about USD 265.9 million and leased them back for 10 years; the price stood about 32% above what it carried them at (both computed). The filing does not give their megawatts.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+    "said": "pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
+    "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
+    "computed": [
+     {
+      "figure": "265.9",
+      "how": "265,883 / 1,000; the page counts in thousands of dollars"
+     },
+     {
+      "figure": "32",
+      "how": "66,964 / 206,920, the gain over the carrying amount"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2024-03",
+   "what": "When its emergency power job in Puerto Rico was cut short, New Fortress sold turbines and equipment there to the island's power authority and booked a loss of 22% of what it carried them at (computed).",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "New Fortress Energy; Puerto Rico Electric Power Authority",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "title": "New Fortress Energy Form 10-K for 2025, note on the equipment sale",
+   "said": "In March 2024, the Company completed a series of transactions that included the sale of turbines and related equipment to the Puerto Rico Electric Power Authority (“PREPA”) under an Asset Purchase Agreement (“APA”). The book value of the F-41 Table of Contents turbines and equipment at the time of sale was $368,799, and the Company recognized a loss of $80,207 during the year ended December 31, 2024 in (Gain) loss on sale",
+   "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
+   "computed": [
+    {
+     "figure": "22",
+     "how": "80,207 / 368,799, the loss over the book value"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2024-03",
+    "what": "When its emergency power job in Puerto Rico was cut short, New Fortress sold turbines and equipment there to the island's power authority and booked a loss of 22% of what it carried them at (computed).",
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+    "said": "In March 2024, the Company completed a series of transactions that included the sale of turbines and related equipment to the Puerto Rico Electric Power Authority (“PREPA”) under an Asset Purchase Agreement (“APA”). The book value of the F-41 Table of Contents turbines and equipment at the time of sale was $368,799, and the Company recognized a loss of $80,207 during the year ended December 31, 2024 in (Gain) loss on sale",
+    "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
+    "computed": [
+     {
+      "figure": "22",
+      "how": "80,207 / 368,799, the loss over the book value"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-12",
+   "what": "New Fortress is to receive USD 142.0 million for the early end of its emergency power contract in Puerto Rico, under a settlement. It had put 350 MW to work there in under 180 days.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "New Fortress Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+   "title": "New Fortress Energy Form 10-K for 2025, business",
+   "said": "We commissioned 350 MW of duel-fuel power generation using our gas supply in less than 180 days. In March 2024, our contract to provide emergency power services to support the grid stabilization project was terminated ... In December 2025, we entered into a settlement agreement, pursuant to which the Company will receive a total of $142.0 million as equitable adjustment related to the early termination of our contract to provide emergency power services.",
+   "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2025-12",
+    "what": "New Fortress is to receive USD 142.0 million for the early end of its emergency power contract in Puerto Rico, under a settlement. It had put 350 MW to work there in under 180 days.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000032/nfe-20251231.htm",
+    "said": "We commissioned 350 MW of duel-fuel power generation using our gas supply in less than 180 days. In March 2024, our contract to provide emergency power services to support the grid stabilization project was terminated ... In December 2025, we entered into a settlement agreement, pursuant to which the Company will receive a total of $142.0 million as equitable adjustment related to the early termination of our contract to provide emergency power services.",
+    "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10-23",
+   "what": "New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, all to be handed over by the first quarter of 2027; a tenant that leaves early may owe damages.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "New Fortress Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+   "title": "New Fortress Energy Form 10-Q for the third quarter of 2026, turbine lease",
+   "said": "On October 23, 2026, the Company agreed to lease ten mobile turbines that can generate up to 300 megawatts of power to a US-based investment-grade company. The lease is for an initial period of five years, with certain termination rights and related liquidated damages if the counterparty terminates before the end of the five-year term. The turbines are expected to be delivered in stages beginning in the fourth quarter of 2026 and finalized in the first quarter of 2027.",
+   "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-23",
+    "what": "New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, all to be handed over by the first quarter of 2027; a tenant that leaves early may owe damages.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+    "said": "On October 23, 2026, the Company agreed to lease ten mobile turbines that can generate up to 300 megawatts of power to a US-based investment-grade company. The lease is for an initial period of five years, with certain termination rights and related liquidated damages if the counterparty terminates before the end of the five-year term. The turbines are expected to be delivered in stages beginning in the fourth quarter of 2026 and finalized in the first quarter of 2027.",
+    "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-26",
+   "what": "The owner of APR Energy's fleet of mobile gas turbines sold nearly all of its assets. For its 5% share, taken at USD 7.2 million at the end of 2024, Duos Technologies got about USD 50.4 million, with about USD 10.0 million more held back. The price and the megawatts are not given.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "New APR Energy; Duos Technologies",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+   "title": "Duos Technologies Form 10-Q for the third quarter of 2026, note 9",
+   "said": "The initial carrying value as of December 31, 2024 of $7.2 million was measured equal to the fair value of the common units received ... the Company owned a 5% non-voting ownership interest in Sawgrass Parent, the ultimate parent company of New APR. On May 26, 2026, substantially all of the assets of New APR were sold to a third party. As a result of the sale, in connection with its ownership interest, the Company received net proceeds of approximately $50.4 million during the second quarter of 2026. ... An additional amount of approximately $10.0 million was withheld",
+   "publisher": "Duos Technologies, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-05-26",
+    "what": "The owner of APR Energy's fleet of mobile gas turbines sold nearly all of its assets. For its 5% share, taken at USD 7.2 million at the end of 2024, Duos Technologies got about USD 50.4 million, with about USD 10.0 million more held back. The price and the megawatts are not given.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+    "said": "The initial carrying value as of December 31, 2024 of $7.2 million was measured equal to the fair value of the common units received ... the Company owned a 5% non-voting ownership interest in Sawgrass Parent, the ultimate parent company of New APR. On May 26, 2026, substantially all of the assets of New APR were sold to a third party. As a result of the sale, in connection with its ownership interest, the Company received net proceeds of approximately $50.4 million during the second quarter of 2026. ... An additional amount of approximately $10.0 million was withheld",
+    "publisher": "Duos Technologies, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-02",
+   "what": "Hut 8's venture sold four working gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million: about USD 0.24 million a megawatt (computed).",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Hut 8; TransAlta",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+   "title": "Hut 8 Form 10-Q for the third quarter of 2026, note 3",
+   "said": "TransAlta acquired 100% of the Far North JV which owned and operated a 310-megawatt portfolio of four natural gas-fired power plants in Ontario. TransAlta paid cash consideration in Canadian Dollars (C$), and the total amount paid at closing was $75.4 million (C$105.1 million).",
+   "publisher": "Hut 8, in a filing with the Securities and Exchange Commission",
+   "computed": [
+    {
+     "figure": "0.24",
+     "how": "75.4 / 310"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-02-02",
+    "what": "Hut 8's venture sold four working gas-fired plants of 310 MW in Ontario, Canada, to TransAlta for USD 75.4 million: about USD 0.24 million a megawatt (computed).",
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm",
+    "said": "TransAlta acquired 100% of the Far North JV which owned and operated a 310-megawatt portfolio of four natural gas-fired power plants in Ontario. TransAlta paid cash consideration in Canadian Dollars (C$), and the total amount paid at closing was $75.4 million (C$105.1 million).",
+    "publisher": "Hut 8, in a filing with the Securities and Exchange Commission",
+    "computed": [
+     {
+      "figure": "0.24",
+      "how": "75.4 / 310"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "Solaris signed the Hatchbo contract, since grown to a turnkey plant of",
+   "date": "2026-02-12",
+   "what": "Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option; a customer that cancels owes 50% of the revenue left and all that is left on the services contract, discounted.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure; Hatchbo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "title": "Solaris Energy Infrastructure, information for note investors, September 2026",
+   "said": "in July 2026, we signed an amendment converting the Hatchbo Agreement into a final operating agreement providing for the delivery and operation of a turnkey power plant of approximately 660 MW with balance of plant, batteries and energy management systems, with a contract tenor of up to 18 years (10-year base term plus an 8-year extension option) ... to an affiliate of an investment-grade technology company ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement",
+   "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-12",
+    "what": "Solaris signed the Hatchbo contract, since grown to a turnkey plant of about 660 MW with batteries for an affiliate of an investment-grade technology company, 10 years with an 8-year option; a customer that cancels owes 50% of the revenue left and all that is left on the services contract, discounted.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+    "said": "in July 2026, we signed an amendment converting the Hatchbo Agreement into a final operating agreement providing for the delivery and operation of a turnkey power plant of approximately 660 MW with balance of plant, batteries and energy management systems, with a contract tenor of up to 18 years (10-year base term plus an 8-year extension option) ... to an affiliate of an investment-grade technology company ... 50% of remaining undiscounted revenue obligation plus the discounted sum of 100% of remaining payments under the services agreement",
+    "publisher": "Solaris, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-12",
+   "what": "As first signed, the Hatchbo customer could end Solaris's rental of over 500 MW, in whole or in part, for any reason on 30 days' notice, by paying half of the rent left on the machines it gives back.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure; Hatchbo",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526048667/d933504d8k.htm",
+   "title": "Solaris Energy Infrastructure Form 8-K of 12 February 2026",
+   "said": "pursuant to which Lessor has agreed to provide over 500 megawatts of power generation equipment ... The Agreement may be terminated, in whole or in part, by the Customer for convenience upon 30 days’ prior written notice, provided there is no ongoing default by the Customer. In the event of such termination, the Customer is required to pay a termination payment equal to 50% of the remaining rental fees related to the Equipment impacted by such termination through the end of the Rental Term.",
+   "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-12",
+    "what": "As first signed, the Hatchbo customer could end Solaris's rental of over 500 MW, in whole or in part, for any reason on 30 days' notice, by paying half of the rent left on the machines it gives back.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526048667/d933504d8k.htm",
+    "said": "pursuant to which Lessor has agreed to provide over 500 megawatts of power generation equipment ... The Agreement may be terminated, in whole or in part, by the Customer for convenience upon 30 days’ prior written notice, provided there is no ongoing default by the Customer. In the event of such termination, the Customer is required to pay a termination payment equal to 50% of the remaining rental fees related to the Equipment impacted by such termination through the end of the Rental Term.",
+    "publisher": "Solaris, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-27",
+   "what": "Solaris writes its turbines off over 25 years and their engine cores over 30,000 fired hours: about 3.4 years if run without a stop (computed).",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "title": "Solaris Energy Infrastructure Form 10-K for 2025, note on property",
+   "said": "Turbine engine cores represent a significant component of our turbines and are depreciated using the units of production method based on an expected life of 30,000 fired hours. ... Equipment held for lease Power Generation - Turbine 25 years Power Generation - Turbine engine core 30,000 fired hours",
+   "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
+   "computed": [
+    {
+     "figure": "3.4",
+     "how": "30,000 / 8,760 hours in a year"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-02-27",
+    "what": "Solaris writes its turbines off over 25 years and their engine cores over 30,000 fired hours: about 3.4 years if run without a stop (computed).",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+    "said": "Turbine engine cores represent a significant component of our turbines and are depreciated using the units of production method based on an expected life of 30,000 fired hours. ... Equipment held for lease Power Generation - Turbine 25 years Power Generation - Turbine engine core 30,000 fired hours",
+    "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
+    "computed": [
+     {
+      "figure": "3.4",
+      "how": "30,000 / 8,760 hours in a year"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-16",
+   "what": "Solaris bought Focus Genco, a firm whose assets are mostly gas turbine generators out on lease, at a total cost of USD 483.2 million, and booked the machines at a raised cost. The note does not give their megawatts.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure; Focus Genco",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026, note 4",
+   "said": "The acquired assets consist primarily of gas turbine generators held for lease under passive dry-lease arrangements. ... The total acquisition cost of $483.2 million consisted of cash consideration ... The allocation resulted in a stepped-up cost basis in the acquired gas turbine generators",
+   "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-03-16",
+    "what": "Solaris bought Focus Genco, a firm whose assets are mostly gas turbine generators out on lease, at a total cost of USD 483.2 million, and booked the machines at a raised cost. The note does not give their megawatts.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+    "said": "The acquired assets consist primarily of gas turbine generators held for lease under passive dry-lease arrangements. ... The total acquisition cost of $483.2 million consisted of cash consideration ... The allocation resulted in a stepped-up cost basis in the acquired gas turbine generators",
+    "publisher": "Solaris, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-06",
+   "what": "Solaris says its machines can stay on a site after the first need and serve as main and backup power beside the grid.",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026054349/sei-20260630.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the second quarter of 2026",
+   "said": "can stay on site longer term to provide integrated primary and backup power as a complement to the grid or other co-located power solutions.",
+   "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-08-06",
+    "what": "Solaris says its machines can stay on a site after the first need and serve as main and backup power beside the grid.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026054349/sei-20260630.htm",
+    "said": "can stay on site longer term to provide integrated primary and backup power as a complement to the grid or other co-located power solutions.",
+    "publisher": "Solaris, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-09",
+   "what": "ERock says its gas generators first bridge the wait for the grid and, once it comes, run on call or as long backup for the rest of their life at the same site.",
+   "kind": "record or published count",
+   "parties": "ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "title": "ERock, prospectus",
+   "said": "allow our power systems to be rapidly deployed, serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems",
+   "publisher": "ERock, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-06-09",
+    "what": "ERock says its gas generators first bridge the wait for the grid and, once it comes, run on call or as long backup for the rest of their life at the same site.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+    "said": "allow our power systems to be rapidly deployed, serve initial bridge power needs and, after grid interconnection, provide dispatchable capacity and/or reliable long-duration backup power throughout the remaining useful life of our systems",
+    "publisher": "ERock, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Kodiak says that when the grid arrives its bridge plants turn into backup and into power for the hours of highest demand.",
+   "kind": "record or published count",
+   "parties": "Kodiak Gas Services",
+   "law": false,
+   "rank": 2,
+   "url": "https://kodiakgas.com/utility-bridge-power/",
+   "title": "Kodiak Gas Services, Reliable Bridge Power",
+   "said": "Kodiak’s bridge power solutions continue to deliver when the grid arrives. They transition seamlessly into backup power systems and peak‑shaving solutions.",
+   "publisher": "Kodiak Gas Services",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Kodiak says that when the grid arrives its bridge plants turn into backup and into power for the hours of highest demand.",
+    "url": "https://kodiakgas.com/utility-bridge-power/",
+    "said": "Kodiak’s bridge power solutions continue to deliver when the grid arrives. They transition seamlessly into backup power systems and peak‑shaving solutions.",
+    "publisher": "Kodiak Gas Services"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "PowerSecure says that after the grid is connected its gas plant stays on as backup, spare capacity and support when the grid is disturbed.",
+   "kind": "record or published count",
+   "parties": "PowerSecure",
+   "law": false,
+   "rank": 3,
+   "url": "https://powersecure.com/bridge-power",
+   "title": "PowerSecure, Bridge Power",
+   "said": "After grid connection, the system shifts into a resiliency and flexibility role, providing backup power, operational redundancy, and support during grid disturbances and load fluctuations.",
+   "publisher": "PowerSecure",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "PowerSecure says that after the grid is connected its gas plant stays on as backup, spare capacity and support when the grid is disturbed.",
+    "url": "https://powersecure.com/bridge-power",
+    "said": "After grid connection, the system shifts into a resiliency and flexibility role, providing backup power, operational redundancy, and support during grid disturbances and load fluctuations.",
+    "publisher": "PowerSecure"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Marsh's cover for late-delivery damages, offered to data center contractors in Asia, pays what the contractor owes under the building contract and follows that contract's own rules on extra time. The page names excluded causes without listing them, and names no late utility.",
+   "kind": "record or published count",
+   "parties": "Marsh",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+   "title": "Marsh, Liquidated damages insurance (LDI) for data centre contractors in Asia",
+   "said": "Liquidated damages insurance (LDI) is a bespoke insurance solution designed for contractors who face contractual delay penalty exposure on construction projects. ... the policy wording mirrors the liquidated damages and extension-of-time provisions in the underlying contract as closely as possible. ... Excluded causes of delay and policy conditions",
+   "publisher": "Marsh",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Marsh's cover for late-delivery damages, offered to data center contractors in Asia, pays what the contractor owes under the building contract and follows that contract's own rules on extra time. The page names excluded causes without listing them, and names no late utility.",
+    "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+    "said": "Liquidated damages insurance (LDI) is a bespoke insurance solution designed for contractors who face contractual delay penalty exposure on construction projects. ... the policy wording mirrors the liquidated damages and extension-of-time provisions in the underlying contract as closely as possible. ... Excluded causes of delay and policy conditions",
+    "publisher": "Marsh"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Marsh says the usual cover for a late start pays only an owner, and only when insured physical loss or damage caused the delay: a late grid with nothing broken falls outside it.",
+   "kind": "record or published count",
+   "parties": "Marsh",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+   "title": "Marsh, Liquidated damages insurance (LDI) for data centre contractors in Asia",
+   "said": "While delay in start-up (DSU) insurance also covers financial losses due to delays, it only indemnifies owners of data centre projects and will only respond when there is a delay caused by physical loss or damage which is insured under a Construction All Risks or Marine Cargo policy.",
+   "publisher": "Marsh",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Marsh says the usual cover for a late start pays only an owner, and only when insured physical loss or damage caused the delay: a late grid with nothing broken falls outside it.",
+    "url": "https://www.marsh.com/sg/industries/technology/products/liquidated-damages-insurance-data-centre-construction-delays.html",
+    "said": "While delay in start-up (DSU) insurance also covers financial losses due to delays, it only indemnifies owners of data centre projects and will only respond when there is a delay caused by physical loss or damage which is insured under a Construction All Risks or Marine Cargo policy.",
+    "publisher": "Marsh"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Munich Re insures a data center owner for much of the gap between the damages owed to the tenant and those the contractor owes back, if the contractor is the one who is late and must pay. The page names no delay by a utility.",
+   "kind": "record or published count",
+   "parties": "Munich Re",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.munichre.com/en/solutions/for-industry-clients/liquidated-damage-cover-data-centers.content.html",
+   "title": "Munich Re, Liquidated Damages Cover for Data Center Projects",
+   "said": "Munich Re offers coverage for a large part of your Liquidated Damages gap if the contractor delays the project and is liable to pay LDs based on the CC.",
+   "publisher": "Munich Re",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Munich Re insures a data center owner for much of the gap between the damages owed to the tenant and those the contractor owes back, if the contractor is the one who is late and must pay. The page names no delay by a utility.",
+    "url": "https://www.munichre.com/en/solutions/for-industry-clients/liquidated-damage-cover-data-centers.content.html",
+    "said": "Munich Re offers coverage for a large part of your Liquidated Damages gap if the contractor delays the project and is liable to pay LDs based on the CC.",
+    "publisher": "Munich Re"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index",
+   "why": "HTTP 403 for robots.txt: the full-text search of filings, so leases were looked for company by company"
+  },
+  {
+   "url": "https://www.ajg.com/news-and-insights/data-center-construction-delay-risks/",
+   "why": "no text on the page for the reader: Gallagher on cover for delay in a data center"
+  },
+  {
+   "url": "https://www.propetroservices.com/propwr",
+   "why": "HTTP 404: ProPetro's own page on its power service"
+  }
+ ]
+}
