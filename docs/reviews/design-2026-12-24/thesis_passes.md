@@ -291,3 +291,26 @@ The three worst, and what was done (stills after: `stills/landing/pass6.jpg`):
 
 Also mended: the page lists what is inside the thesis, each a link; three beliefs in place of six, each with its date; the draft's section
 has a drawing under every headline; the niche list is two a sector.
+
+## The geothermal thesis, pass 5 (on version 3 of its thesis)
+
+Scores: venture partner 7 of 10; design director 8 at the desk and 7.5 on a phone; machine-made reader 6.5 (`readers/g5_*.md`). They are
+lower than pass 4's because six parts were new, and two of those were not finished.
+
+The three worst, and what was done (stills before: `stills/geothermal/pass6-desk.jpg`, `pass6-phone.jpg`; after: `pass7-desk.jpg`,
+`pass7-phone.jpg`):
+
+1. **The 21 companies at the edge were broken, and some sentences were cut short.** Two parts of the site shared one class name. The 21 are
+   now a ruled table, in the order of the chain: what each does, its sources, why it is at the edge. Seven profiles that the import had cut
+   have whole sentences, from the thesis's own cards.
+2. **Return led with a case the report itself says is not the law, and the price could not be moved.** The headline gives both cases, 7.7%
+   with the credit and 4.0% without, against the 6.9% of the project loan. The price of a megawatt-hour is a fifth slider, and a sentence says
+   where it opens (USD 108.8) and what most public contracts pay (67.50 to 75). The thesis's own answer stays in sight after a change.
+3. **Alternatives drew two sums of money on two scales, and First check gave no way to choose.** The money is on one scale, and
+   Ormat's debt is said to be missing. The sixteen are sorted: the three that name a customer first, then by money, each with a bar; a sum that only the
+   press reports is an outline.
+
+Also mended: three pages open on the drawing, with the paragraph under it; the wells' large figure is the days, which is what the headline
+says; the years on Map have totals; the phone names every well in the heat chart; the words about page numbers and middle columns this edition does
+not have are gone; the loan is drawn twice, not three times; two headlines of one mould are rewritten; the calendar has the day a full
+year of output could exist. Not mended: no person's name is on the report, and whether it should weigh the beliefs is Samuel's.
