@@ -123,8 +123,8 @@
    "why": ""
   },
   "k6.now": {
-   "mark": "wrong",
-   "why": "Out of date: the firm's own page (skeletontech.com/about, read 2026-12-24) now says it has 'hundreds of MW installed in power grids and AI data centers worldwide' and that deliveries to AI datacenter hyperscalers began in 2025, so write that it says its units are installed in AI datacenters, names no site and no customer, and splits the megawatts neither way."
+   "mark": "right",
+   "why": ""
   },
   "e2": {
    "mark": "right",

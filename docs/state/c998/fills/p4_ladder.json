@@ -131,13 +131,14 @@
  {
   "name": "Branch Energy",
   "rung": "runs elsewhere",
-  "why": "Its release tells of batteries placed at shops, hotels and factories, and an investor says there that the fleet already lowers costs. That it runs rests on the investor's words: no page read gives a site or a count of batteries in service, and none is told of at a datacenter.",
+  "why": "Its release tells of batteries placed at shops, hotels and factories, and an investor says there that the fleet already lowers costs. That it runs rests on the investor's words: no page read gives a site or a count of batteries in service, and none is told of at a datacenter. A partner's release of 2024-09-25 says that Branch's software charges and discharges batteries at Texas businesses.",
   "source": "S120",
   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
   "said": "Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... The company is now expanding its services from Texas to Illinois, among other markets. ... their optimized battery fleet reduces system-wide costs for all of us",
   "as_of": "2026-09-15",
   "customer": "none named",
-  "customer_is": "customers told of, none named"
+  "customer_is": "customers told of, none named",
+  "more_url": "https://www.voltus.co/press/branch-energy-voltus-energy-storage-demand-response"
  },
  {
   "name": "Critical Loop",
@@ -368,8 +369,8 @@
  },
  {
   "name": "Rune",
-  "rung": "sold, not yet running",
-  "why": "Its page offers computing machines set beside large solar plants, and counts contracted power and hours its fleet has run. It does not say where a machine stands, for whom, or whether those hours were at a customer's, so the lower rung is taken. The press tells of a later step: SiliconANGLE and TechRadar, in September 2026, that a first unit is in place at a solar plant in Texas.",
+  "rung": "runs elsewhere",
+  "why": "Its page counts more than 40,000 hours run by its fleet on three continents and describes machines set beside large solar plants; it does not name a site or a customer, or say whether those hours were at a customer's. The press tells of a later step: SiliconANGLE and TechRadar, in September 2026, that a first unit is in place at a solar plant in Texas.",
   "source": "S438",
   "url": "https://www.rune.energy/",
   "said": "Contracted power 80 MW+ 1 GW+ coming soon. Fleet operating hours 40,000+ Across three continents.",

@@ -1,0 +1,90 @@
+{
+ "by": "second reader, aipower p4_ladder",
+ "day": "2026-12-24",
+ "marks": {
+  "L3.rung": {
+   "mark": "right",
+   "why": "Right under the rule that only a primary page sets a rung: Boom's pages bear a sale and no unit delivered. The release of 2026-10-22 bears the core and mid-2027, and the press is told as press."
+  },
+  "L3.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L12.rung": {
+   "mark": "right",
+   "why": "Right, on thin ground that the row states. A second page bears it: Voltus's release of 2024-09-25 (voltus.co/press/branch-energy-voltus-energy-storage-demand-response) says in the present tense that Branch's software charges and discharges its batteries at Texas businesses, and that 15 customers' batteries were to be installed by the end of 2024. Worth citing beside the investor."
+  },
+  "L16.customer": {
+   "mark": "right",
+   "why": "Right; this page bears Great River Energy only. Crusoe is on its own release of 2026-03-24."
+  },
+  "L17.customer": {
+   "mark": "right",
+   "why": "Right; this page bears Vantage only. Intersect is in the release of 2026-11-12."
+  },
+  "L18.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L33.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L33.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L10.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L10.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L11.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L13.customer": {
+   "mark": "right",
+   "why": "Right; this page bears SRG COMMERCIAL only. The other three are in the release of 2026-04-13."
+  },
+  "L14.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L14.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L28.rung": {
+   "mark": "right",
+   "why": "Right, and it corrects my earlier 'runs elsewhere', which rested on the fact page alone. This page says 'data center sites online' and counts among them a 40 MW site that Giga says it built itself in 60 days. It does not say in so many words that its own modules run there."
+  },
+  "L5.customer": {
+   "mark": "right",
+   "why": "Right; this page bears AEP only. EdgeConneX is on Mainspring's datacenter page."
+  },
+  "L29.rung": {
+   "mark": "right",
+   "why": ""
+  },
+  "L29.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L32.rung": {
+   "mark": "wrong",
+   "why": "Too low on the firm's own page, press left aside: rune.energy counts 'Fleet operating hours 40,000+ Across three continents' and says 'Compute today' and 'Available today', so machines have run, and 'sold, not yet running' contradicts it. Right rung: runs elsewhere, borne by https://www.rune.energy/. Not 'runs at a datacenter': the page names no site and calls none a datacenter. Suggested words: Its page counts more than 40,000 hours run by its fleet on three continents and describes machines set beside large solar plants; it does not name a site or a customer, or say whether those hours were at a customer's. Keep the press sentence on Texas as it is."
+  },
+  "L22.customer": {
+   "mark": "right",
+   "why": ""
+  },
+  "L20.rung": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
