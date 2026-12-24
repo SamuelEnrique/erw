@@ -41,8 +41,9 @@ def main(paths):
                     refused.append({"id": f"{s['name']}|{k}", "mark": "not kept", "reason": "its page is on a host whose terms bar automated readers"})
                     del s["cells"][k]
                     s.setdefault("not_found", {})[k] = "the only page read is on a host whose terms bar automated readers"
-            kept = [r for r in s["rounds"] if not barred(r["url"])]
-            refused += [{"id": f"{s['name']}|round", "mark": "not kept", "reason": "its page is on a host whose terms bar automated readers"} for r in s["rounds"] if barred(r["url"])]
+            shut = lambda r: barred(r["url"]) or barred((r.get("more") or {}).get("url", ""))
+            kept = [r for r in s["rounds"] if not shut(r)]
+            refused += [{"id": f"{s['name']}|round", "mark": "not kept", "reason": "its page is on a host whose terms bar automated readers"} for r in s["rounds"] if shut(r)]
             s["rounds"] = kept
             old = by_name.get(s["name"])
             if old is None:
@@ -52,12 +53,18 @@ def main(paths):
                 continue
             # a later gatherer's rows for a company already gathered: its cells fill what is missing, its rounds are added
             old["gathered_in"] += ", " + os.path.basename(p)
+            mend = os.path.basename(p).startswith("m")      # a mender's file: its cell replaces the one it mends
             for k, c in s["cells"].items():
-                if k not in old["cells"]:
+                if mend or k not in old["cells"]:
                     old["cells"][k] = c
                     (old.get("not_found") or {}).pop(k, None)
-            have = {(r.get("date", "")[:7], r.get("amount", "")) for r in old["rounds"]}
-            old["rounds"] += [r for r in s["rounds"] if (r.get("date", "")[:7], r.get("amount", "")) not in have]
+            same = lambda a, b: a.get("date", "")[:4] == b.get("date", "")[:4] and a.get("amount", "") == b.get("amount", "")
+            for r in s["rounds"]:
+                twin = [o for o in old["rounds"] if same(o, r)]
+                if twin and mend:
+                    old["rounds"] = [o for o in old["rounds"] if not same(o, r)] + [r]
+                elif not twin:
+                    old["rounds"].append(r)
             old["rounds"].sort(key=lambda r: r.get("date", ""))
         refused += d.get("refused", [])
         dropped += d.get("dropped", [])
@@ -78,6 +85,8 @@ def main(paths):
                 c["sid"] = sid(c["url"], c.get("publisher"))
         for r in s["rounds"]:
             r["sid"] = sid(r["url"], r.get("publisher"))
+            if r.get("more"):
+                r["more"]["sid"] = sid(r["more"]["url"], r["more"].get("publisher"))
     doc = {"startups": startups, "sources": [{"id": i, "publisher": pub, "url": u} for i, pub, u in order], "refused": refused, "dropped": dropped, "permission": permission}
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "startups_checked.json"), "w", encoding="utf-8", newline="\n") as f:
@@ -99,8 +108,11 @@ def main(paths):
             L.append("Rounds, oldest first:")
             L.append("")
             for r in s["rounds"]:
-                L.append(f"- {r.get('date', '')} | {r.get('kind', '')} | {r.get('amount', '')} | lead: {r.get('lead') or 'not named'} | investors: {', '.join(r.get('investors') or []) or 'not named'} [{r['sid']}]")
+                both = r["sid"] + (", " + r["more"]["sid"] if r.get("more") else "")
+                L.append(f"- {r.get('date', '')} | {r.get('kind', '')} | {r.get('amount', '')} | lead: {r.get('lead') or 'not named'} | investors: {', '.join(r.get('investors') or []) or 'not named'} [{both}]")
                 L.append(f"  - page's words: \"{r['said']}\"")
+                if r.get("more"):
+                    L.append(f"  - second page's words [{r['more']['sid']}]: \"{r['more']['said']}\"")
         else:
             L.append("Rounds: none given on a primary page.")
         L.append("")

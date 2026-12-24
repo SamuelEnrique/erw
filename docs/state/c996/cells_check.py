@@ -18,7 +18,9 @@ A FILL file, one object:
              "cells": {"place", "founded", "founders", "problem", "solution", "people", "raised_total", "status",
                        "us_work"},         each a CELL; a cell no primary page gives is left out and named in not_found
              "rounds": [{"date" (YYYY, YYYY-MM or YYYY-MM-DD), "kind", "amount" ("USD 30 million" or "not disclosed"),
-                         "investors": [names], "lead": name or "", "url", "said", "publisher"}],
+                         "investors": [names], "lead": name or "", "url", "said", "publisher",
+                         "more": {"url", "said", "publisher"}}],     "more" is optional: a second primary page that
+                                                                    bears what the first lacks (the investors, the date)
              "not_found": {"people": "where looked"}}]
   a CELL   {"value", "url", "said", "publisher", "as_of"}; "said" is the page's own words, copied, at most 900
            characters, parts joined by " ... "
@@ -114,12 +116,23 @@ def check(fill):
             errors.append(f"{cid}: the words do not stand in the page")
             continue
         if k.startswith("round"):
+            # A round may rest on two pages: "more" is a second primary page ({"url", "said", "publisher"}) that bears
+            # what the first lacks (the investors of a round whose dated page names none, or the date of a round whose
+            # page carries no year). Both passages must stand in their pages.
+            more, text2 = c.get("more") or {}, ""
+            if more:
+                why2 = fl.not_primary(more.get("url", ""))
+                rec2 = rp.read(more["url"]) if more.get("url", "").startswith("http") and not why2 else {"ok": False, "why": why2 or "no page"}
+                if not rec2.get("ok") or not more.get("said") or len(more["said"]) > 900 or not rp.stands(more["said"], rec2["text"]):
+                    errors.append(f"{cid}: the second page's words do not stand ({rec2.get('why', '')})")
+                    continue
+                said, text2 = said + " ... " + more["said"], rec2["text"]
             amount = c.get("amount", "")
             lost = numbers(amount) - numbers(said)
             if lost:
                 errors.append(f"{cid}: the amount's figure {sorted(lost)} is not in the page's words")
             year = (c.get("date") or "")[:4]
-            if not re.fullmatch(r"\d{4}", year) or year not in rec["text"]:
+            if not re.fullmatch(r"\d{4}", year) or year not in rec["text"] + " " + text2:
                 errors.append(f"{cid}: the round's year is not on the page")
             low = rp.flat(said).lower()
             for inv in (c.get("investors") or []) + ([c["lead"]] if c.get("lead") else []):
@@ -135,7 +148,7 @@ def check(fill):
 
 
 def sheet(fill):
-    return {"key": fill.get("key"), "cells": [{"id": cid, "company": name, "cell": k, "value": value_of(k, c), "url": c.get("url")} for cid, name, k, c in each(fill)]}
+    return {"key": fill.get("key"), "cells": [dict({"id": cid, "company": name, "cell": k, "value": value_of(k, c), "url": c.get("url")}, **({"second_page": c["more"]["url"]} if c.get("more") else {})) for cid, name, k, c in each(fill)]}
 
 
 def join(fill, marks):

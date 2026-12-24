@@ -1,0 +1,776 @@
+{
+ "key": "g3",
+ "filled_by": "gatherer g3 (Claude, chain 996)",
+ "checked_by": "r3",
+ "checked": "2026-12-24",
+ "startups": [
+  {
+   "name": "Bedrock Energy",
+   "in_niche": "ground-source heat for buildings: a venture-backed Austin company that designs and drills geothermal borehole fields for commercial buildings with its own automated drilling platform, with projects in five US states.",
+   "cells": {
+    "place": {
+     "value": "Austin, Texas",
+     "url": "https://www.sec.gov/Archives/edgar/data/1941463/000194146326000003/xslFormDX01/primary_doc.xml",
+     "said": "Name of Issuer Bedrock Energy, Inc. Street Address 1 Street Address 2 4115 Freidrich Ln Suite 150 City State/Province/Country ZIP/PostalCode Phone Number of Issuer Austin TEXAS 78744",
+     "publisher": "US Securities and Exchange Commission (Form D of Bedrock Energy, Inc.)",
+     "as_of": "2026-12-01"
+    },
+    "founded": {
+     "value": "2022 (year of incorporation in Delaware, as its Form D gives it)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1941463/000194146326000003/xslFormDX01/primary_doc.xml",
+     "said": "Jurisdiction of Incorporation/Organization DELAWARE Year of Incorporation/Organization Over Five Years Ago X Within Last Five Years (Specify Year) 2022",
+     "publisher": "US Securities and Exchange Commission (Form D of Bedrock Energy, Inc.)",
+     "as_of": "2026-12-01"
+    },
+    "founders": {
+     "value": "Joselyn Lai (co-founder and CEO), Silviu Livescu (co-founder and CTO), Joel Wish (co-founder, now an advisor)",
+     "url": "https://bedrockenergy.com/",
+     "said": "Joselyn Lai Co-founder & CEO Silviu Livescu Co-founder & CTO ... Joel Wish Co-founder (Advisor)",
+     "publisher": "Bedrock Energy",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A drilling platform that uses machine learning and downhole sensing, with the design and delivery of the borehole field. The company says it delivers thermal energy at up to 50% lower cost, doubles drilling speed and halves the number of bores against traditional drilling.",
+     "url": "https://bedrockenergy.com/press-releases/",
+     "said": "With machine learning to boost drilling speeds and handle challenging subsurface variations, Bedrock's solution delivers behind-the-meter thermal energy at up to 50% lower cost, while doubling geothermal drilling speeds and cutting bore quantity in half, compared to traditional drilling methods.",
+     "publisher": "Bedrock Energy",
+     "as_of": "2026-11-16"
+    },
+    "status": {
+     "value": "Raised USD 24 million in November 2026; projects deployed in five states, with more states to be served in 2027.",
+     "url": "https://bedrockenergy.com/press-releases/",
+     "said": "November 16, 2026 ... Bedrock Energy, a developer of drilling automation technology for scalable deployment of on-site geothermal heating and cooling, raised $24 million ... Following successful project deployments across five states, Bedrock Energy is serving multiple new states in 2027.",
+     "publisher": "Bedrock Energy",
+     "as_of": "2026-11-16"
+    },
+    "us_work": {
+     "value": "A first commercial demonstration in Austin, Texas in 2024 (35 tons of heating and cooling for four commercial tenants) and a 560-ton deployment in Hayden, Colorado.",
+     "url": "https://elementalimpact.com/bedrock-energy-is-unlocking-geothermal-for-commercial-buildings/",
+     "said": "In 2024, with support from Elemental Impact, Bedrock Energy successfully debuted their first commercial demonstration of a geothermal borefield in Austin, Texas, which currently provides 35 tons of heating and cooling to four commercial tenants in Austin's South Congress Business District. ... Bedrock's newest deployment in Hayden, Colorado, which is currently underway and will provide 560 tons of heating and cooling to buildings in Hayden's business district.",
+     "publisher": "Elemental Impact (an investor in Bedrock)",
+     "as_of": "2025-09-02"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-07-22",
+     "kind": "equity (Form D: the filing names no series and no investor; the date is the first sale)",
+     "amount": "USD 5,349,997 sold of USD 6,000,000 offered",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1941463/000194146322000001/xslFormDX01/primary_doc.xml",
+     "said": "Date of First Sale 2022-07-22 ... Total Offering Amount $6,000,000 USD or Indefinite Total Amount Sold $5,349,997 USD",
+     "publisher": "US Securities and Exchange Commission (Form D of Bedrock Energy, Inc.)"
+    },
+    {
+     "date": "2023",
+     "kind": "strategic investment (a nonprofit investor's funding of the first commercial demonstration)",
+     "amount": "USD 1 million",
+     "investors": [
+      "Elemental"
+     ],
+     "lead": "",
+     "url": "https://elementalimpact.com/bedrock-energy-is-unlocking-geothermal-for-commercial-buildings/",
+     "said": "Elemental invested in Bedrock in 2023 ... Elemental's $1M investment capitalized Bedrock's first commercial demonstration system in Austin",
+     "publisher": "Elemental Impact (an investor in Bedrock)"
+    },
+    {
+     "date": "2023-10-11",
+     "kind": "round known only from a press headline that the company lists on its own news page (kind and investors not stated there)",
+     "amount": "USD 8.5 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://bedrockenergy.com/",
+     "said": "Axios: Bedrock raises $8.5M to bring geothermal to large buildings Read more 10/11/2023",
+     "publisher": "Bedrock Energy"
+    },
+    {
+     "date": "2025-01-22",
+     "kind": "Series A (the title of the company's own release as its news page lists it; investors not stated there)",
+     "amount": "USD 12 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://bedrockenergy.com/",
+     "said": "Business Wire: Bedrock Energy Raises $12M Series A to Scale Geothermal Heating and Cooling Read more 1/22/2025",
+     "publisher": "Bedrock Energy"
+    },
+    {
+     "date": "2026-11-16",
+     "kind": "equity round (the release names no series)",
+     "amount": "USD 24 million",
+     "investors": [
+      "Clean Energy Ventures",
+      "Clearvision Ventures",
+      "GVP Climate",
+      "Susquehanna Sustainable Investments",
+      "Catalytic Capital for Climate and Health (C3H) by Temasek Trust",
+      "MUUS",
+      "Great Wave Ventures",
+      "Autodesk Foundation",
+      "Titanium Ventures",
+      "Energy Impact Partners",
+      "Wireframe Ventures",
+      "Elemental Impact",
+      "SFV Capital"
+     ],
+     "lead": "Clean Energy Ventures and Clearvision Ventures",
+     "url": "https://bedrockenergy.com/press-releases/",
+     "said": "November 16, 2026 ... Bedrock Energy, a developer of drilling automation technology for scalable deployment of on-site geothermal heating and cooling, raised $24 million led by Clean Energy Ventures and Clearvision Ventures with participation from GVP Climate, Susquehanna Sustainable Investments, Catalytic Capital for Climate and Health (C3H) by Temasek Trust, MUUS, Great Wave Ventures, Autodesk Foundation, and returning investors Titanium Ventures, Energy Impact Partners, Wireframe Ventures, Elemental Impact, and SFV Capital.",
+     "publisher": "Bedrock Energy"
+    }
+   ],
+   "not_found": {
+    "people": "the home page lists the team by name and gives no count; counting faces is not a count",
+    "raised_total": "no primary page read states a total raised; a Form D of 1 December 2026 gives USD 27,624,991 sold in the offering whose first sale was 10 September 2026, which is one offering and not a total",
+    "problem": "a cell was filled and the second reader did not mark it right"
+   }
+  },
+  {
+   "name": "Dandelion Energy",
+   "in_niche": "ground-source heat for buildings: a venture-backed company that left Alphabet's X in 2017 and drills ground loops and installs geothermal heat pumps for homes across the US. Its own site is closed by its terms, so the cells come from X's page and its Form D filings.",
+   "cells": {
+    "place": {
+     "value": "Mount Kisco, New York (principal place of business in its latest Form D)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707441/000170744122000001/xslFormDX01/primary_doc.xml",
+     "said": "Name of Issuer Dandelion Energy, Inc. Street Address 1 Street Address 2 333 N Bedford Rd, Suite 220 City State/Province/Country ZIP/PostalCode Phone Number of Issuer Mt Kisco NEW YORK 10549",
+     "publisher": "US Securities and Exchange Commission (Form D of Dandelion Energy, Inc.)",
+     "as_of": "2022-11-18"
+    },
+    "founded": {
+     "value": "2017, the year it left X as an independent company",
+     "url": "https://x.company/projects/dandelion/",
+     "said": "Graduated, Independent Company/2017",
+     "publisher": "X, the moonshot factory (Alphabet), where Dandelion began",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Geothermal heating and cooling for homes spread slowly because the usual installation was expensive, cumbersome and disruptive, and came with a large up-front fee.",
+     "url": "https://x.company/projects/dandelion/",
+     "said": "Geothermal systems to heat and cool homes have existed for a long time, but homeowners have been slow to adopt the technology because traditional installation methods are expensive, cumbersome and disruptive. ... Additionally, traditional geothermal systems typically require a large up-front installation fee, deterring many consumers.",
+     "publisher": "X, the moonshot factory (Alphabet), where Dandelion began",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A fast, slender drill that puts a home's ground loops in through one or two narrow holes in less than a day instead of three or four days, sold with heat pumps and a low-cost installation.",
+     "url": "https://x.company/projects/dandelion/",
+     "said": "After months of testing, the team developed a fast, slender drill that hit all of the critical objectives. It could drill just one or two deep holes just a few inches wide ... The team could install all the ground loops in less than a day, instead of the typical three or four days.",
+     "publisher": "X, the moonshot factory (Alphabet), where Dandelion began",
+     "as_of": "2026-12-24"
+    },
+    "us_work": {
+     "value": "Geothermal heat pumps and their installation for homeowners and home builders across the US.",
+     "url": "https://x.company/projects/dandelion/",
+     "said": "Thousands of homeowners and builders have now adopted Dandelion geothermal, which offers heat pumps and a low-cost installation across the U.S.",
+     "publisher": "X, the moonshot factory (Alphabet), where Dandelion began",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2017-06-27",
+     "kind": "equity (Form D: the filing names no series and no investor; the date is the first sale)",
+     "amount": "USD 1,040,000 sold of USD 2,039,999 offered",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707441/000170744117000002/xslFormDX01/primary_doc.xml",
+     "said": "Date of First Sale 2017-06-27 ... Total Offering Amount $2,039,999 USD or Indefinite Total Amount Sold $1,040,000 USD",
+     "publisher": "US Securities and Exchange Commission (Form D of Dandelion Energy, Inc.)"
+    },
+    {
+     "date": "2018-03-06",
+     "kind": "equity (Form D: the filing names no series and no investor; the date is the first sale)",
+     "amount": "USD 3,556,107 sold of USD 4,500,018 offered",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707441/000170744118000002/xslFormDX01/primary_doc.xml",
+     "said": "Date of First Sale 2018-03-06 ... Total Offering Amount $4,500,018 USD or Indefinite Total Amount Sold $3,556,107 USD",
+     "publisher": "US Securities and Exchange Commission (Form D of Dandelion Energy, Inc.)"
+    },
+    {
+     "date": "2019-02-12",
+     "kind": "equity (Form D: the filing names no series and no investor; the date is the first sale)",
+     "amount": "USD 16,075,953 sold of USD 16,075,968 offered",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707441/000170744119000001/xslFormDX01/primary_doc.xml",
+     "said": "Date of First Sale 2019-02-12 ... Total Offering Amount $16,075,968 USD or Indefinite Total Amount Sold $16,075,953 USD",
+     "publisher": "US Securities and Exchange Commission (Form D of Dandelion Energy, Inc.)"
+    },
+    {
+     "date": "2020-01-13",
+     "kind": "equity (Form D: the filing names no series and no investor; the date is the first sale)",
+     "amount": "USD 11,999,994 sold of USD 12,000,000 offered",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707441/000170744120000001/xslFormDX01/primary_doc.xml",
+     "said": "Date of First Sale 2020-01-13 ... Total Offering Amount $12,000,000 USD or Indefinite Total Amount Sold $11,999,994 USD",
+     "publisher": "US Securities and Exchange Commission (Form D of Dandelion Energy, Inc.)"
+    },
+    {
+     "date": "2021-02-05",
+     "kind": "equity (Form D: the filing names no series and no investor; the date is the first sale)",
+     "amount": "USD 30,999,942 sold of USD 30,999,942 offered",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1707441/000123191921000021/xslFormDX01/primary_doc.xml",
+     "said": "Date of First Sale 2021-02-05 ... Total Offering Amount $30,999,942 USD or Indefinite Total Amount Sold $30,999,942 USD",
+     "publisher": "US Securities and Exchange Commission (Form D of Dandelion Energy, Inc.)"
+    }
+   ],
+   "not_found": {
+    "founders": "X's page names Kathy Hannun as project lead for Dandelion, not as founder; the company's own site is closed by its terms",
+    "people": "no primary page read gives a count; the company's own site is closed by its terms",
+    "raised_total": "no primary page read states a total; its releases sit on PR Newswire and Business Wire, which the reader refused",
+    "status": "X's page is undated and the company's own site is closed by its terms. Its latest Form D is of November 2022; search summaries point to a Series C release of September 2024 on PR Newswire, which the reader refused, so that round is not in the fill"
+   }
+  },
+  {
+   "name": "Darcy Solutions",
+   "in_niche": "ground-source heat for buildings: a venture-backed University of Minnesota spin-out, trading as Darcy Geothermal, that builds groundwater-based geothermal heating and cooling for large buildings, campuses and thermal networks in the US; it names data centers among its customers.",
+   "cells": {
+    "place": {
+     "value": "New Brighton, Minnesota",
+     "url": "https://darcysolutions.com/darcy-geothermal-secures-15-million-series-b/",
+     "said": "NEW BRIGHTON, Minn.",
+     "publisher": "Darcy Solutions",
+     "as_of": "2026-12-24"
+    },
+    "founded": {
+     "value": "2018",
+     "url": "https://research.umn.edu/units/techcomm/news/umn-startup-darcy-solutions-decarbonizes-buildings-geothermal-innovation",
+     "said": "MNSBIR, Inc. has worked with Darcy Solutions since its founding in 2018",
+     "publisher": "University of Minnesota, Technology Commercialization (the university the company came out of)",
+     "as_of": "2024-10-03"
+    },
+    "founders": {
+     "value": "Jimmy Randolph (co-founder and chief technology officer). The company's page names no other founder; it says the company was established by geologists.",
+     "url": "https://darcysolutions.com/about/",
+     "said": "The company was established by geologists ... Jimmy Randolph, PhD Co-founder and Chief Technology Officer",
+     "publisher": "Darcy Solutions",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Building owners want lower heating and cooling costs, but geothermal projects are complex to develop and finance, and conventional well fields need land and drilling that many sites cannot give.",
+     "url": "https://darcysolutions.com/darcy-geothermal-secures-15-million-series-b/",
+     "said": "Geothermal has tremendous potential to help building owners lower their energy costs, but the complexity of developing and financing these projects has kept many from moving forward ... The company's approach requires less land than many traditional geothermal configurations, making it possible to deploy geothermal at sites where space and drilling requirements can otherwise present challenges.",
+     "publisher": "Darcy Solutions",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "Geothermal systems that use groundwater and a proprietary heat exchanger in dipole wells to move heat into and out of buildings, also sold as Geothermal-as-a-Service under a single contract and a fixed monthly fee. More than 80 projects and more than 235 dipole wells built or contracted.",
+     "url": "https://darcysolutions.com/darcy-geothermal-secures-15-million-series-b/",
+     "said": "New Geothermal-as-a-Service offering provides qualified customers with project financing and ongoing service through a single contract and fixed monthly fee ... Darcy's geothermal systems use groundwater to transfer heat into and out of buildings, providing an energy-efficient alternative to conventional heating and cooling systems. ... The company has built or contracted more than 80 geothermal projects, including more than 235 dipole wells",
+     "publisher": "Darcy Solutions",
+     "as_of": "2026-12-24"
+    },
+    "people": {
+     "value": "nineteen employees, as the University of Minnesota's page of October 2024 gives it",
+     "url": "https://research.umn.edu/units/techcomm/news/umn-startup-darcy-solutions-decarbonizes-buildings-geothermal-innovation",
+     "said": "October 3, 2024 ... Darcy has grown from a small team of four in 2019 to nineteen employees today",
+     "publisher": "University of Minnesota, Technology Commercialization (the university the company came out of)",
+     "as_of": "2024-10-03"
+    },
+    "status": {
+     "value": "Closed a Series B of about USD 15 million, co-led by Aligned Climate Capital and Büetigen (its release shows no date); more than 80 geothermal projects built or contracted, with projects secured in the Northeast, Mountain West and Pacific Northwest beyond its Midwest base.",
+     "url": "https://darcysolutions.com/darcy-geothermal-secures-15-million-series-b/",
+     "said": "today announced the close of an approximately $15 million Series B funding round. Co-led by Aligned Climate Capital and Büetigen, the round will expand Darcy's U.S. operations ... Building on its established Midwest operations, the company has secured projects in the Northeast, Mountain West, and Pacific Northwest ... The company has built or contracted more than 80 geothermal projects",
+     "publisher": "Darcy Solutions",
+     "as_of": "2026-12-24"
+    },
+    "us_work": {
+     "value": "Commercial geothermal systems for clients throughout the US, for example the Milwaukee Public Library, a building of 17,400 square feet.",
+     "url": "https://darcysolutions.com/",
+     "said": "Surrounded by city streets with no room for a traditional well field, the Milwaukee Public Library needed a different approach. Darcy's geothermal system delivered complete heating and cooling for a 17,400-square-foot community anchor ... Darcy Solutions serves clients throughout the U.S.",
+     "publisher": "Darcy Solutions",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2024",
+     "kind": "grants (federal small-business research awards, the sum to the date of the page, 3 October 2024)",
+     "amount": "nearly USD 5 million",
+     "investors": [
+      "Department of Energy",
+      "National Science Foundation",
+      "United States Department of Agriculture"
+     ],
+     "lead": "",
+     "url": "https://research.umn.edu/units/techcomm/news/umn-startup-darcy-solutions-decarbonizes-buildings-geothermal-innovation",
+     "said": "Darcy Solutions was competitively awarded nearly $5 million from the Department of Energy, the National Science Foundation, the United States Department of Agriculture",
+     "publisher": "University of Minnesota, Technology Commercialization (the university the company came out of)"
+    }
+   ],
+   "not_found": {
+    "raised_total": "no primary page read states a total raised",
+    "rounds": "the Series B of about USD 15 million stands in the status cell and not among the rounds, because the company's release page carries no date and the check asks for the round's year on the page; no earlier equity round was found on a primary page"
+   }
+  },
+  {
+   "name": "Gradient Geothermal",
+   "in_niche": "turns oil and gas wells into power and cooling: a privately held Denver company, formed from Transitional Energy and X Machina Sustainable Technologies and held in the X Machina Capital Strategies portfolio, with a Nevada oil-field installation, a North Dakota pilot and a DOE award. No venture round was found on a primary page.",
+   "cells": {
+    "place": {
+     "value": "Denver, Colorado",
+     "url": "https://www.gradientgeothermal.com/",
+     "said": "Gradient Geothermal Inc, formed by the combined expertise of Transitional Energy LLC and X Machina Sustainable Technologies Inc., is based in Denver, Colorado",
+     "publisher": "Gradient Geothermal",
+     "as_of": "2026-12-24"
+    },
+    "founders": {
+     "value": "Talal Debs (founder, chief strategic officer and director). The company was formed from Transitional Energy LLC and X Machina Sustainable Technologies Inc., its first parent.",
+     "url": "https://www.gradientgeothermal.com/",
+     "said": "Gradient Geothermal Inc, formed by the combined expertise of Transitional Energy LLC and X Machina Sustainable Technologies Inc. ... Talal Debs, PhD Founder, Chief Strategic Officer, Director ... Gradient Geothermal was initially created by parent company X Machina Sustainable Technologies",
+     "publisher": "Gradient Geothermal",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Geothermal power has lagged other renewables because exploration and drilling cost so much and permitting takes so long.",
+     "url": "https://www.gradientgeothermal.com/",
+     "said": "the development of geothermal energy has lagged behind its other renewable counterparts due to the high costs of exploration and drilling and the lengthy permitting process required.",
+     "publisher": "Gradient Geothermal",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "Modular units (the HXC sled, with organic Rankine cycle generators) that turn the heat of fluids from existing oil and gas wells into electricity and cooling, with no exploration and no new drilling, offered by subscription. For data centers it aims at sites under 5 MW.",
+     "url": "https://www.gradientgeothermal.com/",
+     "said": "Energy Production for Data Centers (<5MW) ... No Exploration Eliminates Cost and Risk of Subsurface exploration No drilling Utilizes Existing Wellbores ... Our proprietary HXC Sled system uses geothermal heat to provide efficient thermal management and on-site electricity generation. ... Gradient's HXC System delivers flexible, subscription-based access to clean energy. Our fit-for-purpose ORC units use geothermal heat to provide continuous cooling and on-site power",
+     "publisher": "Gradient Geothermal",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "A first commercial deployment as a pilot with Chord Energy in North Dakota, replacing wellsite gas coolers and co-producing electricity (the page gives no date), after a first installation at a Nevada oil field in May 2022.",
+     "url": "https://www.gradientgeothermal.com/",
+     "said": "In May 2022, we partnered with Grant Canyon Oil and Gas LLC and ElectraTherm to successfully generate clean, lower-carbon electricity at an oil field in Nevada. ... First Commercial Deployment in North Dakota Gradient Geothermal is proud to partner with Chord Energy on a groundbreaking pilot project in North Dakota",
+     "publisher": "Gradient Geothermal",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-01-12",
+     "kind": "grant (DOE Wells of Opportunity: ReAmplify; a selection, the amount subject to negotiation)",
+     "amount": "USD 2.5 million",
+     "investors": [
+      "U.S. Department of Energy"
+     ],
+     "lead": "",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "On Jan. 12, 2022, the U.S. Department of Energy (DOE) announced the selections of the following projects to receive up to $8.4 million. ... Gradient Geothermal Project Title: Geothermal Coproduction at Blackburn Oil Field, Nevada Location: Aurora, Colorado DOE Award: $2.5 million Cost share: $1.7 million",
+     "publisher": "US Department of Energy, Office of Geothermal"
+    }
+   ],
+   "not_found": {
+    "founded": "its one-page site gives no year; no filing was found",
+    "people": "its site names its leaders and gives no count",
+    "raised_total": "no primary page read states money raised; the site has no news page",
+    "us_work": "a cell was filled and the second reader did not mark it right"
+   }
+  },
+  {
+   "name": "Controlled Thermal Resources",
+   "in_niche": "produces lithium and other minerals beside geothermal power: a privately held developer of the Hell's Kitchen geothermal power and lithium project at the Salton Sea, California, backed by strategic investors, with a Nasdaq listing by merger with Plum Acquisition Corp. IV agreed in March 2026 and not closed at the filings read. For the writer: its resource is the Salton Sea hydrothermal field, so it stands at the edge of the niche.",
+   "cells": {
+    "place": {
+     "value": "Imperial, California, with Houston and Brisbane also named on its releases",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026121345/ea0312653-425_plum4.htm",
+     "said": "IMPERIAL, Calif., November 17, 2026 ... Imperial | Houston | Brisbane",
+     "publisher": "US Securities and Exchange Commission (Form 425 of Plum Acquisition Corp. IV, carrying CTR's release)",
+     "as_of": "2026-11-17"
+    },
+    "problem": {
+     "value": "The United States lacks enough firm, low-carbon power for data centers and a domestic supply chain for battery materials and critical minerals.",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026024933/ea028050001ex99-1.htm",
+     "said": "As AI adoption and hyperscale data center growth intensify across the United States, the need for resilient, low-carbon, 24/7 power is becoming a defining infrastructure constraint and a major issue of national security. We believe CTR is positioned to meet that demand while strengthening domestic supply chains for battery materials and nationally designated critical minerals.",
+     "publisher": "US Securities and Exchange Commission (exhibit 99.1 of Plum Acquisition Corp. IV, CTR's release)",
+     "as_of": "2026-03-09"
+    },
+    "solution": {
+     "value": "One integrated project on Salton Sea geothermal brine: up to 650 megawatts of baseload geothermal power and, at full scale, an estimated 100,000 metric tons a year of lithium carbonate. Stage 1 is planned as a 50 MW power plant and up to 25,000 metric tons a year of lithium carbonate.",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026024933/ea028050001ex99-1.htm",
+     "said": "the Company is pursuing a phased buildout designed to deliver up to 650 megawatts of renewable baseload electricity to power next-generation AI and hyperscale computing infrastructure, alongside an estimated 100,000 metric tons per year of lithium carbonate production at full scale. ... support the commencement of Stage 1 construction, which is anticipated to include a 50 MW clean power facility, lithium carbonate production capacity of up to 25,000 metric tons per year, and additional critical mineral production.",
+     "publisher": "US Securities and Exchange Commission (exhibit 99.1 of Plum Acquisition Corp. IV, CTR's release)",
+     "as_of": "2026-03-09"
+    },
+    "raised_total": {
+     "value": "more than USD 285 million in private capital, as of March 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026024933/ea028050001ex99-1.htm",
+     "said": "March 9, 2026 ... CTR has raised more than US$285 million in private capital to date.",
+     "publisher": "US Securities and Exchange Commission (exhibit 99.1 of Plum Acquisition Corp. IV, CTR's release)",
+     "as_of": "2026-03-09"
+    },
+    "status": {
+     "value": "Not yet built. Stage 1 Power, a planned 50 MW plant, is targeted for commercial operation in the first quarter of 2029, with construction to start in 2027; in November 2026 BBVA was appointed to arrange about USD 420 million of project debt, and the merger that would list the company was still subject to approvals.",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026121345/ea0312653-425_plum4.htm",
+     "said": "November 17, 2026 ... appointed BBVA, a leading global financial group, as financial advisor to assist in structuring, arranging and syndicating the approximately $420 million debt financing for Stage 1 Power ... Stage 1 Power is a planned 50 MW baseload geothermal power facility ... targeted for commercial operation in the first quarter of 2029. ... supports our goal of moving the facility into construction in 2027. ... The proposed business combination is subject to shareholder approval, regulatory approvals and other customary closing conditions.",
+     "publisher": "US Securities and Exchange Commission (Form 425 of Plum Acquisition Corp. IV, carrying CTR's release)",
+     "as_of": "2026-11-17"
+    },
+    "us_work": {
+     "value": "The Hell's Kitchen project in southern California, a site of about 4,000 acres on the Salton Sea geothermal resource.",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105485/ea030732501ex99-1.htm",
+     "said": "The project is located on a proven Salton Sea geothermal resource that has supported power generation for more than 40 years ... The approximately 4,000-acre site is also positioned to support power sales to the grid ... Hell's Kitchen project in southern California",
+     "publisher": "US Securities and Exchange Commission (exhibit 99.1 of Plum Acquisition Corp. IV, CTR's release)",
+     "as_of": "2026-10-01"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2023-08-17",
+     "kind": "strategic investment",
+     "amount": "over USD 100 million",
+     "investors": [
+      "Stellantis"
+     ],
+     "lead": "Stellantis",
+     "url": "https://www.stellantis.com/en/news/press-releases/2023/august/stellantis-invests-in-ctr-to-strengthen-low-emission-us-lithium-production",
+     "said": "August 17, 2023 ... Stellantis N.V. and Controlled Thermal Resources Holdings Inc. (CTR) today announced a major investment of over $100 million from Stellantis to advance the development of CTR's Hell's Kitchen project",
+     "publisher": "Stellantis (the investor)"
+    },
+    {
+     "date": "2026-10-01",
+     "kind": "convertible notes held by strategic investors, to convert when the merger closes (the date is the release's, not the notes')",
+     "amount": "about USD 245 million outstanding, of which about USD 205 million to equity and about USD 40 million into a planned PIPE",
+     "investors": [],
+     "lead": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/2030482/000121390026105485/ea030732501ex99-1.htm",
+     "said": "outstanding convertible notes, expected to total approximately $245 million at closing, are currently held by strategic investors. Based on the recently signed agreements, at closing approximately $205 million is expected to convert to equity and approximately $40 million is expected to convert into the new planned PIPE structure.",
+     "publisher": "US Securities and Exchange Commission (exhibit 99.1 of Plum Acquisition Corp. IV, CTR's release)"
+    }
+   ],
+   "not_found": {
+    "founded": "the releases filed with the SEC say only that it has worked for more than a decade; no registration statement for the merger was found in Plum Acquisition Corp. IV's filing list, and the company's own site is closed by its terms",
+    "founders": "the releases name Rod Colwell as chief executive, not as founder; the company's own site is closed by its terms",
+    "people": "no filing read gives a count"
+   }
+  },
+  {
+   "name": "CeraPhi Energy",
+   "in_niche": "turns old oil and gas wells into heat: a privately owned British company (Great Yarmouth) with a closed-loop system for redundant wells. Its US link on its own page is thin, consulting projects in the USA with none named, and the writer should weigh that.",
+   "cells": {
+    "place": {
+     "value": "Great Yarmouth, Norfolk, United Kingdom",
+     "url": "https://ceraphi.com/contact-us/",
+     "said": "CeraPhi LTD CeraPhi House Unit R2 Eurocentre North River Road Great Yarmouth Norfolk NR30 1TE United Kingdom",
+     "publisher": "CeraPhi Energy",
+     "as_of": "2026-12-24"
+    },
+    "founded": {
+     "value": "2020",
+     "url": "https://ceraphi.com/",
+     "said": "CeraPhi was founded as a privately owned company in 2020 during the height of the COVID pandemic.",
+     "publisher": "CeraPhi Energy",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Space heating still runs on fossil fuels; the company exists to replace them with geothermal heat.",
+     "url": "https://ceraphi.com/",
+     "said": "To promote the use of geothermal energy for direct space heating to reduce the use of fossil fuels and create a step change in decarbonisation",
+     "publisher": "CeraPhi Energy",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A deep closed-loop, single-bore system that circulates a working fluid to bring heat to the surface for heating, cooling or power, mostly in repurposed oil and gas wells. It says it was the first to install one in a redundant gas well at commercial scale.",
+     "url": "https://ceraphi.com/",
+     "said": "we harness that natural heat generated from the earth's core by circulating a working fluid through our deep well closed loop system. ... We specialise in, but are not limited to, repurposing existing oil and gas wells to harness geothermal energy ... CeraPhi was the first company globally to successfully install a deep closed loop, monobore system in a redundant gas well at a commercial scale.",
+     "publisher": "CeraPhi Energy",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "In 2023 it delivered a commercial-scale conversion of a gas well and bought Third Energy with 12 non-producing gas wells; it says it began 2026 by delivering a deep geothermal system to an NHS hospital.",
+     "url": "https://ceraphi.com/",
+     "said": "2023 Delivered the world's first, commercial scale gas well conversion to Geothermal using a closed loop, monobore solution. Acquired Third Energy (including 12 non-producing gas wells) and established CeraPhi Drilling Solutions. ... 2026 and beyond Starting the year by successfully delivering a commercial, deep geothermal system to a major NHS Hospital",
+     "publisher": "CeraPhi Energy",
+     "as_of": "2026-12-24"
+    },
+    "us_work": {
+     "value": "Consulting projects in the USA, as its own page words it; the page names no US project, office or customer.",
+     "url": "https://ceraphi.com/",
+     "said": "Our consulting projects extend across the UK, North Africa, the Caribbean, the EU, and the USA",
+     "publisher": "CeraPhi Energy",
+     "as_of": "2026-12-24"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022",
+     "kind": "private investment (the sum raised by 2022, as the company's timeline gives it; no investor named)",
+     "amount": "more than GBP 2.7 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://ceraphi.com/",
+     "said": "2022 By offering an attractive value proposition the company raised more than £2.7 million in private investment & received over £2 million in grants.",
+     "publisher": "CeraPhi Energy"
+    },
+    {
+     "date": "2022",
+     "kind": "grants (the sum received by 2022, as the company's timeline gives it; no grantor named)",
+     "amount": "over GBP 2 million",
+     "investors": [],
+     "lead": "",
+     "url": "https://ceraphi.com/",
+     "said": "2022 By offering an attractive value proposition the company raised more than £2.7 million in private investment & received over £2 million in grants.",
+     "publisher": "CeraPhi Energy"
+    }
+   ],
+   "not_found": {
+    "founders": "its people page names Karl Farrow as chief executive and sets no one out as founder",
+    "people": "its people page lists the team by name and gives no count",
+    "raised_total": "the home page gives sums for 2022 only, not a total to date; its news page shows no later round"
+   }
+  },
+  {
+   "name": "Geothermix",
+   "in_niche": "turns oil and gas wells into power: a small private Austin company with a DOE award to make electricity with thermoelectric generators from hot fluids at existing oil and gas sites in the Austin Chalk, Texas. No venture round and no site of its own were found, so only the agency's pages bear its cells.",
+   "cells": {
+    "place": {
+     "value": "Austin, Texas",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "GEOTHERMIX, LLC Project Title: Thermoelectric Power Generation from Hot Oilfield Fluids: A Field Demonstration in the Austin Chalk in Texas Location: Austin, Texas",
+     "publisher": "US Department of Energy, Office of Geothermal",
+     "as_of": "2026-08-27"
+    },
+    "problem": {
+     "value": "The low-grade heat in fluids produced at oil and gas sites is wasted.",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "to demonstrate the use of thermoelectric generators that can utilize low quality heat, that is currently wasted, to produce commercial quantities of electrical power",
+     "publisher": "US Department of Energy, Office of Geothermal",
+     "as_of": "2026-08-27"
+    },
+    "solution": {
+     "value": "Thermoelectric generators that make electricity from the heat of fluids produced at existing oil and gas facilities, for use on site or for the grid.",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "The project will conduct a field demonstration of a novel method to generate electrical power from fluids produced at existing oil and gas facilities. The project's goal is to demonstrate the use of thermoelectric generators that can utilize low quality heat, that is currently wasted, to produce commercial quantities of electrical power to be used locally or transmitted to the grid with a near-zero carbon footprint.",
+     "publisher": "US Department of Energy, Office of Geothermal",
+     "as_of": "2026-08-27"
+    },
+    "status": {
+     "value": "In April 2026 DOE proposed federal funding for the installation, operation and later removal of a thermoelectric generation unit at an existing gas well; no page read says the unit has run.",
+     "url": "https://www.energy.gov/node/4858750",
+     "said": "April 10, 2026 ... The U.S. Department of Energy (DOE) is proposing to provide federal funding to Geothermix, LLC, for the installation,operation, and subsequent removal of a thermoelectric power generation (TEG) unit. The unit would utilize excess heat from natural gas produced at an existing gas well to generate electricity",
+     "publisher": "US Department of Energy, Office of NEPA Policy and Compliance",
+     "as_of": "2026-04-10"
+    },
+    "us_work": {
+     "value": "A DOE-funded field demonstration in the Austin Chalk in Texas.",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "Project Title: Thermoelectric Power Generation from Hot Oilfield Fluids: A Field Demonstration in the Austin Chalk in Texas",
+     "publisher": "US Department of Energy, Office of Geothermal",
+     "as_of": "2026-08-27"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2022-01-12",
+     "kind": "grant (DOE Wells of Opportunity: ReAmplify; a selection, the amount subject to negotiation)",
+     "amount": "USD 2.5 million",
+     "investors": [
+      "U.S. Department of Energy"
+     ],
+     "lead": "",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "On Jan. 12, 2022, the U.S. Department of Energy (DOE) announced the selections of the following projects to receive up to $8.4 million. ... GEOTHERMIX, LLC ... DOE Award: $2.5 million Cost share: $663,000",
+     "publisher": "US Department of Energy, Office of Geothermal"
+    }
+   ],
+   "not_found": {
+    "founded": "no site of the company and no filing was found; the press names a year and is not a source",
+    "founders": "only the press names founders (a search summary gave Kirk Nuzum and Mukul Sharma); no primary page read does",
+    "people": "no primary page gives a count",
+    "raised_total": "no primary page gives money raised beyond the DOE award"
+   }
+  },
+  {
+   "name": "ICE Thermal Harvesting",
+   "in_niche": "turns oil and gas wells into power: a private Houston company whose mobile units make electricity from the heat of producing oil and gas wells and other waste heat, with a DOE award for a project at the Elk Hills field, California. Added from the DOE page (not a lead of the task). Its own news page gives an initial investment round of 2021 led by Geneses Capital Management with Select Energy Services, and no later item than October 2023, so the writer should weigh whether it belongs and whether it is still active.",
+   "cells": {
+    "place": {
+     "value": "Houston, Texas",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "ICE THERMAL HARVESTING Project Title: Zero-emission Power Generation from Oil and Gas Production Streams Location: Houston, Texas",
+     "publisher": "US Department of Energy, Office of Geothermal",
+     "as_of": "2026-08-27"
+    },
+    "founded": {
+     "value": "2021 (its formation was announced on 15 March 2021)",
+     "url": "https://ice-th.com/news/",
+     "said": "March 15, 2021, HOUSTON, TX ICE Thermal Harvesting, LLC (\"ICE\") announced today its formation and successful closing of an initial investment round",
+     "publisher": "ICE Thermal Harvesting",
+     "as_of": "2021-03-15"
+    },
+    "founders": {
+     "value": "Ben Bodishbaugh and Carrie Murtland (co-founders)",
+     "url": "https://www.ice-th.com/",
+     "said": "Ben Bodishbaugh, Co-Founder ... Carrie Murtland, Co-Founder",
+     "publisher": "ICE Thermal Harvesting",
+     "as_of": "2026-12-24"
+    },
+    "problem": {
+     "value": "Industrial sites, oil and gas among them, throw away heat while electricity demand rises and the pressure to decarbonize grows.",
+     "url": "https://www.ice-th.com/",
+     "said": "Against a backdrop of growing uncertainty of global power supply, rising electricity demand and the pressure to decarbonize, ICE is here to provide decentralized clean power to industrial consumers by utilizing waste heat from their own operations.",
+     "publisher": "ICE Thermal Harvesting",
+     "as_of": "2026-12-24"
+    },
+    "solution": {
+     "value": "A modular, mobile heat-to-power unit that turns heat from producing oil and gas wells and other process streams into emissions-free electricity, with no civil works.",
+     "url": "https://www.ice-th.com/",
+     "said": "ICE harvests heat form various processes and converts it to emissions-free electricity in a manner that is effortless for clients Modular, mobile system design for plug-and-play use No civil infrastructure or third party EPC engagement required ... Access geothermal energy through producing oil and gas wells",
+     "publisher": "ICE Thermal Harvesting",
+     "as_of": "2026-12-24"
+    },
+    "status": {
+     "value": "The latest item on its own news page is of October 2023. In August 2023 it closed a project finance facility of USD 150 million, and in January 2023 it began a pilot with CNX Resources.",
+     "url": "https://ice-th.com/news/",
+     "said": "Oct 11, 2023 ... ICE Thermal Harvesting Closes Financing Agreement Aug 2, 2023 ... The committed facility of $150 million can be expanded ... Jan 24, 2023 ... CNX Resources Corporation (NYSE: CNX) and ICE Thermal Harvesting, LLC (ICE) have partnered on a pilot project",
+     "publisher": "ICE Thermal Harvesting",
+     "as_of": "2023-10-11"
+    },
+    "us_work": {
+     "value": "A DOE-funded project to characterize 11 wells at the Elk Hills field near Bakersfield, California, and to install its heat-to-power package there.",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "The project will characterize 11 wells to evaluate thermal energy available for harvesting from produced fluids from the Elk Hills field near Bakersfield, California. The project team will engineer, integrate, install, and commission ICE's heat-to-power electrical generation package",
+     "publisher": "US Department of Energy, Office of Geothermal",
+     "as_of": "2026-08-27"
+    }
+   },
+   "rounds": [
+    {
+     "date": "2021-03-15",
+     "kind": "initial investment round (the news list cuts the release short, so later names are missing)",
+     "amount": "not disclosed",
+     "investors": [
+      "Geneses Capital Management",
+      "Select Energy Services"
+     ],
+     "lead": "Geneses Capital Management",
+     "url": "https://ice-th.com/news/",
+     "said": "Mar 15, 2021 March 15, 2021, HOUSTON, TX ICE Thermal Harvesting, LLC (\"ICE\") announced today its formation and successful closing of an initial investment round led by Geneses Capital Management, LLC (\"Geneses\") which includes investments from Select Energy Services (NYSE: WTTR)",
+     "publisher": "ICE Thermal Harvesting"
+    },
+    {
+     "date": "2022-01-12",
+     "kind": "grant (DOE Wells of Opportunity: ReAmplify; a selection, the amount subject to negotiation)",
+     "amount": "USD 1.7 million",
+     "investors": [
+      "U.S. Department of Energy"
+     ],
+     "lead": "",
+     "url": "https://www.energy.gov/node/4816509",
+     "said": "On Jan. 12, 2022, the U.S. Department of Energy (DOE) announced the selections of the following projects to receive up to $8.4 million. ... ICE THERMAL HARVESTING Project Title: Zero-emission Power Generation from Oil and Gas Production Streams Location: Houston, Texas DOE Award: $1.7 million Cost share: $472,000",
+     "publisher": "US Department of Energy, Office of Geothermal"
+    },
+    {
+     "date": "2023-08-02",
+     "kind": "project finance (a committed facility)",
+     "amount": "USD 150 million",
+     "investors": [
+      "Gardner Capital Specialty Capital"
+     ],
+     "lead": "Gardner Capital Specialty Capital",
+     "url": "https://ice-th.com/news/",
+     "said": "ICE Thermal Harvesting Closes Financing Agreement Aug 2, 2023 ICE Thermal Harvesting, LLC (\"ICE\") announced today the closing of a large project finance facility with Gardner Capital Specialty Capital (\"Gardner\"). The committed facility of $150 million can be expanded",
+     "publisher": "ICE Thermal Harvesting"
+    }
+   ],
+   "not_found": {
+    "people": "its home page lists the team by name and gives no count",
+    "raised_total": "no primary page read states a total raised"
+   }
+  }
+ ],
+ "refused": [
+  {
+   "id": "Bedrock Energy|problem",
+   "value": "Geothermal borehole fields are the most efficient way to heat and cool a building, but they have been costly, slow and space hungry to install, with performance that was hard to predict, so large buildings rarely get them.",
+   "mark": "wrong",
+   "reason": "The page says geothermal has long been the most energy efficient form of heating and cooling for buildings and that Bedrock is finally making borehole fields affordable, fast and space-efficient to install, with predictable performance. It does not say that large buildings rarely get them: that clause is not on the page."
+  },
+  {
+   "id": "Dandelion Energy|round6",
+   "value": "2022-07-20 | equity (Form D filed 18 November 2022: the filing names no series and no investor; the date is the first sale) | USD 69,703,810 sold of USD 69,703,810 offered | lead:  | investors: ",
+   "mark": "wrong",
+   "reason": "The date 18 November 2022 is not on the page: its only November date is the signature's, 2022-11-17, and the page gives no filing date. The rest is on it: first sale 2022-07-20, Equity only, USD 69,703,810 offered and USD 69,703,810 sold, no series and no investor named."
+  },
+  {
+   "id": "Gradient Geothermal|us_work",
+   "value": "A DOE-funded coproduction project at Blackburn oil field, Nevada, aiming at 1 megawatt or more from existing oil and gas wells; its own page adds a pilot with Chord Energy in North Dakota.",
+   "mark": "wrong",
+   "reason": "The cited DOE page has the Blackburn project (selected 12 Jan 2022, DOE Award $2.5 million, at least 1 megawatt from existing oil and gas wells) but no Chord Energy and no North Dakota: that clause stands only on gradientgeothermal.com, where it is."
+  },
+  {
+   "id": "Controlled Thermal Resources|round2",
+   "value": "2026-03-09 | listing by merger with a blank-check company, Plum Acquisition Corp. IV (agreement signed; not closed at the filings read, the latest of 27 November 2026) | not disclosed | lead:  | investors: ",
+   "mark": "wrong",
+   "reason": "The page is the release of 9 March 2026: a definitive business combination agreement with Plum Acquisition Corp. IV, a special purpose acquisition company, expected to close in the second half of 2026, no sum raised given. The date 27 November 2026 and the state of the merger at that date are not on it."
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Transitional Energy",
+   "why": "not a separate company any more: Gradient Geothermal's own page says Gradient was formed from Transitional Energy LLC and X Machina Sustainable Technologies; it is carried under Gradient Geothermal"
+  },
+  {
+   "name": "EarthBridge Energy",
+   "why": "no primary page could be read: its own site's robots file disallows the reader, NREL's host did not answer, and no agency award or newswire release was found; only the trade press describes its Texas lease"
+  },
+  {
+   "name": "Criterion Energy Partners",
+   "why": "no primary page could be read: its site did not answer, and only the press and data vendors describe its investments of 2022; whether it still trades is not shown by any primary page"
+  },
+  {
+   "name": "Brightcore Energy",
+   "why": "no primary page could be read (its site's robots file answered HTTP 202, its releases sit on Business Wire, which timed out); search summaries also point to an owner that is a private equity firm (SER Capital Partners) and to a business that is mostly solar and efficiency, so it likely stands outside the niche"
+  },
+  {
+   "name": "Celsius Energy",
+   "why": "a French company (Paris and Clamart) whose site, as read, is in French and shows no US project, office or customer; its site is hosted by SLB, a service major"
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://dandelionenergy.com/",
+   "why": "its terms of use (https://dandelionenergy.com/terms-of-use) forbid copying any part of the site by automated or non-automated scraping, and automated systems that ask faster than a person; nothing after the home page and the terms was read and no cell rests on the site"
+  },
+  {
+   "url": "https://www.cthermal.com/",
+   "why": "its terms (https://www.cthermal.com/website-terms) forbid any robot, spider or other device to retrieve, index, scrape or data mine its content; nothing after the home page and the terms was read and no cell rests on the site"
+  },
+  {
+   "url": "https://www.earthbridgeenergy.com/",
+   "why": "robots.txt disallows it"
+  },
+  {
+   "url": "https://www.brightcoreenergy.com/",
+   "why": "robots.txt could not be read (HTTP 202)"
+  },
+  {
+   "url": "https://www.criterionep.com/",
+   "why": "robots.txt could not be read (the host did not answer)"
+  },
+  {
+   "url": "https://prnewswire.com/news-releases/bedrock-energy-raises-8-5m-to-decarbonize-commercial-real-estate-with-geothermal-energy-301953073.html",
+   "why": "PR Newswire: its terms need permission (the reader's refusal); Bedrock's seed release"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/dandelion-energy-closes-40m-series-c-funding-round-to-expand-geothermal-offerings-nationwide-302256590.html",
+   "why": "PR Newswire: its terms need permission; Dandelion's Series C release, and with it the releases of its Series B1, B and A-1 on the same host"
+  },
+  {
+   "url": "https://www.businesswire.com/news/home/20250122142479/en/Bedrock-Energy-Raises-12M-Series-A-to-Scale-Geothermal-Heating-and-Cooling",
+   "why": "Business Wire: robots.txt could not be read (timeout, twice); Bedrock's Series A release, and Brightcore's releases on the same host"
+  },
+  {
+   "url": "https://www.globenewswire.com/news-release/2026/03/09/3251750/0/en/controlled-thermal-resources-and-plum-acquisition-corp-iv-announce-definitive-business-combination-agreement-to-advance-u-s-critical-minerals-and-energy.html",
+   "why": "GlobeNewswire: robots.txt could not be read (HTTP 403); the same release was read as an SEC exhibit"
+  },
+  {
+   "url": "https://www.nrel.gov/news/program/2023/nrel-led-team-explores-potential-of-underground-geothermal-energy-storage-for-all-seasons.html",
+   "why": "robots.txt could not be read (the host did not answer); the page a search summary says names EarthBridge"
+  },
+  {
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=bedrock+energy&type=D",
+   "why": "robots.txt disallows EDGAR's company look-up; filer numbers came from search results instead"
+  }
+ ]
+}
