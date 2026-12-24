@@ -1,0 +1,411 @@
+{
+ "part": "p2_plants",
+ "cells": [
+  {
+   "id": "e17",
+   "claim": "on 2025-07-24: The Ohio Power Siting Board said it approved a 120 MW gas plant of EdgeConneX's affiliate PowerConneX beside its data center in New Albany, Ohio, with no connection to the grid.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/3eaeca6",
+   "said": "The Ohio Power Siting Board (OPSB) approved the construction of a 120 megawatt (MW) natural gas fired electric generation facility in the city of New Albany and Licking County. The PowerConneX 1 Generation Project will operate \"behind-the-meter\" to serve the electric load of an adjacent data center and will not be physically connected to the electric power grid. PowerConneX New Albany, LLC, will construct and operate the generation facility, and its affiliate EdgeConneX, Inc., will consume the electric power generated."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-09-16: The Ohio Power Siting Board set a public hearing for 22 October 2026 on EdgeConneX's third on-site gas plant at New Albany, Ohio, up to 450 MW behind the meter.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/42b0fab",
+   "said": "The Ohio Power Siting Board (OPSB) will hold a local public hearing regarding PowerConneX, Inc's proposal to construct a natural gas-fired electric generation facility in New Albany, Ohio. ... Oct. 22, 2026 ... The proposed PowerConneX New Albany 3 Energy Center would have a maximum total generating capacity of 450 megawatts and provide \"behind-the-meter\" power to a data center located on the same site."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"The Ohio Power Siting Board set a public hearing for 22 October 2026 on EdgeConneX's third on-site gas plant at New Albany, Ohio, up to 450 MW behind the meter.\" is still open as of 2026-09-16: The plant was then a proposal before the board; no decision on it was found.",
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/42b0fab",
+   "said": "The hearing transcript will become part of the case record considered by the OPSB."
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Mississippi's environmental commission had before it an agreed order under which xAI's unit MZX, which had run up to 69 temporary turbines at Southaven since mid-2025, must stop each by a set date and bring no more; the 41 permanent turbines were delayed.\" was followed on 2026-09-11: The commission amended the order on 11 September 2026, with turbines to stay on site for nearly 24 months, by the brief of the groups suing over them.",
+   "url": "https://earthjustice.org/document/naacp-opposition-brief-to-xais-motion-for-interlocutory-appeal-and-stay-pending-appeal",
+   "said": "Amendment to Agreed Order, In re MZX Tech LLC, Miss. Comm'n Env't Quality, Order No. 7739-26 (Sept. 11, 2026) (scheduling turbines to remain on-site for nearly 24 months)"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-12-02: A frontier AI lab, which the sellers do not name, signed a 15-year power purchase agreement for phase one at Bryant Ranch in West Texas: Vistra develops and runs the 486 MW plant, Diamondback gives about 2,000 acres and commits the gas, and Helix invests alongside them.",
+   "url": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+   "said": "A leading frontier AI lab has executed definitive power agreements for phase one of the project. ... Under a 15-year power purchase agreement with the customer, Vistra will develop and operate the power solution and provide energy services to the campus. Diamondback has provided approximately 2,000 acres of surface on Bryant Ranch to site the power generation facilities and data center campus and has committed natural gas as fuel supply for power generation. Helix will invest alongside Vistra and Diamondback ... Together, the companies are delivering a phase-one 486-MW multi-technology energy solution"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"A frontier AI lab, which the sellers do not name, signed a 15-year power purchase agreement for phase one at Bryant Ranch in West Texas: Vistra develops and runs the 486 MW plant, Diamondback gives about 2,000 acres and commits the gas, and Helix invests alongside them.\" is still open as of 2026-12-02: The plant is to run as an island first, targeted from the fourth quarter of 2027; the customer would join the grid only once ERCOT's studies and the grid works are done and paid for.",
+   "url": "https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+   "said": "targeting to begin commercial operations in the fourth quarter of 2027, with power expected to ramp through the second quarter of 2028. ... With the first phase of the campus utilizing an islanded generation configuration ... The customer would only connect to the grid once all necessary ERCOT Batch Zero studies and grid upgrades have been completed and paid for"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-30: Solaris said its current and planned spending on power earns a mid to high teens percentage return on capital, and that it expects to spend USD 300 to 350 thousand a megawatt every five years on new engine cores.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Current + Planned Investments in Power at Mid-to-High Teens Return on Capital ... Maintenance capex of $300-350k/MW expected to be spent on engine core replacement every five years. Normalized over five years for an annual estimate."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Solaris said its current and planned spending on power earns a mid to high teens percentage return on capital, and that it expects to spend USD 300 to 350 thousand a megawatt every five years on new engine cores.\" is done, and nothing later changed it: The company's own claim and assumption in slides for investors, not an audited result.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Maintenance capex and cash taxes are illustrative assumptions."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-11-30: Solaris showed the loan on its Stateline plant, a USD 550 million facility, at a fixed cost of about 10% a year, against 6.375% on its own notes due 2031 and 7.00% on those due 2032.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Senior Unsecured Notes due 2031 6.375% 1,300 ... Senior Unsecured Notes due 2032 7.00% 1,250 ... Stateline Term Loan ($550mm) ~500 Fixed ~10%"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Solaris showed the loan on its Stateline plant, a USD 550 million facility, at a fixed cost of about 10% a year, against 6.375% on its own notes due 2031 and 7.00% on those due 2032.\" is done, and nothing later changed it: The slide shows the loan as if fully drawn, once the plant is fully deployed.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Reflects illustrative full deployment of the Stateline JV term loan facility."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Solaris signed a contract of about 640 MW with an affiliate of an investment-grade technology company for several U.S. sites, 10 years with a 5-year option; a customer that cancels owes 50% of the revenue left.\" is still open as of 2026-11-30: Solaris' slides put its first energization in the second half of 2026, with the ramp to full deployment to follow.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Contract D Contract C Hatchbo Stateline Power ... In Service Date 1H2027 (1) 2H2026 (1) 1H2027 (1) 2H2026 (1) ... Reflects initial expected energization with ramp to full project deployment expected to follow."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"SpaceX said COLOSSUS II is to be powered mainly by a gas plant of its own, with more grid power added over time that it pays the local utilities to build.\" was followed on 2026-08-17: SpaceXAI said the permanent plant is to be about 1.2 GW, that the temporary turbines in Mississippi leave in stages with none past July 2027, and that none is left in Tennessee.",
+   "url": "https://memphistn.gov/wp-content/uploads/2026/10/SpaceXAI-Memphis-Fact-Sheet-8.17.pdf",
+   "said": "All temporary turbines in Tennessee have been removed or converted to permanent turbines under a permit issued by the Shelby County Health Department. ... those will be removed in stages as the permanent plant comes on, with none remaining past July 2027. ... The permanent electrical plant, generating about 1.2 gigawatts, received its Prevention of Significant Deterioration permit from Mississippi on March 11, 2026"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-01-05: Vantage Data Centers and Liberty Energy agreed on up to 1 GW of on-site power within five years, with 400 MW of 2027 generation capacity reserved; Liberty would own and operate the plants.",
+   "url": "https://vantage-dc.com/news/vantage-data-centers-and-liberty-energy-announce-strategic-partnership/",
+   "said": "Upon commissioning, these power solutions will be owned and operated by Liberty Power Innovations (\"LPI\"), a Liberty Energy company ... Under the agreement, Vantage and LPI will partner to deliver up to one gigawatt (1GW) of power agreements between LPI and end-users of Vantage's data centers within the next five years, including a reservation of 400 megawatts (MW) of 2027 power generation capacity"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-04-13: Oracle contracted a first 1.2 GW of Bloom fuel cells for its US projects, under terms by which it intends to buy up to 2.8 GW; an earlier system was delivered in 55 days, more than a month early.",
+   "url": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+   "said": "Under a master services agreement, Oracle intends to procure up to 2.8 gigawatts (GW) of Bloom's fuel cell systems. As part of this agreement, an initial 1.2 GW of capacity has been contracted, with deployment underway and continuing into next year. Bloom's fuel cells will support Oracle projects in the U.S. ... Last year, Bloom Energy delivered a fully operational fuel cell system to Oracle in just 55 days-more than a month ahead of the anticipated"
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"The Ohio Power Siting Board said it approved a 120 MW gas plant of EdgeConneX's affiliate PowerConneX beside its data center in New Albany, Ohio, with no connection to the grid.\" was followed on 2026-12-24: Under construction since September 2025; EdgeConneX's page expected the first engines in September 2026 and all by February 2027, and does not say that any runs.",
+   "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center",
+   "said": "Construction started in September 2025 and is ongoing. Anticipate reaching commercial operations as early as September 2026, for the first engine set. Commercial operations will be fully reached for all engines by February 2027."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2025-11-20: The Ohio Power Siting Board certified EdgeConneX's second on-site gas plant at New Albany, Ohio, up to 216 MW, as the primary power of a data center on the same site.",
+   "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+   "said": "The facility will be sited on approximately 48.9 acres and have a maximum total generating capacity of up to 216 megawatts. The purpose of the facility is to provide power using natural gas fired equipment that will serve as a primary source of electricity to a data center on the same site. PowerConneX received its certificate authorizing construction of the project from the Ohio Power Sitting Board on November 20, 2025"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"The Ohio Power Siting Board certified EdgeConneX's second on-site gas plant at New Albany, Ohio, up to 216 MW, as the primary power of a data center on the same site.\" is still open as of 2026-12-24: Under construction since November 2025; first engines are expected in December 2026 at the earliest and all by June 2027 at the earliest.",
+   "url": "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+   "said": "Construction started in November 2025 and is ongoing. Anticipate reaching commercial operations for first engine set as early as December 2026. Full operations will be reached for all engines as early as June 2027."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-08-27: Mississippi's environmental commission had before it an agreed order under which xAI's unit MZX, which had run up to 69 temporary turbines at Southaven since mid-2025, must stop each by a set date and bring no more; the 41 permanent turbines were delayed.",
+   "url": "https://www.ms.gov/dfa/pmn/Home/DownloadAttachmentFile/608360f3-084a-4f1a-a529-341ebd81eea9",
+   "said": "MZX Tech LLC Order No. 7739 26 ... all mobile turbines ... must cease operations at the ... Beginning in mid-2025 than the retirement dates ... began operating up to 69 no addition mobile turbines may portable, temporary turbines ... with 41 permanent for the 14 SMT-130 turbines ... delayed."
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Oracle says its Abilene, Texas AI data center is connected directly to the ERCOT grid and that the GE Vernova gas turbines on the campus are for backup power.\" is still open as of 2026-12-24: Oracle says 75% of the site's capacity has been delivered, the rest to follow in later quarters.",
+   "url": "https://www.oracle.com/data-centers/",
+   "said": "Delivered 75% of total capacity with the remainder delivering in the subsequent quarters."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-12-24: Oracle says its Abilene, Texas AI data center is connected directly to the ERCOT grid and that the GE Vernova gas turbines on the campus are for backup power.",
+   "url": "https://www.oracle.com/data-centers/abilene/",
+   "said": "The Abilene AI data center connects directly to the ERCOT grid, allowing us to draw from the region's robust and growing supply of renewable energy ... To support grid stability, the Abilene campus uses GE Vernova's modern natural gas turbines for backup power."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-12-24: Oracle says its data center campus in Shackelford County, Texas, 10 buildings on 1,200 acres, will rely on its own on-site power system, a microgrid of reciprocating engines.",
+   "url": "https://www.oracle.com/data-centers/shackelford-county/",
+   "said": "The campus will rely on its own onsite power system, providing a steady and reliable source of electricity. The microgrid is built using ultra low emission, reciprocating engines. ... The campus will include 10 buildings on 1,200 acres"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Oracle says its data center campus in Shackelford County, Texas, 10 buildings on 1,200 acres, will rely on its own on-site power system, a microgrid of reciprocating engines.\" is still open as of 2026-12-24: The page speaks of the campus and its power in the future and gives no megawatts and no date.",
+   "url": "https://www.oracle.com/data-centers/shackelford-county/",
+   "said": "The campus will rely on its own onsite power system"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-09: OnePWR Solutions sold its power generation platform to a frontier AI lab for USD 3.4 billion, by the page of its adviser Piper Sandler, which names neither the lab nor the megawatts.",
+   "url": "https://www.pipersandler.com/investment-banking-transactions/onepwr-solutions-20260901",
+   "said": "OnePWR Solutions (CK Holdings Group, LLC) 09/26 | $3.4 Billion Piper Sandler served as exclusive financial advisor for OnePwr on its sale of its power generation platform to a frontier AI lab"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"OnePWR Solutions sold its power generation platform to a frontier AI lab for USD 3.4 billion, by the page of its adviser Piper Sandler, which names neither the lab nor the megawatts.\" is done, and nothing later changed it: The adviser lists the sale among its transactions of September 2026.",
+   "url": "https://www.pipersandler.com/investment-banking-transactions/onepwr-solutions-20260901",
+   "said": "Piper Sandler served as exclusive financial advisor for OnePwr on its sale of its power generation platform to a frontier AI lab"
+  },
+  {
+   "id": "e27",
+   "claim": "on 2026-07-01: National Grid Ventures agreed to invest USD 1.75 billion for 35% of Joulent, whose first project with Chevron is 2.67 GW of gas power for a Microsoft-operated campus in West Texas; the final investment decision was expected by the end of 2026 and first power in 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm",
+   "said": "National Grid Ventures (\"NGV\") has agreed to invest $1.75 billion to secure a 35% interest in Joulent LLC (\"Joulent\") ... in a 50/50 partnership with Chevron Corporation. Kilby is a 2.67 GW co-located power facility in West Texas that will provide dedicated electricity to a Microsoft-operated data centre campus under a 20-year power purchase agreement. ... it is targeting first power delivery in 2028. ... with the Final Investment Decision expected by the end of 2026."
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"National Grid Ventures agreed to invest USD 1.75 billion for 35% of Joulent, whose first project with Chevron is 2.67 GW of gas power for a Microsoft-operated campus in West Texas; the final investment decision was expected by the end of 2026 and first power in 2028.\" was followed on 2026-11-05: The USD 1,263 million at which National Grid carried the stake on 30 September is the money paid in so far, not a new valuation; up to USD 486 million more is promised.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1004315/000165495426009528/a8672b.htm",
+   "said": "At 30 September 2026, the investment was recognised at £952 million ($1,263 million), comprising the initial consideration paid on acquisition together with capital contributions funded to date. ... Accordingly, no fair value gain or loss has been recognised since acquisition. The Group has also committed to provide further capital contributions of up to £366 million ($486 million)"
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-10-25: NVIDIA's guarantees for other firms' sites and power stood at a maximum of USD 118.0 billion, USD 105.0 billion of it for SB Energy and USD 9.5 billion for power and systems. SB Energy's covers default by an OpenAI affiliate on leases of about 4.25 GW in Ohio.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "said": "SB Energy Corp. credit support guarantees 105.0 Power and systems credit support guarantees 9.5 Total $ 118.0 ... we entered into guarantees with SB Energy Corp., or SB Energy, capped at a total of $105 billion, to provide credit support ... on behalf of a customer, an affiliate of OpenAI Group PBC, or OpenAI, related to leases for approximately 4.25 gigawatts of IT load ... Campus in Pike County, Ohio. ... Our payment obligations under effective guarantees are triggered upon certain tenant defaults"
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"NVIDIA's guarantees for other firms' sites and power stood at a maximum of USD 118.0 billion, USD 105.0 billion of it for SB Energy and USD 9.5 billion for power and systems. SB Energy's covers default by an OpenAI affiliate on leases of about 4.25 GW in Ohio.\" is still open as of 2026-12-09: NVIDIA had paid nothing. Each SB Energy guarantee takes effect only when its lease starts, after the building and its power are finished; the first of nine phases was planned for NVIDIA's fiscal year 2029.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "said": "To date, we have not made any payments related to our guarantees. ... Each guarantee generally becomes effective upon commencement of the applicable lease, which cannot occur before ready-for-service conditions are satisfied. Those conditions relate to the completion and commissioning of the building and power infrastructure, which requires SB Energy to successfully finance the project. Guarantee amounts increase as each of the nine phases of data center construction is completed, the first of which is originally scheduled for fiscal year 2029."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2025-09-30: Williams agreed to invest about USD 3.1 billion in two more power projects under 10-year contracts, at a cost of about 5 times their yearly EBITDA, to be done in the first half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm",
+   "said": "Effective September 30, 2025, The Williams Companies, Inc. (the \"Company\") has agreed to invest approximately $3.1 billion in two additional power innovation projects ... The projects are anticipated to be completed in the first half of 2027, assuming timely receipt of permits. The projects are backed by 10-year, primarily fixed-price power purchase agreements ... The Company's build multiple for the projects is approximately 5x EBITDA."
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Williams agreed to invest about USD 3.1 billion in two more power projects under 10-year contracts, at a cost of about 5 times their yearly EBITDA, to be done in the first half of 2027.\" was followed on 2026-11-02: Both contracts now run 12.5 years and both plants are later: Apollo in Ohio, 490 MW, is due in the second half of 2027, and Aquila in Utah, 520 MW, in the second half of 2027 and the first half of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The Apollo project, in Ohio, has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and to provide 490 MW of capacity. The Aquila project, in Utah, also has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and the first half of 2028 and to provide 520 MW of capacity."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-07-13: Williams put the cost of its partners' equity in the five power projects at about 6.35%, the partners' target return, with no share for them in the long-term gain. Blackstone's credit arm gives 59% of the capital for 49% of the venture; its USD 4.4 billion share of growth spending puts the five at about USD 9.0 billion (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "Blackstone Credit & Insurance (\"BXCI\") provides 59% of expected Power Innovation JV project capital, excluding capitalized interest, in exchange for 49% ownership interest. The commitment includes $4.4 billion, representing 49% of expected total growth capital expenditures, and approximately $0.9 billion of additional consideration to Williams. ... $5.34B1 raised at ~6.35% cost of equity ... Partner has a target return of 6.35% with no participation in long-term upside",
+   "computed": [
+    {
+     "figure": "9.0",
+     "how": "4.4 / 49 * 100"
+    }
+   ]
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Williams put the cost of its partners' equity in the five power projects at about 6.35%, the partners' target return, with no share for them in the long-term gain. Blackstone's credit arm gives 59% of the capital for 49% of the venture; its USD 4.4 billion share of growth spending puts the five at about USD 9.0 billion (computed).\" is done, and nothing later changed it: Williams may buy the partner out after the seventh year; its illustration has the price falling from 2.3 times yearly EBITDA in year 8 to nothing in year 11.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "Buyout Option LTM EBITDA Multiple1 Partner Investment Balance Year 8 Year 9 Year 10 Year 11 2.3x 1.6x 0.8x 0.0x ... WMB's buyout right commences after the 7th anniversary of closing, expected to be July 2033."
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-09-30: TeraWulf's rents due on data center leases already begun rise from USD 141,925 thousand in 2029 to USD 146,183 thousand in 2030, a step of 3.0% (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+   "said": "commenced minimum operating lease payments expected to be received as of September 30, 2026, and thereafter (in thousands): Operating Lease Remainder of 2026 $ 21,162 2027 92,412 2028 129,972 2029 141,925 2030 146,183 Thereafter 906,481 $ 1,438,135",
+   "computed": [
+    {
+     "figure": "3.0",
+     "how": "(146,183 - 141,925) / 141,925 * 100"
+    }
+   ]
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"TeraWulf's rents due on data center leases already begun rise from USD 141,925 thousand in 2029 to USD 146,183 thousand in 2030, a step of 3.0% (computed).\" is done, and nothing later changed it: The report says its later leases to Fluidstack carry yearly or contractual rent steps too, without giving their size.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+   "said": "the Company will receive additional base rent per kilowatt of tenant critical power beginning on the applicable data hall commencement date, subject to annual escalation. ... leased to Fluidstack under a 25-year data center sublease with contractual rent escalators"
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-08-31: Applied Digital's table of the least rent due on its data center leases is level, USD 2,371,420 thousand in both fiscal 2030 and fiscal 2031, and leaves out variable rent increases, whose size it does not give.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+   "said": "Reimbursements of operating expenses and variable rent increases are excluded from the table below (in thousands): Minimum Contracted Payments FY27 $ 467,961 FY28 1,579,517 FY29 2,360,558 FY30 2,371,420 FY31 2,371,420 Thereafter 26,580,159 Total $ 35,731,035"
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"Applied Digital's table of the least rent due on its data center leases is level, USD 2,371,420 thousand in both fiscal 2030 and fiscal 2031, and leaves out variable rent increases, whose size it does not give.\" is done, and nothing later changed it: The table's least rents come to USD 35,731,035 thousand over the leases' lives.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+   "said": "Thereafter 26,580,159 Total $ 35,731,035"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-06-12: SpaceX said it brought online a first cluster of 130 MW of computing at COLOSSUS in 122 days in an old factory, one of 210 MW at COLOSSUS II in 91 days and a second of 220 MW in 64 days, against about two years for a new 100 MW datacenter. The clocks run to computing brought online, almost entirely on power it built on site; they do not time a power plant.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "At COLOSSUS, we brought online the first cluster of approximately 100,000 H100 processors, approximately 130 megawatts of compute power, in just 122 days, repurposing the shell of an existing factory. At COLOSSUS II, we brought online the first cluster of approximately 110,000 GB200 processors, approximately 210 megawatts of compute power, even faster in 91 days. As an illustrative comparison, an industry benchmark to bring online a 100 megawatt greenfield data center is approximately two years. ... we brought online the second cluster of 110,000 GB300 processors and 220 megawatts of compute power in 64 days ... COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-06-12: SpaceX said COLOSSUS II is to be powered mainly by a gas plant of its own, with more grid power added over time that it pays the local utilities to build.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "Going forward, COLOSSUS II is expected to be primarily powered by a dedicated natural gas power plant, supplemented over time by additional grid capacity that we are directly funding through our local utility partners."
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"SpaceX said it brought online a first cluster of 130 MW of computing at COLOSSUS in 122 days in an old factory, one of 210 MW at COLOSSUS II in 91 days and a second of 220 MW in 64 days, against about two years for a new 100 MW datacenter. The clocks run to computing brought online, almost entirely on power it built on site; they do not time a power plant.\" was followed on 2026-09-30: The computing installed in its datacenters had grown to 1.7 GW, from 0.6 GW a year before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+   "said": "As of (in gigawatts) September 30, 2026 September 30, 2025 Nameplate compute 1.7 0.6"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-08: Mississippi's environmental agency sent SpaceX's unit MZX notices alleging that it broke ground at three sites before it held the stormwater permit, with penalties sought of about USD 6.1 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+   "said": "In August 2026, the Mississippi Department of Environmental Quality (\"MDEQ\") issued notices of violation to MZX Tech LLC alleging that land-disturbing construction activities at sites occurred prior to coverage under Mississippi's Large Construction Stormwater General Permit. MDEQ is seeking civil penalties of up to $25,000 per day, with preliminary claimed exposure of approximately $6.1 million across three sites."
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Mississippi's environmental agency sent SpaceX's unit MZX notices alleging that it broke ground at three sites before it held the stormwater permit, with penalties sought of about USD 6.1 million.\" is still open as of 2026-10-22: The claim was still preliminary in SpaceX's report for the third quarter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+   "said": "with preliminary claimed exposure of approximately $6.1 million across three sites."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Oracle contracted a first 1.2 GW of Bloom fuel cells for its US projects, under terms by which it intends to buy up to 2.8 GW; an earlier system was delivered in 55 days, more than a month early.\" was followed on 2026-05-01: Oracle exercised the warrant that came with the deal and received Bloom shares worth USD 323.9 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "said": "On May 1, 2026 (the \"Exercise Date\"), Oracle completed a cashless exercise of the Warrant, resulting in the issuance of 1,905,433 shares of our common stock. ... the aggregate fair value of the shares issued upon exercise of the Warrant, including the incremental shares, was $323.9 million."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-10-28: ProPetro said its on-site gas power costs about USD 1.4 to 1.5 million a megawatt with the rest of the plant, and that it aims to earn the money back in four to six years, nearer four for oil, gas and midstream work because those contracts are shorter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "We continue to expect capital costs of approximately $1.4 million to $1.5 million per megawatt. That figure includes balance of plant and expected inflation over the life of the Caterpillar framework agreement ... We continue to target payback periods of four to six years, with oil and gas and midstream projects closer to four years given their generally shorter contract terms."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"ProPetro said its on-site gas power costs about USD 1.4 to 1.5 million a megawatt with the rest of the plant, and that it aims to earn the money back in four to six years, nearer four for oil, gas and midstream work because those contracts are shorter.\" is done, and nothing later changed it: The payback is a target; its power arm earned about USD 8 million of adjusted EBITDA in the third quarter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+   "said": "PROPWR generated approximately $8 million of Adjusted EBITDA in the third quarter"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Vantage Data Centers and Liberty Energy agreed on up to 1 GW of on-site power within five years, with 400 MW of 2027 generation capacity reserved; Liberty would own and operate the plants.\" was followed on 2026-01-28: Liberty called the 400 MW a firm reservation, with contracted payments in line with the return it expects under a power contract with an end user; the payments' size is not given.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000003/lbrt_123125.htm",
+   "said": "The agreement is anchored by a firm reservation of 400 megawatts (\"MW\") delivered during 2027, with a contracted payment structure that aligns with the expected returns under an ESA with end users"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-01-28: Liberty Energy reported a power reservation and a preliminary contract for 330 MW at another developer's data center in Texas; it settles the price terms, the recovery of costs and a termination payment if the final contract is not signed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000003/lbrt_123125.htm",
+   "said": "We also entered into a power reservation and preliminary ESA with another leading data center developer for a 330 MW data center expansion in Texas. ... The agreement defines the economic terms of the expected ESA as well as the construction schedule, cost recovery, and termination payment provisions in the event the final agreement is not executed"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Liberty Energy reported a power reservation and a preliminary contract for 330 MW at another developer's data center in Texas; it settles the price terms, the recovery of costs and a termination payment if the final contract is not signed.\" is still open as of 2026-01-28: The contract was preliminary; half was then expected online in the fourth quarter of 2027 and half in the second quarter of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000003/lbrt_123125.htm",
+   "said": "The project is currently expected to begin operations in two phases, with the first half online in Q4 2027 and the second half in Q2 2028."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-04-24: Solaris signed a contract of about 640 MW with an affiliate of an investment-grade technology company for several U.S. sites, 10 years with a 5-year option; a customer that cancels owes 50% of the revenue left.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+   "said": "The Customer C Agreement (as described below) provides approximately 640 MW of power capacity, including balance of plant equipment of transformers, batteries, switchgear, etc., to an affiliate of an investment-grade technology company, with deployments across multiple sites in the continental United States beginning in the second half of 2026. ... 10 + 5-year option Cancellation Terms ... 50% of remaining undiscounted revenue obligation ... On April 24, 2026, we entered into a Master Equipment Rental Agreement"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-04-01: Atlas Energy Solutions signed a 5-year power purchase agreement, with two 5-year options, for 120 MW of private generation with a subsidiary of an investment-grade technology infrastructure provider; it expects USD 50 to 55 million a year of adjusted free cash flow from it, about USD 0.42 to 0.46 million a megawatt (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526135688/aesi-ex99_1.htm",
+   "said": "Atlas Energy Solutions Announces Executed 5-Year Power Purchase Agreement for 120 Megawatts ... with a subsidiary of an investment-grade technology infrastructure provider. The PPA features an initial term of 5 years and two additional 5-year extension options. ... Atlas expects the deployment of these power assets to generate approximately $50 to 55 million of Adjusted Free Cash Flow(1) on an annualized basis.",
+   "computed": [
+    {
+     "figure": "0.42",
+     "how": "50 / 120"
+    },
+    {
+     "figure": "0.46",
+     "how": "55 / 120"
+    }
+   ]
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Atlas Energy Solutions signed a 5-year power purchase agreement, with two 5-year options, for 120 MW of private generation with a subsidiary of an investment-grade technology infrastructure provider; it expects USD 50 to 55 million a year of adjusted free cash flow from it, about USD 0.42 to 0.46 million a megawatt (computed).\" was followed on 2026-11-02: Atlas said the project, in Socorro, Texas, remained on track to come online at the end of the first quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526443818/aesi-ex99_1.htm",
+   "said": "Our first behind-the-meter project in Socorro, Texas, remains on track to come online at the end of the first quarter of next year"
+  },
+  {
+   "id": "e25",
+   "claim": "on 2026-11-19: SB Energy's draft prospectus says NVIDIA's USD 105 billion guarantee pays only if the OpenAI tenant is insolvent or leaves a payment default uncured, and that OpenAI must find another guarantor, rated A- or better, if NVIDIA does not cover the remaining 3.78 GW.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "NVIDIA has provided residual value guaranties of the OpenAI tenant's lease obligations at PORTS-Pike Technology Campus covering only the initial approximately 4.25 GW-IT at an aggregate guaranteed value of $105 billion, with an option, in NVIDIA's sole discretion, to guarantee the remaining 3.78 GW-IT. If NVIDIA does not provide such guaranties by a date certain, OpenAI is required to secure a replacement guarantor meeting or exceeding a credit rating for A- from Standard & Poor's (\"S&P\") or its equivalent from Moody's. The guaranty is triggered only upon specified tenant insolvency or an uncured monetary default under an applicable lease"
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"SB Energy's draft prospectus says NVIDIA's USD 105 billion guarantee pays only if the OpenAI tenant is insolvent or leaves a payment default uncured, and that OpenAI must find another guarantor, rated A- or better, if NVIDIA does not cover the remaining 3.78 GW.\" is done, and nothing later changed it: The guaranteed value falls on a set schedule over the 20-year leases.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "The guaranteed minimum value declines on a defined schedule over the 20-year leases."
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-11-19: SB Energy's draft prospectus says rent on its data center leases, mostly 15 to 20 years long and set as a yield on the building's cost, rises 2% to 3% a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Our data center leases are structured as long-term triple-net leases with initial terms generally of 15 to 20 years and renewal rights that may extend the total lease relationship ... under a yield-on-cost model with contractual escalators generally ranging from 2% to 3% per annum."
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"SB Energy's draft prospectus says rent on its data center leases, mostly 15 to 20 years long and set as a yield on the building's cost, rises 2% to 3% a year.\" is done, and nothing later changed it: The draft says the same of its rents in general: paid monthly in advance and rising by that much a year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "Rent is typically payable monthly in advance and escalates generally at 2% to 3% per annum."
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-01-04: An unregulated unit of AEP ordered solid oxide fuel cells for about USD 2.65 billion, without conditions, for a plant near Cheyenne, Wyoming, and agreed to sell all its output for 20 years to one unnamed investment grade customer. The filing gives no megawatts for the order, only that it is a substantial portion of an option on 900 MW; if the sale's conditions are not met, AEP is to be paid back all capital and costs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm",
+   "said": "a purchase agreement to acquire 100 MWs of solid oxide fuel cells with an option to purchase an additional 900 MWs. On January 4, 2026, an unregulated subsidiary of AEP executed (i) an unconditional purchase agreement to acquire a substantial portion of its option for solid oxide fuel cells ... for approximately $2.65 billion, and (ii) a 20 year offtake arrangement with a high investment grade third party customer for 100% of the output of the fuel cell generation facility expected to be located near Cheyenne, Wyoming. ... Should the conditions not be satisfied, AEP will be financially compensated for all capital and costs incurred."
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"An unregulated unit of AEP ordered solid oxide fuel cells for about USD 2.65 billion, without conditions, for a plant near Cheyenne, Wyoming, and agreed to sell all its output for 20 years to one unnamed investment grade customer. The filing gives no megawatts for the order, only that it is a substantial portion of an option on 900 MW; if the sale's conditions are not met, AEP is to be paid back all capital and costs.\" was followed on 2026-10-28: AEP's report for the third quarter of 2026 tells of the same order and sale, still without megawatts, and no longer names conditions; it does not say in words that they were met.",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm",
+   "said": "In January 2026, an unregulated subsidiary of AEP executed: (a) an unconditional purchase agreement to acquire a substantial portion of its 1 GW option for solid oxide fuel cells for the development and construction of a fuel cell generation facility for approximately $2.65 billion and (b) a 20 year offtake arrangement with a high investment grade third-party customer for 100% of the output"
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"The Texas environmental agency's staff advised that air permits be issued for the Kilby gas plant of Chevron's venture Energy Forge One, about 2,869 MW from 46 turbines (computed), 13 months after the application of October 2025.\" is still open as of 2026-12-16: The application was on the commissioners' agenda of 16 December 2026; no page of the agency that was opened records their vote.",
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/261216.pdf",
+   "said": "Docket No. 2026-1292-AIR. Consideration of the application by Energy Forge One, LLC for the initial authorization of Air Quality Permit No. 181895"
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-11-20: The Texas environmental agency's staff advised that air permits be issued for the Kilby gas plant of Chevron's venture Energy Forge One, about 2,869 MW from 46 turbines (computed), 13 months after the application of October 2025.",
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2026/2026-1292-air-info.pdf",
+   "said": "The proposed site operations consist of two (2) natural gas-fired combined cycle combustion turbines and 44 natural gas-fired simple cycle combustion turbines. The proposed Kilby Power Plant's nominal power generation capacity will be approximately 2,869 megawatts (MW) ... The Executive Director's preliminary determination is that the permits should be issued. ... Received Date October 17, 2025",
+   "computed": [
+    {
+     "figure": "46",
+     "how": "2 + 44"
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-08-05: The Texas environmental agency gave notice of its preliminary decision and draft permit for a power plant Crusoe asked in November 2025 to build at its Abilene data center.",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182126-napd-english.pdf",
+   "said": "NOTICE OF APPLICATION AND PRELIMINARY DECISION FOR AIR QUALITY PERMITS ... Crusoe Technologies LLC, 255 Fillmore Street, Denver, CO ... which would authorize construction of an electric power generation facility located at 615 Farm-to-Market Road 2404, Abilene, Taylor County, Texas 79601. ... This application was submitted to the TCEQ on November 7, 2025. ... The executive director has completed the technical review of the application and prepared a draft permit ... Notice Issuance Date: August 5, 2026"
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"The Texas environmental agency gave notice of its preliminary decision and draft permit for a power plant Crusoe asked in November 2025 to build at its Abilene data center.\" is still open as of 2026-12-24: The agency's page of pending permits still listed the application; neither it nor the notice gives the plant's megawatts.",
+   "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/airpermits-pendingpermit-apps",
+   "said": "CRUSOE ENERGY SYSTEMS LLC LONGHORN DATA CENTER 182126"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-02: Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler, with a 20-year term, first power in the fourth quarter of 2028 and phases through 2030. It now counts about USD 17 billion for over 5 GW of projects, at most about USD 3.4 million a megawatt (computed), and calls Argo's cost against its yearly earnings consistent with its earlier projects.",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "it has signed definitive agreements with an investment-grade hyperscaler to develop Project Argo, a 2.5-gigawatt power generation project in Texas. ... first power expected in fourth quarter 2028 and ramping in phases through 2030. ... The project includes constructing natural gas pipelines to supply on-site power generation ... Project Argo is supported by a 20-year contractual term upon completion of the final phase in 2030 and has an attractive build multiple consistent with prior Williams' power projects and targeted return on invested capital. With Project Argo, Williams is now investing approximately $17 billion to execute over 5 gigawatts of projects across its power business.",
+   "computed": [
+    {
+     "figure": "3.4",
+     "how": "17 * 1000 / (5 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler, with a 20-year term, first power in the fourth quarter of 2028 and phases through 2030. It now counts about USD 17 billion for over 5 GW of projects, at most about USD 3.4 million a megawatt (computed), and calls Argo's cost against its yearly earnings consistent with its earlier projects.\" is still open as of 2026-12-02: Signed; first power is expected in the fourth quarter of 2028.",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "first power expected in fourth quarter 2028"
+  }
+ ]
+}

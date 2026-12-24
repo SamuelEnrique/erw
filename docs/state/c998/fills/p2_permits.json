@@ -1,0 +1,839 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower p2_permits",
+ "day": "2026-12-24",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-01",
+   "what": "Texas' air agency aims to act on a standard air permit without public notice in 45 days, on one with notice in 150, on a new permit in 285 and on a federal major source permit in 365: goals, counted from the day an application is received.",
+   "kind": "record or published count",
+   "parties": "",
+   "law": "Texas air permit rules",
+   "rank": 1,
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/factsheets/permit-factsheet.pdf",
+   "title": "Air permitting fact sheet, RG-616",
+   "said": "Issuance days are determined from the receipt date to the final action date of a permitting project. ... Standard Permits (without Public Notice), Changes to 45 ... Standard Permits (with Public Notice) 150 ... New NSR Permits 285 ... Federal NSR (PSD, Nonattainment, 112g, Plant-wide 365 ... Note: All the listed issuance time frames are target goals.",
+   "publisher": "Texas Commission on Environmental Quality",
+   "state": {
+    "is": "final",
+    "date": "2026-01",
+    "what": "Texas' air agency aims to act on a standard air permit without public notice in 45 days, on one with notice in 150, on a new permit in 285 and on a federal major source permit in 365: goals, counted from the day an application is received.",
+    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/factsheets/permit-factsheet.pdf",
+    "said": "Issuance days are determined from the receipt date to the final action date of a permitting project. ... Standard Permits (without Public Notice), Changes to 45 ... Standard Permits (with Public Notice) 150 ... New NSR Permits 285 ... Federal NSR (PSD, Nonattainment, 112g, Plant-wide 365 ... Note: All the listed issuance time frames are target goals.",
+    "publisher": "Texas Commission on Environmental Quality"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08-01",
+   "what": "Texas received Fermi America's application for the major source air permit of Project Matador on 1 August 2025.",
+   "kind": "licence or permit",
+   "parties": "Fermi America; Texas Commission on Environmental Quality",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2025/2025-1898-air-rtc.pdf",
+   "title": "Response to comments, Docket 2025-1898-AIR",
+   "said": "The permit application was received on August 1, 2025, and declared administratively complete on August 05, 2025.",
+   "publisher": "Texas Commission on Environmental Quality",
+   "state": {
+    "is": "followed",
+    "date": "2026-02-25",
+    "what": "The commission issued the permits for the west campus on 25 February 2026, just under 7 months after it received the application.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+    "said": "February 25, 2026 order of the TCEQ that denied the petitioner's request for a contested-case hearing and issued Air Quality Permit Nos. 181009, PSDTX1670 and GHGPSDTX254 for the west campus of Project Matador",
+    "publisher": "Fermi Inc., filing with the SEC"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-10-17",
+   "what": "Texas received the application for the air permit of the Kilby gas plant, filed by Energy Forge One, on 17 October 2025.",
+   "kind": "licence or permit",
+   "parties": "Energy Forge One LLC; Texas Commission on Environmental Quality",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/backup/2026/2026-1292-air-rtc.pdf",
+   "title": "Response to comments, Docket 2026-1292-AIR",
+   "said": "The permit application was received on October 17, 2025, and declared administratively complete on October 24, 2025.",
+   "publisher": "Texas Commission on Environmental Quality",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-16",
+    "what": "It came before the commissioners on 16 December 2026, 14 months after it was received; no record of the vote was found on the agency's pages.",
+    "url": "https://www.tceq.texas.gov/downloads/agency/decisions/agendas/2026/261216.pdf",
+    "said": "Docket No. 2026-1292-AIR. Consideration of the application by Energy Forge One, LLC",
+    "publisher": "Texas Commission on Environmental Quality"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-01-22",
+   "what": "Texas issued a construction air permit, below the federal major source kind, for the gas turbines of the Longhorn datacenter near Abilene on 22 January 2025.",
+   "kind": "licence or permit",
+   "parties": "Abilene Data Center Campus Master Association; Texas Commission on Environmental Quality",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sob.pdf",
+   "title": "Statement of basis, permit O4721",
+   "said": "The Longhorn Data Center is located in Taylor County, Texas. ... The simple-cycle turbines will be fueled by pipeline-quality natural gas. ... New Source Review Authorization References Title 30 TAC Chapter 116 Permits, Special Permits, and Other Authorizations (Other Than Permits by Rule, PSD Permits, or NA Permits) ... Authorization No.: 177263 Issuance Date: 01/22/2025",
+   "publisher": "Texas Commission on Environmental Quality",
+   "state": {
+    "is": "still open",
+    "date": "2025-10-15",
+    "what": "The campus' separate federal operating permit was at the draft stage: its statement of basis is dated 15 October 2025.",
+    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sob.pdf",
+    "said": "Prepared on: October 15, 2025",
+    "publisher": "Texas Commission on Environmental Quality"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-07",
+   "what": "xAI's unit MZX Tech applied in July 2025 for the major source air permit of its Southaven gas turbine plant, by the notice of the groups that sued.",
+   "kind": "licence or permit",
+   "parties": "MZX Tech LLC; Mississippi Department of Environmental Quality",
+   "law": "",
+   "rank": 1,
+   "url": "https://earthjustice.org/document/60-day-notice-of-intent-to-sue-xai-southaven-mississippi",
+   "title": "60-day notice of intent to sue, Southaven",
+   "said": "MZX Tech LLC PSD Permit Application at 5-1 (July 2025)",
+   "publisher": "Earthjustice, for the NAACP",
+   "state": {
+    "is": "followed",
+    "date": "2026-03-11",
+    "what": "Mississippi's environmental agency lists the construction permit as issued on 11 March 2026, about 8 months after the application.",
+    "url": "https://opc.deq.state.ms.us/ai_info.aspx?ai=12592",
+    "said": "Air - Air-Construction PSD 0680-00119 03/11/2026",
+    "publisher": "Mississippi Department of Environmental Quality"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08-01",
+   "what": "xAI and its unit MZX Tech put gas turbines on the Southaven site between 1 August and 18 December 2025 without an air permit; Mississippi's agency had written that mobile turbines on site for less than 12 months are exempt.",
+   "kind": "construction, first operation or restart step",
+   "parties": "xAI; MZX Tech LLC; NAACP",
+   "law": "Clean Air Act",
+   "rank": 1,
+   "url": "https://earthjustice.org/document/xai-denied-motion-to-dismiss-pollution-case",
+   "title": "Order denying the motion to dismiss, 30 October 2026",
+   "said": "for less than twelve (12) months. Therefore, contingent upon the two (2) denoted criteria remaining valid, MDEQ acknowledges that the referenced turbines are exempt from permitting requirements ... X.AI and MZX Tech installed gas-fired combustion turbines at the Plant between August 1 and December 18, 2025.",
+   "publisher": "United States District Court, order kept by Earthjustice",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-30",
+    "what": "A federal court refused to dismiss the suit that calls the turbines unpermitted; it counts at least twenty-seven of them on site as of 7 April 2026.",
+    "url": "https://earthjustice.org/document/xai-denied-motion-to-dismiss-pollution-case",
+    "said": "As of April 7, 2026, there were at least twenty-seven gas-fired combustion turbines on site",
+    "publisher": "United States District Court, order kept by Earthjustice"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-01",
+   "what": "xAI's affiliate CTC Property applied in January 2025 for a synthetic minor air permit for its Memphis turbines, by the notice of the groups that sued.",
+   "kind": "licence or permit",
+   "parties": "CTC Property LLC; Shelby County Health Department",
+   "law": "",
+   "rank": 1,
+   "url": "https://earthjustice.org/document/60-day-notice-of-intent-to-sue-xai-southaven-mississippi",
+   "title": "60-day notice of intent to sue, Southaven",
+   "said": "CTC Property LLC, Synthetic Minor Operating Permit Application at 1-1 (Jan. 2025)",
+   "publisher": "Earthjustice, for the NAACP",
+   "state": {
+    "is": "followed",
+    "date": "2025-07-02",
+    "what": "The Shelby County Health Department said on 2 July 2025, about 6 months later, that it would grant a permit for 15 turbines; the environmental group that announced it says 35 had been installed without one.",
+    "url": "https://www.selc.org/press-release/memphis-health-leaders-grant-air-permit-for-xai-data-center/",
+    "said": "the Shelby County Health Department announced it would grant xAI's request for an air permit, allowing the company to run 15 polluting methane gas turbines ... it unlawfully installed 35 gas turbines at the facility without any permits",
+    "publisher": "Southern Environmental Law Center"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-17",
+   "what": "Monarch Cloud Campus applied on 17 April 2026 for West Virginia's air permit for an off-grid power plant to feed a dedicated datacenter campus.",
+   "kind": "licence or permit",
+   "parties": "Monarch Cloud Campus, LLC; West Virginia Department of Environmental Protection",
+   "law": "",
+   "rank": 1,
+   "url": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx",
+   "title": "Public comment period, Monarch Cloud Campus",
+   "said": "On April 17, 2026, Monarch Cloud Campus, LLC (MCC) applied to the West Virginia Department of Environmental Protection, Division of Air Quality (DAQ), for a permit to construct an off-grid electric power generation facility to support a dedicated data center campus",
+   "publisher": "West Virginia Department of Environmental Protection",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-24",
+    "what": "Read on 24 December 2026, the state's list links a final determination and a final permit for application R14-0042, so it took about 8 months at most; the page does not give the day of issue.",
+    "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx",
+    "said": "Permit Number: R14-0042 ... Final Permit Final Determination Response to Comments",
+    "publisher": "West Virginia Department of Environmental Protection"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-29",
+   "what": "West Virginia's air agency said Monarch's plant can meet the state and federal air rules and took written comments to 13 November 2026; the company told it to expect a start in April 2027.",
+   "kind": "licence or permit",
+   "parties": "Monarch Cloud Campus, LLC",
+   "law": "",
+   "rank": 1,
+   "url": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx",
+   "title": "Public comment period, Monarch Cloud Campus",
+   "said": "The DAQ determined that the proposed facility can meet applicable state and federal air quality requirements. ... MCC anticipates a facility startup date of April 2027.",
+   "publisher": "West Virginia Department of Environmental Protection",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-24",
+    "what": "Read on 24 December 2026, the state's list links a final determination and a final permit for the plant.",
+    "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx",
+    "said": "Permit Number: R14-0042 ... Final Permit Final Determination Response to Comments",
+    "publisher": "West Virginia Department of Environmental Protection"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-27",
+   "what": "The developer of Project Jupiter's fuel cell plant applied on 27 April 2026 for New Mexico's air permit, for 2,462 MW.",
+   "kind": "licence or permit",
+   "parties": "YGI; New Mexico Environment Department",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-10-19-AQB-26-57-YGI-Resp-to-NEE-2026-10-14-MTD-App-w-Exs-filed-1.pdf",
+   "title": "Applicant's response, AQB 26-57",
+   "said": "YGI filed Application No. 10883 on April 27, 2026. The Application is for a microgrid powered by fuel cells capable of producing 2,462 megawatts of electricity.",
+   "publisher": "New Mexico Environment Department docket, filing of the applicant",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The air permit was still pending on 21 December 2026, almost 8 months after the application.",
+    "url": "https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-12-21-AQB-26-57-NMEDs-Ntc-of-No-Supp-to-AR-filed.pdf",
+    "said": "The Administrative Record is not static or self-generating; it continues to develop as the Bureau completes its review ... administrative public hearing on the pending air quality permit",
+    "publisher": "New Mexico Environment Department"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-09-18",
+   "what": "Ohio's siting board approved Socrates North, a 200 MW gas plant beside a datacenter in New Albany with no tie to the grid. This is the siting approval, not the air permit.",
+   "kind": "licence or permit",
+   "parties": "Will-Power OH, LLC",
+   "law": "Ohio power siting",
+   "rank": 2,
+   "url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/3f348f9",
+   "title": "OPSB authorizes construction of Licking County power plant",
+   "said": "The Ohio Power Siting Board (OPSB) approved the construction of a 200 megawatt (MW) natural gas fired electric generation facility in the city of New Albany and Licking County. The Socrates North Power Generation Facility will operate “behind-the-meter” to serve the electric load of an adjacent data center and will not be physically connected to the electric power grid. ... searching case 25-188-EL-BGN",
+   "publisher": "Ohio Power Siting Board",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-02",
+    "what": "Socrates North was still being built and due in service later in the fourth quarter of 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "Socrates North remains under construction and is expected to be placed into service later in the fourth quarter of 2026.",
+    "publisher": "Williams, filing with the SEC"
+   }
+  },
+  {
+   "gap": "Williams' unit Will-Power UT asked Utah to approve the first contract filed",
+   "date": "2026-03-24",
+   "what": "Williams' unit Will-Power UT asked Utah to approve the first contract filed under its law on closed private generation, for Project Aquila, which will have no link to the utility's grid and no backup from it.",
+   "kind": "licence or permit",
+   "parties": "Will-Power UT; Public Service Commission of Utah",
+   "law": "Utah SB 132 (2025)",
+   "rank": 1,
+   "url": "https://pscdocs.utah.gov/electric/26docs/26266001/345263AmndAplctn5-7-2026.pdf",
+   "title": "Amended application, Docket 26-2660-01",
+   "said": "On March 24, 2026, in compliance with R746-318-201 and R746-318-601, Will-Power filed the closed private generation contract ... Project Aquila is not connected to and operates independently from the transmission system of any qualified electric utility ... Rocky Mountain Power will not provide backup power in the event of an outage. ... As the first party to file a closed private generation contract",
+   "publisher": "Public Service Commission of Utah docket, filing of the applicant",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-24",
+    "what": "The state's advocate, 8 months after the filing, reminded the commission that the law asks for a limited and expedited review; no order was found by 24 December 2026.",
+    "url": "https://pscdocs.utah.gov/electric/26docs/26266001/348127DPUIntlCmnts11-24-2026.pdf",
+    "said": "limited and expedited review",
+    "publisher": "Utah Division of Public Utilities"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08-14",
+   "what": "Ohio lets a large power customer own its plant or be fed by a third party's plant on its own or adjoining land, over wires that do not use the utility's system.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "Ohio Revised Code 4928.73",
+   "rank": 1,
+   "url": "https://codes.ohio.gov/ohio-revised-code/section-4928.73",
+   "title": "Section 4928.73, mercantile customer self-power system",
+   "said": "Deliver electricity to the mercantile customer member's side of the electric meter without the use of an electric distribution utility's ... Land adjacent to a mercantile customer member ... The mercantile customer self-power system may be owned or operated by a mercantile customer member, group of mercantile customer members, or an entity that is not a mercantile customer member.",
+   "publisher": "State of Ohio, Revised Code",
+   "state": {
+    "is": "final",
+    "date": "2025-08-14",
+    "what": "Ohio lets a large power customer own its plant or be fed by a third party's plant on its own or adjoining land, over wires that do not use the utility's system.",
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-4928.73",
+    "said": "Deliver electricity to the mercantile customer member's side of the electric meter without the use of an electric distribution utility's ... Land adjacent to a mercantile customer member ... The mercantile customer self-power system may be owned or operated by a mercantile customer member, group of mercantile customer members, or an entity that is not a mercantile customer member.",
+    "publisher": "State of Ohio, Revised Code"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-07-01",
+   "what": "New Mexico lets a person in the state take its power from a qualified microgrid of at least twenty megawatts that can run apart from the grid, provided it also signs a service agreement with the public utility; by 2045 what the microgrid sells must be net-zero carbon.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "New Mexico HB 93 (2025)",
+   "rank": 1,
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0093.pdf",
+   "title": "House Bill 93, final version",
+   "said": "Persons located within the state may receive 13 electricity service using a qualified microgrid ... provided that the 16 person and the electric public utility enter into an electric 17 service agreement. ... By 2045, all of the 11 energy that a qualified microgrid generates and sells shall 12 be from net-zero carbon resources. ... not less than twenty 15 megawatts; and 16 (c) is capable of operating 17 independently and disconnected from the grid ... July 1, 2025",
+   "publisher": "New Mexico Legislature",
+   "state": {
+    "is": "final",
+    "date": "2025-07-01",
+    "what": "New Mexico lets a person in the state take its power from a qualified microgrid of at least twenty megawatts that can run apart from the grid, provided it also signs a service agreement with the public utility; by 2045 what the microgrid sells must be net-zero carbon.",
+    "url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0093.pdf",
+    "said": "Persons located within the state may receive 13 electricity service using a qualified microgrid ... provided that the 16 person and the electric public utility enter into an electric 17 service agreement. ... By 2045, all of the 11 energy that a qualified microgrid generates and sells shall 12 be from net-zero carbon resources. ... not less than twenty 15 megawatts; and 16 (c) is capable of operating 17 independently and disconnected from the grid ... July 1, 2025",
+    "publisher": "New Mexico Legislature"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-05-07",
+   "what": "Utah, by a law in effect since 7 May 2025, lets a large load customer buy all its power from a private plant with no tie to the grid that serves at least 100 MW, and frees that seller from regulation as a public utility.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "Utah SB 132 (2025)",
+   "rank": 1,
+   "url": "https://le.utah.gov/~2025/bills/sbillenr/SB0132.pdf",
+   "title": "S.B. 132, enrolled",
+   "said": "(a) is not connected to and operates independently from the transmission system ... (b) serves one or more customers with a minimum cumulative electrical demand of 100 64 megawatts ... A large load customer may enter into a private generation contract for all needed electric 446 services from a large-scale generation provider through a closed private generation 447 system ... are exempt from commission oversight or regulation as a public utility ... This bill takes effect on May 7, 2025.",
+   "publisher": "Utah State Legislature",
+   "state": {
+    "is": "final",
+    "date": "2025-05-07",
+    "what": "Utah, by a law in effect since 7 May 2025, lets a large load customer buy all its power from a private plant with no tie to the grid that serves at least 100 MW, and frees that seller from regulation as a public utility.",
+    "url": "https://le.utah.gov/~2025/bills/sbillenr/SB0132.pdf",
+    "said": "(a) is not connected to and operates independently from the transmission system ... (b) serves one or more customers with a minimum cumulative electrical demand of 100 64 megawatts ... A large load customer may enter into a private generation contract for all needed electric 446 services from a large-scale generation provider through a closed private generation 447 system ... are exempt from commission oversight or regulation as a public utility ... This bill takes effect on May 7, 2025.",
+    "publisher": "Utah State Legislature"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-01",
+   "what": "Texas does not count as an electric utility a firm that rents or runs on-site generators for a customer still waiting for enough grid power, as long as the power is used on the site, is not resold and the machines have no tie to the grid.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "16 TAC 25.5",
+   "rank": 1,
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.5/25.5.pdf",
+   "title": "Rule 25.5, definitions",
+   "said": "is used on a site of the third party until the third party is able to obtain sufficient electricity service; (B) produces electricity on site to be consumed by the third party and not resold; and (C) does not interconnect with the electric transmission or distribution system. ... is an electric generation equipment lessor or operator; or",
+   "publisher": "Public Utility Commission of Texas",
+   "state": {
+    "is": "final",
+    "date": "2026-01-01",
+    "what": "Texas does not count as an electric utility a firm that rents or runs on-site generators for a customer still waiting for enough grid power, as long as the power is used on the site, is not resold and the machines have no tie to the grid.",
+    "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.5/25.5.pdf",
+    "said": "is used on a site of the third party until the third party is able to obtain sufficient electricity service; (B) produces electricity on site to be consumed by the third party and not resold; and (C) does not interconnect with the electric transmission or distribution system. ... is an electric generation equipment lessor or operator; or",
+    "publisher": "Public Utility Commission of Texas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Wyoming's statute exempts a power plant from utility regulation when it serves its owner or the owner's tenants, but not for sale to others, nor for metered or other direct sales to those tenants.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "Wyoming Statutes 37-1-101",
+   "rank": 2,
+   "url": "https://wyoleg.gov/statutes/compress/title37.pdf",
+   "title": "Title 37, compiled",
+   "said": "for the sole use of a producer or other person, or for the use of tenants of a producer or other person and not for sale to others. Such exemptions shall not apply to metered or other direct sales of a utility commodity by a producer or other person to his tenants",
+   "publisher": "Wyoming Legislature",
+   "state": {
+    "is": "still open",
+    "date": "2026-08-27",
+    "what": "A draft for the 2027 session, not approved for introduction, would exempt a producer that serves only one customer of at least 25 megawatts.",
+    "url": "https://wyoleg.gov/InterimCommittee/2026/09-2026082727LSO-0023v0.5.pdf",
+    "said": "Any electricity producer that 12 exclusively serves: 13 14 (1) One (1) customer with electric 15 demand of not less than twenty-five (25)_megawatts",
+    "publisher": "Wyoming Legislature"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-18",
+   "what": "A Louisiana bill to say that a private power network for its own users is not a public utility was returned to the Senate calendar on 18 May 2026 and did not pass.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "Louisiana SB 490 (2026)",
+   "rank": 2,
+   "url": "https://legis.la.gov/legis/BillInfo.aspx?&i=251481",
+   "title": "SB 490 of 2026, bill page",
+   "said": "Provides for private use electrical networks. (gov sig) Current Status: Subject to call - Senate final passage ... 05/18 S 39 Read by title and returned to the Calendar, subject to call.",
+   "publisher": "Louisiana State Legislature",
+   "state": {
+    "is": "final",
+    "date": "2026-05-18",
+    "what": "The bill page still shows it as subject to call before final passage in the Senate.",
+    "url": "https://legis.la.gov/legis/BillInfo.aspx?&i=251481",
+    "said": "Subject to call - Senate final passage",
+    "publisher": "Louisiana State Legislature"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-05-08",
+   "what": "Oklahoma's legislature gave final passage to Senate Bill 480, which lets private industry build and run its own power plants behind the meter.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "Oklahoma SB 480 (2025)",
+   "rank": 2,
+   "url": "https://www.okhouse.gov/posts/news-20250508_7",
+   "title": "House release, 8 May 2025",
+   "said": "has secured final passage of Senate Bill 480, legislation that allows private industry to develop and manage their own power solutions \"behind the meter\".",
+   "publisher": "Oklahoma House of Representatives",
+   "state": {
+    "is": "still open",
+    "date": "2025-05-08",
+    "what": "It was on its way to the governor that day; whether he signed it was not found on a page we may read.",
+    "url": "https://www.okhouse.gov/posts/news-20250508_7",
+    "said": "Behind the Meter Legislation Heads to Governor's Desk",
+    "publisher": "Oklahoma House of Representatives"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Oklahoma's commission says its new ratepayer act for users of 75 megawatts or more leaves out those that build generation for behind-the-meter projects.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "Oklahoma Data Center Customer Ratepayer Protection Act",
+   "rank": 2,
+   "url": "https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/data-center-customer-ratepayer-protection-act.html",
+   "title": "Data Center Customer Ratepayer Protection Act page",
+   "said": "that contract with an electric supplier to add seventy-five (75) megawatts or greater electric load ... It does not include residential, commercial, agricultural, or industrial ratepayers, or those entities that build generation for behind-the-meter projects.",
+   "publisher": "Oklahoma Corporation Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Oklahoma's commission says its new ratepayer act for users of 75 megawatts or more leaves out those that build generation for behind-the-meter projects.",
+    "url": "https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/data-center-customer-ratepayer-protection-act.html",
+    "said": "that contract with an electric supplier to add seventy-five (75) megawatts or greater electric load ... It does not include residential, commercial, agricultural, or industrial ratepayers, or those entities that build generation for behind-the-meter projects.",
+    "publisher": "Oklahoma Corporation Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Pennsylvania's code counts as a public utility whoever makes or furnishes power to or for the public for pay, and leaves out one that serves only itself.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "66 Pa.C.S. 102",
+   "rank": 2,
+   "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/66/00.001.002.000..HTM",
+   "title": "66 Pa.C.S. 102, definitions",
+   "said": "Producing, generating, transmitting, distributing or furnishing natural or artificial gas, electricity, or steam for the production of light, heat, or power to or for the public for compensation. ... The term does not include: (i) Any person or corporation, not otherwise a public utility, who or which furnishes service only to himself or itself.",
+   "publisher": "Pennsylvania General Assembly",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Pennsylvania's code counts as a public utility whoever makes or furnishes power to or for the public for pay, and leaves out one that serves only itself.",
+    "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/66/00.001.002.000..HTM",
+    "said": "Producing, generating, transmitting, distributing or furnishing natural or artificial gas, electricity, or steam for the production of light, heat, or power to or for the public for compensation. ... The term does not include: (i) Any person or corporation, not otherwise a public utility, who or which furnishes service only to himself or itself.",
+    "publisher": "Pennsylvania General Assembly"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Mississippi's code, as a bill of 2026 prints it, leaves out of public utility regulation one that furnishes power only to itself, its employees or its tenants, if it is not resold to them by the meter.",
+   "kind": "law, tax guidance or tariff",
+   "parties": "",
+   "law": "Mississippi Code 77-3-3",
+   "rank": 2,
+   "url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2001-2099/SB2059IN.htm",
+   "title": "Senate Bill 2059 (2026), printing Section 77-3-3",
+   "said": "The term \"public utility\" shall not include any person not otherwise a public utility, who provides or furnishes the services or commodity described in this paragraph only to himself, his employees or tenants as an incident of such employee service or tenancy, if such services are not sold or resold to such tenants or employees on a metered or consumption basis",
+   "publisher": "Mississippi Legislature",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Mississippi's code, as a bill of 2026 prints it, leaves out of public utility regulation one that furnishes power only to itself, its employees or its tenants, if it is not resold to them by the meter.",
+    "url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2001-2099/SB2059IN.htm",
+    "said": "The term \"public utility\" shall not include any person not otherwise a public utility, who provides or furnishes the services or commodity described in this paragraph only to himself, his employees or tenants as an incident of such employee service or tenancy, if such services are not sold or resold to such tenants or employees on a metered or consumption basis",
+    "publisher": "Mississippi Legislature"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-05-05",
+   "what": "Williams first planned to place its two Socrates plants in Ohio, 400 MW of committed power, into service in the second half of 2026.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Williams; Will-Power OH, LLC",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000102/wmb-20250331.htm",
+   "title": "Form 10-Q for the first quarter of 2025",
+   "said": "which is expected to provide a combined 400 megawatts of committed onsite power generation capacity to the customer. ... Williams plans to place the project into service in the second half of 2026, assuming timely receipt of permits.",
+   "publisher": "Williams, filing with the SEC",
+   "state": {
+    "is": "followed",
+    "date": "2026-07",
+    "what": "Socrates South was placed into service in late July 2026, inside the first plan.",
+    "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+    "said": "Socrates South was placed into service in late July 2026.",
+    "publisher": "Williams, filing with the SEC"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08",
+   "what": "Williams' fact sheet of August 2025 aimed for both Socrates North and Socrates South to be in service in the third quarter of 2026.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Williams",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.williams.com/wp-content/uploads/sites/8/2025/08/1355-Socrates-North-Fact-Sheet_v6.pdf",
+   "title": "Socrates North and South fact sheet",
+   "said": "once approved the project's target in-service date Minimize Environmental is planned for the third quarter of 2026.",
+   "publisher": "Williams",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-24",
+    "what": "Its project page now aims Socrates North at the fourth quarter of 2026, one quarter later, and keeps Socrates South in the third.",
+    "url": "https://www.williams.com/expansion-project/socrates-power-solution-facilities/",
+    "said": "Q4 2026 – Target In-Service Date ... Q3 2026 – Target In-Service Date",
+    "publisher": "Williams"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-10-01",
+   "what": "Fermi America's share prospectus planned at least 1.1 GW of power running at Project Matador by the end of 2026.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Fermi America",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390025094424/ea0252333-11.htm",
+   "title": "Prospectus, Form 424B4",
+   "said": "We are planning to deliver at least 1.1 GW of operational capacity by the end of 2026",
+   "publisher": "Fermi Inc., filing with the SEC",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-12",
+    "what": "Its slides of November 2026 plan 600 MW of its own power at the end of 2027, a year later and about half as much.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-2.htm",
+    "said": "Fermi Power is total sellable power at year end ... 2027 Fermi Power · 600 MW",
+    "publisher": "Fermi Inc., filing with the SEC"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-09-08",
+   "what": "Nebius told investors that the computing Microsoft bought at Vineland, New Jersey, would be put in place in several tranches during 2025 and 2026.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Nebius; Microsoft; DataOne",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm",
+   "title": "Form 6-K, 8 September 2025",
+   "said": "The GPU Services will be deployed in several tranches during 2025 and 2026.",
+   "publisher": "Nebius Group, filing with the SEC",
+   "state": {
+    "is": "followed",
+    "date": "2026-11",
+    "what": "The rest is now due in the second quarter of 2027: DataOne began to retire temporary generators ahead of the move to permanent power, and that reset the schedule.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+    "said": "we now expect to have delivered more than half of the capacity contracted with Microsoft by the end of the year, with the remaining tranches now scheduled for 2Q27. In late Q3, DataOne started to retire some of the site’s temporary generation ahead of the move to permanent power. That decision reset the schedule for the remaining tranches.",
+    "publisher": "Nebius Group, filing with the SEC"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-10-30",
+   "what": "Crusoe said Blue Energy would supply a campus in Calhoun County, Texas, as early as 2028 with gas, and with nuclear power by 2031.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Crusoe; Blue Energy",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.crusoe.ai/resources/newsroom/blue-energy-and-crusoe-partner-to-develop-nuclear-powered-ai-data-center",
+   "title": "Blue Energy and Crusoe partner to develop nuclear-powered AI data center",
+   "said": "supplying power to a Crusoe-developed AI factory campus as early as 2028, transitioning to expected nuclear generation by 2031. The 1,600-acre Crusoe campus located in Calhoun County",
+   "publisher": "Crusoe",
+   "state": {
+    "is": "followed",
+    "date": "2026-08-13",
+    "what": "Blue Energy, whose plant it is, put about 1 gigawatt of gas power for a nearby data center in 2030 and reactors from 2032.",
+    "url": "https://www.blueenergy.co/news/project-acceleration-agreement-with-ge-vernova-hitachi",
+    "said": "approximately 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032",
+    "publisher": "Blue Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-13",
+   "what": "Blue Energy said its first Texas project would give about 1 gigawatt from two gas turbines in 2030 and 1.5 gigawatts more from small reactors from 2032.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Blue Energy; GE Vernova",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.blueenergy.co/news/project-acceleration-agreement-with-ge-vernova-hitachi",
+   "title": "Project acceleration agreement with GE Vernova Hitachi",
+   "said": "approximately 1 gigawatt of power using two GE Vernova gas turbines in 2030 and then add another 1.5 gigawatts of power from up to five GE Vernova Hitachi SMRs beginning in 2032",
+   "publisher": "Blue Energy",
+   "state": {
+    "is": "followed",
+    "date": "2026-12-17",
+    "what": "Four months later it said first gas power in 2028 and first nuclear power in 2030, so its own pages disagree by two years.",
+    "url": "https://www.blueenergy.co/news/blue-energy-becomes-first-gas-to-nuclear-platform-accepted-into-institute-of-nuclear-power-operations",
+    "said": "First gas power is expected in 2028 and first nuclear power in 2030.",
+    "publisher": "Blue Energy"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-10-29",
+   "what": "ProPetro won a long contract to commit about 60 megawatts to a hyperscaler's data center in the Midwest, its first for a datacenter.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "ProPetro",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024725000143/ex9916aearningsreleaseth.htm",
+   "title": "Third quarter 2025 results",
+   "said": "we secured a long-term contract to commit approximately 60 megawatts to support a hyperscaler’s data center in the Midwest region of the United States, marking our entry into the data center power market",
+   "publisher": "ProPetro, filing with the SEC",
+   "state": {
+    "is": "followed",
+    "date": "2026-10-28",
+    "what": "A year later it said that first datacenter deployment is live and operating, and that timelines on the next deals have lengthened.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit993-3q26earningsc.htm",
+    "said": "our first data center deployment, which is live and operating today in the U.S. Midwest ... As we have noted previously, timelines have extended",
+    "publisher": "ProPetro, filing with the SEC"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Solaris said none of the leases from its Stateline venture to MZX Tech had begun by 30 September 2026, so no lease revenue was booked.",
+   "kind": "record or published count",
+   "parties": "Solaris; MZX Tech LLC",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Form 10-Q for the third quarter of 2026",
+   "said": "Stateline was formed to provide off-grid power generation pursuant to a long-term equipment lease arrangement with MZX Tech LLC (“MZX”). ... Each lease with MZX commences on the date the underlying equipment is made available for use by MZX. As of September 30, 2026, no leases had commenced, and therefore no lease revenue was recognized",
+   "publisher": "Solaris Energy Infrastructure, filing with the SEC",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-30",
+    "what": "Its slides of 30 November 2026 give the in-service date of the first power by half year, with the ramp to full project to follow.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "Reflects initial expected energization with ramp to full project deployment expected to follow.",
+    "publisher": "Solaris Energy Infrastructure"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-16",
+   "what": "Nscale announced a letter of intent with Microsoft for up to 1.35 GW of AI computing at its Monarch campus in West Virginia, to come in tranches from late 2027, on two gigawatts of Caterpillar gas engines by the first half of 2028.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Nscale; Microsoft; Caterpillar",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory",
+   "title": "Nscale West Virginia AI factory",
+   "said": "Nscale has signed a letter of intent with Microsoft to provide 1.35 gigawatts of AI compute capacity ... The deployment will be delivered across multiple tranches beginning in late 2027 ... Nscale will deploy Caterpillar G3500 series natural gas generator sets at sufficient scale to achieve two gigawatts of power generation by the first half of 2028",
+   "publisher": "Nscale",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-24",
+    "what": "Nscale's site, read on 24 December 2026, still aims at delivery by early 2028 and says nothing of a pause.",
+    "url": "https://www.nscale.com/ai-infrastructure",
+    "said": "Phase 1 is engineered to host 1.35GW of AI computing capacity, with delivery targeted by early 2028.",
+    "publisher": "Nscale"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-14",
+   "what": "West Virginia's environmental agency ordered Monarch to stop land-disturbing work in one drainage area where building had begun before the sediment controls were in place.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "parties": "Monarch Cloud Campus, LLC",
+   "law": "",
+   "rank": 2,
+   "url": "https://dep.wv.gov/news/Pages/WVDEP-Issues-Enforcement-Order-Following-Stormwater-Violations-at-Monarch-Cloud-Campus-Construction-Site.aspx",
+   "title": "Enforcement order, Monarch Cloud Campus",
+   "said": "requires the company to immediately stop land-disturbing work in a separate drainage area of the project where construction began before the required sediment control structures were installed",
+   "publisher": "West Virginia Department of Environmental Protection",
+   "state": {
+    "is": "final",
+    "date": "2026-07-14",
+    "what": "West Virginia's environmental agency ordered Monarch to stop land-disturbing work in one drainage area where building had begun before the sediment controls were in place.",
+    "url": "https://dep.wv.gov/news/Pages/WVDEP-Issues-Enforcement-Order-Following-Stormwater-Violations-at-Monarch-Cloud-Campus-Construction-Site.aspx",
+    "said": "requires the company to immediately stop land-disturbing work in a separate drainage area of the project where construction began before the required sediment control structures were installed",
+    "publisher": "West Virginia Department of Environmental Protection"
+   }
+  },
+  {
+   "gap": "The developer of Project Jupiter's fuel cell plant in New Mexico offered the state an enforceable cap",
+   "date": "2026-10-14",
+   "what": "The developer of Project Jupiter's fuel cell plant in New Mexico offered the state an enforceable cap of 1,600 MW on what the plant may generate, while it still plans to build all 2,462 MW: 1.54 MW installed for each MW it may run (computed).",
+   "kind": "licence or permit",
+   "parties": "YGI",
+   "law": "",
+   "rank": 1,
+   "url": "https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-10-19-AQB-26-57-YGI-Resp-to-NEE-2026-10-14-MTD-App-w-Exs-filed-1.pdf",
+   "title": "Applicant's response, AQB 26-57",
+   "said": "YGI submitted refined modeling and application components on October 14-16, 2026. ... YGI will accept an enforceable 1,600 MW cap on microgrid generation ... YGI plans to construct the full permitted capacity of 2,462 MW, but under this refined design will limit operations such that total operating capacity never exceeds 1,600 MW",
+   "publisher": "New Mexico Environment Department docket, filing of the applicant",
+   "computed": [
+    {
+     "figure": "1.54",
+     "how": "2462 / 1600"
+    }
+   ],
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The air permit was still pending on 21 December 2026.",
+    "url": "https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-12-21-AQB-26-57-NMEDs-Ntc-of-No-Supp-to-AR-filed.pdf",
+    "said": "The Administrative Record is not static or self-generating; it continues to develop as the Bureau completes its review ... administrative public hearing on the pending air quality permit",
+    "publisher": "New Mexico Environment Department"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-27",
+   "what": "Crusoe's new Abilene campus for Microsoft plans a 900 MW plant for two buildings of 336 MW of critical computing load each: 1.34 MW of plant for each MW of computing (computed). The 336 count critical computing load, not the whole site.",
+   "kind": "record or published count",
+   "parties": "Crusoe; Microsoft",
+   "law": "",
+   "rank": 1,
+   "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+   "title": "Crusoe announces new 900 MW AI factory campus",
+   "said": "The 900MW on-site power plant provides dedicated energy ... Each of the two new buildings is designed to deliver 336 MW of critical IT load",
+   "publisher": "Crusoe",
+   "computed": [
+    {
+     "figure": "1.34",
+     "how": "900 / (336 + 336)"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-03-27",
+    "what": "Crusoe's new Abilene campus for Microsoft plans a 900 MW plant for two buildings of 336 MW of critical computing load each: 1.34 MW of plant for each MW of computing (computed). The 336 count critical computing load, not the whole site.",
+    "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+    "said": "The 900MW on-site power plant provides dedicated energy ... Each of the two new buildings is designed to deliver 336 MW of critical IT load",
+    "publisher": "Crusoe",
+    "computed": [
+     {
+      "figure": "1.34",
+      "how": "900 / (336 + 336)"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-16",
+   "what": "Nscale's Monarch plan sets two gigawatts of gas engines against up to 1.35 GW of AI computing.",
+   "kind": "record or published count",
+   "parties": "Nscale",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory",
+   "title": "Nscale West Virginia AI factory",
+   "said": "Letter of Intent with Microsoft for up to 1.35GW of AI Compute ... Nscale will deploy Caterpillar G3500 series natural gas generator sets at sufficient scale to achieve two gigawatts of power generation by the first half of 2028",
+   "publisher": "Nscale",
+   "state": {
+    "is": "final",
+    "date": "2026-03-16",
+    "what": "Nscale's Monarch plan sets two gigawatts of gas engines against up to 1.35 GW of AI computing.",
+    "url": "https://www.nscale.com/press-releases/nscale-west-virginia-ai-factory",
+    "said": "Letter of Intent with Microsoft for up to 1.35GW of AI Compute ... Nscale will deploy Caterpillar G3500 series natural gas generator sets at sufficient scale to achieve two gigawatts of power generation by the first half of 2028",
+    "publisher": "Nscale"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Pacifico's GW Ranch page sets up to 7.65 GW of permitted gas plant against over 5 GW it can deliver, with 1.8 GW of batteries beside it: up to 1.53 GW of gas for each GW delivered (computed). It is a plan, on an undated page.",
+   "kind": "record or published count",
+   "parties": "Pacifico Energy",
+   "law": "",
+   "rank": 2,
+   "url": "https://www.pacificoenergy.com/gw-ranch",
+   "title": "GW Ranch project page",
+   "said": "Up to 7.65 GW of dispatchable generators, integrated with 1.8GW battery storage and up to 750MWac Solar Enables a rapid development timeline: Q1 2027 first power. 1GW online in 2028 and 5+GW capacity in 2031",
+   "publisher": "Pacifico Energy",
+   "computed": [
+    {
+     "figure": "1.53",
+     "how": "7.65 / 5"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Pacifico's GW Ranch page sets up to 7.65 GW of permitted gas plant against over 5 GW it can deliver, with 1.8 GW of batteries beside it: up to 1.53 GW of gas for each GW delivered (computed). It is a plan, on an undated page.",
+    "url": "https://www.pacificoenergy.com/gw-ranch",
+    "said": "Up to 7.65 GW of dispatchable generators, integrated with 1.8GW battery storage and up to 750MWac Solar Enables a rapid development timeline: Q1 2027 first power. 1GW online in 2028 and 5+GW capacity in 2031",
+    "publisher": "Pacifico Energy",
+    "computed": [
+     {
+      "figure": "1.53",
+      "how": "7.65 / 5"
+     }
+    ]
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://apps.dep.wv.gov/",
+   "why": "robots.txt disallows it: the Monarch permit papers stand there"
+  },
+  {
+   "url": "https://www.deq.virginia.gov/",
+   "why": "its robots.txt answers HTTP 403: no Virginia air permit could be read"
+  },
+  {
+   "url": "https://code.wvlegislature.gov/",
+   "why": "robots.txt answers HTTP 403: the text of West Virginia's microgrid law"
+  },
+  {
+   "url": "https://www.oklegislature.gov/",
+   "why": "robots.txt disallows it: the text of SB 480"
+  },
+  {
+   "url": "https://www.azleg.gov/",
+   "why": "asks 120 seconds between requests; not read"
+  },
+  {
+   "url": "https://dis.puc.state.oh.us/",
+   "why": "shuts our reader out by name: the Ohio siting cases"
+  },
+  {
+   "url": "https://law.justia.com/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.tn.gov/",
+   "why": "its robots.txt could not be read: the attorney general's opinion on who is a utility in Tennessee"
+  },
+  {
+   "url": "https://www.chevron.com/",
+   "why": "robots.txt answers HTTP 403"
+  },
+  {
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/memos/turbine-lst.xlsx",
+   "why": "allowed, but an Excel file our reader does not open: the state's list of every turbine permit with its days and megawatts, the best source left unread"
+  }
+ ]
+}
