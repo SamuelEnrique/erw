@@ -12,6 +12,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 W = os.path.join(HERE, "agent", "aipower")
 FIELDS = ("problem", "solution", "founders", "raised", "people", "founded", "place")
+MORE = ("priced", "background", "buys", "now")      # the value put on it, the founders' past, what the round is for, where it stands: only where a page tells it
 
 
 def load(p):
@@ -48,7 +49,7 @@ def main(n):
             out += [f"## {part}", ""]
         have = [k for k in FIELDS if c.get(k)]
         out.append(f"### {c['name']} ({len(have)} of 7)")
-        for k in FIELDS:
+        for k in FIELDS + tuple(m for m in MORE if c.get(m)):
             v = c.get(k)
             if v:
                 i = cite(v["url"], v["publisher"], v["said"], f"{c['name']}, {k}: {v['value']}")

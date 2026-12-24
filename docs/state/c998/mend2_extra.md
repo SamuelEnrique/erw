@@ -31,5 +31,22 @@ every sum shown. Keep those. What changes:
 ## The words
 
 - Cut every line two readers called machine-made or too pleased: the crate, the cheapest megawatt, thought about January, the energy conference, critical and useful, older and thinner business. At most three dry lines in the whole report, each carrying a fact.
-- The annex of sums goes to its own file for the reader who wants it; the report says where it is.
 - 7,000 to 10,500 words before the references, the annex counted. Something must go for each thing that comes.
+
+## What pass 2 found, and where it goes (session 42028)
+
+Read `gather2_note.md` first, then the store's new events, `startups2.md`, `funders2.md`, and `docs/state/c998/fills/p2_permits_tables.md` (its rows were checked; cite the ids the pages have in `sources2.json`; a page of that
+table that has no id may not be cited, so leave its row out and say so in your note).
+
+1. **The permit is the finding of this version** (`charts/aipower_2026_texas_permits.csv`; the source `turbine-lst.xlsx` in `sources2.json`, whose claims carry the words the second reader allowed). On the Texas agency's own list, a gas turbine plant that fits the
+   standard permit was issued one a median of 19.5 days after its application was received, 32 of 32 within 44 days; one that needs federal major source review, a median of 328 days, none under 189. It belongs on the first page, with its limits
+   in the same section: turbines of any use, projects of 20 MW or more, a list that is not complete and is of 7 October 2026; received to issued is not the whole wait; a permit is not a plant; one developer holds 14 of the 32. Two datacenter names stand
+   on it: Poolside, 332 MW, 3 days; Abilene DC 1, 360 MW, 6 days. After 29 July no standard permit was issued to 7 October; the list gives no reason, and the pause of datacenter work came later. Never write that the pause explains it.
+   A table by route: how many, the median, the shortest, the longest, and what each route asks.
+2. **Promised against delivered**: one table, ten rows or fewer, the ones with a first promise and a later word. Kilby, Abilene, Shackelford stand as their own pages tell them.
+3. **What a state allows**: one table of the states whose cells a page bears; "not found" may stand in a cell but not in most of a row. Never more than its statute's words; not legal advice.
+4. **Installed against served**: two sentences or a table of four rows, inside the section on cost: a guarantee, a cap, a plan and a computing load are not one measure.
+5. **Nscale's Monarch**: the S-1 of 12 November 2026 names the customer and says no financing is binding; the pause of December is told from the press in one sentence without a figure.
+6. **The owner's sum**: Solaris' return is the company's own claim, ProPetro's payback its target, Atlas' yearly sum a figure worked out from its release. Say which.
+7. **Parts with few young firms**: `docs/state/c998/fills/p2_startups_press.md`, its part on problems with no young firm: an observation, with how many searches, never "nobody".
+8. The press-only turns: `p2_plants_press.md`, `p2_permits_press.md`, `p2_startups_press.md`. One plain sentence, the paper and the month, no figure, only where it changes how a row should be read.
