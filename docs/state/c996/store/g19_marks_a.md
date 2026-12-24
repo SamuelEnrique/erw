@@ -1,0 +1,45 @@
+# Second reader r28: marks on rows Z1 to Z16 (chain 996, 24 December 2026)
+
+Energy Research Warehouse (ERW). Sheet `runs/c996/r28/sheet.md`, 16 rows. Every page was opened with
+`warehouse/thesis/read_page.py` and every one was a kept copy of today (HTTP 200, "read 2026-12-24"); no host on
+`hosts_closed.md` was asked. The gatherer's file and the theses were not read.
+
+Two kinds of fault were found, and no wrong figure:
+
+- **The currency word (Z7 to Z14 and Z16).** Each sentence says "USD". The prospectus prints a bare "$" and heads
+  its tables "(Dollars in thousands)"; a search of the whole kept copy (919,857 characters) for "U.S. dollar",
+  "US dollar", "United States dollar", "USD", "US$", "functional currency", "reporting currency", "foreign currency"
+  and "denominated in" finds none. By this sheet's rule a currency is right only as the page prints it, so these nine
+  rows are marked wrong on that word alone. Every figure, date and name in them is on the page as the sentence gives
+  it. One mend serves all nine: write "$" where the sentence writes "USD" (or say once that the prospectus names no
+  currency).
+- **A date's sense (Z4).** The page dates the announcement, not the act of committing.
+
+| id | mark | what the page says | reason |
+|---|---|---|---|
+| Z1 | right | Dateline "Calgary, Alberta, Canada" and "Oct 25, 2023"; "today announces the successful completion of $182 million in financing"; "The equity round was led by OMV AG". A search of the page for "Series", "CAD", "USD", "C$", "US$", "Canadian" and "dollar" finds none. | |
+| Z2 | right | Dated "October 31, 2023"; after naming "the milestone first investment from the Canada Growth Fund (CGF) into Eavor" it says "A $90m fund into Eavor represents approximately half of its $182m Series B funding round." No currency word on the page. | |
+| Z3 | right | "CALGARY, JUNE 3, 2025"; "CGF first invested C$90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise." | |
+| Z4 | wrong | "CALGARY, JUNE 3, 2025" ... "announced today a financing commitment by CGF of up to ~C$138 million"; "In connection with the transaction, CGF executed a definitive agreement committing it to invest up to ~C$138 million: ~C$89 million on financial close and ~C$48 million upon the achievement of certain milestones." | The sums, the hedges ("up to", the three tildes) and the two parts are as the page has them. Only the date differs in sense: 3 June 2025 is the day the page announces the commitment; the page gives no day on which the agreement was executed. Right wording: "A release of 3 June 2025 announces that the Canada Growth Fund executed a definitive agreement committing it to invest up to about C$138 million in Eavor Technologies: about C$89 million on financial close and about C$48 million on the achievement of certain milestones." |
+| Z5 | right | "June 14th, 2023"; "has completed the first close of their Series B equity round. OMV AG (“OMV”) leads the round with a €34 million (C$50mm) investment"; "Follow-on investments from Eavor’s existing partners include bp Ventures, Eversource Energy and Vickers Venture Partners. Concurrently with the raise, Chubu Electric Power has converted its debenture." | The page prints the euro sum with the sign, "€34 million", and the other as "C$50mm"; the sentence's "EUR 34 million" and "C$50 million" are the same sums in the same currencies. |
+| Z6 | right | The page supports it. The release is the Department of Finance Canada's, dated 25 October 2023 and datelined Calgary, Alberta; the sum stands in the summary line and again in the body's second paragraph, printed with a bare dollar sign and no currency word; the whole page was read and it gives no total for the round and names no series. | In our words: no word of the page is copied here. |
+| Z7 | wrong | "Prospectus dated May 12, 2026." "As of December 31, 2025, we have raised approximately $1.2 billion in corporate-level capital, while also raising $320.0 million in connection with project- level debt and equity." Neither figure is broken down there, and neither appears again in that sense anywhere on the page. | Currency word only: the page prints "$", the sentence says "USD". Right wording: "... it had raised approximately $1.2 billion in corporate-level capital, and $320.0 million in connection with project-level debt and equity ...". |
+| Z8 | wrong | Note 9, table "As of December 31, 2025", "(Dollars in thousands, except per share amounts)", carrying value and aggregate liquidation preference: Series A "$11,250 $11,250"; A-1 "1,897 1,897"; B "28,324 28,324"; C-1 "110,100 110,100"; C-2 "12,665 12,665"; C-3 "18,021 18,021". | Currency word only: every figure is right; the table says "Dollars" and "$", not "USD". Right wording: the same sentence with "$11.250 million" and so on. |
+| Z9 | wrong | Same table: Series D-1 "232,753 233,843"; D-2 "12,025 12,025"; D-3 "133,873 134,500"; D-4 "592 592". | Currency word only: every figure is right; write "$" for "USD". |
+| Z10 | wrong | Same table: Series E-1 "56,537 56,537 8.17 461,442 462,000"; Series E-2 authorized "3,550", nothing issued and no value; Total "283,546 279,995 $1,022,942 $1,025,217". Elsewhere the page gives the Series E-2 as "3,550,329 shares", so the table's shares are in thousands. | Currency word only: every figure is right; write "$" for "USD". |
+| Z11 | wrong | "Our liquidity position was strengthened through recent equity financings, including $462.0 million in gross proceeds from our Series E equity raise in 2025 and $368.3 million in gross proceeds from our Series D preferred stock financing in 2024." | Currency word only: write "$462.0 million" and "$368.3 million". |
+| Z12 | wrong | Statements of Cash Flows, "(Dollars in thousands)", columns "Year ended December 31, 2025 2024": "Proceeds from issuance of redeemable convertible preferred stock ... 462,000 368,343"; "Issuance costs related to redeemable convertible preferred stock ... (558) (1,717)". Statement of preferred stock, 2024: "Issuance of Series D-1 ... net of issuance costs of $1,090 ... 92,344 232,753"; "Issuance of Series D-3 ... net of issuance costs of $627 ... 25,468 133,873". | Currency word only: every figure is right; write "$" for "USD". The two columns are headed 2025 and 2024 by the statement itself, so the sentence need not lean on Z11 for the years. |
+| Z13 | wrong | Note 11: "On April 6, 2023, the Company entered into convertible notes (“2023 Notes”) ... for a principal amount of $10.0 million in exchange for cash proceeds of $10.0 million." "The conversion price per share is equal to 85.0% of the relevant financing price per share". "In February 2024 ... the 2023 Notes converted to Series D-2 redeemable convertible preferred stock, with a value of $12.0 million, which included the $10.0 million face value, $0.3 million in accumulated interest, and the $1.7 million settlement of the embedded derivative." | Currency word only: every figure and date is right, and the page bears "a conversion and not a sale for cash in 2024" (the notes' cash came in April 2023; the 2024 proceeds line of 368,343 equals the D-1 and D-3 liquidation preferences, 233,843 and 134,500). Write "$" for "USD". |
+| Z14 | wrong | Note 11: "In September 2024, the Company entered into a SAFE with an investor for cash proceeds of $0.5 million"; "In December 2024, pursuant to the issuance of Series D-3 redeemable convertible preferred stock, an Equity Financing occurred and the SAFE was elected to be converted to Series D-4 redeemable convertible preferred stock, with a value of $0.6 million." | Currency word only: every figure and date is right; write "$" for "USD". |
+| Z15 | right | "As a development-stage company, our principal sources of liquidity have been derived from equity financing, including proceeds from redeemable convertible preferred stock issuances, project and corporate-level debt financing arrangements, project-level equity financings, and grant funding from government agencies." | |
+| Z16 | wrong | "During the year ended December 31, 2024, Fervo HoldCo LLC, one of our wholly owned subsidiaries, entered into a $40.0 million Credit Agreement and $80.0 million Credit Facility with Mercuria. In May 2025, the Credit Agreement was amended to increase the term loan from $40.0 million to $100.0 million. As of December 31, 2025, we had drawn $30.0 million against the Credit Agreement and utilized $35.5 million against the Credit Facility." | Currency word only: every figure and date is right; write "$" for "USD". |
+
+Counts: 6 right (Z1, Z2, Z3, Z5, Z6, Z15), 10 wrong (Z4 on the date's sense; Z7 to Z14 and Z16 on the currency word alone), 0 not found.
+
+Notes for the orchestrator:
+
+- The brief (`second_reader_brief.md`) asks for a JSON file; the task for r28 asked for this table at this path, and
+  the task was followed.
+- Nothing stale was seen on these pages. Z3's page is itself the later release (Z4).
+- The statement of preferred stock gives the Series D-2 conversion as 4,766 thousand shares where the Note 9 table
+  gives 4,767; no row of this sheet rests on that count.
