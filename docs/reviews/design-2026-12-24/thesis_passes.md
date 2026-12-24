@@ -375,3 +375,10 @@ on it for the first time. Before: `stills/landing/pass6.jpg`. After: `stills/lan
 
 Also mended: the finished thesis closes on its button; the first screen says the tool is not open yet and points an early-stage investor to the geothermal draft; "Follow the red line" stands beside the rows it
 explains on a desk screen. Not mended: no name, contact or way to ask, which is Samuel's to give.
+
+## After pass 6: what the last readers' lists still held (sessions 44047 to 44052, 14:50 to 16:00 UTC)
+
+- **Geothermal, Wells.** The page said a contract is 148 times as long as the longest test, and drew nothing. It is now one line of fifteen years with the 37 days at their true width.
+  The laboratory's 90 is carried in white across Cape Station's block, the only test that passes it.
+- **LNG, The capital.** The long table of financings has a headline of its own, from the thesis's own count: eight of the ten issues of notes and term loans replaced older debt or preferred units.
+- **LNG, a map.** Asked for again and not drawn. EIA's table of terminals gives a state and no coordinates, and the thesis cites no page that does.
