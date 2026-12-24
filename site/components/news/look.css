@@ -165,3 +165,23 @@
 .np.look .brand-a [data-grid-head] { margin-bottom: 0; } .np.look .brand-a [data-grid-head] + * { border: 0; padding-left: 0; padding-right: 0; }
 .np.look .brand-a .min-w-0 :is(.max-w-3xl, .max-w-xl):has(> details:only-child) { max-width: none; }
 .np.look .brand-a [data-grid-head] > div:has(> nav) { border-bottom: 1px solid var(--hair); } .np.look .brand-a [data-grid-head]:has(> div > nav) { border-bottom: 0; }
+/* ==== session 44050: a fourth pass, from three new readers (readers/t2_*.md) ==== */
+/* ---- a fold that says what is set in it: its name, and under it the setting */
+.np.look .brand-a details > summary:has(> [data-fold-summary]) { display: block; }
+/* ---- a choice looks like one: a line under it, a thick one under what is chosen. A button that waits for words is an outline, not a gray block */
+.np.look .brand-a [data-choices] a.no-underline { text-decoration: underline; text-decoration-color: var(--quiet); text-decoration-thickness: 1px; text-underline-offset: 4px; } .np.look .brand-a [data-choices] a.no-underline:hover { text-decoration-color: var(--cardinal); }
+.np.look .brand-a [data-choices] a.no-underline:is([aria-current], .font-semibold) { color: var(--ink); text-decoration-color: var(--ink); text-decoration-thickness: 2px; }
+.np.look .brand-a button:disabled:is(.bg-accent, [data-ask-send], [type="submit"]) { background: #FFFFFF; border: 1px solid var(--ink); color: var(--ink); opacity: 1; }
+/* ---- one head for a drawing: the section's name, one rule, the title. The key at the right goes where the drawing names its own series */
+.np.look .brand-a section > h2.border-b + figure > figcaption { border-top: 0; padding-top: 0; } .np.look .brand-a figure:has(svg[data-plot-left]) > figcaption > span.flex.text-xs { display: none; }
+/* ---- one red figure a page, and four figures stand in one row */
+.np.look .brand-a .grid:has(> .border-t-2.border-accent) ~ .grid > .border-t-2.border-accent:first-child .text-3xl { color: var(--ink); }
+@media (min-width: 1200px) { .np.look .brand-a .grid.mb-10:has(> .border-t-2:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* ---- the choices stay beside the answer as the page moves */
+@media (min-width: 1024px) { .np.look .brand-a [data-choices] { align-self: start; max-height: calc(100vh - 32px); overflow-y: auto; position: sticky; scrollbar-width: thin; top: 16px; } .np.look .brand-a [data-choices]:has([role="tooltip"]:not([hidden])) { overflow: visible; } }
+@media (max-width: 899px) { .np.look [data-ev-results] .border-t-2.border-accent + .border-t-2.border-accent { margin-top: 20px; } .np.look .brand-a [data-direct-labels] { transform: translateX(calc(var(--slide, 0) * 1px)); } }
+/* ---- a form inside a page: a group is a column under its own rule and never a box, its labels stand over their fields at the left, a tick hangs beside its words */
+.np.look .brand-a input:is([type="checkbox"], [type="radio"]) { accent-color: var(--ink); }
+.np.look .brand-a fieldset.border { border: 0; border-top: 1px solid var(--ink); gap: 14px; padding: 10px 0 0; } .np.look .brand-a fieldset.border > legend { float: left; font-size: 16px; padding: 0; width: 100%; } .np.look .brand-a :has(> fieldset.border) { column-gap: 40px; }
+.np.look .brand-a fieldset.border label.flex { align-items: stretch; } .np.look .brand-a fieldset.border :is(select, input:not([type="checkbox"], [type="radio"])) { font-size: 15px; width: 100%; }
+.np.look .brand-a fieldset.border label:has(> input[type="checkbox"]:first-child) { padding-left: 24px; position: relative; } .np.look .brand-a fieldset.border label > input[type="checkbox"]:first-child { left: 0; margin: 0; position: absolute; top: 3px; }

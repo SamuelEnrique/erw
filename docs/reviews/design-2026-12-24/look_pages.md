@@ -58,9 +58,9 @@ All fifteen answer 200 at 1440 and at 390, with one main heading each and nothin
 2. The row of fifteen tools replaces six menus that lead to more pages than these. If the look lands, the others need a home: a page of contents, or a last item, "All pages".
 3. Which page goes first. My order: the EV page (ready now), the price board, the battery.
 
-## The second and third passes (sessions 44045 to 44048, 14:26 to 15:26 UTC)
+## The second, third and fourth passes (sessions 44045 to 44050, 14:26 to 15:49 UTC)
 
-The stills in `stills/look/` are the first pass. `stills/look-third/` holds the same four views (real page and look at the desk, real page and look on a phone) after the third.
+The stills in `stills/look/` are the first pass. `stills/look-latest/` holds the same four views (real page and look at the desk, real page and look on a phone) after the fourth.
 
 **Second pass, from my own read.** On a phone each tool opens on its answer; the tool's own panel of choices opens over the page from one bar at the foot
 ("Change the choices"), and Escape or the bar shuts it. At the desk the title and its first paragraph share the width, so the answer stands a paragraph higher.
@@ -76,13 +76,22 @@ All three said the masthead reads as one paper and the pages under it as fifteen
    A chart wider than a phone opens on its newest years. The empty chart beside the price list is not drawn until a row is chosen. Row lines in tables are whole.
 3. **One form for one job.** One kind of tab, under the title, ruled in ink; one mark, a plus, on everything that opens; rules as wide as their column; a figure that stands alone is in the serif.
 
+**Fourth pass, from three new readers** (`readers/t2_*.md`): venture partner 7 of 10, who would now open the next page on 13 of 15; design director 7 at the desk and 6 on a phone; machine-made reader 6.5.
+
+1. **Type was printed over type** in the battery's column of choices, where three folds say their setting under their name. My own mark for a fold had caused it; mended.
+2. **A phone's chart lost its scale as it slid.** The scale and the key now stay at the left while the bars move under them.
+3. **Choices looked like a list.** Each has a line under it, and a thick one under what is chosen. The battery's tax form has its labels at the left over their fields, and no boxes.
+
+Also: one red figure a page; the queue's four figures in one row; one rule and not two between a section's name and its chart; the key printed once where the drawing names its own
+series; the choices stay beside the answer at the desk as the page moves; a button that waits for words is an outline and not a gray block.
+
 ## What a landing would have to do properly
 
 The look moves some parts on the screen and leaves them where they are in the page's code, because no real page is changed here. Someone who listens to a page or moves by the
 Tab key still meets the old order: the totals before the map, the paragraph before the figures, the tabs before the title. If the look lands, those five moves belong in the
-pages themselves: `/map`, `/curtailment`, `/queue`, `/storage` and `/play/ev`. Two more are mended here by a script after the page is drawn, and belong in the shared chart file
-(`site/components/svgchart.tsx`): the labels that touch, and opening on the newest years. When a price row is chosen the list narrows to make room for the workbench; the real page keeps
+pages themselves: `/map`, `/curtailment`, `/queue`, `/storage` and `/play/ev`. Two more are mended here by a script after the page is drawn, and belong in the shared chart files
+(`site/components/svgchart.tsx`, `components/tool/GroupedBars.tsx`, the queue's own drawings): the labels that touch, and a wide chart on a phone that opens on its newest years and holds its scale. When a price row is chosen the list narrows to make room for the workbench; the real page keeps
 that room empty on purpose so that nothing moves. Which is better is a choice for Samuel.
 
-Still weak, and the tool's own: long first paragraphs (the queue's is eleven lines on a phone), a wall of some forty buttons on Policy, a legend given twice on Curtailment's charts, "the number on the
+Still weak, and the tool's own: long first paragraphs (the queue's is eleven lines on a phone), a wall of some forty buttons on Policy, "the number on the
 left" on a phone where nothing is at the left, and Research's lead chart, which draws itself on arrival.

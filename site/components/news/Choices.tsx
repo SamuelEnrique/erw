@@ -5,13 +5,31 @@
 import { useEffect, useRef, useState } from "react";
 
 const PANEL = '.brand-a [class*="lg:grid-cols-["]:not([data-ev-one-screen]) > :first-child:not(:only-child), .brand-a .research-find';
+/** The scale of a drawing that is wider than its frame stays at the left as the drawing slides under it, and so does its key. The held copy is the
+ *  last thing in the drawing, over a white strip; a screen reader reads the drawing's own label and not its parts. */
+function hold(box: HTMLElement, svg: SVGSVGElement) {
+  const view = svg.viewBox.baseVal, scale = svg.getBoundingClientRect().width / (view.width || 1); if (!view.width || !scale) return;
+  const own = [...svg.querySelectorAll<SVGTextElement>('text[text-anchor="end"]')].filter((t) => !t.closest(".held") && Number(t.getAttribute("x")) < 80), key = svg.querySelector("[data-direct-labels]");
+  let g = svg.querySelector<SVGGElement>(":scope > g.held");
+  if (own.length) {
+    const says = own.map((t) => t.textContent + "@" + t.getAttribute("y")).join("|"), edge = Math.max(...own.map((t) => Number(t.getAttribute("x")))) + 5, top = key ? 22 : 0;
+    if (!g || g.dataset.says !== says) {
+      g?.remove(); g = document.createElementNS("http://www.w3.org/2000/svg", "g"); g.setAttribute("class", "held"); g.dataset.says = says;
+      const white = document.createElementNS("http://www.w3.org/2000/svg", "rect"); Object.entries({ x: -8, y: top, width: edge + 8, height: view.height - top, fill: "#fff" }).forEach(([k, v]) => white.setAttribute(k, String(v)));
+      g.append(white, ...own.map((t) => t.cloneNode(true)));
+    }
+    if (svg.lastElementChild !== g) svg.append(g);
+  }
+  const at = Math.round(box.scrollLeft / scale); g?.setAttribute("transform", `translate(${at} 0)`); box.style.setProperty("--slide", String(at));
+  if (key) svg.querySelectorAll<SVGTextElement>(':scope > text[y="14"]').forEach((t) => t.setAttribute("transform", `translate(${at} 0)`));
+}
 /** Two faults a stylesheet cannot mend. A drawing wider than a phone opens on its newest years, not its oldest; and a date under a chart
  *  that would print over the one before it is left out (it is still on hover and in the chart's table). Both are done again when a tool redraws. */
 function tidy(page: HTMLElement) {
-  const seen = new WeakSet<Element>(); let due = 0;
+  const seen = new WeakSet<Element>(); let due = 0; const slide = (q: HTMLElement) => q.querySelectorAll<SVGSVGElement>("svg[viewBox]").forEach((g) => { if (g.getBoundingClientRect().width > q.clientWidth) hold(q, g); });
   const run = () => {
     due = 0;
-    page.querySelectorAll<HTMLElement>("figure, .overflow-x-auto").forEach((q) => { if (!seen.has(q) && q.scrollWidth > q.clientWidth + 8 && !q.querySelector("table svg") && [...q.querySelectorAll("svg")].some((g) => g.getBoundingClientRect().width > q.clientWidth)) { seen.add(q); q.scrollLeft = q.scrollWidth; } });
+    page.querySelectorAll<HTMLElement>("figure, .overflow-x-auto").forEach((q) => { if (!seen.has(q) && q.scrollWidth > q.clientWidth + 8 && !q.querySelector("table svg") && [...q.querySelectorAll("svg")].some((g) => g.getBoundingClientRect().width > q.clientWidth)) { seen.add(q); q.scrollLeft = q.scrollWidth; q.addEventListener("scroll", () => slide(q), { passive: true }); } if (seen.has(q)) slide(q); });
     page.querySelectorAll<SVGSVGElement>("svg[data-plot-left], svg[data-chart]").forEach((svg) => {
       const lines = new Map<string, SVGTextElement[]>();
       svg.querySelectorAll<SVGTextElement>("text").forEach((t) => { const y = t.getAttribute("y"); if (!y || t.getAttribute("transform") || !/^\d/.test(t.textContent ?? "")) return; lines.set(y, [...(lines.get(y) ?? []), t]); });
