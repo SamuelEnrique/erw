@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 52 (the last at 22:39 UTC, 23 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 58 (the last at 01:40 UTC, 24 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 53 to 75,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 59 to 76** (76: 30094, the siting files published each night)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -368,3 +368,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 22:56 **The drive dipped to 8.8 GB for some minutes and came back to 17.2 GB.** Measured: SearchIndexer.exe wrote 1.6 GB in 15 seconds and 337 GB
   since it started. Its index is rebuilt as the nightly run and the gates write their files. The setting is Samuel's by hand (the rulings of 17 December).
   Nothing was deleted. The driver starts nothing under 14 GB.
+- 01:35 The nightly run ended: data steps from 18:03 to 23:57 (5 h 54 min; the run before took 15 h 20 min with its commit), no failed data step. Its push
+  lost three times to landings 56, 57 and 58. Its commit `0babaf83fc` is merged into landing 61 (decision 72), and the main checkout holds it ahead of main.
+- 02:10 Landing 69 would have failed its gate: the site's copy of the fault register was not built again after 30078. Mended on its branch.
+- 02:10 Landing 76 (30094, decision 71) readied on `task/c970-land-76`, on 75. The driver was started to 75: start it again to 76 when it ends.
