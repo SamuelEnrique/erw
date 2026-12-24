@@ -52,7 +52,7 @@
   {
    "gap": "",
    "date": "2026-11-19",
-   "what": "For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says: a year late, if nothing excuses it, costs 640 days of base rent (computed).",
+   "what": "For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says.",
    "kind": "record or published count",
    "parties": "SB Energy; VELA I Holdings",
    "law": false,
@@ -61,25 +61,13 @@
    "title": "SB Energy, Form S-1/A, Amendment No. 3, draft prospectus",
    "said": "If we fail to satisfy the RFS conditions by the applicable target RFS dates, tenant will be entitled to a credit against base rent in an amount equal to one day of base rent per day for the first 90 days of delay, and two days of base rent per day starting on the 91st day of delay, such credits classified as liquidated damages under each lease.",
    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
-   "computed": [
-    {
-     "figure": "640",
-     "how": "90 + 2 x (365 - 90), days of base rent for a delay of 365 days"
-    }
-   ],
    "state": {
     "is": "final",
     "date": "2026-11-19",
-    "what": "For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says: a year late, if nothing excuses it, costs 640 days of base rent (computed).",
+    "what": "For a late building in Pike County, Ohio, SB Energy owes its tenant one day of base rent as a credit for each day of the first 90 and two days for each day after, its draft prospectus says.",
     "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
     "said": "If we fail to satisfy the RFS conditions by the applicable target RFS dates, tenant will be entitled to a credit against base rent in an amount equal to one day of base rent per day for the first 90 days of delay, and two days of base rent per day starting on the 91st day of delay, such credits classified as liquidated damages under each lease.",
-    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission",
-    "computed": [
-     {
-      "figure": "640",
-      "how": "90 + 2 x (365 - 90), days of base rent for a delay of 365 days"
-     }
-    ]
+    "publisher": "SB Energy, in a filing with the Securities and Exchange Commission"
    }
   },
   {
@@ -400,40 +388,32 @@
   {
    "gap": "",
    "date": "2026-07-01",
-   "what": "New Fortress sold nine turbines to Macquarie for about USD 265.9 million and leased them back for 10 years; the price stood about 32% above what it carried them at (both computed). The filing does not give their megawatts.",
+   "what": "New Fortress sold nine turbines to Macquarie for about USD 265,883 thousand in cash and leased them back for 10 years; its gain came to about 32% of what it carried them at (computed). They were still booked as under construction, and the note gives no megawatts.",
    "kind": "agreement with a buyer or a supplier",
    "parties": "New Fortress Energy; Macquarie Energy",
    "law": false,
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
    "title": "New Fortress Energy Form 10-Q for the third quarter of 2026",
-   "said": "pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
+   "said": "pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... The turbines continued to be recognized on the Condensed Consolidated Balance Sheets as Construction in progress. ... the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
    "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
    "computed": [
     {
-     "figure": "265.9",
-     "how": "265,883 / 1,000; the page counts in thousands of dollars"
-    },
-    {
-     "figure": "32",
-     "how": "66,964 / 206,920, the gain over the carrying amount"
+     "figure": "32%",
+     "how": "66,964 / 206,920"
     }
    ],
    "state": {
     "is": "final",
     "date": "2026-07-01",
-    "what": "New Fortress sold nine turbines to Macquarie for about USD 265.9 million and leased them back for 10 years; the price stood about 32% above what it carried them at (both computed). The filing does not give their megawatts.",
+    "what": "New Fortress sold nine turbines to Macquarie for about USD 265,883 thousand in cash and leased them back for 10 years; its gain came to about 32% of what it carried them at (computed). They were still booked as under construction, and the note gives no megawatts.",
     "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
-    "said": "pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
+    "said": "pursuant to which ownership of nine turbines were transferred to Macquarie in exchange for approximately $265,883 in cash. Concurrently, the Company entered into a lease agreement to lease back the same turbines under a 10-year lease term with a commencement date of July 1, 2026. ... The turbines continued to be recognized on the Condensed Consolidated Balance Sheets as Construction in progress. ... the Company recognized the sale of the turbines, derecognizing the turbines, with a carrying amount of $206,920, and the associated financing obligation of $273,884. The Company recognized a gain of $66,964 on the sale",
     "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
     "computed": [
      {
-      "figure": "265.9",
-      "how": "265,883 / 1,000; the page counts in thousands of dollars"
-     },
-     {
-      "figure": "32",
-      "how": "66,964 / 206,920, the gain over the carrying amount"
+      "figure": "32%",
+      "how": "66,964 / 206,920"
      }
     ]
    }
@@ -452,8 +432,8 @@
    "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
    "computed": [
     {
-     "figure": "22",
-     "how": "80,207 / 368,799, the loss over the book value"
+     "figure": "22%",
+     "how": "80,207 / 368,799"
     }
    ],
    "state": {
@@ -465,8 +445,8 @@
     "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission",
     "computed": [
      {
-      "figure": "22",
-      "how": "80,207 / 368,799, the loss over the book value"
+      "figure": "22%",
+      "how": "80,207 / 368,799"
      }
     ]
    }
@@ -495,7 +475,7 @@
   {
    "gap": "",
    "date": "2026-10-23",
-   "what": "New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, all to be handed over by the first quarter of 2027; a tenant that leaves early may owe damages.",
+   "what": "New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, with handover expected from the fourth quarter of 2026 to the first of 2027; a tenant that leaves early may owe damages.",
    "kind": "agreement with a buyer or a supplier",
    "parties": "New Fortress Energy",
    "law": false,
@@ -507,7 +487,7 @@
    "state": {
     "is": "still open",
     "date": "2026-10-23",
-    "what": "New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, all to be handed over by the first quarter of 2027; a tenant that leaves early may owe damages.",
+    "what": "New Fortress agreed to lease ten mobile turbines of up to 300 MW to an investment-grade U.S. company for five years, with handover expected from the fourth quarter of 2026 to the first of 2027; a tenant that leaves early may owe damages.",
     "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
     "said": "On October 23, 2026, the Company agreed to lease ten mobile turbines that can generate up to 300 megawatts of power to a US-based investment-grade company. The lease is for an initial period of five years, with certain termination rights and related liquidated damages if the counterparty terminates before the end of the five-year term. The turbines are expected to be delivered in stages beginning in the fourth quarter of 2026 and finalized in the first quarter of 2027.",
     "publisher": "New Fortress Energy, in a filing with the Securities and Exchange Commission"
@@ -612,7 +592,7 @@
   {
    "gap": "",
    "date": "2026-02-27",
-   "what": "Solaris writes its turbines off over 25 years and their engine cores over 30,000 fired hours: about 3.4 years if run without a stop (computed).",
+   "what": "Solaris writes its turbines off over 25 years and their engine cores over 30,000 hours of running.",
    "kind": "record or published count",
    "parties": "Solaris Energy Infrastructure",
    "law": false,
@@ -621,25 +601,13 @@
    "title": "Solaris Energy Infrastructure Form 10-K for 2025, note on property",
    "said": "Turbine engine cores represent a significant component of our turbines and are depreciated using the units of production method based on an expected life of 30,000 fired hours. ... Equipment held for lease Power Generation - Turbine 25 years Power Generation - Turbine engine core 30,000 fired hours",
    "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
-   "computed": [
-    {
-     "figure": "3.4",
-     "how": "30,000 / 8,760 hours in a year"
-    }
-   ],
    "state": {
     "is": "final",
     "date": "2026-02-27",
-    "what": "Solaris writes its turbines off over 25 years and their engine cores over 30,000 fired hours: about 3.4 years if run without a stop (computed).",
+    "what": "Solaris writes its turbines off over 25 years and their engine cores over 30,000 hours of running.",
     "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
     "said": "Turbine engine cores represent a significant component of our turbines and are depreciated using the units of production method based on an expected life of 30,000 fired hours. ... Equipment held for lease Power Generation - Turbine 25 years Power Generation - Turbine engine core 30,000 fired hours",
-    "publisher": "Solaris, in a filing with the Securities and Exchange Commission",
-    "computed": [
-     {
-      "figure": "3.4",
-      "how": "30,000 / 8,760 hours in a year"
-     }
-    ]
+    "publisher": "Solaris, in a filing with the Securities and Exchange Commission"
    }
   },
   {

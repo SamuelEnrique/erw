@@ -1,0 +1,174 @@
+{
+ "by": "second reader, aipower p4_orders",
+ "day": "2026-12-24",
+ "marks": {
+  "e19": {
+   "mark": "right",
+   "why": "The release of 30 June 2026 calls it a framework raised from USD 5 billion to 25 billion; it names no plant, no customer and no sum spent."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": "The bulletin of 26 June 2026 says so and names Sidecat, LLC, an affiliate of Meta. Note: the board approved a 250 MW gas plant with 116 MW of batteries, where the 10-Q says 340 MW, and its day is before the filing's."
+  },
+  "e18": {
+   "mark": "right",
+   "why": "Bloom's release of 5 February 2026 gives about USD 20 billion in all and about USD 6 billion of product."
+  },
+  "e12": {
+   "mark": "right",
+   "why": "The release says so; Dynamis is a packager of mobile turbines, not a data center."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": "The turbines were booked in the second quarter and the gearboxes and generators in the third; one look found no change to this order."
+  },
+  "e11": {
+   "mark": "right",
+   "why": "The release of 28 January 2026 says ordered, deliveries September 2026 through August 2027 and 2 GW online in 2027. It says vendor equipment financing, which need not be loans only."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The slide gives the figures; 2,025 / 15 = 135, ten years make 1,350 and 2,025 less 850 leaves 1,175. It is the company's own example, not a signed contract."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "The slide puts breakeven at around T+5+ with power switched on in even steps."
+  },
+  "e15": {
+   "mark": "right",
+   "why": "The words are the chief executive's and are about aeroderivatives; 57 were ordered in the third quarter and no delivery year is given for them. The same call gives years for gas turbines in general, not for these."
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": "The transcript says the fourth quarter will be lighter than the second and third; the talk of 3 December 2026 does not speak of these turbines."
+  },
+  "e9": {
+   "mark": "right",
+   "why": "INNIO's release of 28 July 2026 says all of it; the buyer is unnamed and deliveries come in phases with no year."
+  },
+  "e20": {
+   "mark": "right",
+   "why": "The bank's page says so; 17 February 2026 is the page's day, not the day the financing closed."
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": "The page speaks of the closing of the financing and gives no interest rate."
+  },
+  "e21": {
+   "mark": "right",
+   "why": "The release of 13 October 2026 says up to 1.6 GW through 2034, with a first 190 MW for delivery beginning in 2027."
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": "The first delivery is still ahead and one look found nothing later from either company."
+  },
+  "e14": {
+   "mark": "right",
+   "why": "MHI's answers of 6 August 2026 say so; the later years are under discussion, not sold."
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": "MHI's answers of 6 November 2026 give 94% and the limited production slots."
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "The step of 16 March 2026 is right but is no longer the latest: on 9 December 2026 Nscale began a managed ramp-down of work at Monarch because full financing is not secured. It should read: was followed on 2026-12-09: Nscale, which bought the campus in March 2026 and then set two gigawatts for the first half of 2028, paused work there until it has project financing, which it expects in the first quarter of 2027; the reports read do not say what becomes of the Caterpillar order. Pages: https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/ and https://interestingengineering.com/innovation/anthropic-data-center-construction-paused"
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": "The site says 180+ packages booked and gives no delivery year."
+  },
+  "e17": {
+   "mark": "right",
+   "why": "The brochure says 8 units, 400 MW and 12 months between equipment order and delivery for an artificial intelligence company it does not name."
+  },
+  "e1": {
+   "mark": "right",
+   "why": "Every sum is in the 10-Q signed 2 November 2026; 51 + 5 x 205 + 942 = 2,018 and 205 / 1,000 = 20.5%, and the USD 1 billion is plant and gas pipeline together. Note: Williams owns 51% of the company that holds the plant; it sold 49% in July 2026."
+  },
+  "e1.state": {
+   "mark": "wrong",
+   "why": "USD 35 million and 5 million are for July to September, but the same 10-Q says Socrates South went into service in late July 2026, so this is about two months of service, not a first quarter of it. It should read: From late July 2026, when Socrates South went into service, to 30 September Williams booked USD 35 million of fixed and USD 5 million of variable lease income; the contract runs 10 years with no right to cancel, and the customer may add five."
+  },
+  "e2": {
+   "mark": "right",
+   "why": "Terms, MW, second half of 2028 and the permit condition are as the 10-Q gives them; no customer is named for either project."
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": "The release of 22 October 2026 raises the year's guidance and gives no backlog figure."
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": "The 10-Q gives USD 71.6 million as Bloom's own total commitment to the fund joint ventures at 30 September 2026; that count covers ventures inside and outside Brookfield's AI fund."
+  },
+  "e16": {
+   "mark": "right",
+   "why": "The 10-Q dated 28 October 2026 gives USD 46.4 billion, USD 39.4 billion, 60% and 80%, and speaks of extended lead times in the aeroderivative supply chain; it does not name NovaLT."
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": "The count is at 30 September 2026 for the whole company. Note: on 13 December 2026 Baker Hughes agreed to sell an oilfield business, which does not touch this count."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "Fermi's release says Fermi and TensorWave have terminated the lease; the AMD credit support ended with it and no reason is given."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": "The 8-K of 23 November 2026 says the amounts due under the customer prepay agreement have been funded to the company, with no sum and no repayment terms. The one later 8-K, of 7 December 2026, is about an officer's appointment."
+  },
+  "e4": {
+   "mark": "right",
+   "why": "The 10-Q says non-binding letter of intent, about 600 MW of powered land, a USD 200 million prepayment agreement, a USD 15 million early construction agreement and a steel sale of about USD 90 million still being finalised; it warns that the lease may not be signed. No refund terms were found in those passages."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "The signing, the amendment of 9 October 2026, the passed closing date and the end on 10 November 2026 are as Fermi's 10-Q gives them. Note: the lease was also amended on 22 September 2026."
+  },
+  "e9.state": {
+   "mark": "wrong",
+   "why": "The facts are right but the day is not: INNIO announced the 620 MW and the service agreement in its own release of 22 October 2026, and 27 October is only the day of its quarterly results. It should read: was followed on 2026-10-22: The customer added 620 MW, booked in September 2026, and signed a long service agreement for the first 500 MW. Page: https://www.innio.com/en/news-media/press-releases/innio-secures-620-mw-data-center-follow-on-order/"
+  },
+  "e10": {
+   "mark": "right",
+   "why": "INNIO's own release of 17 September 2026 gives 450 MW, by 2028, buyer not disclosed; the results of 27 October 2026 name Liberty Energy. 17 September is the day it was announced; the order was booked in the third quarter."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "The results say to be delivered by 2028 and give no day of full running; INNIO has filed nothing later on it."
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The slides give USD 8.0 billion and 3.3 times; USD 6,790 million of orders over USD 2,053 million of equipment revenue is 3.3. The non-cancellable, non-tradeable slots are INNIO's words, and no last delivery year is named."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": "The 10-Q gives USD 10.9 billion of unsatisfied performance obligations and about 71% within 24 months."
+  },
+  "e6": {
+   "mark": "right",
+   "why": "Waertsila's release of 23 April 2026: 790 MW, 42 engines, booked in the second quarter, delivery in 2028, full operation in late 2029."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "Delivery and full operation are still ahead; one look found later Waertsila orders for other sites and no change to this one."
+  },
+  "e7": {
+   "mark": "right",
+   "why": "Waertsila's release of 29 January 2026: 24 engines, 429 MW, a utility buyer, commercial operation in late 2028 or early 2029."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": "The dates are still ahead and one look found no later change."
+  },
+  "e8": {
+   "mark": "right",
+   "why": "Waertsila's release of 29 June 2026: an order of EUR 292 million by Liberty Energy, delivery from 2029 through 2030; it gives no MW."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "Delivery is still ahead and one look found no later change."
+  }
+ }
+}
