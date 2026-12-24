@@ -9,6 +9,7 @@ import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { COMPARE_DECISIONS } from "@/lib/decisions";
 import { MARKETS, MEASURES, NAME_WORDS, TABLE, choices, gridCarbons, heldGrids, hold, href, label, lacking, monthName, ordered, pairOf, periodName, two, valueOf, type CompareFile, type HeldRow, type Row } from "@/lib/pricecompare";
 import { LICENSE_FROM, LICENSE_TITLE_SUFFIX, licenseHeldRow, licensePublishers, licenseTitle } from "@/lib/license";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 96: "Where power is cheap", in review (lib/release.ts), in the battery page's layout: every public hub and
 // zone price the warehouse holds, over the last twelve months (the hubs with a year of history) or over the last whole
@@ -17,7 +18,7 @@ import { LICENSE_FROM, LICENSE_TITLE_SUFFIX, licenseHeldRow, licensePublishers, 
 // the hub's grid. Sortable from the address, one chart, a sentence. Every number is a row of hub_price_comparison
 // (warehouse/derived/price_compare.py; docs/methods/hub_price_comparison.md), read from the site's own copy. A hub is
 // not a site, and the page says so. Hubs whose publisher's terms do not allow it are named and carry no number.
-export const metadata: Metadata = { title: "Where power is cheap", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/prices/compare", { title: "Where power is cheap", robots: { index: false, follow: false } });
 
 const file = fileJson as unknown as CompareFile;
 const METHOD = "/data/methods/hub_price_comparison";

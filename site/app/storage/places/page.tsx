@@ -8,12 +8,13 @@ import { TableDownloads } from "@/components/tool/TableDownloads";
 import { STATES } from "@/lib/regions";
 import raw from "@/data/storage/places.json";
 import { PlacesDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 8014 (chain 581, part F1): batteries by balancing authority and by state, any one or two side by side,
 // beside the seven grids' figures /storage has. Reads data/storage/places.json (warehouse/derived/storage_places.py,
 // method docs/methods/storage_places.md): every battery unit of EIA-860M (prime mover BA, the units /storage counts),
 // placed by its own authority and state. Nothing is estimated: MWh only where EIA gives it. In review, in no menu.
-export const metadata: Metadata = { title: "Batteries in every authority and state", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/storage/places", { title: "Batteries in every authority and state", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Year = { mw: number | null; mwh?: number | null; units: number; under_construction_mw?: number | null };

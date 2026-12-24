@@ -18,6 +18,7 @@ import { HOURLY, attempt, restCount } from "@/lib/supabase";
 import { ProjectMap } from "./ProjectMap";
 import { QUEUE_TABLE, QueuesView } from "./QueuesView";
 import { MapDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 167: the project map, one page. Version 2's layout and data (session 105: the "Choose" panel, the summary
 // sentence, the totals by status, the map with hover, the source line) with what version 1 offered carried over
@@ -27,7 +28,7 @@ import { MapDecisions } from "./Decisions";
 // same file, at the first click on a unit, through /map/card (built with the site; Supabase is never asked). Both earlier versions are kept unrouted in app/_retired/map-v1 and map-v2; /map/v2 redirects
 // here. Method: docs/methods/energy_projects.md, "The page".
 
-export const metadata: Metadata = { title: "The project map", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/map", { title: "The project map", robots: { index: false, follow: false } });
 
 const METHOD = "/data/methods/energy_projects";
 

@@ -10,6 +10,7 @@ import { DecisionsBlock } from "@/components/tool/DecisionsBlock";
 import { toRight } from "@/lib/timeaxis";
 import { QUEUES_DECISIONS } from "@/lib/decisions";
 import { GRIDS, TABLE, TECHS, choices, href, newestWait, noneWithdrawn, onYears, outcome, peakActive, queueOf, two, viewOf, whole, withdrawnOf, yearsOf, type Grid, type QueueFile, type Tech, type View } from "@/lib/queues";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 // Session 7545 (chain 304, part C: the read, docs/reviews/queues-read-2026-11-16.md): every grid for the chosen
 // technology side by side (row 1), the one operation year written when it is the only one (row 2), the share withdrawn
 // of a view the file labels no withdrawn request with said on the figure (row 3), each year entered as counts (row 5),
@@ -21,7 +22,7 @@ import { GRIDS, TABLE, TECHS, choices, href, newestWait, noneWithdrawn, onYears,
 // shown apart. Every number is a row of interconnection_queue_summary (warehouse/derived/queue_summary.py;
 // docs/methods/interconnection_queue_summary.md), from Berkeley Lab and GridTracker's Queued Up data file (CC BY 4.0),
 // read from the site's own copy (data/queues.json). The panel's links are plain next/link: they point at this page.
-export const metadata: Metadata = { title: "The interconnection queue", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/queues", { title: "The interconnection queue", robots: { index: false, follow: false } });
 
 const file = fileJson as unknown as QueueFile;
 // Session 7630 (entry 114, decided by chain 795 on 29 November 2026): Berkeley Lab's own summary of the 2026 edition,

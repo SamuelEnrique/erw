@@ -12,6 +12,7 @@ import { ALL, MONTHS, maxAbs, monthT, yearOf, type Congestion, type Constraint, 
 import { constraintNoun, constraintWords, identifies } from "@/lib/constraintwords";  // session 30059: what the element is, in the operator's own names
 import raw from "@/data/conditions/congestion.json";
 import { CongestionDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 9000 (chain 601, part C): "Congestion", a new page. The binding transmission constraints that the grid
 // operators publish, with their day-ahead shadow prices: which bound most and cost most, by operator and year; when in
@@ -19,7 +20,7 @@ import { CongestionDecisions } from "./Decisions";
 // most off it; two places side by side. A constraint is named as the operator names it, with no guess at where it is.
 // Reads data/conditions/congestion.json (warehouse/derived/congestion_page.py, contract
 // docs/state/page_files_conditions.md, method docs/methods/grid_congestion.md). In review, in no menu.
-export const metadata: Metadata = { title: "Congestion", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/congestion", { title: "Congestion", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 const F = raw as unknown as Congestion;

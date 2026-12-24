@@ -12,8 +12,9 @@ import { GroupedBars } from "@/components/tool/GroupedBars";
 import { count } from "@/lib/format";
 import { bn, named, quarterBars, toneOf, type Cell, type Quarter } from "@/lib/capitalview";
 import file from "@/data/capital.json";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
-export const metadata: Metadata = { title: "Capital flows", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/deals/capital", { title: "Capital flows", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Deal = { event_id: string; date: string; quarter: string; type: string; buyer: string; seller: string; asset: string; technology: string; usd: number; mw: number | null; sources: string[]; buyer_kinds: string[] };

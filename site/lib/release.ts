@@ -178,3 +178,14 @@ export async function cookieOpens(have: string | undefined, token: string | unde
   for (let i = 0; i < want.length; i += 1) d |= have.charCodeAt(i) ^ want.charCodeAt(i);
   return d === 0;
 }
+
+/** Session 30064 (row C990-4 of the launch audit): a page's metadata, with its tag that asks search engines to stay away only while
+ *  the page is not open: 22 pages carried it in their own file, so a page opened by its line above alone would still have sent them
+ *  away. The page a visitor meets in review (/in-review) carries its own tag. The four demo pages, open since 30 November, follow
+ *  their lines too since session 30075 (the owner's yes of 22 December 2026 to a site map that names the open pages). */
+export function untilLive<T extends { robots?: unknown }>(path: string, meta: T): T {
+  if (statusOf(path) !== "live") return meta;
+  const open = { ...meta };
+  delete open.robots;
+  return open;
+}

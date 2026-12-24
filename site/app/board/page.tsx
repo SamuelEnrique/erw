@@ -14,6 +14,7 @@ import { holdRows, type BoardFile } from "@/lib/board";
 import { withEquities } from "@/lib/equities";
 import { equitiesBoard } from "@/lib/equitiesfiles";
 import { gridName, licenseHeldGrids } from "@/lib/license";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 132: the price board and its markets workbench, one page at one address. It holds what the first board,
 // version 3, the version 4 work and /markets showed (those addresses now redirect here: next.config.ts; their pages
@@ -23,7 +24,7 @@ import { gridName, licenseHeldGrids } from "@/lib/license";
 // when a row is opened (public/board/). Method, sources and gaps: docs/methods/price_board.md.
 // Session 240: on the brand (components/Brand.tsx, app/tokens.css). A top block of the twelve numbers a trader checks first
 // (lib/board.ts, TOP_TWELVE: the one list), then the wall as it was, folded by group, with the workbench beside it.
-export const metadata: Metadata = { title: "Price board", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/board", { title: "Price board", robots: { index: false, follow: false } });
 
 // session 1116: the rows of the grids held for a license on the day are made "license needed" here, on the server, so no
 // held figure is in what the browser receives (lib/board.ts, holdRows)

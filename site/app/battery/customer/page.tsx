@@ -5,13 +5,14 @@ import { Fold, ToolHeader, ToolPage } from "@/components/tool/ToolPage";
 import { EXAMPLE } from "@/lib/customerbattery";
 import { Calc } from "./Calc";
 import { CustomerBatteryDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 88: "What a battery saves a customer". A customer with a demand charge types their peak, their rates and a
 // battery's size; the page works out the bill saved by shaving the peak and shifting energy. It reads no ERW table:
 // every number on it is the reader's own, and the arithmetic (lib/customerbattery.ts) runs in the reader's browser.
 // Nothing typed is sent, stored or put in the address (scripts/check-no-request.mjs proves it with a real browser).
 // In review (lib/release.ts). The page itself is static: the server renders the same words for everyone.
-export const metadata: Metadata = { title: "What a battery saves a customer", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/battery/customer", { title: "What a battery saves a customer", robots: { index: false, follow: false } });
 export const dynamic = "force-static";
 
 export default function CustomerBattery() {

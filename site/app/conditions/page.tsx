@@ -10,6 +10,7 @@ import { ChartFrame, SourceLine, ToolHeader, ToolPage, ToolSection, ToolTable } 
 import { TableDownloads } from "@/components/tool/TableDownloads";
 import { FILES, INDEX, OP_IDS, col, toMs, windowOf, type OperatorFile, type Strip } from "@/lib/conditions";
 import { ConditionsDecisions } from "./Decisions";
+import { untilLive } from "@/lib/release";  // session 30064: the keep-away tag ends when this page opens
 
 // Session 9000 (chain 601, part G): "Grid conditions", a new page. For a chosen operator, now and through its history:
 // demand against the day-ahead forecast, megawatts out of service, the constraints binding, the scarcity adder, the
@@ -17,7 +18,7 @@ import { ConditionsDecisions } from "./Decisions";
 // the nine events of /events; two operators side by side. A strip an operator's terms hold, or that no open source
 // publishes, is drawn blank with its reason on hover. Reads data/conditions/*.json (warehouse/derived/conditions_page.py,
 // contract docs/state/page_files_conditions.md, method docs/methods/grid_conditions.md). In review, in no menu.
-export const metadata: Metadata = { title: "Grid conditions", robots: { index: false, follow: false } };
+export const metadata: Metadata = untilLive("/conditions", { title: "Grid conditions", robots: { index: false, follow: false } });
 export const dynamic = "force-dynamic";
 
 type Query = Record<string, string | string[] | undefined>;
