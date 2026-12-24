@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import { Brand } from "@/components/Brand";
 import { CostTable, Fold } from "@/components/look";
 import data from "@/data/labs.json";
@@ -9,12 +10,15 @@ import { ArmBars, wrong, type Run } from "./ArmBars";
 // from the round files; none is typed here. The 40 questions of the outside set are kept private: only their counts are shown.
 export const metadata: Metadata = { title: "What a model gets right about US energy", robots: { index: false, follow: false } };
 
+const SAID = [["web", "Web search"], ["code", "Web and code"], ["erw", "ERW's tools"]] as const;
 type Said = { mark: string; value: string | number | null; chance: number | null };
 const ours = data.ours as Run[], outside = data.outside as Run[];
 const of = (rows: Run[], arm: string) => rows.filter((r) => r.arm === arm);
 const ERW = "Claude with the ERW's tools only", CODE = "Claude with web search and its own code";
 const rights = (rows: Run[]) => { const v = [...new Set(rows.map((r) => r.right))].sort((a, b) => a - b); return v.length > 1 ? `${v[0]} and ${v[v.length - 1]}` : `${v[0]}`; };
-const num = (v: string | number | null) => (typeof v === "number" ? v.toLocaleString("en-US", { maximumFractionDigits: v >= 100 ? 0 : 2 }) : v);
+const num = (v: string | number | null) => (typeof v === "number" ? v.toLocaleString("en-US", { minimumFractionDigits: v >= 100 ? 0 : 2, maximumFractionDigits: v >= 100 ? 0 : 2 }) : v);
+const UNIT: Record<string, string> = { pct: "%", ratio: "", name: "", "kgCO2/USD": " kg a dollar", "USD/MW": " dollars a MW" };
+const key = (t: { key: string | number; unit: string | null }) => `${num(t.key)}${t.unit ? UNIT[t.unit] ?? ` ${t.unit}` : ""}`;
 // an answer: right is the word alone; wrong gives what was said, since that is what a reader would have been told
 const said = (x: Said) => (x.mark === "right" ? "right" : x.mark === "declined" ? "declined" : <span className="font-medium text-accent">wrong: {num(x.value)}</span>);
 
@@ -38,7 +42,7 @@ export default function Labs() {
         <p className="mb-8 max-w-[68ch] text-base">On {m} questions from a writer who never saw the ERW, the order turns round: {rights(of(outside, ERW))} with the ERW&apos;s tools, {rights(of(outside, CODE))} with the web and code.</p>
 
         <figure className="m-0">
-          <figcaption className="mb-1 text-xl">How many questions Claude got right, by what it could use</figcaption>
+          <figcaption><h2 className="mb-1 text-xl">How many questions Claude got right, by what it could use</h2></figcaption>
           <p className="mb-5 text-sm text-ink">Each bar is one run: <strong>right</strong> in black, <strong className="text-accent">wrong</strong> in red, <strong className="text-muted">declined</strong> in grey.</p>
           <div className="grid gap-10 lg:grid-cols-2">
             <Panel rows={ours} name={`Our own ${n} questions`} note="Written from the ERW's tables. Favors the ERW." />
@@ -58,10 +62,24 @@ export default function Labs() {
 
         <h2 className="mb-1 mt-12 text-xl">Ten questions that show the gap</h2>
         <p className="mb-4 max-w-[68ch] text-sm">Chosen from our own {n} because the ERW&apos;s tools got them right and web search did not. On the first six, web search with code was right too. No run without tools got any of the ten.</p>
-        <CostTable caption="Ten questions, the answer, and what each run said" fmt={(v) => String(num(v))}
-          columns={[{ key: "q", label: "Question" }, { key: "key", label: "Answer" }, { key: "web", label: "Web search" }, { key: "code", label: "Web and code" }, { key: "erw", label: "ERW's tools" }]}
-          rows={data.ten.map((t) => ({ key: t.id, cells: { q: <span className="block min-w-[30ch] font-normal">{t.question}</span>, key: <span className="font-medium">{num(t.key)}{t.unit ? ` ${t.unit === "pct" ? "%" : t.unit}` : ""}</span>, web: said(t.web), code: said(t.code), erw: said(t.erw) } }))}
-          source="The first run of each. Source: docs/benchmark/run/round2.json." />
+        <div className="hidden md:block">
+          <CostTable caption="Ten questions, the answer, and what each run said"
+            columns={[{ key: "q", label: "Question" }, { key: "key", label: "Answer" }, ...SAID.map(([k, label]) => ({ key: k, label }))]}
+            rows={data.ten.map((t) => ({ key: t.id, cells: { q: <span className="block min-w-[30ch] font-normal">{t.question}</span>, key: <span className="font-medium">{key(t)}</span>, ...Object.fromEntries(SAID.map(([k]) => [k, said(t[k])])) } }))} />
+        </div>
+        {/* on a phone the question stands above its answers: in the table the first column would hide them */}
+        <ul className="m-0 list-none p-0 md:hidden">
+          {data.ten.map((t) => (
+            <li key={t.id} className="border-t border-rule py-3 text-sm">
+              <p className="mb-2">{t.question}</p>
+              <dl className="m-0 grid grid-cols-[14ch_1fr] gap-y-1">
+                <dt className="text-muted">Answer</dt><dd className="m-0 font-medium">{key(t)}</dd>
+                {SAID.map(([k, label]) => <Fragment key={k}><dt className="text-muted">{label}</dt><dd className="m-0">{said(t[k])}</dd></Fragment>)}
+              </dl>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-2 text-xs text-muted">The first run of each. Source: docs/benchmark/run/round2.json.</p>
       </div>
     </Brand>
   );
