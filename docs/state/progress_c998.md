@@ -4,17 +4,17 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (10:07 UTC, 24 December) the store is kept (`warehouse/thesis/lists/store/`: 77 companies, 253 events and the gather step's 23, every cell read by a second reader), and
-the first draft is being written: the task is `docs/state/c998/write_task.md`, the report `docs/state/c998/agent/aipower/aipower_v1.md`. If that file is not there, start a writer on `write_task.md` again.
-When it is: `bash docs/state/c998/course.sh` runs the check and says what comes next (proof, then the readers). The readers are three, each alone, by `docs/state/c998/reader_brief.md`. Before each new
-pass, after the course has written `sourcesN.json`: `docs/state/c998/card_sources.py N`, which gives the startups' and the investors' pages their ids. Do not run `store.sh` again.
+**If this window stops here:** (10:49 UTC, 24 December) the first version is written, tried by a proof reader (28 points, all answered) and with its three readers. Their copies and verdicts lie in
+`runs/course_read/` of this worktree: `deebceaf` the seed investor, `50cf6c01` the growth infrastructure investor, `22bc42df` the energy lead of an AI lab. When the three `verdict.md` files are there:
+`docs/state/c998/reader_c.py 1 keep`, then `bash docs/state/c998/course.sh`, which keeps the other two and gives the next pass's tasks; the third verdict goes to the gatherer and the writer beside them.
+After each `sourcesN.json`: `docs/state/c998/card_sources.py N`. Do not run `store.sh` again.
 
 | Part | What | State |
 |---|---|---|
-| A | The checked store | done 10:05: 1,165 cells read by second readers in all, 74 of them marked wrong; the wrong ones written again and read again, or left out; 36 startups' cards, 96 investor pairs |
+| A | The checked store | done: 1,205 cells read by second readers in all, 78 of them marked wrong; the wrong ones written again and read again, or left out; 36 startups' cards, 99 investor pairs |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
-| C | The thesis by the course | first draft being written |
-| D | Up to four passes, three fresh readers after each | |
+| C | The thesis by the course | version 1 written and mended, 10,094 words, 259 sources |
+| D | Three readers after each pass | version 1 with its readers since 10:48 |
 | E | The designer's brief | |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
 
