@@ -1,0 +1,30 @@
+# Chain 1001: the front page
+
+One page, `site/app/design/front`, on branch `wip/c1001-front` only (cut from `wip/c985-launch`). Worktree `erw-c1001`. Sessions 43000 on.
+Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is `docs/design/front_spec.md`.
+
+## If this window stops here
+
+1. Read this file, `docs/design/front_spec.md` and `docs/reviews/design-2026-12-24/front_passes.md`.
+2. Start the page: in `site/`, `NODE_OPTIONS=--max-old-space-size=3072 npx next dev -p 3985` (never a production build on this machine).
+   `site/.env.local` must be there. The page is in review, so the tools open the internal view themselves.
+3. Stills: `node docs/state/c1001/tools/see.mjs runs/c1001/<name>`. Answers tried: `node docs/state/c1001/tools/touch.mjs runs/c1001/<name>`
+   (exit 1 is a trial with no answer). Films: `bash docs/state/c1001/tools/film.sh <name>`.
+4. Go on with the next pass in the pass log. The page's data is rebuilt with `docs/state/c1001/tools/front_data.mjs` (its header says how).
+5. Before a push: `held_public.py --tables <main copy>/warehouse/output --only docs/,design1001`, exit code read. The dev server rewrites
+   `site/AGENTS.md`: put it back (`git checkout -- site/AGENTS.md`) before a commit.
+
+## Log (UTC)
+
+- 24 December, 18:43: precheck passed, no freeze, worktree cut, spec saved and pushed.
+- A: the page drawn from `site/data/design985`; films `front-a-1440.mp4` and `front-a-390.mp4`.
+- B1 to B4 (one commit, because they share one mechanism; each tried on its own by `touch.mjs`): a region, a line, a region's grid page,
+  the arrow keys. B5: a price cell's sixty-day range. B6: one dated figure in each index entry.
+- Type check of the whole site: exit 0. Lint of the page's folder: exit 0.
+
+## Choices made without a person
+
+- The board keeps design985's rows as the spec says, so Texas shows 29 November and Henry Hub 24 November, each with its date. The feeds
+  themselves are newer; the landing row for window 1 says so.
+- On a phone the picture follows the deck, and the two small charts of the lead follow the picture.
+- A finger's first tap on a region reads it; the second opens its grid page.

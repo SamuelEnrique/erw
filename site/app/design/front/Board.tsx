@@ -6,6 +6,7 @@ import type { Row } from "./facts";
 
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const day = (t: string) => `${Number(t.slice(8, 10))} ${MON[Number(t.slice(5, 7)) - 1]}`;
+const short = (t: string) => `${Number(t.slice(8, 10))} ${MON[Number(t.slice(5, 7)) - 1].slice(0, 3)}`;
 const UNIT: Record<string, string> = { "USD/MWh": "$ a MWh", "USD/MMBtu": "$ a million Btu", Bcf: "billion cubic feet", "USD/bbl": "$ a barrel", "USD/gal": "$ a gallon", "USD/t CO2e": "$ a ton", percent: "percent" };
 const fig = (v: number, whole: boolean) => (whole || Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-US") : v.toFixed(2));
 
@@ -29,7 +30,7 @@ function Cell({ r }: { r: Row }) {
         <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />
       </svg>
       {open ? (
-        <p className="b-range" role="status"><span>60-day low <b>{fig(v[kl], whole)}</b> {day(days[kl])}</span><span>60-day high <b>{fig(v[kh], whole)}</b> {day(days[kh])}</span></p>
+        <p className="b-range" role="status"><span>60-day low <b>{fig(v[kl], whole)}</b> {short(days[kl])}</span><span>60-day high <b>{fig(v[kh], whole)}</b> {short(days[kh])}</span></p>
       ) : (
         <p className="b-range">
           <span className="b-move">{r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg><b>{fig(Math.abs(r.week.ch), whole)}</b> in a week</>}</span>

@@ -35,10 +35,10 @@ const last = (o) => Object.keys(o).sort().at(-1), mean = (a) => a.reduce((x, y) 
 const index = {};
 const put = (href, figure, what, when, file) => { index[href] = { figure, what, when, file }; };
 
-{ const b = read("board.json"), rows = Object.values(b.rows).filter((r) => r.status === "ok"); put("/board", n0(rows.length), "prices, rates and spreads with a value today", day(b.built.slice(0, 10)), "site/data/board.json"); }
+{ const b = read("board.json"), rows = Object.values(b.rows).filter((r) => r.status === "ok"); put("/board", n0(rows.length), "prices, rates and spreads, each with its date", day(b.built.slice(0, 10)), "site/data/board.json"); }
 { const y = home.years.ercot, m = Math.max(...y.price.filter((v) => v !== null)), k = y.price.indexOf(m); const d = new Date(Date.UTC(2025, 11, 1) + k * 3600e3).toISOString();
   put("/prices", `$${n0(m)}`, "a MWh, the year's dearest hour in north Texas", day(d.slice(0, 10)), "site/data/design985/home.json (site/data/datacenter/ercot_2026.json)"); }
-{ const s = read("supply.json").rows.find((r) => r.id === "eia-nw2-epg0-swo-r48-bcf"); put("/supply", `${n0(s.last.v)} Bcf`, "of gas in storage in the Lower 48", day(s.last.t), "site/data/supply.json"); }
+{ const s = read("supply.json").rows.find((r) => r.id === "eia-wcestus1"); put("/supply", `${n0(s.last.v)} million`, "barrels of crude oil in commercial tanks", day(s.last.t), "site/data/supply.json"); }
 { const y = home.years.ercot; put("/cost-of-power", `$${mean(y.price.filter((v) => v !== null)).toFixed(2)}`, "a MWh for a load that never switches off, north Texas", `${month(y.from)} to ${month(y.to)}`, "site/data/datacenter/ercot_2025.json, ercot_2026.json"); }
 { const c = read("seller/capture.json").grids.ercot.hubs[0].rt, ms = Object.keys(c.solar).sort().filter((m) => c.solar[m][0] === c.solar[m][1]), m = ms.at(-1), v = c.solar[m]; put("/cost-of-power/seller", `$${(v[4] / v[3]).toFixed(2)}`, "a MWh, what Texas solar was paid on average", month(m), "site/data/seller/capture.json"); }
 { const r = read("severance_rules.json").states.TX.products.oil.base[0]; put("/severance", `${(r.rate * 100).toFixed(1)}%`, "of the value of a barrel, Texas's base tax on oil", `since ${day(r.effective)}`, "site/data/severance_rules.json"); }

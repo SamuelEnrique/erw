@@ -6,7 +6,7 @@ import { todayPacific } from "@/lib/dailyrules";
 import { Board } from "./Board";
 import { Lead } from "./Lead";
 import { OneDay, YearStrips } from "./Features";
-import { HOURS, board14, counts, day, dayYear, exchanges, faults, hours, lead, links, map, mix, month, n0, n1, regions, stale, the, usDemand, week, weekday, years } from "./facts";
+import { HOURS, board14, counts, day, dayYear, exchanges, faults, hours, index, lead, links, map, mix, month, n0, n1, regions, stale, the, usDemand, week, weekday, years } from "./facts";
 import "./front.css";
 
 const serif = Source_Serif_4({ variable: "--f-serif", subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"] });
@@ -103,7 +103,7 @@ export default function Front() {
       <section className="f-wrap f-index" aria-labelledby="inside">
         <header className="f-sec"><h2 id="inside">Inside the warehouse</h2><p>The tools read the same tables, so a price in one of them is the price in all of them.</p></header>
         <div>{TOOLS.map((g) => (
-          <section key={g.group}><h3>{g.group}</h3><ul>{g.items.map(([href, name, line]) => <li key={href}><a href={href}>{name}</a><p>{line}</p></li>)}</ul></section>))}
+          <section key={g.group}><h3>{g.group}</h3><ul>{g.items.map(([href, name, line]) => <li key={href}><a href={href}>{name}</a><p>{line}</p>{index[href] && <p className="i-fig"><b>{index[href].figure}</b> {index[href].what} <time>{index[href].when}</time></p>}</li>)}</ul></section>))}
         </div>
       </section>
 
