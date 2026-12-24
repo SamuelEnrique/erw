@@ -1,0 +1,42 @@
+{
+ "kept": 36,
+ "dropped": [
+  {
+   "id": "e5",
+   "claim": "on 2026-05-03: Anthropic agreed to pay SpaceX USD 1.25 billion a month through May 2029 for about 325,000 NVIDIA GPUs at COLOSSUS and COLOSSUS II, two sites brought online on their own power; after the first three months either side may leave on 90 days' notice.",
+   "mark": "wrong",
+   "why": "The page puts 'Cloud Services Agreements' (several) in May 2026 behind the USD 1.25 billion a month and the 325,000 GPUs; its note on the one agreement of 3 May gives neither the fee, the GPUs nor the sites. The day is wrong for the whole; the claim also leaves out that May and June 2026 were at a reduced fee, and the page says 'almost entirely' on on-site power. Mend: 'in May 2026', 'after a reduced fee in May and June'."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-11-02: Cipher Digital expects its three leased Texas campuses, 700 MW gross, to bring about USD 864 million a year of operating income before company costs: about USD 1.23 million a gross megawatt (computed).",
+   "mark": "wrong",
+   "why": "The sum is right (864 / 700 = 1.23, gross MW, revenue less project-level operating expenses, averaged August 2026 to July 2041), but neither Cipher page on this sheet says the three leased campuses are in Texas (it says so only of pipeline sites and Horizon). Mend: strike 'Texas' or cite a page that says it."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Bloom lists the heat rate of its 325 kW Energy Server at 5,811 to 7,127 Btu a kilowatt-hour on the higher heating value: each USD 1 on a million Btu of gas adds about USD 5.8 to 7.1 to a megawatt-hour (computed).\" is done, and nothing later changed it: The maker's published figures, which run from a new unit to a worn one.",
+   "mark": "wrong",
+   "why": "The datasheet gives a range of 'cumulative' efficiency, 65-53%, and a heat rate of 5,811-7,127; it nowhere says the range runs from a new unit to a worn one. Mend: strike that clause."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-12-24: Caterpillar lists the G3520K, the 2,552 to 2,567 kW gas engine chosen for Joule's planned Utah campus, at a maximum electrical efficiency of 46.0%.",
+   "mark": "wrong",
+   "why": "The figures (2,552 to 2,567 kW, 46.0%) stand, but the Caterpillar page names neither Joule nor Utah. ENR (enr.com/articles/61225, August 2025) says the project 'would combine' G3520K sets; no page read says what is so in 2026. Mend: strike the Joule clause or cite and date that page."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-09-30: Solaris counted USD 6,751.5 million of future lease payments under its long-term contracts, USD 820.6 million of it due in 2028, for its power equipment and apart from service fees.",
+   "mark": "wrong",
+   "why": "The figures stand (the years add to 6,751.5), but the note does not say the sum is apart from service fees: for some contracts Solaris elected to account for lease and non-lease parts as a single lease component. Nor does the note say the leases are of power equipment only. Mend: 'future minimum lease payments under its long-term lessor arrangements, leases not yet begun included'."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters; the prospectus gives no megawatts.\" is still open as of 2026-06-12: Closing was expected in May 2026; the prospectus does not say in this note that it had closed.",
+   "mark": "wrong",
+   "why": "A prospectus of June that expected closing in May 2026 cannot show the purchase still open today. Engadget (July 2026) reports that Musk bought the mobile-turbine firm APR Energy in May, probably but not certainly this deal, at an estimated USD 1 billion and not 2 billion; SpaceX's report of 22 October does not mention the purchase. Mend: 'closing was expected in May 2026; no filing read says whether it closed'."
+  }
+ ],
+ "pointers": []
+}

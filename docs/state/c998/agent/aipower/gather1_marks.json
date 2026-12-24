@@ -1,0 +1,190 @@
+{
+ "by": "second reader, aipower 1",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": "5,400 / 150 / 18 = 2.00; critical IT MW, base-term revenue averaged over the term, not net of any cost stated."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "5,200 / 210 / 15 = 1.65; critical IT MW, average over the base term."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": "19,000 / 401 / 20 = 2.37; critical IT MW. The cited page gives no month; TeraWulf's own release is dated 6 July 2026."
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "3,661 / 1,700 = 2.15 a quarter; cloud revenue with the chips and services in it, on active power, so not to be set beside a building's rent."
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "wrong",
+   "why": "The page puts 'Cloud Services Agreements' (several) in May 2026 behind the USD 1.25 billion a month and the 325,000 GPUs; its note on the one agreement of 3 May gives neither the fee, the GPUs nor the sites. The day is wrong for the whole; the claim also leaves out that May and June 2026 were at a reduced fee, and the page says 'almost entirely' on on-site power. Mend: 'in May 2026', 'after a reduced fee in May and June'."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "wrong",
+   "why": "The sum is right (864 / 700 = 1.23, gross MW, revenue less project-level operating expenses, averaged August 2026 to July 2041), but neither Cipher page on this sheet says the three leased campuses are in Texas (it says so only of pipeline sites and Horizon). Mend: strike 'Texas' or cite a page that says it."
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": "The page says 'commenced development' of the pipelines, not construction."
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "wrong",
+   "why": "The datasheet gives a range of 'cumulative' efficiency, 65-53%, and a heat rate of 5,811-7,127; it nowhere says the range runs from a new unit to a worn one. Mend: strike that clause."
+  },
+  "e9": {
+   "mark": "wrong",
+   "why": "The figures (2,552 to 2,567 kW, 46.0%) stand, but the Caterpillar page names neither Joule nor Utah. ENR (enr.com/articles/61225, August 2025) says the project 'would combine' G3520K sets; no page read says what is so in 2026. Mend: strike the Joule clause or cite and date that page."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": "2,025,000,000 / 15 / 300 / 8,760 = 51.4; the 15 years need the customer's 5-year option, and total capital cost on the slide is USD 850 million."
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "wrong",
+   "why": "The figures stand (the years add to 6,751.5), but the note does not say the sum is apart from service fees: for some contracts Solaris elected to account for lease and non-lease parts as a single lease component. Nor does the note say the leases are of power equipment only. Mend: 'future minimum lease payments under its long-term lessor arrangements, leases not yet begun included'."
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "The deck gives the contract; its day, 29 October 2026, is in the 10-Q on this sheet (note 20)."
+  },
+  "e12": {
+   "mark": "right",
+   "why": "The megawatts are compute power (the chips), not site power, and the page does not say from what day the 122, 91 and 64 days are counted."
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The in-service half rests on the Williams 10-Q (late July 2026): 13.7 months at most from the approval, which is not the start of building."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": "Force majeure (8.3) and condemnation (8.4) lead to the same buyout, not illegality alone."
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": "That application was withdrawn on 7 April 2026 and filed again, amended, on 7 May 2026."
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "wrong",
+   "why": "A prospectus of June that expected closing in May 2026 cannot show the purchase still open today. Engadget (July 2026) reports that Musk bought the mobile-turbine firm APR Energy in May, probably but not certainly this deal, at an estimated USD 1 billion and not 2 billion; SpaceX's report of 22 October does not mention the purchase. Mend: 'closing was expected in May 2026; no filing read says whether it closed'."
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

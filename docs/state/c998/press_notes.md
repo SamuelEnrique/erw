@@ -74,3 +74,18 @@ For the writer, by point 3 of `writer.md`: no figure from here enters the report
 - 2026-12-02, Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler, with a: The release gives no price for Argo alone, only about USD 17 billion for over 5 GW together: at most USD 3.4 million a megawatt.
 - 2026-12-03, GE Vernova said its SoftBank contract is a little under 8 GW of gas turbines for one site in Ohio, with more t: The date is that of the statement, not of the contract's signing.
 - 2026-12-24, GE Vernova lists the heat rate of its LM2500XPRESS, a 36.3 MW aeroderivative unit used at a Texas data center,: The date is the day the page was read. This is the lower heating value; gas is sold on the higher one, so fuel bought is more than this figure.
+
+## Cautions by the second readers on cells that stand (say them where the figure is used)
+
+- Rent a megawatt a year (USD 1.65, 2.00 and 2.37 million): for a megawatt of critical IT load, averaged over the base term, rent and not profit; a plant's megawatt is the generator's, and a site needs more
+  than one megawatt of plant for one of IT load. The lease figures on gross megawatts (USD 1.23 million, after project costs) and the cloud revenue (USD 2.15 million, chips included) are other things: not in one row with the three.
+  None of the three leases is said to run on on-site power. So "a year of rent against the cost of the plant" is a sum of unlike sites: say so beside it, and do it both ways (months of rent that pay the plant, at the lowest rent and the
+  dearest plant, and at the highest and cheapest).
+- SpaceX's 122, 91 and 64 days: the megawatts are chips, not site power; the page gives no day on which the count starts. Mississippi's amended order rests on the plaintiffs' brief.
+- Socrates South, under 14 months: from the approval, not from the deal.
+- Williams' Utah contract: the buyout also follows force majeure and condemnation; the application was withdrawn on 7 April and filed again on 7 May 2026.
+- Colusa's money (Solaris) falls due only as each unit is delivered and accepted. Neo is 682 MW in Williams' filings and 500 MW of gas with a 260 MW battery in the siting board's papers.
+- ERCOT's 7,278 MW is the load of the nine projects that bring their own generation, not the size of that generation. 72,776 MW may ask to energize: it is not cleared load.
+- Blue Energy: its release of 17 December 2026 says 2028 and 2030; that of 9 December said 2030 and 2032. Give both dates.
+- National Grid's 35% of Joulent stands at USD 1,263 million in its books, the first payment included.
+- AEP's Cheyenne plant: EIA lists it for February 2027, more than half built; AEP says building was planned to start in 2026, and full operation by the end of 2028.
