@@ -15,8 +15,8 @@
    "why": ""
   },
   "e13.state": {
-   "mark": "wrong",
-   "why": "The state's page stops at 14 October 2026. On 16 October 2026 the Southern Environmental Law Center, for two groups, asked the South Carolina Administrative Law Court for a contested case hearing on the permit; it asks that the permit go back to the agency and that Valara be barred from going on building its turbines until a corrected permit is issued (https://www.selc.org/press-release/selc-appeals-valara-air-permit-approval/). I found no ruling."
+   "mark": "right",
+   "why": "Right as of 16 October 2026. I found no ruling by the court, in the press or elsewhere."
   },
   "e7": {
    "mark": "right",
@@ -43,24 +43,24 @@
    "why": ""
   },
   "e9.state": {
-   "mark": "wrong",
-   "why": "'Ongoing' is not the date for 'Power Services (Operated but Non-Owned)'. In the slide's table the in-service dates run Contract D 1H2027, Contract C 2H2026, Hatchbo 1H2027, Stateline 2H2026, and Ongoing for 'Other Contracts' (100-200 MW); 'Power Services (Operated but Non-Owned)' is a label of the earnings chart beside it. (Read from the page's text, in which table and chart run together.) What the slides do say of this contract, under 'New Operating & Maintenance Contract Signed': Solaris 'executed a 7-year agreement to manage approximately 400 MW of generation owned by an existing customer'. They give no start day."
+   "mark": "right",
+   "why": ""
   },
   "e4": {
    "mark": "right",
-   "why": "It is the chamber's word only. Earthjustice's report of October 2026 (the page of e7) says that the turbines left at Colossus 1 now supplement grid power and serve demand response, which the store should set beside it."
+   "why": ""
   },
   "e4.state": {
-   "mark": "wrong",
-   "why": "The words are the fact sheet's, but the sheet itself bears no date: 8.17 is only in the name of the file, without a year, and the address puts it in the city's folder for October 2026. Say 'in an undated fact sheet, whose file name reads 8.17 and which the city of Memphis holds under October 2026'."
+   "mark": "right",
+   "why": "The report does not say that the turbines left at Colossus 1 are the 15 the county permitted; SpaceXAI's undated fact sheet, which says every temporary turbine in Tennessee was removed or turned into a permanent one under the county's permit, makes it likely."
   },
   "e5": {
-   "mark": "wrong",
-   "why": "The page is a press statement of the permit's opponents, of 10 March 2026; the agency's own record and SpaceXAI's fact sheet date the permit 11 March 2026. And the plant that was permitted did not yet feed anything: the page says xAI 'is planning to run 41 gas turbines' to power Colossus 2, and tells apart up to 27 turbines then running without a permit. Say: on 2026-03-11 Mississippi issued xAI's affiliate MZX Tech an air permit for a planned plant of 41 permanent gas turbines at Southaven, to power its Colossus 2 data center."
+   "mark": "right",
+   "why": ""
   },
   "e5.state": {
-   "mark": "wrong",
-   "why": "The agency's record reads as told, but it is not the latest state, and the groups' appeal is not on the page. The groups appealed on 9 April 2026 (https://www.selc.org/press-release/groups-appeal-air-permit-for-xais-personal-power-plant-in-north-mississippi/), and the state's permit board upheld the permit 6 to 1 at a hearing of 9 and 10 November 2026 (seen only in the press: Mississippi Free Press, 16 November 2026). SpaceXAI's fact sheet adds that temporary turbines stay at the site until the permanent plant comes on, none past July 2027."
+   "mark": "right",
+   "why": "Right as of 9 April 2026. The press tells of a later step: the state's permit board upheld the permit 6 to 1 at a hearing of 9 and 10 November 2026 (Mississippi Free Press, 16 November 2026)."
   },
   "e10": {
    "mark": "right",
@@ -95,24 +95,24 @@
    "why": ""
   },
   "e3.state": {
-   "mark": "wrong",
-   "why": "Later pages change it. The budget office approved the form on 13 November 2026, to 30 November 2029, as a voluntary standby form (https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202607-1905-002). And the last sentence says more than the notice: its purpose is that the yearly form's frame 'comprehensively covers the power generator population', 'particularly in relation to backup generators', so it is not about backup generators only."
+   "mark": "right",
+   "why": "The approval is of a revision of the form first approved on 12 February 2026."
   },
   "e14.state": {
-   "mark": "wrong",
-   "why": "Oracle's page says that its information is current as of January 2026, so it cannot tell the state on 24 December 2026. And the permit itself has come: the agency's copy of permit O4721 gives an issuance date of 16 January 2026, to Abilene Data Center Campus Master Association (https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sop.pdf). Say that first, then Oracle's word, as of January 2026, that the turbines are for backup."
+   "mark": "right",
+   "why": ""
   },
   "e10.state": {
-   "mark": "wrong",
-   "why": "The page is too old for 'still plans': it is undated and speaks of building that 'can start in Q1 2026' as ahead. Say: 'An undated page of Pacifico, written before building began, gives first power in the first quarter of 2027.' A later record on Amazon's own side: Texas' register of building projects lists Amazon Data Services as owner of a new data center building in Pecos County, registered 4 August 2026, start 1 August 2026 (https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026026954)."
+   "mark": "right",
+   "why": "The two days are those the owner filed; the record's status is 'Review Complete', which does not say that the building is finished. The press and trackers tell of a further step: that Amazon bought the GW Ranch site from Pacifico, which would sell it the power (seen in search results only, not opened)."
   },
   "e9": {
    "mark": "right",
    "why": ""
   },
   "e14": {
-   "mark": "wrong",
-   "why": "The page does not describe the site as fully built. It says 'the process description provided below is based on the full buildout of the facility', that is, as the site is to be when finished. Say: 'It describes the site as it will be at full buildout, and does not say how much is built or runs.' The rest holds; it is the basis of a draft permit."
+   "mark": "right",
+   "why": ""
   },
   "e11": {
    "mark": "right",

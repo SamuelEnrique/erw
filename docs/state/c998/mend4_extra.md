@@ -52,3 +52,14 @@ The contract table with what leaving costs; promised against delivered; the Texa
 
 `mwh_sums.py` (last lines) gives the fixed payments a megawatt-hour on both measures of the plant: the 200 MW the state approved, and half of the 556 MW Williams files for the two plants. The report prints both, says that the filing does not give this plant's megawatts by itself, that the payments cover the pipeline too, and that fuel comes on top.
 It never sets one of them alone beside the engine sum. The 556 MW and the 200 MW never stand in two tables without a word on why they differ. Socrates the Younger the same: what the state approved, and what the filing says.
+
+## 7. What the gatherers found, and what it does to the argument (13:27 UTC)
+
+- **The clause** (`fills/p4_leases.md`, tables 1 and 2; only cells marked right may be used). In terms, the landlord's date moves for a late utility on one campus (SB Energy's PORTS-Pike, one form of lease) and does not on another (Milam). In four more the utility is not named, only force majeure. The rest do not tell, or black it out. So: **who bears a late grid is mostly not public, and where it is, the same landlord signed it both ways.**
+  Never "leases say"; always how many were read, and that filed leases are not a sample of all leases.
+- **The worth.** Whoever **owns** the plant keeps what is left; whoever **rents** it gets nothing back and owes 50 to 100 percent of the revenue left if he leaves (Solaris). The finding on the plant's worth therefore holds for an owner only. Say so in the finding itself.
+  What the pages bear: one plant cut short left about 0.78 of its book value; used or resold turbines cost Solaris about USD 0.8 to 1.7 million a megawatt, machines alone, which is about 40 to 85 percent of the store's sample cost of a whole plant, before taking down and moving, which no page prices. These are prices of a year in which makers are sold out. No owner states a value at the end.
+  So the row "half back" is a case, not a forecast, and the report says which facts stand above and below it.
+- **What runs** (`p4_running`): few plants are shown running as a datacenter's main power, by an owner's own word or a filing. Say "shown running on the pages read", never "only these run". EIA's monthly list of November 2026 lacks Socrates South, which its owner's filing says is in service: that is the finding, and it is about the list, not about the plant. EIA's instructions could not be read, so why it is missing is not told.
+- **The ladder** (`agent/aipower/ladder.md`): rungs marked right only. Head the section with the count.
+- **Press facts to tell plainly, paper and month, no figure:** the permit board upheld Southaven's permit in November; the pause at Monarch; Frontier's permit; Mainspring's later round. Everything else in the `p4_*_press.md` files only where a sentence needs it.
