@@ -655,3 +655,14 @@ body:has(.np) > main { max-width: none; padding: 0; }
 @media (max-width: 899px) { .np .span15 p:has(.ran) { display: grid; grid-template-columns: 1fr auto; } .np .span15 .ran { grid-column: 1 / -1; order: 3; } }
 .np [data-plate="sixteen"] { margin-bottom: 34px; } @media (min-width: 900px) { .np .span15 p:has(.ran) { justify-content: flex-start; gap: 0 28px; } .np .span15 p:has(.ran) > :last-child { margin-left: auto; text-align: right; } }
 @media (max-width: 899px) { .np .under-sixteen { grid-template-columns: minmax(0, 1fr) !important; gap: 6px 0; } }
+/* ==== session 44063: a ninth pass, from three new readers (readers/s9_*.md) ==== */
+/* the figure stands past the bar's end, in room the track keeps for it, so every bar stays on the one scale */
+.np .values .track { align-items: center; display: flex; gap: 10px; padding-right: 86px; } .np .values .track :is(.bar, .fig) { flex: none; } .np .values .track .fig { white-space: nowrap; width: 0; }
+@media (min-width: 900px) { .np .values > div:has(> .track > .fig) { grid-template-columns: 330px minmax(0, 1fr); } }
+.np [data-plate="dug"] + [data-plate] { margin-top: 34px; }
+.np .fourteen.of-36 { gap: 4px; margin: 4px 0 0; } .np .of-36 i { height: 44px; } .np [data-plate="published"] { margin-bottom: 34px; }
+.np .two-tests { border-top: 1px solid var(--ink); padding-top: 14px; } .np .two-tests { margin-bottom: 0; } .np .two-tests + .src-line { color: var(--grey); font-size: 13px; margin: 18px 0 40px; }
+.np .smallhead + .marks { padding: 0 0 12px; }
+.np .co-card .co-src { align-items: baseline; }
+@media (min-width: 900px) { .np .span15 p:has(.ran) { display: grid; grid-template-columns: 1fr auto; } .np .span15 p:has(.ran) .ran { grid-column: 1 / -1; order: 3; } }
+@media (max-width: 899px) { .np .fourteen.of-36 { display: grid; grid-template-columns: repeat(18, 1fr); } .np .of-36 i { height: 22px; } }

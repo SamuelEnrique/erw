@@ -92,8 +92,10 @@ class TheDrawings(unittest.TestCase):
         self.assertEqual(len(PAGES["buyers"]["says"]), len(DATA["contracts_buyers"]))
         self.assertEqual(len(PAGES["exit"]["value"]["rows"]), len(DATA["fervo_value"]))
         self.assertEqual(len(PAGES["capital"]["stack"]["names"]), len(DATA["fervo_stack"]))
-        self.assertEqual(sorted(i for _, rows in PAGES["cost"]["rows"] for i, *_ in rows), list(range(len(DATA["cost_kw"]))))
-        self.assertEqual({k for k, *_ in PAGES["map"]["bar"]["parts"]}, {"Build and run the wells", "The six other places"})
+        self.assertEqual(sorted(i for _, rows in PAGES["cost"]["rows"] for i, *_ in rows if i < 100), list(range(len(DATA["cost_kw"]))))
+        self.assertEqual([i for _, rows in PAGES["cost"]["rows"] for i, *_ in rows if i > 100], [15585])  # booked for the first block, USD 514.3 million over 33 MW
+        self.assertAlmostEqual(514.3e6 / 33000, 15585, delta=2)
+        self.assertEqual({k for k, *_ in PAGES["map"]["bar"]["parts"]}, {"Build and run the wells", "The rest of the chain"})
         self.assertNotIn("rounds_reported", DATA)
 
     def test_the_words_counted_from_the_files(self):
@@ -129,10 +131,14 @@ class TheDrawings(unittest.TestCase):
         src = """import { REVENUE, back, costFor, flows, yearly } from "./site/lib/thesis/kilowatt.ts";
 const cases = JSON.parse(process.argv[1]), base = { revenue: REVENUE, run: 160, fall: 0, credit: "none", again: 0 };
 console.log(JSON.stringify([cases.map((c) => yearly(flows({ ...base, cost: c.cost_usd_per_kw, years: c.years, ...(/production/.test(c.case) ? { credit: "production" } : /investment/.test(c.case) ? { credit: "investment" } : c.case[0] === "2" ? { fall: 0.02 } : c.case[0] === "3" ? { again: 0.25 } : c.case[0] === "4" ? { run: 46.7 / 0.105 } : {}) }))),
-  back(flows({ ...base, cost: 7000, years: 15 })), back(flows({ ...base, cost: 5500, years: 15 })), yearly(flows({ ...base, years: 15, cost: costFor(6.944, { ...base, cost: 1, years: 15 }) }))]));"""
+  back(flows({ ...base, cost: 7000, years: 15 })), back(flows({ ...base, cost: 5500, years: 15 })), yearly(flows({ ...base, years: 15, cost: costFor(6.944, { ...base, cost: 1, years: 15 }) })),
+  ["none", "production", "investment"].map((credit) => yearly(flows({ ...base, cost: 7000, years: 15, credit, revenue: 7.2e9 / (658000 * 15) })))]));"""
         q = subprocess.run(["node", "--experimental-strip-types", "--no-warnings", "--input-type=module", "-e", src, json.dumps(DATA["unit_model"])], capture_output=True, text=True, encoding="utf-8", cwd=ROOT)
         self.assertEqual(q.returncode, 0, q.stderr)
-        got, first, target, loan = json.loads(q.stdout)
+        got, first, target, loan, earlier = json.loads(q.stdout)
+        # the first three blocks sell at the earlier contracts' price: USD 7.2 billion over 658 MW and 15 years
+        for v in earlier:
+            self.assertIn(f"{v:.1f}%", PAGES["return"]["deck"])
         for g, c in zip(got, DATA["unit_model"]):
             self.assertAlmostEqual(g, c["internal_rate_of_return_percent"], delta=0.0501, msg=c)
         self.assertEqual((round(first, 1), round(target, 1), round(loan, 3)), (11.1, 8.7, 6.944))
