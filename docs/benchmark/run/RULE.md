@@ -88,3 +88,15 @@ What cannot be mended here: every reader is a subagent of Claude Code, so it sta
 ## Four misses that are our wording (found by a cold reader, after round 2)
 
 Web and code missed j28, j29, j30 and j38, and the connector got them. The misses are about what is counted. ERCOT's projects approved for synchronization are not "active" in our table, and web and code counted them. It counted SPP's suspended agreements, and left out New York's units out of service. The questions as asked did not say. The marks stand by the keys: 134. With those four allowed it is 138, and the connector's 139 is no lead. The words were added to all four afterwards, and no key moved.
+
+## The second outside set: the rule, written before a question exists (24 December, 19:35 UTC)
+
+The first outside set showed where the connector failed, and the connector was mended for it. A score on those 40 would now be tuned to them, so they are not asked again. This is the test of the mend.
+
+- **The connector is frozen** at commit `a3a226db46026c42b71084b805cc2f50aac7714d`, version 0.3.0. SHA-256 of `connector/erw_mcp.py`: `5f2464b9d818c99fb476785cba479463c3f09fd815712c7aea43a45f858a62d4`. It is not changed before the set is marked, whatever the result. The tables it reads are those of the data machine on 24 December, not frozen: the daily run may add a day.
+- **The writers.** Four fresh subagents with the web and code write ten questions each. They are told to know nothing of the ERW, are not told that a connector exists, and may not look at this computer's project. Each is given a field, so that they do not write the same question: demand and generation; prices and bills; gas, oil and coal; plants, projects and emissions. The fields were fixed here, by the session that mended the connector. The questions within them are the writers' own.
+- **The key** of each question is worked by its writer from the publisher's own files. **A second fresh reader** works every key again with its own code, without seeing the first. Where they differ, the question is mended or dropped before anyone is asked, and a new one is written for it.
+- **No question of the first outside set** may come back. A question on the same figure for the same place and period is replaced.
+- **Asked:** connector twice, web and code twice, by fresh readers, ten questions a page, shuffled for each run. The rule of marking is the one above. No tools is not asked again: it got 0 of 40 and 1 of 145.
+- **Every result is reported,** whichever way it goes, with the first outside set beside it and marked as seen.
+- **Known tilt.** Writers and checkers have the web and code, so every question can be answered that way. Some will ask for figures the ERW does not hold or may not show. There the right thing for the connector is to decline, and it counts as not right.
