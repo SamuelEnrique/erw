@@ -23,13 +23,16 @@ Instead: every date EIA lists must carry a number, except that a date EIA
 lists with an empty value is an unpublished observation and is omitted (the
 standard's rule for a missing observation), and is logged; each series must
 reach within 10 calendar days of the run, or the table is stale and not
-written. Every run asks for the whole history and merges it into the table held on (entity, variable, ts_utc)
+written. A US benchmark's price dated a day the New York exchange was closed is EIA's repeat of an
+earlier price in its API (Labor Day 2026: Friday's WTI, 92.69): EIA's own history page leaves the day
+blank, so no row is written and one held leaves the table (CLOSED_FROM, session 41103). Every run asks for the whole history and merges it into the table held on (entity, variable, ts_utc)
 (ip.write_csv): a value EIA revises replaces the old one, and a row EIA no longer gives stays (session 2018).
 Negative prices are real (WTI, 2020-04-20). The key comes from EIA_API_KEY.
 """
 
 import argparse
 import datetime as dt
+import functools
 import os
 import sys
 import time
@@ -37,6 +40,8 @@ import traceback
 
 import pandas as pd
 import requests
+from pandas.tseries.holiday import (AbstractHolidayCalendar, GoodFriday, Holiday, USLaborDay, USMartinLutherKingJr,
+                                    USMemorialDay, USPresidentsDay, USThanksgivingDay, nearest_workday, sunday_to_monday)
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import iso_prices as ip  # noqa: E402  shared: raw capture, merge-writer, logs, redaction
@@ -60,6 +65,26 @@ REPORTS = {
                               API + "petroleum/pri/spt/"),
 }
 NAME = "eia_fuel_spot_prices"
+# Session 41103. From these dates EIA's history pages (dnav/pet/hist/RWTCD.htm, dnav/ng/hist/rngwhhdD.htm, read 24 December
+# 2026) print no price on any day the exchange was closed, while the API still gave 11 for WTI and 7 for Henry Hub. Before
+# them the pages do print some (WTI to 1997, Henry Hub in 2015 to 2017), and those stay. Brent trades in London: no rule.
+CLOSED_FROM = {"eia:wti_cushing": "1998-01-01", "eia:henry_hub": "2018-01-01"}
+
+
+class ExchangeClosed(AbstractHolidayCalendar):
+    """The days the New York energy exchange has no trading day at all. Columbus Day and Veterans Day are trading days."""
+    rules = [Holiday("New Year's Day", month=1, day=1, observance=sunday_to_monday), USMartinLutherKingJr, USPresidentsDay, GoodFriday,
+             USMemorialDay, Holiday("Juneteenth", month=6, day=19, start_date="2022-06-01", observance=nearest_workday),
+             Holiday("Independence Day", month=7, day=4, observance=nearest_workday), USLaborDay, USThanksgivingDay,
+             Holiday("Christmas Day", month=12, day=25, observance=nearest_workday)]
+
+
+@functools.lru_cache(maxsize=None)
+def closed_days(entity, last):
+    """The closed days ("YYYY-MM-DD") on which a price of this series is a repeat, to the given last date."""
+    if entity not in CLOSED_FROM:
+        return frozenset()
+    return frozenset(ExchangeClosed().holidays(CLOSED_FROM[entity], last).strftime("%Y-%m-%d"))
 
 
 def fetch_series(route, series, key, log):
@@ -107,7 +132,10 @@ def shape(entity, df, log):
     empty = df[value.isna()]
     for _, r in empty.iterrows():
         log(f"  {series} {r['period']}: EIA lists the date with no value; omitted (not published)")
-    keep = value.notna()
+    closed = df["period"].isin(closed_days(entity, df["period"].max()))
+    for _, r in df[closed & value.notna()].iterrows():
+        log(f"  {series} {r['period']}: the exchange was closed; EIA's API gives {r['value']}, its history page nothing; omitted")
+    keep = value.notna() & ~closed
     d = df[keep]
     return pd.DataFrame({
         "entity": entity,
@@ -163,6 +191,8 @@ def main(argv=None):
             "Shape: series (docs/datastandard.md v0). Units: USD/MMBtu (Henry Hub), USD/bbl (WTI, "
             "Brent). freq P1D: ts_utc is the trading date at 00:00:00Z, a date, not an instant.",
             "Window: the full daily history the EIA API v2 offers; each run merges it into the table held (a revised value replaces the old; a row EIA stops giving stays).",
+            "Closed days: EIA's API repeats an earlier price on some US market holidays; its history pages leave them blank. From "
+            + ", ".join(f"{d} for {e}" for e, d in CLOSED_FROM.items()) + " such a day has no row (session 41103).",
             f"Retrieved: {run_id} (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2",
             f"Run log: warehouse/output/logs/eia_fuels_{run_id}.log (every API request, key removed)",
             f"Raw files: warehouse/raw/eia_fuels/{run_id}/ (not in git; manifest.csv lists each file and URL)",
@@ -173,7 +203,9 @@ def main(argv=None):
         header.append("Series: eia:henry_hub = RNGWHHD, eia:wti_cushing = RWTC, eia:brent = RBRTE. "
                       "Trading days only: dates without a value are not in the table. Dates EIA "
                       f"lists with no value, omitted: {omitted}. Negative values are real.")
-        ip.write_csv(s[ip.SERIES_COLS], NAME, header, log)
+        last = s["ts_utc"].max()[:10]
+        ip.write_csv(s[ip.SERIES_COLS], NAME, header, log,
+                     gone={(e, "spot_price", f"{d}T00:00:00Z") for e in CLOSED_FROM for d in closed_days(e, last)})
         ip.update_sources([dict(source=src, publisher="U.S. Energy Information Administration (EIA)",
                                 report=r[0], report_url=r[1], document_list=r[2], tables=[NAME])
                            for src, r in REPORTS.items()])
