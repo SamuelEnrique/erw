@@ -1,0 +1,1 @@
+{"tables": ["ercot_large_load_status", "nrc_license_actions", "lbnl_interconnection_queue", "eia930_demand_growth", "eia_retail_electricity_prices", "eia_heat_rates_annual", "eia_capacity_factors_monthly", "eia_drilling_monthly"]}

@@ -1,0 +1,29 @@
+{
+ "question": "How much large load has been cleared to connect, how much of it is drawing power, and how long is the wait for the grid that on-site power avoids?",
+ "names": ["Behind-the-meter power for datacenters", "Bring your own power for datacenters", "Datacenter power that does not wait for the grid", "Onsite generation for AI datacenters", "Speed to power for AI"],
+ "definition": "Power plants, fuel cells, batteries and small reactors built at or beside an AI datacenter so that it can run before, or without, a full grid connection, and the firms that find sites and get them connected sooner.",
+ "out_of_scope": ["utility-scale plants that sell to the grid under a power purchase agreement with no plant at the datacenter", "datacenter cooling and server efficiency", "chips and models", "power trading", "diesel backup generators used only in an outage", "large reactors restarted or uprated for a datacenter contract, except as the comparison"],
+ "parts": [
+  {"name": "On-site gas generation", "who": "developers and owners of gas turbines and engines at datacenters, young turbine makers, and the turbine and engine manufacturers that supply them"},
+  {"name": "Fuel cells", "who": "makers of solid oxide and other fuel cells sold to datacenters, and the funds that own the installed units"},
+  {"name": "Batteries at the site", "who": "makers and integrators of batteries that let a datacenter connect sooner, ride through grid limits or smooth its load, and the firms that make a datacenter's load flexible"},
+  {"name": "Small reactors", "who": "developers of reactors of 300 megawatts or less that name datacenters as customers"},
+  {"name": "Site finders and grid connection", "who": "firms whose software or development work finds powered land, studies connections or gets a large load connected sooner"},
+  {"name": "Buyers and builders", "who": "the datacenter developers, cloud companies and AI labs that order on-site power"}
+ ],
+ "series": [
+  {"id": "erw:ercot_large_load_status|ercot:large_load|approved_to_energize_mw", "title": "Large load that ERCOT has approved to energize in Texas (ERCOT)", "measure": "large load approved to connect", "what": "megawatts of large loads, datacenters among them, that have received ERCOT's Approval to Energize, as each of its status reports states"},
+  {"id": "erw:ercot_large_load_status|ercot:large_load|observed_simultaneous_peak_mw", "title": "Highest hour of the approved large loads together in Texas (ERCOT)", "measure": "approved large load drawing power at one hour", "what": "megawatts drawn by ERCOT's approved large loads in the one hour when they together drew the most, as each of its status reports states"}
+ ],
+ "near": [
+  {"id": "erw:interconnection_phases_annual|queue:us:all|request_to_agreement_median_months", "what": "months a US power project waits from its request to a signed grid agreement: a plant's wait, not a datacenter's"},
+  {"id": "erw:interconnection_phases_annual|queue:us:all|agreement_to_operation_median_months", "what": "months from a signed grid agreement to operation for US power projects: a plant's wait, not a datacenter's"},
+  {"id": "erw:interconnection_queue_summary|queue:us:gas|mw_entered", "what": "megawatts of gas plants that asked for a US grid connection in the year"},
+  {"id": "erw:eia930_demand_growth|eia930:US48|ytd_avg_demand_mw", "what": "average demand of the Lower 48 states so far in the year"},
+  {"id": "erw:eia930_demand_growth|eia930:ERCO|ytd_avg_demand_mw", "what": "average demand in ERCOT so far in the year"},
+  {"id": "erw:eia_heat_rates_annual|eia_epa_heat_rate:natural_gas|heat_rate", "what": "fuel a US gas plant burns for each megawatt-hour, the comparison for an on-site unit"}
+ ],
+ "companies_to_find": ["Bloom Energy", "FuelCell Energy", "VoltaGrid", "Crusoe", "Boom Supersonic (Superpower turbine)", "ProEnergy", "Solaris Energy Infrastructure", "Liberty Energy", "Williams (Socrates)", "GE Vernova", "Caterpillar", "Wartsila", "Mainspring Energy", "Arbor Energy", "Oklo", "X-energy", "Aalo Atomics", "Valar Atomics", "Radiant", "Last Energy", "Kairos Power", "Natura Resources", "Deep Fission", "Antares", "General Matter (only if in the niche)", "Base Power (only if in the niche)", "Redwood Materials", "Element Energy", "ON.energy", "Emerald AI", "GridCARE", "Verrus", "Cloverleaf Infrastructure", "Tract", "Paces", "Enchanted Rock", "Exowatt", "Hadrian (only if in the niche)", "Heron Power", "Amperesand", "DG Matrix", "Peak Energy", "Form Energy", "Critical Loop", "Lancium", "Fermi America", "Pacifico Energy", "Joule Capital Partners", "Calibrant Energy", "xAI", "OpenAI (Stargate)", "Meta", "Oracle", "Amazon", "Google", "Microsoft", "Brookfield", "American Electric Power"],
+ "events_to_find": ["orders of fuel cells and turbines for datacenters in the last twelve months, with megawatts and dates of delivery", "equity rounds of companies in this niche since June 2025", "FERC's large-load interconnection rule and its rulings on co-located load", "Texas Senate Bill 6 and the state laws on a datacenter's own power", "air permits granted or challenged for gas turbines at datacenters", "turbine makers' backlogs and delivery dates in their latest quarter", "reactors that reached criticality, a construction permit or a licence", "the first on-site plants that began to run and what they cost", "cancelled or delayed on-site projects"],
+ "where_to_look": ["SEC filings of Bloom Energy, Solaris, Liberty Energy, GE Vernova, Caterpillar, Williams, Oklo, FuelCell Energy, Fermi America and Crusoe's lenders", "FERC, the Public Utility Commission of Texas and state air regulators", "the NRC and the Department of Energy's reactor pilot programme", "the companies' own newsrooms", "the investors' own announcements", "ERW's large_load_public, utility_large_load_queue_totals, state_large_load_laws, eia860m_planned_generators tables"]
+}
