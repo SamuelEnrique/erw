@@ -4442,6 +4442,401 @@
     },
     "as_of": "2026-12-24"
    }
+  },
+  {
+   "name": "Torus",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
+    ],
+    "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital.",
+    "publisher": "Torus",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Magnetar, ICONIQ, Origin Ventures, Ridgeline Partners, Trinity Capital",
+    "pages": [
+     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
+    ],
+    "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital.",
+    "publisher": "Torus",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "growth capital; the release does not say how much is equity and how much is debt, USD 500 million",
+    "pages": [
+     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
+    ],
+    "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital.",
+    "publisher": "Torus",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "date": "2026-11-11",
+    "kind": "growth capital; the release does not say how much is equity and how much is debt",
+    "amount": "USD 500 million",
+    "investors": "Magnetar led, with ICONIQ, Origin Ventures, Ridgeline Partners and Trinity Capital",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid.",
+    "pages": [
+     "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry"
+    ],
+    "said": "Foundry is prefabricated and modular, at 1-20 MW per site, with no building construction required. ... Foundry is installed behind the meter, using available headroom, or available electricity, at individual transformers. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection.",
+    "publisher": "Torus",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-11"
+   }
+  },
+  {
+   "name": "Aston Power",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.astonpower.com/news"
+    ],
+    "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth",
+    "publisher": "Aston Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Building Ventures, TDK Ventures, JLL Spark",
+    "pages": [
+     "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/"
+    ],
+    "said": "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures",
+    "publisher": "JLL Spark, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "funding, no stage named on this page, USD 20 million",
+    "pages": [
+     "https://www.astonpower.com/news"
+    ],
+    "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million",
+    "publisher": "Aston Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "date": "2026-06-16",
+    "kind": "funding, no stage named on this page",
+    "amount": "USD 20 million",
+    "investors": "TDK Ventures and JLL",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record.",
+    "pages": [
+     "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/"
+    ],
+    "said": "Aston Power’s platform is designed to deliver utility-grade power in just 2 to 3 years. ... capable of flexibly operating between standalone operations and grid-tied operations. ... real-time optimization of diverse supply sources spanning the grid and on-site resources including solar, batteries, and natural gas",
+    "publisher": "TDK Ventures, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-06-16"
+   }
+  },
+  {
+   "name": "Branch Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years"
+    ],
+    "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital.",
+    "publisher": "Clean Energy Ventures, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Piva Capital, Clean Energy Ventures, Active Impact Investments, Whitecap Venture Partners, Prelude Ventures, Zero Infinity Partners, Inovia Capital",
+    "pages": [
+     "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years"
+    ],
+    "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital.",
+    "publisher": "Clean Energy Ventures, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series B, USD 33 million",
+    "pages": [
+     "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years"
+    ],
+    "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital.",
+    "publisher": "Clean Energy Ventures, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "date": "2026-09-15",
+    "kind": "Series B",
+    "amount": "USD 33 million",
+    "investors": "Piva Capital and Clean Energy Ventures led",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "A battery in one container, placed at warehouses, hotels, factories and shops; Branch sells its stored power to the grid or to buyers such as the largest datacenter owners. Its page names no datacenter among the places where they stand.",
+    "pages": [
+     "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years"
+    ],
+    "said": "Everything needed to store and deliver electricity fits inside one container about the size of a parking space ... Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... dispatching the battery's stored capacity to the grid or to contracted offtakers such as hyperscalers",
+    "publisher": "Clean Energy Ventures, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-15"
+   }
+  },
+  {
+   "name": "Mavria",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://mavria.com/introducing"
+    ],
+    "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures.",
+    "publisher": "Mavria",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Paradigm, AMP PBC, Liquid 2, Critical Frontier, Dream Ventures",
+    "pages": [
+     "https://mavria.com/introducing"
+    ],
+    "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures.",
+    "publisher": "Mavria",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "seed; the page bears no day, and 24 December 2026 is only the day it was read, not told for this round; USD 130 million is the total over a pre-seed and a seed round",
+    "pages": [
+     "https://mavria.com/introducing"
+    ],
+    "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures.",
+    "publisher": "Mavria",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "date": "2026-12-24",
+    "kind": "seed; the page bears no day, and 24 December 2026 is only the day it was read",
+    "amount": "not told for this round; USD 130 million is the total over a pre-seed and a seed round",
+    "investors": "Paradigm led the latest, with AMP PBC, Liquid 2, Critical Frontier and Dream Ventures",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own.",
+    "pages": [
+     "https://mavria.com/terrain"
+    ],
+    "said": "Terrain, is a factory-built data center platform designed for high-density AI compute. ... Power, cooling, controls and IT pods are designed, integrated and tested as a standardized system before deployment.",
+    "publisher": "Mavria",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "ReflowX",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: its home, about and press pages do not say who owns it",
+    "owner: its home, about and press pages name no investor",
+    "round: its home, about and press pages tell no round"
+   ],
+   "leads": [],
+   "role": {
+    "value": "A marketplace for used and surplus gas turbines, engines and whole plants, with inspection, transport and installation. Its home page names no datacenter among its buyers.",
+    "pages": [
+     "https://www.reflowx.com/"
+    ],
+    "said": "The marketplace for used and surplus gas turbines, steam turbines, power plants, gensets and grid equipment, with verified technical data and expert support from RFQ to installation. ... We coordinate dismantling, logistics and installation so the asset is back in service fast. ... in front of qualified buyers worldwide: utilities, IPPs, EPCs and industrial operators.",
+    "publisher": "ReflowX",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "AGent Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors"
+    ],
+    "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP).",
+    "publisher": "AGent Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "Spero Ventures, MassMutual Ventures, Intrepid Investment Management, CIV, Zero Infinity Partners",
+    "pages": [
+     "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors"
+    ],
+    "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP).",
+    "publisher": "AGent Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "seed, USD 11 million",
+    "pages": [
+     "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors"
+    ],
+    "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP).",
+    "publisher": "AGent Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "date": "2026-08-13",
+    "kind": "seed",
+    "amount": "USD 11 million",
+    "investors": "Spero Ventures and MassMutual Ventures led",
+    "class": "equity round"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Software that gathers backup generators at businesses, AI data centers among them, and runs them together as one power plant; the owner is paid.",
+    "pages": [
+     "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors"
+    ],
+    "said": "the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets, turning them into rapidly dispatchable, highly reliable distributed power plants. ... at zero cost to the asset owner, who earns new revenue instead.",
+    "publisher": "AGent Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-13"
+   }
+  },
+  {
+   "name": "Critical Energy",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://macventurecapital.com/portfolio/"
+    ],
+    "said": "Critical Energy is developing next-generation geothermal power systems designed to deliver clean, scalable energy at lower cost. CEO Spencer Jackson Investors Michael Palank",
+    "publisher": "MaC Venture Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    }
+   },
+   "owner": {
+    "value": "MaC Venture Capital; its pages name no other",
+    "pages": [
+     "https://macventurecapital.com/portfolio/"
+    ],
+    "said": "Critical Energy is developing next-generation geothermal power systems designed to deliver clean, scalable energy at lower cost. CEO Spencer Jackson Investors Michael Palank",
+    "publisher": "MaC Venture Capital, an investor in the company",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as": "investors"
+   },
+   "round": null,
+   "gaps": [
+    "round: its own pages only list press headlines, one of which gives USD 22 million; MaC and Humba's pages give no sum, and Upfront's and Susa's gave our reader no text about it"
+   ],
+   "leads": [],
+   "role": {
+    "value": "Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat.",
+    "pages": [
+     "https://criticalenergy.com/why-waste-heat/"
+    ],
+    "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers and install in weeks, not years ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust",
+    "publisher": "Critical Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
   }
  ],
  "plants": [
@@ -4538,6 +4933,10 @@
   "Equiptra: status: its home, about and contact pages do not say who owns it",
   "Equiptra: owner: its home, about and contact pages name no investor",
   "Equiptra: round: its home, about and contact pages; only the press tells of a seed round",
-  "Fluxco: round: fluxco.com and Congruent's page give no round; 8VC's company list does not name it; only the press tells of a seed round"
+  "Fluxco: round: fluxco.com and Congruent's page give no round; 8VC's company list does not name it; only the press tells of a seed round",
+  "ReflowX: status: its home, about and press pages do not say who owns it",
+  "ReflowX: owner: its home, about and press pages name no investor",
+  "ReflowX: round: its home, about and press pages tell no round",
+  "Critical Energy: round: its own pages only list press headlines, one of which gives USD 22 million; MaC and Humba's pages give no sum, and Upfront's and Susa's gave our reader no text about it"
  ]
 }

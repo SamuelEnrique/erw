@@ -1,22 +1,22 @@
 {
- "by": "second reader, aipower p3_problems",
+ "by": "second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
  "day": "2026-12-24",
  "marks": {
   "e24": {
-   "mark": "wrong",
-   "why": "The page (14 May 2026) says Certarus \"is commissioning\" the hub and that it \"will come online this month\": not opened that day. Write: \"won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City, and was commissioning a supply hub there, due online that month\"."
+   "mark": "right",
+   "why": ""
   },
   "e24.state": {
    "mark": "right",
-   "why": "The datacenter part is the page's. Certarus' news list was read: its later items (6 August, 10 November, 15 December 2026) are on other subjects."
+   "why": "Certarus' news list was read: its later items are on other subjects."
   },
   "e5": {
-   "mark": "wrong",
-   "why": "The USD 140 million is, on the page, \"per policy for earthquake and hurricane risks\" in the U.S., not for any natural disaster. Write: \"launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter\"."
+   "mark": "right",
+   "why": ""
   },
   "e5.state": {
-   "mark": "wrong",
-   "why": "Done is right, but the cell repeats the USD 140 million as the limit for any natural disaster; the page gives it per policy for earthquake and hurricane risks in the U.S. only. Mend with e5."
+   "mark": "right",
+   "why": ""
   },
   "e16": {
    "mark": "right",
@@ -34,41 +34,13 @@
    "mark": "right",
    "why": ""
   },
-  "k1.problem": {
-   "mark": "right",
-   "why": ""
-  },
-  "k1.solution": {
-   "mark": "right",
-   "why": ""
-  },
-  "k1.founders": {
-   "mark": "right",
-   "why": ""
-  },
-  "k1.raised": {
-   "mark": "right",
-   "why": ""
-  },
-  "k1.place": {
-   "mark": "right",
-   "why": ""
-  },
-  "k1.buys": {
-   "mark": "right",
-   "why": ""
-  },
-  "k1.stage": {
-   "mark": "right",
-   "why": ""
-  },
   "e6": {
-   "mark": "wrong",
-   "why": "Neither the page nor the home page calls Arbol the insurer: it says \"our risk models, underwriting team and reinsurer\", surplus lines, sold through brokers and the practice. Who carries the risk is not told. Write: \"Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force)\"."
+   "mark": "right",
+   "why": ""
   },
   "e6.state": {
-   "mark": "wrong",
-   "why": "Done is right, but the cell repeats \"the insurer Arbol\", which the page does not say. Mend with e6."
+   "mark": "right",
+   "why": ""
   },
   "e23": {
    "mark": "right",
@@ -87,8 +59,8 @@
    "why": ""
   },
   "e7": {
-   "mark": "wrong",
-   "why": "The date is wrong: the report's page is dated 28 September 2026, not 2026-12-24 (that is the day it was read). The words are the page's; its text says US data centres and a quarter of sector demand, while its own figure box says US hyperscale data centres and a quarter of hyperscaler demand, which the cell should say. Write the date 2026-09-28."
+   "mark": "right",
+   "why": ""
   },
   "e7.state": {
    "mark": "right",
@@ -211,8 +183,8 @@
    "why": "Checked: the Anthropic Services Agreements are for the Monarch Compute Campus; S-1/A filed 12 November 2026. It is a warning of what could happen."
   },
   "e4.state": {
-   "mark": "wrong",
-   "why": "Something later did change it: many outlets (TechCrunch 10 December 2026, Bisnow, Silicon UK; found by search, their pages not opened) report that Nscale paused work on the Monarch campus about 9 December 2026 until its financing closes, aiming to start again in the first quarter of 2027. No later filing is on its SEC list. Write: \"done; in December 2026 the press reported that work on the campus was paused until financing closes\"."
+   "mark": "right",
+   "why": "Right as of the filing, which is the last on Nscale's SEC list. The press (December 2026) reports the campus paused until financing closes; no primary page read says so."
   },
   "e1": {
    "mark": "right",
@@ -237,6 +209,54 @@
   "e3.state": {
    "mark": "right",
    "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": "The page also speaks of power generation as a kind of project it serves; it names no plant on a datacenter's site."
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": "The page is headed 7 December 2026 and datelined 8 December. 49 of the 99 are in the United States."
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": "Computed again: 86,000 / 60 / 120 = 11.94 thousand USD, so 11.9. The page's word is \"could result in\"; \"could owe\" would be nearer than \"would owe\"."
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": "The page: it is contractors against whom developers often waive claims."
+  },
+  "e28": {
+   "mark": "right",
+   "why": "The page is undated; 2026-12-24 is the day it was read."
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": "The page is undated and is only the lines quoted."
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": "Right as of 11 June 2026: the page says the two \"are working together to help prepare\" technicians and tells of no finished class. A later wire copy (12 November 2026) says a first class of five has graduated, so the cell must keep its date."
   }
  }
 }

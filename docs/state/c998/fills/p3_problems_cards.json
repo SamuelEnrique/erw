@@ -1,57 +1,5 @@
 {
  "by": "filler, aipower p3_problems cards",
  "day": "2026-12-24",
- "cards": [
-  {
-   "name": "AGent Energy",
-   "part": "Site finders and grid connection",
-   "problem": {
-    "value": "The grid is short of capacity while backup generators at businesses, datacenters among them, stand idle most of the year.",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "America's grid is under mounting strain. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. ... Because the equipment is already built, already paid for, and idle most of the year",
-    "publisher": "AGent Energy"
-   },
-   "solution": {
-    "value": "Software that pools customers' backup generators and sells their output in power markets, at no cost to the owner.",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "AGent's AI-based platform aggregates, orchestrates, and monetizes these assets, turning them into rapidly dispatchable, highly reliable distributed power plants. ... at zero cost to the asset owner, who earns new revenue instead.",
-    "publisher": "AGent Energy"
-   },
-   "founders": {
-    "value": "Stephanie Hendricks, chief executive and co-founder; the page names no other",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "said Stephanie Hendricks, CEO and Co-Founder of AGent.",
-    "publisher": "AGent Energy"
-   },
-   "raised": {
-    "value": "USD 17 million in all, of which USD 11 million in its latest, the seed round",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "it has closed an $11 million Series Seed financing ... bringing AGent's total funding to $17 million in its first 12 months.",
-    "publisher": "AGent Energy",
-    "as_of": "2026-08-13"
-   },
-   "stage": {
-    "value": "seed",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "it has closed an $11 million Series Seed financing",
-    "publisher": "AGent Energy"
-   },
-   "buys": {
-    "value": "A larger team, and more generators signed up at commercial and public buildings.",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "AGent will use the new capital to aggressively scale its team and accelerate its push to unlock 200+ GW of behind-the-meter generation across commercial and industrial facilities and the MUSH sector",
-    "publisher": "AGent Energy"
-   },
-   "place": {
-    "value": "Houston, Texas, by the dateline of its release",
-    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-    "said": "HOUSTON, Aug. 13, 2026",
-    "publisher": "AGent Energy"
-   },
-   "not_found": {
-    "people": "home page, news page and both funding releases",
-    "founded": "both funding releases: the later one speaks of the first 12 months, no year is stated"
-   }
-  }
- ]
+ "cards": []
 }

@@ -3,27 +3,27 @@
  "cells": [
   {
    "id": "e24",
-   "claim": "on 2026-05-14: Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City and opened a supply hub there.",
+   "claim": "on 2026-05-14: Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City, and was commissioning a supply hub there, due online that month.",
    "url": "https://certarus.com/certarus-utah-expansion-and-data-center-project",
    "said": "it is commissioning a new compressed natural gas (CNG) supply hub southeast of Salt Lake City, Utah, and has also been awarded a contract to serve as the primary natural gas supplier for a 60 MW hyperscale data center project in the area. The CNG hub will come online this month, with the data center expected to commence operations in the early summer of 2026."
   },
   {
    "id": "e24.state",
-   "claim": "the event \"Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City and opened a supply hub there.\" is still open as of 2026-05-14: The datacenter was to begin operations in the early summer of 2026; no later page of the company was found.",
+   "claim": "the event \"Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City, and was commissioning a supply hub there, due online that month.\" is still open as of 2026-05-14: The datacenter was to begin operations in the early summer of 2026; no later page of the company was found.",
    "url": "https://certarus.com/certarus-utah-expansion-and-data-center-project",
    "said": "The CNG hub will come online this month, with the data center expected to commence operations in the early summer of 2026."
   },
   {
    "id": "e5",
-   "claim": "on 2026-01-22: Descartes Underwriting launched insurance of up to USD 140 million for datacenters that pays when a natural disaster delays construction, even without damage; it says it can also cover plants behind the meter.",
+   "claim": "on 2026-01-22: Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.",
    "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
-   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Product suite protects against natural perils that threaten timely completion of construction ... including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage"
+   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Flexible capacity of up to $140 million per policy for earthquake and hurricane risks is available for projects and operational data centers in the U.S. ... Parametric insurance can top up limits, fill monetary and temporal deductibles, and flexibly cover BI & NDBI, including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage"
   },
   {
    "id": "e5.state",
-   "claim": "the event \"Descartes Underwriting launched insurance of up to USD 140 million for datacenters that pays when a natural disaster delays construction, even without damage; it says it can also cover plants behind the meter.\" is done, and nothing later changed it: Descartes Underwriting launched insurance of up to USD 140 million for datacenters that pays when a natural disaster delays construction, even without damage; it says it can also cover plants behind the meter.",
+   "claim": "the event \"Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.\" is done, and nothing later changed it: Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.",
    "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
-   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Product suite protects against natural perils that threaten timely completion of construction ... including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage"
+   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Flexible capacity of up to $140 million per policy for earthquake and hurricane risks is available for projects and operational data centers in the U.S. ... Parametric insurance can top up limits, fill monetary and temporal deductibles, and flexibly cover BI & NDBI, including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage"
   },
   {
    "id": "e16",
@@ -50,58 +50,16 @@
    "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP). ... bringing AGent's total funding to $17 million in its first 12 months. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets"
   },
   {
-   "id": "k1.problem",
-   "claim": "AGent Energy: the problem it says it solves: The grid is short of capacity while backup generators at businesses, datacenters among them, stand idle most of the year.",
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "said": "America's grid is under mounting strain. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. ... Because the equipment is already built, already paid for, and idle most of the year"
-  },
-  {
-   "id": "k1.solution",
-   "claim": "AGent Energy: what it sells or builds: Software that pools customers' backup generators and sells their output in power markets, at no cost to the owner.",
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "said": "AGent's AI-based platform aggregates, orchestrates, and monetizes these assets, turning them into rapidly dispatchable, highly reliable distributed power plants. ... at zero cost to the asset owner, who earns new revenue instead."
-  },
-  {
-   "id": "k1.founders",
-   "claim": "AGent Energy: its founders: Stephanie Hendricks, chief executive and co-founder; the page names no other",
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "said": "said Stephanie Hendricks, CEO and Co-Founder of AGent."
-  },
-  {
-   "id": "k1.raised",
-   "claim": "AGent Energy: the money it says it has raised: USD 17 million in all, of which USD 11 million in its latest, the seed round (as of 2026-08-13)",
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "said": "it has closed an $11 million Series Seed financing ... bringing AGent's total funding to $17 million in its first 12 months."
-  },
-  {
-   "id": "k1.place",
-   "claim": "AGent Energy: where its head office is: Houston, Texas, by the dateline of its release",
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "said": "HOUSTON, Aug. 13, 2026"
-  },
-  {
-   "id": "k1.buys",
-   "claim": "AGent Energy: what the last round is for: A larger team, and more generators signed up at commercial and public buildings.",
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "said": "AGent will use the new capital to aggressively scale its team and accelerate its push to unlock 200+ GW of behind-the-meter generation across commercial and industrial facilities and the MUSH sector"
-  },
-  {
-   "id": "k1.stage",
-   "claim": "AGent Energy: the stage of its last round: seed",
-   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
-   "said": "it has closed an $11 million Series Seed financing"
-  },
-  {
    "id": "e6",
-   "claim": "on 2026-10: The insurer Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period.",
+   "claim": "on 2026-10: Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).",
    "url": "https://www.arbol.io/ai-infrastructure",
-   "said": "Moratorium cover Pays when a government action halts construction ... Source: Arbol releases, October and November 2026. ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period."
+   "said": "Moratorium cover Pays when a government action halts construction ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period. ... Not available where a moratorium is already in force. ... Where United States Global ... Launched October 2026"
   },
   {
    "id": "e6.state",
-   "claim": "the event \"The insurer Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period.\" is done, and nothing later changed it: The insurer Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period.",
+   "claim": "the event \"Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).\" is done, and nothing later changed it: Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).",
    "url": "https://www.arbol.io/ai-infrastructure",
-   "said": "Moratorium cover Pays when a government action halts construction ... Source: Arbol releases, October and November 2026. ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period."
+   "said": "Moratorium cover Pays when a government action halts construction ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period. ... Not available where a moratorium is already in force. ... Where United States Global ... Launched October 2026"
   },
   {
    "id": "e23",
@@ -128,16 +86,58 @@
    "said": "The Ovation-based solution will establish a control foundation capable of supporting the plant from commissioning through sustained operation at full load."
   },
   {
+   "id": "e27",
+   "claim": "on 2026-03-17: Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.",
+   "url": "https://www.foresight.works/blog/foresight-raises-25m-series-a-to-close-the-execution-gap-in-the-global-infrastructure-supercycle",
+   "said": "Foresight has raised $25 million in Series A funding, led by Macquarie Capital Venture Capital, with participation from Creandum, ISAI Build (Bouygues group VC fund managed by ISAI), i2bf Global Ventures and Somersault Ventures. ... The result is a living delivery model that gives owners forward-looking visibility into risk ... 2x more accurate completion forecasts compared to traditional bottom-up schedules"
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.\" is done, and nothing later changed it: Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.",
+   "url": "https://www.foresight.works/blog/foresight-raises-25m-series-a-to-close-the-execution-gap-in-the-global-infrastructure-supercycle",
+   "said": "Foresight has raised $25 million in Series A funding, led by Macquarie Capital Venture Capital, with participation from Creandum, ISAI Build (Bouygues group VC fund managed by ISAI), i2bf Global Ventures and Somersault Ventures. ... The result is a living delivery model that gives owners forward-looking visibility into risk ... 2x more accurate completion forecasts compared to traditional bottom-up schedules"
+  },
+  {
+   "id": "e31",
+   "claim": "on 2026-12-08: In a survey of 99 datacenter finance, risk and development leaders, paid for by Foresight and made by STL Partners, 79% estimated that contracts and insurance together cover less than half of their financial exposure to project delays.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "A survey of 99 data center finance, risk and development leaders found that 79% estimate that contracts and insurance combined cover less than half of their financial exposure to project delays."
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"In a survey of 99 datacenter finance, risk and development leaders, paid for by Foresight and made by STL Partners, 79% estimated that contracts and insurance together cover less than half of their financial exposure to project delays.\" is done, and nothing later changed it: Foresight, which sells forecasts of delay, paid for the survey, STL Partners made it, and the insurance broker Howden gave input.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "was commissioned by Foresight and prepared by STL Partners, with input from Howden."
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-12-08: The same study's illustrative 60 MW datacenter would owe its tenant USD 86 million for a delay of 120 days, with USD 6 to 12 million of it potentially recoverable from contractors: about USD 11.9 thousand a megawatt for each day of delay (computed).",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "For an illustrative 60MW data center development, a 120-day delay could result in $86 million in tenant compensation obligations, with just $6-12 million potentially recoverable from contractors.",
+   "computed": [
+    {
+     "figure": "11.9",
+     "how": "86 * 1000 / 60 / 120"
+    }
+   ]
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"The same study's illustrative 60 MW datacenter would owe its tenant USD 86 million for a delay of 120 days, with USD 6 to 12 million of it potentially recoverable from contractors: about USD 11.9 thousand a megawatt for each day of delay (computed).\" is done, and nothing later changed it: An illustration, not a case, in a study that Foresight paid for; the page adds that little of that compensation changes hands in cash today, for developers often waive claims and tenants typically trade credits for lower rent on later leases.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "Little of that compensation changes hands in cash today. Developers often waive claims against scarce contractors they need for the next phase, and tenants typically trade credits for lower rent on later leases."
+  },
+  {
    "id": "e7",
-   "claim": "on 2026-12-24: The insurance broker Howden expects US datacenters to run around 10 GW of their own generation by 2030, about a quarter of their power demand, and says such plants bring new risks of damage and interruption.",
+   "claim": "on 2026-09-28: The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.",
    "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
-   "said": "Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand."
+   "said": "Insuring the data centre supercycle Report 5 minutes 28 September 2026 ... Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand. ... 10GW of behind-the-meter generation is projected to be used by US hyperscale data centres by 2030, representing roughly one-quarter of hyperscaler power demand"
   },
   {
    "id": "e7.state",
-   "claim": "the event \"The insurance broker Howden expects US datacenters to run around 10 GW of their own generation by 2030, about a quarter of their power demand, and says such plants bring new risks of damage and interruption.\" is done, and nothing later changed it: The insurance broker Howden expects US datacenters to run around 10 GW of their own generation by 2030, about a quarter of their power demand, and says such plants bring new risks of damage and interruption.",
+   "claim": "the event \"The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.\" is done, and nothing later changed it: The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.",
    "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
-   "said": "Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand."
+   "said": "Insuring the data centre supercycle Report 5 minutes 28 September 2026 ... Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand. ... 10GW of behind-the-meter generation is projected to be used by US hyperscale data centres by 2030, representing roughly one-quarter of hyperscaler power demand"
   },
   {
    "id": "e17",
@@ -150,6 +150,30 @@
    "claim": "the event \"NAES, a power plant services company, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.\" is done, and nothing later changed it: NAES, a power plant services company, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
    "url": "https://www.naes.com/microgrid-testing-for-gw-scale-data-centers/",
    "said": "At GW scale, traditional data center commissioning methods begin to break down. Full-load rejection tests cannot be performed casually at this magnitude. ... The test program must prove the integrated behavior of turbines, reciprocating engines, battery energy storage systems, converters, protection systems, controllers, and IT loads as one coordinated system. That requires a simulation-first approach."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2026-12-24: nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.",
+   "url": "https://www.nplan.io/solutions/data-centers",
+   "said": "AI for data center construction forecasting and delivery ... nPlan's AI forecasts your schedule against 750,000 past projects and identifies the activities threatening your key dates, months before they bite. ... How we help data center project teams"
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.\" is done, and nothing later changed it: nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.",
+   "url": "https://www.nplan.io/solutions/data-centers",
+   "said": "AI for data center construction forecasting and delivery ... nPlan's AI forecasts your schedule against 750,000 past projects and identifies the activities threatening your key dates, months before they bite. ... How we help data center project teams"
+  },
+  {
+   "id": "e30",
+   "claim": "on 2026-06-11: PowerChampions, a network of generator service firms, and the American Skilled Trades Academy agreed to train technicians for backup and other critical power together; their page names no gas plant on a datacenter's site.",
+   "url": "https://www.power-champions.com/news/powerchampions-asta-strategic-partnership-skilled-trades-workforce",
+   "said": "PowerChampions has announced a new strategic partnership with the American Skilled Trades Academy (ASTA) ... expanding access to practical training, workforce development, and long-term career pathways for professionals in critical power and related technical industries. ... As demand continues to grow for backup power systems, electrical infrastructure, and mission-critical service providers, PowerChampions and ASTA are working together to help prepare the next generation of skilled trades professionals."
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"PowerChampions, a network of generator service firms, and the American Skilled Trades Academy agreed to train technicians for backup and other critical power together; their page names no gas plant on a datacenter's site.\" is still open as of 2026-06-11: On that day the two were working together to prepare technicians; this page tells of no class that had finished.",
+   "url": "https://www.power-champions.com/news/powerchampions-asta-strategic-partnership-skilled-trades-workforce",
+   "said": "PowerChampions has announced a new strategic partnership with the American Skilled Trades Academy (ASTA) ... expanding access to practical training, workforce development, and long-term career pathways for professionals in critical power and related technical industries. ... As demand continues to grow for backup power systems, electrical infrastructure, and mission-critical service providers, PowerChampions and ASTA are working together to help prepare the next generation of skilled trades professionals."
   },
   {
    "id": "e9",
@@ -343,7 +367,7 @@
   },
   {
    "id": "e4.state",
-   "claim": "the event \"Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.\" is done, and nothing later changed it: Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.",
+   "claim": "the event \"Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.\" is done, and nothing later changed it: As of the filing of 12 November 2026, Nscale's contracts with Anthropic for the Monarch campus carried delivery milestones, uptime requirements and termination rights, and it warned that delays could bring penalty payments large enough to strain its cash.",
    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
    "said": "the Anthropic Services Agreements include delivery milestones, as well as stringent uptime and availability requirements, together with termination rights and other contractual remedies in the event of delay or sustained underperformance. ... Failure to meet contractual requirements-whether due to supply chain disruptions, construction delays, equipment availability, regulatory approvals, or other operational factors-could trigger substantial penalty payments, liquidated damages, or customer remedies. Such penalties could result in significant and immediate cash outflows"
   },
@@ -382,6 +406,18 @@
    "claim": "the event \"Anthropic told its investors that when a supplier of computing misses an agreed delivery date it can in general end all or part of its obligations, or under certain agreements take service credits or a new timetable instead.\" is done, and nothing later changed it: Anthropic told its investors that when a supplier of computing misses an agreed delivery date it can in general end all or part of its obligations, or under certain agreements take service credits or a new timetable instead.",
    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
    "said": "In general, to the extent counterparties do not fulfill obligations, such as meeting agreed upon delivery dates, we have the ability to terminate all or a portion of our obligations under such arrangements, or, under certain agreements, to obtain other specified remedies, such as service credits or adjustments to the timing of our commitments, rather than terminate."
+  },
+  {
+   "id": "e29",
+   "claim": "on 2026-12-24: Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.",
+   "url": "https://www.zenbul.com/",
+   "said": "Datacenter property-line noise, held to a written SLA. A proprietary low-frequency tonal silencer of our own design, certified measurement, and the remedy at our cost."
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.\" is done, and nothing later changed it: Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.",
+   "url": "https://www.zenbul.com/",
+   "said": "Datacenter property-line noise, held to a written SLA. A proprietary low-frequency tonal silencer of our own design, certified measurement, and the remedy at our cost."
   }
  ]
 }

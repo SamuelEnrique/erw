@@ -1,0 +1,370 @@
+{
+ "by": "second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston",
+ "day": "2026-12-24",
+ "marks": {
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": "Right; the page calls Blake co-founder, and Poradek and Cohen are introduced as his co-founders ('My co-founders and I', 'the rest of our founding team')."
+  },
+  "k4.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.stage": {
+   "mark": "right",
+   "why": "Right by order: the page says 'pre-seed and seed rounds' and then 'our latest round'; it does not itself name the latest."
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": "Right; JLL Spark's page calls it the Series A."
+  },
+  "k2.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.background": {
+   "mark": "right",
+   "why": "Right; the page says enterprise sales at both firms, and that Todd Krause, the third founder, led sales teams at Voltus, Blue Pillar and EnerNOC."
+  },
+  "k28.buys": {
+   "mark": "right",
+   "why": "Right, but it is an agreed strategic investment of up to USD 100 million, partly in services, not a closed round."
+  },
+  "k35.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k35.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k34.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k16.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k36.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k18.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k37.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k20.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k17.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k29.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k15.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k23.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k24.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k31.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": "Its own home page now says 'energized in 2 years' beside '2-3 Yrs'; the claim is dated to the June page."
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k25.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k19.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k19.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k32.stage": {
+   "mark": "right",
+   "why": "Empery's 10-Q for September 2026 also calls it Series A preferred stock and names no later round."
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": "Only the headline is on the page; it gives no stage and does not say equity or debt."
+  },
+  "k14.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k21.stage": {
+   "mark": "right",
+   "why": "The later USD 60 million of September 2026 is a credit facility, debt, not a round."
+  },
+  "k8.stage": {
+   "mark": "right",
+   "why": "The page's text gives the round no letter: it says it came six months after closing the Series C (only the page's address says series-d). 'Series C or later' holds; 'Series D' would not."
+  },
+  "k36.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.stage": {
+   "mark": "right",
+   "why": "Its About page says more than $100M in total funding, a little above the $80M and the $12.45M seed it lists; no later round is named."
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k26.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k33.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.buys": {
+   "mark": "right",
+   "why": "The firm's own words are 'to expand Branch's Arc battery system'; 'place more' is a fair reading, closer would be 'to expand its Arc battery system'."
+  },
+  "k13.stage": {
+   "mark": "right",
+   "why": "The page calls it Series F; no later round on its newsroom."
+  },
+  "k8.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k30.buys": {
+   "mark": "right",
+   "why": "Korea Hydro & Nuclear Power joined as an investor on 20 January 2026; TerraPower's page gives no sum and does not call it a new round."
+  },
+  "k2.stage": {
+   "mark": "right",
+   "why": "June 2026 is when the round was told (the page is dated 18 June 2026); TDK Ventures' own page dates its investment March 2026."
+  }
+ }
+}

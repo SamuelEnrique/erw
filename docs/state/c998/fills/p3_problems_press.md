@@ -17,4 +17,17 @@ Seen in search results on 24 December 2026 and not opened unless the row says so
 | https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/ | 3 December 2026 | Neighbours of a datacenter in Vineland, New Jersey, sue over the noise of its gas generators. |
 | https://www.theinformation.com/newsletters/the-electric/new-startup-voya-energy-proposes-replacement-loud-diesel-generators-data-centers | 11 November 2026 | Voya Energy proposes aluminum generators without combustion to replace diesel backup; another page tells its round. |
 | https://fondo.com/blog/viraj-aero-wants-turbine-exhaust-to-supply-data-center-cooling-water (opened) | 30 October 2026 | Viraj Aero, of Y Combinator's autumn 2026 class, proposes a gas turbine set whose exhaust also gives cooling water. |
-| https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026 | 10 December 2026 | Nscale pauses the Monarch campus, whose contract terms problem 1 quotes. Already in `p2_permits_press.md`. |
+| https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026 | 10 December 2026 | Nscale pauses the Monarch campus until its financing closes; problem 1 quotes its contract terms as of the filing of 12 November 2026. Kept out of the store, since no primary page tells it. Already in `p2_permits_press.md`. |
+| https://www.webull.com/news/15911138284990464 | 12 November 2026 | A copy of the release on the first class of the American Skilled Trades Academy: generator technicians for PowerChampions' own depots in South Carolina. The firm's own site shows the partnership, not the class. |
+| https://dealroom.co/news/141684-buildforce-lands-10m-series-a-to-staff-electricians-nationwide/ | July 2026 | Buildforce, which supplies electricians, raised a Series A. |
+| https://www.turbomachinerymag.com/view/american-supercritical-sco2-bottoming-cycles-simple-cycle-gas-turbines | 2026, day not seen | American Supercritical, Denver, raised a pre-seed round to turn turbine exhaust heat into power. |
+
+## Seen in searches by the second reader, no address kept
+
+- Zenbul's seed round (July 2026, by a data vendor), and generators among the noise sources it treats.
+- Sonexos, noise control by plasma, backed by Bosch Ventures.
+- Mechademy's Series A of December 2026, tied to power generation.
+- Second Watt, a site with asking prices for used units; it is refused to our reader.
+- GE's repowering offer, with a one-year warranty on refurbished units.
+- Munich Re's cover for liquidated damages.
+- Stabilis Solutions (liquefied gas), Kinder Morgan and VoltaGrid as sellers of fuel to datacenters without a pipe.

@@ -36,3 +36,11 @@ print("rent put off and not lost (15-year lease, level rent, plant paid on day o
 for rate in (.08, .10, .12):
     for name, (lo, hi) in RATIOS.items():
         print(f"   {rate:.0%}, {name[:40]}: {delay_that_pays(COST[0], lo, RENT[1], rate):.0f} to {delay_that_pays(COST[1], hi, RENT[0], rate):.0f} months")
+
+# a landlord who has promised its tenant a date: a study's illustration, paid for by Foresight, which sells forecasts of delay: USD 86 million on 60 MW for 120 days; the same page says little of it is paid in cash today
+MADE_LARGER = {"overhead times the makers' spares, engines 1.12 to 1.32 (Clarke), 1.19 (Wartsila)": (1.37 * 1.12, 1.37 * 1.32), "overhead times aeroderivatives' spares, 1.55 (Wartsila)": (1.37 * 1.55, 1.37 * 1.55)}
+OWED = 86 / 60 / 120 * 365 / 12          # USD million a megawatt a month
+print(f"owed to a tenant for lateness, by the illustration: USD {OWED:.2f} million a megawatt a month, beside {RENT[0] / 12:.2f} to {RENT[1] / 12:.2f} of rent")
+for name, (lo, hi) in {**RATIOS, **MADE_LARGER}.items():
+    print(f"   {name[:58]}: ratio {lo:.2f} to {hi:.2f}; months of rent {months(COST[0], lo, RENT[1]):.0f} to {months(COST[1], hi, RENT[0]):.0f}; months of what is owed {COST[0] * lo / OWED:.0f} to {COST[1] * hi / OWED:.0f}; "
+          f"of both {COST[0] * lo / (OWED + RENT[1] / 12):.0f} to {COST[1] * hi / (OWED + RENT[0] / 12):.0f}")

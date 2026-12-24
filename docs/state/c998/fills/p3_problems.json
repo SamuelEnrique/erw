@@ -85,7 +85,7 @@
    "state": {
     "is": "final",
     "date": "2026-11-12",
-    "what": "Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.",
+    "what": "As of the filing of 12 November 2026, Nscale's contracts with Anthropic for the Monarch campus carried delivery milestones, uptime requirements and termination rights, and it warned that delays could bring penalty payments large enough to strain its cash.",
     "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
     "said": "the Anthropic Services Agreements include delivery milestones, as well as stringent uptime and availability requirements, together with termination rights and other contractual remedies in the event of delay or sustained underperformance. ... Failure to meet contractual requirements-whether due to supply chain disruptions, construction delays, equipment availability, regulatory approvals, or other operational factors-could trigger substantial penalty payments, liquidated damages, or customer remedies. Such penalties could result in significant and immediate cash outflows",
     "publisher": "Nscale, in a filing with the Securities and Exchange Commission"
@@ -94,63 +94,63 @@
   {
    "gap": "",
    "date": "2026-01-22",
-   "what": "Descartes Underwriting launched insurance of up to USD 140 million for datacenters that pays when a natural disaster delays construction, even without damage; it says it can also cover plants behind the meter.",
+   "what": "Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.",
    "kind": "other",
    "parties": "Descartes Underwriting",
    "law": false,
    "rank": 2,
    "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
    "title": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers",
-   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Product suite protects against natural perils that threaten timely completion of construction ... including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage",
+   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Flexible capacity of up to $140 million per policy for earthquake and hurricane risks is available for projects and operational data centers in the U.S. ... Parametric insurance can top up limits, fill monetary and temporal deductibles, and flexibly cover BI & NDBI, including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage",
    "publisher": "Descartes Underwriting",
    "state": {
     "is": "final",
     "date": "2026-01-22",
-    "what": "Descartes Underwriting launched insurance of up to USD 140 million for datacenters that pays when a natural disaster delays construction, even without damage; it says it can also cover plants behind the meter.",
+    "what": "Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.",
     "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
-    "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Product suite protects against natural perils that threaten timely completion of construction ... including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage",
+    "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Flexible capacity of up to $140 million per policy for earthquake and hurricane risks is available for projects and operational data centers in the U.S. ... Parametric insurance can top up limits, fill monetary and temporal deductibles, and flexibly cover BI & NDBI, including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage",
     "publisher": "Descartes Underwriting"
    }
   },
   {
    "gap": "",
    "date": "2026-10",
-   "what": "The insurer Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period.",
+   "what": "Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).",
    "kind": "other",
    "parties": "Arbol",
    "law": false,
    "rank": 2,
    "url": "https://www.arbol.io/ai-infrastructure",
    "title": "AI and digital infrastructure",
-   "said": "Moratorium cover Pays when a government action halts construction ... Source: Arbol releases, October and November 2026. ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period.",
+   "said": "Moratorium cover Pays when a government action halts construction ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period. ... Not available where a moratorium is already in force. ... Where United States Global ... Launched October 2026",
    "publisher": "Arbol",
    "state": {
     "is": "final",
     "date": "2026-10",
-    "what": "The insurer Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period.",
+    "what": "Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).",
     "url": "https://www.arbol.io/ai-infrastructure",
-    "said": "Moratorium cover Pays when a government action halts construction ... Source: Arbol releases, October and November 2026. ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period.",
+    "said": "Moratorium cover Pays when a government action halts construction ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period. ... Not available where a moratorium is already in force. ... Where United States Global ... Launched October 2026",
     "publisher": "Arbol"
    }
   },
   {
    "gap": "",
-   "date": "2026-12-24",
-   "what": "The insurance broker Howden expects US datacenters to run around 10 GW of their own generation by 2030, about a quarter of their power demand, and says such plants bring new risks of damage and interruption.",
+   "date": "2026-09-28",
+   "what": "The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.",
    "kind": "record or published count",
    "parties": "Howden",
    "law": false,
    "rank": 2,
    "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
    "title": "Insuring the data centre supercycle",
-   "said": "Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand.",
+   "said": "Insuring the data centre supercycle Report 5 minutes 28 September 2026 ... Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand. ... 10GW of behind-the-meter generation is projected to be used by US hyperscale data centres by 2030, representing roughly one-quarter of hyperscaler power demand",
    "publisher": "Howden",
    "state": {
     "is": "final",
-    "date": "2026-12-24",
-    "what": "The insurance broker Howden expects US datacenters to run around 10 GW of their own generation by 2030, about a quarter of their power demand, and says such plants bring new risks of damage and interruption.",
+    "date": "2026-09-28",
+    "what": "The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.",
     "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
-    "said": "Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand.",
+    "said": "Insuring the data centre supercycle Report 5 minutes 28 September 2026 ... Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand. ... 10GW of behind-the-meter generation is projected to be used by US hyperscale data centres by 2030, representing roughly one-quarter of hyperscaler power demand",
     "publisher": "Howden"
    }
   },
@@ -521,7 +521,7 @@
   {
    "gap": "",
    "date": "2026-05-14",
-   "what": "Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City and opened a supply hub there.",
+   "what": "Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City, and was commissioning a supply hub there, due online that month.",
    "kind": "agreement with a buyer or a supplier",
    "parties": "Certarus (Superior Plus); the datacenter is not named",
    "law": false,
@@ -580,6 +580,138 @@
     "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP). ... bringing AGent's total funding to $17 million in its first 12 months. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets",
     "publisher": "AGent Energy"
    }
+  },
+  {
+   "gap": "",
+   "date": "2026-03-17",
+   "what": "Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.",
+   "kind": "private round or project finance",
+   "parties": "Foresight; Macquarie Capital Venture Capital; Creandum; ISAI Build; i2bf Global Ventures; Somersault Ventures",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.foresight.works/blog/foresight-raises-25m-series-a-to-close-the-execution-gap-in-the-global-infrastructure-supercycle",
+   "title": "Foresight Raises $25M Series A to Close the Execution Gap in the Global Infrastructure Supercycle",
+   "said": "Foresight has raised $25 million in Series A funding, led by Macquarie Capital Venture Capital, with participation from Creandum, ISAI Build (Bouygues group VC fund managed by ISAI), i2bf Global Ventures and Somersault Ventures. ... The result is a living delivery model that gives owners forward-looking visibility into risk ... 2x more accurate completion forecasts compared to traditional bottom-up schedules",
+   "publisher": "Foresight",
+   "state": {
+    "is": "final",
+    "date": "2026-03-17",
+    "what": "Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.",
+    "url": "https://www.foresight.works/blog/foresight-raises-25m-series-a-to-close-the-execution-gap-in-the-global-infrastructure-supercycle",
+    "said": "Foresight has raised $25 million in Series A funding, led by Macquarie Capital Venture Capital, with participation from Creandum, ISAI Build (Bouygues group VC fund managed by ISAI), i2bf Global Ventures and Somersault Ventures. ... The result is a living delivery model that gives owners forward-looking visibility into risk ... 2x more accurate completion forecasts compared to traditional bottom-up schedules",
+    "publisher": "Foresight"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.",
+   "kind": "other",
+   "parties": "nPlan",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.nplan.io/solutions/data-centers",
+   "title": "AI for data center construction forecasting and delivery",
+   "said": "AI for data center construction forecasting and delivery ... nPlan's AI forecasts your schedule against 750,000 past projects and identifies the activities threatening your key dates, months before they bite. ... How we help data center project teams",
+   "publisher": "nPlan",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.",
+    "url": "https://www.nplan.io/solutions/data-centers",
+    "said": "AI for data center construction forecasting and delivery ... nPlan's AI forecasts your schedule against 750,000 past projects and identifies the activities threatening your key dates, months before they bite. ... How we help data center project teams",
+    "publisher": "nPlan"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.",
+   "kind": "other",
+   "parties": "Zenbul",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.zenbul.com/",
+   "title": "Zenbul",
+   "said": "Datacenter property-line noise, held to a written SLA. A proprietary low-frequency tonal silencer of our own design, certified measurement, and the remedy at our cost.",
+   "publisher": "Zenbul",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.",
+    "url": "https://www.zenbul.com/",
+    "said": "Datacenter property-line noise, held to a written SLA. A proprietary low-frequency tonal silencer of our own design, certified measurement, and the remedy at our cost.",
+    "publisher": "Zenbul"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-11",
+   "what": "PowerChampions, a network of generator service firms, and the American Skilled Trades Academy agreed to train technicians for backup and other critical power together; their page names no gas plant on a datacenter's site.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "PowerChampions; American Skilled Trades Academy (ASTA)",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.power-champions.com/news/powerchampions-asta-strategic-partnership-skilled-trades-workforce",
+   "title": "PowerChampions and American Skilled Trades Academy (ASTA) Announce Strategic Partnership to Elevate the Skilled Trades Workforce",
+   "said": "PowerChampions has announced a new strategic partnership with the American Skilled Trades Academy (ASTA) ... expanding access to practical training, workforce development, and long-term career pathways for professionals in critical power and related technical industries. ... As demand continues to grow for backup power systems, electrical infrastructure, and mission-critical service providers, PowerChampions and ASTA are working together to help prepare the next generation of skilled trades professionals.",
+   "publisher": "PowerChampions",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-11",
+    "what": "On that day the two were working together to prepare technicians; this page tells of no class that had finished.",
+    "url": "https://www.power-champions.com/news/powerchampions-asta-strategic-partnership-skilled-trades-workforce",
+    "said": "PowerChampions has announced a new strategic partnership with the American Skilled Trades Academy (ASTA) ... expanding access to practical training, workforce development, and long-term career pathways for professionals in critical power and related technical industries. ... As demand continues to grow for backup power systems, electrical infrastructure, and mission-critical service providers, PowerChampions and ASTA are working together to help prepare the next generation of skilled trades professionals.",
+    "publisher": "PowerChampions"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "In a survey of 99 datacenter finance, risk and development leaders, paid for by Foresight and made by STL Partners, 79% estimated that contracts and insurance together cover less than half of their financial exposure to project delays.",
+   "kind": "record or published count",
+   "parties": "Foresight; STL Partners; Howden",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "title": "Four in Five Data Center Leaders Say Most of Their Financial Exposure to Project Delays Is Unprotected",
+   "said": "A survey of 99 data center finance, risk and development leaders found that 79% estimate that contracts and insurance combined cover less than half of their financial exposure to project delays.",
+   "publisher": "Foresight, which paid for the survey",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "Foresight, which sells forecasts of delay, paid for the survey, STL Partners made it, and the insurance broker Howden gave input.",
+    "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+    "said": "was commissioned by Foresight and prepared by STL Partners, with input from Howden.",
+    "publisher": "Foresight, which paid for the survey"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-08",
+   "what": "The same study's illustrative 60 MW datacenter would owe its tenant USD 86 million for a delay of 120 days, with USD 6 to 12 million of it potentially recoverable from contractors: about USD 11.9 thousand a megawatt for each day of delay (computed).",
+   "kind": "record or published count",
+   "parties": "Foresight; STL Partners; Howden",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "title": "Four in Five Data Center Leaders Say Most of Their Financial Exposure to Project Delays Is Unprotected",
+   "said": "For an illustrative 60MW data center development, a 120-day delay could result in $86 million in tenant compensation obligations, with just $6–12 million potentially recoverable from contractors.",
+   "publisher": "Foresight, which paid for the survey",
+   "state": {
+    "is": "final",
+    "date": "2026-12-08",
+    "what": "An illustration, not a case, in a study that Foresight paid for; the page adds that little of that compensation changes hands in cash today, for developers often waive claims and tenants typically trade credits for lower rent on later leases.",
+    "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+    "said": "Little of that compensation changes hands in cash today. Developers often waive claims against scarce contractors they need for the next phase, and tenants typically trade credits for lower rent on later leases.",
+    "publisher": "Foresight, which paid for the survey"
+   },
+   "computed": [
+    {
+     "figure": "11.9",
+     "how": "86 * 1000 / 60 / 120"
+    }
+   ]
   }
  ],
  "permission": [

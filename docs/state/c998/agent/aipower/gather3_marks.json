@@ -1,0 +1,830 @@
+{
+ "by": "second reader, aipower p3_money; second reader, aipower last p3_money; second reader, aipower p3_rules; second reader, aipower last p3_rules; second reader, aipower p3_startups 1; second reader, aipower p3_startups 2; second reader, aipower last p3_startups; second reader, aipower last two; second reader, aipower last aston; second reader, aipower p3_problems; second reader, aipower last p3_problems; second reader, aipower last e30",
+ "day": "2026-12-24",
+ "marks": {
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "The page tells of a growth capital round and no listing; it does not use the word private."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.role": {
+   "mark": "right",
+   "why": "Its own home page now says 'energized in 2 years' beside '2-3 Yrs'; the claim is dated to the June page."
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.round": {
+   "mark": "right",
+   "why": "The page says 'new funding totaling $20 million' and does not say whether all of it is equity."
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.status": {
+   "mark": "right",
+   "why": "The page tells of a Series B and no listing; it does not use the word private."
+  },
+  "c3.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15": {
+   "mark": "right",
+   "why": ""
+  },
+  "e15.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16": {
+   "mark": "right",
+   "why": ""
+  },
+  "e16.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17": {
+   "mark": "right",
+   "why": ""
+  },
+  "e17.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18": {
+   "mark": "right",
+   "why": ""
+  },
+  "e18.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19": {
+   "mark": "right",
+   "why": ""
+  },
+  "e19.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20": {
+   "mark": "right",
+   "why": ""
+  },
+  "e20.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21": {
+   "mark": "right",
+   "why": ""
+  },
+  "e21.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22": {
+   "mark": "right",
+   "why": ""
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23": {
+   "mark": "right",
+   "why": ""
+  },
+  "e23.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24": {
+   "mark": "right",
+   "why": ""
+  },
+  "e24.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25": {
+   "mark": "right",
+   "why": ""
+  },
+  "e25.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26": {
+   "mark": "right",
+   "why": ""
+  },
+  "e26.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27": {
+   "mark": "right",
+   "why": ""
+  },
+  "e27.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28": {
+   "mark": "right",
+   "why": ""
+  },
+  "e28.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29": {
+   "mark": "right",
+   "why": ""
+  },
+  "e29.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e30": {
+   "mark": "right",
+   "why": "The bill's text gives no day; 20 June 2025 is not on this page (the commission's adoption order for rule 25.194 speaks of requests made before 20 June 2025). The duty reaches customers above the threshold, 75 MW unless the commission sets it lower: worth a word."
+  },
+  "e30.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e31": {
+   "mark": "right",
+   "why": "The bill's text gives no day; 20 June 2025 is not on this page."
+  },
+  "e31.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e32": {
+   "mark": "right",
+   "why": "'Other services' leaves out frequency responsive services, which need not have been used first."
+  },
+  "e32.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33": {
+   "mark": "right",
+   "why": ""
+  },
+  "e33.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34": {
+   "mark": "right",
+   "why": ""
+  },
+  "e34.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e35": {
+   "mark": "right",
+   "why": "The order limits it to an instruction 'necessary to avoid or mitigate an actual or anticipated transmission emergency or Energy Emergency Alert'. The day, 24 July 2026, is readable in Ensign's petition; the scan of the order blurs it."
+  },
+  "e35.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36": {
+   "mark": "right",
+   "why": ""
+  },
+  "e36.state": {
+   "mark": "right",
+   "why": "The schedule assumes that contested cases are settled by 31 March 2027."
+  },
+  "e37": {
+   "mark": "right",
+   "why": ""
+  },
+  "e37.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e38": {
+   "mark": "right",
+   "why": "The page calls her Governor-elect Hinojosa; the first name is not on it. What she has said is told by the law firm, and the cell says so."
+  },
+  "e38.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39": {
+   "mark": "right",
+   "why": ""
+  },
+  "e39.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40": {
+   "mark": "right",
+   "why": ""
+  },
+  "e40.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41": {
+   "mark": "right",
+   "why": ""
+  },
+  "e41.state": {
+   "mark": "right",
+   "why": "No answer of the companies and no ruling was looked for beyond the groups' own site, which carries nothing later."
+  },
+  "e42": {
+   "mark": "right",
+   "why": ""
+  },
+  "e42.state": {
+   "mark": "right",
+   "why": "The report was run on 27 November 2026 on data of 28 August. The agency's other page of pending notices, read today, does not carry this application, so nothing can be said of it after 28 August."
+  },
+  "e43": {
+   "mark": "right",
+   "why": ""
+  },
+  "e43.state": {
+   "mark": "right",
+   "why": "These are the dates on the filing, planned and not observed; the record does not say this is the first of the ten to be delivered."
+  },
+  "e44": {
+   "mark": "right",
+   "why": ""
+  },
+  "e44.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45": {
+   "mark": "right",
+   "why": ""
+  },
+  "e45.state": {
+   "mark": "right",
+   "why": "The agency's plain summary says the permit is for power generation equipment for data center buildings."
+  },
+  "e46": {
+   "mark": "right",
+   "why": ""
+  },
+  "e46.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47": {
+   "mark": "right",
+   "why": ""
+  },
+  "e47.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e48": {
+   "mark": "right",
+   "why": ""
+  },
+  "e48.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e49": {
+   "mark": "right",
+   "why": "Signed on 1 July 2026, printed in the Federal Register on 7 July 2026: the cell's day is the printing."
+  },
+  "e49.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e50": {
+   "mark": "right",
+   "why": "The pipeline company asked on 29 January 2026: 10 months and 18 days."
+  },
+  "e50.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e51": {
+   "mark": "right",
+   "why": ""
+  },
+  "e51.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e52": {
+   "mark": "right",
+   "why": "The questions were put to the applicant and the state environment department; the other parties were to answer the motion to dismiss. 'The state' is the Commissioner of Public Lands."
+  },
+  "e52.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e53": {
+   "mark": "right",
+   "why": ""
+  },
+  "e53.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e54": {
+   "mark": "right",
+   "why": ""
+  },
+  "e54.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e55": {
+   "mark": "right",
+   "why": ""
+  },
+  "e55.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e56": {
+   "mark": "right",
+   "why": "Right; 'private grids' is on the firm's home page ('Industrial Private Grids'), not on the page cited. The round is a Series A by JLL Spark's page."
+  },
+  "e56.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e57": {
+   "mark": "right",
+   "why": ""
+  },
+  "e57.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e58": {
+   "mark": "right",
+   "why": "Right by two pages: the page cited is dated 7 August 2026 and does not name iron-air; the day of the announcement and iron-air are on the Engine Ventures page."
+  },
+  "e58.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e59": {
+   "mark": "right",
+   "why": "Redone: 266, 304, 252 and 246 USD a kilowatt for the four older listings, 689 and 873 for the two dated 2027; each price is per unit and divided by one unit's megawatts."
+  },
+  "e59.state": {
+   "mark": "right",
+   "why": "The listing gives the scope as gas turbine, gearbox and lube oil system only, generators not included, and shows both units as available on 24 December 2026."
+  },
+  "e60": {
+   "mark": "right",
+   "why": ""
+  },
+  "e60.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e61": {
+   "mark": "right",
+   "why": ""
+  },
+  "e61.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e62": {
+   "mark": "right",
+   "why": ""
+  },
+  "e62.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e63": {
+   "mark": "right",
+   "why": "Checked: the Anthropic Services Agreements are for the Monarch Compute Campus; S-1/A filed 12 November 2026. It is a warning of what could happen."
+  },
+  "e63.state": {
+   "mark": "right",
+   "why": "Right as of the filing, which is the last on Nscale's SEC list. The press (December 2026) reports the campus paused until financing closes; no primary page read says so."
+  },
+  "e64": {
+   "mark": "right",
+   "why": ""
+  },
+  "e64.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e65": {
+   "mark": "right",
+   "why": ""
+  },
+  "e65.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e66": {
+   "mark": "right",
+   "why": ""
+  },
+  "e66.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e67": {
+   "mark": "right",
+   "why": "The page gives no megawatts, does not name the seller and does not say whether the machines are used."
+  },
+  "e67.state": {
+   "mark": "right",
+   "why": "The prospectus is dated 11 June 2026 and filed 12 June. The two later 10-Qs (filed 4 August and 22 October 2026) do not mention the purchase in any passage found by turbine, asset purchase or asset acquisition, so whether it closed is not told."
+  },
+  "e68": {
+   "mark": "right",
+   "why": "Computed again: 50.88/34 = 1.50, 50.88/31 = 1.64. The unit is in Europe; the 34 listings include a spares package and engine cores."
+  },
+  "e68.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e69": {
+   "mark": "right",
+   "why": ""
+  },
+  "e69.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e70": {
+   "mark": "right",
+   "why": "Signed 26 February 2026, filed 27 February."
+  },
+  "e70.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e71": {
+   "mark": "right",
+   "why": "2026-06-10 is the filing date; the prospectus is dated 9 June 2026."
+  },
+  "e71.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e72": {
+   "mark": "right",
+   "why": ""
+  },
+  "e72.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e73": {
+   "mark": "right",
+   "why": "The prospectus is dated 3 June 2026 and filed 4 June. The page says a \"potential labor shortage and higher employee attrition\"."
+  },
+  "e73.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e74": {
+   "mark": "right",
+   "why": "Signed 26 February 2026, filed 27 February."
+  },
+  "e74.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e75": {
+   "mark": "right",
+   "why": ""
+  },
+  "e75.state": {
+   "mark": "right",
+   "why": "The page expects completion in the first quarter of 2028; the center replaces existing Houston operations."
+  },
+  "e76": {
+   "mark": "right",
+   "why": ""
+  },
+  "e76.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e77": {
+   "mark": "right",
+   "why": "The page is undated; 2026-12-24 is the day it was read."
+  },
+  "e77.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e78": {
+   "mark": "right",
+   "why": ""
+  },
+  "e78.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e79": {
+   "mark": "right",
+   "why": ""
+  },
+  "e79.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e80": {
+   "mark": "right",
+   "why": ""
+  },
+  "e80.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e81": {
+   "mark": "right",
+   "why": "2026-06-10 is the filing date; the prospectus is dated 9 June 2026."
+  },
+  "e81.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e82": {
+   "mark": "right",
+   "why": ""
+  },
+  "e82.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e83": {
+   "mark": "right",
+   "why": ""
+  },
+  "e83.state": {
+   "mark": "right",
+   "why": "Certarus' news list was read: its later items are on other subjects."
+  },
+  "e84": {
+   "mark": "right",
+   "why": "The page's condition is grid power \"readily available on more attractive terms\"."
+  },
+  "e84.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e85": {
+   "mark": "right",
+   "why": ""
+  },
+  "e85.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e86": {
+   "mark": "right",
+   "why": "The page also speaks of power generation as a kind of project it serves; it names no plant on a datacenter's site."
+  },
+  "e86.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e87": {
+   "mark": "right",
+   "why": "The page is undated; 2026-12-24 is the day it was read."
+  },
+  "e87.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e88": {
+   "mark": "right",
+   "why": "The page is undated and is only the lines quoted."
+  },
+  "e88.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e89": {
+   "mark": "right",
+   "why": ""
+  },
+  "e89.state": {
+   "mark": "right",
+   "why": "Right as of 11 June 2026: the page says the two \"are working together to help prepare\" technicians and tells of no finished class. A later wire copy (12 November 2026) says a first class of five has graduated, so the cell must keep its date."
+  },
+  "e90": {
+   "mark": "right",
+   "why": "The page is headed 7 December 2026 and datelined 8 December. 49 of the 99 are in the United States."
+  },
+  "e90.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e91": {
+   "mark": "right",
+   "why": "Computed again: 86,000 / 60 / 120 = 11.94 thousand USD, so 11.9. The page's word is \"could result in\"; \"could owe\" would be nearer than \"would owe\"."
+  },
+  "e91.state": {
+   "mark": "right",
+   "why": "The page: it is contractors against whom developers often waive claims."
+  }
+ }
+}

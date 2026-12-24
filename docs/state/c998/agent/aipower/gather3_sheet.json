@@ -1,0 +1,1375 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.role",
+   "claim": "Torus: what it does in the niche: Small datacenter units of 1 to 20 MW a site, set beside buildings that already have a grid connection, with flywheels and batteries to cover the peaks. It uses the grid's spare capacity; it does not replace the grid. (as of 2026-11-11)",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Foundry is prefabricated and modular, at 1-20 MW per site, with no building construction required. ... Foundry is installed behind the meter, using available headroom, or available electricity, at individual transformers. ... Integrated inertial flywheel and battery storage and management cover demand peaks so more compute fits on an existing interconnection."
+  },
+  {
+   "id": "c1.status",
+   "claim": "Torus: is Private, today",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Torus: its named investors include Magnetar, ICONIQ, Origin Ventures, Ridgeline Partners, Trinity Capital",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital."
+  },
+  {
+   "id": "c1.round",
+   "claim": "Torus: its latest funding round is growth capital; the release does not say how much is equity and how much is debt, USD 500 million, 2026-11-11, from Magnetar led, with ICONIQ, Origin Ventures, Ridgeline Partners and Trinity Capital",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Aston Power: what it does in the niche: Private grids for data centers, sold as a service: solar, batteries and natural gas run together by its software, on or off the grid. It says 2 to 3 years, which is its design and not a record. (as of 2026-06-16)",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "Aston Power’s platform is designed to deliver utility-grade power in just 2 to 3 years. ... capable of flexibly operating between standalone operations and grid-tied operations. ... real-time optimization of diverse supply sources spanning the grid and on-site resources including solar, batteries, and natural gas"
+  },
+  {
+   "id": "c2.status",
+   "claim": "Aston Power: is Private, today",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Aston Power: its named investors include Building Ventures, TDK Ventures, JLL Spark",
+   "url": "https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/",
+   "said": "JLL Spark Global Ventures has participated in Aston’s Series A financing round, joining co-leads Building Ventures and TDK Ventures"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Aston Power: its latest funding round is funding, no stage named on this page, USD 20 million, 2026-06-16, from TDK Ventures and JLL",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million"
+  },
+  {
+   "id": "c3.role",
+   "claim": "Branch Energy: what it does in the niche: A battery in one container, placed at warehouses, hotels, factories and shops; Branch sells its stored power to the grid or to buyers such as the largest datacenter owners. Its page names no datacenter among the places where they stand. (as of 2026-09-15)",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Everything needed to store and deliver electricity fits inside one container about the size of a parking space ... Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... dispatching the battery's stored capacity to the grid or to contracted offtakers such as hyperscalers"
+  },
+  {
+   "id": "c3.status",
+   "claim": "Branch Energy: is Private, today",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Branch Energy: its named investors include Piva Capital, Clean Energy Ventures, Active Impact Investments, Whitecap Venture Partners, Prelude Ventures, Zero Infinity Partners, Inovia Capital",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital."
+  },
+  {
+   "id": "c3.round",
+   "claim": "Branch Energy: its latest funding round is Series B, USD 33 million, 2026-09-15, from Piva Capital and Clean Energy Ventures led",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital."
+  },
+  {
+   "id": "c4.role",
+   "claim": "Mavria: what it does in the niche: Terrain, a datacenter made in a factory, with its power gear, cooling and controls tested as one system. The page tells of no power plant of its own. (as of 2026-12-24)",
+   "url": "https://mavria.com/terrain",
+   "said": "Terrain, is a factory-built data center platform designed for high-density AI compute. ... Power, cooling, controls and IT pods are designed, integrated and tested as a standardized system before deployment."
+  },
+  {
+   "id": "c4.status",
+   "claim": "Mavria: is Private, today",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "c4.owner",
+   "claim": "Mavria: its named investors include Paradigm, AMP PBC, Liquid 2, Critical Frontier, Dream Ventures",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "c4.round",
+   "claim": "Mavria: its latest funding round is seed; the page bears no day, and 24 December 2026 is only the day it was read, not told for this round; USD 130 million is the total over a pre-seed and a seed round, 2026-12-24, from Paradigm led the latest, with AMP PBC, Liquid 2, Critical Frontier and Dream Ventures",
+   "url": "https://mavria.com/introducing",
+   "said": "We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "c5.role",
+   "claim": "ReflowX: what it does in the niche: A marketplace for used and surplus gas turbines, engines and whole plants, with inspection, transport and installation. Its home page names no datacenter among its buyers. (as of 2026-12-24)",
+   "url": "https://www.reflowx.com/",
+   "said": "The marketplace for used and surplus gas turbines, steam turbines, power plants, gensets and grid equipment, with verified technical data and expert support from RFQ to installation. ... We coordinate dismantling, logistics and installation so the asset is back in service fast. ... in front of qualified buyers worldwide: utilities, IPPs, EPCs and industrial operators."
+  },
+  {
+   "id": "c6.role",
+   "claim": "AGent Energy: what it does in the niche: Software that gathers backup generators at businesses, AI data centers among them, and runs them together as one power plant; the owner is paid. (as of 2026-08-13)",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets, turning them into rapidly dispatchable, highly reliable distributed power plants. ... at zero cost to the asset owner, who earns new revenue instead."
+  },
+  {
+   "id": "c6.status",
+   "claim": "AGent Energy: is Private, today",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)."
+  },
+  {
+   "id": "c6.owner",
+   "claim": "AGent Energy: its named investors include Spero Ventures, MassMutual Ventures, Intrepid Investment Management, CIV, Zero Infinity Partners",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)."
+  },
+  {
+   "id": "c6.round",
+   "claim": "AGent Energy: its latest funding round is seed, USD 11 million, 2026-08-13, from Spero Ventures and MassMutual Ventures led",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)."
+  },
+  {
+   "id": "c7.role",
+   "claim": "Critical Energy: what it does in the niche: Factory-built plants, shipped in standard containers, that make power from the waste heat of gas turbines, engines and fuel cells, those of data centers among them, and from geothermal heat. (as of 2026-12-24)",
+   "url": "https://criticalenergy.com/why-waste-heat/",
+   "said": "Critical Energy builds the factory-made modular Organic Rankine Cycle (ORC) systems that turn that lost heat into clean, dependable power. ... We convert exhaust heat from onsite gas turbines, reciprocating engines and fuel cells, like those powering data centers, into clean extra capacity. ... Factory-built modular units ship in standard containers and install in weeks, not years ... The same factory-built module that converts geothermal brine into electricity connects to combustion exhaust"
+  },
+  {
+   "id": "c7.status",
+   "claim": "Critical Energy: is Private, today",
+   "url": "https://macventurecapital.com/portfolio/",
+   "said": "Critical Energy is developing next-generation geothermal power systems designed to deliver clean, scalable energy at lower cost. CEO Spencer Jackson Investors Michael Palank"
+  },
+  {
+   "id": "c7.owner",
+   "claim": "Critical Energy: its named investors include MaC Venture Capital; its pages name no other",
+   "url": "https://macventurecapital.com/portfolio/",
+   "said": "Critical Energy is developing next-generation geothermal power systems designed to deliver clean, scalable energy at lower cost. CEO Spencer Jackson Investors Michael Palank"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2026-11-30: Solaris showed the return it aims for on a sample 300 MW project, a target on hypothetical terms: about USD 600 million at the start, USD 2.0 million a megawatt (computed), and USD 850 million over its life, USD 2.83 million a megawatt (computed), for a yearly return of about 18 to 20% before any debt, on a 10-year contract with a 5-year option used.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Sample Project Scope: ▪ ~$600 million project including 300MW of generation with enhanced scope ... ▪ 10-year term, with 5-year option exercised ... Total Project Capex: ($850mm) ▪ ~18 - 20% unlevered IRR Total Project EBITDA: $2,025mm Total Lifetime Net EBITDA: -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 $1,175mm Project Life in Years Note: Representative of hypothetical project terms and economics.",
+   "computed": [
+    {
+     "figure": "2.0",
+     "how": "600 / 300"
+    },
+    {
+     "figure": "2.83",
+     "how": "850 / 300"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Solaris showed the return it aims for on a sample 300 MW project, a target on hypothetical terms: about USD 600 million at the start, USD 2.0 million a megawatt (computed), and USD 850 million over its life, USD 2.83 million a megawatt (computed), for a yearly return of about 18 to 20% before any debt, on a 10-year contract with a 5-year option used.\" is done, and nothing later changed it: A sample, not a plant: the slide calls its terms hypothetical, has the overhaul cycles on a normal schedule and has the project break even about five years or more after it starts.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "breakeven is reached Illustrative Example around T+5+, with strong free cash flow profile in outer years. Maintenance overhaul cycles begin on a normalized schedule, representing ongoing but predictable capital requirements. ... Note: Representative of hypothetical project terms and economics."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-30: On Solaris's sample 300 MW project, operating profit before depreciation (EBITDA) adds up to USD 2,025 million over 15 years, USD 450 thousand a megawatt a year or about USD 51 a megawatt-hour if every megawatt ran every hour (both computed); USD 1,175 million is left after all spending of USD 850 million, before tax and interest.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Sample Project Scope: ▪ ~$600 million project including 300MW of generation with enhanced scope ... ▪ 10-year term, with 5-year option exercised ... Total Project Capex: ($850mm) ▪ ~18 - 20% unlevered IRR Total Project EBITDA: $2,025mm Total Lifetime Net EBITDA: -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 $1,175mm Project Life in Years Note: Representative of hypothetical project terms and economics.",
+   "computed": [
+    {
+     "figure": "450",
+     "how": "2,025 / 300 / 15 * 1000"
+    },
+    {
+     "figure": "51",
+     "how": "2,025 * 1000000 / (300 * 15 * 8760)"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"On Solaris's sample 300 MW project, operating profit before depreciation (EBITDA) adds up to USD 2,025 million over 15 years, USD 450 thousand a megawatt a year or about USD 51 a megawatt-hour if every megawatt ran every hour (both computed); USD 1,175 million is left after all spending of USD 850 million, before tax and interest.\" is done, and nothing later changed it: A sample, not a plant: the slide calls its terms hypothetical, has the overhaul cycles on a normal schedule and has the project break even about five years or more after it starts.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "breakeven is reached Illustrative Example around T+5+, with strong free cash flow profile in outer years. Maintenance overhaul cycles begin on a normalized schedule, representing ongoing but predictable capital requirements. ... Note: Representative of hypothetical project terms and economics."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-07-13: Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion: USD 4.4 billion is that group's 49% of the growth spending, about USD 9.0 billion for all owners (computed), and about USD 0.9 billion is further payment to Williams.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "said": "Blackstone and its partners will provide Williams with $5.34 billion of committed capital in exchange for a 49% noncontrolling equity interest in the five Power Innovation projects. The commitment includes $4.4 billion, representing 49% of expected total growth capital expenditures, and approximately $0.9 billion of additional consideration to Williams.",
+   "computed": [
+    {
+     "figure": "9.0",
+     "how": "4.4 / 49 * 100"
+    }
+   ]
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion: USD 4.4 billion is that group's 49% of the growth spending, about USD 9.0 billion for all owners (computed), and about USD 0.9 billion is further payment to Williams.\" was followed on 2026-11-02: Williams had USD 3.74 billion of it in July and USD 1 billion more in October 2026, the rest due through the first quarter of 2027; its quarterly report calls the money dedicated to building the projects.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The remaining committed capital is expected to be received through the first quarter of 2027, including $1 billion received in October 2026. These capital contributions are dedicated for funding the construction of the power projects. ... The initial contribution of $3.74 billion was received in July 2026"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-07-13: Williams put the cost of its partners' equity in the five power projects at about 6.35%, which is also the partners' target return, with no share for them in the long-term gain; Williams may start to buy them out after the seventh year, expected in July 2033.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "$5.34B1 raised at ~6.35% cost of equity while preserving upside ... Partner has a target return of 6.35% with no participation in long-term upside ... Buyout Option LTM EBITDA Multiple1 Partner Investment Balance ... WMB's buyout right commences after the 7th anniversary of closing, expected to be July 2033."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Williams put the cost of its partners' equity in the five power projects at about 6.35%, which is also the partners' target return, with no share for them in the long-term gain; Williams may start to buy them out after the seventh year, expected in July 2033.\" is done, and nothing later changed it: The release says cash above the target return lowers the partners' balance, and that Williams may buy them out for that balance between years 7 and 14.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "said": "distributions that exceed Blackstone's targeted return will serve to reduce their investment balance. In addition, Williams has a buyout right between years 7 and 14 valued at the Blackstone outstanding investment balance amount"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-09-30: Williams agreed to invest about USD 3.1 billion in two more power projects, at about 5 times their yearly operating profit before depreciation (EBITDA), so about USD 620 million a year from the two (computed), under 10-year contracts at mostly fixed prices, to be done in the first half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm",
+   "said": "has agreed to invest approximately $3.1 billion in two additional power innovation projects ... The projects are anticipated to be completed in the first half of 2027, assuming timely receipt of permits. The projects are backed by 10-year, primarily fixed-price power purchase agreements with an unnamed large, investment-grade counterparty with an option for the customer to extend. The Company's build multiple for the projects is approximately 5x EBITDA.",
+   "computed": [
+    {
+     "figure": "620",
+     "how": "3.1 * 1000 / 5"
+    }
+   ]
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Williams agreed to invest about USD 3.1 billion in two more power projects, at about 5 times their yearly operating profit before depreciation (EBITDA), so about USD 620 million a year from the two (computed), under 10-year contracts at mostly fixed prices, to be done in the first half of 2027.\" was followed on 2026-11-02: Williams' later report gives Apollo in Ohio, 490 MW, and Aquila in Utah, 520 MW, terms of 12.5 years each and starts in the second half of 2027, Aquila's into the first half of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The Apollo project, in Ohio, has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and to provide 490 MW of capacity. The Aquila project, in Utah, also has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and the first half of 2028 and to provide 520 MW of capacity."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-02: Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler: first power is expected in the fourth quarter of 2028, the last phase in 2030, and the 20-year term runs from the completion of that last phase. It now counts about USD 17 billion for over 5 GW of projects, at most about USD 3.4 million a megawatt (computed).",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "definitive agreements with an investment-grade hyperscaler to develop Project Argo, a 2.5-gigawatt power generation project in Texas. ... first power expected in fourth quarter 2028 and ramping in phases through 2030. ... Project Argo is supported by a 20-year contractual term upon completion of the final phase in 2030 and has an attractive build multiple consistent with prior Williams' power projects and targeted return on invested capital. With Project Argo, Williams is now investing approximately $17 billion to execute over 5 gigawatts of projects across its power business.",
+   "computed": [
+    {
+     "figure": "3.4",
+     "how": "17 * 1000 / (5 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler: first power is expected in the fourth quarter of 2028, the last phase in 2030, and the 20-year term runs from the completion of that last phase. It now counts about USD 17 billion for over 5 GW of projects, at most about USD 3.4 million a megawatt (computed).\" is still open as of 2026-12-02: Not yet built; the release gives no separate cost for Argo, calling its cost against yearly earnings consistent with the earlier projects.",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "has an attractive build multiple consistent with prior Williams' power projects and targeted return on invested capital."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-10: CoreWeave earned USD 3,661 million of revenue in the third quarter of 2026 with over 1.7 GW of active power, at most about USD 2.15 million for each megawatt active at its end (computed); its adjusted EBITDA was USD 2,256 million, its adjusted operating income USD 379 million, its operating income USD 207 million, 6% of revenue, and its net loss USD 709 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+   "said": "(In millions, except percentages and per share amounts) Three Months Ended September 30, 2026 2025 Revenue $ 3,661 $ 1,365 Operating expenses 3,454 1,313 Operating income $ 207 $ 52 Operating income margin 6 % 4 % Interest expense, net $ (846) $ (310) Net loss $ (709) $ (110) ... Adjusted EBITDA $ 2,256 $ 838 Adjusted EBITDA margin 62 % 61 % Adjusted operating income $ 379 $ 217 ... Added more than 200 MWs of active power to reach over 1.7 GW, doubling our active footprint since the start of the year",
+   "computed": [
+    {
+     "figure": "2.15",
+     "how": "3,661 / (1.7 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"CoreWeave earned USD 3,661 million of revenue in the third quarter of 2026 with over 1.7 GW of active power, at most about USD 2.15 million for each megawatt active at its end (computed); its adjusted EBITDA was USD 2,256 million, its adjusted operating income USD 379 million, its operating income USD 207 million, 6% of revenue, and its net loss USD 709 million.\" is done, and nothing later changed it: Active power doubled since the start of the year, so the megawatts at the end of the quarter are more than earned the revenue; the release uses the term active power without defining it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+   "said": "Added more than 200 MWs of active power to reach over 1.7 GW, doubling our active footprint since the start of the year ... We continue to expect more than 1.85 gigawatts of active power at year-end."
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-04: The U.S. energy statistics agency put a new 211 MW aeroderivative gas turbine plant at USD 2,275 a kilowatt, USD 5.97 a megawatt-hour of variable upkeep, USD 9.99 a kilowatt a year of fixed upkeep and 9,447 Btu a kilowatt-hour, in dollars of 2025.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+   "said": "available Size time (2025$/ optimism costd,e (2025$/ (2025$/ Heat rateg ... Combustion turbine-aeroderivativeh 2027 211 2 $2,275 1.00 $2,275 $5.97 $9.99 9,447"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The U.S. energy statistics agency put a new 211 MW aeroderivative gas turbine plant at USD 2,275 a kilowatt, USD 5.97 a megawatt-hour of variable upkeep, USD 9.99 a kilowatt a year of fixed upkeep and 9,447 Btu a kilowatt-hour, in dollars of 2025.\" is done, and nothing later changed it: The cost is an overnight cost: it leaves out interest during building and any regional factor.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+   "said": "d Overnight capital cost includes contingency factors and excludes regional multipliers (except as noted for wind and solar PV) and learning effects. Interest charges are also excluded."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2023-03: The U.S. energy statistics agency, in its 2023 edition, put a new 21 MW internal combustion engine plant at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf",
+   "said": "Annual Energy Outlook 2023 ... available Size time (2022$/ optimism costd,e (2022$/ (2022$/ Heat rateg ... Internal combustion engine 2024 21 2 $2,240 1.00 $2,240 $6.40 $39.57 8,295 ... Data source: Sargent & Lundy, Cost and Performance Estimates for New Utility-Scale Electric Power Generating Technologies, December 2019"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The U.S. energy statistics agency, in its 2023 edition, put a new 21 MW internal combustion engine plant at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.\" is done, and nothing later changed it: The study by Sargent & Lundy behind the row has the plant burn natural gas, in four engines of 5.6 MW, and counts its 8,295 Btu on the higher heating value.",
+   "url": "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_AEO2020.pdf",
+   "said": "This case is a reciprocating internal combustion engine (RICE) power plant based on four large-scale natural-gas-fired engines. Each engine is rated nominally at 5.6 MW with a net capacity of 21.4 MW. ... Fuel Type Natural Gas Units Plant Characteristics Net Plant Capacity (60 deg F, 60% RH) MW 21.4 Net Plant Heat Rate, HHV Basis Btu/kWh 8295"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12-24: Wärtsilä lists its 50SG gas engine, 18 875 kW at the American grid's frequency, at 7 207 kilojoules a kilowatt-hour, an electrical efficiency of 50.0%.",
+   "url": "https://www.wartsila.com/energy/solutions/engine-power-plants/wartsila-50sg-gas-engine",
+   "said": "Rated electrical power (kW) 18 434 (50Hz) 18 875 (60Hz) Electrical efficiency (%) 50.2 (50Hz) 50.0 (60Hz) Heat rate (kJ/kWh) 7 165 (50Hz) 7 207 (60Hz)"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Wärtsilä lists its 50SG gas engine, 18 875 kW at the American grid's frequency, at 7 207 kilojoules a kilowatt-hour, an electrical efficiency of 50.0%.\" is done, and nothing later changed it: The maker's rating at the generator, not a plant's yearly average.",
+   "url": "https://www.wartsila.com/energy/solutions/engine-power-plants/wartsila-50sg-gas-engine",
+   "said": "Rated electrical power (kW) 18 434 (50Hz) 18 875 (60Hz)"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-12-24: Jenbacher lists its Type 6 gas engines at full load at up to 4,477 kW and up to 46.8% electrical efficiency at 60 Hz, the American grid's frequency, and at up to 4,499 kW and 47.1% at 50 Hz.",
+   "url": "https://www.jenbacher.com/en/gas-engines/type-6",
+   "said": "All data according to full load and subject to technical development and modification. ... 50 Hz 60 Hz ... Electrical Output up to 4,499 kW Thermal Output up to 4,706 kW Voltage 400V, 6.3kV, 10.5kV Electrical Efficiency up to 47.1 % ... Electrical Output up to 4,477 kW Thermal Output up to 4,706 kW Voltage 480V - 13.8kV Electrical Efficiency up to 46.8 %"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Jenbacher lists its Type 6 gas engines at full load at up to 4,477 kW and up to 46.8% electrical efficiency at 60 Hz, the American grid's frequency, and at up to 4,499 kW and 47.1% at 50 Hz.\" is done, and nothing later changed it: Upper limits for each of several versions and fuels, at full load, with a tolerance of +5% on energy input.",
+   "url": "https://www.jenbacher.com/en/gas-engines/type-6",
+   "said": "Energy input is according to DIN ISO 3046 and DIN 6271, respectively, with a tolerance of + 5%. All data according to full load and subject to technical development and modification. ... Base for biogas and sewage gas versions"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-12-24: Baker Hughes lists its NovaLT16 gas turbine for power, 16.9 MW, at an efficiency of 36.4%, with a hot gas path inspection at 35,000 hours and a major inspection at 70,000 hours.",
+   "url": "https://www.bakerhughes.com/gas-turbines/novalt-technology/novalt16",
+   "said": "Specification Power generation (50/60 Hz) Power (MW) 16.9 Efficiency (%) 36.4 ... Hot gas path inspection (hours) 35,000 Major inspection (hours) 70,000"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Baker Hughes lists its NovaLT16 gas turbine for power, 16.9 MW, at an efficiency of 36.4%, with a hot gas path inspection at 35,000 hours and a major inspection at 70,000 hours.\" is done, and nothing later changed it: The rating is at 15 degrees Celsius and sea level, without inlet or exhaust losses.",
+   "url": "https://www.bakerhughes.com/gas-turbines/novalt-technology/novalt16",
+   "said": "At ISO conditions with natural gas fuel, ambient temperature 15ºC, no inlet or exhaust losses, sea level, 60% relative humidity."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-12-24: GE Vernova says one LM6000 aeroderivative gas turbine, about 57 MW, is available over 98 percent of the time, with an efficiency of 41%.",
+   "url": "https://www.gevernova.com/gas-power/products/gas-turbines/lm6000",
+   "said": "~57 MW SC output 41% SC efficiency ... The LM6000 offers greater than 99 percent start and operational reliability and over 98 percent availability."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"GE Vernova says one LM6000 aeroderivative gas turbine, about 57 MW, is available over 98 percent of the time, with an efficiency of 41%.\" is done, and nothing later changed it: The maker's figure for one machine; it does not say what a plant with spares reaches.",
+   "url": "https://www.gevernova.com/gas-power/products/gas-turbines/lm6000",
+   "said": "The LM6000 offers greater than 99 percent start and operational reliability and over 98 percent availability."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-11-09: Kodiak spent USD 10,404 thousand in the third quarter of 2026 to run a rented power fleet with 382 MW earning or contracted, about USD 27 thousand a megawatt for the quarter (computed), before depreciation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm",
+   "said": "Three Months Ended September 30, 2026 Revenue $ 318,434 $ 41,955 $ 41,403 $ 401,792 Cost of operations (exclusive of depreciation and amortization) 95,614 10,404 36,731 142,749 ... Fleet capacity (hp / MW) (1) 4,592,143 hp 4,456,492 hp 3.0 % 413 MW - n/m Revenue-generating (hp / MW) (2) 4,515,584 hp 4,350,576 hp 3.8 % 382 MW",
+   "computed": [
+    {
+     "figure": "27",
+     "how": "10,404 / 382"
+    }
+   ]
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Kodiak spent USD 10,404 thousand in the third quarter of 2026 to run a rented power fleet with 382 MW earning or contracted, about USD 27 thousand a megawatt for the quarter (computed), before depreciation.\" is done, and nothing later changed it: The count of megawatts takes in units signed for but not yet at work, so the cost for each megawatt at work is higher.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm",
+   "said": "Revenue-generating horsepower and megawatts include units that are operating under contract and generating revenue and units which are available to be deployed and for which we have a signed contract"
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-07-16: Yesil Global Enerji, a Turkish operator of landfill gas plants that seeks a listing in the United States, assumes about USD 90 a megawatt-hour, fuel left out and passed on to the customer, for on-site gas power it would own under contracts of 10 to 15 years.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087162/000149315226033580/formf-1a.htm",
+   "said": "on a 10-to-15-year long-term Power Purchase Agreement. ... total approximately $0.09 per kWh, or approximately $90 per MWh, excluding the cost of the natural-gas fuel commodity, which is indexed and passed through to the customer."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Yesil Global Enerji, a Turkish operator of landfill gas plants that seeks a listing in the United States, assumes about USD 90 a megawatt-hour, fuel left out and passed on to the customer, for on-site gas power it would own under contracts of 10 to 15 years.\" is still open as of 2026-07-16: A plan's assumption, not a signed price: the filing gives no assurance that it will reach these rates.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087162/000149315226033580/formf-1a.htm",
+   "said": "there can be no assurance that we will achieve these rates."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-03-18: Wärtsilä, which sells engines, worked out that a 300 MW off-grid datacenter in Texas needs 358 MW of its engines for 99.9% uptime, 465 MW of aeroderivative turbines or 510 MW of combined-cycle plant: 1.19, 1.55 and 1.70 megawatts installed for each one served (computed).",
+   "url": "https://www.wartsila.com/docs/default-source/investors/financial-materials/other-ir-presentations/data-centre-seminar-presentation.pdf?sfvrsn=fff81242_1",
+   "said": "Case example: 300 MW off-grid data centre, Texas ... solution must meet 99.9% uptime and availability requirements ▪ To reach 300 MW with these uptime and availability requirements, you 210 MW need the following installed capacity: 400 165 MW W34 engine: 358 MW 57 MW Aero 465 MW 300 CCGT 510 MW",
+   "computed": [
+    {
+     "figure": "1.19",
+     "how": "358 / 300"
+    },
+    {
+     "figure": "1.55",
+     "how": "465 / 300"
+    },
+    {
+     "figure": "1.70",
+     "how": "510 / 300"
+    }
+   ]
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Wärtsilä, which sells engines, worked out that a 300 MW off-grid datacenter in Texas needs 358 MW of its engines for 99.9% uptime, 465 MW of aeroderivative turbines or 510 MW of combined-cycle plant: 1.19, 1.55 and 1.70 megawatts installed for each one served (computed).\" is done, and nothing later changed it: The maker's own calculation, comparing its engine with the turbines of others.",
+   "url": "https://www.wartsila.com/docs/default-source/investors/financial-materials/other-ir-presentations/data-centre-seminar-presentation.pdf?sfvrsn=fff81242_1",
+   "said": "Source: Wärtsilä calculations from internal and external sources *Calculations for 358 MW: (33 x 9.2 MW + 6 x 9.2 MW) , W34SG engine Assumptions: SGT-800 (CCGT), LM2500 (Aero) vs. W34SG (engine)"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-12: Wärtsilä's study says engine plants need spare capacity of about 20 to 30% of a datacenter's peak demand, and combined-cycle turbines 85 to 95%, to serve it off the grid.",
+   "url": "https://www.wartsila.com/energy/unlock-power-unleash-growth/power-solutions-for-ai",
+   "said": "engine-based solutions require the lowest total installed capacity, with thermal redundancy requirements equivalent to approximately 20-30% of peak data centre demand. ... Combined-cycle gas turbines (CCGTs) therefore have the highest oversizing requirement of the technologies assessed, ranging from approximately 85-95% of data centre capacity across the three case studies."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Wärtsilä's study says engine plants need spare capacity of about 20 to 30% of a datacenter's peak demand, and combined-cycle turbines 85 to 95%, to serve it off the grid.\" is done, and nothing later changed it: The study, by a maker of engines, also puts grid power for Texas industry in 2025 at about EUR 59 a megawatt-hour and says that on-site power's case there rests more on speed.",
+   "url": "https://www.wartsila.com/energy/unlock-power-unleash-growth/power-solutions-for-ai",
+   "said": "In Texas, the average industrial electricity price in 2025 was approximately EUR 59/MWh [5]. ... while in Texas its economic case is more strongly supported by the value of speed-to-power and avoiding costly grid connection delays."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-12-24: Clarke Energy, which sells Jenbacher engines, says that one 3.3 MW engine is available about 97.5 to 98.5% of the time; a 50 MW datacenter needs 16, and 17 (56.1 MW) for 99.9% or 20 (66.0 MW) for 99.999%, so 1.12 or 1.32 megawatts installed for each one served (computed).",
+   "url": "https://www.clarke-energy.com/2026/engineering-data-center-reliability-with-prime-running-gas-engines/",
+   "said": "single-unit availability in the ~97.5-98.5% range, including planned maintenance. ... Critical IT load: 50 MW Engine rating: 3.3 MW electrical ... -> 16 engines (N) Configuration 1: 99.9% Availability (3×9s) ... Total installed: 17 × 3.3 MW = 56.1 MW ... Configuration 2: 99.999% Availability (5×9s) ... Total installed: 20 × 3.3 MW = 66.0 MW",
+   "computed": [
+    {
+     "figure": "1.12",
+     "how": "56.1 / 50"
+    },
+    {
+     "figure": "1.32",
+     "how": "66.0 / 50"
+    }
+   ]
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Clarke Energy, which sells Jenbacher engines, says that one 3.3 MW engine is available about 97.5 to 98.5% of the time; a 50 MW datacenter needs 16, and 17 (56.1 MW) for 99.9% or 20 (66.0 MW) for 99.999%, so 1.12 or 1.32 megawatts installed for each one served (computed).\" is done, and nothing later changed it: A dealer's worked example for a computing load of 50 MW, not a plant in service.",
+   "url": "https://www.clarke-energy.com/2026/engineering-data-center-reliability-with-prime-running-gas-engines/",
+   "said": "Clarke Energy is the authorised distributor and service provider for INNIO Group's Jenbacher gas engines. ... Critical IT load: 50 MW"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-06-09: ERock told investors that its small gas generators can run without a break at full capacity with 99.999% reliability, and that larger engines and small turbines often need more spare machines to match that at a datacenter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "are capable of continuously operating at their designed capacity with 99.999% reliability. ... Larger engines typically require greater oversizing for N+1 reliability ... Such turbines also often require greater equipment redundancy to achieve comparable availability for large data-center and other mission-critical customers."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"ERock told investors that its small gas generators can run without a break at full capacity with 99.999% reliability, and that larger engines and small turbines often need more spare machines to match that at a datacenter.\" is done, and nothing later changed it: The maker's claim about its own machines and its rivals'; for McCloud it gives 366 MW from 163 of its generators and calls the plant one that can be serviced while it runs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "to provide 366 MW of onsite generating capacity (the \"McCloud Generation Facility\") ... The McCloud Generation Facility will comprise 163 modular RockBlocks with an initial commercial operation date targeted for mid-2027 to provide multiple years of concurrently maintainable, high reliability bridge power"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-02-06: The contract for Williams' Aquila plant filed in Utah names a parent guaranty of 8 October 2025, given with the original contract, with Meta Platforms as guarantor for the buyer, and one of 9 October 2025 by Williams for the seller; the filed copy does not show how much they cover.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "dated as of February 6, 2026 ... \"Existing Buyer Guaranty\" means that certain Parent Guaranty dated October 8, 2025, with Meta Platforms, Inc., as Guarantor, issued in connection with the Original PPA. ... \"Existing Seller Guaranty\" means that certain Parent Guaranty dated October 9, 2025, with The Williams Companies, Inc., as Guarantor"
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"The contract for Williams' Aquila plant filed in Utah names a parent guaranty of 8 October 2025, given with the original contract, with Meta Platforms as guarantor for the buyer, and one of 9 October 2025 by Williams for the seller; the filed copy does not show how much they cover.\" is still open as of 2026-02-06: Credit support may be a letter of credit or a guaranty, or, from the buyer only, cash.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "\"Credit Support\" means Cash, a Letter of Credit, or a Guaranty; provided, that Seller shall not be permitted to use Cash as a form of Credit Support."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-02-06: Williams' contract for the Aquila plant in Utah has it designed to deliver the promised capacity 99.9% of the time.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "The project is a dedicated electrical generating facility designed and capable of delivering the Committed Capacity with an availability of 99.9%."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Williams' contract for the Aquila plant in Utah has it designed to deliver the promised capacity 99.9% of the time.\" is still open as of 2026-02-06: The seller may change the plant's machines and their makers as far as its duties under the contract reasonably need.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "the Seller shall be entitled to change the project equipment configuration and manufacturers to the extent reasonably required to satisfy its obligations"
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-09-30: Solaris said none of the leases from its Stateline venture to MZX Tech, its customer, which also owns 49.9% of the venture, had begun by 30 September 2026, so no lease revenue was booked.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "The Company holds a 50.1% equity interest in Stateline Power, LLC (\"Stateline\") ... Stateline was formed to provide off-grid power generation pursuant to a long-term equipment lease arrangement with MZX Tech LLC (\"MZX\"). The remaining 49.9% equity interest in Stateline is held by MZX and is presented as a non-controlling interest. ... Each lease with MZX commences on the date the underlying equipment is made available for use by MZX. As of September 30, 2026, no leases had commenced, and therefore no lease revenue was recognized"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Solaris said none of the leases from its Stateline venture to MZX Tech, its customer, which also owns 49.9% of the venture, had begun by 30 September 2026, so no lease revenue was booked.\" is still open as of 2026-09-30: Solaris put the most it could lose from the venture at its own investment of USD 86.4 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "maximum exposure to loss from its involvement with Stateline is limited to its equity investment of $86.4 million"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-11-04: Solaris earned on about 820 MW on average in the third quarter of 2026, down from about 950 MW in the second as it gave back rented machines; its 3.2 GW under long-term contracts is a separate count that takes in 900 MW signed the week before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+   "said": "Last week, we signed our largest and longest power contract to date, a 15-year, 900 MW contract with a leading industrial and technology investment-grade customer. It is our third long-term contract with an investment-grade counterparty this year, bringing total capacity under long-term contracts to 3.2 GW. ... Third quarter 2026 averaged approximately 820 MW of capacity earning revenue, which decreased 14% compared to approximately 950 MW in second quarter 2026 primarily due to the planned release of temporary third-party generation"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Solaris earned on about 820 MW on average in the third quarter of 2026, down from about 950 MW in the second as it gave back rented machines; its 3.2 GW under long-term contracts is a separate count that takes in 900 MW signed the week before.\" is done, and nothing later changed it: The 820 MW and the 3.2 GW are not part and whole: the first has held rented machines on the way out as the company moves to its own under long-term contracts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+   "said": "bringing total capacity under long-term contracts to 3.2 GW. ... Third quarter 2026 averaged approximately 820 MW of capacity earning revenue ... primarily due to the planned release of temporary third-party generation as we transition to owned capacity under long-term contracts."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-09-30: Solaris held about USD 217 million of lease payments made in advance by those who lease its equipment at 30 September 2026 (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Deferred revenue, current portion 14,467 5,777 ... Deferred revenue, net of current portion 202,413 - ... Deferred revenue consists of advance lease payments received from lessees under ASC 842 and is recognized as leasing revenue over the lease term.",
+   "computed": [
+    {
+     "figure": "217",
+     "how": "(14,467 + 202,413) / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Solaris held about USD 217 million of lease payments made in advance by those who lease its equipment at 30 September 2026 (computed).\" is done, and nothing later changed it: The report names no customer for the sum; the Stateline venture's own part was USD 6.9 million due within a year and USD 37.6 million later.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Deferred revenue, current portion 6.9 - ... Deferred revenue, net of current portion 37.6"
+  },
+  {
+   "id": "e25",
+   "claim": "on 2025-05-23: Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, subject to a one-time adjustment to market rates on that day, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "On May 23, 2025, Stateline entered into a Loan and Security Agreement (the \"Stateline Term Loan\") with Stonebriar Commercial Finance LLC ... equal to the lesser of $550.0 million or 80% of the total cost of the equipment collateral ... the advance bears interest at a fixed rate of 9.85% per annum, subject to a one-time adjustment based on market rates at that date, and is repaid over a 72-month term, with 80% amortized in equal monthly installments and the remaining 20% due as a balloon payment at maturity. The Stateline Term Loan is secured solely by Stateline's equipment collateral and related contracts and is non-recourse to the Company."
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, subject to a one-time adjustment to market rates on that day, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.\" was followed on 2026-09-30: USD 408.2 million was drawn at 30 September 2026; from the first quarter of 2027 the venture must earn at least 1.35 times its fixed charges.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "beginning in the quarter ending March 31, 2027, requires Stateline to maintain a fixed charge coverage ratio of at least 1.35 to 1.00 ... As of September 30, 2026, outstanding advances totaled $408.2 million"
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-02-10: Fermi America borrowed on its gas turbines from MUFG Bank: up to USD 500,000 thousand, at the overnight rate SOFR plus 4.0% a year, due on 10 August 2027, for Project Matador in Texas.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "On February 10, 2026 (the \"Closing Date\"), Fermi Turbine Warehouse LLC entered into an Equipment Supply Loan Financing Agreement with MUFG Bank, Ltd. (\"MUFG\") providing for a senior secured equipment loan warehouse facility with a total commitment of up to $500,000 (the \"Turbine Warehouse Equipment Financing\"). The facility matures on August 10, 2027. ... (\"SOFR\"), in each case plus 4.0% per annum. As of September 30, 2026, $444,862 was outstanding under the facility."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Fermi America borrowed on its gas turbines from MUFG Bank: up to USD 500,000 thousand, at the overnight rate SOFR plus 4.0% a year, due on 10 August 2027, for Project Matador in Texas.\" was followed on 2026-10-09: MUFG passed all of its loans to a group of new lenders in October 2026; it is a default if financing for at least 400 MW of generation is not in place by 10 February 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "an event of default will occur if the Company or one of its affiliates has not consummated, by February 10, 2027, a fully committed financing facility for the first phase of Project Matador sufficient, together with any equity, to fund at least 400 MW of power generation capacity. ... MUFG assigned all of its loans and commitments under the Turbine Warehouse Equipment Financing to a syndicate of new lenders."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2025-12-26: Atlas Energy's Socorro unit agreed to lease about 240 MW of generators from Stonebriar, which would advance up to USD 385.0 million, at the overnight rate SOFR plus 635 basis points until delivery, with Atlas as guarantor.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526445547/aesi-20260930.htm",
+   "said": "for the manufacture of approximately 240 MW of power generation equipment (the \"Equipment\") to Stonebriar ... Stonebriar will make periodic advances up to $385.0 million ... equal to the sum of one-month Secured Overnight Financing Rate (\"SOFR\") plus 635 basis points ... The obligations under the Lease Agreement are guaranteed on an unsecured basis by the Company."
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Atlas Energy's Socorro unit agreed to lease about 240 MW of generators from Stonebriar, which would advance up to USD 385.0 million, at the overnight rate SOFR plus 635 basis points until delivery, with Atlas as guarantor.\" was followed on 2026-08-28: Atlas and Stonebriar ended the lease by agreement on 28 August 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526445547/aesi-20260930.htm",
+   "said": "On August 28, 2026, the Company and Stonebriar mutually terminated the Lease Documents."
+  },
+  {
+   "id": "e28",
+   "claim": "on 2025-11-10: VoltaGrid closed USD 5.0 billion of debt: USD 2.0 billion of secured second lien notes due 2030 and a USD 3.0 billion revolving loan against its assets, to pay for growth, replace older debt and build a plan of over 4.3 GW through 2028.",
+   "url": "https://voltagrid.com/voltagrid-closes-5-0-billion-comprehensive-financing-package-consisting-of-2-0-billion-of-senior-secured-second-lien-notes-and-3-0-billion-asset-based-loan-facility",
+   "said": "successfully closed a $5.0 billion comprehensive financing package, consisting of $2.0 billion of senior secured second lien notes due 2030 (the \"Notes\") and a $3.0 billion asset-based revolving credit facility (\"ABL\"). ... execution of its 4.3+ GW fully contracted power deployment plan through 2028. Proceeds from the transactions will be used to fund VoltaGrid's ongoing growth initiatives, refinance existing debt"
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"VoltaGrid closed USD 5.0 billion of debt: USD 2.0 billion of secured second lien notes due 2030 and a USD 3.0 billion revolving loan against its assets, to pay for growth, replace older debt and build a plan of over 4.3 GW through 2028.\" is done, and nothing later changed it: The page gives no interest rate; it is a loan to the company, not to one plant.",
+   "url": "https://voltagrid.com/voltagrid-closes-5-0-billion-comprehensive-financing-package-consisting-of-2-0-billion-of-senior-secured-second-lien-notes-and-3-0-billion-asset-based-loan-facility",
+   "said": "The Notes offering was led by Goldman Sachs & Co. LLC as left lead joint bookrunner."
+  },
+  {
+   "id": "e29",
+   "claim": "on 2025-12-22: ERock took a secured loan of USD 30.0 million, due on 29 November 2030, at the prime rate plus 2.25% or 9.50%, whichever is greater.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "The 2025 Term Loan has a maturity date of November 29, 2030. Interest on the 2025 Term Loan is payable monthly and accrues at a rate equal to the greater of (i) the prime rate plus 2.25% and (ii) 9.50% ... On December 22, 2025, we entered into a loan and security agreement (the \"2025 Credit Agreement\"), which provides for a senior secured term loan in the initial principal amount of $30.0 million"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"ERock took a secured loan of USD 30.0 million, due on 29 November 2030, at the prime rate plus 2.25% or 9.50%, whichever is greater.\" was followed on 2026-06-09: The prospectus planned to repay it from the share sale, with a fee of USD 3.0 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "to repay approximately $30.0 million of the outstanding indebtedness under the 2025 Term Loan and a $3.0 million prepayment fee."
+  },
+  {
+   "id": "e30",
+   "claim": "on 2025-06-20: Texas Senate Bill 6 lets ERCOT, once it has used all its other market services but the frequency ones, have an interconnected large load switch to its on-site backup or cut its use. It reaches plant that cannot send power to the grid and can serve at least half of the site's demand; no emissions limit may be broken for it.",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm",
+   "said": "\"on-site backup generating facilities\" means generation that is not capable of exporting energy to the ERCOT transmission grid and that, in the aggregate, can serve at least 50 percent of on-site demand. ... After the independent organization deploys all available market services, except for frequency responsive services, the independent organization may direct the applicable electric utility or municipally owned utility to require the large load customer to either deploy the customer's on-site backup generating facilities or curtail load. ... This subsection does not: (1) authorize or require a violation of any emissions limitation"
+  },
+  {
+   "id": "e30.state",
+   "claim": "the event \"Texas Senate Bill 6 lets ERCOT, once it has used all its other market services but the frequency ones, have an interconnected large load switch to its on-site backup or cut its use. It reaches plant that cannot send power to the grid and can serve at least half of the site's demand; no emissions limit may be broken for it.\" was followed on 2026-12-22: ERCOT published an interim plan for using this power, and said it had not yet identified any load that meets the test.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "ERCOT has not yet identified any Large Load customers that meet the backup generation criteria for curtailment under section 37.0561(e)"
+  },
+  {
+   "id": "e31",
+   "claim": "on 2025-06-20: Senate Bill 6 also makes the utilities able to cut large loads in a firm load shed, the forced cuts of an emergency: it covers customers at transmission voltage interconnected after 31 December 2025, critical industrial loads and critical gas facilities apart. Their utility must have a protocol for it, with any equipment needed put in before the customer is connected.",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm",
+   "said": "transmission-voltage customer develops a protocol, including the installation of any necessary equipment or technology before the customer is interconnected, to allow the load to be curtailed during firm load shed. ... This subsection applies only to a load interconnected after December 31, 2025, that is not: (1) load operated by a critical load industrial customer, as defined by Section 17.002; or (2) designated as a critical natural gas facility"
+  },
+  {
+   "id": "e31.state",
+   "claim": "the event \"Senate Bill 6 also makes the utilities able to cut large loads in a firm load shed, the forced cuts of an emergency: it covers customers at transmission voltage interconnected after 31 December 2025, critical industrial loads and critical gas facilities apart. Their utility must have a protocol for it, with any equipment needed put in before the customer is connected.\" is still open as of 2026-12-22: ERCOT's notice of 22 December 2026 is on the other cut, of loads with backup. It says that workshops are being held on how that and other curtailment processes should work, and that rule changes will follow; it does not name firm load shed.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "NOTICE DATE: December 22, 2026 ... any Large Load customer with backup generation ... ERCOT is conducting a series of workshops to gather stakeholder input on how this and other curtailment processes should be implemented for a larger volume of Large Loads in the longer term. ERCOT intends to file Protocol revisions"
+  },
+  {
+   "id": "e32",
+   "claim": "on 2026-12-22: ERCOT set an interim plan for cutting off large loads whose backup can serve at least 50% of their load: at the second level of a grid emergency, once other services are used, it may order all of them at once to curtail in full, within 30 minutes of its call to their transmission operator.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "any Large Load customer with backup generation sufficient to serve at least 50% of the customer's load ... When ERCOT has declared an EEA Level 2, and available market services other than frequency responsive services have been deployed, ERCOT may direct Transmission Operators (TO) with BSCLs via hotline call to curtail those BSCLs within 30 minutes of the instruction to the TO. At this time, all BSCLs will be simultaneously deployed if ERCOT issues such a directive. ... to achieve full curtailment no later than 30 minutes from the time of ERCOT's instruction to the TO."
+  },
+  {
+   "id": "e32.state",
+   "claim": "the event \"ERCOT set an interim plan for cutting off large loads whose backup can serve at least 50% of their load: at the second level of a grid emergency, once other services are used, it may order all of them at once to curtail in full, within 30 minutes of its call to their transmission operator.\" is still open as of 2026-12-22: It holds until ERCOT's rules are revised. The list of loads, which only transmission operators see, is renewed every Wednesday, each load on it must be told, and ERCOT takes the plan up at a workshop on 13 January 2027.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "available only to TOs on the ERCOT Market Information System (MIS). The BSCL Curtailment Plan will be updated every Wednesday ... TOs must notify each BSCL identified ... intended to be only used until those Protocol revisions are implemented. ERCOT will provide more information about this interim BSCL curtailment procedure at the January 13, 2027 SB6 Large Load Curtailment Workshop."
+  },
+  {
+   "id": "e33",
+   "claim": "on 2026-10-08: A Texas rule makes a customer asking for 75 MW or more tell the utility of any backup plant it has or plans: its capacity, its fuel, the limits its environmental permits set on hours of running, and how fast it can take the load.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "customer’s total expected non-coincident peak demand at a single site is equal to or exceeds 75 MW ... must also disclose the following information: (i) the nameplate capacity of each of the backup generating facilities and on-site backup generating facilities, as applicable; (ii) the fuel source and operational characteristics of each of the backup generating facilities and on-site backup generating facilities, as applicable, including run hour limitations and fuel storage limitations under the existing environmental permits; and (iii) how quickly each of the backup generating facilities and on-site backup generating facilities, as applicable, can reach their full capacity to serve the load."
+  },
+  {
+   "id": "e33.state",
+   "claim": "the event \"A Texas rule makes a customer asking for 75 MW or more tell the utility of any backup plant it has or plans: its capacity, its fuel, the limits its environmental permits set on hours of running, and how fast it can take the load.\" is done, and nothing later changed it: The rule has been in effect since 8 October 2026.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "effective 10/08/2026 (P-58481)"
+  },
+  {
+   "id": "e34",
+   "claim": "on 2026-04-15: The Texas rule on a large load that shares a power plant's connection covers plants registered with ERCOT as stand-alone on 1 September 2025. The state commission may approve with conditions, among them that the load behind the meter cut its use during certain events. A plant whose ERCOT model already included the large load when it was first energized is outside the rule, even if the load itself starts later.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.205/25.205.pdf",
+   "said": "This section does not apply to a generation resource or energy storage resource that meets the following criteria: (1) the modeled generation resource or energy storage resource facility included a co- located large load customer at the time of the generation resource or energy storage resource’s energization, regardless of whether the large load customer was energized at a later date ... A generation resource registered with ERCOT as a stand-alone generation resource as of September 1, 2025 ... The commission may impose conditions on a net metering arrangement, including requiring one or more of the following: (A) the retail customer(s) served behind-the-meter to reduce load during certain events"
+  },
+  {
+   "id": "e34.state",
+   "claim": "the event \"The Texas rule on a large load that shares a power plant's connection covers plants registered with ERCOT as stand-alone on 1 September 2025. The state commission may approve with conditions, among them that the load behind the meter cut its use during certain events. A plant whose ERCOT model already included the large load when it was first energized is outside the rule, even if the load itself starts later.\" is done, and nothing later changed it: The rule has been in effect since 15 April 2026.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.205/25.205.pdf",
+   "said": "effective 4/15/2026 (P-58479)"
+  },
+  {
+   "id": "e35",
+   "claim": "on 2026-07-24: The Texas commission let a second Crusoe data center, of 260 MW, share the connection of the 265.5 MW Goodnight wind plant in Armstrong County, on the condition that it cut its use in full within 30 minutes of ERCOT's instruction. The applicants had objected that both centers together would then give up 525.5 MW, against a plant of 265.5.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "Ensign and Crusoe contend that if the Crusoe Two Load (which is 260 MW) is also obligated to curtail, it would result in a total curtailment of 525.5 MW even though the underlying generation facility at issue in the net metering arrangement call generate only up to 265.5 MW. ... 3. Goodnight owns and operates GOODNIT1, a stand-alone 265.5-MW wind generation resource in Armstrong County. ... within 30 minutes of ERCOT's instruction ... Crusoe and Ensign must ensure that the Crusoe Two Load fully curtails its consumption in the manner directed by ERCOT ... The Commission approves the proposed net metering arrangement in this proceeding, with the following conditions."
+  },
+  {
+   "id": "e35.state",
+   "claim": "the event \"The Texas commission let a second Crusoe data center, of 260 MW, share the connection of the 265.5 MW Goodnight wind plant in Armstrong County, on the condition that it cut its use in full within 30 minutes of ERCOT's instruction. The applicants had objected that both centers together would then give up 525.5 MW, against a plant of 265.5.\" is still open as of 2026-10-19: Ensign, which is to run the data center, told the commission that it has asked a Travis County court to reverse or send back parts of the order, the duty to cut in full among them.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF",
+   "said": "October 19, 2026 ... Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 ... TRAVIS COUNTY, TEXAS ... Ensign requests that the Court reverse or remand the Commission' s findings, conclusions, and ordering paragraphs relating to Condition 1 (imposing a full curtailment obligation on Crusoe Two"
+  },
+  {
+   "id": "e36",
+   "claim": "on 2026-12-17: A load in ERCOT's first joint study has until 5 p.m. on 29 January 2027, with no extension, to withdraw, to ask for fewer megawatts, to take its power later, or to change its end use, all by notice from its utility to ERCOT. Security is given back for the megawatts dropped, less what is owed; a sale of the whole load has no deadline.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "TSP/DSP Deadline: Jan. 29, 2027 TSP/DSP Deadline: Jan. 29, 2027 Ongoing 5:00 p.m. CPT, no extensions ... Withdraw, reduce requested MW, Change end use, such as data Whole-load transfers accepted on or move energization later. ... Financial security is returned for the only change. ... withdrawn or reduced MW, less ... amounts owed. ... Deadline for TSP/DSP to inform ERCOT a Large Load is"
+  },
+  {
+   "id": "e36.state",
+   "claim": "the event \"A load in ERCOT's first joint study has until 5 p.m. on 29 January 2027, with no extension, to withdraw, to ask for fewer megawatts, to take its power later, or to change its end use, all by notice from its utility to ERCOT. Security is given back for the megawatts dropped, less what is owed; a sale of the whole load has no deadline.\" is still open as of 2026-12-17: After that day ERCOT means to run the study from April to October 2027 and to post its report on 8 October 2027.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "Apr.-Oct. 2027 ERCOT performs Batch Zero studies ... Oct. 8, 2027 Batch Zero study report posted"
+  },
+  {
+   "id": "e37",
+   "claim": "on 2026-11-09: Texas legislators could file bills for their next session from 9 November 2026. The 90th Legislature's regular session opens at noon on 12 January 2027.",
+   "url": "https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf",
+   "said": "Monday, November 9, 2026 First day legislators and legislators-elect may file bills for the 90th Legislature ... Tuesday, January 12, 2027 First day of 90th Regular Session; Legislature convenes at noon"
+  },
+  {
+   "id": "e37.state",
+   "claim": "the event \"Texas legislators could file bills for their next session from 9 November 2026. The 90th Legislature's regular session opens at noon on 12 January 2027.\" is still open as of 2026-11-18: A law firm's calendar puts the last day to file bills at 12 March 2027 and the last day of the session at 31 May 2027; after 19 January the governor may call a special session of up to 30 days.",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "March 12, 2027 Last day to file bills ... May 31, 2027 Sine die (end of legislative session) ... Any time after January 19, 2027 Special session (governor’s call only; up to 30 days)"
+  },
+  {
+   "id": "e38",
+   "claim": "on 2026-11-18: Texas Governor-elect Gina Hinojosa takes office on 19 January 2027. A law firm reports that she has said she will issue a moratorium on all data center approvals until the legislature passes new protections, and that data centers can still come to Texas subject to them.",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "Governor-elect Hinojosa takes office on January 19, 2027 ... Governor-elect Hinojosa has said she will issue a moratorium on all data center approvals until the Legislature passes new protections. ... The incoming governor has said data centers can still come to Texas subject to new protections for Texans"
+  },
+  {
+   "id": "e38.state",
+   "claim": "the event \"Texas Governor-elect Gina Hinojosa takes office on 19 January 2027. A law firm reports that she has said she will issue a moratorium on all data center approvals until the legislature passes new protections, and that data centers can still come to Texas subject to them.\" is still open as of 2026-11-18: The form, the scope, the length and the agencies such an order would reach will not be known until she acts, the firm says.",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "so the form, scope, and duration of her order, and which agencies it reaches, will not be known until she acts"
+  },
+  {
+   "id": "e39",
+   "claim": "on 2026-12-24: Texas Senate Bill 296, as introduced, on the legislature's site when read on 24 December 2026, would for two years bar state and local permits for new or larger data centers, new electric service to them and the building work itself. It covers sites of 20 megawatts or more, or with 50,000 square feet or more mainly for computing equipment; a project would also need a local vote and a state permit.",
+   "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00296I.htm",
+   "said": "S.B. No. 296 ... have a designed aggregate maximum electric demand of 20 megawatts or more; or (B) contain or are proposed to contain 50,000 square feet or more of space primarily devoted to the equipment described by this subdivision. ... TWO-YEAR MORATORIUM. (a) Before the second anniversary of the effective date of the Act adding this chapter, a state agency or political subdivision may not issue a permit, approval, authorization, or certificate for the construction or expansion of a project, and a utility may not energize a new or expanded electric service connection for a project. (b) A person may not commence or continue substantial physical construction of a project during the period ... LOCAL ELECTION REQUIRED. ... without a data center impact permit issued by the commission"
+  },
+  {
+   "id": "e39.state",
+   "claim": "the event \"Texas Senate Bill 296, as introduced, on the legislature's site when read on 24 December 2026, would for two years bar state and local permits for new or larger data centers, new electric service to them and the building work itself. It covers sites of 20 megawatts or more, or with 50,000 square feet or more mainly for computing equipment; a project would also need a local vote and a state permit.\" is still open as of 2026-12-24: The text on the legislature's site is the bill as introduced. If passed it would take effect at once with two-thirds of each house, and otherwise on 1 September 2027.",
+   "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00296I.htm",
+   "said": "This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house ... does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027."
+  },
+  {
+   "id": "e40",
+   "claim": "on 2026-07-22: The Sierra Club and Public Citizen gave Vantage and VoltaGrid 60 days' notice of a suit under the Clean Air Act over 423 megawatts of gas plant at two San Antonio data center campuses. They allege that the companies took minor source permits by counting each data center and its power plant as separate sources.",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "said": "July 22, 2026 ... submitted by the Sierra Club and Public Citizen ... If Vantage and VoltaGrid do not resolve the noticed violations within 60-days of issuance of this letter ... Citizens will file suit ... 423 megawatts of behind-the-meter electricity to power two San Antonio data center campuses ... they obtained “minor” source permits ... They did this by claiming each data center, and each co- located power plant at each location are separate sources of pollutants that purportedly fall below major-source thresholds."
+  },
+  {
+   "id": "e40.state",
+   "claim": "the event \"The Sierra Club and Public Citizen gave Vantage and VoltaGrid 60 days' notice of a suit under the Clean Air Act over 423 megawatts of gas plant at two San Antonio data center campuses. They allege that the companies took minor source permits by counting each data center and its power plant as separate sources.\" was followed on 2026-09-21: The groups filed the suit in federal court on 21 September 2026.",
+   "url": "https://environmentalintegrity.org/news/environmental-groups-sue-illegal-data-center-power-plant-projects-in-san-antonio/",
+   "said": "September 21, 2026 ... Three environmental groups today filed a federal lawsuit against the developers of a pair of data center campuses with gas-fired power plants"
+  },
+  {
+   "id": "e41",
+   "claim": "on 2026-09-21: Public Citizen and the Sierra Club sued Vantage and VoltaGrid in the federal court in San Antonio over approximately 405 MW of gas plant at two data center campuses. The complaint alleges that they split each campus into two sources, plant and backup diesels, to pass as minor ones under the state's standard permits.",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/09/Lawsuit-against-Vantage-Voltagrid-data-centers-9.21.26.pdf",
+   "said": "UNITED STATES DISTRICT COURT FOR THE WESTERN DISTRICT OF TEXAS SAN ANTONIO DIVISION PUBLIC CITIZEN and SIERRA CLUB Plaintiffs, v. ... is approximately 405 MW ... masking their true potential to emit by: (1) splitting the power generating capacity of each data center campus nominally into two sources ... a gas-fired power plant and a suite of industrial scale diesel-powered backup generators; and (2) by seeking minor source standard permits and registrations without federally enforceable limits or controls."
+  },
+  {
+   "id": "e41.state",
+   "claim": "the event \"Public Citizen and the Sierra Club sued Vantage and VoltaGrid in the federal court in San Antonio over approximately 405 MW of gas plant at two data center campuses. The complaint alleges that they split each campus into two sources, plant and backup diesels, to pass as minor ones under the state's standard permits.\" is still open as of 2026-09-21: By the groups' account, they ask the court to stop building and running at the data centers and their power plants until the stricter permitting is done.",
+   "url": "https://environmentalintegrity.org/news/environmental-groups-sue-illegal-data-center-power-plant-projects-in-san-antonio/",
+   "said": "make the companies stop all construction and operation activities at the data centers and their power plants until they undergo the rigorous permitting"
+  },
+  {
+   "id": "e42",
+   "claim": "on 2025-12-12: Texas received VoltaGrid's application for the ABI-1 Electric Generating Unit on 12 December 2025, under permit numbers 182467 and PSDTX1692. The list gives no megawatts.",
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+   "said": "VOLTAGRID LLC Plain Language Notice ABI-1 ELECTRIC GENERATING UNIT 182467, GHGPSDTX266, PSDTX1692 12/12/2025 Administrative Complete Application"
+  },
+  {
+   "id": "e42.state",
+   "claim": "the event \"Texas received VoltaGrid's application for the ABI-1 Electric Generating Unit on 12 December 2025, under permit numbers 182467 and PSDTX1692. The list gives no megawatts.\" is still open as of 2026-08-28: The application was still pending in the agency's list, whose data were last updated on 28 August 2026.",
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+   "said": "Pending Applications: New Source Review Permits ... Data Updated: 8/28/2026 ... VOLTAGRID LLC Plain Language Notice ABI-1 ELECTRIC GENERATING UNIT 182467"
+  },
+  {
+   "id": "e43",
+   "claim": "on 2025-08-19: Vantage announced Frontier, a planned data center campus of 1.4 GW in Shackelford County, Texas, costing over USD 25 billion. Building had begun, it said, and the first of 10 data centers was scheduled for the second half of 2026.",
+   "url": "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/",
+   "said": "announced its largest investment to date of over $25 billion to develop a mega-scale 1.4GW data center campus in Shackelford County, Texas. ... The campus will be home to 10 data centers ... Construction on the campus has already begun, with the first building scheduled for delivery in the second half of 2026."
+  },
+  {
+   "id": "e43.state",
+   "claim": "the event \"Vantage announced Frontier, a planned data center campus of 1.4 GW in Shackelford County, Texas, costing over USD 25 billion. Building had begun, it said, and the first of 10 data centers was scheduled for the second half of 2026.\" was followed on 2026-06-29: A state building record registered on 29 June 2026 gives one Frontier data center, building 1 at its address, a start on 16 February 2026 and completion on 11 August 2027.",
+   "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026024068",
+   "said": "Registration Date: 6/29/2026 ... Vantage DC Abilene - TX3 - Project Frontier ... 246 PR 1604 BLDG 1 ... Shackelford Start Date: 2/16/2026 Completion Date: 8/11/2027 ... New Data Center Building"
+  },
+  {
+   "id": "e44",
+   "claim": "on 2026-09-28: Crusoe said it is building Google's data center campus in Armstrong County, Texas, on ground broken in June 2025. The campus is tied directly to two wind farms next door of 265.5 MW each, one running and one being built, and wind power it does not need goes to the grid.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+   "said": "CLAUDE, TX - September 28, 2026 - Crusoe, the AI factory company, today announced it is the developer of Google’s data center campus under construction in Armstrong County outside of Amarillo. ... We broke ground in June 2025 ... direct connection to Serena's adjacent Goodnight 1 (265.5 MW) wind farm, which is operational, and Goodnight 2 (265.5 MW) wind farm, which is currently under construction ... When wind generation exceeds campus demand, surplus power is supplied back to the grid"
+  },
+  {
+   "id": "e44.state",
+   "claim": "the event \"Crusoe said it is building Google's data center campus in Armstrong County, Texas, on ground broken in June 2025. The campus is tied directly to two wind farms next door of 265.5 MW each, one running and one being built, and wind power it does not need goes to the grid.\" is still open as of 2026-09-28: The campus and the second wind farm were under construction; the release names no gas plant and no day for first computing.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+   "said": "Construction broke ground in June 2025 and is underway, with more than 5,500 skilled laborers on-site daily"
+  },
+  {
+   "id": "e45",
+   "claim": "on 2026-01-30: Crusoe Energy Systems applied to Texas on 30 January 2026 for air permits for the Goodnight Data Center at Claude, Armstrong County, one of them a federal Prevention of Significant Deterioration permit; the state is handling it as an expedited case. The notice gives no megawatts.",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182880-nori-english.pdf",
+   "said": "PROPOSED AIR QUALITY PERMIT NUMBER 182880, GHGPSDTX268, AND PSDTX1698 APPLICATION Crusoe Energy Systems LLC, has applied to the Texas Commission on Environmental Quality ... Issuance of Prevention of Significant Deterioration (PSD) Permit PSDTX1698 ... This application would authorize construction of the Goodnight Data Center located at 10001 Lima Road, Claude, Armstrong County, Texas 79019 This application is being processed in an expedited manner ... This application was submitted to the TCEQ on January 30, 2026."
+  },
+  {
+   "id": "e45.state",
+   "claim": "the event \"Crusoe Energy Systems applied to Texas on 30 January 2026 for air permits for the Goodnight Data Center at Claude, Armstrong County, one of them a federal Prevention of Significant Deterioration permit; the state is handling it as an expedited case. The notice gives no megawatts.\" is still open as of 2026-12-24: The agency's page of pending applications still carried it when read on 24 December 2026.",
+   "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/airpermits-pendingpermit-apps",
+   "said": "Summaries and Public Notices for Pending New Source Review Permit Applications ... CRUSOE ENERGY SYSTEMS LLC GOODNIGHT DATA CENTER 182880"
+  },
+  {
+   "id": "e46",
+   "claim": "on 2026-05-10: The Environmental Protection Agency proposed to let builders of power plants, data centers and factories start on parts that emit nothing, such as certain cement pads, wiring and piping, before they hold a federal major source air permit.",
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-redefining-begin-actual-construction-remove-unnecessary-impediments",
+   "said": "non-emitting components or structures, such as certain cement pads and wiring, piping, and associated support structures. ... If finalized as proposed, Americans will be able to start building non-emitting components or structures for essential power generation, data centers, and manufacturing prior to obtaining a major New Source Review (NSR) permit."
+  },
+  {
+   "id": "e46.state",
+   "claim": "the event \"The Environmental Protection Agency proposed to let builders of power plants, data centers and factories start on parts that emit nothing, such as certain cement pads, wiring and piping, before they hold a federal major source air permit.\" is still open as of 2026-12-07: The agency's page, last updated on 7 December 2026, still lists it as a proposed rule.",
+   "url": "https://www.epa.gov/nsr",
+   "said": "May 11, 2026 - Revision to “Begin Actual Construction” in the New Source Review (NSR) Preconstruction Permitting Program; Proposed Rule ... Last updated on December 7, 2026"
+  },
+  {
+   "id": "e47",
+   "claim": "on 2026-09-22: A final federal rule says that most decisions made in a permit to build a plant will not be second-guessed later, when it seeks its Title V permit to operate.",
+   "url": "https://www.epa.gov/title-v-operating-permits/current-regulations-and-regulatory-actions",
+   "said": "September 22, 2026 - EPA issued a final rule ... That most preconstruction permitting decisions in NSR permits will not be subject to later second-guessing through the CAA title V permitting process."
+  },
+  {
+   "id": "e47.state",
+   "claim": "the event \"A final federal rule says that most decisions made in a permit to build a plant will not be second-guessed later, when it seeks its Title V permit to operate.\" is done, and nothing later changed it: The rule took effect on 26 October 2026.",
+   "url": "https://www.govinfo.gov/link/fr/91/61026",
+   "said": "ACTION: Final rule. ... DATES: This final rule is effective on ... October 26, 2026."
+  },
+  {
+   "id": "e48",
+   "claim": "on 2026-09-25: The new federal Title V rule shelters a permit to build that was issued after public notice, with a chance to comment and to go to court. Enforcement, the agency adds, can still reach a source that failed to obtain a major source permit it needed, even if it holds a minor one.",
+   "url": "https://www.govinfo.gov/link/fr/91/61026",
+   "said": "the enforcement tools can compliance with the terms and issuing title I permits under SIP be used to address situations in which conditions of the source-specific programs for sources within their a source failed to obtain a required preconstruction permits. jurisdiction.190 major NSR permit (even if it obtained a There is no indication that, in In summary, as the Fifth Circuit minor source permit).185 ... preamble, if an NSR permit is issued requirements of the SIP remain fully applicable requirements established in following public notice and the enforceable, and the independent NSR permitting actions. Instead, the opportunity for comment and judicial enforceability of any NSR permit issued EPA’s consideration of those issues was review, the terms and conditions of without an opportunity for comment based either on unique requirements of such a permit establish the NSR-related"
+  },
+  {
+   "id": "e48.state",
+   "claim": "the event \"The new federal Title V rule shelters a permit to build that was issued after public notice, with a chance to comment and to go to court. Enforcement, the agency adds, can still reach a source that failed to obtain a major source permit it needed, even if it holds a minor one.\" is done, and nothing later changed it: The rule took effect on 26 October 2026.",
+   "url": "https://www.govinfo.gov/link/fr/91/61026",
+   "said": "ACTION: Final rule. ... DATES: This final rule is effective on ... October 26, 2026."
+  },
+  {
+   "id": "e49",
+   "claim": "on 2026-07-07: The Environmental Protection Agency proposed to give state and local agencies more say over how much public participation their permits for minor sources need.",
+   "url": "https://www.epa.gov/nsr/nsr-regulatory-actions",
+   "said": "The changes described in this proposed rulemaking would provide state and local air pollution control agencies with greater discretion to identify the requisite level of public participation that is appropriate in their minor NSR programs. Proposed Rule - Federal Register - July 7, 2026 (91 FR 41591)"
+  },
+  {
+   "id": "e49.state",
+   "claim": "the event \"The Environmental Protection Agency proposed to give state and local agencies more say over how much public participation their permits for minor sources need.\" is still open as of 2026-12-07: The agency's page, last updated on 7 December 2026, still lists it as a proposed rule.",
+   "url": "https://www.epa.gov/nsr",
+   "said": "July 1, 2026 - Minor New Source Review Program Public Participation Requirements for State Implementation Plans; Proposed Rule ... Last updated on December 7, 2026"
+  },
+  {
+   "id": "e50",
+   "claim": "on 2026-12-17: The federal energy commission authorized the 17.77-mile pipeline that is to bring gas to Project Jupiter, almost 11 months after it was asked. With no protest the approval would have been automatic after 60 days; the commission's own staff and others protested.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "(Issued December 17, 2026) On January 29, 2026, Transwestern Pipeline Company, LLC (Transwestern) filed a prior notice request ... approximately 17.77-mile-long ... Commission staff, Public Citizen, Inc. (Public Citizen), and the Center for Biological Diversity, the Sierra Club, and Food & Water Watch (collectively, Sierra Club) filed timely protests ... is automatic so long as no protests are filed within 60 days of the date the notice is issued by the Commission"
+  },
+  {
+   "id": "e50.state",
+   "claim": "the event \"The federal energy commission authorized the 17.77-mile pipeline that is to bring gas to Project Jupiter, almost 11 months after it was asked. With no protest the approval would have been automatic after 60 days; the commission's own staff and others protested.\" is still open as of 2026-12-17: The line is approved, not built: it must be done and ready for service within a year of the order, and the shipper's firm contract must be signed before building starts.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "completion of construction of the proposed facilities and making them available for service within one year of the date of this order ... Transwestern shall file a written statement affirming that it has executed firm contracts for the capacity level and terms of service represented in its filed precedent agreement prior to commencing construction."
+  },
+  {
+   "id": "e51",
+   "claim": "on 2026-09-01: After New Mexico's State Land Office denied it a right-of-way, the company building Project Jupiter's gas line moved the route off state trust land, in filings of 13 August to 1 September 2026. About 94% of the land now needed is run by the federal Bureau of Land Management.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "concerns about the New Mexico State Land Office denying Transwestern a right-of-way to cross states land.27 ... in supplemental filings dated August 13, 2026, August 18, 2026, and September 1, 2026, Transwestern revised the proposed route of the project to avoid New Mexico state trust land. ... Approximately 94% of lands required for the project are managed by the U.S. Bureau of ... Land Management (BLM)"
+  },
+  {
+   "id": "e51.state",
+   "claim": "the event \"After New Mexico's State Land Office denied it a right-of-way, the company building Project Jupiter's gas line moved the route off state trust land, in filings of 13 August to 1 September 2026. About 94% of the land now needed is run by the federal Bureau of Land Management.\" was followed on 2026-12-17: The federal commission found the concern over state land moot and authorized the line.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "The protesters’ concerns regarding the project crossing state land are moot because Transwestern revised its proposed pipeline route such that it would not cross New Mexico state land. ... A certificate of public convenience and necessity is issued to Transwestern"
+  },
+  {
+   "id": "e52",
+   "claim": "on 2026-08-05: The hearing officer on Project Jupiter's New Mexico air permit ordered the parties to say whether the campus can still get its 400 million cubic feet of gas a day after the state denied the pipeline's right-of-way.",
+   "url": "https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-08-04-AQB-26-57-Order-Briefing-Dismissal-filed.pdf",
+   "said": "Whether any legally obtainable alternative source of natural gas exists capable of supplying the approximately 400 million cubic feet of natural gas per day required by Project Jupiter; ... Whether Applicants intend to administratively appeal the Commissioner of Public Lands' denial of the Green Chili Lateral rights-of-way and business lease;"
+  },
+  {
+   "id": "e52.state",
+   "claim": "the event \"The hearing officer on Project Jupiter's New Mexico air permit ordered the parties to say whether the campus can still get its 400 million cubic feet of gas a day after the state denied the pipeline's right-of-way.\" was followed on 2026-12-17: The federal energy commission authorized the gas line on a revised route that does not cross state land.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "(Issued December 17, 2026) ... we will authorize Transwestern’s proposal, subject to certain conditions. ... Transwestern revised its proposed pipeline route such that it would not cross New Mexico state land."
+  },
+  {
+   "id": "e53",
+   "claim": "on 2026-12-24: Pacifico's GW Ranch page plans first power in the first quarter of 2027, 1 GW online in 2028 and over 5 GW in 2031. The same undated page still says that building can start in the first quarter of 2026, and makes the growth depend on customers' needs.",
+   "url": "https://www.pacificoenergy.com/gw-ranch",
+   "said": "construction for the power generation and data center campus can start in Q1 2026, with first power delivered in Q1 2027. Dependent on customer needs, the project can scale seamlessly to 5+GW by 2031. ... Q1 2027 first power. 1GW online in 2028 and 5+GW capacity in 2031"
+  },
+  {
+   "id": "e53.state",
+   "claim": "the event \"Pacifico's GW Ranch page plans first power in the first quarter of 2027, 1 GW online in 2028 and over 5 GW in 2031. The same undated page still says that building can start in the first quarter of 2026, and makes the growth depend on customers' needs.\" is still open as of 2026-12-24: All three dates are plans; the page names no customer.",
+   "url": "https://www.pacificoenergy.com/gw-ranch",
+   "said": "with first power delivered in Q1 2027. Dependent on customer needs"
+  },
+  {
+   "id": "e54",
+   "claim": "on 2026-11-11: Torus raised USD 500 million of growth capital led by Magnetar and launched small datacenter units that run on spare capacity of existing grid connections; it does not say how much of the money is equity.",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar. ... The round was led by Magnetar, with participation from ICONIQ, Origin Ventures, Ridgeline Partners, and Trinity Capital. ... Because it runs on existing grid capacity"
+  },
+  {
+   "id": "e54.state",
+   "claim": "the event \"Torus raised USD 500 million of growth capital led by Magnetar and launched small datacenter units that run on spare capacity of existing grid connections; it does not say how much of the money is equity.\" is done, and nothing later changed it: The round is announced, with its use: a larger factory, and units placed across the United States.",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "The capital will be used to fund the continued expansion of GigaOne, and Torus Reserve and Torus Foundry deployments across the United States."
+  },
+  {
+   "id": "e55",
+   "claim": "on 2026-12-24: Mavria has raised USD 130 million over a pre-seed and a seed round, the latest at a value of USD 1 billion, to build datacenters in a factory. Its page bears no day: the date given here is only the day the page was read.",
+   "url": "https://mavria.com/introducing",
+   "said": "Our first product, Terrain, is a factory-built data center platform ... We've raised $130 million to date across pre-seed and seed rounds. Our latest round values Mavria at $1 billion and was led by Paradigm, with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures."
+  },
+  {
+   "id": "e55.state",
+   "claim": "the event \"Mavria has raised USD 130 million over a pre-seed and a seed round, the latest at a value of USD 1 billion, to build datacenters in a factory. Its page bears no day: the date given here is only the day the page was read.\" is still open as of 2026-12-24: Its first unit is being made in Houston, and no customer is named.",
+   "url": "https://mavria.com/introducing",
+   "said": "Terrain 01 is in production in Houston right now."
+  },
+  {
+   "id": "e56",
+   "claim": "on 2026-06-16: Aston Power raised USD 20 million, with TDK Ventures and JLL named as investors, to build private grids for data centers.",
+   "url": "https://www.astonpower.com/news",
+   "said": "Aston Power Secures Funding from TDK Ventures and JLL to Accelerate the Growth of its Data Center Power Delivery Business ... New funding totaling $20 million to scale operations and support growth"
+  },
+  {
+   "id": "e56.state",
+   "claim": "the event \"Aston Power raised USD 20 million, with TDK Ventures and JLL named as investors, to build private grids for data centers.\" is still open as of 2026-06-16: Its first campuses are a pipeline in Arizona, Texas and New Mexico; none is said to be in service.",
+   "url": "https://tdk-ventures.com/news/announcements/tdk-ventures-announces-strategic-investment-in-aston-power-to-accelerate-reliable-power-for-ai-data-centers/",
+   "said": "A development pipeline representing 2 gigawatts of power, with initial campuses in Arizona, Texas, and New Mexico."
+  },
+  {
+   "id": "e57",
+   "claim": "on 2026-05-28: Utilidata, since renamed Karman, raised USD 40 million more and closed its Series C at USD 100 million, for a device that lets a datacenter fit more computing into the power it already has.",
+   "url": "https://www.karman.co/press-release/utilidata-raises-40-million-extension",
+   "said": "it has secured an additional $40 million in Series C funding. The round was led by existing investor Renown Capital Partners with participation from Keyframe Capital, completing the Series C at $100 million. ... Karman is designed to be embedded at the rack level of data centers to manage rack power in real time"
+  },
+  {
+   "id": "e57.state",
+   "claim": "the event \"Utilidata, since renamed Karman, raised USD 40 million more and closed its Series C at USD 100 million, for a device that lets a datacenter fit more computing into the power it already has.\" is done, and nothing later changed it: The company calls this the second and final close of the Series C.",
+   "url": "https://www.karman.co/press-release/utilidata-raises-40-million-extension",
+   "said": "The extension marks the second and final close of Utilidata’s Series C financing"
+  },
+  {
+   "id": "e58",
+   "claim": "on 2026-08-12: Form Energy raised a USD 750 million Series G led by T. Rowe Price, for the making of its iron-air batteries.",
+   "url": "https://www.davispolk.com/experience/form-energy-750-million-series-g-financing",
+   "said": "in connection with its $750 million Series G preferred stock financing round led by T. Rowe Price that included participation from Sequoia Capital, Engine Ventures, Capricorn's Technology Impact Funds, Dustin Moskovitz and Cari Tuna and Janus Henderson, among others."
+  },
+  {
+   "id": "e58.state",
+   "claim": "the event \"Form Energy raised a USD 750 million Series G led by T. Rowe Price, for the making of its iron-air batteries.\" is done, and nothing later changed it: Announced on this day; its counsel's page is dated 7 August.",
+   "url": "https://engineventures.com/companies/form-energy",
+   "said": "Form Energy Secures $750M in Series G Financing to Scale Iron-Air Battery Manufacturing and Accelerate Commercial Deployments Engine Ventures Aug 12, 2026"
+  },
+  {
+   "id": "e59",
+   "claim": "on 2026-12-24: On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, and USD 689 to 873 for two dated 2027 (computed): asking prices, not sales, and a few of its many listings; the page does not say which of them come without a generator.",
+   "url": "https://www.reflowx.com/",
+   "said": "Solar Centaur 40 Gas Turbine Package - 3.5 MW - 60 Hz - 2008 Per unit$ 930,850 ... 2 x Siemens SGT-500 Gas Turbine Packages - 18.47 MW each - 60 Hz - 2007 Per unit$ 5,618,000 ... HGT15 Industrial Gas Turbine Package - 16.4 MW - 50/60 Hz - 2027 Per unit$ 14,310,000 ... 3 x GE LM6000 PA Gas Turbine Core Engines - 42 MW each - 50 Hz - 1993-1995 Per unit$ 10,600,000 ... Kawasaki L30A Gas Turbine - 34 MW - 60 Hz - 2020 Per unit$ 8,374,000 ... HGT30 Aeroderivative Gas Turbine Package - 30 MW - 50/60 Hz - 2027 Per unit$ 20,670,000",
+   "computed": [
+    {
+     "figure": "246",
+     "how": "8,374,000 / (34 * 1000)"
+    },
+    {
+     "figure": "304",
+     "how": "5,618,000 / (18.47 * 1000)"
+    },
+    {
+     "figure": "689",
+     "how": "20,670,000 / (30 * 1000)"
+    },
+    {
+     "figure": "873",
+     "how": "14,310,000 / (16.4 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e59.state",
+   "claim": "the event \"On its home page ReflowX, a marketplace, asked about USD 246 to 304 a kilowatt for four listings of gas turbines built between 1993 and 2020, and USD 689 to 873 for two dated 2027 (computed): asking prices, not sales, and a few of its many listings; the page does not say which of them come without a generator.\" is still open as of 2026-12-24: The Siemens units come with a gearbox and a lube oil system and no generator, so their asking price is not that of a whole power plant.",
+   "url": "https://www.reflowx.com/gas-turbine/industrial/siemens-sgt-500-gas-turbine-package-1847-mw-50-hz-2007-new-unused",
+   "said": "supplied with gearbox and lube oil system only; generators are not included."
+  },
+  {
+   "id": "e60",
+   "claim": "on 2026-11-17: Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it generally bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "said": "certain of our planned data center facilities rely on dedicated on-site natural gas-fired generation ... We may be unable to secure firm gas supply and transportation during the development of a facility, causing a planned site to be delayed or abandoned; we may face fuel supply or delivery disruptions once a facility is operating; and because our arrangements generally provide for fuel and related costs to be borne by us on a pass-through basis without cost caps, we remain exposed to increases in the cost of natural gas and its transportation."
+  },
+  {
+   "id": "e60.state",
+   "claim": "the event \"Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it generally bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.\" is done, and nothing later changed it: Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it generally bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "said": "certain of our planned data center facilities rely on dedicated on-site natural gas-fired generation ... We may be unable to secure firm gas supply and transportation during the development of a facility, causing a planned site to be delayed or abandoned; we may face fuel supply or delivery disruptions once a facility is operating; and because our arrangements generally provide for fuel and related costs to be borne by us on a pass-through basis without cost caps, we remain exposed to increases in the cost of natural gas and its transportation."
+  },
+  {
+   "id": "e61",
+   "claim": "on 2026-11-17: Anthropic told its investors that how reliable off-grid power is differs by the technology, the equipment and the operator, site by site.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "said": "The reliability of such off-grid power generation solutions varies by the underlying technology, the equipment used, and the operator and will reflect site-by-site operational and environmental profiles."
+  },
+  {
+   "id": "e61.state",
+   "claim": "the event \"Anthropic told its investors that how reliable off-grid power is differs by the technology, the equipment and the operator, site by site.\" is done, and nothing later changed it: Anthropic told its investors that how reliable off-grid power is differs by the technology, the equipment and the operator, site by site.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "said": "The reliability of such off-grid power generation solutions varies by the underlying technology, the equipment used, and the operator and will reflect site-by-site operational and environmental profiles."
+  },
+  {
+   "id": "e62",
+   "claim": "on 2026-11-17: Anthropic told its investors that when a supplier of computing misses an agreed delivery date it can in general end all or part of its obligations, or under certain agreements take service credits or a new timetable instead.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "said": "In general, to the extent counterparties do not fulfill obligations, such as meeting agreed upon delivery dates, we have the ability to terminate all or a portion of our obligations under such arrangements, or, under certain agreements, to obtain other specified remedies, such as service credits or adjustments to the timing of our commitments, rather than terminate."
+  },
+  {
+   "id": "e62.state",
+   "claim": "the event \"Anthropic told its investors that when a supplier of computing misses an agreed delivery date it can in general end all or part of its obligations, or under certain agreements take service credits or a new timetable instead.\" is done, and nothing later changed it: Anthropic told its investors that when a supplier of computing misses an agreed delivery date it can in general end all or part of its obligations, or under certain agreements take service credits or a new timetable instead.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "said": "In general, to the extent counterparties do not fulfill obligations, such as meeting agreed upon delivery dates, we have the ability to terminate all or a portion of our obligations under such arrangements, or, under certain agreements, to obtain other specified remedies, such as service credits or adjustments to the timing of our commitments, rather than terminate."
+  },
+  {
+   "id": "e63",
+   "claim": "on 2026-11-12: Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "said": "the Anthropic Services Agreements include delivery milestones, as well as stringent uptime and availability requirements, together with termination rights and other contractual remedies in the event of delay or sustained underperformance. ... Failure to meet contractual requirements-whether due to supply chain disruptions, construction delays, equipment availability, regulatory approvals, or other operational factors-could trigger substantial penalty payments, liquidated damages, or customer remedies. Such penalties could result in significant and immediate cash outflows"
+  },
+  {
+   "id": "e63.state",
+   "claim": "the event \"Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.\" is done, and nothing later changed it: As of the filing of 12 November 2026, Nscale's contracts with Anthropic for the Monarch campus carried delivery milestones, uptime requirements and termination rights, and it warned that delays could bring penalty payments large enough to strain its cash.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "said": "the Anthropic Services Agreements include delivery milestones, as well as stringent uptime and availability requirements, together with termination rights and other contractual remedies in the event of delay or sustained underperformance. ... Failure to meet contractual requirements-whether due to supply chain disruptions, construction delays, equipment availability, regulatory approvals, or other operational factors-could trigger substantial penalty payments, liquidated damages, or customer remedies. Such penalties could result in significant and immediate cash outflows"
+  },
+  {
+   "id": "e64",
+   "claim": "on 2026-01-22: Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.",
+   "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
+   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Flexible capacity of up to $140 million per policy for earthquake and hurricane risks is available for projects and operational data centers in the U.S. ... Parametric insurance can top up limits, fill monetary and temporal deductibles, and flexibly cover BI & NDBI, including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage"
+  },
+  {
+   "id": "e64.state",
+   "claim": "the event \"Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.\" is done, and nothing later changed it: Descartes Underwriting launched insurance for datacenters that pays when a natural disaster delays construction, even without damage, with up to USD 140 million a policy for earthquake and hurricane risks in the U.S.; it says its cover for interrupted business can include plants behind the meter.",
+   "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
+   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Flexible capacity of up to $140 million per policy for earthquake and hurricane risks is available for projects and operational data centers in the U.S. ... Parametric insurance can top up limits, fill monetary and temporal deductibles, and flexibly cover BI & NDBI, including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage"
+  },
+  {
+   "id": "e65",
+   "claim": "on 2026-10: Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).",
+   "url": "https://www.arbol.io/ai-infrastructure",
+   "said": "Moratorium cover Pays when a government action halts construction ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period. ... Not available where a moratorium is already in force. ... Where United States Global ... Launched October 2026"
+  },
+  {
+   "id": "e65.state",
+   "claim": "the event \"Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).\" is done, and nothing later changed it: Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period (United States only, not where a moratorium is already in force).",
+   "url": "https://www.arbol.io/ai-infrastructure",
+   "said": "Moratorium cover Pays when a government action halts construction ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period. ... Not available where a moratorium is already in force. ... Where United States Global ... Launched October 2026"
+  },
+  {
+   "id": "e66",
+   "claim": "on 2026-09-28: The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.",
+   "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
+   "said": "Insuring the data centre supercycle Report 5 minutes 28 September 2026 ... Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand. ... 10GW of behind-the-meter generation is projected to be used by US hyperscale data centres by 2030, representing roughly one-quarter of hyperscaler power demand"
+  },
+  {
+   "id": "e66.state",
+   "claim": "the event \"The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.\" is done, and nothing later changed it: The insurance broker Howden expects around 10 GW of on-site generation at US datacenters by 2030, about a quarter of the sector's power demand by its text; its own figure box says US hyperscale datacenters and a quarter of hyperscalers' demand. It says such plants bring new risks of damage and interruption.",
+   "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
+   "said": "Insuring the data centre supercycle Report 5 minutes 28 September 2026 ... Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand. ... 10GW of behind-the-meter generation is projected to be used by US hyperscale data centres by 2030, representing roughly one-quarter of hyperscaler power demand"
+  },
+  {
+   "id": "e67",
+   "claim": "on 2026-04-30: SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters, and the seller agreed to enter into a contract to support their running afterwards.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "On April 30, 2026, the Company entered into an asset purchase agreement with an unaffiliated third party to purchase certain mobile gas turbines and related packages for approximately $2,000 million (the \"Turbine Acquisition\"). ... The seller has also agreed to enter into a post-closing services agreement to support the Company's turbine operations. The Turbine Acquisition will help provide power to the Company's data centers."
+  },
+  {
+   "id": "e67.state",
+   "claim": "the event \"SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters, and the seller agreed to enter into a contract to support their running afterwards.\" is still open as of 2026-06-12: The prospectus of June 2026 expected the purchase to close in May 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "said": "The closing of the Turbine Acquisition is expected to occur in May 2026 and is subject to customary closing conditions."
+  },
+  {
+   "id": "e68",
+   "claim": "on 2026-12-24: ReflowX, a marketplace for used energy equipment, showed 34 gas turbine listings; it asked USD 50.88 million for a used mobile GE TM2500 of 2025 rated 31 to 34 MW: USD 1.50 to 1.64 million a megawatt (computed), an asking price and not a sale.",
+   "url": "https://www.reflowx.com/gas-turbine",
+   "said": "34 listings ... GE TM2500 Gen 8 Mobile Gas Turbine Generator Set - 31 to 34 MW - 50/60 Hz - 2025 Used Per unit$ 50,880,000.00",
+   "computed": [
+    {
+     "figure": "50.88",
+     "how": "50,880,000.00 / 1000000"
+    },
+    {
+     "figure": "1.50",
+     "how": "50,880,000.00 / 34 / 1000000"
+    },
+    {
+     "figure": "1.64",
+     "how": "50,880,000.00 / 31 / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e68.state",
+   "claim": "the event \"ReflowX, a marketplace for used energy equipment, showed 34 gas turbine listings; it asked USD 50.88 million for a used mobile GE TM2500 of 2025 rated 31 to 34 MW: USD 1.50 to 1.64 million a megawatt (computed), an asking price and not a sale.\" is done, and nothing later changed it: ReflowX, a marketplace for used energy equipment, showed 34 gas turbine listings; it asked USD 50.88 million for a used mobile GE TM2500 of 2025 rated 31 to 34 MW: USD 1.50 to 1.64 million a megawatt (computed), an asking price and not a sale.",
+   "url": "https://www.reflowx.com/gas-turbine",
+   "said": "34 listings ... GE TM2500 Gen 8 Mobile Gas Turbine Generator Set - 31 to 34 MW - 50/60 Hz - 2025 Used Per unit$ 50,880,000.00",
+   "computed": [
+    {
+     "figure": "50.88",
+     "how": "50,880,000.00 / 1000000"
+    },
+    {
+     "figure": "1.50",
+     "how": "50,880,000.00 / 34 / 1000000"
+    },
+    {
+     "figure": "1.64",
+     "how": "50,880,000.00 / 31 / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "e69",
+   "claim": "on 2026-04-13: Fermi put off the pick-up of seven leased GE TM2500 mobile turbines to July through September 2027; until then their owner may lease them to others, and Fermi may not end the lease for convenience.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "for seven GE TM2500 Gen 4 mobile power generation units, with monthly base rent payments extending through 2045. ... Pick-up dates for all seven units will commence July 1, 2027, and end September 30, 2027 ... During the extension period, MPS may lease, sublease, or otherwise make the units available to third parties. ... the absence of termination rights for convenience, remain unchanged."
+  },
+  {
+   "id": "e69.state",
+   "claim": "the event \"Fermi put off the pick-up of seven leased GE TM2500 mobile turbines to July through September 2027; until then their owner may lease them to others, and Fermi may not end the lease for convenience.\" is still open as of 2026-09-30: The lease had not begun by the end of September 2026; it is expected to begin in the third quarter of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "Leases Not Yet Commenced ... with lease commencement now expected in the third quarter of 2027."
+  },
+  {
+   "id": "e70",
+   "claim": "on 2026-02-27: Solaris told its investors that it may struggle to place the turbines dedicated to its Stateline plant elsewhere if that rental ends early, and that a customer's failure could leave it unable to re-market its equipment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "said": "we may experience difficulties in finding alternative lessors for our power generation equipment dedicated to Stateline in the event of an early termination of the related rental agreement ... any resulting bankruptcy or increase in nonpayment or nonperformance by them and our inability to re-market or otherwise use our equipment could have a material adverse effect on our business"
+  },
+  {
+   "id": "e70.state",
+   "claim": "the event \"Solaris told its investors that it may struggle to place the turbines dedicated to its Stateline plant elsewhere if that rental ends early, and that a customer's failure could leave it unable to re-market its equipment.\" is done, and nothing later changed it: Solaris told its investors that it may struggle to place the turbines dedicated to its Stateline plant elsewhere if that rental ends early, and that a customer's failure could leave it unable to re-market its equipment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "said": "we may experience difficulties in finding alternative lessors for our power generation equipment dedicated to Stateline in the event of an early termination of the related rental agreement ... any resulting bankruptcy or increase in nonpayment or nonperformance by them and our inability to re-market or otherwise use our equipment could have a material adverse effect on our business"
+  },
+  {
+   "id": "e71",
+   "claim": "on 2026-06-10: ERock told its investors that parts for its generators may not be there when a machine fails, and that it guarantees performance to customers, with damages to pay when it falls short.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "We also provide performance guarantees to our customers covering the performance of our power systems, and failure to meet such performance requirements could result in liquidated damages or penalties ... the components of our power systems suffer unexpected malfunctions from time to time and require repairs and spare parts to resume operations, which may not be available when needed."
+  },
+  {
+   "id": "e71.state",
+   "claim": "the event \"ERock told its investors that parts for its generators may not be there when a machine fails, and that it guarantees performance to customers, with damages to pay when it falls short.\" is done, and nothing later changed it: ERock told its investors that parts for its generators may not be there when a machine fails, and that it guarantees performance to customers, with damages to pay when it falls short.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "We also provide performance guarantees to our customers covering the performance of our power systems, and failure to meet such performance requirements could result in liquidated damages or penalties ... the components of our power systems suffer unexpected malfunctions from time to time and require repairs and spare parts to resume operations, which may not be available when needed."
+  },
+  {
+   "id": "e72",
+   "claim": "on 2026-07-01: Solaris bought Global Energy Services Alliance, which installs, runs and repairs power plants, for USD 263.1 million, mostly in shares, to do that work in-house.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "GESA is a full cycle power generation service provider formed through the combination of Baseload Power, a U.S. provider of power generation aftermarket solutions, and Pro-Per Energy Services, a global provider of power plant installation and operations and maintenance services. This acquisition scales the Company's in-house capabilities across the full life of a generation asset ... The fair value of the total purchase consideration transferred was $263.1 million ... Issuance of 2,880,682 Class A common stock (the \"GESA equity consideration\") 211.5"
+  },
+  {
+   "id": "e72.state",
+   "claim": "the event \"Solaris bought Global Energy Services Alliance, which installs, runs and repairs power plants, for USD 263.1 million, mostly in shares, to do that work in-house.\" is done, and nothing later changed it: Solaris bought Global Energy Services Alliance, which installs, runs and repairs power plants, for USD 263.1 million, mostly in shares, to do that work in-house.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "GESA is a full cycle power generation service provider formed through the combination of Baseload Power, a U.S. provider of power generation aftermarket solutions, and Pro-Per Energy Services, a global provider of power plant installation and operations and maintenance services. This acquisition scales the Company's in-house capabilities across the full life of a generation asset ... The fair value of the total purchase consideration transferred was $263.1 million ... Issuance of 2,880,682 Class A common stock (the \"GESA equity consideration\") 211.5"
+  },
+  {
+   "id": "e73",
+   "claim": "on 2026-06-03: INNIO, maker of Jenbacher and Waukesha engines, told its investors that a shortage of field service technicians, electricians and mechanics could delay the commissioning and delivery of its equipment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+   "said": "This potential labor shortage and higher employee attrition, particularly for field service technicians, electricians and mechanics, could result in delays in commissioning and delivering our equipment and services."
+  },
+  {
+   "id": "e73.state",
+   "claim": "the event \"INNIO, maker of Jenbacher and Waukesha engines, told its investors that a shortage of field service technicians, electricians and mechanics could delay the commissioning and delivery of its equipment.\" is done, and nothing later changed it: INNIO, maker of Jenbacher and Waukesha engines, told its investors that a shortage of field service technicians, electricians and mechanics could delay the commissioning and delivery of its equipment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+   "said": "This potential labor shortage and higher employee attrition, particularly for field service technicians, electricians and mechanics, could result in delays in commissioning and delivering our equipment and services."
+  },
+  {
+   "id": "e74",
+   "claim": "on 2026-02-27: Solaris told its investors that its capacity and profit could shrink if it cannot get enough skilled workers or must pay much more to keep them.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "said": "If we are unable to access the services of a sufficient number of skilled and qualified workers, or are required to significantly increase wages to attract or retain such workers, our capacity and profitability could be diminished and our growth potential could be impaired."
+  },
+  {
+   "id": "e74.state",
+   "claim": "the event \"Solaris told its investors that its capacity and profit could shrink if it cannot get enough skilled workers or must pay much more to keep them.\" is done, and nothing later changed it: Solaris told its investors that its capacity and profit could shrink if it cannot get enough skilled workers or must pay much more to keep them.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "said": "If we are unable to access the services of a sufficient number of skilled and qualified workers, or are required to significantly increase wages to attract or retain such workers, our capacity and profitability could be diminished and our growth potential could be impaired."
+  },
+  {
+   "id": "e75",
+   "claim": "on 2026-12-11: Mitsubishi Power broke ground on a service and training center in Houston to train field staff on gas turbines, and expects to more than double its workforce in the region.",
+   "url": "https://power.mhi.com/regions/amer/news/261211",
+   "said": "today broke ground on its new Houston Service & Training Center ... equipping field personnel with the skills they need to service gas turbines, steam turbines, and generators for customers. ... Mitsubishi Power expects to more than double its workforce in the region to meet increased demand."
+  },
+  {
+   "id": "e75.state",
+   "claim": "the event \"Mitsubishi Power broke ground on a service and training center in Houston to train field staff on gas turbines, and expects to more than double its workforce in the region.\" is still open as of 2026-12-11: Ground was broken on 11 December 2026; the center is not yet built.",
+   "url": "https://power.mhi.com/regions/amer/news/261211",
+   "said": "Mitsubishi Power Americas, Inc. today broke ground on its new Houston Service & Training Center"
+  },
+  {
+   "id": "e76",
+   "claim": "on 2026-05-28: NAES, a power plant services company, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
+   "url": "https://www.naes.com/microgrid-testing-for-gw-scale-data-centers/",
+   "said": "At GW scale, traditional data center commissioning methods begin to break down. Full-load rejection tests cannot be performed casually at this magnitude. ... The test program must prove the integrated behavior of turbines, reciprocating engines, battery energy storage systems, converters, protection systems, controllers, and IT loads as one coordinated system. That requires a simulation-first approach."
+  },
+  {
+   "id": "e76.state",
+   "claim": "the event \"NAES, a power plant services company, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.\" is done, and nothing later changed it: NAES, a power plant services company, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
+   "url": "https://www.naes.com/microgrid-testing-for-gw-scale-data-centers/",
+   "said": "At GW scale, traditional data center commissioning methods begin to break down. Full-load rejection tests cannot be performed casually at this magnitude. ... The test program must prove the integrated behavior of turbines, reciprocating engines, battery energy storage systems, converters, protection systems, controllers, and IT loads as one coordinated system. That requires a simulation-first approach."
+  },
+  {
+   "id": "e77",
+   "claim": "on 2026-12-24: Emerson says a global technology company chose its Ovation controls for the on-site plant of a datacenter designed for more than a gigawatt, mostly gas turbines, to run generation, plant systems and switchyard on one platform.",
+   "url": "https://www.emerson.com/en/automation-systems/ovation/data-center-energy-management/hyperscale-data-center-power-generation-control",
+   "said": "A global technology company is developing a hyperscale data center supported by a dedicated on-site power plant designed for more than a gigawatt of generating capacity, powered primarily by gas turbines. ... the project team selected the Ovation™ Automation Platform to provide unified supervisory control across generation, balance-of-plant systems, and electrical infrastructure."
+  },
+  {
+   "id": "e77.state",
+   "claim": "the event \"Emerson says a global technology company chose its Ovation controls for the on-site plant of a datacenter designed for more than a gigawatt, mostly gas turbines, to run generation, plant systems and switchyard on one platform.\" is still open as of 2026-12-24: Emerson's page, read that day, tells the outcomes as still to come.",
+   "url": "https://www.emerson.com/en/automation-systems/ovation/data-center-energy-management/hyperscale-data-center-power-generation-control",
+   "said": "The Ovation-based solution will establish a control foundation capable of supporting the plant from commissioning through sustained operation at full load."
+  },
+  {
+   "id": "e78",
+   "claim": "on 2025-08-15: Solaris bought HVMVLV, which supplies power controls and distribution equipment, for USD 59.7 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "On August 15, 2025, the Company completed the acquisition of 100% of the outstanding equity interests in HVMVLV, LLC (\"HVMVLV\"), a specialty provider of power control and distribution solutions, for total purchase consideration of $59.7 million"
+  },
+  {
+   "id": "e78.state",
+   "claim": "the event \"Solaris bought HVMVLV, which supplies power controls and distribution equipment, for USD 59.7 million.\" is done, and nothing later changed it: Solaris bought HVMVLV, which supplies power controls and distribution equipment, for USD 59.7 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "On August 15, 2025, the Company completed the acquisition of 100% of the outstanding equity interests in HVMVLV, LLC (\"HVMVLV\"), a specialty provider of power control and distribution solutions, for total purchase consideration of $59.7 million"
+  },
+  {
+   "id": "e79",
+   "claim": "on 2026-02-02: Liberty Energy told its investors that its planned on-site power may not manage customers' loads well, and that unplanned outages can bring damages or the end of a long contract.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "said": "Unplanned outages typically can result in lost revenues, inability to perform and potential recognition of liquidated damages owed and/or termination of existing long-term power purchase agreements ... the possibility exists that our planned offerings may not be able to effectively manage related power loads, resulting in potential downtimes and disruptions for our customers."
+  },
+  {
+   "id": "e79.state",
+   "claim": "the event \"Liberty Energy told its investors that its planned on-site power may not manage customers' loads well, and that unplanned outages can bring damages or the end of a long contract.\" is done, and nothing later changed it: Liberty Energy told its investors that its planned on-site power may not manage customers' loads well, and that unplanned outages can bring damages or the end of a long contract.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "said": "Unplanned outages typically can result in lost revenues, inability to perform and potential recognition of liquidated damages owed and/or termination of existing long-term power purchase agreements ... the possibility exists that our planned offerings may not be able to effectively manage related power loads, resulting in potential downtimes and disruptions for our customers."
+  },
+  {
+   "id": "e80",
+   "claim": "on 2026-06-03: INNIO says its Jenbacher engines can take load swings of 25 to 40% without large batteries.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+   "said": "These engines achieve start-to-first-load in approximately 15 seconds for backup operation and can manage dynamic load swings of 25-40% without requiring extensive battery buffering"
+  },
+  {
+   "id": "e80.state",
+   "claim": "the event \"INNIO says its Jenbacher engines can take load swings of 25 to 40% without large batteries.\" is done, and nothing later changed it: INNIO says its Jenbacher engines can take load swings of 25 to 40% without large batteries.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+   "said": "These engines achieve start-to-first-load in approximately 15 seconds for backup operation and can manage dynamic load swings of 25-40% without requiring extensive battery buffering"
+  },
+  {
+   "id": "e81",
+   "claim": "on 2026-06-10: ERock told its investors that in most places that ask air and land permits for larger plants, the wait has grown and the outcome has become less certain.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "In most jurisdictions where air permits and various land use permits are required for installation of larger power system installations, the length of time to obtain these permits has increased. ... certainty around the issuance of such permits has decreased and where issued, the cost of compliance has been and can be prohibitive."
+  },
+  {
+   "id": "e81.state",
+   "claim": "the event \"ERock told its investors that in most places that ask air and land permits for larger plants, the wait has grown and the outcome has become less certain.\" is done, and nothing later changed it: ERock told its investors that in most places that ask air and land permits for larger plants, the wait has grown and the outcome has become less certain.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "In most jurisdictions where air permits and various land use permits are required for installation of larger power system installations, the length of time to obtain these permits has increased. ... certainty around the issuance of such permits has decreased and where issued, the cost of compliance has been and can be prohibitive."
+  },
+  {
+   "id": "e82",
+   "claim": "on 2026-09-01: AirComply launched software that reads air permits and drafts renewals, reports and control-technology reviews for consultants, plants and agencies.",
+   "url": "https://www.einpresswire.com/article/938728722",
+   "said": "AirComply, Inc. today announced the launch of AirComply ... The platform automates the most time-intensive tasks in air quality consulting and facility compliance management, from permit deconstruction and renewal applications to periodic reporting, BACT analysis, and agency correspondence."
+  },
+  {
+   "id": "e82.state",
+   "claim": "the event \"AirComply launched software that reads air permits and drafts renewals, reports and control-technology reviews for consultants, plants and agencies.\" is done, and nothing later changed it: AirComply launched software that reads air permits and drafts renewals, reports and control-technology reviews for consultants, plants and agencies.",
+   "url": "https://www.einpresswire.com/article/938728722",
+   "said": "AirComply, Inc. today announced the launch of AirComply ... The platform automates the most time-intensive tasks in air quality consulting and facility compliance management, from permit deconstruction and renewal applications to periodic reporting, BACT analysis, and agency correspondence."
+  },
+  {
+   "id": "e83",
+   "claim": "on 2026-05-14: Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City, and was commissioning a supply hub there, due online that month.",
+   "url": "https://certarus.com/certarus-utah-expansion-and-data-center-project",
+   "said": "it is commissioning a new compressed natural gas (CNG) supply hub southeast of Salt Lake City, Utah, and has also been awarded a contract to serve as the primary natural gas supplier for a 60 MW hyperscale data center project in the area. The CNG hub will come online this month, with the data center expected to commence operations in the early summer of 2026."
+  },
+  {
+   "id": "e83.state",
+   "claim": "the event \"Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City, and was commissioning a supply hub there, due online that month.\" is still open as of 2026-05-14: The datacenter was to begin operations in the early summer of 2026; no later page of the company was found.",
+   "url": "https://certarus.com/certarus-utah-expansion-and-data-center-project",
+   "said": "The CNG hub will come online this month, with the data center expected to commence operations in the early summer of 2026."
+  },
+  {
+   "id": "e84",
+   "claim": "on 2026-02-02: Liberty Energy told its investors that customers may drop its on-site power, or keep it only until the grid arrives or as backup after, and that it might then miss its expected returns.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "said": "customers may decide not to use our service offering or use it only until interconnected to the grid or as backup power thereafter. If this occurs, we may not be able to achieve our expected returns and our results of operations and cash flow may be adversely impacted."
+  },
+  {
+   "id": "e84.state",
+   "claim": "the event \"Liberty Energy told its investors that customers may drop its on-site power, or keep it only until the grid arrives or as backup after, and that it might then miss its expected returns.\" is done, and nothing later changed it: Liberty Energy told its investors that customers may drop its on-site power, or keep it only until the grid arrives or as backup after, and that it might then miss its expected returns.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "said": "customers may decide not to use our service offering or use it only until interconnected to the grid or as backup power thereafter. If this occurs, we may not be able to achieve our expected returns and our results of operations and cash flow may be adversely impacted."
+  },
+  {
+   "id": "e85",
+   "claim": "on 2026-08-13: AGent Energy closed a USD 11 million seed round led by Spero Ventures and MassMutual Ventures, USD 17 million in all, for software that sells the output of customers' backup generators to the grid.",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP). ... bringing AGent's total funding to $17 million in its first 12 months. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets"
+  },
+  {
+   "id": "e85.state",
+   "claim": "the event \"AGent Energy closed a USD 11 million seed round led by Spero Ventures and MassMutual Ventures, USD 17 million in all, for software that sells the output of customers' backup generators to the grid.\" is done, and nothing later changed it: AGent Energy closed a USD 11 million seed round led by Spero Ventures and MassMutual Ventures, USD 17 million in all, for software that sells the output of customers' backup generators to the grid.",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP). ... bringing AGent's total funding to $17 million in its first 12 months. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets"
+  },
+  {
+   "id": "e86",
+   "claim": "on 2026-03-17: Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.",
+   "url": "https://www.foresight.works/blog/foresight-raises-25m-series-a-to-close-the-execution-gap-in-the-global-infrastructure-supercycle",
+   "said": "Foresight has raised $25 million in Series A funding, led by Macquarie Capital Venture Capital, with participation from Creandum, ISAI Build (Bouygues group VC fund managed by ISAI), i2bf Global Ventures and Somersault Ventures. ... The result is a living delivery model that gives owners forward-looking visibility into risk ... 2x more accurate completion forecasts compared to traditional bottom-up schedules"
+  },
+  {
+   "id": "e86.state",
+   "claim": "the event \"Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.\" is done, and nothing later changed it: Foresight, whose software forecasts from the building schedule when large projects such as datacenters will be finished, raised a USD 25 million Series A led by Macquarie Capital; it sells to the owners of such projects, and its page names no plant on a datacenter's site.",
+   "url": "https://www.foresight.works/blog/foresight-raises-25m-series-a-to-close-the-execution-gap-in-the-global-infrastructure-supercycle",
+   "said": "Foresight has raised $25 million in Series A funding, led by Macquarie Capital Venture Capital, with participation from Creandum, ISAI Build (Bouygues group VC fund managed by ISAI), i2bf Global Ventures and Somersault Ventures. ... The result is a living delivery model that gives owners forward-looking visibility into risk ... 2x more accurate completion forecasts compared to traditional bottom-up schedules"
+  },
+  {
+   "id": "e87",
+   "claim": "on 2026-12-24: nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.",
+   "url": "https://www.nplan.io/solutions/data-centers",
+   "said": "AI for data center construction forecasting and delivery ... nPlan's AI forecasts your schedule against 750,000 past projects and identifies the activities threatening your key dates, months before they bite. ... How we help data center project teams"
+  },
+  {
+   "id": "e87.state",
+   "claim": "the event \"nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.\" is done, and nothing later changed it: nPlan sells software to datacenter project teams that forecasts their building schedule against 750,000 past projects and ranks what threatens the key dates; its page names no plant on site.",
+   "url": "https://www.nplan.io/solutions/data-centers",
+   "said": "AI for data center construction forecasting and delivery ... nPlan's AI forecasts your schedule against 750,000 past projects and identifies the activities threatening your key dates, months before they bite. ... How we help data center project teams"
+  },
+  {
+   "id": "e88",
+   "claim": "on 2026-12-24: Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.",
+   "url": "https://www.zenbul.com/",
+   "said": "Datacenter property-line noise, held to a written SLA. A proprietary low-frequency tonal silencer of our own design, certified measurement, and the remedy at our cost."
+  },
+  {
+   "id": "e88.state",
+   "claim": "the event \"Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.\" is done, and nothing later changed it: Zenbul sells control of the noise at a datacenter's property line, held to a written service agreement, with a low-frequency silencer of its own design and the remedy at its own cost; its page names no customer and no gas plant.",
+   "url": "https://www.zenbul.com/",
+   "said": "Datacenter property-line noise, held to a written SLA. A proprietary low-frequency tonal silencer of our own design, certified measurement, and the remedy at our cost."
+  },
+  {
+   "id": "e89",
+   "claim": "on 2026-06-11: PowerChampions, a network of generator service firms, and the American Skilled Trades Academy agreed to train technicians for backup and other critical power together; their page names no gas plant on a datacenter's site.",
+   "url": "https://www.power-champions.com/news/powerchampions-asta-strategic-partnership-skilled-trades-workforce",
+   "said": "PowerChampions has announced a new strategic partnership with the American Skilled Trades Academy (ASTA) ... expanding access to practical training, workforce development, and long-term career pathways for professionals in critical power and related technical industries. ... As demand continues to grow for backup power systems, electrical infrastructure, and mission-critical service providers, PowerChampions and ASTA are working together to help prepare the next generation of skilled trades professionals."
+  },
+  {
+   "id": "e89.state",
+   "claim": "the event \"PowerChampions, a network of generator service firms, and the American Skilled Trades Academy agreed to train technicians for backup and other critical power together; their page names no gas plant on a datacenter's site.\" is still open as of 2026-06-11: On that day the two were working together to prepare technicians; this page tells of no class that had finished.",
+   "url": "https://www.power-champions.com/news/powerchampions-asta-strategic-partnership-skilled-trades-workforce",
+   "said": "PowerChampions has announced a new strategic partnership with the American Skilled Trades Academy (ASTA) ... expanding access to practical training, workforce development, and long-term career pathways for professionals in critical power and related technical industries. ... As demand continues to grow for backup power systems, electrical infrastructure, and mission-critical service providers, PowerChampions and ASTA are working together to help prepare the next generation of skilled trades professionals."
+  },
+  {
+   "id": "e90",
+   "claim": "on 2026-12-08: In a survey of 99 datacenter finance, risk and development leaders, paid for by Foresight and made by STL Partners, 79% estimated that contracts and insurance together cover less than half of their financial exposure to project delays.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "A survey of 99 data center finance, risk and development leaders found that 79% estimate that contracts and insurance combined cover less than half of their financial exposure to project delays."
+  },
+  {
+   "id": "e90.state",
+   "claim": "the event \"In a survey of 99 datacenter finance, risk and development leaders, paid for by Foresight and made by STL Partners, 79% estimated that contracts and insurance together cover less than half of their financial exposure to project delays.\" is done, and nothing later changed it: Foresight, which sells forecasts of delay, paid for the survey, STL Partners made it, and the insurance broker Howden gave input.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "was commissioned by Foresight and prepared by STL Partners, with input from Howden."
+  },
+  {
+   "id": "e91",
+   "claim": "on 2026-12-08: The same study's illustrative 60 MW datacenter would owe its tenant USD 86 million for a delay of 120 days, with USD 6 to 12 million of it potentially recoverable from contractors: about USD 11.9 thousand a megawatt for each day of delay (computed).",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "For an illustrative 60MW data center development, a 120-day delay could result in $86 million in tenant compensation obligations, with just $6-12 million potentially recoverable from contractors.",
+   "computed": [
+    {
+     "figure": "11.9",
+     "how": "86 * 1000 / 60 / 120"
+    }
+   ]
+  },
+  {
+   "id": "e91.state",
+   "claim": "the event \"The same study's illustrative 60 MW datacenter would owe its tenant USD 86 million for a delay of 120 days, with USD 6 to 12 million of it potentially recoverable from contractors: about USD 11.9 thousand a megawatt for each day of delay (computed).\" is done, and nothing later changed it: An illustration, not a case, in a study that Foresight paid for; the page adds that little of that compensation changes hands in cash today, for developers often waive claims and tenants typically trade credits for lower rent on later leases.",
+   "url": "https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected",
+   "said": "Little of that compensation changes hands in cash today. Developers often waive claims against scarce contractors they need for the next phase, and tenants typically trade credits for lower rent on later leases."
+  }
+ ]
+}
