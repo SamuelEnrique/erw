@@ -1,0 +1,25 @@
+# Progress, chain 1002: the Thesis Builder look
+
+Energy Research Warehouse (ERW). Personal laptop, unattended, started 24 December 2026, 08:53 UTC; stops at 18:53 UTC.
+Branch `wip/c1002-thesis-look` only, from `origin/wip/c985-report` at `e501c7b403`. Nothing lands. Model spend USD 0.
+Sessions 44000 to 44999: no session report, prompt or branch carries one of these numbers (checked 08:55 UTC).
+
+**If this window stops here:** everything done is on `origin/wip/c1002-thesis-look`; take the first open line under "To do".
+
+## State at the start
+
+- Power: plugged in; sleep on mains is off (it is 3 minutes on battery). Memory: 0.9 GB of 15.6 free, so one heavy process at a time.
+- No freeze. This machine's role is `code`: warehouse reads only.
+- `origin/wip/c1001-front` and `origin/wip/c996-thesis-best` were not on origin at 08:55 UTC; a watch reads for them every 90 seconds.
+- Content for now: `docs/state/c995/agent/lng_agent4.md`, the report as the readers judged it. It holds no founder, headcount or
+  founding year for any company, so a profile shows the fields the report has and says once which it does not have.
+
+## To do
+
+- [ ] A. The report view as composed pages
+- [ ] B. The landing page
+- [ ] C. Four passes or more on each, in `docs/reviews/design-2026-12-24/thesis_passes.md`
+- [ ] D. The look on the ready tool pages, as preview routes, in `docs/reviews/design-2026-12-24/look_pages.md`
+- [ ] `docs/reviews/review-2026-12-24-thesis-look.md`
+
+## Log
