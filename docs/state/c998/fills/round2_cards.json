@@ -1,0 +1,42 @@
+{
+ "by": "filler, aipower round 2",
+ "day": "2026-12-24",
+ "cards": [
+  {
+   "name": "ThinkLabs AI",
+   "part": "Site finders and grid connection",
+   "founded": {
+    "value": "2024",
+    "url": "https://thinklabs.ai/about",
+    "said": "He founded ThinkLabs in 2024 to close the widening gap between how fast the grid is changing and how fast the engineers responsible for it can keep up",
+    "publisher": "ThinkLabs AI"
+   },
+   "not_found": {
+    "problem": "not changed by round 2: see docs/state/c998/cards.json",
+    "solution": "not changed by round 2: see docs/state/c998/cards.json",
+    "founders": "not changed by round 2: see docs/state/c998/cards.json",
+    "raised": "not changed by round 2: see docs/state/c998/cards.json",
+    "people": "not changed by round 2: see docs/state/c998/cards.json",
+    "place": "not changed by round 2: see docs/state/c998/cards.json"
+   }
+  },
+  {
+   "name": "Form Energy",
+   "part": "Batteries at the site",
+   "founded": {
+    "value": "2017",
+    "url": "https://www.preludeventures.com/portfolio/form-energy",
+    "said": "Founded 2017",
+    "publisher": "Prelude Ventures, an investor in Form Energy"
+   },
+   "not_found": {
+    "problem": "not changed by round 2: see docs/state/c998/cards.json",
+    "solution": "not changed by round 2: see docs/state/c998/cards.json",
+    "founders": "not changed by round 2: see docs/state/c998/cards.json",
+    "raised": "not changed by round 2: see docs/state/c998/cards.json",
+    "people": "not changed by round 2: see docs/state/c998/cards.json",
+    "place": "not changed by round 2: see docs/state/c998/cards.json"
+   }
+  }
+ ]
+}
