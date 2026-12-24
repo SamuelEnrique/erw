@@ -1,0 +1,159 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "gatherer, aipower 1b",
+ "day": "2026-12-24",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-05",
+   "what": "Anthropic agreed to pay SpaceX USD 1.25 billion a month through May 2029, after a reduced fee in May and June 2026, for computing at COLOSSUS and COLOSSUS II that includes about 325,000 NVIDIA GPUs; after the first three months either side may leave on 90 days' notice. SpaceX says both sites came online almost entirely on power it built on site.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "SpaceX (owner of xAI); Anthropic",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "title": "SpaceX prospectus, Form 424B4, 12 June 2026",
+   "said": "in May 2026, we entered into Cloud Services Agreements with Anthropic PBC (“Anthropic”), an AI research and development public benefit corporation, with respect to access to compute capacity across COLOSSUS and COLOSSUS II. Compute capacity provided includes approximately 325,000 NVIDIA GPUs ... Pursuant to these agreements, the customer has agreed to pay us $1.25 billion per month through May 2029, with capacity ramping in May and June 2026 at a reduced fee. After the initial three-month period, the agreements may be terminated by either party upon 90 days’ notice. ... COLOSSUS and COLOSSUS II were brought online almost entirely through on-site power generation capabilities that we designed, built, and deployed ourselves.",
+   "publisher": "SpaceX (its prospectus)",
+   "state": {
+    "is": "still open",
+    "date": "2026-10-22",
+    "what": "Its quarterly report books cloud services as fixed monthly fees for reserved computing; it does not name Anthropic.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "said": "During 2026, the Company’s SI segment entered into revenue arrangements to provide cloud services to customers. ... with the transaction price consisting of fixed monthly fees.",
+    "publisher": "SpaceX (its 10-Q)"
+   },
+   "note": "The prospectus gives no megawatts for the 325,000 GPUs, so no price a megawatt is worked out."
+  },
+  {
+   "gap": "",
+   "date": "2026-11-02",
+   "what": "Cipher Digital expects its 700 MW gross of contracted datacenter capacity to bring about USD 864 million a year of operating income, revenue less costs at the projects: about USD 1.23 million a gross megawatt (computed).",
+   "kind": "record or published count",
+   "parties": "Cipher Digital",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cipherdigital_businessup.htm",
+   "title": "Cipher Digital business update, 2 November 2026 (Form 8-K exhibit)",
+   "said": "$16.6 Bn Contracted Revenue $864 MM Proj. Avg. Annualized NOI (2, 3) 700 MW Contracted Gross HPC Capacity",
+   "publisher": "Cipher Digital (exhibit to its 8-K)",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-02",
+    "what": "It booked its first rent in the third quarter of 2026; more rooms were due by the end of the year.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cipherdigital_businessup.htm",
+    "said": "Recognized first HPC lease revenue in Q3 2026 • Multiple data halls expected to achieve RFS through year -end at Black Pearl and Barber Lake",
+    "publisher": "Cipher Digital (exhibit to its 8-K)"
+   },
+   "computed": [
+    {
+     "figure": "1.23",
+     "how": "864 / 700"
+    }
+   ],
+   "note": "The company's projection, an average from August 2026 to July 2041. Gross megawatts, so not like for like with prices a megawatt of critical IT load."
+  },
+  {
+   "gap": "Bloom lists the heat rate of its 325 kW Energy Server at",
+   "date": "2026-02",
+   "what": "Bloom lists the heat rate of its 325 kW Energy Server at 5,811 to 7,127 Btu a kilowatt-hour on the higher heating value: each USD 1 on a million Btu of gas adds about USD 5.8 to 7.1 to a megawatt-hour (computed).",
+   "kind": "record or published count",
+   "parties": "Bloom Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf",
+   "title": "Bloom Energy Server data sheet, February 2026",
+   "said": "Nameplate power output (net AC) 325 kW ... Cumulative electrical efficiency 65-53% (LHV net AC) ... Heat rate (HHV) 5,811-7,127 Btu/kWh",
+   "publisher": "Bloom Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-02",
+    "what": "The maker's published figures, in its data sheet of February 2026.",
+    "url": "https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf",
+    "said": "Cumulative electrical efficiency 65-53% (LHV net AC) ... Heat rate (HHV) 5,811-7,127 Btu/kWh",
+    "publisher": "Bloom Energy"
+   },
+   "computed": [
+    {
+     "figure": "5.8",
+     "how": "5,811 / 1000"
+    },
+    {
+     "figure": "7.1",
+     "how": "7,127 / 1000"
+    }
+   ],
+   "note": "The day is the month in the file's name. GE Vernova's figure for the LM2500XPRESS in the store is on the lower heating value and may not be set beside this one unconverted."
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Caterpillar lists its G3520K gas engine, a generator set of 2,552 to 2,567 kW, at a maximum electrical efficiency of 46.0%.",
+   "kind": "record or published count",
+   "parties": "Caterpillar",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.cat.com/en_US/products/new/power-systems/electric-power/gas-generator-sets/126540.html",
+   "title": "Cat G3520K product page",
+   "said": "Cat® G3520K (2552kW-2567kW) Gas Generator models ... Maximum Electrical Efficiency 46.0%",
+   "publisher": "Caterpillar",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "The maker's published figure on the day the page was read.",
+    "url": "https://www.cat.com/en_US/products/new/power-systems/electric-power/gas-generator-sets/126540.html",
+    "said": "Cat® G3520K (2552kW-2567kW) Gas Generator models ... Maximum Electrical Efficiency 46.0%",
+    "publisher": "Caterpillar"
+   },
+   "note": "The page is not dated: the day is the day it was read. A maximum, and the page does not say on which heating value."
+  },
+  {
+   "gap": "",
+   "date": "2026-09-30",
+   "what": "Solaris counted USD 6,751.5 million of future minimum lease payments under its long-term lessor arrangements, leases not yet begun included, USD 820.6 million of it due in 2028.",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Form 10-Q for the third quarter of 2026",
+   "said": "Future minimum lease payments to be received under our long-term lessor arrangements as of September 30, 2026, including payments from leases that have already commenced and leases that will commence in the future based on estimated commencement dates, were as follows: Year Ending December 31, Future Lease Payments to be Received 2026 (remainder of) $ 127.5 2027 801.0 2028 820.6 2029 805.0 2030 800.8 Thereafter 3,396.6 Total $ 6,751.5",
+   "publisher": "SEC filing by Solaris",
+   "state": {
+    "is": "followed",
+    "date": "2026-11-30",
+    "what": "Its presentation of that day tells of a new 15-year contract for 900 MW.",
+    "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+    "said": "New 15-Year Power Contract for 900 MW, Plus Balance of Plant",
+    "publisher": "Solaris Energy Infrastructure"
+   },
+   "note": "The filing does not give the megawatts behind the sum, so no rent a megawatt is worked out. For some contracts Solaris counts lease and service parts as one lease."
+  },
+  {
+   "gap": "SpaceX agreed to buy mobile gas turbines and related equipment for about",
+   "date": "2026-04-30",
+   "what": "SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters; the prospectus gives no megawatts.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "SpaceX (owner of xAI); an unnamed seller",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "title": "SpaceX prospectus, Form 424B4, 12 June 2026",
+   "said": "On April 30, 2026, the Company entered into an asset purchase agreement with an unaffiliated third party to purchase certain mobile gas turbines and related packages for approximately $2,000 million (the “Turbine Acquisition”). ... The Turbine Acquisition will help provide power to the Company's data centers.",
+   "publisher": "SpaceX (its prospectus)",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-12",
+    "what": "Closing was expected in May 2026; no filing read says whether it closed.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "said": "The closing of the Turbine Acquisition is expected to occur in May 2026 and is subject to customary closing conditions.",
+    "publisher": "SpaceX (its prospectus)"
+   }
+  }
+ ],
+ "permission": []
+}

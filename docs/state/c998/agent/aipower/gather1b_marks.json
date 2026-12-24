@@ -1,0 +1,54 @@
+{
+ "by": "second reader, aipower 1b",
+ "day": "2026-12-24",
+ "marks": {
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": "864 / 700 = 1.23; gross MW, averaged August 2026 to July 2041, after project operating expenses: not to be set beside a rent on critical IT MW."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "30 November is the day of the deck; the contract itself was signed on 29 October 2026 (Solaris 10-Q, note 20)."
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6.state": {
+   "mark": "right",
+   "why": "The state is of 12 June 2026 and says so; SpaceX's report of 22 October 2026 does not mention the purchase."
+  }
+ }
+}
