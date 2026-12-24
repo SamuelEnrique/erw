@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 66 (the last at 05:21 UTC, 24 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 72 (the last at 08:21 UTC, 24 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 67 to 77** (76: 30094, the siting files published each night; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 73 to 78** (76: 30094, the siting files published each night; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -378,3 +378,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   `noindex, nofollow` is gone, before and after read by hand. The snapshot says 0 differences because it compares a page's text and numbers, not its head.
   robots.txt allows the four demo pages and shuts everything else; the site map names those four; `/`, `/board` and an unknown demo still carry the tag.
 - 05:26 `runs/c970/drive2.sh` is `drive.sh` with one more way on: `cmpNN.ok`, written by hand after each difference of landing NN is read and meant.
+- 08:21 Landing 72 is live: the report of row C985-1. Read on the live site with the internal view's cookie, Overview and Market, 1280 and 390 px: all good by its
+  own tool (27 checks), the pictures read; a visitor meets the in-review page and no word of the report.
+- 08:35 Landing 78 (30096, decision 74) readied on `task/c970-land-78`, on 77. `energy_projects`' metadata lines need no landing: GitHub's run of 23 December
+  wrote them. The driver runs to 77: `drive2.sh <L> <G> 78` when it ends.

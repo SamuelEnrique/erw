@@ -275,3 +275,6 @@ Each can be undone with one commit, or as said.
 73. **The four queues of large power users are copied each week** (Samuel's ruling 6 of Part 2, 17 December). Nothing repeated the pull: the last copies were taken
     by hand on 14 December. Landing 77 adds three weekly steps to the nightly run: the current copies from New York, Grant County PUD, Bonneville and Alberta
     (about 6 requests; the Internet Archive is not asked; 490 of the 1,500 requests used), then the two tables of waits. Both stay internal. Undone by one revert.
+74. **The Thesis Builder's list of series is written again** (16,260 series, from 16,082 on 4 December). GitHub's runner reads this list and not the tables. The
+    old one still offered 29 series chain 825 had withdrawn because they disagree with Berkeley Lab's published median, and it lacked eleven tables. A test
+    now holds the list to the rules. No model was called. Landing 78 (session 30096). Undone by one revert.
