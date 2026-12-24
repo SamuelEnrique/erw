@@ -176,5 +176,60 @@ are for its readers: copy `thesis/charts/` to `thesis/charts_v4/` before the fir
 
 ## Part 6. After the gather
 
-(Filled when the three gathers are marked: which files hold the kept rows, which rows were refused and may
-return only in their second reader's words, what was not found.)
+The three gathers were marked by six second readers (r20 to r25). Use only:
+
+- `store/facts_checked_p5.md`: 138 rows marked right (P of g14, Q of g15, U of g16), first tier.
+- `store/reported_checked_p5.md`: 11 rows marked right (PW, QW, UW), the reported tier only.
+- `store/source_titles_p5.csv`: the sources' own titles and dates from kept copies (155 sources); a title
+  marked in `how_found` as not sure stays out.
+
+**Sixteen primary rows and one press row were refused** and are listed at the end of the two files with the
+second reader's reason (in `store/g14_marks_a.md`, `g14_marks_b.md`, `g15_marks_b.md`, `g16_marks_b.md`). None
+may be stated as written. Each may come back only in the second reader's wording, as a row of
+`thesis/v5_added.md`, and is then marked again. Most are narrow and worth the row:
+
+- P11: the page says "the Blue Mountain field in northern Nevada" and well 34-22, not "Project Red"; the
+  figures stand (rock at rest 376 F at most; 250 F at most at the sensor 92 ft behind the bit while drilling).
+  That the two are one place needs its own cited page, or the sentence keeps the page's name.
+- P13: "Project Cape", not "Cape Station"; the 444 F at 9,647 ft in the observation well after more than a
+  month of recovery stands.
+- P16: the battery's failure at 327 F is what "Eavor understands", second-hand on the page; the sensor's
+  164 F and 150 to 160 F stand.
+- P9: no well is named for the sleeve; "in the Newberry twin-well campaign".
+- P18: "appear to" overpredict. P22: the page gives a schedule and does not say the sleeve had not run.
+- P37: the page says a field demonstration is in progress; "no run in a well yet" is not on it.
+- P40: the page does not call TLS Geothermics a client. P45: the release lists a third rig without a date.
+- Q26, Q28, U53: the date is the day of the announcement, not of the closing or signing. Q34: "dedicated to
+  generating" is an aim. Q43: "gives no date for its own work".
+- U43: the catalogue's answer does not call the point the plant's coordinates; say "within 30 km of latitude
+  38.5067, longitude -112.9175, near Milford, Utah", and give the source of the plant's place apart, or leave
+  the plant's name to the catalogue's own place names ("13 to 17 km NE or NNE of Milford, Utah").
+- U61: the listing date is the prospectus's to give, not the vendor's. PW3: the paper names no currency.
+
+Notes of the second readers on rows marked right, to keep to: the Energy Department's page says it "is
+funding" and "is supporting" the 21 projects and never says "award" or "selected", so write "on the
+Department's list of 21 funded projects" and not "awardee" (Q1 to Q21); U44 to U46 give times the catalogue
+does not label as UTC, so give the day only; U32's "gives no terms" is a negative over a long prospectus, so
+write "we found no terms of the put and call on the pages searched"; P1 to P4, P18 and P33 are abstracts of
+papers not yet given and are said to be that, with whose they are; P4's centre is the company's research and
+test centre.
+
+**Words that may not be copied.** goodwinlaw.com, dcvc.com and justclimate.com bar reproducing their content:
+state those facts in our words and quote nothing from them, in the thesis and in `v5_added.md` (the row's
+fourth cell then says where on the page the fact stands).
+
+**Not found on any page that may be opened** (say so where it matters, each with the right one of Part 3's
+two wordings): the operator, well and date of a run of Hephae's tool; any customer, price or day rate of a
+toolmaker (an abstract under Hephae's name rates the tool for mud up to 230 C and says it "enabled drilling
+the hottest EGS well to date" with no operator, well or date); a circulating temperature for a Cape Station
+well; GTO Technologies' officers; TerraFerno's currency; what the rig contractors' stakes carry; wells by year
+beyond Fervo's "over 25"; Mazama's earlier rounds; Critical Energy's split, leads and place; XGS's Series A as
+one figure; Ormat's megawatt targets by year (its release says its 2030 plan excludes enhanced geothermal);
+Endurance's and Mantle's own pages; a 2027 revenue figure; the put and call terms; damages and the guaranteed
+share of energy as numbers; gross against net megawatts in the company's words; a pause after an earthquake in
+a filing; a price for a firm-power contract or a sold tax credit, and which credit Fervo elects; the day of
+the share's high.
+
+**Held back.** Vistra's contracts with Meta from plants in the PJM region (that grid's figures are barred in
+this thesis); capestation.com (held closed as the company's own site, for Samuel's ruling); every figure a
+reader saw only in a search result.
