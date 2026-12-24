@@ -85,7 +85,7 @@ def connector_only(c):
     """a command that runs ask.py and nothing else: shorthand (a variable, a function, a loop, cd, echo) is allowed; a pipe, a sum, a file or another program is not"""
     w = re.sub(r"\S*/python(\.exe)?\"?\s+\"?[^\s\"']*ask\.py", "ASKPY", re.sub(r"(?<==)\"(?=\S*/python)", "", c.replace("2>&1", " ")))
     w = re.sub(r"'[^']*'", " Q ", w.replace('\\"', "")); w = re.sub(r'"([^"`]*)"', lambda m: " Q " if re.search(r"[ {]", m[1]) and "$(" not in m[1] else " " + m[1] + " ", w); w = re.sub(r"(?m)#.*$", " ", w)
-    if re.search(r"[|`<>*]|\$\(|\$\(\(", w) or "ask.py" not in c or re.search(r"(?<!/ask)\.py\b|\s-c\s|keys\.json|questions\.", c): return False
+    if re.search(r"[|`<>*]|\$\(|\$\(\(", w) or "ask.py" not in c or re.search(r"(?<![/ ]ask)\.py\b|\s-c\s|keys\.json|questions\.", c): return False
     for x in re.split(r"[;\n&(){}]+|\bdo\b|\bdone\b", w):
         x = re.sub(r"^\s*(\w+=\S*\s+)+", "", x + " ").strip(' "'); f = x.split()
         if not f or f[0] in ("cd", "echo", "for", "wait", "function", "ASKPY") or re.match(r"\$\w+$", f[0]) or re.search(rf"\b{re.escape(f[0])}\s*\(\)|function {re.escape(f[0])}\b", c): continue

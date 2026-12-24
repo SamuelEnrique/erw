@@ -112,6 +112,34 @@
    "steps": 12,
    "written": 10695,
    "context": 116418
+  },
+  "d3x": {
+   "pages": 4,
+   "minutes": 4.1,
+   "steps": 62,
+   "written": 16302,
+   "context": 214200
+  },
+  "d3y": {
+   "pages": 4,
+   "minutes": 3.6,
+   "steps": 62,
+   "written": 15466,
+   "context": 188689
+  },
+  "d4x": {
+   "pages": 4,
+   "minutes": 6.7,
+   "steps": 33,
+   "written": 16291,
+   "context": 172565
+  },
+  "d4y": {
+   "pages": 4,
+   "minutes": 4.6,
+   "steps": 22,
+   "written": 14514,
+   "context": 127858
   }
  },
  "pages": {
@@ -895,6 +923,110 @@
     "steps": 82,
     "written": 15024,
     "context": 142828
+   }
+  },
+  "d4x": {
+   "b04": {
+    "minutes": 5.7,
+    "steps": 33,
+    "written": 16149,
+    "context": 153962
+   },
+   "b01": {
+    "minutes": 5.1,
+    "steps": 28,
+    "written": 15932,
+    "context": 172565
+   },
+   "b02": {
+    "minutes": 9.0,
+    "steps": 28,
+    "written": 16291,
+    "context": 138529
+   },
+   "b03": {
+    "minutes": 6.7,
+    "steps": 45,
+    "written": 26067,
+    "context": 187105
+   }
+  },
+  "d3y": {
+   "b01": {
+    "minutes": 3.6,
+    "steps": 57,
+    "written": 13153,
+    "context": 188689
+   },
+   "b03": {
+    "minutes": 2.0,
+    "steps": 47,
+    "written": 12011,
+    "context": 169437
+   },
+   "b02": {
+    "minutes": 4.1,
+    "steps": 63,
+    "written": 16559,
+    "context": 204351
+   },
+   "b04": {
+    "minutes": 2.9,
+    "steps": 62,
+    "written": 15466,
+    "context": 187765
+   }
+  },
+  "d3x": {
+   "b04": {
+    "minutes": 3.6,
+    "steps": 62,
+    "written": 15777,
+    "context": 214200
+   },
+   "b02": {
+    "minutes": 2.6,
+    "steps": 54,
+    "written": 11365,
+    "context": 167689
+   },
+   "b01": {
+    "minutes": 4.1,
+    "steps": 58,
+    "written": 16302,
+    "context": 182839
+   },
+   "b03": {
+    "minutes": 5.4,
+    "steps": 67,
+    "written": 18322,
+    "context": 245723
+   }
+  },
+  "d4y": {
+   "b02": {
+    "minutes": 3.9,
+    "steps": 17,
+    "written": 11775,
+    "context": 116807
+   },
+   "b03": {
+    "minutes": 4.6,
+    "steps": 22,
+    "written": 14514,
+    "context": 127858
+   },
+   "b04": {
+    "minutes": 6.5,
+    "steps": 43,
+    "written": 23602,
+    "context": 181646
+   },
+   "b01": {
+    "minutes": 3.2,
+    "steps": 17,
+    "written": 11409,
+    "context": 120382
    }
   }
  }

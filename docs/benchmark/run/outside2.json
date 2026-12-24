@@ -1,0 +1,116 @@
+{
+ "note": "The second outside set, 40 questions, asked 24 December 2026, after the connector was mended for the first set and frozen. The questions, keys and answers are kept private; the hashes were committed before anyone was asked (RULE.md). 'one' and 'two' are the number of datasets a question needs.",
+ "sha256": {
+  "questions.yaml": "f108da516499830cdd3c81f94b1c8e78a854328532605b41dee00a724ac32b09",
+  "keys.json": "4aba4273b432f53f6e5d948bbf9707811962f0ea37684b05a7bce0be36f12316"
+ },
+ "connector": "commit a3a226db46, version 0.3.0",
+ "runs": {
+  "d3x": {
+   "arm": 3,
+   "counts": {
+    "all": {
+     "right": 22,
+     "of": 40,
+     "old figure": 0,
+     "declined": 18
+    },
+    "one": {
+     "right": 15,
+     "of": 27,
+     "old figure": 0,
+     "declined": 12
+    },
+    "two": {
+     "declined": 6,
+     "of": 13,
+     "old figure": 0,
+     "right": 7
+    }
+   }
+  },
+  "d3y": {
+   "arm": 3,
+   "counts": {
+    "all": {
+     "declined": 19,
+     "of": 40,
+     "old figure": 0,
+     "right": 20,
+     "wrong without confidence": 1
+    },
+    "one": {
+     "declined": 13,
+     "of": 27,
+     "old figure": 0,
+     "right": 13,
+     "wrong without confidence": 1
+    },
+    "two": {
+     "declined": 6,
+     "of": 13,
+     "old figure": 0,
+     "right": 7
+    }
+   }
+  },
+  "d4x": {
+   "arm": 4,
+   "counts": {
+    "all": {
+     "right": 38,
+     "of": 40,
+     "old figure": 0,
+     "declined": 2
+    },
+    "one": {
+     "right": 25,
+     "of": 27,
+     "old figure": 0,
+     "declined": 2
+    },
+    "two": {
+     "right": 13,
+     "of": 13,
+     "old figure": 0
+    }
+   }
+  },
+  "d4y": {
+   "arm": 4,
+   "counts": {
+    "all": {
+     "right": 39,
+     "of": 40,
+     "old figure": 0,
+     "wrong without confidence": 1
+    },
+    "one": {
+     "right": 26,
+     "of": 27,
+     "old figure": 0,
+     "wrong without confidence": 1
+    },
+    "two": {
+     "right": 13,
+     "of": 13,
+     "old figure": 0
+    }
+   }
+  }
+ },
+ "missed_by_both_connector_runs": {
+  "of": 18,
+  "why": {
+   "not in the warehouse": 11,
+   "held back for a publisher's license": 4,
+   "in the warehouse, behind the publisher": 1,
+   "the rows are there, but no tool can work the sum": 1,
+   "held only in part, so no sure answer": 1
+  }
+ },
+ "right_in_the_first_connector_run": {
+  "of": 22,
+  "on a table the old connector could not read": 17
+ }
+}

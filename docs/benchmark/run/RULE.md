@@ -107,3 +107,15 @@ The first outside set showed where the connector failed, and the connector was m
 - Changed before that: one question rested on an interface whose robots file bars all (the Bureau of Labor Statistics'), one could be guessed, two repeated a question of the first outside set. Each was replaced or turned round by its writer, and worked again by the second reader. Two more got clearer words.
 - One question asks for the same measure as one in the first set (what New York City's power price implies in heat rate), for another month. It stays.
 - Writers and readers sent about 16 requests to two interfaces closed to robots, the Bureau of Labor Statistics' and the Census Bureau's. No key rests on them.
+- One connector page called `ask.py` three times in the work folder without its full path, several calls to a command. The audit script flagged it; read whole, the commands ran nothing else. The script now knows that form.
+
+**The result, 24 December.** Right, of 40: connector 22 and 20; web and code 38 and 39. `outside2.json` has the counts, the hashes and the reasons.
+
+- **Wrong answers:** the connector gave one, unsure of it; web and code gave one, unsure of it. The rest were declined.
+- **The connector missed 18 in both runs.** 11 ask for figures the warehouse does not hold, four for New York ISO figures held back for a license, one for months the warehouse does not have yet. One needs a sum over 8,016 hours that no tool works. One is held only in part.
+- **17 of the 22 right in its first run** used a table the old connector could not read. That is a count of tables, not a second score: the old connector was not asked this set.
+- **Not to be read as 12 to 22.** The two sets are different questions, and web and code did better on this one too.
+- **Some of the connector's right answers are stand-ins,** and it said so: a mine's rank from six months of nine, a state's emissions from its coal and gas generation, New York City's load from EIA's rows in place of the ISO's own.
+- **Marking:** the blind markers and the script agreed on 152 of 160. The other eight were a date and a mine's name written another way; a second blind marker found all eight right.
+- **Audit:** all 16 pages kept to what their arm may use.
+- **Slips.** One web-and-code reader sent two queries to DBnomics and took two Ember files in the same commands that read those hosts' robots files, which barred them; it used neither. One opened a Substack page, whose terms bar scraping.

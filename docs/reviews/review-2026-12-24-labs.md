@@ -1,47 +1,76 @@
-# The benchmark, asked for the first time: review for Samuel, 24 December 2026
+# The benchmark after the mends: review for Samuel, 24 December 2026
 
-**Do not show a lab the 139 of 144 on its own.** On our own questions the ERW's tools tie with a model that has the web and its own code. On an outsider's questions they lose badly: 12 of 40 against 33 and 37. The largest single cause, nine questions of the 27 missed, is tables the warehouse holds and the connector cannot reach.
+**The connector improved, and the web with code still beats it well on questions we did not write: 22 and 20 of 40, against 38 and 39.** On our own questions the two tie. Do not show a lab the 139 of 144 on its own.
 
-| What Claude could use | Our own 144 questions, right | An outsider's 40, right |
-|---|---|---|
-| Nothing | 1 and 1 | 0 |
-| Web search, no code | 71 | not run |
-| **Web search and its own code** | **134** | **33 and 37** |
-| **The ERW's tools only** | **139 and 139** | **12 and 12** |
+| What Claude could use | Our own 144, right | Outsiders' new 40, right | First outsider's 40, since seen |
+|---|---|---|---|
+| Nothing | 1 and 1 | not run | 0 |
+| Web search, no code | 71 | not run | not run |
+| **Web search and its own code** | **134** | **38 and 39** | 33 and 37 |
+| **The ERW's tools only** | **139 and 139** | **22 and 20** | 12 and 12 |
 
-Two numbers in a cell are two runs. Every arm is Claude Opus 5.6 as a fresh reader for each ten questions, blind to the keys. The marker was blind to the arm.
+Two numbers in a cell are two runs. Every arm is Claude Opus 5.6, a fresh reader for each ten questions, blind to the keys. The markers were blind to the arm.
 
-**Two faults in the warehouse came out of this, and one is on the site:**
+**The last column is not a fair test any more.** We mended the connector knowing where it failed there, so those 40 were not asked again. The new 40 were written after the connector was frozen. The first column was asked before the mend.
 
-1. **SPP's curtailment is too high from 27 October 2022 on: by 20% for 2024, 16% for 2025.** We add a column that is already part of another. For 2024 we hold 15.65 TWh; without the double count it is 13.06, and SPP's Market Monitor gives 13.03. The curtailment page reads it.
-2. **Labor Day has a price it should not have** (7 September 2026, WTI and Henry Hub). EIA leaves the day blank; we repeat Friday's.
+**Nothing here has landed.** The mends wait on the branch, as rows C997-1 to C997-5 for window 1. Window 1 has taken the first three into its next landing.
 
-Neither is mended: this window reads the warehouse and does not write it. Both are written up for the data chain in `docs/state/progress_c997.md`.
+## Withdraw two findings first
 
-## The gap, honestly
+Both wait for you in `docs/reviews/review-2026-12-15-yearend-findings.md`. Both rest on the SPP double count, and both are false once it is mended:
 
-- **Most of the first gap was a handicap.** Round 1 set the connector against web search with no code: 137 and 139 against 69, of 145. The hostile reader called that unfair, and it was. Given code, the same model went to 134 of 144.
-- **139 against 134 is a tie.** Web and code missed eight that the connector got. Four of those turn on how we count, not on data only we hold: j28 and j29 (it counted ERCOT projects approved for synchronization, which we leave out), j30 (it counted suspended agreements) and j38 (it left out units out of service). As asked, the questions did not settle it. Allow those four and it has 138.
-- **What the connector alone could do is small:** an ERCOT wind report whose week had left the public page (r26), and our own battery model (r42 to r44).
-- **What it does do:** give a model with no code the same score as one with the web and code, with the table, publisher and license beside each figure.
-- **It never declined on our questions, and its five misses were all the warehouse's own faults**: the double count four times, Labor Day once. It gave all five with confidence.
-- **It is not clearly faster.** The middle page of ten questions took 4.2 to 8.5 minutes with the connector, and 4.4 to 5.7 with web and code.
+- **Item 159** says SPP curtailed the highest share of its wind since 2018 on 1 to 14 December. It is 10.0%, under 2022's 10.5%, and level with 2021's.
+- **Item 114** says SPP held back more wind on 1 to 15 December than on those days in any of 13 years, 2.1 times 2025's. It is 537 GWh, 1.8 times 2025's, and 2021 had 579.
 
-## Why it lost on the outsider's set
+## What the mend gave, and what it did not
 
-27 of the 40 were missed in both runs:
+- **17 of the 22 right answers in the first run used a table the old connector could not read.** It now answers from 566 tables. Before, it listed 164 and refused 39 of those.
+- **Do not say it went from 12 to 22.** The sets are different questions, and web and code also did better on the new one.
+- **It knows when it does not know.** In two runs it gave one wrong answer, and was unsure of it. On the first outside set it gave three wrong in each run.
+- **A few of its right answers are stand-ins,** and it said so. One ranked a coal mine on six months of nine. One worked out a state's emissions from its coal and gas generation, and called itself 45% sure.
+- **It was a little faster:** 4.1 and 3.6 minutes for the middle page of ten, against 6.7 and 4.6 with web and code.
+
+## Why it still loses
+
+18 of the 40 were missed in both runs:
 
 | Why | Questions |
 |---|---|
-| The warehouse holds it, but not where the connector reads | 9 |
-| The warehouse does not hold it | 7 |
-| Held back for a license (New York ISO prices) | 5 |
-| The warehouse is behind the publisher | 5 |
-| Held only in part, so it approximated | 1 |
+| The warehouse does not hold it | 11 |
+| Held back for a license (New York ISO) | 4 |
+| The warehouse is behind the publisher | 1 |
+| The hours are there, but no tool can compare 8,016 of them | 1 |
+| Held only in part | 1 |
 
-The connector lists 164 of the warehouse's 732 tables, and refuses 39 of those for a license. **Loading the tables behind those nine questions is the cheapest gain there is.** It takes five, and nobody has yet tried whether they give the nine answers: ERCOT load by zone, weekly gas storage, reactor status, product spot prices, and delivered fuel cost.
+On the first set, the largest cause was tables we held and did not serve. That is gone. **What is left is mostly data we do not have.** Three publishers account for six of the 11: the Census Bureau's survey of household bills, PJM's market monitor, and EPA's power plant emissions, two each.
 
-This set leans the other way from ours. Its writer and its checker both had the web and code, so every question can be answered that way.
+**This set leans to the web.** Its writers and checkers had the web and code, so every question can be answered that way.
+
+## The two warehouse mends
+
+**1. SPP's curtailment.** We added a column that is already part of another, from 27 October 2022 on. For 2024 the total was 15.65 TWh. It is now 13.06, and SPP's Market Monitor gives 13.03. For 2025 it is 11.60, which is 4.2% under the monitor. We do not know why.
+
+**2. Prices on closed days.** EIA's interface gives a price on days the exchange was shut, and usually repeats the day before. 18 such rows go: 11 for WTI and seven for Henry Hub, Labor Day 2026 among them.
+
+**Pages whose figures change.** All are in review, so no visitor sees a change.
+
+| Page | What moves |
+|---|---|
+| `/curtailment` for SPP, and `/curtailment/where-when` | Every SPP total and share from October 2022. April 2025 goes from 17.8% to 15.5% |
+| `/cost-of-power`, the regions | SPP and the Central region |
+| `/ask`, `/data` | SPP's curtailment, and the 18 price rows |
+| `/ask`, `/grid` and `/research`, stored answers | Three quote the old SPP totals. **No daily step rebuilds them** |
+| `/severance`, `/severance/lease`, `/learn/problems` | Monthly means. September 2026 WTI goes from 97.10 to 97.31 USD |
+| `/board`, `/equities` | The closed days leave the price lines |
+| `/internal/decisions` | Henry Hub's monthly means |
+
+`/cost-of-power/seller` does not move. The exact old and new figures are under the rows in `docs/state/landing_request_window1.md`.
+
+## The page reader
+
+`read_page.py` now keeps a crawl delay that stands above the first user-agent line. It looks for a new host's terms and holds the page until someone has judged them. It refuses 128 hosts before any request, from the lists of chains 975, 996 and 998; 98 of them are closed by their terms.
+
+One gap is left: a delay set for ClaudeBot by name is not read.
 
 ## Ten questions that show the gap best
 
@@ -62,47 +91,29 @@ The gap here is over web search with no code. All ten are from our own 144; the 
 
 Without tools, Claude declined nine and got r35 wrong. r42 is our own model, so nobody else can be expected to match it.
 
-## What changed after the hostile read
-
-He made 13 charges. Two he called fatal: **the keys and the tool are one database, and we wrote the questions from the tables the connector serves.** The first can only be mended by working every key at the publishers. He reworked 63 of our keys from EIA's own interface, and 62 agreed; a second reader did 43 more. The second cannot be mended in our set at all. The outsider's set is the answer to both.
-
-- **Added:** the web-and-code arm; the outsider's 40 questions, with the connector frozen before they were asked and the set's hash committed first; the 43 keys worked from the publishers' own files.
-- **Keys changed, six, each with a second reader** (`docs/benchmark/run/keys_changed.csv`):
-
-| Key | From | To | Why |
-|---|---|---|---|
-| r23 | 630.2 | 527.0 GWh | SPP's double count |
-| r24 | 155.8 | 115.0 GWh | the same |
-| r25 | 10.23 | 8.90% | the same |
-| j40 | 5.51 | 4.89 | the same |
-| j25 | 5.00 | 5.21 USD | Labor Day |
-| j39 | 6.34 | 6.29 | round 1 only: the key used November's list, the question named October's. The question now names November, and the key is 6.34 |
-
-- Two more keys (j21, j22) moved inside their tolerance when they were rebuilt.
-- **Questions:** one dropped (r49), and 23 given new words: 17 before round 2 and nine after it, three of them in both. The nine say what is counted and in whose time zone. For j28, j29, j30 and j38 the words were added **after** web and code had missed them, so its answers stand against the older words.
-- **The connector:** one tool added (`list_values`, with tests), of the eight allowed, and a wrong entity name is now answered with near ones. The tool came from a miss in round 1. So round 2's 139 is a score on questions the connector was tuned on, and 114 of its 144 answers are carried over from round 1.
-- **Of the 43 keys checked at the publishers,** 34 agreed, three did not (r23 to r25), and six could not be reached, since ERCOT's robots file bars the path.
-
 ## What this does not show
 
-- **One model family, asked through this tool.** No other lab's model was run, and Claude was run inside Claude Code, not through the API.
-- **It does not show the ERW is right.** Our own keys come from the ERW. The checks at the publishers found one table wrong, and one repeated price.
-- **Few runs.** Two runs of most arms, one of web search and one of web and code on our own set. The spread seen is not the spread there is.
-- **Every reader started with this project's instructions and list of memories in view,** the outsider who wrote the 40 included. They say what the ERW is; the outsider was told to ignore it. No reader opened the keys: every step was checked by script.
-- **Our questions and keys are public on GitHub,** so any later model may have read them. The outsider's 40 are not: only their counts and hashes are published.
-- **Fewer facts than questions.** Several of our 144 turn on one correction.
+- **One model family, asked through this tool.** No other lab's model was run. The same model wrote the questions, checked them, answered them and marked them, each time as a fresh reader.
+- **It does not show the ERW is right.** Our own keys come from the ERW. A check of 37 of them at the publishers found three wrong, all from the SPP table.
+- **139 against 134 is a tie.** Four of web and code's misses on our own set turn on how we count, which the questions did not say. Allow them and it has 138.
+- **Few runs.** Two runs of most arms. The spread seen is not the spread there is.
+- **Every reader started with this project's instructions and list of memories in view,** the writers of both outside sets included. They were told to ignore them. No reader opened the keys: every step was checked by script.
+- **Our own questions and keys are public on GitHub.** The two outside sets are not: only their counts and hashes are published.
+- **Most of the 566 tables are read from files on the data machine.** A lab that downloads the connector does not have those files, and would not get 22 of 40.
 
-**The sentence that holds:** with the ERW's tools and no code, Claude gets back what the ERW serves nearly every time, with its source; on US energy at large, the open web with code still answers far more.
+**The sentence that holds:** with the ERW's tools and no code, Claude gets back what the ERW serves nearly every time, with its source; on US energy at large it answers about half, and the open web with code answers nearly all.
 
 ## Slips to know about
 
-- **ERCOT's robots file** bars two paths where its price reports sit. Seven of the 15 web-and-code pages name them in their commands, and all but one page went out before the rule was written in, and the second reader made seven listing requests there. The ERW's own ERCOT connectors use those paths too, which already waits for your ruling.
-- **On the outsider's set,** one reader sent one request to a path zenodo.org's robots file disallows, and opened one page of usnuclearpowerplants.com whose robots file may bar it. The set's writer made two or three requests to the Bureau of Labor Statistics' API, whose robots file bars all; nothing from it was kept.
+- **Closed interfaces.** The new set's writers sent about 14 requests to the Bureau of Labor Statistics' interface, whose robots file bars all, and two to a Census Bureau interface whose robots file could not be read. The question built on the first was replaced.
+- **Two web readers** touched closed hosts: one queried DBnomics and took two Ember files in the same commands that read their robots files, and one opened a Substack page. Nothing barred by a robots file was used.
+- **A test run of mine ran two old scripts in `runs/`** that edit a test file when they are loaded. I put the file back, and nothing else had changed.
 
 ## For Samuel's ruling
 
-1. **Fix SPP's curtailment now?** Recommended: yes, before anyone at a lab sees the page. It changes a published series from October 2022 on.
-2. **Load the five tables into the live set?** Recommended: yes, and with them the most used of the other public tables. Then have a new outsider write 40 more. Asking the same 40 again would be marking our own homework: we have now seen where they failed.
-3. **What to show a lab until then?** Recommended: both columns of the first table, never one.
+1. **Which data next?** Recommended: EPA's power plant emissions, the Census Bureau's household bills, and PJM's market monitor, after a reading of each one's terms.
+2. **Ask New York ISO for permission to pass its figures on?** Recommended: yes. It cost four questions here and five on the first set, more than any other license.
+3. **How would a lab get the table files?** Recommended: decide this before sending the brief. Today the connector's full reach exists only on the data machine.
+4. **What to show a lab until then?** Recommended: the whole first table, never one column.
 
-Files: rule `docs/benchmark/run/RULE.md`; results `round1.json`, `round2.json`, `fresh.json`, `cost.json` beside it; preview `site/app/design/labs`; brief `docs/reviews/labs-brief-2026-12-24.md`.
+Files: rule and result `docs/benchmark/run/RULE.md`; counts `round2.json`, `outside2.json`, `fresh.json`, `cost.json` beside it; preview `site/app/design/labs`; brief `docs/reviews/labs-brief-2026-12-24.md`. The review as it stood this morning, with the hostile reader's charges and the six changed keys, is this file at commit `b5aaa14115`.

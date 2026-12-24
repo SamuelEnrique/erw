@@ -1,5 +1,5 @@
 {
- "made_from": "docs/benchmark/run/round2.json and fresh.json",
+ "made_from": "docs/benchmark/run/round2.json, fresh.json and outside2.json",
  "day": "2026-12-24",
  "web_and_code_if_wording_allowed": 138,
  "ours": [
@@ -59,6 +59,44 @@
   }
  ],
  "outside": [
+  {
+   "arm": "Claude with web search and its own code",
+   "run": "run 1",
+   "of": 40,
+   "right": 38,
+   "sure": 0,
+   "unsure": 0,
+   "declined": 2
+  },
+  {
+   "arm": "Claude with web search and its own code",
+   "run": "run 2",
+   "of": 40,
+   "right": 39,
+   "sure": 0,
+   "unsure": 1,
+   "declined": 0
+  },
+  {
+   "arm": "Claude with the ERW's tools only",
+   "run": "run 1",
+   "of": 40,
+   "right": 22,
+   "sure": 0,
+   "unsure": 0,
+   "declined": 18
+  },
+  {
+   "arm": "Claude with the ERW's tools only",
+   "run": "run 2",
+   "of": 40,
+   "right": 20,
+   "sure": 0,
+   "unsure": 1,
+   "declined": 19
+  }
+ ],
+ "seen": [
   {
    "arm": "Claude alone, no tools",
    "run": "",

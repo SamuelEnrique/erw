@@ -2,18 +2,20 @@
 
 Chain 980 parts F and K wrote it on 22 December 2026. Chain 997 asked it for the first time on 24 December.
 
-**What came out** (`run/round2.json`, `run/fresh.json`; the rule is `run/RULE.md`, the reading of it `docs/reviews/review-2026-12-24-labs.md`):
+**What came out** (`run/round2.json`, `run/outside2.json`, `run/fresh.json`; the rule is `run/RULE.md`, the reading of it `docs/reviews/review-2026-12-24-labs.md`):
 
-| What Claude could use | These 144, right | An outsider's 40, right |
-|---|---|---|
-| Nothing | 1 and 1 | 0 |
-| Web search, no code | 71 | not run |
-| Web search and its own code | 134 | 33 and 37 |
-| The ERW connector only | 139 and 139 | 12 and 12 |
+| What Claude could use | These 144, right | Outsiders' new 40, right | An earlier outsider's 40, since seen |
+|---|---|---|---|
+| Nothing | 1 and 1 | not run | 0 |
+| Web search, no code | 71 | not run | not run |
+| Web search and its own code | 134 | 38 and 39 | 33 and 37 |
+| The ERW connector only | 139 and 139 | 22 and 20 | 12 and 12 |
+
+The connector was mended after the earlier 40, then frozen before the new 40 were written. The first column was asked before the mend.
 
 **Never quote the first column alone, and do not read 139 against 134 as a lead:** four of the web's misses turn on how we count, not on data only we hold (`run/RULE.md`).
 
-**Why the first column is ours.** These questions were written from the tables the connector serves, and their keys come from the same rows. The outsider's questions were not, and are kept private.
+**Why the first column is ours.** These questions were written from the tables the connector serves, and their keys come from the same rows. The outsiders' questions were not, and are kept private.
 
 **What it is for.** Ask's evaluation (`docs/reviews/ask-eval-2026-11-13.md`) has 134 questions, 80 of them with a keyed figure. These 144 are the harder half: a model working from memory should fail most of them. They measure how reliably a model gets back what the ERW holds, not whether the ERW is right.
 

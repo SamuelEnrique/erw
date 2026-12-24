@@ -7,12 +7,12 @@ import { ArmBars, wrong, type Run } from "./ArmBars";
 
 // Chain 997 (session 41009), part F: a preview for the owner, not a page of the site. It has no entry in lib/release.ts, so
 // a visitor sees the in-review page. Every figure comes from data/labs.json, which docs/benchmark/run/page_data.py writes
-// from the round files; none is typed here. The 40 questions of the outside set are kept private: only their counts are shown.
+// from the round files; none is typed here. The questions of both outside sets are kept private: only their counts are shown.
 export const metadata: Metadata = { title: "What a model gets right about US energy", robots: { index: false, follow: false } };
 
 const SAID = [["web", "Web search"], ["code", "Web and code"], ["erw", "ERW's tools"]] as const;
 type Said = { mark: string; value: string | number | null; chance: number | null };
-const ours = data.ours as Run[], outside = data.outside as Run[];
+const ours = data.ours as Run[], outside = data.outside as Run[], seen = data.seen as Run[];
 const of = (rows: Run[], arm: string) => rows.filter((r) => r.arm === arm);
 const ERW = "Claude with the ERW's tools only", CODE = "Claude with web search and its own code";
 const rights = (rows: Run[]) => { const v = [...new Set(rows.map((r) => r.right))].sort((a, b) => a - b); return v.length > 1 ? `${v[0]} and ${v[v.length - 1]}` : `${v[0]}`; };
@@ -39,7 +39,8 @@ export default function Labs() {
       <div className="mx-auto max-w-[1040px]">
         <h1 className="mb-3 text-3xl">What a model gets right about US energy</h1>
         <p className="mb-2 max-w-[68ch] text-base">On questions written from the ERW&apos;s own tables, Claude with the ERW&apos;s tools got {rights(of(ours, ERW))} of {n} right. With the open web and its own code it got {rights(of(ours, CODE))}, or {data.web_and_code_if_wording_allowed} if four answers that count differently are allowed: a tie.</p>
-        <p className="mb-8 max-w-[68ch] text-base">On {m} questions an outsider wrote from publishers&apos; files, the ERW&apos;s tools fall far behind: {rights(of(outside, ERW))} right, against {rights(of(outside, CODE))} with the web and code.</p>
+        <p className="mb-2 max-w-[68ch] text-base">On {m} questions an outsider wrote from publishers&apos; files, the ERW&apos;s tools fall far behind: {rights(of(outside, ERW))} right, against {rights(of(outside, CODE))} with the web and code.</p>
+        <p className="mb-8 max-w-[68ch] text-sm text-muted">An earlier outsider&apos;s {seen[0].of} gave {rights(of(seen, ERW))} against {rights(of(seen, CODE))}. The tools were mended after it, so it is no longer a fair test, and it stands apart in the figures below.</p>
 
         <figure className="m-0">
           <figcaption><h2 className="mb-1 text-xl">How many questions Claude got right, by what it could use</h2></figcaption>
@@ -55,7 +56,7 @@ export default function Labs() {
           <Fold label="The figures behind the bars">
             <CostTable caption="Right, wrong and declined by run" fmt={(v) => String(v)}
               columns={[{ key: "arm", label: "What Claude could use" }, { key: "set", label: "Questions" }, { key: "right", label: "Right", numeric: true }, { key: "wrong", label: "Wrong", numeric: true }, { key: "sure", label: "Of those, sure of it", numeric: true }, { key: "declined", label: "Declined", numeric: true }]}
-              rows={[...ours.map((r) => ({ r, set: `Our own ${n}` })), ...outside.map((r) => ({ r, set: `The outsider's ${m}` }))].map(({ r, set }) => ({ key: set + r.arm + r.run, cells: { arm: r.run ? `${r.arm}, ${r.run}` : r.arm, set, right: r.right, wrong: wrong(r), sure: r.sure, declined: r.declined } }))}
+              rows={[...ours.map((r) => ({ r, set: `Our own ${n}` })), ...outside.map((r) => ({ r, set: `The outsider's ${m}` })), ...seen.map((r) => ({ r, set: `The earlier ${seen[0].of}, since seen` }))].map(({ r, set }) => ({ key: set + r.arm + r.run, cells: { arm: r.run ? `${r.arm}, ${r.run}` : r.arm, set, right: r.right, wrong: wrong(r), sure: r.sure, declined: r.declined } }))}
               source="Sure of it: the reader put its own chance of being right at 50% or more." />
           </Fold>
         </div>
