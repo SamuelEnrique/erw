@@ -6,7 +6,7 @@ lab-desktop, window 3. Branch `wip/c997-labs` from `wip/c980-map-load`. Lands no
 
 - **A, done.** Round 1, 145 questions (`docs/benchmark/run/round1.json`, rule in `RULE.md`). Right, by the mended keys: no tools 1 and 1; web search 69; connector 137 and 139.
 - **B, done.** Every miss of the connector explained: j30 (no tool listed how a column is spelled: `list_values` added), r42 (the question fitted two battery schedules: reworded), j25 (the warehouse repeats a price on Labor Day: key mended, row not mended here), j39 (the question named October's list, the table holds November's: reworded). `keys_changed.csv` has both keys.
-- **C, under way.** The hostile reader's thirteen charges are answered in `RULE.md`, changes 3 to 7. Running: a web-and-code arm over the 144 questions, the connector again on the 30 questions whose words or key moved, a second reader working 43 keys from the publishers' files, and a fresh set of 40 questions written by a reader kept from the ERW.
+- **C, nearly done.** The hostile reader's thirteen charges are answered in `RULE.md`, changes 3 to 7. Round 2, 144 questions (`round2.json`). Right: no tools 1 and 1; web search 71; **web and code 134**; connector 139 and 139. The connector's five misses are all the warehouse's own faults. Running: the fresh set of 40 questions written by a reader kept from the ERW.
 - **D, E, F:** not begun.
 
 ## If this window stops here

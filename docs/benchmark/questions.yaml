@@ -382,7 +382,7 @@ questions:
 - id: r28
   group: recent
   asker: trader
-  question: "On 10 December 2026, what was the ratio of ERCOT's wind generation to its solar generation?"
+  question: "On 10 December 2026 (Central time), what was the ratio of ERCOT's wind generation to its solar generation?"
   expected: [1.14284]
   text: []
   unit: "ratio"
@@ -424,7 +424,7 @@ questions:
 - id: r31
   group: recent
   asker: investor
-  question: "What was the most energy ERCOT's batteries discharged in one day from 1 to 17 December 2026, in gigawatt-hours?"
+  question: "What was the most energy ERCOT's batteries discharged in one day (Central time) from 1 to 17 December 2026, in gigawatt-hours?"
   expected: [40.652]
   text: []
   unit: "GWh"
@@ -438,7 +438,7 @@ questions:
 - id: r32
   group: recent
   asker: investor
-  question: "Over 1 to 17 December 2026, what was the ratio of the energy batteries discharged in California (CAISO's own battery total, hybrid plants included) to that in ERCOT (EIA's hourly grid data)?"
+  question: "Over 1 to 17 December 2026, what was the ratio of the energy batteries discharged in California (CAISO's own battery total, hybrid plants included) to that in ERCOT (EIA's hourly grid data), each grid by its own local days?"
   expected: [1.8655]
   text: []
   unit: "ratio"
@@ -507,7 +507,7 @@ questions:
 - id: r37
   group: recent
   asker: lab energy team
-  question: "By what percentage did the carbon intensity of generation in the Lower 48 differ in November 2026 from November 2025?"
+  question: "By what percentage did the carbon intensity of generation in the Lower 48 differ in November 2026 from November 2025 (months in UTC)?"
   expected: [-3.7592]
   text: []
   unit: "pct"
@@ -731,7 +731,7 @@ questions:
 - id: j04
   group: join
   asker: investor
-  question: "How many full cycles a day did ERCOT's battery fleet average in November 2026, measuring discharge against the fleet's energy capacity on EIA's October 2026 list of operating generators, units out of service included?"
+  question: "How many full cycles a day did ERCOT's battery fleet average in November 2026 (Central time), measuring discharge against the fleet's energy capacity on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [0.731349]
   text: []
   unit: "cycles/day"
@@ -1095,7 +1095,7 @@ questions:
 - id: j30
   group: join
   asker: developer
-  question: "The projects active in the Southwest Power Pool's queue on 21 December 2026 with wind as their only fuel equal what percentage of the nameplate wind capacity EIA lists there as operating (status OP)?"
+  question: "The projects active in the Southwest Power Pool's queue on 21 December 2026 with wind as their only fuel, suspended agreements left out, equal what percentage of the nameplate wind capacity EIA lists there as operating (status OP)?"
   expected: [62.8334]
   text: []
   unit: "pct"
@@ -1207,7 +1207,7 @@ questions:
 - id: j38
   group: join
   asker: investor
-  question: "The batteries on New York's grid (NYISO), operating, planned and under construction, would, all together at nameplate power, supply what percentage of the state grid's highest hour of demand from 13 to 19 December 2026 (Eastern time)?"
+  question: "The batteries on New York's grid (NYISO), operating (units out of service included), planned and under construction, would, all together at nameplate power, supply what percentage of the state grid's highest hour of demand from 13 to 19 December 2026 (Eastern time)?"
   expected: [5.31023]
   text: []
   unit: "pct"

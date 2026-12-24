@@ -70,3 +70,10 @@ A hostile reader, an evaluation researcher's part played by a fresh subagent, re
 What cannot be mended here: every reader is a subagent of Claude Code, so it starts with this project's instructions and the list of its memory in view (no key is in either). The bare API would be cleaner, and was not used because this work had no budget for it.
 
 **The scorer** had a fault until 24 December, 09:46 UTC: it read the second marker's file among the first markers'. No mark was changed by it; the list of differences was hidden.
+
+## Round 2, as it was made (24 December)
+
+- **30 questions were asked again of no tools (twice), web search (once) and the connector (twice):** every one whose words or key moved after round 1, and those near them. The other 114 answers of these arms are carried over from round 1 with the mark they had. Web and code answered all 144, once.
+- **Four questions whose key alone moved were not asked again** (r23, r24, r25, j40): the answers of round 1 stand and are marked by the mended key.
+- **A second reader worked 43 keys at the publishers.** 34 agreed, 3 did not (the curtailment double count, which also moved j40), 6 could not be reached under ERCOT's robots file (r26, r45, r46, j28, j29, j31).
+- **Seven questions got a few words more after round 2** (r28, r31, r32, r37, j04, j30, j38: the time zone, and what is counted). No key moved. The answers in `round2.json` are to the words before.
