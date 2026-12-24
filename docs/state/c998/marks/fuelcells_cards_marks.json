@@ -1,0 +1,54 @@
+{
+ "by": "second reader, aipower fuelcells",
+ "day": "2026-12-24",
+ "marks": {
+  "k2.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "wrong",
+   "why": "The list is short: Reverion's own team page (reverion.com/en/team/) names five co-founders: Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki."
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "wrong",
+   "why": "The page gives only the dateline of a release, not a head office; The Engine, where the company is a resident, gives its headquarters as Southborough, Massachusetts (engine.xyz/resident-companies/teragen-energy)."
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

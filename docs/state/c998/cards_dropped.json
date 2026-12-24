@@ -1,0 +1,62 @@
+[
+ {
+  "claim": "Mainspring Energy: the problem it says it solves: Data centers wait years for grid connections and substation upgrades before they can add capacity.",
+  "url": "https://www.mainspringenergy.com/solutions/data-center",
+  "mark": "wrong",
+  "why": "The page says \"without waiting for delayed grid interconnections or substation upgrades\" and that its own units are commissioned \"in months, not years\"; it does not say data centers wait years for the grid. Say \"delayed\" instead of \"years\"."
+ },
+ {
+  "claim": "Mainspring Energy: what it sells or builds: Factory-built linear generators that switch among fuels and scale from 250 kW to more than 100 MW.",
+  "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+  "mark": "wrong",
+  "why": "The fuel switching and 250 kW to 100+ MW stand, but the cited page does not say \"factory-built\" (it says \"easily manufacturable\"); https://www.mainspringenergy.com/solutions/data-center does. Drop the word or cite that page."
+ },
+ {
+  "claim": "Teragen Energy: where its head office is: Boston, Massachusetts (the place its release is dated from)",
+  "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+  "mark": "wrong",
+  "why": "The page gives only the dateline of a release, not a head office; The Engine, where the company is a resident, gives its headquarters as Southborough, Massachusetts (engine.xyz/resident-companies/teragen-energy)."
+ },
+ {
+  "claim": "Reverion: its founders: Stephan Herrmann and Felix Fischer (each named as co-founder; the page does not say whether there are others)",
+  "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+  "mark": "wrong",
+  "why": "The list is short: Reverion's own team page (reverion.com/en/team/) names five co-founders: Stephan Herrmann, Felix Fischer, Jeremias Weinrich, Maximilian Hauck and Luis Poblotzki."
+ },
+ {
+  "claim": "Skeleton Technologies: its founders: Taavi Madiberk, co-founder; the page names no other",
+  "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+  "mark": "wrong",
+  "why": "Incomplete: Skeleton's own page skeletontech.com/about names a second co-founder, Oliver Ahlberg (Chairman of the Board, Co-Founder), beside Taavi Madiberk."
+ },
+ {
+  "claim": "Verse: the year it was founded: 2023",
+  "url": "https://www.bvp.com/companies/verse",
+  "mark": "wrong",
+  "why": "The sources disagree: Bessemer's portfolio page says 2023, but energydigital.com's report of the June 2026 round says Verse was founded in 2022 by Penfold and Madaeni, so the year is not settled."
+ },
+ {
+  "claim": "Radiant: what it sells or builds: Kaleidos, a 1 MW reactor built and fueled in a factory and carried to the customer",
+  "url": "https://www.radiantnuclear.com/careers",
+  "mark": "wrong",
+  "why": "The careers page says factory-built and transportable, and that Radiant manages fueling; it does not say the reactor is fueled in a factory. Radiant's release of 19 November 2026 (radiant-expands-manufacturing) does say it: true, but cite that page."
+ },
+ {
+  "claim": "Last Energy: how many people work there: 70 full-time staff at the date shown, the last count found (as of 2024-08-29)",
+  "url": "https://www.lastenergy.com/news-press/last-energy-announces-40m-series-b-accelerates-deployment-of-first-microreactor",
+  "mark": "wrong",
+  "why": "The page gives 70 full-time staff on 29 August 2024 and nothing about today; it is 28 months old and from before the $100 million Series C. No later count was found on the company's pages."
+ },
+ {
+  "claim": "Blue Energy: what it sells or builds: Plants prefabricated in existing yards that run first on gas and later on 300 MW reactors, offered with initial power in 48 months or less; the first is about 2.5 GW",
+  "url": "https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years",
+  "mark": "wrong",
+  "why": "The cited page says prefabricated offsite and delivered by barge; it does not say existing yards. Blue Energy's approach page and its April 2026 release do say it (existing shipyards and fab yards): true, but cite one of them or say offsite."
+ },
+ {
+  "claim": "TerraPower: the money it says it has raised: Its latest round with an amount, USD 650 million; Korea Hydro & Nuclear Power invested later, amount not given (as of 2025-06-18)",
+  "url": "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+  "mark": "wrong",
+  "why": "The cited page of June 2025 holds the $650 million but nothing on Korea Hydro & Nuclear Power, and KHNP's money came through SK's earlier $250 million investment, not as a later sum of its own as the cell suggests."
+ }
+]

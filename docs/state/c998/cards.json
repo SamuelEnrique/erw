@@ -1,0 +1,2120 @@
+{
+ "cards": [
+  {
+   "name": "Arbor Energy",
+   "part": "On-site gas generation",
+   "not_given": {
+    "raised": "arbor.co cannot be read; the investors' pages (Lowercarbon, Voyager, Gigascale) give no amount",
+    "people": "arbor.co cannot be read",
+    "founded": "two investors disagree: Lowercarbon's page says 2021, Voyager's says 2022"
+   },
+   "problem": {
+    "value": "Data centers need more power than the grid can cleanly deliver, and gas turbines are back-ordered for years.",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "In the sprint to scale AI, data centers are guzzling more power than the grid can cleanly deliver. ... these plants rely on turbines that are already back-ordered for years.",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "3D-printed turbines, drawn from rocket engines, that burn natural gas with oxygen and hold back the carbon dioxide.",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "Their next-gen system burns natural gas with supercritical oxygen ... Arbor's team of ex-SpaceX turbomachinery and propulsion engineers are bringing techniques from the cutting-edge of rocket design ... manufacturing 3D-printed oxy-combustion turbines",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Brad Hartwig",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "BRAD HARTWIG CEO & FOUNDER",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "El Segundo, California",
+    "url": "https://lowercarbon.com/company/arbor/",
+    "said": "HQ: El Segundo, CA",
+    "publisher": "Lowercarbon Capital, an investor in Arbor",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Boom Supersonic",
+   "part": "On-site gas generation",
+   "not_given": {
+    "people": "company, newsroom and press kit pages; only the 500 jobs its factory is to create are counted"
+   },
+   "problem": {
+    "value": "AI data centers cannot get electricity fast enough, and the usual jet-derived turbines are sold out and lose power in the heat.",
+    "url": "https://boomsupersonic.com/news/ai-needs-more-power",
+    "said": "GPU racks are idling because they can't get power. ... The \"blade servers\" of the energy world are old tech and they're sold out. ... These turbines begin losing power at about 50°F and by the time it's 110°",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Superpower, a 42 MW natural gas turbine on trailers, meant to go from delivery to power in days; first deliveries are planned for 2027.",
+    "url": "https://boomsupersonic.com/superpower",
+    "said": "Superpower: 42 MW. On a trailer. ... Superpower goes from delivery to power in days. ... 2027 First customer deliveries",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Blake Scholl",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "said Blake Scholl, founder and CEO of Boom Supersonic",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 300 million Series B, led by Darsana Capital Partners",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "The company also closed a $300 million funding round led by Darsana Capital Partners, with participation from Altimeter Capital, ARK Invest, Bessemer Venture Partners, Robinhood Ventures and Y Combinator. ... The Series B funding round, led by Darsana Capital",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-12-09"
+   },
+   "founded": {
+    "value": "2014",
+    "url": "https://boomsupersonic.com/press-release/superpower-superfactory",
+    "said": "Founded in 2014, Boom is based in Denver",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Denver, Colorado",
+    "url": "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers",
+    "said": "Founded in 2014, Boom is based in Denver, Colorado.",
+    "publisher": "Boom Supersonic",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Mainspring Energy",
+   "part": "On-site gas generation",
+   "not_given": {
+    "people": "home, about or company, newsroom and careers pages"
+   },
+   "founders": {
+    "value": "Shannon Miller; Adam Simpson",
+    "url": "https://www.mainspringenergy.com/company",
+    "said": "Shannon Miller President & Founder ... Adam Simpson Chief Commercial Officer & Founder",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "In total, more than USD 800 million",
+    "url": "https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board",
+    "said": "With this latest round of financing, Mainspring has secured more than $800 million in financing",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-04-14"
+   },
+   "founded": {
+    "value": "2010",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-appoints-tom-linebarger-ceo-shannon-miller-president",
+    "said": "since co-founding the company in 2010",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Menlo Park, California",
+    "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+    "said": "MENLO PARK, Calif. - Oct. 13, 2026 - Mainspring Energy, Inc.",
+    "publisher": "Mainspring Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "VoltaGrid",
+   "part": "On-site gas generation",
+   "not_given": {
+    "people": "team, directors, careers and news pages; only Propell's own staff is counted"
+   },
+   "problem": {
+    "value": "Data centers wait for a grid connection, or are built in phases, and need firm power before the grid can give it.",
+    "url": "https://voltagrid.com/data-centers",
+    "said": "For data centers facing phased expansion, waiting for grid connections, or requiring a permanent on-site solution, VoltaGrid's natural gas-powered microgrids deliver consistent firm energy.",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Natural gas engines packaged into 25 MW units and run at the data center as its own power supply.",
+    "url": "https://voltagrid.com/voltagrid-orders1-5-gw-for-behind-the-meter-power-generation-from-innio",
+    "said": "The J624 series is integrated into VoltaGrid's proprietary QPac™ platform. The engines are packaged into 25 MW units, enabling rapid, scalable deployment for data center customers across the United States.",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Nathan Ough",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Nathan Ough, Founder and Chief Executive Officer of VoltaGrid",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 1.0 billion from Blackstone funds and Halliburton, signed and not yet closed on that day, of which USD 775 million is new capital",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "VoltaGrid today announced that it has signed agreements for a $1.0 billion strategic equity investment from funds managed by Blackstone Tactical Opportunities (\"Blackstone\" or \"Tac Opps\") and Halliburton Company. The investment is composed of a $775 million primary capital raise and a $225 million secondary purchase from existing investors. ... Both transactions are subject to customary closing conditions",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-11"
+   },
+   "founded": {
+    "value": "2020",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Founded in 2020 and headquartered in Houston, Texas",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Houston, Texas",
+    "url": "https://voltagrid.com/voltagrid-announces-1-billion-strategic-equity-investment-from-blackstone-and-halliburton-to-fund-growth-and-acquisition-of-propell",
+    "said": "Founded in 2020 and headquartered in Houston, Texas",
+    "publisher": "VoltaGrid",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Reverion",
+   "part": "Fuel cells",
+   "not_given": {},
+   "problem": {
+    "value": "Datacenters wait long for a grid connection and meet growing public objection to their effect on the environment.",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Energy-intensive data centers are facing severe grid connection delays and mounting public pushback over environmental impacts.",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Solid oxide power plants of 500 kW a unit that turn gas into power at 74.2 percent efficiency by its own measure, and can run in reverse to store power as gas.",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Operating at a world-record electrical efficiency of 74.2% ... The same system runs in reverse: in electrolysis mode, it converts surplus electricity into storable gases ... output per unit upgraded to 500 kW",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 175 million, the latest round (Series B); no total is given",
+    "url": "https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/",
+    "said": "Led by deeptech and climate fund Kembara, the company has closed a Series B of $175 million. ... Allianz, KfW Capital, Aurum Impact and Carbon Equity are joining as new investors, alongside existing backers Extantia, Energy Impact Partners, UVC Partners, European Innovation Council Fund (EIC Fund), alfa8 and Possible Ventures.",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-29"
+   },
+   "people": {
+    "value": "around 250",
+    "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+    "said": "the company employs around 250 people",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   },
+   "founded": {
+    "value": "2022",
+    "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+    "said": "Founded in 2022",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Eresing, near Munich, Germany",
+    "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+    "said": "based in Eresing near Munich",
+    "publisher": "Reverion",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Teragen Energy",
+   "part": "Fuel cells",
+   "not_given": {
+    "people": "its home, about, careers and news pages, and its investor's page",
+    "founded": "its home, about, careers and news pages, and its investor's page"
+   },
+   "problem": {
+    "value": "Power made at the site today costs a lot, pollutes, takes much room and bends little to demand.",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "Unfortunately, today's onsite power solutions come with high costs, high emissions, large footprints, and limited flexibility.",
+    "publisher": "Energy Capital Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Modular solid oxide fuel cells of a new design from Berkeley Lab, now at the prototype stage, for datacenters, industrial sites and utilities.",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "building modular power solutions for data centers, industrial sites, and utilities ... This funding will advance Teragen Energy's fuel cell technology from prototypes toward its first commercial pilot projects. ... a novel solid oxide fuel cell architecture, co-invented by CEO Dr. Ruofan Wang at Berkeley Lab",
+    "publisher": "Energy Capital Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Ruofan Wang, Joshua Persky and Emerson Reiter (each named as co-founder)",
+    "url": "https://www.teragenenergy.com/about",
+    "said": "Ruofan Wang, PhD CEO and Co-Founder ... Joshua Persky CTO and Co-Founder ... Emerson Reiter CCO and Co-Founder",
+    "publisher": "Teragen Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 6 million, the latest round (pre-seed); no total is given",
+    "url": "https://www.energycapitalventures.com/post/teragen-energy-raises-oversubscribed-6m-pre-seed-round-to-power-todays-frontier-industries",
+    "said": "Teragen Energy, an advanced fuel cell company building modular power solutions for data centers, industrial sites, and utilities, today announced the close of an oversubscribed $6 million pre-seed funding round. The round was co-led by BEVC and Energy Capital Ventures®, with participation from AP Ventures, AIC Ventures, Massachusetts Clean Energy Center (MassCEC), and UntroD Capital Asia.",
+    "publisher": "Energy Capital Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower fuelcells",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-26"
+   }
+  },
+  {
+   "name": "Amperesand",
+   "part": "Batteries at the site",
+   "not_given": {
+    "founders": "its about page names its leaders and no founder",
+    "people": "its about, careers and news pages",
+    "founded": "its about and news pages",
+    "place": "its careers page lists Sunnyvale, San Francisco, Singapore and Reno and names no head office"
+   },
+   "problem": {
+    "value": "Usual medium-voltage equipment comes as dozens of parts from separate makers on separate timelines, and every month of delay leaves capacity unused.",
+    "url": "https://www.amperesand.io",
+    "said": "Every month of delay is millions in stranded capacity ... Traditional medium voltage power delivery means dozens of components, from separate vendors, on separate timelines, requiring separate integration.",
+    "publisher": "Amperesand",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "A factory-built solid-state transformer for AI datacenters that the firm says brings power 5 times faster in half the space.",
+    "url": "https://www.amperesand.io",
+    "said": "Amperesand gets your power online 5x faster, in 50% less space, with 24/7 uptime. ... Factory-built product consolidates multiple electrical infrastructure components",
+    "publisher": "Amperesand",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Total: more than USD 100 million",
+    "url": "https://www.amperesand.io/about",
+    "said": ">$100M in total funding",
+    "publisher": "Amperesand",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   }
+  },
+  {
+   "name": "Critical Loop",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "its team, about and news pages",
+    "founded": "its team, about and news pages",
+    "place": "its releases are sent from Los Angeles and Long Beach, but no page read says where the head office is"
+   },
+   "problem": {
+    "value": "Businesses wait years for grid upgrades before they can connect or grow.",
+    "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+    "said": "Businesses and utilities across the United States routinely wait for years for permanent grid infrastructure upgrades before they can connect or expand.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Movable 1 MW battery systems with generation and control software that bridge a site until its grid upgrade.",
+    "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+    "said": "Critical Loop’s CLB-5100 is a scalable, integrated 1 MW battery system that can connect to on-site generation, existing grid infrastructure, and emerging sources of distributed generation. The system can also be moved to wherever grid capacity is constrained, allowing utilities to connect customers while permanent upgrades proceed in the background.",
+    "publisher": "Critical Loop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Bala Ramamurthy, Andrew Grinalds and Lydia Maher",
+    "url": "https://www.criticalloop.com/team",
+    "said": "Bala Ramamurthy Chief Executive Officer & Co-Founder ... Andrew Grinalds Chief Operating Officer & Co-Founder ... Lydia Maher Co-Founder",
+    "publisher": "Critical Loop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Total: USD 49 million of equity and debt, of which a USD 26 million Series A",
+    "url": "https://www.criticalloop.com/news/blog/critical-loop-raises-26m-series-a-to-accelerate-grid-interconnection",
+    "said": "today announced a $26 million Series A round led by Conifer Infrastructure Partners and Hanover, with participation from Better Ventures, Climate Capital, Adapt Nation Capital, and Cyrus Ventures. The raise brings total committed equity and debt funding to date for the company to $49 million",
+    "publisher": "Critical Loop",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-04-13"
+   }
+  },
+  {
+   "name": "DG Matrix",
+   "part": "Batteries at the site",
+   "not_given": {},
+   "problem": {
+    "value": "Utilities and transformers take years, while AI datacenters want power in weeks.",
+    "url": "https://www.dgmatrix.com/about",
+    "said": "Utilities face multi-year delays, transformers take years to procure, and AI data centers, commercial and industrial (C&I) sites, and EV fleets require power delivery measured in weeks, not decades.",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "A solid-state transformer that joins grid, on-site generation, storage and computing load in one unit.",
+    "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+    "said": "converts, routes and controls every electron, between the grid, on-site generation, storage and compute loads through a single, software-defined stage.",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Haroon Inam and Subhashish Bhattacharya",
+    "url": "https://www.dgmatrix.com/about",
+    "said": "Haroon Inam Co-Founder & Chief Executive Officer ... Dr. Subhashish Bhattacharya Co-Founder & Chief Technology Officer",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Total: over USD 100 million, of which a USD 60 million Series A",
+    "url": "https://www.dgmatrix.com/news-and-media/page/3",
+    "said": "DG Matrix closed a $60 million Series A the same month, led by Engine Ventures with participation from Mitsubishi Heavy Industries, ABB, and others, bringing total capital raised to over $100 million.",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-02"
+   },
+   "people": {
+    "value": "More than 250 engineers; the whole staff is not given",
+    "url": "https://www.dgmatrix.com/about",
+    "said": "250+ engineers across power electronics, software, controls, thermal, systems, and manufacturing",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://www.dgmatrix.com/news-and-media/press-release/dg-matrix-unveils-interport-360-sst-and-interport-os-for-ai-factories-based-on-nvidia-mgx/1240",
+    "said": "Since the company’s founding in 2023, DG Matrix has worked closely with NVIDIA",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Raleigh",
+    "url": "https://www.dgmatrix.com/",
+    "said": "goes inside our Raleigh HQ to meet the team building the power fabric for the Intelligence Age",
+    "publisher": "DG Matrix",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Emerald AI",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "its company, careers and news pages",
+    "founded": "its company and news pages",
+    "place": "its releases are sent from Washington, D.C., but no page read says where the head office is"
+   },
+   "problem": {
+    "value": "Data centers are treated as loads that never bend, so they wait for new grid equipment that can take a decade or more.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "Rather than treating data centers as inflexible consumers of electricity, Emerald AI transforms them into intelligent, responsive assets ... Building new grid infrastructure can take a decade or more",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Emerald Conductor, software that shifts AI computing and on-site energy to hold down a data center's draw when the grid is stressed.",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "The Emerald Conductor software platform dynamically orchestrates AI computational workloads and onsite energy resources to control a facility's power draw when the grid is stressed",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Varun Sivaram",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "said Emerald AI Founder and CEO Dr. Varun Sivaram.",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 150 million in its latest round, a Series A",
+    "url": "https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a",
+    "said": "today announced it has raised $150 million in an oversubscribed Series A financing at a valuation of $1.05 billion. The round was co-led by Energize Capital and DCVC",
+    "publisher": "Emerald AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-25"
+   }
+  },
+  {
+   "name": "Form Energy",
+   "part": "Batteries at the site",
+   "not_given": {
+    "raised": "only the press tells of an August 2026 round; formenergy.com refuses the reader",
+    "people": "formenergy.com refuses the reader",
+    "founded": "formenergy.com refuses the reader",
+    "place": "formenergy.com refuses the reader; Crusoe's page names its factory in Weirton, West Virginia, not its head office"
+   },
+   "problem": {
+    "value": "Datacenters need firm power without leaning on a short grid.",
+    "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+    "said": "where power is developed and secured alongside compute to accelerate deployment and reduce reliance on constrained grid capacity. ... delivering the firm, reliable power needed to support the next generation of AI infrastructure.",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Iron-air batteries that discharge for up to 100 hours, made in Weirton, West Virginia.",
+    "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+    "said": "All battery systems will be manufactured at Form Energy’s Form Factory 1 in Weirton, West Virginia ... discharge energy for up to 100 hours",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Mateo Jaramillo, co-founder; the page names no other",
+    "url": "https://www.crusoe.ai/resources/newsroom/form-energy-crusoe-announce-agreement-for-12-gigawatt-hours-of-iron-air-batteries-for-ai-data-centers",
+    "said": "Mateo Jaramillo, Co-founder and CEO of Form Energy.",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Heron Power",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "its site and news pages",
+    "founded": "its site and news pages, and a16z's page on the round",
+    "place": "its releases are sent from Scotts Valley, California, but no page read says where the head office is"
+   },
+   "problem": {
+    "value": "Datacenter builders are held up by scarce power and electrical equipment, long deployment times and cost.",
+    "url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+    "said": "customers face growing constraints related to power availability, electrical equipment, deployment timelines and cost.",
+    "publisher": "Heron Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "A 5 MW power conversion unit that takes medium-voltage grid power to the racks without a separate medium-voltage transformer.",
+    "url": "https://heronpower.com/solution/data-centers",
+    "said": "Heron Link is a 5 megawatt medium-voltage power conversion system for every data center use case, with no MV transformers required.",
+    "publisher": "Heron Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Drew Baglino",
+    "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+    "said": "said Drew Baglino, CEO and Founder of Heron Power.",
+    "publisher": "Heron Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest rounds: USD 140 million Series B in February 2026, then a USD 60 million credit facility",
+    "url": "https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board",
+    "said": "today announced a $60 million credit facility provided by J.P. Morgan and TriplePoint Capital ... The facility follows the $140 million Series B Heron closed in February 2026, co-led by Andreessen Horowitz's American Dynamism Fund and Breakthrough Energy Ventures.",
+    "publisher": "Heron Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-10"
+   }
+  },
+  {
+   "name": "ON.energy",
+   "part": "Batteries at the site",
+   "not_given": {
+    "raised": "its financing and press pages give project finance only, no equity raised",
+    "people": "its home, team and careers pages",
+    "founded": "its home, team and press pages",
+    "place": "its releases are sent from Miami, but no page read says where the head office is"
+   },
+   "problem": {
+    "value": "AI datacenters swing between high and low power use up to thousands of times a day, which strains the grid that feeds them.",
+    "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+    "said": "a large AI training facility may produce load patterns unlike traditional facilities, switching between high and low power use, with variability occurring hundreds to thousands of times a day.",
+    "publisher": "ON.energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "A medium-voltage battery backup system that sits between the power source and the datacenter.",
+    "url": "https://www.on.energy/press/crusoe-and-on-energy-to-deploy-5-gw-of-ai-upstm-at-multiple-hyperscale-campuses",
+    "said": "ON.energy’s AI UPS™ is a patented, medium-voltage uninterruptible power system that sits inline between power sources and AI data centers.",
+    "publisher": "ON.energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Alan Cooper and Ricardo De Azevedo, co-founders; David Fernandes, founding partner",
+    "url": "https://www.on.energy/team",
+    "said": "Alan Cooper CEO & Co-Founder Ricardo De Azevedo CTO & Co-Founder David Fernandes CIO & Founding Partner",
+    "publisher": "ON.energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Peak Energy",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "its about, careers and news pages"
+   },
+   "problem": {
+    "value": "Datacenters add to electricity demand, and buyers want more and better storage.",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "\"Customers are telling us they need a lot more energy storage, and they need better options,\" ... \"That's especially true as data centers drive a new wave of electricity demand.",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Sodium-ion battery systems that need no active cooling, sold for the grid; a datacenter pilot is planned.",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "the leading developer of passively cooled sodium-ion energy storage systems for the grid ... support a pilot project demonstrating the long-term economic benefits of Peak's technology for data centers.",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Landon Mossburg and Liam O'Connor",
+    "url": "https://peakenergy.com/company/about",
+    "said": "Landon is Co-Founder and CEO of Peak ... About Liam O'Connor Chief Operations Officer Liam is Co-Founder and COO of Peak.",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 157 million Series B, of which USD 132 million is equity and USD 25 million debt",
+    "url": "https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million",
+    "said": "today announced it has expanded its Series B financing to $157 million, including $132 million in equity financing and a $25 million debt facility from HSBC. ... led by General Motors Ventures with participation from Maverick Silicon, Infinite Capital, Eclipse, Xora Innovation and LG Technology Ventures.",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-24"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://peakenergy.com/company/about",
+    "said": "06/2023 Peak Energy is Founded by Industry Veterans from Tesla, Enovix & Northvolt",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Burlingame, California",
+    "url": "https://peakenergy.com/news/latest/gigafactory-announcement",
+    "said": "Burlingame, where it is headquartered",
+    "publisher": "Peak Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Redwood Materials",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "its news, about and careers pages give no count for the whole firm",
+    "place": "its about page names campuses in Nevada and the Carolinas and no head office"
+   },
+   "problem": {
+    "value": "Datacenters need power now, and a new grid connection can take two to four years.",
+    "url": "https://www.redwoodmaterials.com/news/how-redwood-is-delivering-energy-faster-and-cheaper/",
+    "said": "Data centers need a lot of power, and they need it now. The grid can't add capacity fast enough, and just getting a new grid connection can take two to four years.",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Storage built from used electric car batteries: 12 MW and 63 MWh with solar, built in under four months, runs Crusoe's modular data centers.",
+    "url": "https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/",
+    "said": "We built it in under four months, and it runs on hardware and software we developed in-house. ... The 12 MW / 63 MWh system pairs solar with more than 800 repurposed EV battery packs to deliver around the clock power to Crusoe Spark modular data centers.",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "JB Straubel",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "said": "JB Straubel Founder and CEO",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 425 million Series E, final close",
+    "url": "https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/",
+    "said": "Today, we announced the final closing of our Series E financing, bringing the total raise to $425 million. This final close includes continued participation from existing investors, Capricorn and Goldman Sachs Alternatives, and welcomes Google as a new investor.",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-01"
+   },
+   "founded": {
+    "value": "2017",
+    "url": "https://www.redwoodmaterials.com/about/",
+    "said": "Redwood founded 2017",
+    "publisher": "Redwood Materials",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Skeleton Technologies",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "its about and news pages",
+    "place": "its about page lists offices in Estonia and Germany and names no head office"
+   },
+   "problem": {
+    "value": "Groups of AI chips change their power use in milliseconds, which makes fast load swings and peaks.",
+    "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+    "said": "GPU clusters can shift between power states in milliseconds, creating rapid load swings, peaks and harmonics.",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Supercapacitor cells with power electronics that even out the load beside the computers.",
+    "url": "https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing",
+    "said": "managing rapid power fluctuations close to the workload ... Skeleton combines its cells with power electronics and system-level controls to manage the rapidly changing power demands of AI clusters.",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Total: EUR 392 million of venture capital, before a Siemens-led round whose exact sum is not given",
+    "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
+    "said": "today announced the first close of a larger funding round at €33 million, raising its total venture capital funding to €392 million in preparation for its planned initial public offering (IPO) in the United States in 2027.",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-07"
+   },
+   "founded": {
+    "value": "2009",
+    "url": "https://www.skeletontech.com/about",
+    "said": "2009 Skeleton Technologies founded in Tartu, Estonia",
+    "publisher": "Skeleton Technologies",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Verse",
+   "part": "Batteries at the site",
+   "not_given": {
+    "people": "verse.inc refuses the reader; its investors' pages",
+    "place": "verse.inc refuses the reader; its investors' pages"
+   },
+   "problem": {
+    "value": "Large data centers need hundreds of megawatts that the grid will take years to deliver.",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "hyperscale data centers require hundreds of megawatts of continuous power at peak capacity that will take the grid years to deliver due to interconnection backlogs.",
+    "publisher": "Bessemer Venture Partners",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Aria, software that manages a large buyer's electricity and decides when batteries at the site charge and discharge.",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Verse built Aria, an AI-powered energy management platform that gives buyers of power a centralized hub to both manage total electricity spend and intelligently dispatch BTM storage assets.",
+    "publisher": "Bessemer Venture Partners",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Seyed Madaeni and Matt Penfold",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Seyed Madaeni and Matt Penfold, co-founders of Verse.",
+    "publisher": "Bessemer Venture Partners",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 54 million in its latest round, a Series B",
+    "url": "https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse",
+    "said": "Bessemer Venture Partners leads Verse’s $54M Series B",
+    "publisher": "Bessemer Venture Partners",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-06-16"
+   }
+  },
+  {
+   "name": "ZincFive",
+   "part": "Batteries at the site",
+   "not_given": {},
+   "problem": {
+    "value": "AI computing makes fast swings in power, and backup batteries must answer without overheating.",
+    "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+    "said": "ZincFive’s products eliminate thermal runaway risk while limiting cooling requirements ... the emerging need for short-duration, high-power solutions for advanced AI infrastructure designs.",
+    "publisher": "ZincFive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Nickel-zinc battery cabinets for short backup power and AI load swings, with nearly 2 GW shipped or under contract by the end of 2025.",
+    "url": "https://zincfive.com/news/zincfive-the-leader-in-nickel-zinc-immediate-power-solutions-for-data-centers-and-ai-infrastructure-to-go-public-via-a-business-combination-with-spark-i/",
+    "said": "with nearly 2 GW of systems shipped or under contract globally and an approximately $81 million commercial backlog from diversified, blue-chip and hyperscaler customers as of December 31, 2025 ... engineered to support both outage duration backup functionality and real-time AI dynamic power loads",
+    "publisher": "ZincFive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Tim Hysell, co-founder; the page names no other",
+    "url": "https://zincfive.com/company/",
+    "said": "As co-founder of ZincFive, Tim Hysell helped pioneer the development and commercialization of nickel-zinc batteries",
+    "publisher": "ZincFive",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 34,517,297 of secured bridge notes from 23 April 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "In a series of closings commencing on April 23, 2026, Legacy ZincFive issued secured promissory notes (the “Bridge Notes”) to investors in an aggregate principal amount of $34,517,297.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-08"
+   },
+   "people": {
+    "value": "494, of whom 161 in the United States and 331 in China",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "As of November 13, 2026, we employed 494 people worldwide, including 161 employees in the United States, 331 employees in China, and 2 in Europe.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-11-13"
+   },
+   "founded": {
+    "value": "2016, by merger",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "We were formed in 2016 through the merger of Ensite Power, Inc.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Tualatin, Oregon",
+    "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
+    "said": "We are headquartered in Tualatin, Oregon, United States.",
+    "publisher": "Spark I Acquisition Corporation, SEC filing",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower batteries",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Aalo Atomics",
+   "part": "Small reactors",
+   "not_given": {},
+   "problem": {
+    "value": "The world needs more energy, and needs it faster than ever before",
+    "url": "https://www.aalo.com/",
+    "said": "So the world needs more of it to keep growing, expanding & evolving. ... And it needs it faster than ever before.",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Factory-built nuclear plants of 50 MW, the Aalo Pod, shipped by road and meant to be installed in months, aiming at 3 cents a kWh in the end",
+    "url": "https://www.aalo.com/",
+    "said": "eventually achieving 3¢/kWh electricity. ... 50 MWe, high uptime through reactor and turbine redundancy. Factory-built modules shipped on standard roads. Pods installed in months, not years.",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Matt Loszak and Yasir Arafat",
+    "url": "https://www.aalo.com/company",
+    "said": "Matt Loszak CEO & Cofounder ... Yasir Arafat CTO, President, & Cofounder",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "More than USD 300 million in total, as its site says",
+    "url": "https://www.aalo.com/",
+    "said": "$300M+ raised.",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "people": {
+    "value": "200, up from 2 three years before",
+    "url": "https://www.aalo.com/",
+    "said": "2 people to 200 in 3 years.",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://www.aalo.com/post/crusoe-and-aalo-atomics-form-strategic-partnership",
+    "said": "Founded in 2023",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Austin, Texas",
+    "url": "https://www.aalo.com/post/crusoe-and-aalo-atomics-form-strategic-partnership",
+    "said": "Aalo Atomics, based in Austin, Texas",
+    "publisher": "Aalo Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Blue Energy",
+   "part": "Small reactors",
+   "not_given": {
+    "people": "about and news pages"
+   },
+   "problem": {
+    "value": "Nuclear plants cost too much: it offers fixed-price contracts at USD 5 thousand a kW, against the 15 thousand it sets beside them",
+    "url": "https://www.blueenergy.co/approach",
+    "said": "Fixed-price contracts at $5k/kW vs $15k/kW.",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Jake Jurewicz and Matt Slotkin, co-founders",
+    "url": "https://www.blueenergy.co/about",
+    "said": "Jake Jurewicz CEO & Co-founder ... Matt Slotkin Co-founder",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "More than USD 450 million in total",
+    "url": "https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years",
+    "said": "Blue Energy has raised more than $450 million",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-09"
+   },
+   "founded": {
+    "value": "2023",
+    "url": "https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years",
+    "said": "The company was founded in 2023",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Chevy Chase, Maryland",
+    "url": "https://www.blueenergy.co/news/blue-energy-awarded-110-million-to-build-texas-first-new-nuclear-power-plant-in-40-years",
+    "said": "is headquartered in Chevy Chase, Maryland",
+    "publisher": "Blue Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Deployable Energy",
+   "part": "Small reactors",
+   "not_given": {
+    "people": "home, team and news pages",
+    "founded": "home, team and news pages"
+   },
+   "problem": {
+    "value": "Industrial sites and datacenters need power around the clock and may have to wait for grid upgrades to get it",
+    "url": "https://www.deployable.energy/applications",
+    "said": "Industrial facilities and data centers depend on energy that is available around the clock. ... without waiting on major grid upgrades.",
+    "publisher": "Deployable Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Unity, a factory-built 1 MW reactor that can be linked in chains",
+    "url": "https://www.deployable.energy/",
+    "said": "Each Unity Nuclear Battery is rated for 1 MW and can be daisy-chained",
+    "publisher": "Deployable Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Bobby Gallagher and Lance Maul, co-founders",
+    "url": "https://www.deployable.energy/blog/post/meet-the-deployable-energy-leadership-team",
+    "said": "Bobby Gallagher ... I co-founded Deployable Energy to apply that mindset ... Lance Maul ... I co-founded Deployable Energy to take direct responsibility",
+    "publisher": "Deployable Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Its latest investment, from Solaris Energy Infrastructure, with no amount given",
+    "url": "https://www.deployable.energy/blog/post/deployable-energy-welcomes-strategic-investment-and-commercialization-collaboration-with-solaris-ene",
+    "said": "Solaris Energy Infrastructure, Inc. (NYSE: SEI) (“Solaris”) has made an equity investment in the company",
+    "publisher": "Deployable Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-06"
+   },
+   "place": {
+    "value": "Houston, Texas",
+    "url": "https://www.deployable.energy/blog/post/deployable-energy-selected-for-7-87-million-texas-advanced-nuclear-energy-grant",
+    "said": "Headquartered in Houston",
+    "publisher": "Deployable Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Kairos Power",
+   "part": "Small reactors",
+   "not_given": {},
+   "problem": {
+    "value": "New energy has to be quick to deploy and also affordable and reliable",
+    "url": "https://www.kairospower.com/updates/the-path-to-deployment",
+    "said": "Speed to power remains a universal priority. ... leveraging resources that are not just efficient to deploy, but also affordable, reliable, and sustainable.",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "High-temperature reactors cooled by fluoride salt; the agreement with Google is for 500 MW of them by 2035",
+    "url": "https://www.kairospower.com/updates/google-and-kairos-power-partner-to-deploy-500-mw-of-clean-electricity-generation",
+    "said": "creating a path to deploy a U.S. fleet of advanced nuclear power projects totaling 500 MW by 2035. ... singularly focused on commercializing the fluoride salt-cooled, high-temperature reactor (KP-FHR)",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Mike Laufer and Edward Blandford, co-founders",
+    "url": "https://www.kairospower.com/updates/kairos-power-breaks-ground-on-hermes-2-demonstration-plant",
+    "said": "Mike Laufer, Kairos Power CEO and co-founder ... Edward Blandford, Kairos Power Chief Technology Officer and co-founder",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Its latest investment on its own pages, up to USD 100 million from Samsung C&T in money and engineering services, under a binding term sheet; no total is given",
+    "url": "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment",
+    "said": "announced the signing of a binding term sheet for Samsung C&T to make a strategic investment in Kairos Power ... Samsung C&T has agreed to provide up to $100 million through a combination of direct investment and in-kind engineering services, subject to regulatory approvals",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-21"
+   },
+   "people": {
+    "value": "More than 500",
+    "url": "https://www.kairospower.com/about",
+    "said": "500+ people, one mission",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founded": {
+    "value": "2016",
+    "url": "https://www.kairospower.com/updates/kairos-power-and-omterra-sign-binding-agreement-for-hermes-2-steam-turbine-generator-package",
+    "said": "Founded in 2016",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Alameda, California",
+    "url": "https://www.kairospower.com/about",
+    "said": "Kairos Power Headquarters Location Alameda, California",
+    "publisher": "Kairos Power",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Last Energy",
+   "part": "Small reactors",
+   "not_given": {},
+   "problem": {
+    "value": "Nuclear plants take too long and cost too much to build",
+    "url": "https://www.lastenergy.com/about",
+    "said": "significantly reducing the time and cost to deploy nuclear power plants",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "A 20 MW pressurized-water reactor made in volume and placed in clusters near AI datacenters and factories",
+    "url": "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c",
+    "said": "the company aims to locate its proprietary 20 MWe microreactor in strategic clusters near AI data centers and industrial facilities. ... engineered for high-throughput manufacturability",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Bret Kugelmass",
+    "url": "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c",
+    "said": "Bret Kugelmass, Founder and CEO of Last Energy",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Its latest round, a Series C of more than USD 100 million",
+    "url": "https://www.lastenergy.com/news-press/last-energy-announces-oversubscribed-100-million-series-c",
+    "said": "closed an oversubscribed Series C of more than $100 million",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2025-12-16"
+   },
+   "founded": {
+    "value": "2019",
+    "url": "https://www.lastenergy.com/news-press/last-energy-announces-40m-series-b-accelerates-deployment-of-first-microreactor",
+    "said": "Founded in 2019",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Texas; the page names no city",
+    "url": "https://www.lastenergy.com/faq",
+    "said": "Last Energy's headquarters and primary manufacturing facility is located in Texas.",
+    "publisher": "Last Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Radiant",
+   "part": "Small reactors",
+   "not_given": {
+    "people": "home, careers and news pages"
+   },
+   "problem": {
+    "value": "A customer who wants nuclear power has had to turn its own land into a nuclear site, with construction in the ground",
+    "url": "https://www.radiantnuclear.com/news/radiant-expands-manufacturing",
+    "said": "it enables customers to buy nuclear energy without converting their real estate into a nuclear site through in-ground construction works.",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Doug Bernauer",
+    "url": "https://radiantnuclear.com/news/series-d-announcement",
+    "said": "said Doug Bernauer, CEO and Founder of Radiant",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "More than USD 575 million in total",
+    "url": "https://www.radiantnuclear.com/careers",
+    "said": "Radiant has raised more than $575 million from investors",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-24"
+   },
+   "founded": {
+    "value": "2020",
+    "url": "https://www.radiantnuclear.com/careers",
+    "said": "Founded in 2020",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "El Segundo, California",
+    "url": "https://www.radiantnuclear.com/careers",
+    "said": "in El Segundo, California",
+    "publisher": "Radiant",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "TerraPower",
+   "part": "Small reactors",
+   "not_given": {
+    "people": "about page, releases"
+   },
+   "problem": {
+    "value": "Electricity needs are growing, and it says the private sector had to act to develop advanced nuclear energy to meet them",
+    "url": "https://www.terrapower.com/about/",
+    "said": "the private sector needed to take action in developing advanced nuclear energy to meet growing electricity needs",
+    "publisher": "TerraPower",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Natrium, a 345 MW reactor for steady power",
+    "url": "https://www.terrapower.com/terrapower-announces-deal-with-meta",
+    "said": "Each Natrium reactor provides 345 MW of baseload power",
+    "publisher": "TerraPower",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Bill Gates, Nathan Myhrvold and John Gilleland",
+    "url": "https://www.terrapower.com/about/",
+    "said": "John Gilleland is the chief technical officer of TerraPower LLC, a company founded by Bill Gates (chairman), Nathan Myhrvold (vice chairman) and Dr. Gilleland in 2008",
+    "publisher": "TerraPower",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founded": {
+    "value": "2008",
+    "url": "https://www.terrapower.com/about/",
+    "said": "a company founded by Bill Gates (chairman), Nathan Myhrvold (vice chairman) and Dr. Gilleland in 2008",
+    "publisher": "TerraPower",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Bellevue, Washington",
+    "url": "https://www.terrapower.com/KHNP-Joins-TerraPower-Investor-Base",
+    "said": "Bellevue, WA",
+    "publisher": "TerraPower",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Valar Atomics",
+   "part": "Small reactors",
+   "not_given": {
+    "people": "home, mission, careers and library pages",
+    "founded": "home, mission and library pages: one of August 2026 says \"three years ago\" and gives no year"
+   },
+   "problem": {
+    "value": "Nuclear plants have been huge, built one at a time, slow and costly",
+    "url": "https://www.valaratomics.com/",
+    "said": "For decades, nuclear power has come from enormous power plants built one at a time, taking years to construct and billions of dollars to finance.",
+    "publisher": "Valar Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Large sites where hundreds of reactors would feed AI datacenters directly, without the grid",
+    "url": "https://www.valaratomics.com/",
+    "said": "hundreds of nuclear reactors on Valar Atomics Gigasites: large-scale energy campuses where fleets of reactors deliver power directly and continuously to AI data centers, ... free from the constraints of the grid.",
+    "publisher": "Valar Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Isaiah Taylor",
+    "url": "https://www.valaratomics.com/mission",
+    "said": "Isaiah Taylor founded Valar Atomics",
+    "publisher": "Valar Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Its latest round, a Series B of USD 1 billion, with a credit facility of USD 200 million beside it",
+    "url": "https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia",
+    "said": "the closing of a $1 billion Series B financing led by Sequoia Capital. ... the closing of a $200 million credit facility",
+    "publisher": "Valar Atomics",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-08-04"
+   },
+   "place": {
+    "value": "Torrance, California",
+    "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/valar-atomics",
+    "said": "Valar Atomics Inc. (Valar), a Torrance, California company",
+    "publisher": "U.S. Nuclear Regulatory Commission",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower reactors",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Camus Energy",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "raised": "camus.energy press releases and company page, congruentvc.com portfolio page; the release of its Series A extension is on businesswire.com, shut to us",
+    "people": "company and press pages",
+    "founded": "company and press pages, congruentvc.com",
+    "place": "its releases are datelined San Francisco, but name no head office"
+   },
+   "problem": {
+    "value": "Utilities approve a connection only if the grid can serve a site's full demand every hour of the year, so a few tight hours delay a data center for years.",
+    "url": "https://www.camus.energy",
+    "said": "Today, utilities only approve interconnections if the grid can serve a site's maximum power demand or supply for 100% of the year. A few constrained hours can drive years-long delays.",
+    "publisher": "Camus Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "FlexConnect, software that sets and communicates limits by grid conditions, so that a large customer connects sooner and adjusts its draw; it claims three to five years saved.",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+    "said": "Camus's FlexConnect technology enables utilities to establish and communicate operating limits based on grid conditions, allowing large electricity customers to adjust their power consumption accordingly. ... accelerates interconnection timelines by three to five years",
+    "publisher": "Camus Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Astrid Atkinson, named as co-founder; the page names no other",
+    "url": "https://www.camus.energy/press-releases/camus-energy-and-ppl-corporation-expand-partnership-to-support-growing-electricity-demand",
+    "said": "said Astrid Atkinson, CEO and co-founder of Camus.",
+    "publisher": "Camus Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Cardinal Data Power",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "people": "cardinaldatapower.com, one page, and Empery Digital's filings",
+    "founded": "cardinaldatapower.com and Empery Digital's filings"
+   },
+   "problem": {
+    "value": "AI data centers need more power than is at hand; it offers large, reliable power sooner.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "bring generation, transmission and management of power solutions to the insatiable energy demands of the AI Infrastructure build-out ... CDP delivers large-scale, reliable power on accelerated timelines that few companies can match.",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Data center campuses with their own gas-fired power, land and pipeline; the first is designed for first power in 2027 and about 1 GW in 2029.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "designed to deliver first power in 2027, ramp to approximately 1 GW of gross capacity in 2029 ... By combining secured generation equipment, advantaged natural gas supply, proprietary pipeline capacity, electrical infrastructure, and large contiguous land positions",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "the Lyda Hunt Allred and Barbara Crow Hunt families and their family offices",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "CDP was founded by the Lyda Hunt Allred and Barbara Crow Hunt families and their family offices, Cavallo Holdings and Stratford Bridge Holdings.",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "about USD 70 million in its latest round, a Series A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "This investment was part of an approximately $70 Million Series A financing",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-07-21"
+   },
+   "place": {
+    "value": "Dallas, Texas",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm",
+    "said": "The Company is headquartered in Dallas, Texas.",
+    "publisher": "Empery Digital Inc. (SEC filing)",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Giga Energy",
+   "part": "Site finders and grid connection",
+   "not_given": {},
+   "problem": {
+    "value": "Data centers take 18 to 24 months to build, slower than AI companies need.",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "AI is moving faster than the infrastructure beneath it. The average data center takes 18 to 24 months to build",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Data centers made of factory-built modules on powered land it holds, delivered in as fast as nine months by its own account.",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "these capabilities allow Giga to deliver turnkey AI data centers in as fast as nine months. ... Giga owns or holds exclusive rights to 14 utility-approved powered land sites ... GigaBase, Giga's factory-built AI data center system",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Brent Whitehead and Matt Lohstroh",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "Founders Brent Whitehead, Matt Lohstroh",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 465 million in its latest financing, which includes an equity round",
+    "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+    "said": "today announced $465 million in new financing to accelerate the delivery of turnkey AI data centers across the United States. The funding includes an equity round led by CIV",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-12-09"
+   },
+   "people": {
+    "value": "430+ employees",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "430+ employees across the U.S. and internationally",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founded": {
+    "value": "2019",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "Founded 2019",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Houston, Texas",
+    "url": "https://www.gigaenergy.com/about",
+    "said": "Headquarters Houston, TX",
+    "publisher": "Giga Energy",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "GridCARE",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "people": "fev.vc and xora.vc pages; its own site shuts our reader out",
+    "founded": "fev.vc and xora.vc pages; its own site shuts our reader out",
+    "place": "fev.vc release is datelined Redwood City, CA, but names no head office; xora.vc page names none"
+   },
+   "problem": {
+    "value": "New sites such as AI data centers wait six to 10 years for power, though most of the grid's capacity stands unused most of the time.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "delivering power to new large-scale projects, such as Al factories, takes six to 10 years and costs hundreds of millions of dollars in upgrades, paid for by customers.",
+    "publisher": "Future Energy Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Software that models the grid and finds capacity the usual connection study misses, which it says cuts the wait from years to months.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "to identify capacity that traditional interconnection processes cannot see. The platform compresses interconnection timelines from years to months",
+    "publisher": "Future Energy Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Amit Narayan and Ram Rajagopal, each named as a co-founder",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "said Amit Narayan, co-founder and CEO of GridCARE. ... said Ram Rajagopal, co-founder and CTO of GridCARE",
+    "publisher": "Future Energy Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 64 million in its latest round, a Series A",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "today announced the closing of its $64 million oversubscribed Series A financing",
+    "publisher": "Future Energy Ventures",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-05-15"
+   }
+  },
+  {
+   "name": "Paces",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "people": "about, news and FAQ pages",
+    "founded": "about, news and FAQ pages"
+   },
+   "problem": {
+    "value": "Grid limits, permits and gaps in infrastructure slow most data center projects down.",
+    "url": "https://www.paces.com/data-center-developers",
+    "said": "Grid constraints, permitting blockers, and infrastructure gaps slow most projects down.",
+    "publisher": "Paces",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Software, reports and services that find sites with power and check grid, permits and land, most reports in five business days.",
+    "url": "https://www.paces.com/data-center-developers",
+    "said": "Data center site selection with grid, permitting and land insight at every stage. ... Modular reports reviewed by in-house experts, most delivered in five business days",
+    "publisher": "Paces",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "James McWalter and Charles Bai",
+    "url": "https://www.paces.com/about",
+    "said": "Our founders, James McWalter and Charles Bai, have built multiple data-intensive software companies.",
+    "publisher": "Paces",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "USD 11 million in the latest round its newsroom shows, a Series A",
+    "url": "https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development",
+    "said": "today announced the successful completion of its Series A funding round, raising $11 million.",
+    "publisher": "Paces",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    },
+    "as_of": "2024-07-24"
+   },
+   "place": {
+    "value": "Brooklyn, New York",
+    "url": "https://www.paces.com",
+    "said": "Paces is based in Brooklyn, New York.",
+    "publisher": "Paces",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Splight",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "founders": "splight.com says only a technical team from Argentina; bluebearcap.com names none",
+    "raised": "splight.com has no newsroom; the release of August 2025 is on prnewswire.com, shut to us",
+    "people": "splight.com and bluebearcap.com",
+    "founded": "splight.com and bluebearcap.com"
+   },
+   "problem": {
+    "value": "Power demand grows faster than new grid equipment can be built.",
+    "url": "https://www.splight.com/",
+    "said": "Power demand is growing faster than new infrastructure can be built.",
+    "publisher": "Splight",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Dynamic Congestion Management, software that watches the grid and regulates generation or load in roughly 140 to 230 milliseconds, so that existing lines carry more.",
+    "url": "https://www.splight.com/",
+    "said": "It monitors grid conditions in real time, continuously calculates contingency responses, and can regulate connected generation or load when conditions change. ... Response actions can be executed in roughly 140-230 milliseconds.",
+    "publisher": "Splight",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "San Francisco, California",
+    "url": "https://bluebearcap.com/portfolio-companies/",
+    "said": "Splight is based in San Francisco, California.",
+    "publisher": "Blue Bear Capital",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "ThinkLabs AI",
+   "part": "Site finders and grid connection",
+   "not_given": {
+    "raised": "its news page links the 2026 Series A only to the press and to globenewswire.com, shut to us; energyimpactpartners.com shuts our reader out",
+    "people": "home, news and careers pages",
+    "founded": "home and news pages",
+    "place": "home, news and careers pages"
+   },
+   "problem": {
+    "value": "Every project that wants to connect to the grid waits for a study, and the requests keep growing.",
+    "url": "https://thinklabs.ai/news/duquesne-light-company-and-thinklabs-interconnection-screening",
+    "said": "Every project that wants to connect to the grid has to wait for an interconnection study. And the requests keep growing.",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "A digital twin of a utility's grid with software agents that run connection studies; it claims an automated study in under a minute.",
+    "url": "https://thinklabs.ai/",
+    "said": "We develop AI digital twins and agents for utilities and grid operators to manage an increasingly complex electric system. ... One-click automated interconnection study in < 1 min vs. months of manual analyses",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Josh Wong",
+    "url": "https://thinklabs.ai/",
+    "said": "Josh Wong Founder and CEO",
+    "publisher": "ThinkLabs AI",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower sites",
+     "day": "2026-12-24"
+    }
+   }
+  },
+  {
+   "name": "Crusoe",
+   "part": "Buyers and builders",
+   "not_given": {},
+   "problem": {
+    "value": "Data center developers choose a site first and then find that power holds them back.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "Conventional data center developers treat power as a constraint to navigate after site selection. Crusoe starts there instead, originating and managing power directly at the source",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "solution": {
+    "value": "Builds AI data centers around power it originates itself, and rents computing on them: over 6 GW contracted, 1 GW operating.",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "6GW+ of gross contracted capacity across data centers and cloud, including 1 GW of gross capacity delivered and operational today. ... Crusoe starts there instead, originating and managing power directly at the source",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "founders": {
+    "value": "Chase Lochmiller; Cully Cavness",
+    "url": "https://lowercarbon.com/company/crusoe/",
+    "said": "CHASE LOCHMILLER CEO & CO-FOUNDER ... CULLY CAVNESS PRESIDENT & CO-FOUNDER",
+    "publisher": "Lowercarbon Capital, an investor in Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "raised": {
+    "value": "Latest round: USD 3.9 billion Series F, anticipated, at its initial closing",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "today announced the initial closing of its anticipated $3.9 billion Series F funding round, at a $30.9 billion post-money valuation.",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-17"
+   },
+   "people": {
+    "value": "Over 1,800",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+    "said": "a workforce over 1,800 strong across five countries",
+    "publisher": "Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    },
+    "as_of": "2026-09-17"
+   },
+   "founded": {
+    "value": "2018",
+    "url": "https://lowercarbon.com/company/crusoe/",
+    "said": "Founded: 2018",
+    "publisher": "Lowercarbon Capital, an investor in Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   },
+   "place": {
+    "value": "Denver, Colorado",
+    "url": "https://lowercarbon.com/company/crusoe/",
+    "said": "HQ: Denver, CO",
+    "publisher": "Lowercarbon Capital, an investor in Crusoe",
+    "read": "2026-12-24",
+    "checked": {
+     "by": "second reader, aipower gas_young",
+     "day": "2026-12-24"
+    }
+   }
+  }
+ ]
+}

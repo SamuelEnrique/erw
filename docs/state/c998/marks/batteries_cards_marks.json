@@ -1,0 +1,230 @@
+{
+ "by": "second reader, aipower batteries",
+ "day": "2026-12-24",
+ "marks": {
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.founded": {
+   "mark": "wrong",
+   "why": "The sources disagree: Bessemer's portfolio page says 2023, but energydigital.com's report of the June 2026 round says Verse was founded in 2022 by Penfold and Madaeni, so the year is not settled."
+  },
+  "k11.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k11.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.founders": {
+   "mark": "wrong",
+   "why": "Incomplete: Skeleton's own page skeletontech.com/about names a second co-founder, Oliver Ahlberg (Chairman of the Board, Co-Founder), beside Taavi Madiberk."
+  },
+  "k10.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k9.solution": {
+   "mark": "right",
+   "why": "The figure is the page's; the word cabinets stands in the prospectus, not on this page."
+  }
+ }
+}

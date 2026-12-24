@@ -1,0 +1,122 @@
+{
+ "by": "second reader, aipower gas_young",
+ "day": "2026-12-24",
+ "marks": {
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.place": {
+   "mark": "right",
+   "why": "From the dateline of the company's own release of 2026-10-13."
+  },
+  "k3.solution": {
+   "mark": "wrong",
+   "why": "The fuel switching and 250 kW to 100+ MW stand, but the cited page does not say \"factory-built\" (it says \"easily manufacturable\"); https://www.mainspringenergy.com/solutions/data-center does. Drop the word or cite that page."
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "wrong",
+   "why": "The page says \"without waiting for delayed grid interconnections or substation upgrades\" and that its own units are commissioned \"in months, not years\"; it does not say data centers wait years for the grid. Say \"delayed\" instead of \"years\"."
+  }
+ }
+}

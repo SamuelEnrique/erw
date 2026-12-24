@@ -1,0 +1,202 @@
+{
+ "by": "second reader, aipower reactors",
+ "day": "2026-12-24",
+ "marks": {
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "wrong",
+   "why": "The cited page says prefabricated offsite and delivered by barge; it does not say existing yards. Blue Energy's approach page and its April 2026 release do say it (existing shipyards and fab yards): true, but cite one of them or say offsite."
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.people": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k5.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.people": {
+   "mark": "wrong",
+   "why": "The page gives 70 full-time staff on 29 August 2024 and nothing about today; it is 28 months old and from before the $100 million Series C. No later count was found on the company's pages."
+  },
+  "k4.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "wrong",
+   "why": "The careers page says factory-built and transportable, and that Radiant manages fueling; it does not say the reactor is fueled in a factory. Radiant's release of 19 November 2026 (radiant-expands-manufacturing) does say it: true, but cite that page."
+  },
+  "k3.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k8.raised": {
+   "mark": "wrong",
+   "why": "The cited page of June 2025 holds the $650 million but nothing on Korea Hydro & Nuclear Power, and KHNP's money came through SK's earlier $250 million investment, not as a later sum of its own as the cell suggests."
+  },
+  "k8.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}
