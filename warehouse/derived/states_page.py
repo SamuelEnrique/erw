@@ -66,13 +66,19 @@ SRC = {
 }
 
 
-def read(name, cols=None):
+def read(name, cols=None, wanted=()):
+    """A table's rows. `wanted` names columns read where the table has them (session 30072: one a later issue brings)."""
     p = os.path.join(OUT, name + ".csv")
     if not os.path.exists(p):
         raise SystemExit(f"states_page: no table {name} at {p}")
     fh = open(p, "rb")
     for _ in range(ip.header_rows(p)):
         fh.readline()
+    if cols is not None and wanted:
+        at = fh.tell()
+        head = fh.readline().decode("utf-8-sig").strip().split(",")
+        fh.seek(at)
+        cols = list(cols) + [c for c in wanted if c in head]
     d = pd.read_csv(fh, usecols=cols, dtype=str, keep_default_na=False, engine="pyarrow")
     fh.close()
     if "value" in d.columns:
@@ -213,8 +219,11 @@ def build_plants(op, planned, retired, st):
         coming.setdefault(y or "no date", {})[t] = {"nameplate_mw": num(g["nameplate_mw"].sum(), 1), "generators": int(len(g)),
                                                     "under_construction_mw": num(g.loc[g["status"] == "under_construction", "nameplate_mw"].sum(), 1)}
     going = {}
-    pr = o[o["planned_retirement_date"].astype(str).str.len() >= 4]
-    for (y, t), g in pr.assign(year=pr["planned_retirement_date"].astype(str).str.slice(0, 4)).groupby(["year", "technology_group"]):
+    # session 30072: the year EIA prints for a planned closing with no month (seven coal units of the 2026-10 issue) counts in its year
+    year = o["planned_retirement_date"].astype(str).str.slice(0, 4)
+    if "planned_retirement_year" in o.columns:
+        year = year.where(year.str.len() == 4, o["planned_retirement_year"].fillna("").astype(str))
+    for (y, t), g in o.assign(year=year)[year.str.len() == 4].groupby(["year", "technology_group"]):
         going.setdefault(y, {})[t] = {"nameplate_mw": num(g["nameplate_mw"].sum(), 1), "generators": int(len(g))}
     rt = retired[retired["state"] == st] if st != "US" else retired
     gone = {}
@@ -438,7 +447,7 @@ def main(argv=None):
     pr["st"], pr["sector"], pr["month"] = parts.str[2], parts.str[3], pr["ts_utc"].str.slice(0, 7)
     pr = pr[pr["sector"].isin(SECTORS)]
     gcols = ["plant_id", "name", "state", "county", "operator", "balancing_authority", "technology_group", "nameplate_mw", "net_summer_mw", "lat", "lon", "vintage"]
-    op = read("eia860m_operating_generators", gcols + ["planned_retirement_date", "energy_capacity_mwh"])
+    op = read("eia860m_operating_generators", gcols + ["planned_retirement_date", "energy_capacity_mwh"], ["planned_retirement_year"])
     planned = read("eia860m_planned_generators", gcols + ["planned_operation_date", "status"])
     retired = read("eia860m_retired_generators", gcols + ["retirement_date"])
     for f in (op, planned, retired):
