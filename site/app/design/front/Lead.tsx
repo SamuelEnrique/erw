@@ -134,7 +134,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <svg viewBox={`0 ${TOP} ${W} ${H}`} aria-hidden="true" className="f-marks" onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }}>
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={() => setOn({ l: i })} onPointerDown={() => setOn({ l: i })} />)}
           {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 250 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
-          <g className="m-key" transform="translate(28 492)">
+          {(() => { const i = links.findIndex(isFirst), a = arcs[i], k = 2 * Math.floor(a.len * 0.5), v = links[i].mw.reduce<number>((s, q) => s + Math.abs(q ?? 0), 0) / n; return <text x={a.pts[k] - 22} y={a.pts[k + 1] + 34} textAnchor="end" className="m-say">{gw(v)} GW on average</text>; })()}
+          <g className="m-key" transform="translate(6 492)">
             <text y="0">Gigawatts crossing</text>
             {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="24">{v / 1000}</text></g>)}
             <text y="70">Net, in or out</text>
@@ -150,13 +151,14 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
       <ul className="f-key">
         <li><i className="k-gives" />Sends out more than it takes in</li>
         <li><i className="k-takes" />Takes in more than it sends out</li>
+        <li><i className="k-even" />In balance</li>
         <li>{dots("#F39A1F")}The week&rsquo;s largest exchange</li>
         <li>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-small">Wider line, more power crossing. Larger mark, more net.</li>
       </ul>
       <div className="f-scrub">
         <div className="f-demand">
-          <p><b>{Math.round(demand[h] / 1000)} GW</b> in use across the Lower 48<span>The week ran from {Math.round(Math.min(...demand) / 1000)} to {Math.round(Math.max(...demand) / 1000)}</span></p>
+          <p><b>{Math.round(demand[h] / 1000)} GW</b> in use across the Lower&nbsp;48<span>The week ran from {Math.round(Math.min(...demand) / 1000)} to {Math.round(Math.max(...demand) / 1000)}</span></p>
           <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={`${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
             onPointerDown={(e) => { drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); at(e); }} onPointerMove={(e) => { if (drag.current) at(e); }} onPointerUp={() => { drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
             <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">

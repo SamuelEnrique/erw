@@ -6,7 +6,7 @@ import { todayPacific } from "@/lib/dailyrules";
 import { Board } from "./Board";
 import { Lead } from "./Lead";
 import { OneDay, YearStrips } from "./Features";
-import { HOURS, board14, cheapFirst, counts, day, dayYear, daysFrom, exchanges, faults, hours, index, lead, links, map, mix, month, n0, n1, regions, stale, the, usDemand, week, weekday, years } from "./facts";
+import { HOURS, board14, cheapFirst, counts, day, dayYear, daysFrom, exchanges, faults, hours, index, lead, links, map, mix, month, mover, n0, n1, regions, stale, the, usDemand, week, weekday, years } from "./facts";
 import "./front.css";
 
 const serif = Source_Serif_4({ variable: "--f-serif", subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"] });
@@ -20,26 +20,26 @@ const SECTIONS: [string, string][] = [["Prices", "/board"], ["The grid", "/grid"
 // [address, name, what we say of it: {f} is the tool's own figure and {d} its date, both from front.json]
 const TOOLS: { group: string; items: [string, string, string][] }[] = [
   { group: "What power costs", items: [
-    ["/cost-of-power", "What a datacenter pays", "In north Texas, a load that never switched off paid {f} a MWh from {d}."], ["/board", "The price board", "All {f} of our prices, rates and spreads on one screen, last filled on {d}."],
-    ["/prices", "Power prices", "Every hub and zone, hour by hour. North Texas hit {f} a MWh on {d}."], ["/cost-of-power/seller", "What a generator earns", "In {d}, Texas solar was paid {f} for the average MWh."],
-    ["/supply", "Tighter or looser", "Commercial tanks held {f} barrels of crude on {d}. We set it against five years."], ["/severance", "Severance tax", "Texas has taken {f} of the value of a barrel of oil {d}."]] },
+    ["/cost-of-power", "What a datacenter pays", "In north Texas, a load that never switched off paid {f} a MWh from {d}."], ["/board", "The price board", "prices on one screen, filled {d}"],
+    ["/prices", "Power prices", "north Texas\u2019s dearest MWh, {d}"], ["/cost-of-power/seller", "What a generator earns", "the average Texas solar MWh, {d}"],
+    ["/supply", "Tighter or looser", "barrels of crude in tanks, {d}"], ["/severance", "Severance tax", "of a barrel to Texas, {d}"]] },
   { group: "The grid, running", items: [
-    ["/grid", "The grid", "On {d} the Lower 48 used {f}, the most of any hour on the map above."], ["/conditions", "Grid conditions", "Replay {f} tight spells hour by hour, from COVID-19 to this January\u2019s cold."],
-    ["/congestion", "Congestion", "On the Plains, {f} lines and transformers ran full in {d}."], ["/demand", "Demand growth", "Texas used {f} more power in {d} than in 2019."],
-    ["/forecast", "The ERW forecast", "We call tomorrow\u2019s demand and keep score. Texas: {f} off, over {d}."], ["/curtailment", "Curtailment", "California switched off {f} of sun and wind from {d}."]] },
+    ["/grid", "The grid", "On {d} the Lower 48 used {f}, the most of any hour on the map above."], ["/conditions", "Grid conditions", "tight spells to replay, as of {d}"],
+    ["/congestion", "Congestion", "lines and transformers full on the Plains, {d}"], ["/demand", "Demand growth", "more power used in Texas, 2019 to {d}"],
+    ["/forecast", "The ERW forecast", "average miss, Texas, {d}"], ["/curtailment", "Curtailment", "of California sun and wind, {d}"]] },
   { group: "Steel in the ground", items: [
-    ["/storage", "Storage", "Batteries came to {f} in {d}. Here is where they stand and whose they are."], ["/map", "The project map", "All {f} generators and batteries on file in {d}, each at its own place."],
-    ["/queues/places", "Queues", "Outside the seven big grids, {f} was waiting to plug in {d}."], ["/companies", "Companies", "Look up any of {f} companies and see every public row that names it."],
-    ["/states", "Every state", "The country made {f} of its power from natural gas in the year {d}. Yours will differ."], ["/industry", "Industry", "American industry got through {f} of energy in {d}."]] },
+    ["/storage", "Storage", "Batteries came to {f} in {d}. Here is where they stand and whose they are."], ["/map", "The project map", "generators and batteries, {d}"],
+    ["/queues/places", "Queues", "waiting outside the seven big grids, {d}"], ["/companies", "Companies", "companies in the public record, {d}"],
+    ["/states", "Every state", "of US power from gas, year {d}"], ["/industry", "Industry", "of energy used by industry, {d}"]] },
   { group: "To read, ask and play", items: [
-    ["/research", "Research", "Our {f} studies so far. Each comes with its data and its code."], ["/ask", "Ask", "How much solar did California switch off in 2024? {f}. Ask your own."],
-    ["/policy", "Policy", "We follow {f} federal and state proceedings to their end, last read on {d}."], ["/ai-energy", "What AI uses", "The {f} published figures for one question, one hour, one model, side by side."],
-    ["/play/battery", "The battery game", "Run a battery through {f} famous days, Winter Storm Uri among them."], ["/learn/bill", "What is on a bill", "We took {f} real bills apart, line by line."]] },
+    ["/research", "Research", "Our {f} studies so far. Each comes with its data and its code, so anyone can run it again."], ["/ask", "Ask", "{d}: California solar cut in 2024"],
+    ["/policy", "Policy", "proceedings we follow, read {d}"], ["/ai-energy", "What AI uses", "published figures side by side, {d}"],
+    ["/play/battery", "The battery game", "famous days to play, {d}"], ["/learn/bill", "What is on a bill", "real bills, line by line, {d}"]] },
 ];
 /** A tool's sentence with its figure set in. A lead entry shows the figure on its own line first. */
 function when(t: string, year: string) {
-  const s = t.replace(/^(newest|asked|rules of) /, "").replace(/, \d+ days held$/, ""), all = s.match(/\b\d{4}\b/g) ?? [];
-  return (all.every((y) => y === year) && s !== year ? s.replaceAll(` ${year}`, "") : s).replace(/ (?=\d{4}\b)/g, "\u00a0");   // this year goes without saying
+  const s = t.replace(/^newest /, "to ").replace(/, \d+ days held$/, ""), all = s.match(/\b\d{4}\b/g) ?? [];
+  return (all.length && all.every((y) => y === year) && s !== year ? s.replaceAll(` ${year}`, "") : s).replace(/ (?=\d{4}\b)/g, "\u00a0");   // this year goes without saying
 }
 function say(href: string, words: string, year: string) {
   const x = index[href], f = x.figure.replace(/^\+/, "");
@@ -54,7 +54,7 @@ export default function Front() {
   const today = todayPacific(), six = exchanges.slice(0, 6), first = six[0], { taker, giver } = lead;
   const into = regions.find((r) => r.id === taker.id)!.net.map((v) => -v);
   const peak = usDemand.indexOf(Math.max(...usDemand));
-  const cheap = cheapFirst[0], src = [...mix.sources].sort((a, b) => b.gwh - a.gwh), sun = mix.sources.find((s) => s.id === "solar")!;
+  const cheap = cheapFirst[0], plains = years.find((y) => y.id === "spp")!, src = [...mix.sources].sort((a, b) => b.gwh - a.gwh), sun = mix.sources.find((s) => s.id === "solar")!;
   const firstLink = links.find((l) => [regions.find((r) => r.name === first.from)?.id, regions.find((r) => r.name === first.to)?.id].every((id) => id === l.a || id === l.b))!;
   return (
     <div className={`front ${serif.variable} ${sans.variable} ${mono.variable}`} data-design="front">
@@ -85,7 +85,7 @@ export default function Front() {
             <p><span>{day(week.from)}</span><span>least {n1(taker.least)}, most {n1(taker.most)}</span><span>{day(week.to)}</span></p>
           </div>
           <h3 className="f-label">The six largest exchanges, average gigawatts</h3>
-          <ol className="f-rank">{six.map((x) => <li key={x.from + x.to}><span>{x.from} to {x.to}</span><b>{n1(x.gw)}</b><i style={{ width: `${(100 * x.gw) / first.gw}%` }} /></li>)}</ol>
+          <ol className="f-rank">{six.map((x) => <li key={x.from + x.to}><span>{x.from} to {x.to}</span><i><i style={{ width: `${(100 * x.gw) / first.gw}%` }} /></i><b>{n1(x.gw)}</b></li>)}</ol>
           <p className="f-src">{day(week.from)} to {dayYear(week.to)}. EIA, Form EIA&#8209;930.</p>
         </article>
         <Lead outline={map.outline} states={map.states} regions={regions} links={links} hours={hours} demand={usDemand} start={peak} first={[firstLink.a, firstLink.b]} home={taker.id} title="Power crossing between regions, hour by hour" />
@@ -93,9 +93,9 @@ export default function Front() {
 
       <section className="f-fog" aria-labelledby="board">
         <div className="f-wrap">
-          <header className="f-sec"><h2 id="board">The price board</h2><p>{COUNT[board14.length] ?? n0(board14.length)} prices as last published, each with its own span, high and low.{stale.length > 0 && <> Late today: {stale.map((s, i) => <b key={s.name}>{i ? " and " : ""}{s.name}, {daysFrom(s.t, today)} days old</b>)}.</>}</p><a href="/board">Every price</a></header>
+          <header className="f-sec"><h2 id="board">The price board</h2><p>{COUNT[board14.length] ?? n0(board14.length)} figures as last published. The week&rsquo;s largest move outside power: {mover.where.split(",")[0]}, from {mover.week!.v.toFixed(2)} on {day(mover.week!.t)} to {mover.last.v.toFixed(2)} on {day(mover.last.t)}.{stale.length > 0 && <> Late: {stale.map((s, i) => <b key={s.name}>{i ? " and " : ""}{s.name}, {daysFrom(s.t, today)} days old</b>)}.</>}</p><a href="/board">Every price</a></header>
           <Board rows={board14} today={today} />
-          <p className="f-src">Power from each grid&rsquo;s operator; oil, fuels and gas from EIA, whose spot prices come from Refinitiv; fuel credits from the California Air Resources Board; the Treasury rate from the Federal Reserve.<Note n={5} /></p>
+          <p className="f-src">Power from each grid&rsquo;s operator; oil, fuels and gas from EIA, whose spot prices come from Refinitiv; fuel credits from the California Air Resources Board; the Treasury rate from the Federal Reserve.<Note n={3} /></p>
         </div>
       </section>
 
@@ -103,23 +103,25 @@ export default function Front() {
         <section aria-labelledby="year">
           <p className="f-kicker">A year of prices</p>
           <h2 id="year" className="f-head2">In {cheap.place === "The northern Plains" ? "the northern Plains" : cheap.place}, power cost less than nothing for {n0(cheap.below)} hours of the year</h2>
-          <p className="f-text">Each column is a day, each row an hour, midnight at the top. Green is an hour when a generator paid to have its power taken.<Note n={3} /></p>
+          <p className="f-text">Each column is a day, each row an hour, midnight at the top. Green is an hour when a generator paid to have its power taken. {n0(cheap.noon * 100)}% of those hours in {cheap.place} fell between 8 am and 5 pm; on the northern Plains, {n0(100 - plains.noon * 100)}% fell outside them.<Note n={4} /></p>
           <YearStrips years={cheapFirst} />
           <p className="f-src">Real-time prices, {month(years[0].from)} to {month(years[0].to)}: {years.map((y) => `${y.grid} ${y.node}`).join(", ")}. Hours are each grid&rsquo;s standard time.</p>
         </section>
         <section aria-labelledby="mix">
           <p className="f-kicker">One day of generation</p>
           <h2 id="mix" className="f-head2">{src[0].name} made {n0(src[0].share * 100)}% of {weekday(mix.date)}&rsquo;s power, the sun {n0(sun.share * 100)}%</h2>
-          <p className="f-text">What the Lower 48&rsquo;s power plants ran on through {day(mix.date)}, hour by hour.<Note n={4} /></p>
+          <p className="f-text">What the Lower 48&rsquo;s power plants ran on through {day(mix.date)}, hour by hour.<Note n={5} /></p>
           <OneDay mix={mix} />
-          <p className="f-src">Hours are Eastern standard time. EIA, Form EIA-930, net generation.</p>
+          <p className="f-src">Hours are Eastern standard time. Shares are rounded, so they may not add to 100. EIA, Form EIA&#8209;930.</p>
         </section>
       </div>
 
       <section className="f-wrap f-index" aria-labelledby="inside">
         <header className="f-sec"><h2 id="inside">Inside the warehouse</h2><p>The tools read the same tables, so a price in one of them is the price in all of them.</p></header>
         <div>{TOOLS.map((g) => (
-          <section key={g.group}><h3>{g.group}</h3><ul>{g.items.map(([href, name, line]) => <li key={href}><a href={href}>{name}</a><p>{say(href, line, today.slice(0, 4))}</p></li>)}</ul></section>))}
+          <section key={g.group}><h3>{g.group}</h3><ul>{g.items.map(([href, name, line], i) => i === 0
+            ? <li key={href}><a href={href}>{name}</a><p>{say(href, line, today.slice(0, 4))}</p></li>
+            : <li key={href}><a href={href}><span>{name}</span><i aria-hidden="true" /><b>{index[href].figure}</b></a><p>{say(href, line, today.slice(0, 4))}</p></li>)}</ul></section>))}
         </div>
       </section>
 
@@ -130,9 +132,9 @@ export default function Front() {
               <ol>
                 <li id="note-1">EIA, Form EIA-930, <code>eia930_all_interchange</code>, {day(week.from)} to {dayYear(week.to)}, UTC days; the map&rsquo;s clock is Eastern. Each pair of balancing authorities is counted once and summed to EIA&rsquo;s thirteen regions; {taker.name}&rsquo;s share is what came in, less what went out, over what it used.</li>
                 <li id="note-2">Demand by region: <code>eia930_ba_demand_hourly</code>, summed from the authorities&rsquo; own reports. Regions with an hour missing are left out of the ranking.</li>
-                <li id="note-3">ERCOT, CAISO and SPP, real-time prices averaged to the hour. An hour not held is left white.</li>
-                <li id="note-4">EIA, Form EIA-930, <code>eia930_all_generation</code>. &ldquo;Everything else&rdquo; is EIA&rsquo;s total less the six named: oil, geothermal, storage and what the authorities call other.</li>
-                <li id="note-5"><code>iso_hub_prices_history</code>, <code>ercot_all_hub_prices_history</code>, <code>eia_fuel_spot_prices</code>, <code>eia_product_spot_prices</code>, <code>eia_gas_storage_weekly</code>, <code>carb_lcfs_credit_prices</code>, <code>frb_treasury_yields</code>. The refining margin is our own sum: two barrels of gasoline and one of diesel, less three of WTI, for each barrel of crude.</li>
+                <li id="note-3"><code>iso_hub_prices_history</code>, <code>ercot_all_hub_prices_history</code>, <code>eia_fuel_spot_prices</code>, <code>eia_product_spot_prices</code>, <code>eia_gas_storage_weekly</code>, <code>carb_lcfs_credit_prices</code>, <code>frb_treasury_yields</code>. The refining margin is our own sum: two barrels of gasoline and one of diesel, less three of WTI, for each barrel of crude.</li>
+                <li id="note-4">ERCOT, CAISO and SPP, real-time prices averaged to the hour. {years.filter((y) => y.missing).map((y) => `${n0(y.missing)} hours of ${y.grid}`).join(" and ")} are not held; they are cross-hatched.</li>
+                <li id="note-5">EIA, Form EIA-930, <code>eia930_all_generation</code>. &ldquo;Everything else&rdquo; is EIA&rsquo;s total less the six named: oil, geothermal, storage and what the authorities call other.</li>
               </ol>
             </section>
             <section aria-labelledby="conf"><h2 id="conf">A confession</h2>

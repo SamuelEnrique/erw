@@ -25,7 +25,7 @@ export function YearStrips({ years }: { years: Year[] }) {
     const c = refs.current[s], g = c?.getContext("2d"); if (!c || !g) return;
     // one picture point a cell; the browser enlarges it with its edges kept
     const img = g.createImageData(365, 24), rgb = STEPS.map((x) => [1, 3, 5].map((i) => parseInt(x.color.slice(i, i + 2), 16)));
-    for (let k = 0; k < p.length; k += 1) { const o = 4 * ((k % 24) * 365 + Math.floor(k / 24)), v = p[k]; if (v === NONE) continue; const q = rgb[STEPS.findIndex((x) => v / 10 < x.to)]; img.data[o] = q[0]; img.data[o + 1] = q[1]; img.data[o + 2] = q[2]; img.data[o + 3] = 255; }
+    for (let k = 0; k < p.length; k += 1) { const o = 4 * ((k % 24) * 365 + Math.floor(k / 24)), v = p[k]; if (v === NONE) { const ink = (k % 24) % 2 ? 160 : 235; img.data[o] = ink; img.data[o + 1] = ink; img.data[o + 2] = ink; img.data[o + 3] = 255; continue; } const q = rgb[STEPS.findIndex((x) => v / 10 < x.to)]; img.data[o] = q[0]; img.data[o + 1] = q[1]; img.data[o + 2] = q[2]; img.data[o + 3] = 255; }
     g.putImageData(img, 0, 0);
   }); }, [data]);
   const read = (s: number) => (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); const d = Math.max(0, Math.min(364, Math.floor(((e.clientX - b.left) / b.width) * 365))), h = Math.max(0, Math.min(23, Math.floor(((e.clientY - b.top) / b.height) * 24))); setAt({ s, k: d * 24 + h }); setTouched(true); };
@@ -43,20 +43,20 @@ export function YearStrips({ years }: { years: Year[] }) {
           <h4>{q.place} <span>{q.grid}</span><em><b>{q.below.toLocaleString("en-US")}</b> hours below zero. Dearest hour {usd(q.top)}, {dateOf(Math.floor(q.topAt / 24)).getUTCDate()} {MON[dateOf(Math.floor(q.topAt / 24)).getUTCMonth()]}</em></h4>
           <div className="f-cells" role="application" tabIndex={0} aria-label={`${q.place}: ${365} days by 24 hours. Arrow keys move the hour. ${q.below} hours below zero, ${q.over} at 200 dollars or more.`} onPointerMove={read(s)} onPointerDown={read(s)} onKeyDown={keys(s)}>
             <canvas ref={(e) => { refs.current[s] = e; }} width={365} height={24} aria-hidden="true" />
-            {at.s === s && <i style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }} />}
+            {at.s === s && <i style={{ left: `${(100 * Math.floor(at.k / 24)) / 365}%`, top: `${(100 * h) / 24}%` }}><u className={at.k > 5500 ? "u-l" : undefined}>{v === NONE ? "not held" : usd(v / 10)}</u></i>}
           </div>
           <p className="f-hrs" aria-hidden="true"><span>midnight</span><span>noon</span></p>
+          <div className="f-months" aria-hidden="true">{months.map((m) => <span key={m.at} style={{ left: `${(100 * m.at) / 365}%` }}>{m.name.slice(0, 3)}</span>)}</div>
         </div>
       ))}
-      <div className="f-months" aria-hidden="true">{months.map((m) => <span key={m.at} style={{ left: `${(100 * m.at) / 365}%` }}>{m.name.slice(0, 3)}</span>)}</div>
     </div>
   );
 }
 
-const FILL: Record<string, string> = { nuclear: "#620059", coal: "#2E2D29", gas: "#C9B48A", hydro: "#6FB1C9", wind: "#175E54", solar: "#E98300", other: "#D9D3C5" };
+const FILL: Record<string, string> = { nuclear: "#620059", coal: "#2E2D29", gas: "#C9B48A", hydro: "#3F7C93", wind: "#6FB1C9", solar: "#E98300", other: "#D9D3C5" };
 export function OneDay({ mix }: { mix: Mix }) {
   const [at, setAt] = useState<number | null>(null);
-  const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0)), top = Math.ceil(Math.max(...tot) / 1e5) * 1e5;
+  const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0)), top = Math.ceil(Math.max(...tot) / 2e4) * 2e4;
   const marks = [1, 2, 3, 4, 5].map((k) => k * 1e5).filter((v) => v < top);
   const X = (h: number) => (h / (n - 1)) * 400, Y = (v: number) => 260 - (v / top) * 260;
   const base = tot.map(() => 0);

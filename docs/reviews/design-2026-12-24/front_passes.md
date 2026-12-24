@@ -62,3 +62,30 @@ is which; the last shadow and the last gradient are gone; the phone's menu no lo
 
 Not taken: moving the lead to datacenters (the spec sets the lead), dropping the mascot (the spec keeps its place), figures out of IBM Plex Mono
 (the spec asks for it; units are now in the text face).
+
+## Pass 3
+
+Before: `stills/p2_1440.jpg`, `stills/p2_390.jpg`. After: `stills/p3_1440.jpg`, `stills/p3_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | Month-old gas and power prices under "live"; the map's key does not match its lines; a missing hour looks like a cheap one | No, for the late prices |
+| Venture partner | The same late prices; nobody says who it is for; the index is a wall | Yes, to an energy colleague |
+| Designer | On the phone a late row's words cross the rule; a price cell grows when pointed at; bold mono figures pasted into the index's sentences | (not asked) |
+| Impeccable critique | The same cell and the same overrun; the week's scrubber is below the first screen; line width too faint to compare. 26 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+Mended:
+
+1. **The index is an index.** Name, dotted leader, figure, and one line under it saying what the figure is and its date. Four tools lead; the
+   sentences with figures bolded inside them are gone, and the four columns' first rules align.
+2. **The whole lead fits the first screen**, map, key, week and ranking together. Lines and key now share one strength, the largest exchange prints its
+   average on the map, "in balance" has a place in the key, and the six exchanges are a bar chart with one row each.
+3. **The strips say when, and what is missing.** 87% of Southern California's hours below zero fell between 8 am and 5 pm; on the northern Plains 75% fell
+   outside them. A missing hour is cross-hatched, the marked hour carries its price, and each strip has its own months.
+
+Also: Brent's fall is stated at the head of the board with both of its dates; a price cell no longer grows; the phone's rows stay inside their rules; the
+phone's strip has its rows and its promise back; wind and water have their own blues, so green means one thing; notes run in reading order.
+
+Not taken: taking the late prices off the board (the chain asks for each row's date, and window 1 has the row about the two feeds); dropping the mascot.
+Read and set aside: the "1 Issue" badge in the mouse pictures is React's development mode meeting the site's own security policy, no fault of the page.
