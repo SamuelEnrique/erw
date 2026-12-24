@@ -6222,37 +6222,37 @@
     "caiso_earlier_from": "2023-12",
     "caiso_earlier_to": "2024-11",
     "caiso_rise_mwh": 2193314.33,
-    "caiso_rise_pct": 63.85,
-    "spp_later_mwh": 13228524.618,
+    "caiso_rise_pct": 63.850217,
+    "spp_later_mwh": 11505378.768,
     "spp_later_from": "2025-12",
     "spp_later_to": "2026-11",
-    "spp_earlier_mwh": 15623139.756,
+    "spp_earlier_mwh": 12943659.769,
     "spp_earlier_from": "2023-12",
     "spp_earlier_to": "2024-11",
-    "spp_rise_mwh": -2394615.138,
-    "spp_rise_pct": -15.33,
+    "spp_rise_mwh": -1438281.001,
+    "spp_rise_pct": -11.111857,
     "fastest_grid": "CAISO",
-    "fastest_rise_pct": 63.85
+    "fastest_rise_pct": 63.850217
    },
    "tables": [
     "iso_curtailment_monthly"
    ],
-   "computed_at": "2026-12-10T11:10:36Z",
+   "computed_at": "2026-12-24T20:32:40Z",
    "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
    "question": "Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?",
-   "source_line": "Source: CAISO; SPP, ERW table iso_curtailment_monthly, read 2026-12-02.",
-   "footnote": "Rows behind it: iso_curtailment_monthly (CAISO; SPP; license public; read 2026-12-02). 48 rows in the CSV. The grids whose curtailment the warehouse holds by month are CAISO and SPP (iso_curtailment_monthly, derived from each operator's own curtailment reports; ERCOT's is not in it). For each, wind and solar curtailed (curtailed_wind_mwh plus curtailed_solar_mwh, MWh) are added over the twelve months that end with the latest month both grids hold, and over the twelve months that end two years before it. The rise is the later total against the earlier one, in MWh and in percent. A month a grid does not hold is not filled: a window that misses a month is named and its total is not compared.",
+   "source_line": "Source: CAISO; SPP, ERW table iso_curtailment_monthly, read 2026-12-24.",
+   "footnote": "Rows behind it: iso_curtailment_monthly (CAISO; SPP; license public; read 2026-12-24). 48 rows in the CSV. The grids whose curtailment the warehouse holds by month are CAISO and SPP (iso_curtailment_monthly, derived from each operator's own curtailment reports; ERCOT's is not in it). For each, wind and solar curtailed (curtailed_wind_mwh plus curtailed_solar_mwh, MWh) are added over the twelve months that end with the latest month both grids hold, and over the twelve months that end two years before it. The rise is the later total against the earlier one, in MWh and in percent. A month a grid does not hold is not filled: a window that misses a month is named and its total is not compared.",
    "csv_header": [
     "Energy Research Warehouse (ERW): Research, WHERE CURTAILMENT ROSE FASTEST",
     "The question as typed: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?",
-    "Computed 2026-12-10T11:10:36Z by warehouse/analysis/research/q_curtailment_rise.py; method /data/methods/research_typed_questions on the ERW site",
-    "Table iso_curtailment_monthly: publisher CAISO; SPP; license public; read 2026-12-02",
+    "Computed 2026-12-24T20:32:40Z by warehouse/analysis/research/q_curtailment_rise.py; method /data/methods/research_typed_questions on the ERW site",
+    "Table iso_curtailment_monthly: publisher CAISO; SPP; license public; read 2026-12-24",
     "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
    ],
-   "csv_sha256": "2fc1520dfebcb8a0c20871f624851a6f06b10d020822a7684aeaad63e593f6b2",
+   "csv_sha256": "ee9d0eccbdd8d0d3b0e22ca0583dcab4cac7350e75376422b08bcaf5ed65edce",
    "title": "WHERE CURTAILMENT ROSE FASTEST",
    "subtitle": "Of the grids held, curtailment of wind and solar rose fastest in CAISO: 5.63 million MWh in the twelve months to 2026-11, 64% more than the 3.44 million MWh two years before",
-   "why": "Wind and solar output curtailed, added over 2025-12 to 2026-11 against 2023-12 to 2024-11: CAISO 3,435,093 MWh to 5,628,407 MWh (63.9%); SPP 15,623,140 MWh to 13,228,525 MWh (-15.3%). The warehouse holds monthly curtailment for these two grids only; ERCOT's is not among them. A rise in curtailed MWh says how much output was turned away, not why.",
+   "why": "Wind and solar output curtailed, added over 2025-12 to 2026-11 against 2023-12 to 2024-11: CAISO 3,435,093 MWh to 5,628,407 MWh (63.9%); SPP 12,943,660 MWh to 11,505,379 MWh (-11.1%). The warehouse holds monthly curtailment for these two grids only; ERCOT's is not among them. A rise in curtailed MWh says how much output was turned away, not why.",
    "chart": {
     "kind": "bars_free",
     "x": [
@@ -6319,22 +6319,22 @@
       "type": "bar",
       "unit": "thousand MWh",
       "values": [
-       1093.7,
-       880.6,
-       1249.0,
-       2004.0,
-       2580.3,
-       1211.1,
-       1053.1,
-       659.4,
-       337.8,
-       707.3,
-       2126.0,
-       1720.8,
-       1120.2,
-       1086.0,
-       1168.4,
-       2633.3,
+       876.2,
+       785.0,
+       1021.4,
+       1558.4,
+       2128.9,
+       1011.5,
+       872.3,
+       582.5,
+       288.1,
+       578.5,
+       1840.7,
+       1400.2,
+       870.9,
+       932.6,
+       951.4,
+       1689.8,
        1921.5,
        1013.3,
        905.5,
@@ -6342,7 +6342,7 @@
        405.0,
        404.7,
        1194.3,
-       1119.3
+       959.4
       ]
      }
     ],
@@ -6366,11 +6366,11 @@
      "label": "SPP curtailed, twelve months",
      "before": {
       "period": "2024-11",
-      "text": "15.62 million MWh"
+      "text": "12.94 million MWh"
      },
      "after": {
       "period": "2026-11",
-      "text": "13.23 million MWh"
+      "text": "11.51 million MWh"
      },
      "unit": ""
     },
@@ -6378,7 +6378,7 @@
      "label": "Rise over two years",
      "before": {
       "period": "SPP",
-      "text": "-15.3%"
+      "text": "-11.1%"
      },
      "after": {
       "period": "CAISO",
@@ -6393,7 +6393,7 @@
      "table": "iso_curtailment_monthly",
      "publisher": "CAISO; SPP",
      "license": "public",
-     "read": "2026-12-02"
+     "read": "2026-12-24"
     }
    ],
    "rows": [
@@ -6406,7 +6406,7 @@
      "solar_mwh": 23925.213,
      "total_mwh": 29285.683,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6417,7 +6417,7 @@
      "solar_mwh": 21446.024,
      "total_mwh": 26572.864,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6428,7 +6428,7 @@
      "solar_mwh": 230828.318,
      "total_mwh": 242714.114,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6439,7 +6439,7 @@
      "solar_mwh": 727191.32,
      "total_mwh": 774414.884,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6450,7 +6450,7 @@
      "solar_mwh": 1348695.255,
      "total_mwh": 1459998.034,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6461,7 +6461,7 @@
      "solar_mwh": 1361345.63,
      "total_mwh": 1448984.51,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6472,7 +6472,7 @@
      "solar_mwh": 563500.031,
      "total_mwh": 600082.394,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6483,7 +6483,7 @@
      "solar_mwh": 226958.218,
      "total_mwh": 241070.892,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6494,7 +6494,7 @@
      "solar_mwh": 146935.872,
      "total_mwh": 154937.1,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6505,7 +6505,7 @@
      "solar_mwh": 163494.642,
      "total_mwh": 166629.459,
      "table": "iso_curtailment_monthly",
-     "read": "2026-10-01T23:52:01Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6516,7 +6516,7 @@
      "solar_mwh": 154267.631,
      "total_mwh": 182465.163,
      "table": "iso_curtailment_monthly",
-     "read": "2026-11-05T23:18:51Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6527,7 +6527,7 @@
      "solar_mwh": 192591.958,
      "total_mwh": 301252.202,
      "table": "iso_curtailment_monthly",
-     "read": "2026-12-02T13:47:24Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6538,7 +6538,7 @@
      "solar_mwh": 31256.031,
      "total_mwh": 34113.09,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6549,7 +6549,7 @@
      "solar_mwh": 95504.91,
      "total_mwh": 101020.1,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6560,7 +6560,7 @@
      "solar_mwh": 213625.728,
      "total_mwh": 228889.076,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6571,7 +6571,7 @@
      "solar_mwh": 675588.243,
      "total_mwh": 730265.399,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6582,7 +6582,7 @@
      "solar_mwh": 797801.562,
      "total_mwh": 839582.64,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6593,7 +6593,7 @@
      "solar_mwh": 638130.697,
      "total_mwh": 695374.849,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6604,7 +6604,7 @@
      "solar_mwh": 219203.113,
      "total_mwh": 246628.492,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6615,7 +6615,7 @@
      "solar_mwh": 62500.684,
      "total_mwh": 67647.705,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6626,7 +6626,7 @@
      "solar_mwh": 70809.306,
      "total_mwh": 71569.416,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6637,7 +6637,7 @@
      "solar_mwh": 118410.625,
      "total_mwh": 120688.29,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6648,7 +6648,7 @@
      "solar_mwh": 142376.036,
      "total_mwh": 151902.04,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "CAISO",
@@ -6659,51 +6659,51 @@
      "solar_mwh": 142083.497,
      "total_mwh": 147411.872,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:38Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "later",
      "month": "2025-12",
-     "wind_mwh": 1113673.925,
-     "solar_mwh": 6536.754,
-     "total_mwh": 1120210.679,
+     "wind_mwh": 866045.111,
+     "solar_mwh": 4825.51,
+     "total_mwh": 870870.621,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "later",
      "month": "2026-01",
-     "wind_mwh": 1076545.206,
-     "solar_mwh": 9410.301,
-     "total_mwh": 1085955.507,
+     "wind_mwh": 925144.714,
+     "solar_mwh": 7443.057,
+     "total_mwh": 932587.771,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "later",
      "month": "2026-02",
-     "wind_mwh": 1157355.532,
-     "solar_mwh": 11052.561,
-     "total_mwh": 1168408.093,
+     "wind_mwh": 942732.513,
+     "solar_mwh": 8652.619,
+     "total_mwh": 951385.132,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "later",
      "month": "2026-03",
-     "wind_mwh": 2591455.2,
-     "solar_mwh": 41796.417,
-     "total_mwh": 2633251.617,
+     "wind_mwh": 1661013.643,
+     "solar_mwh": 28736.812,
+     "total_mwh": 1689750.455,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
@@ -6714,7 +6714,7 @@
      "solar_mwh": 27873.959,
      "total_mwh": 1921463.771,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
@@ -6725,7 +6725,7 @@
      "solar_mwh": 20398.534,
      "total_mwh": 1013256.184,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
@@ -6736,7 +6736,7 @@
      "solar_mwh": 16841.892,
      "total_mwh": 905455.912,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
@@ -6747,7 +6747,7 @@
      "solar_mwh": 12484.593,
      "total_mwh": 257200.517,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
@@ -6758,7 +6758,7 @@
      "solar_mwh": 6204.184,
      "total_mwh": 405035.185,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
@@ -6769,7 +6769,7 @@
      "solar_mwh": 9872.579,
      "total_mwh": 404688.44,
      "table": "iso_curtailment_monthly",
-     "read": "2026-10-01T23:52:01Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
@@ -6780,161 +6780,161 @@
      "solar_mwh": 21162.253,
      "total_mwh": 1194321.303,
      "table": "iso_curtailment_monthly",
-     "read": "2026-11-05T23:18:52Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "later",
      "month": "2026-11",
-     "wind_mwh": 1102668.739,
-     "solar_mwh": 16608.671,
-     "total_mwh": 1119277.41,
+     "wind_mwh": 944514.323,
+     "solar_mwh": 14849.154,
+     "total_mwh": 959363.477,
      "table": "iso_curtailment_monthly",
-     "read": "2026-12-01T15:23:41Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2023-12",
-     "wind_mwh": 1089429.353,
-     "solar_mwh": 4259.638,
-     "total_mwh": 1093688.991,
+     "wind_mwh": 872926.35,
+     "solar_mwh": 3321.317,
+     "total_mwh": 876247.667,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-01",
-     "wind_mwh": 878265.738,
-     "solar_mwh": 2331.273,
-     "total_mwh": 880597.011,
+     "wind_mwh": 782888.692,
+     "solar_mwh": 2099.367,
+     "total_mwh": 784988.059,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-02",
-     "wind_mwh": 1241216.306,
-     "solar_mwh": 7831.285,
-     "total_mwh": 1249047.591,
+     "wind_mwh": 1015591.762,
+     "solar_mwh": 5791.201,
+     "total_mwh": 1021382.963,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-03",
-     "wind_mwh": 1994773.014,
-     "solar_mwh": 9229.054,
-     "total_mwh": 2004002.068,
+     "wind_mwh": 1551432.244,
+     "solar_mwh": 6917.933,
+     "total_mwh": 1558350.177,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-04",
-     "wind_mwh": 2559933.32,
-     "solar_mwh": 20357.986,
-     "total_mwh": 2580291.306,
+     "wind_mwh": 2112073.176,
+     "solar_mwh": 16858.427,
+     "total_mwh": 2128931.603,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-05",
-     "wind_mwh": 1202011.52,
-     "solar_mwh": 9070.962,
-     "total_mwh": 1211082.482,
+     "wind_mwh": 1003186.861,
+     "solar_mwh": 8266.545,
+     "total_mwh": 1011453.406,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-06",
-     "wind_mwh": 1047881.855,
-     "solar_mwh": 5211.1,
-     "total_mwh": 1053092.955,
+     "wind_mwh": 868282.382,
+     "solar_mwh": 4039.623,
+     "total_mwh": 872322.005,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-07",
-     "wind_mwh": 657088.467,
-     "solar_mwh": 2315.491,
-     "total_mwh": 659403.958,
+     "wind_mwh": 580236.731,
+     "solar_mwh": 2224.766,
+     "total_mwh": 582461.497,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-08",
-     "wind_mwh": 337118.851,
-     "solar_mwh": 672.501,
-     "total_mwh": 337791.352,
+     "wind_mwh": 287489.836,
+     "solar_mwh": 651.865,
+     "total_mwh": 288141.701,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-09",
-     "wind_mwh": 704626.315,
-     "solar_mwh": 2669.213,
-     "total_mwh": 707295.528,
+     "wind_mwh": 575895.031,
+     "solar_mwh": 2583.245,
+     "total_mwh": 578478.276,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-10",
-     "wind_mwh": 2117303.788,
-     "solar_mwh": 8707.083,
-     "total_mwh": 2126010.871,
+     "wind_mwh": 1832331.029,
+     "solar_mwh": 8405.077,
+     "total_mwh": 1840736.106,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     },
     {
      "grid": "SPP",
      "entity": "spp:SPP",
      "window": "earlier",
      "month": "2024-11",
-     "wind_mwh": 1709013.322,
-     "solar_mwh": 11822.321,
-     "total_mwh": 1720835.643,
+     "wind_mwh": 1391280.422,
+     "solar_mwh": 8885.887,
+     "total_mwh": 1400166.309,
      "table": "iso_curtailment_monthly",
-     "read": "2026-09-29T01:09:40Z"
+     "read": "2026-12-24T20:29:43Z"
     }
    ],
    "rows_count": 48,
    "csv_name": "erw_2026_research_curtailment_rise_grids.csv",
-   "csv_text": "# Energy Research Warehouse (ERW): Research, WHERE CURTAILMENT ROSE FASTEST\n# The question as typed: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?\n# Computed 2026-12-10T11:10:36Z by warehouse/analysis/research/q_curtailment_rise.py; method /data/methods/research_typed_questions on the ERW site\n# Table iso_curtailment_monthly: publisher CAISO; SPP; license public; read 2026-12-02\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,entity,window,month,wind_mwh,solar_mwh,total_mwh,table,read\nCAISO,caiso:ISO,later,2025-12,5360.47,23925.213,29285.683,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-01,5126.84,21446.024,26572.864,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-02,11885.796,230828.318,242714.114,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-03,47223.564,727191.32,774414.884,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-04,111302.779,1348695.255,1459998.034,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-05,87638.88,1361345.63,1448984.51,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-06,36582.363,563500.031,600082.394,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-07,14112.674,226958.218,241070.892,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-08,8001.228,146935.872,154937.1,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,later,2026-09,3134.817,163494.642,166629.459,iso_curtailment_monthly,2026-10-01T23:52:01Z\nCAISO,caiso:ISO,later,2026-10,28197.532,154267.631,182465.163,iso_curtailment_monthly,2026-11-05T23:18:51Z\nCAISO,caiso:ISO,later,2026-11,108660.244,192591.958,301252.202,iso_curtailment_monthly,2026-12-02T13:47:24Z\nCAISO,caiso:ISO,earlier,2023-12,2857.059,31256.031,34113.09,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-01,5515.19,95504.91,101020.1,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-02,15263.348,213625.728,228889.076,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-03,54677.156,675588.243,730265.399,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-04,41781.078,797801.562,839582.64,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-05,57244.152,638130.697,695374.849,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-06,27425.379,219203.113,246628.492,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-07,5147.021,62500.684,67647.705,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-08,760.11,70809.306,71569.416,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-09,2277.665,118410.625,120688.29,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-10,9526.004,142376.036,151902.04,iso_curtailment_monthly,2026-09-29T01:09:38Z\nCAISO,caiso:ISO,earlier,2024-11,5328.375,142083.497,147411.872,iso_curtailment_monthly,2026-09-29T01:09:38Z\nSPP,spp:SPP,later,2025-12,1113673.925,6536.754,1120210.679,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-01,1076545.206,9410.301,1085955.507,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-02,1157355.532,11052.561,1168408.093,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-03,2591455.2,41796.417,2633251.617,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-04,1893589.812,27873.959,1921463.771,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-05,992857.65,20398.534,1013256.184,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-06,888614.02,16841.892,905455.912,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-07,244715.924,12484.593,257200.517,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-08,398831.001,6204.184,405035.185,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,later,2026-09,394815.861,9872.579,404688.44,iso_curtailment_monthly,2026-10-01T23:52:01Z\nSPP,spp:SPP,later,2026-10,1173159.05,21162.253,1194321.303,iso_curtailment_monthly,2026-11-05T23:18:52Z\nSPP,spp:SPP,later,2026-11,1102668.739,16608.671,1119277.41,iso_curtailment_monthly,2026-12-01T15:23:41Z\nSPP,spp:SPP,earlier,2023-12,1089429.353,4259.638,1093688.991,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-01,878265.738,2331.273,880597.011,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-02,1241216.306,7831.285,1249047.591,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-03,1994773.014,9229.054,2004002.068,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-04,2559933.32,20357.986,2580291.306,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-05,1202011.52,9070.962,1211082.482,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-06,1047881.855,5211.1,1053092.955,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-07,657088.467,2315.491,659403.958,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-08,337118.851,672.501,337791.352,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-09,704626.315,2669.213,707295.528,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-10,2117303.788,8707.083,2126010.871,iso_curtailment_monthly,2026-09-29T01:09:40Z\nSPP,spp:SPP,earlier,2024-11,1709013.322,11822.321,1720835.643,iso_curtailment_monthly,2026-09-29T01:09:40Z\n",
+   "csv_text": "# Energy Research Warehouse (ERW): Research, WHERE CURTAILMENT ROSE FASTEST\n# The question as typed: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?\n# Computed 2026-12-24T20:32:40Z by warehouse/analysis/research/q_curtailment_rise.py; method /data/methods/research_typed_questions on the ERW site\n# Table iso_curtailment_monthly: publisher CAISO; SPP; license public; read 2026-12-24\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,entity,window,month,wind_mwh,solar_mwh,total_mwh,table,read\nCAISO,caiso:ISO,later,2025-12,5360.47,23925.213,29285.683,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-01,5126.84,21446.024,26572.864,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-02,11885.796,230828.318,242714.114,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-03,47223.564,727191.32,774414.884,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-04,111302.779,1348695.255,1459998.034,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-05,87638.88,1361345.63,1448984.51,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-06,36582.363,563500.031,600082.394,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-07,14112.674,226958.218,241070.892,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-08,8001.228,146935.872,154937.1,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-09,3134.817,163494.642,166629.459,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-10,28197.532,154267.631,182465.163,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,later,2026-11,108660.244,192591.958,301252.202,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2023-12,2857.059,31256.031,34113.09,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-01,5515.19,95504.91,101020.1,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-02,15263.348,213625.728,228889.076,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-03,54677.156,675588.243,730265.399,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-04,41781.078,797801.562,839582.64,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-05,57244.152,638130.697,695374.849,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-06,27425.379,219203.113,246628.492,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-07,5147.021,62500.684,67647.705,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-08,760.11,70809.306,71569.416,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-09,2277.665,118410.625,120688.29,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-10,9526.004,142376.036,151902.04,iso_curtailment_monthly,2026-12-24T20:29:43Z\nCAISO,caiso:ISO,earlier,2024-11,5328.375,142083.497,147411.872,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2025-12,866045.111,4825.51,870870.621,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-01,925144.714,7443.057,932587.771,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-02,942732.513,8652.619,951385.132,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-03,1661013.643,28736.812,1689750.455,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-04,1893589.812,27873.959,1921463.771,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-05,992857.65,20398.534,1013256.184,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-06,888614.02,16841.892,905455.912,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-07,244715.924,12484.593,257200.517,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-08,398831.001,6204.184,405035.185,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-09,394815.861,9872.579,404688.44,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-10,1173159.05,21162.253,1194321.303,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,later,2026-11,944514.323,14849.154,959363.477,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2023-12,872926.35,3321.317,876247.667,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-01,782888.692,2099.367,784988.059,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-02,1015591.762,5791.201,1021382.963,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-03,1551432.244,6917.933,1558350.177,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-04,2112073.176,16858.427,2128931.603,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-05,1003186.861,8266.545,1011453.406,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-06,868282.382,4039.623,872322.005,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-07,580236.731,2224.766,582461.497,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-08,287489.836,651.865,288141.701,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-09,575895.031,2583.245,578478.276,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-10,1832331.029,8405.077,1840736.106,iso_curtailment_monthly,2026-12-24T20:29:43Z\nSPP,spp:SPP,earlier,2024-11,1391280.422,8885.887,1400166.309,iso_curtailment_monthly,2026-12-24T20:29:43Z\n",
    "downloads": {
     "csv": "erw_2026_research_curtailment_rise_grids.csv",
     "python": "curtailment_rise_grids.py",
     "stata": "curtailment_rise_grids.do"
    },
-   "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, curtailment_rise_grids). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_curtailment_rise_grids.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\nbest = None\nfor grid, part in d.groupby(\"grid\"):\n    a = part.loc[part[\"window\"] == \"earlier\", \"total_mwh\"].sum()\n    b = part.loc[part[\"window\"] == \"later\", \"total_mwh\"].sum()\n    pct = (b - a) / a * 100\n    print(\"%s_earlier_mwh=%.3f\" % (grid.lower(), a))\n    print(\"%s_later_mwh=%.3f\" % (grid.lower(), b))\n    print(\"%s_rise_pct=%.2f\" % (grid.lower(), pct))\n    if best is None or pct > best[1]:\n        best = (grid, pct)\nprint(\"fastest_grid=%s\" % best[0])\nprint(\"fastest_rise_pct=%.2f\" % best[1])\n",
+   "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, curtailment_rise_grids). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_curtailment_rise_grids.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\nbest = None\nfor grid, part in d.groupby(\"grid\"):\n    a = part.loc[part[\"window\"] == \"earlier\", \"total_mwh\"].sum()\n    b = part.loc[part[\"window\"] == \"later\", \"total_mwh\"].sum()\n    pct = (b - a) / a * 100\n    print(\"%s_earlier_mwh=%.3f\" % (grid.lower(), a))\n    print(\"%s_later_mwh=%.3f\" % (grid.lower(), b))\n    print(\"%s_rise_pct=%.6f\" % (grid.lower(), pct))\n    if best is None or pct > best[1]:\n        best = (grid, pct)\nprint(\"fastest_grid=%s\" % best[0])\nprint(\"fastest_rise_pct=%.6f\" % best[1])\n",
    "do_file": "* ERW Research, curtailment_rise_grids: reproduces the card's numbers from its CSV\n\nclear all\n\nimport delimited \"erw_2026_research_curtailment_rise_grids.csv\", varnames(6) rowrange(7) stringcols(_all) clear\n\ndestring total_mwh, replace force\n\ncollapse (sum) total_mwh, by(grid window)\n\nreshape wide total_mwh, i(grid) j(window) string\n\ngen double rise_pct = (total_mwhlater - total_mwhearlier) / total_mwhearlier * 100\n\nlist grid total_mwhearlier total_mwhlater rise_pct, noobs\n\ngsort -rise_pct\n\ndisplay \"fastest_grid=\" grid[1]\n\ndisplay \"fastest_rise_pct=\" %9.2f rise_pct[1]\n",
    "reproduced": {
     "python": [
@@ -6952,26 +6952,26 @@
      },
      {
       "key": "caiso_rise_pct",
-      "card": 63.85,
-      "file": "63.85",
+      "card": 63.850217,
+      "file": "63.850217",
       "matched": true
      },
      {
       "key": "spp_earlier_mwh",
-      "card": 15623139.756,
-      "file": "15623139.756",
+      "card": 12943659.769,
+      "file": "12943659.769",
       "matched": true
      },
      {
       "key": "spp_later_mwh",
-      "card": 13228524.618,
-      "file": "13228524.618",
+      "card": 11505378.768,
+      "file": "11505378.768",
       "matched": true
      },
      {
       "key": "spp_rise_pct",
-      "card": -15.33,
-      "file": "-15.33",
+      "card": -11.111857,
+      "file": "-11.111857",
       "matched": true
      },
      {
@@ -6982,8 +6982,8 @@
      },
      {
       "key": "fastest_rise_pct",
-      "card": 63.85,
-      "file": "63.85",
+      "card": 63.850217,
+      "file": "63.850217",
       "matched": true
      }
     ],

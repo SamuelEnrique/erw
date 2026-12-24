@@ -53,6 +53,19 @@ class Connector(unittest.TestCase):
     def test_rows_are_counted_and_added(self):
         r = self.got("count_rows", table="ercot_interconnection_queue", where=[{"column": "queue_date", "op": "gte", "value": "2026-11-01"}], sum_of="capacity_mw"); self.assertEqual((r["figure"], r["sum"], r["rows_without_it"], r["source"]["vintage"]), (2, 100.0, 1, "2026-12-21"))
         self.assertEqual(self.got("count_rows", table="ercot_interconnection_queue", where=[{"column": "status", "op": "in", "value": ["active"]}])["figure"], 2); self.assertIn("no column", self.refused("count_rows", table="ercot_interconnection_queue", where=[{"column": "zzz", "value": 1}]))
+    def test_the_values_of_a_column_are_listed_as_written(self):
+        """chain 997: a reader counted Wind and missed Wind - Wind, because nothing showed the three spellings"""
+        was = [dict(x) for x in ENT]; F = ("Wind", "Wind - Wind", "wind - wind")
+        try:
+            for i, f in enumerate(F): ENT.append({**was[0], "entity_id": f"w{i}", "extra": {"fuel_technology": f}})
+            r = self.got("list_values", table="ercot_interconnection_queue", column="fuel_technology", contains="WIND"); self.assertEqual({x["value"]: x["rows"] for x in r["values"]}, dict.fromkeys(F, 1)); self.assertEqual((r["values_found"], r["rows_without_a_value"], r["rows_in_table"]), (3, len(was), len(was) + 3)); self.assertEqual(r["source"]["table"], "ercot_interconnection_queue")
+            self.assertEqual(self.got("count_rows", table="ercot_interconnection_queue", where=[{"column": "fuel_technology", "op": "in", "value": [x["value"] for x in r["values"]]}])["figure"], 3)
+        finally: ENT[:] = was
+        self.assertEqual(self.got("list_values", table="ercot_interconnection_queue", column="status")["rows_without_a_value"], 0); self.assertIn("no column", self.refused("list_values", table="ercot_interconnection_queue", column="nope"))
+        self.assertIn("is a series", self.refused("list_values", table="eia930_all_demand", column="entity")); self.assertIn("is held: license needed", self.refused("list_values", table="nyiso_dam_zone_prices", column="entity")); self.assertIn("is not a public table", self.refused("list_values", table="a_table_not_public", column="x"))
+    def test_a_wrong_entity_is_answered_with_the_near_ones(self):
+        for e in ("ERCO", "US-ERCO"): self.assertIn("Entities with ERCO in their name: eia930:ERCO.", self.refused("describe_table", table="eia930_all_demand", entity=e))
+        self.assertNotIn("in their name", self.refused("describe_table", table="eia930_all_demand", entity="eia930:XXX")); self.assertIn("license needed", self.refused("describe_table", table="nyiso_dam_zone_prices", entity="J"))
     def test_too_many_rows_make_no_figure(self):
         was, M.MAX_ROWS = M.MAX_ROWS, 0
         try: self.w._cat = {r["table_name"]: r for r in CAT}; SER_ = [dict(x) for x in SER]; self.live.__class__.__call__, old = (lambda s, p, q: [SER_[0]] * 1000), self.live.__class__.__call__; self.assertIn("no figure is given from a part", self.refused("get_figure", **self.D))

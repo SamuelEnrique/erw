@@ -82,6 +82,18 @@ class SppTotal(InAFolder):
         self.assertIn("# A table", text)
         self.assertNotIn("Retrieved: before", text)
 
+    def test_retotal_keeps_the_run_that_retrieved_the_table(self):
+        p = os.path.join(self.tmp.name, "spp_curtailment_daily.csv")
+        with open(p, "w", encoding="utf-8", newline="") as f:
+            f.write("# Retrieved: 20261224T152301Z (UTC) by warehouse/connectors/curtailment.py\n")
+            pd.DataFrame(day("spp:SPP", "2024-04-06", 100.0, 7.0, 40.0, 147.0), columns=ip.SERIES_COLS).to_csv(f, index=False)
+        self.assertEqual(cu.spp_retotal(self.log, "20261224T210000Z"), 1)
+        with open(p, encoding="utf-8") as f:
+            said = [x for x in f if x.startswith("# Retrieved:")]
+        self.assertEqual(len(said), 1)
+        self.assertIn("Retrieved: 20261224T152301Z (UTC)", said[0])
+        self.assertIn("run 20261224T210000Z made no request", said[0])
+
     def test_retotal_stops_where_a_part_is_missing(self):
         rows = [r for r in day("spp:SPP", "2024-04-06", 100.0, 7.0, 40.0, 147.0) if r["variable"] != "curtailed_wind_manual_mwh"]
         p = os.path.join(self.tmp.name, "spp_curtailment_daily.csv")
