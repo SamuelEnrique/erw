@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-22T18:13Z",
+ "written": "2026-12-24T18:02Z",
  "green_days": 0,
- "counted_to": "2026-12-21",
+ "counted_to": "2026-12-23",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -7741,6 +7741,152 @@
    "stale": [
     {
      "at": "2026-12-21T16:03",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-22": {
+   "rows": 718,
+   "failed": 0,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 99
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 10,
+     "retried": 1,
+     "failed": 0,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 26
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 74,
+     "skipped": 3,
+     "retried": 1,
+     "failed": 0,
+     "runs": 78
+    },
+    "local:lab-desktop": {
+     "ok": 4,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 4
+    },
+    "local:portable-laptop": {
+     "ok": 24,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 24
+    },
+    "local:samueloldlaptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [],
+   "stale": [
+    {
+     "at": "2026-12-22T15:51",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    }
+   ]
+  },
+  "2026-12-23": {
+   "rows": 880,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 4,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 10,
+     "retried": 1,
+     "failed": 0,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 7,
+     "retried": 0,
+     "failed": 0,
+     "runs": 27
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 3,
+     "retried": 0,
+     "failed": 0,
+     "runs": 100
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 235,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 1,
+     "runs": 238
+    },
+    "local:lab-desktop": {
+     "ok": 42,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 42
+    },
+    "local:samueloldlaptop": {
+     "ok": 3,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 3
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-23T09:29",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git pull --rebase exit 1: committed here, not pushed"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-23T15:43",
      "workflow": "daily prices",
      "step": "ercot_as_prices",
      "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"

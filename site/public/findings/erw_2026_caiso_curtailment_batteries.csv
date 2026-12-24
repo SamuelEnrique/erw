@@ -1,7 +1,7 @@
 # Energy Research Warehouse (ERW): finding batteries_curtailment, BY HOW MUCH DO BATTERIES CUT CURTAILMENT
-# Computed 2026-12-21T09:15:04Z by warehouse/analysis/findings/batteries_curtailment.py; method /data/methods/automated_analysis_findings on the ERW site
+# Computed 2026-12-23T23:29:50Z by warehouse/analysis/findings/batteries_curtailment.py; method /data/methods/automated_analysis_findings on the ERW site
 # Rows: one per Pacific day: curtailed MWh (as counted), solar and wind curtailed, battery charging and discharging MWh, solar generation MWh, intervals and hours held
-# Sources: caiso_curtailment_daily, caiso_battery_storage, caiso_fuel_supply. Pearson r of curtailed_mwh with charging_mwh over these rows: 0.254218 (r squared 0.064627, the R2 of the charging-alone fit)
+# Sources: caiso_curtailment_daily, caiso_battery_storage, caiso_fuel_supply. Pearson r of curtailed_mwh with charging_mwh over these rows: 0.248640 (r squared 0.061822, the R2 of the charging-alone fit)
 day,month,curtailed_mwh,curtailed_solar_mwh,curtailed_wind_mwh,charging_mwh,discharging_mwh,solar_mwh,battery_intervals,solar_hours
 2025-08-24,2025-08,2036.8590000000002,1998.526,38.333,48199.416666666664,38733.916666666664,172551.25,288,24
 2025-08-25,2025-08,3874.701,3745.157,129.544,41692.666666666664,36154.166666666664,141688.75,288,24
@@ -477,4 +477,9 @@ day,month,curtailed_mwh,curtailed_solar_mwh,curtailed_wind_mwh,charging_mwh,disc
 2026-12-13,2026-12,10729.29,9456.127,1273.163,61754.416666666664,54188.83333333333,129532.8334,288,24
 2026-12-14,2026-12,6552.624,5615.749,936.875,62520.416666666664,60487.58333333333,133566.6669,288,24
 2026-12-15,2026-12,10479.103,5313.896,5165.207,65756.0,41129.83333333333,130880.0833,288,24
-2026-12-16,2026-12,9471.267,7765.5,1705.767,54892.83333333333,61327.916666666664,122820.6666,288,24
+2026-12-16,2026-12,9471.267,7765.5,1705.767,54867.08333333333,61328.75,122820.6666,288,24
+2026-12-17,2026-12,7881.2,6706.285,1174.915,59284.0,48481.58333333333,126576.4167,288,24
+2026-12-18,2026-12,1228.204,1078.02,150.184,61375.58333333333,50962.08333333333,130373.66679999999,288,24
+2026-12-19,2026-12,1547.0259999999998,1217.292,329.734,57616.666666666664,52156.666666666664,127083.1666,288,24
+2026-12-20,2026-12,7340.3060000000005,6308.764,1031.542,58706.916666666664,45680.666666666664,122012.9167,288,24
+2026-12-21,2026-12,15108.743,3201.142,11907.601,53797.416666666664,44920.416666666664,109824.0835,288,24
