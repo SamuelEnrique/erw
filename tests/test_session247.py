@@ -66,6 +66,9 @@ class TheBlock(unittest.TestCase):
 
     def test_no_step_asks_a_grid_this_chain_may_not_ask_or_a_paused_publisher(self):
         for name, table, cadence, cmd in self.steps:
+            if name == "dm_load_queues_pull":   # Samuel's ruling of 17 December 2026: the four queues weekly, New York's kept internal
+                self.assertEqual(cmd, "warehouse/connectors/large_load_waits.py --current --publishers nyiso,grantpud,bpa,aeso")
+                continue
             for word in ("nyiso", "isone", "miso", "spp", "pjm", "vascc"):
                 self.assertNotIn(word, cmd.lower(), cmd)
         # session 271: NOAA's weather is in the block since the ceiling became 6,000,000 rows a year (the owner's ruling)
@@ -125,7 +128,7 @@ class TheBlock(unittest.TestCase):
         r = run(["--list"])
         self.assertEqual(r.returncode, 0, r.stderr)
         lines = r.stdout.strip().splitlines()
-        self.assertEqual(len(lines), 31)                                                           # ten steps since session 254, eight more since session 271, two since 277, the two loads, and two since session 3795 (the per-reactor outages' new days and the fleet table), and two since session 7015 (the curtailment profile, the queue statistics), and one since session 7020 (the peak premium), and one since session 7050 (the cost of power), and one since session 7051 (demand with the weather taken out), and one since chain 840 (the U.S. nuclear outages, row FW32)
+        self.assertEqual(len(lines), 34)                                                           # ten steps since session 254, eight more since session 271, two since 277, the two loads, and two since session 3795 (the per-reactor outages' new days and the fleet table), and two since session 7015 (the curtailment profile, the queue statistics), and one since session 7020 (the peak premium), and one since session 7050 (the cost of power), and one since session 7051 (demand with the weather taken out), and one since chain 840 (the U.S. nuclear outages, row FW32)
         self.assertTrue(lines[0].startswith("dm_eia930_total_interchange: eia930_daily_total_interchange (daily): python warehouse/connectors/"), lines[0])
         self.assertTrue(lines[-2].startswith("dm_live_set: python warehouse/supabase/load.py --no-vacuum --only"), lines[-2])
         self.assertTrue(lines[-1].startswith("dm_live_set_weekly (weekly): python warehouse/supabase/load.py --no-vacuum --only"), lines[-1])

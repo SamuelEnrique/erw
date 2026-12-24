@@ -272,3 +272,6 @@ Each can be undone with one commit, or as said.
     tests is one it commits. The Northwest's file now names nine members left out of its demand sum, not four: five report no demand to EIA. Undone by one revert.
 72. **A landing waits while the nightly run tests its commit.** The run tests for half an hour, then pushes; three landings reached main in that time on
     24 December and its push failed three times. Its commit went to main inside landing 61 instead. The wait is in this window's own script (`cycle.sh`).
+73. **The four queues of large power users are copied each week** (Samuel's ruling 6 of Part 2, 17 December). Nothing repeated the pull: the last copies were taken
+    by hand on 14 December. Landing 77 adds three weekly steps to the nightly run: the current copies from New York, Grant County PUD, Bonneville and Alberta
+    (about 6 requests; the Internet Archive is not asked; 490 of the 1,500 requests used), then the two tables of waits. Both stay internal. Undone by one revert.
