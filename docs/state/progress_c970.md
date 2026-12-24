@@ -5,10 +5,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 
 ## If this window stops here (kept current)
 
-0. Live, each with 0 differences in 29 pages: landings 1 to 76 (75 at 19:48 and 76 at 20:29 UTC, 24 December).
+0. Live, each with 0 differences in 29 pages: landings 1 to 79 (the last at 22:00 UTC, 24 December).
 0a. **The driver** (`runs/c970/drive3.sh <in flight> <gate running> <last>` since 24 December, 19:20: a full drive holds back a gate, not a landing; log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 77 to 80** (80: C997-5, 30099, the curtailment files and records, these notes; 79: 30098, SPP's old total leaves the stored answers) (76: 30094, the siting files published each night, and 30097, the tests run by name; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
+0b. **In order: 80, pushed at 22:00, and 81** (81: 30100, California's December 2019 share stays on the fuller month; these notes; 80: C997-5, 30099, the curtailment files and records, these notes; 79: 30098, SPP's old total leaves the stored answers) (76: 30094, the siting files published each night, and 30097, the tests run by name; 77: 30095, the four queues weekly)**,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land75` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
    gated from its own branch (`task/c970-land-28` to `-75` on the data machine; the session numbers are below).
@@ -406,3 +406,6 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 20:34 The nightly run is started by hand (`runs/data_machine_daily.out`). Its push may make a gate void; the driver gates again.
 - 20:36 Landing 80 is made: the connector, 30099 (a total added again keeps the run that retrieved the table), `below_system.json`, one card of the Research answers.
 - **After GitHub's run of 25 December, check:** `eia_fuel_spot_prices` has no price for 7 September 2026 (C997-2), `board_tests` ran, `build_status.py --gate`.
+- 20:51 Landing 77 live, 21:31 landing 78, 22:00 landing 79: 0 differences each. 22:00 Landing 80 pushed.
+- 22:05 30100, landing 81: GitHub's machine lacks `caiso_fuel_supply_history` and wrote California's December 2019 share on 720 of 744 hours each day. It now leaves
+  a month alone where the table holds more hours. Its run of 25 December may still write 3.69% if it starts before 81 is live.

@@ -47,6 +47,22 @@ METHOD_URL = "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtai
 SOURCE = "erw:iso_curtailment_monthly"
 
 
+def fuller_months(in_dir, made):
+    """Session 30100: {(entity, ts_utc)} of CAISO's months this run must leave as the table holds them: a source of CAISO's
+    output is not on this machine, and the table's share rests on more hours than this run could find. GitHub's runner
+    never holds caiso_fuel_supply_history, so from 7 October 2026 it wrote December 2019 each day on 720 of its 744 hours
+    (3.691 percent, where the method's source gives 3.3019). A month left out here is kept by ip.write_csv as it stands."""
+    if all(os.path.exists(os.path.join(in_dir, t + ".csv")) for t in shares.CAISO_BASES[1:]):
+        return set()
+    path = os.path.join(in_dir, NAME + ".csv")
+    if not os.path.exists(path):
+        return set()
+    d = ip.read_series(path, ip.SERIES_COLS)
+    d = d[(d["variable"] == "share_hours_held") & (d["entity"] == shares.ENTITY["caiso"][0])]
+    held = dict(zip(zip(d["entity"], d["ts_utc"]), d["value"].astype(float)))
+    return {k for r in made if r["variable"] == "share_hours_held" and held.get(k := (r["entity"], r["ts_utc"]), 0) > r["value"]}
+
+
 def share_rows(in_dir, log, retrieved):
     """Session 144: the share rows (curtailment_shares.rows), in the table's columns; [] with the reason in the log when
     they cannot be built, so that the monthly sums are written all the same."""
@@ -55,7 +71,12 @@ def share_rows(in_dir, log, retrieved):
     except Exception:
         log("  shares NOT written this run: " + ip.redact(traceback.format_exc()))
         return []
-    return [{**r, "market": "", "node": "", "source": SOURCE, "source_url": METHOD_URL, "retrieved_at": retrieved, "vintage": ""} for r in shares.rows(grids)]
+    made = shares.rows(grids)
+    keep = fuller_months(in_dir, made)
+    if keep:
+        log("  shares kept as the table holds them, on more hours than this machine has: " + ", ".join(sorted(f"{e} {t[:7]}" for e, t in keep)))
+    return [{**r, "market": "", "node": "", "source": SOURCE, "source_url": METHOD_URL, "retrieved_at": retrieved, "vintage": ""} for r in made
+            if (r["entity"], r["ts_utc"]) not in keep]
 
 
 def main(argv=None):
