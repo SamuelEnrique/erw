@@ -99,4 +99,5 @@
 /* ---- a tool's answer in a sentence is a standfirst everywhere, and the bars by year scroll inside their own frame on a phone (on the live page the
    whole page moves sideways) */
 .np.look .brand-a p.font-serif.text-xl { font-weight: 400; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.42; max-width: 62ch; }
-@media (max-width: 899px) { .np.look .brand-a figure[data-look="year-bars"] { overflow-x: auto; } }
+/* the table for screen readers inside it is placed from the page and would widen it, so the figure is made its frame */
+@media (max-width: 899px) { .np.look .brand-a figure[data-look="year-bars"] { overflow-x: auto; position: relative; } }

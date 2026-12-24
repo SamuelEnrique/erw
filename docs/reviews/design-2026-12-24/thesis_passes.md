@@ -120,6 +120,29 @@ context in the drawing of a year "without Fervo"; the phone's list of companies 
 Left for version 2 of the text, which is being written: last round, date and lead in the table of companies; payback after
 running costs; the published tests of the wells; the belief that decides the others.
 
+## The geothermal thesis, pass 3
+
+The thesis was rebuilt before this pass on the c996 chain's version 2: 33 companies, 144 sources, and four pages that were not there (the
+wells, the cost, the exit, first check). Scores: venture partner 7 of 10; design director 7.5 at the desk and 7.0 on a phone; machine-made
+reader 7 (`readers/g3_*.md`). Stills before: `stills/geothermal/pass3-*.jpg` (version 1, after pass 2); after: `pass4-*.jpg`.
+
+The three worst, and what was done:
+
+1. **The cost page set one year's cash beside a loan's rate and called it earning more.** It is a yield and not a return: it pays back none of
+   the cost. The heading, the text and the drawing say so now, and the loan's rate is out of the drawing. The thesis's own page 15 makes the
+   same comparison; it is noted for the c996 chain in `docs/state/c1002/to_c996.md`.
+2. **"Every backer of Fervo was above cost" was false on its own chart**, where the listing sold at 27.00 and trades at 17.64. It says every
+   private round, and that whoever bought at the listing is still below cost.
+3. **A label had fallen out of the wells, and following it found a worse fault of mine**: the well Mazama is still drilling was drawn a
+   further 5,280 feet down, a depth no page gives. It ends in a short open stub now, marked "drilling on", with no scale.
+
+Also mended: red is Fervo in all three drawings of the capital; the four companies that name a customer are in red in the table, and the stage
+of each stands beside it; Coso's 105 MW is called average output, which is why it is not the 229 MW of the federal list; Hephae's last
+round says how much of it was converted from earlier notes; Fervo's renegotiation of some deliveries stands on the buyers' page; a third
+line on the first page says what the record shows so far; "on a page we could open" is said once, on Not known; the headlines are no longer
+all of one mould; the phone has the figures under the squares, the laboratory's line and every share sale; Calpine's sale, whose price was not
+read, is out of the table of exits.
+
 ## The landing page, pass 1
 
 Stills read: `stills/landing/pass1.jpg`. Scores: venture partner 7 of 10; design director 7.4 at the desk and 7.2 on a phone;
