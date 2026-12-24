@@ -48,4 +48,4 @@ For each arm and run: right, wrong with confidence, wrong without it, declined, 
 
 ## Changes after the first answer
 
-None yet.
+1. **The check of arm 3's steps** (24 December, before any answer was read or marked). It matched the connector's command letter for letter, and three readers had written the same command with a shell variable or a function. It now judges what is run: the connector's command and nothing else. A pipe, a sum in the shell, another program or another file still throws the page away. The rule itself is unchanged.

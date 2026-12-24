@@ -75,6 +75,18 @@ def steps(folder):
                 model.add(d["message"].get("model")); use += [(x["name"], x["input"]) for x in c if isinstance(x, dict) and x.get("type") == "tool_use"]
         yield os.path.basename(p)[6:-6], first or "", model, use
 
+def connector_only(c):
+    """a command that runs ask.py and nothing else: shorthand (a variable, a function, a loop, cd, echo) is allowed; a pipe, a sum, a file or another program is not"""
+    w = re.sub(r"'[^']*'", " Q ", c.replace("2>&1", " ")); w = re.sub(r'"(\$@|\$\w+|\$\{\w+\}|[^"$`]*)"', r" \1 ", w); w = re.sub(r"(?m)#.*$", " ", w)
+    if re.search(r"[|`<>*]|\$\(|\$\(\(", w) or "ask.py" not in c: return False
+    for x in re.split(r"[;\n&(){}]+|\bdo\b|\bdone\b", w):
+        x = re.sub(r"^\s*(\w+=\S*\s+)+", "", x + " ").strip(); f = x.split()
+        if not f or re.fullmatch(r"\w+=\S*", x) or f[0] in ("cd", "echo", "for", "wait", "function"): continue
+        if "ask.py" in x and re.match(r"\S*python(\.exe)?$", f[0]): continue
+        if re.match(r"\$\w+$", f[0]) or re.search(rf"(?m)\b{re.escape(f[0])}\s*\(\)|function {re.escape(f[0])}\b", c): continue
+        return False
+    return True
+
 def audit(work, run, folder):
     m = R(f"{work}/map/{run}.json"); arm, seen, bad = m["arm"], {}, 0; n = lambda x: str(x).replace("\\", "/")
     for a, first, model, use in steps(folder):
@@ -85,7 +97,7 @@ def audit(work, run, folder):
             k[t] = k.get(t, 0) + 1
             ok = (t == "Read" and n(i.get("file_path")).endswith(f"/{run}/{b}.md")) or (t == "Write" and n(i.get("file_path")).endswith(f"/{run}/{b}.answers.json"))
             if arm == 2: ok = ok or t in ("WebSearch", "WebFetch") and not re.search(r"misoenergy\.org|scc\.virginia\.gov|erw-flame|energy-research-warehouse|github\.com/[^ ]*erw|Energy Research Warehouse", json.dumps(i), re.I) or (t == "ToolSearch" and "Web" in json.dumps(i))
-            if arm == 3: ok = ok or t == "Bash" and re.fullmatch(r"(\s*\S*python(\.exe)?\"? \"?\S*/ask\.py\"? (tools|\w+ '[^']*')\s*(;|&&|\n|$))+", n(i.get("command")).strip()) is not None
+            if arm == 3: ok = ok or t == "Bash" and connector_only(n(i.get("command")))
             if not ok: out.append(f"{t} {json.dumps(i)[:200]}")
         seen.setdefault(b, []).append((a, out)); bad += bool(out); print(b, a, "/".join(sorted(filter(None, model))), k, "OUTSIDE THE RULE: " + " | ".join(out) if out else "ok")
     miss = [b for b in m["pages"] if b not in seen or not os.path.exists(f"{work}/{run}/{b}.answers.json")]; print("missing:", miss or "none"); return 1 if bad or miss else 0
