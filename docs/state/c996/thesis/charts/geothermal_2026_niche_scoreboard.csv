@@ -1,4 +1,5 @@
 # The niche in twelve numbers, each from a data file of this thesis, an ERW table or a cited page. tier = reported marks the one row that takes in what named papers reported.
+# No page of version 5 reads this file: it is on the wider basis of 36 names, with the annex. Page 1 of version 5 is geothermal_2026_scope_counts.csv.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 what,value,unit,source,tier
 companies in the thesis,36,count,charts/geothermal_2026_map_segments.csv,first

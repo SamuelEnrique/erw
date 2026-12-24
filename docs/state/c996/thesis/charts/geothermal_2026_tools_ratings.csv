@@ -9,7 +9,7 @@ incumbent,"Halliburton, as Sandia reported in 2017","a system with directional, 
 incumbent,"open-hole logging tools, as Sandia reported in 2017",high-temperature versions,260,up to 260 C,a ceiling,not given in the passage,S361,no
 incumbent,"Baker Hughes, for the Department of Energy",a prototype directional drilling system,300,a prototype of 2015 for 50 hours at 300 C,a design aim of a prototype,status not clear in 2017,S361,yes
 federal ask,"Utah FORGE, first research portfolio, 2021",zonal isolation devices,225,devices that work at up to 225 C,what the test site asked makers for,,S369,no
-startup,Hephae Energy Technology,measurement while drilling,210,its investor's page: works above 210 C; roadmap toward 300 C,a maker's claim through an investor; a paper words it 'up to 210 C' (reported) [R4],"no well, customer or run: no page says; its own site is not readable by us",S241,yes
+startup,Hephae Energy Technology,measurement while drilling,210,its investor's page: works above 210 C; roadmap toward 300 C,a maker's claim through an investor; a paper words it 'up to 210 C' (reported) [R4],"no well, customer or run: not readable by us (its own site)",S241,yes
 startup,TerraFerno,completion and well integrity tools,500,packers for 500 C being developed,a design aim,"no customer, field test or price",S310,yes
 startup,400C Energy,a fracturing system,600,rated to 600 C,a maker's rating,"no customer, price or unit of sale on its page",S261,yes
 startup,GA Drilling,"NexTitan, a downhole drive tool",,takes pre-orders ahead of commercial deployment; no price,no temperature on the page read,"a development with Petrobras, offshore; partner of 400C Energy at Salt Cove","S371, S372, S243",yes

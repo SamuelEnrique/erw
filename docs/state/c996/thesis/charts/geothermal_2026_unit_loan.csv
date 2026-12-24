@@ -1,5 +1,5 @@
 # The federal loan's two parts a kilowatt, from the anticipated terms of the conditional commitment (S148), with the owner's own money beside each at the two costs the company states (S14).
-# That the megawatts a part would fund cost USD 5,500 or USD 7,000 per kW is an assumption: the filing names no cost for them.
+# Our sum. The megawatts of each part are from the release filed as Exhibit 99.1 (S1): the Form 8-K names the parts Phase 400 and Phase 600 and gives no megawatts. That both phases cost USD 5,500 per kW, a target the company gives for the Google blocks alone, or USD 7,000, is an assumption.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 part,megawatts,eligible_costs_usd_million,capitalised_interest_usd_million,loan_costs_usd_per_kw,loan_with_interest_usd_per_kw,own_money_at_5500_usd_per_kw,own_money_at_7000_usd_per_kw,loan_share_at_5500_percent,loan_share_at_7000_percent,own_money_at_5500_usd_million
 "first part, 400 MW",400.0,1750.0,158.0,4375,4770,1125,2625,79.5,62.5,450.0

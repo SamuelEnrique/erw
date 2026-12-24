@@ -1,5 +1,5 @@
 # One row a box of the map, in the order of the chain: companies, the first tier for the core and for all, the same with the reported tier, and the incumbents and oilfield majors that compete or supply there.
-# The picture of page 3 is drawn from this file.
+# No picture of version 5 is drawn from this file: its counts and sums are on the wider basis of 36 names, with the annex. Page 3 of version 5 reads only its column of incumbents; the boxes of page 3 are geothermal_2026_scope_boxes.csv.
 # Version 4: company_names lists each box's companies, core or edge marked, so that the map is drawn from this file alone. Rows rounded apart: the companies' own rounded sums in geothermal_2026_map_segments.csv can add to 0.1 more or less than a box's figure here.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 segment,companies,of_them_core,first_tier_core_usd_million,first_tier_all_usd_million,with_the_reported_tier_usd_million,share_of_first_tier_percent,incumbents_and_majors_in_the_box,source,company_names

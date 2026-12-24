@@ -1,17 +1,18 @@
 # Companies whose first dated round or offering on a page open to the reader fell in 2020 to 2023: whether a later one followed, and after how many months.
 # From geothermal_2026_rounds_class.csv, venture equity and Form D rows with a date; a round on a closed page is not seen.
+# Version 5: status_v5 is the company's status under the scope tests of geothermal_2026_map_segments.csv; the thesis counts core and 'in scope, not proven' and keeps the annex apart.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-company,first_dated_round,next_dated_round,months_between
-Zanskar,2022-08-26,2024-05,21
-GA Drilling,2022-03-30,,
-Eden GeoPower,2023-10,,
-Fervo Energy,2021-03-18,2022-08-08,17
-Quaise Energy,2020-05-22,2021-07-30,14
-Eavor Technologies,2021-02-16,2023-10-25,32
-GreenFire Energy,2022-03-01,,
-Sage Geosystems,2021-06-24,2026-01-21,55
-Quidnet Energy,2020-06-23,2024-05-22,47
-ICE Thermal Harvesting,2021-03-15,,
-CeraPhi Energy,2022,,
-Controlled Thermal Resources,2023-08-17,,
-Bedrock Energy,2022-07-22,2023-10-11,15
+company,first_dated_round,next_dated_round,months_between,status_v5
+Zanskar,2022-08-26,2024-05,21,core
+GA Drilling,2022-03-30,,,core
+Eden GeoPower,2023-10,,,core
+Fervo Energy,2021-03-18,2022-08-08,17,core
+Quaise Energy,2020-05-22,2021-07-30,14,core
+Eavor Technologies,2021-02-16,2023-10-25,32,core
+GreenFire Energy,2022-03-01,,,core
+Sage Geosystems,2021-06-24,2026-01-21,55,core
+Quidnet Energy,2020-06-23,2024-05-22,47,annex: another business
+ICE Thermal Harvesting,2021-03-15,,,annex: another business
+CeraPhi Energy,2022,,,annex: another business
+Controlled Thermal Resources,2023-08-17,,,annex: another business
+Bedrock Energy,2022-07-22,2023-10-11,15,annex: another business

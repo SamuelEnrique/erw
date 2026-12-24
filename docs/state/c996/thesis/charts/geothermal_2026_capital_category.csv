@@ -1,4 +1,4 @@
-# in_the_page_table is yes for the 12 rows of page 7's table: the rows in the total and the federal commitment; it is no for four rows the file holds beside them, which the page names in a sentence: the Department of Energy's selections, Controlled Thermal Resources' notes and the incumbent's two issues.
+# in_the_page_table is yes for the 11 rows of page 7's table: the ten rows in the in-scope total and the federal commitment; it is no for the five rows the file holds beside them: Bedrock Energy's financing and Controlled Thermal Resources' notes, which the page names in a sentence as outside the total, the Department of Energy's selections and the incumbent's two issues.
 # Money raised or committed in the twelve months from 24 December 2025 to 24 December 2026, by category.
 # in_niche_total is yes for money raised or committed by one of the companies with a sum in USD on an open page; a commitment not closed, a selection and the incumbent's issues are shown and not added.
 # Version 5: in_scope_total_v5 is yes for money raised or committed, with a sum in USD on an open page, by a company in scope; a company of the annex, a commitment not closed and the incumbent's issues are outside.
@@ -11,7 +11,7 @@ private rounds and offerings,"Quaise Energy, Form D offering (equity)",179.3,202
 private rounds and offerings,"Mazama Energy, new capital with a Series B",135.0,2026-09-17,the Series B alone is not stated,S216,yes,yes,yes
 private rounds and offerings,"Zanskar, Series C",115.0,2026-01,closed,S237,yes,yes,yes
 private rounds and offerings,"Sage Geosystems, Series B",97.0,2026-01-21,the page says over USD 97 million,S210,yes,yes,yes
-private rounds and offerings,"Bedrock Energy, financing (heat for buildings)",24.0,2026-11-16,closed,S267,yes,yes,no
+private rounds and offerings,"Bedrock Energy, financing (heat for buildings)",24.0,2026-11-16,closed,S267,yes,no,no
 private rounds and offerings,"TerraWave Energy, a raise by its newsroom's headlines",22.0,2026-12,kind not stated,S339,yes,yes,yes
 private rounds and offerings,"Hephae Energy Technology, Form D offering less converted SAFEs",11.5,2026-06-30,"first sale; USD 17.8 million sold, USD 6.3 million of it converted SAFEs",S263,yes,yes,yes
 private rounds and offerings,"GTO Technologies, final close of its seed round",2.7,2026-01-14,closed; the last part of a seed round of USD 5 million,S347,yes,yes,yes

@@ -1,4 +1,5 @@
 # Companies looked at for the thesis and left out, one line each, from the records of what was dropped and of what waits on permission.
+# No page of version 5 reads this file: it is on the earlier basis. The names left out under the scope tests, 22 of them, are the rows of geothermal_2026_map_segments.csv whose status_v5 begins 'left out' or 'not readable'; two names of this file are in scope there.
 # Version 4: money_reported is what a named paper reported (the reported tier); toolmaker_stopped_or_turned marks a drilling toolmaker that has stopped or turned to another trade.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 company,why_left_out,money_reported,reported_source,toolmaker_stopped_or_turned

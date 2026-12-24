@@ -11,7 +11,7 @@ well,GreenFire Energy,"Sierra Army Depot, to be drilled",204,204,target 204 C,,,
 well,Fervo Energy,"Sawtooth 7, its newest design",238,238,460 F,19500,21,S38,,measured in a well or set as its target,
 well,Quaise Energy,"Project Obsidian, Oregon, drilling",265,365,265 to 365 C at the bottom of the hole,,,"S217, S220",,measured in a well or set as its target,
 well,Mazama Energy,"Newberry, Oregon",331,400,629 F (331 C) reached; target 750 F (400 C),10350,15,S216,,measured in a well or set as its target,
-tool,Hephae Energy Technology,measurement while drilling,210,300,works above 210 C; roadmap toward 300 C,,,S241,210,"a maker's statement of a ceiling or a design aim, not a record of service","no well, customer or run: no page says; its own site is not readable by us"
+tool,Hephae Energy Technology,measurement while drilling,210,300,works above 210 C; roadmap toward 300 C,,,S241,210,"a maker's statement of a ceiling or a design aim, not a record of service","no well, customer or run: not readable by us (its own site)"
 tool,TerraFerno,completion and production tools,300,500,designed for 300 C and 500 C,,,S310,500,"a maker's statement of a ceiling or a design aim, not a record of service","no customer, field test or price on its site"
 tool,400C Energy,"calidus, a fracturing system",600,600,rated to 600 C,,,S261,600,"a maker's statement of a ceiling or a design aim, not a record of service","no customer, price or unit of sale on its page"
 tool,Ozark Integrated Circuits,XNode electronics,-180,800,from -180 to 800 C,,,S256,800,"a maker's statement of a ceiling or a design aim, not a record of service",no geothermal customer or well named
