@@ -14,7 +14,6 @@
 # S296: https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm
 firm,state,as_told,mw,sources_of_the_firm
 Bloom Energy,announced or optioned,"Oracle, up to 2,800 in all",2800,"S219, S60, S98, S202, S37, S203"
-Bloom Energy,announced or optioned,"NTT DATA, 900 worldwide",900,"S219, S60, S98, S202, S37, S203"
 Bloom Energy,contracted or ordered,"Oracle, 1,200",1200,"S219, S60, S98, S202, S37, S203"
 Bloom Energy,contracted or ordered,"Cheyenne, 702",702,"S219, S60, S98, S202, S37, S203"
 Bloom Energy,contracted or ordered,"Nebius, 328",328,"S219, S60, S98, S202, S37, S203"

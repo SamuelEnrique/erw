@@ -10,7 +10,6 @@
 # S187: https://www.elpasotexas.gov/assets/Press-Releases/2026.06.18-NEWS-RELEASE_City-Opposes-Proposed-McCloud-Generation-CCN-Cites-Deficient-Analysis-and-Risks-to-Ratepayers.pdf
 # S190: https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm
 # S231: https://www.sec.gov/Archives/edgar/data/1984060/000119312526099341/aesi-20260304.htm
-# S259: https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm
 # S273: https://www.sec.gov/Archives/edgar/data/107263/000010726325000143/wmb_20250930xer.htm
 # S279: https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm
 what_it_buys,seller_and_buyer,mw,usd_million,usd_million_per_mw_low,usd_million_per_mw_high,basis,source
@@ -20,9 +19,7 @@ Machine,ERock to a regional utility,366,290,0.79,0.79,worked out: sum over size,
 Gas plant,ProPetro's own cost,,,1.4,1.5,its own guidance,S73
 Gas plant,"El Paso Electric, McCloud, for Meta",366,551.8,1.51,1.51,worked out: sum over size,S187
 "Gas plant with batteries, first outlay","Solaris, a hypothetical sample",300,600,2.00,2.00,worked out: sum over size,S38
-"The same, all spending over 15 years","Solaris, the same sample",300,850,2.83,2.83,worked out: sum over size,S38
 "Gas plants with pipelines, as first agreed","Williams, Apollo and Aquila",1010,3100,3.07,3.07,worked out: sum over size,"S279, S65"
 Gas plant with pipelines,"Williams, Socrates",556,2000,3.60,3.60,worked out: sum over size,"S273, S65"
 "Expected cost of a first phase, storage included","Vistra and partners, Bryant Ranch",486,2300,4.73,4.73,worked out: sum over size,S35
-"Fuel cells alone, if the order is for the whole plant","Bloom to AEP, Cheyenne",702,2650,3.77,3.77,assumes the order is for the whole plant,"S259, S98"
 Fuel cell plant,"AEP, Cheyenne",702,4000,5.70,5.70,worked out: sum over size,S98

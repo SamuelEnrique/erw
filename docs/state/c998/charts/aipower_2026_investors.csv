@@ -36,7 +36,6 @@
 # S308: https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development
 # S314: https://www.tpg.com/news-and-insights/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations
 # S322: https://www.terrapower.com/terrapower-announces-650-million-fundraise
-# S329: https://vantage-dc.com/news/vantage-data-centers-secures-1-6b-investment-in-apac-platform-from-gic-and-adia/
 # S372: https://thinklabs.ai/about
 # S374: https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-e-funding
 # S375: https://www.aalo.com/post/aalo-closes-100m-series-b
@@ -73,7 +72,6 @@ Emerson Collective,3,"Antora B, Emerald A, GridCARE A","S384, S130, S201"
 Engine Ventures,3,"Blue Energy, DG Matrix A, Form F","S214, S246, S314"
 Founders Fund,3,"Crusoe D and F, Parallax seed, Radiant D","S380, S117, S396, S264"
 General Catalyst,3,"Amphiform pre-seed, Mainspring F, Parallax A","S405, S288, S396"
-GIC,3,"Crusoe F, Form F, Vantage","S117, S314, S329"
 John Doerr,3,"Antora C, Emerald A, GridCARE A","S151, S130, S201"
 MCJ,3,"Aalo B, Crusoe E, Paces A","S375, S374, S308"
 Salesforce Ventures,3,"Antora C, Crusoe E, Emerald A","S151, S374, S130"
@@ -86,7 +84,7 @@ Atreides Management,2,Crusoe F; Valar B,"S117, S147"
 Bessemer,2,Boom B; Verse B,"S270, S306"
 Blackstone funds,2,"Lancium; VoltaGrid, signed","S131, S205"
 Capricorn,2,Form F; Redwood E,"S314, S248"
-Charlie Songhurst,2,Amphiform pre-seed; TAR A,"S405, S126"
+Charlie Songhurst,2,"Amphiform pre-seed; TAR, round not told","S405, S126"
 Chevron and its venture arm,2,Mainspring; Radiant C and D,"S289, S376, S264"
 CIV,2,"AGent, before its seed; Giga","S485, S24"
 Coatue,2,Form F; Verse B,"S314, S306"
@@ -94,6 +92,7 @@ Congruent Ventures,2,Camus; Fluxco,"S302, S441"
 Dream Ventures,2,Mavria; Valar B,"S462, S147"
 Felicis,2,Exowatt; Radiant C,"S437, S376"
 GE Vernova,2,Emerald A; Form F,"S130, S314"
+GIC,2,Crusoe F; Form F,"S117, S314"
 Google and its venture arm,2,Redwood E; Verse B,"S248, S306"
 Magnetar,2,"Giga; Torus, growth capital","S24, S475"
 Marunouchi Innovation Partners,2,Emerald A; Mainspring F,"S130, S288"

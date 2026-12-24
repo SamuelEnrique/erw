@@ -10,8 +10,6 @@ LOOK AT
 - a constant: sum 'na_lo': 30.4375, days in an average month
 - a constant: sum 'na_hi': 571, days from 24 July 2025 to 15 February 2027
 - a constant: sum 'na_hi': 30.4375, days in an average month
-- a constant: sum 'at_mo': 350, days from 15 April 2026 to 31 March 2027
-- a constant: sum 'at_mo': 30.4375, days in an average month
 - a constant: sum 'permit_gap': 30.4375, days in an average month
 - a constant: sum 'c_apo': 1000, thousands in a million, millions in a billion
 - a constant: sum 'c_soc': 1000, thousands in a million, millions in a billion
@@ -60,18 +58,10 @@ LOOK AT
 - a constant: sum 'd8a': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
 - a constant: sum 'd8b': 12, months in a year
 - a constant: sum 'd8b': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
-- a constant: sum 'd8c': 12, months in a year
-- a constant: sum 'd8c': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
-- a constant: sum 'd8d': 12, months in a year
-- a constant: sum 'd8d': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
 - a constant: sum 'd12a': 12, months in a year
 - a constant: sum 'd12a': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
 - a constant: sum 'd12b': 12, months in a year
 - a constant: sum 'd12b': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
-- a constant: sum 'd12c': 12, months in a year
-- a constant: sum 'd12c': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
-- a constant: sum 'd12d': 12, months in a year
-- a constant: sum 'd12d': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
 - a constant: sum 'xp1': 12, months in a year
 - a constant: sum 'xp1': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
 - a constant: sum 'xp2': 12, months in a year
@@ -90,6 +80,49 @@ LOOK AT
 - a constant: sum 'zy2': 12, months in a year
 - a constant: sum 'zf1': 12, months in a year
 - a constant: sum 'zf2': 12, months in a year
+- a constant: sum 'oncor_a': 825, days, the average Oncor states (large_load_public, Docket 58306)
+- a constant: sum 'oncor_a': 30.4375, days in an average month
+- a constant: sum 'w5': 0.1, the same yearly rate
+- a constant: sum 'w5': 5, years, about, the average length of CoreWeave contracts that S530 states
+- a constant: sum 'w20': 0.1, the same yearly rate
+- a constant: sum 'lrev0': 12, months in a year
+- a constant: sum 'lrev0': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lrev1': 12, months in a year
+- a constant: sum 'lrev1': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lrev2': 12, months in a year
+- a constant: sum 'lrev2': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lrev3': 12, months in a year
+- a constant: sum 'lrev3': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lebd0': 12, months in a year
+- a constant: sum 'lebd0': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lebd1': 12, months in a year
+- a constant: sum 'lebd1': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lebd2': 12, months in a year
+- a constant: sum 'lebd2': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lebd3': 12, months in a year
+- a constant: sum 'lebd3': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lopi0': 12, months in a year
+- a constant: sum 'lopi0': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'lopi2': 12, months in a year
+- a constant: sum 'lopi2': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'd20': 12, months in a year
+- a constant: sum 'd20': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'do_lo': 12, months in a year
+- a constant: sum 'do_lo': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'do_lo': 0.1, the same yearly rate
+- a constant: sum 'do_lo': 1, years of building, 12 months
+- a constant: sum 'do_hi': 12, months in a year
+- a constant: sum 'do_hi': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'do_hi': 0.1, the same yearly rate
+- a constant: sum 'do_hi': 1.5, years of building, 18 months
+- a constant: sum 'bo1': 12, months in a year
+- a constant: sum 'bo1': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'bo2': 12, months in a year
+- a constant: sum 'bo2': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'bo3': 12, months in a year
+- a constant: sum 'bo3': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
+- a constant: sum 'bo4': 12, months in a year
+- a constant: sum 'bo4': 100000, a large number: n times (the n-th root of y, less 1) is the natural logarithm of y
 - a constant: sum 'core': 5, years between new cores, S38
 - a constant: sum 'core': 1000, thousands in a million, millions in a billion
 - a constant: sum 'crf': 0.1, the yearly rate assumed
@@ -108,18 +141,6 @@ LOOK AT
 - a constant: sum 'me80y': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
 - a constant: sum 'me100w': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
 - a constant: sum 'me80w': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
-- a constant: sum 'ms100': 1e+06, dollars in a million
-- a constant: sum 'ms100': 1000, kilowatts in a megawatt
-- a constant: sum 'ms100': 8760, hours in a year
-- a constant: sum 'ms100': 1, the part of the year's hours at full load that the load fills
-- a constant: sum 'ms80': 1e+06, dollars in a million
-- a constant: sum 'ms80': 1000, kilowatts in a megawatt
-- a constant: sum 'ms80': 8760, hours in a year
-- a constant: sum 'ms80': 0.8, the part of the year's hours at full load that the load fills
-- a constant: sum 'ms100j': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
-- a constant: sum 'ms80y': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
-- a constant: sum 'ms100w': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
-- a constant: sum 'ms80w': 1000, cubic feet in a thousand, and kilowatt-hours in a megawatt-hour
 - a constant: sum 'ma100': 2.275, USD million a megawatt: 2,275 a kilowatt, S501
 - a constant: sum 'ma100': 1e+06, dollars in a million
 - a constant: sum 'ma100': 1000, kilowatts in a megawatt
@@ -141,13 +162,8 @@ LOOK AT
 - a constant: sum 'sh_lo': 10, USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW
 - a constant: sum 'sh_hi': 8, USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW
 - a constant: sum 'nvsb': 1000, thousands in a million, millions in a billion
-- a count: 190, days the youngest of the seven major source applications pending on 7 October 2026 had waited, charts/aipower_2026_texas_permits.csv
-- a count: 362, days the oldest of the same seven had waited
-- a count: 1,041, megawatts of the largest plant with a standard permit in charts/aipower_2026_texas_permits.csv, counted from S454
-- a count: 38, megawatts of the smallest of the same 32
 - a count: 687, days: Oncor's median as large_load_public gives it (row llpub, Docket 58306, item 210, page 64; the field duration_as_stated is text)
 - a count: 825, days: Oncor's average, the same document and page, large_load_public
-- a count: 220, days: ERCOT's measured delay, large_load_public (Project 55999, item 121, page 8)
 - a count: 79, finished transmission connections behind Oncor's median and average, large_load_statements, the same document
 - a count: 44.6, USD billion: whole page of S410, "The Anthropic Services Agreements provide for aggregate payments to us of up to approximately $44.6 billion"
 - a count: 500, USD million: whole page of S47, "a total commitment of up to $500,000", in thousands of dollars, the MUFG facility of 10 February 2026

@@ -1,16 +1,13 @@
-# Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 70 stand in the report's section 7
+# Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 7
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S24: https://www.gigaenergy.com/news/giga-energy-raises-465m
-# S39: https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million
 # S47: https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm
 # S59: https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm
 # S81: https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility
 # S84: https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm
 # S110: https://reverion.com/en/reverion-raises-175m-series-b-to-scale-production-of-its-dispatchable-carbon-negative-power-plants-tenfold/
 # S117: https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding
-# S121: https://heronpower.com/news-stories/heron-power-secures-60-million-credit-facility-and-adds-ex-tesla-cfo-zach-kirkhorn-to-its-board
-# S126: https://www.tar.com/
 # S130: https://www.emerald.ai/blog/emerald-ai-raises-150-million-series-a
 # S133: https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Guarantees-SB-Energys-PORTS-Pike-Technology-Campus-in-Ohio-to-Exclusively-Host-NVIDIA-AI-Compute/default.aspx
 # S134: https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm
@@ -18,7 +15,6 @@
 # S138: https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm
 # S147: https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia
 # S151: https://www.antora.com/insights/series-c
-# S155: https://www.sec.gov/Archives/edgar/data/1829794/000168316826005723/empery_ex9901.htm
 # S159: https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/
 # S170: https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm
 # S176: https://www.sec.gov/Archives/edgar/data/1004315/000165495426006411/a6288k.htm
@@ -29,7 +25,6 @@
 # S248: https://www.redwoodmaterials.com/news/redwood-materials-announces-final-close-of-425m-series-e/
 # S255: https://openai.com/index/stargate-sb-energy-partnership/
 # S259: https://www.sec.gov/Archives/edgar/data/4904/000000490426000003/aep-20260104.htm
-# S396: https://eclipse.capital/blog/building-turbines-on-ai-timelines
 # S398: https://www.pipersandler.com/investment-banking-transactions/onepwr-solutions-20260901
 # S475: https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry
 # S486: https://www.davispolk.com/experience/form-energy-750-million-series-g-financing
@@ -45,11 +40,6 @@ Young companies,"Redwood, Series E",425,,January,final close,,S248
 Young companies,Blue Energy,380,,21 April,"VXI Capital; ""financing""",,S214
 Young companies,"Reverion, Series B",175,,29 September,Kembara,,S110
 Young companies,"Emerald AI, Series A",150,,25 August,"Energize, DCVC; valued at 1,050",1050,S130
-Young companies,"Heron, Series B",140,,February,"Andreessen Horowitz, Breakthrough",,S121
-Young companies,"Peak, Series B",132,,24 November,General Motors Ventures; 25 of debt beside it,,S39
-Young companies,"TAR, Series A",120,,September,Spark Capital,,S126
-Young companies,"Parallax, seed and Series A",117,,told 24 September,"Eclipse, Lux; Greylock, General Catalyst",,S396
-Young companies,"Cardinal, Series A",70,,July,"Hood River; 20 of it bought about 8 percent, or 250 for the whole [a]",,S155
 "Whole firms, projects and public offerings",Alphabet buys Intersect,5900,,10 March,whole company,,S228
 "Whole firms, projects and public offerings","Williams, 49 percent of five plants",5340,,13 July,"Blackstone and partners; 4,400 to build",,S170
 "Whole firms, projects and public offerings",An AI lab buys OnePWR's platform,3400,,September,the adviser leaves the lab unnamed,,S398

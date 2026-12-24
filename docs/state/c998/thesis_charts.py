@@ -120,7 +120,7 @@ for who, usd, day, note, src in t:
         continue
     value = re.search(r"valued at ([\d,]+)", note)
     rows.append([kind, who, num(usd), "up to" if "up to" in usd else "", day, note, value.group(1).replace(",", "") if value else "", src])
-write("capital", "Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 70 stand in the report's section 7",
+write("capital", "Where the capital went, 24 December 2025 to 24 December 2026 (USD million); equity, debt and orders are not to be added; rounds under 150 stand in the report's section 7",
       ["kind", "who", "usd_million", "qualifier", "date_2026", "from_whom_and_state", "value_of_the_firm_usd_million_where_told", "source"], rows)
 
 # annex B: the investors and their companies, one row a pair
@@ -128,13 +128,14 @@ rows = []
 _, t = table("Investors in three or more of the companies here")
 for inv, n, which, src in t:
     rows.append([inv, n, which, src])
-_, t = table("Investors in two")
-rows += [[x.strip(), 2, which, src] for inv, which, src in t for x in inv.split(";")]
+two = V3[V3.index("**Investors in two of the companies here**"):V3.index("## Annex C.")]
+for inv, which, src in re.findall(r"(?m)^- ([^:]+): (.+) \[([^\]]+)\]$", two):
+    rows += [[x.strip(), 2, which, src] for x in inv.split(";")]
 write("investors", "Investors named by a company or by themselves in two or more of the report's companies, any round; companies counted, not money",
       ["investor", "companies", "which_with_round", "source"], rows)
 
 # annex H: the four states of a megawatt
-_, t = table("The same firms' megawatts, by state")
+_, t = table("Three firms' megawatts, by state")
 rows = []
 for firm, *cells, src in t:
     for state, cell in zip(("announced or optioned", "contracted or ordered", "being built", "running"), cells):
@@ -143,20 +144,22 @@ for firm, *cells, src in t:
 write("states", "Megawatts of on-site power by state, a firm a block; never to be added across states or firms (MW)",
       ["firm", "state", "as_told", "mw", "sources_of_the_firm"], rows)
 
-# 3.2 one plant, four parties
-_, t = table("One bare gas plant, four parties")
+# 3.2 one plant, the delay that pays for it, counted as lost and as put off
+_, t = table("One bare gas plant at USD 1.4 to 2.00 million a megawatt")
 rows, asks = [], ""
-for who, basis, plans, dear, out_, src in t:
+for who, basis, lost, off, out_, src in t:
     asks = who or asks
-    dear = plans if dear == "the same" else dear
-    unit = "years" if "year" in plans else "months"
-    notes = [re.sub(r"[\d.]+ to [\d.]+|months|years|a wait of", "", x).strip() for x in plans.split(";")]
-    for case, cell in (("the campuses' plans", plans), ("the dear case", dear)):
-        for note, part in zip(notes, cell.split(";"), strict=True):
-            lo, hi = re.findall(r"\d[\d.]*", part)
-            rows.append([asks, basis, case, lo, hi, unit, note, out_, src])
-write("three_sums", "One bare gas plant at USD 1.4 to 2.00 million a megawatt, counted by four parties; all worked out in the report",
-      ["who_asks", "what_is_counted", "case", "low", "high", "unit", "note", "left_out", "source"], rows)
+    for way, cell in (("lost", lost), ("put off", off)):
+        m = re.fullmatch(r"([^(]+) \(([^)]+)\)", cell)
+        for case, part in (("the campuses' plans", m.group(1)), ("the dear case", m.group(2))):
+            v = re.findall(r"\d[\d.]*", part.replace("eight", "8"))
+            open_ = "or more" in part
+            rows.append([asks, basis, way, case, v[0], "" if open_ else v[1], "years" if open_ else "months", "or more" if open_ else "", out_, src])
+own = re.search(r"\*\*The owner with a contract\*\* counts years, not delay: ([\d.]+) to ([\d.]+) of .+?, and ([\d.]+) to ([\d.]+) with new cores", V3)
+for lo, hi, note in ((own[1], own[2], ""), (own[3], own[4], "with new engine cores every five years")):
+    rows.append(["Owner with a contract", "Solaris' own estimate of operating profit, 0.44 a year", "earned", "one megawatt of plant", lo, hi, "years", note, "interest, tax, and the machine's worth afterwards", "S73, S38, S112"])
+write("three_sums", "One bare gas plant at USD 1.4 to 2.00 million a megawatt, and the delay (or, for an owner, the years) that pays for it, counted as time lost and as a contract put off in value today at 10 percent; all worked out in the report",
+      ["who_asks", "what_is_counted", "way_of_counting", "case", "low", "high", "unit", "note", "left_out", "source"], rows)
 
 # 3.3 a megawatt-hour, all in
 _, t = table("A megawatt-hour, all in")
@@ -166,27 +169,28 @@ for plant, before, mid, jan, inputs, src in t:
         v = re.findall(r"\d[\d.]*", cell)
         if cell == "-" or not v:
             continue
-        what = "gas alone, July 2026" if cell.startswith("gas adds") else "delivered price, October 2026" if src == "T6" else what
+        what = "gas alone, July 2026" if cell.startswith("gas adds") else ("delivered price, October 2026" if cell == mid else "delivered price, January 2026") if src == "T6" else what
         rows.append([clean(plant), what, v[0], v[1] if len(v) > 1 else v[0], inputs, src])
 write("mwh", "What a megawatt-hour of on-site gas power costs, all in, for a load that runs at 100 (low) or 80 (high) percent all year, beside a fuel cell contract and what Texas industry pays (USD a megawatt-hour); worked out in the report but for the industry's price",
       ["plant", "what_is_in_it", "low", "high", "main_inputs", "source"], rows)
 
 # 3.4 the three returns
-_, t = table("Three returns on plants of the same kind")
+_, t = table("Returns told on plants of the same kind")
 rows = []
 for what, rate, kind, terms, src in t:
     v = re.findall(r"\d[\d.]*", rate)
-    rows.append([what, v[0], v[-1], kind, terms, src])
-write("returns", "Three returns told on on-site gas plants (percent a year); three things and not one market's price for one thing",
-      ["what_is_priced", "percent_low", "percent_high", "what_it_is", "terms", "source"], rows)
+    lo, hi = (v[0], v[-1]) if v else ("", "")          # "mid to high teens" is the firm's own word; no number is put on it
+    rows.append([what, lo, hi, rate, kind, terms, src])
+write("returns", "Returns told on on-site gas plants (percent a year); different things and not one market's price for one thing",
+      ["what_is_priced", "percent_low", "percent_high", "as_told", "what_it_is", "terms", "source"], rows)
 
 # 8 the open problems
-_, t = table("Where a first cheque could go")
+_, t = table("Seven problems, and what would argue against a company on each")
 rows = []
 for named, sold, firms, missing, need, against, src in t:
     m = re.match(r"\*\*(.+?)\.\*\* (.+)", named)
     rows.append([m.group(1), m.group(2), sold, firms, missing, need, against, src])
-write("problems", "Seven problems around an on-site plant that two to seven searches each on 24 December 2026 found open; the last two columns before the source are the report's readings, not advice",
+write("problems", "Seven problems around an on-site plant for which two to seven searches each on 24 December 2026 found no young firm selling the whole answer; established firms sell parts of most; the last two columns before the source are the report's readings, not advice",
       ["problem", "who_names_it", "sold_today", "young_firms_found", "what_is_missing", "a_new_firm_would_need", "no_company_in_it_if", "source"], rows)
 
 # 4.2 what was promised, and what is told now

@@ -5,7 +5,6 @@
 # S54: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm
 # S65: https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm
 # S98: https://www.aep.com/news/stories/view/12314/
-# S112: https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm
 # S179: https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm
 # S191: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm
 # S220: https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure
@@ -13,8 +12,7 @@
 # S279: https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm
 # S410: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
 measure,who_or_plant,set_against,value,unit,basis,source
-earned in a year,"Solaris, supplying power on long contracts",,0.44,USD million a megawatt,"its own estimate of operating profit before interest, tax and depreciation, on about 1,850 MW",S112
-earned in a year,"Williams, Apollo and Aquila",,0.61,USD million a megawatt,"the same profit, from its statement that the cost is about five times it","S279, S65"
+earned in a year,"Williams, Apollo and Aquila",,0.61,USD million a megawatt,"operating profit before interest, tax and depreciation: it says the cost is about five times it","S279, S65"
 earned in a year,"Applied Digital, 210 MW leased for 15 years",,1.65,USD million a megawatt,average rent on computing load,S191
 earned in a year,"TeraWulf, 401 MW leased to Anthropic for 20 years",,2.37,USD million a megawatt,the same,S179
 earned in a year,"CoreWeave, selling computing",,8.6,USD million a megawatt,"revenue, third quarter of 2026 times four, over 1,700 MW active at its end",S54

@@ -1,7 +1,6 @@
 # What a megawatt-hour of on-site gas power costs, all in, for a load that runs at 100 (low) or 80 (high) percent all year, beside a fuel cell contract and what Texas industry pays (USD a megawatt-hour); worked out in the report but for the industry's price
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
 # figures as in the report; a figure worked out there is named so in its column or its note
-# S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
 # S202: https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm
 # S247: https://www.bloomenergy.com/wp-content/uploads/bloom-energy-server-datasheet-feb-2026.pdf
 # S501: https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf
@@ -9,15 +8,13 @@
 # S513: https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf
 # T6: ERW table `eia_retail_electricity_prices`: EIA, Electric Power Monthly, average retail price of electricity to industry, by state and month; retrieved 23 December 2026. https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
 plant,what_is_in_it,low,high,main_inputs,source
-"Gas engines, EIA's cost",before gas,52,63,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
-"Gas engines, EIA's cost",with gas at July 2026's price or the year's mean,74,87,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
-"Gas engines, EIA's cost",with gas at January 2026's price,103,115,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
-"Gas engines, Solaris' first outlay",before gas,47,58,"2,000 a kilowatt, batteries in it","S38, S513, S502"
-"Gas engines, Solaris' first outlay",with gas at July 2026's price or the year's mean,69,82,"2,000 a kilowatt, batteries in it","S38, S513, S502"
-"Gas engines, Solaris' first outlay",with gas at January 2026's price,99,109,"2,000 a kilowatt, batteries in it","S38, S513, S502"
-"Small aeroderivative turbines, EIA's cost",before gas,61,74,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
-"Small aeroderivative turbines, EIA's cost",with gas at July 2026's price or the year's mean,86,102,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
-"Small aeroderivative turbines, EIA's cost",with gas at January 2026's price,119,133,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
+"Gas engines, cost by EIA, the federal energy statistics agency",before gas,52,63,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
+"Gas engines, cost by EIA, the federal energy statistics agency",with gas at July 2026's price or the year's mean,74,87,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
+"Gas engines, cost by EIA, the federal energy statistics agency",with gas at January 2026's price,103,115,"2,240 a kilowatt in dollars of 2022; 1.19 installed for each served","S513, S502"
+"Small turbines built from aircraft engines (aeroderivatives), EIA's cost",before gas,61,74,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
+"Small turbines built from aircraft engines (aeroderivatives), EIA's cost",with gas at July 2026's price or the year's mean,86,102,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
+"Small turbines built from aircraft engines (aeroderivatives), EIA's cost",with gas at January 2026's price,119,133,"2,275 a kilowatt in dollars of 2025; 1.55 installed for each served","S501, S502"
 "Fuel cells, Nebius' contract with Bloom",before gas,119,119,up to USD 2.6 billion over ten years for 250 MW,"S202, S247"
 "Fuel cells, Nebius' contract with Bloom","gas alone, July 2026",15,19,up to USD 2.6 billion over ten years for 250 MW,"S202, S247"
-"Beside them: industry in Texas, delivered","delivered price, October 2026",71.9,71.9,"average price, October 2026",T6
+"Beside them: industry in Texas, delivered","delivered price, October 2026",71.9,71.9,"average price in October, and in January 2026",T6
+"Beside them: industry in Texas, delivered","delivered price, January 2026",72.4,72.4,"average price in October, and in January 2026",T6

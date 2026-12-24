@@ -1,4 +1,4 @@
-# One bare gas plant at USD 1.4 to 2.00 million a megawatt, counted by four parties; all worked out in the report
+# One bare gas plant at USD 1.4 to 2.00 million a megawatt, and the delay (or, for an owner, the years) that pays for it, counted as time lost and as a contract put off in value today at 10 percent; all worked out in the report
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v3.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S38: https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf
@@ -8,20 +8,27 @@
 # S179: https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm
 # S191: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm
 # S472: https://www.foresight.works/blog/four-in-five-data-center-leaders-say-most-of-their-financial-exposure-to-project-delays-is-unprotected
-who_asks,what_is_counted,case,low,high,unit,note,left_out,source
-Landlord with no tenant,"rent of 1.65 to 2.37 a year put off, in value today: a level 15-year lease, 10 percent a year",the campuses' plans,13,32,months,,the building; the plant's worth afterwards,"S73, S38, S191, S179"
-Landlord with no tenant,"rent of 1.65 to 2.37 a year put off, in value today: a level 15-year lease, 10 percent a year",the dear case,18,49,months,,the building; the plant's worth afterwards,"S73, S38, S191, S179"
-Landlord who has promised a date,"USD 0.36 million a megawatt a month owed, by a study's illustration",the campuses' plans,5,8,months,owed,"that little of it is paid in cash today, by the same page",S472
-Landlord who has promised a date,"USD 0.36 million a megawatt a month owed, by a study's illustration",the campuses' plans,3,6,months,with the rent,"that little of it is paid in cash today, by the same page",S472
-Landlord who has promised a date,"USD 0.36 million a megawatt a month owed, by a study's illustration",the dear case,7,12,months,owed,"that little of it is paid in cash today, by the same page",S472
-Landlord who has promised a date,"USD 0.36 million a megawatt a month owed, by a study's illustration",the dear case,4,8,months,with the rent,"that little of it is paid in cash today, by the same page",S472
-Seller of computing,"CoreWeave's revenue, about 8.6 a year",the campuses' plans,2.6,4.1,months,,every cost of the computing,S54
-Seller of computing,"CoreWeave's revenue, about 8.6 a year",the dear case,3.5,5.9,months,,every cost of the computing,S54
-Seller of computing,"its adjusted EBITDA, about 5.3",the campuses' plans,4.2,6.6,months,,the wear of the chips,S54
-Seller of computing,"its adjusted EBITDA, about 5.3",the dear case,5.7,9.5,months,,the wear of the chips,S54
-Seller of computing,"its adjusted operating income, about 0.9",the campuses' plans,25,39,months,,interest and tax,S54
-Seller of computing,"its adjusted operating income, about 0.9",the dear case,34,57,months,,interest and tax,S54
-Owner with a contract,"Solaris' own estimate of operating profit, 0.44 a year",the campuses' plans,3.2,4.5,years,,"interest, tax, and the machine's worth afterwards","S73, S38, S112"
-Owner with a contract,"Solaris' own estimate of operating profit, 0.44 a year",the campuses' plans,3.7,5.3,years,with new engine cores,"interest, tax, and the machine's worth afterwards","S73, S38, S112"
-Owner with a contract,"Solaris' own estimate of operating profit, 0.44 a year",the dear case,3.2,4.5,years,,"interest, tax, and the machine's worth afterwards","S73, S38, S112"
-Owner with a contract,"Solaris' own estimate of operating profit, 0.44 a year",the dear case,3.7,5.3,years,with new engine cores,"interest, tax, and the machine's worth afterwards","S73, S38, S112"
+# S530: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm
+who_asks,what_is_counted,way_of_counting,case,low,high,unit,note,left_out,source
+Landlord with no tenant,"rent, 1.65 to 2.37, on a 15-year lease",lost,the campuses' plans,9.5,21.2,months,,the building; the plant's worth afterwards,"S73, S38, S191, S179"
+Landlord with no tenant,"rent, 1.65 to 2.37, on a 15-year lease",lost,the dear case,12.7,30.6,months,,the building; the plant's worth afterwards,"S73, S38, S191, S179"
+Landlord with no tenant,"rent, 1.65 to 2.37, on a 15-year lease",put off,the campuses' plans,13,32,months,,the building; the plant's worth afterwards,"S73, S38, S191, S179"
+Landlord with no tenant,"rent, 1.65 to 2.37, on a 15-year lease",put off,the dear case,18,49,months,,the building; the plant's worth afterwards,"S73, S38, S191, S179"
+Landlord who has promised a date,"what is owed, 0.36 a month by a study's illustration; with the rent put off beside it in the second count",lost,the campuses' plans,5,8,months,,what is waived or traded away,S472
+Landlord who has promised a date,"what is owed, 0.36 a month by a study's illustration; with the rent put off beside it in the second count",lost,the dear case,7,12,months,,what is waived or traded away,S472
+Landlord who has promised a date,"what is owed, 0.36 a month by a study's illustration; with the rent put off beside it in the second count",put off,the campuses' plans,4,6,months,,what is waived or traded away,S472
+Landlord who has promised a date,"what is owed, 0.36 a month by a study's illustration; with the rent put off beside it in the second count",put off,the dear case,5,9,months,,what is waived or traded away,S472
+Seller of computing,"CoreWeave's revenue, about 8.6",lost,the campuses' plans,2.6,4.1,months,,every cost of the computing,"S54, S530"
+Seller of computing,"CoreWeave's revenue, about 8.6",lost,the dear case,3.5,5.9,months,,every cost of the computing,"S54, S530"
+Seller of computing,"CoreWeave's revenue, about 8.6",put off,the campuses' plans,7,11,months,,every cost of the computing,"S54, S530"
+Seller of computing,"CoreWeave's revenue, about 8.6",put off,the dear case,10,17,months,,every cost of the computing,"S54, S530"
+Seller of computing,"its adjusted EBITDA, about 5.3: profit before interest, tax and the wear of the chips",lost,the campuses' plans,4.2,6.6,months,,the wear of the chips,"S54, S530"
+Seller of computing,"its adjusted EBITDA, about 5.3: profit before interest, tax and the wear of the chips",lost,the dear case,5.7,9.5,months,,the wear of the chips,"S54, S530"
+Seller of computing,"its adjusted EBITDA, about 5.3: profit before interest, tax and the wear of the chips",put off,the campuses' plans,12,19,months,,the wear of the chips,"S54, S530"
+Seller of computing,"its adjusted EBITDA, about 5.3: profit before interest, tax and the wear of the chips",put off,the dear case,16,28,months,,the wear of the chips,"S54, S530"
+Seller of computing,"its adjusted operating income, about 0.9: after that wear",lost,the campuses' plans,25,39,months,,interest and tax,"S54, S530"
+Seller of computing,"its adjusted operating income, about 0.9: after that wear",lost,the dear case,34,57,months,,interest and tax,"S54, S530"
+Seller of computing,"its adjusted operating income, about 0.9: after that wear",put off,the campuses' plans,8,,years,or more,interest and tax,"S54, S530"
+Seller of computing,"its adjusted operating income, about 0.9: after that wear",put off,the dear case,13,,years,or more,interest and tax,"S54, S530"
+Owner with a contract,"Solaris' own estimate of operating profit, 0.44 a year",earned,one megawatt of plant,3.2,4.5,years,,"interest, tax, and the machine's worth afterwards","S73, S38, S112"
+Owner with a contract,"Solaris' own estimate of operating profit, 0.44 a year",earned,one megawatt of plant,3.7,5.3,years,with new engine cores every five years,"interest, tax, and the machine's worth afterwards","S73, S38, S112"
