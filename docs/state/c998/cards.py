@@ -6,6 +6,8 @@ The rules are fill.py's, by its own functions: a primary page, the page's own wo
     cards.py sheet FILE --out SHEET         the second reader's list (nothing of the filler's reasoning)
     cards.py merge FILE --marks MARKS       the cells marked right go into docs/state/c998/cards.json; the others are listed in cards_dropped.json
 
+A card with "mend": true carries only the cells that change. Beside the seven fields a card may carry priced, background, buys and now.
+
 FILE: {"by", "day", "cards": [{"name", "part", FIELD: {"value", "url", "said", "publisher"}, ..., "not_found": {FIELD: "where looked"}}]}
 Exit 0 clean, 1 something is wrong, 2 bad input. No model call."""
 import json
@@ -18,10 +20,12 @@ sys.path.insert(0, os.path.join(ROOT, "warehouse", "thesis"))
 import fill as fl  # noqa: E402
 
 FIELDS = ("problem", "solution", "founders", "raised", "people", "founded", "place")
+MORE = ("priced", "background", "buys", "now")      # pass 2, what the readers asked for: never required
 PARTS = ("On-site gas generation", "Fuel cells", "Batteries at the site", "Small reactors", "Site finders and grid connection", "Buyers and builders")
 STORE = os.path.join(ROOT, "docs", "state", "c998", "cards.json")
 CLAIM = {"problem": "the problem it says it solves", "solution": "what it sells or builds", "founders": "its founders", "raised": "the money it says it has raised",
-         "people": "how many people work there", "founded": "the year it was founded", "place": "where its head office is"}
+         "people": "how many people work there", "founded": "the year it was founded", "place": "where its head office is",
+         "priced": "what a round or a sale valued it at", "background": "what its founders did before", "buys": "what the last round is for", "now": "where it stands"}
 
 
 def load(p):
@@ -36,7 +40,7 @@ def put(p, x):
 
 def cells(x):
     for i, c in enumerate(x["cards"], 1):
-        for k in FIELDS:
+        for k in FIELDS + MORE:
             if isinstance(c.get(k), dict) and c[k].get("value"):
                 yield f"k{i}.{k}", f"{c['name']}: {CLAIM[k]}: {c[k]['value']}" + (f" (as of {c[k]['as_of']})" if c[k].get("as_of") else ""), c[k], c["name"], k
 
@@ -52,7 +56,7 @@ def check(x):
         seen.add(n)
         if c.get("part") not in PARTS:
             out.append(f"{c['name']}: part {c.get('part')!r}")
-        out += [f"{c['name']}: {k} is neither filled nor in not_found" for k in FIELDS if not c.get(k) and not (c.get("not_found") or {}).get(k)]
+        out += [f"{c['name']}: {k} is neither filled nor in not_found" for k in FIELDS if not c.get("mend") and not c.get(k) and not (c.get("not_found") or {}).get(k)]
     for i, claim, x_, n, k in cells(x):
         why = fl.not_primary(x_.get("url") or "")
         said = x_.get("said") or ""
@@ -105,7 +109,7 @@ def main(a):
             if mark["mark"] == "right":
                 c[k] = dict(value=v["value"], url=v["url"], said=fl.hyphens(v["said"]), publisher=v["publisher"], read=x["day"], checked={"by": m["by"], "day": m["day"]},
                             **({"as_of": v["as_of"]} if v.get("as_of") else {}))
-                c["not_given"].pop(k, None)
+                c.setdefault("not_given", {}).pop(k, None)
             else:
                 dropped.append({"claim": claim, "url": v["url"], "mark": mark["mark"], "why": mark.get("why")})
         put(STORE, {"cards": sorted(by.values(), key=lambda c: (PARTS.index(c["part"]), c["name"].lower()))})

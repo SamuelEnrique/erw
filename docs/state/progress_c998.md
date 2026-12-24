@@ -4,17 +4,17 @@ The goal: Samuel's word of 24 December 2026: a Thesis Builder report on power fo
 investor would pay for it. Branch `wip/c998-thesis-aipower` only, worktree `erw-c998`, from `origin/wip/c975-thesis-store`. Nothing lands. No file under `site/`
 is changed, the warehouse's tables are read only, no npm, no build. Model spend: USD 0 (the fillers, readers and writers are agents of this session).
 
-**If this window stops here:** (10:49 UTC, 24 December) the first version is written, tried by a proof reader (28 points, all answered) and with its three readers. Their copies and verdicts lie in
-`runs/course_read/` of this worktree: `deebceaf` the seed investor, `50cf6c01` the growth infrastructure investor, `22bc42df` the energy lead of an AI lab. When the three `verdict.md` files are there:
-`docs/state/c998/reader_c.py 1 keep`, then `bash docs/state/c998/course.sh`, which keeps the other two and gives the next pass's tasks; the third verdict goes to the gatherer and the writer beside them.
-After each `sourcesN.json`: `docs/state/c998/card_sources.py N`. Do not run `store.sh` again.
+**If this window stops here:** (10:55 UTC, 24 December) version 1 was read by three strangers, each alone: 6.5, 6.5, 6.5 (`agent/aipower/aipower_v1_a.md`, `_b.md`, `_c.md`). Pass 2 is being gathered by three
+agents, by `docs/state/c998/pass2.md`: parts `p2_plants`, `p2_startups`, `p2_permits` in `docs/state/c998/fills/`. When the three files are there: `combine.py partsheet PART` for each, a second reader on each
+(`docs/state/c998/marker.md`), `combine.py fill docs/state/c998/agent/aipower/gather2.json p2_plants p2_startups p2_permits`, a note `gather2_note.md`, `bash docs/state/c998/course.sh` (it makes the sheet), `combine.py join`
+for its marks, `cards.py merge` for the cards, the course again, `card_sources.py 2`, and the writer's mend task. Do not run `store.sh` again.
 
 | Part | What | State |
 |---|---|---|
 | A | The checked store | done: 1,205 cells read by second readers in all, 78 of them marked wrong; the wrong ones written again and read again, or left out; 36 startups' cards, 99 investor pairs |
 | B | The form | done 09:14: chain 996's `a_thesis_form.md` (eight theses of seven firms, form only; the prompt called it `form.md`), built into `docs/state/c998/thesis_brief.md` |
 | C | The thesis by the course | version 1 written and mended, 10,094 words, 259 sources |
-| D | Three readers after each pass | version 1 with its readers since 10:48 |
+| D | Three readers after each pass | version 1: 6.5, 6.5, 6.5; version 2 being gathered |
 | E | The designer's brief | |
 | | `docs/reviews/review-2026-12-24-thesis-aipower.md` | |
 
