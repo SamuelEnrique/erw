@@ -8,7 +8,7 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type Fo
 export type PaperPage = { key: string; label: string; body: ReactNode };
 const listen = (f: () => void) => { addEventListener("hashchange", f); return () => removeEventListener("hashchange", f); };
 const hashNow = () => decodeURIComponent(location.hash.slice(1));
-const SOURCE = /^[ST]\d+$/;
+const SOURCE = /^[STR]\d+$/;
 
 export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines: Record<string, string>; dagger: string }) {
   const hash = useSyncExternalStore(listen, hashNow, () => "");

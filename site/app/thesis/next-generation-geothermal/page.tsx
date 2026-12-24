@@ -6,12 +6,13 @@ import { News } from "@/components/news/News";
 import { BlockView } from "@/components/thesis/reportview/Blocks";
 import { PaperShell, type PaperPage } from "@/components/thesis/paper/PaperShell";
 import { Sources } from "@/components/thesis/paper/Pages";
-import { Believe, Buyers, Capital, Cost, Exit, First, Investors, Map, Niche, Startups, TheWells, Trends, Unknown } from "@/components/thesis/paper/geo/Pages";
+import { Believe, Buyers, Capital, Compare, Cost, Exit, First, Investors, Map, Niche, Return, Startups, TheWells, Trends, Unknown } from "@/components/thesis/paper/geo/Pages";
 import { curlyAll } from "@/components/thesis/paper/Rows";
 import kept from "@/data/thesis/next-generation-geothermal.json";
+import data from "@/data/thesis/next-generation-geothermal.data.json";
 import words from "@/data/thesis/next-generation-geothermal.pages.json";
 import { COOKIE } from "@/lib/release";
-import { readThesis, type Section } from "@/lib/thesis/reportmd";
+import { inline, readThesis, type Section } from "@/lib/thesis/reportmd";
 import { internalOk } from "@/lib/thesis/server";
 
 // Chain 1002 (session 44013): the geothermal thesis of chain 996 as composed pages. Its text stands whole, word for word, as the last
@@ -38,20 +39,26 @@ function Text({ s }: { s: Section }) {
 
 export default async function ReportPage() {
   if (!(await internalOk((await cookies()).get(COOKIE)?.value))) notFound();
-  const r = readThesis(kept.md), p = { r, w: curlyAll(words) };
+  const r = readThesis(kept.md);
+  // what the profiles and the data files cite and the text does not: each line comes from the files' own list of sources, in a group of its own
+  const cited = new Set(r.sources.flatMap((g) => g.lines.map((l) => l.id))), also = new Set(JSON.stringify([data.startups_card, data.cost_kw, data.origins_place]).match(/\b[STR]\d+\b/g));
+  r.sources.push({ title: "Cited in the profiles and data files only", lines: data.sources_list.filter((q) => also.has(q.id) && !cited.has(q.id)).map((q) => ({ id: q.id, x: inline(`${q.publisher}, ${q.title}, ${q.date}. ${q.address}`), plain: `${q.publisher}. ${q.title}. ${q.date}` })) });
+  const p = { r, w: curlyAll(words) };
   const pages: PaperPage[] = [
     { key: "niche", label: "The niche", body: <Niche {...p} /> },
-    { key: "map", label: "The map", body: <Map {...p} /> },
-    { key: "wells", label: "The wells", body: <TheWells {...p} /> },
-    { key: "trends", label: "The plants", body: <Trends {...p} /> },
-    { key: "cost", label: "The cost", body: <Cost {...p} /> },
-    { key: "capital", label: "The capital", body: <Capital {...p} /> },
-    { key: "exit", label: "The exit", body: <Exit {...p} /> },
-    { key: "investors", label: "The investors", body: <Investors {...p} /> },
+    { key: "map", label: "Map", body: <Map {...p} /> },
+    { key: "wells", label: "Wells", body: <TheWells {...p} /> },
+    { key: "trends", label: "Plants", body: <Trends {...p} /> },
+    { key: "cost", label: "Cost", body: <Cost {...p} /> },
+    { key: "return", label: "Return", body: <Return {...p} /> },
+    { key: "capital", label: "Capital", body: <Capital {...p} /> },
+    { key: "exit", label: "Exit", body: <Exit {...p} /> },
+    { key: "compare", label: "Alternatives", body: <Compare {...p} /> },
+    { key: "investors", label: "Investors", body: <Investors {...p} /> },
     { key: "first", label: "First check", body: <First {...p} /> },
-    { key: "startups", label: "The companies", body: <Startups {...p} /> },
-    { key: "buyers", label: "The buyers", body: <Buyers {...p} /> },
-    { key: "believe", label: "The beliefs", body: <Believe {...p} /> },
+    { key: "startups", label: "Companies", body: <Startups {...p} /> },
+    { key: "buyers", label: "Buyers", body: <Buyers {...p} /> },
+    { key: "believe", label: "Beliefs", body: <Believe {...p} /> },
     { key: "unknown", label: "Not known", body: <Unknown {...p} /> },
     { key: "sources", label: "Sources", body: <Sources {...p} /> },
     { key: "full", label: "Full text", body: (

@@ -12,9 +12,9 @@ MD = json.loads(read(AT / "next-generation-geothermal.json"))["md"]
 DATA = json.loads(read(AT / "next-generation-geothermal.data.json"))
 PAGES = {k: v for k, v in json.loads(read(AT / "next-generation-geothermal.pages.json")).items() if k != "about"}
 # figures no line of the thesis holds as they stand, each with how it is worked out
-WORKED = {"7,000": 7000, "446": 396 + 50, "14": 14, "160": next(q["at_usd_7000_per_kw"] for q in DATA["unit_model"] if q["line"] == "operating cost"), "148": round(15 * 365.25 / 37), "7.9": 7.9397, "2.3": 2.2982, "5.2": 5.2042,
-          "38.8": (1445.8 - 1012.6) / (2130.2 - 1012.6), "8.1": (83.3 * 8.76 - 160) / 7000, "3.24": 340 / 105, "1,483": 340000 / 229.3,
-          "24": 24, "2004": next(q["year"] for q in DATA["additions_annual"] if q["year"] == 2004 and not q["added_nameplate_mw"])}  # the last is the short seller's claim, fact J3 of docs/state/c996/store/facts_checked.md
+WORKED = {"7,000": 7000, "446": 396 + 50, "14": 14, "160": 160, "148": round(15 * 365.25 / 37), "7.9": 7.9397, "2.3": 2.2982, "5.2": 5.2042,
+          "43.1": (1528.8 - 1012.6) / (2210.9 - 1012.6), "3.24": 340 / 105, "1,483": 340000 / 229.3, "6.9": 6.944, "445": (60.7 - 14) / 0.105,
+          "116": 0.116 * 1000, "2004": next(q["year"] for q in DATA["additions_annual"] if q["year"] == 2004 and not q["added_nameplate_mw"])}
 # words about the page's own drawing or rows
 OWN = {"unknown.unit"}
 
@@ -23,25 +23,35 @@ def figures(s: str) -> set[str]:
     return {f.rstrip(",") for f in FIG.findall(re.sub(r"\b[TS]\d+\b", " ", MARK.sub(" ", s)))}
 
 
+def rows_of_the_files():
+    """the thesis's own data files, row by row: the marks of a row and its figures (version 3 left some figures of version 2 to the files)"""
+    for k, table in DATA.items():
+        if isinstance(table, list) and k not in ("sources_list", "rounds_investor"):
+            for q in table:
+                cells = [f"{v:,}" if isinstance(v, (int, float)) else str(v) for v in q.values()] + [str(v) for v in q.values()]
+                yield set(re.findall(r"\b[STR]\d+\b", " ".join(cells))), {f for c in cells for f in figures(c)}
+
+
 class TheWords(unittest.TestCase):
     def test_every_figure_is_the_thesis_s(self):
-        known = figures(MD)
+        known = figures(MD).union(*(fs for _, fs in rows_of_the_files()))
         self.assertEqual([f"{at}: {f}" for at, s in strings(PAGES) for f in sorted(figures(s)) if f not in known and f not in WORKED and at not in OWN and not re.search(r"\.(from|to|at)$", at)], [])
 
     def test_every_mark_has_its_line(self):
-        lines = set(re.findall(r"^- \*\*([ST]\d+)\*\* ", MD, re.M)) | {"a"}
+        lines = set(re.findall(r"^- \*\*([STR]\d+)\*\* ", MD, re.M)) | {"a"} | {q["id"] for q in DATA["sources_list"]}
         used = {i for _, s in strings(PAGES) for m in MARK.findall(s) for i in m.split(", ")}
         self.assertEqual(sorted(used - lines), [])
         self.assertGreater(len(used), 50)
 
     def test_a_marked_figure_stands_in_a_line_with_its_mark(self):
-        body, lines = MD.split("## References")[0], []
+        body, lines = MD.split("## References")[0], [({"a", "T1", "T2", "T4"}, figures(q), True) for q in MD.split("## Appendix")[1].split("\n")]
         # a page's own "Sources: S201, S38." line speaks for the rows of its tables that carry no mark
         ids_of = lambda q: {i for m in MARK.findall(q) for i in m.split(", ")} | {i for l in re.findall(r"(?m)^Sources: (.+)$", q) for i in re.findall(r"[ST]\d+", l)}
         for part in re.split(r"(?m)^(?=## )", body):
             for q in part.split("\n"):
                 if q.strip():
                     lines.append((ids_of(q) or (ids_of(part) if q.startswith("|") else set()), figures(q), chr(0x2020) in q))
+        lines += [(ids, fs, True) for ids, fs in rows_of_the_files()]
         weak = []
         for at, s in strings(PAGES):
             last = 0
@@ -61,16 +71,17 @@ class TheDrawings(unittest.TestCase):
         board = {q["what"]: q["value"] for q in DATA["niche_scoreboard"]}
         cap = [q for q in DATA["capital_category"] if q["in_niche_total"] == "yes"]
         held = [q for q in DATA["contracts_buyers"] if q["in_niche_sum"] == "yes"]
-        self.assertAlmostEqual(sum(q["usd_million"] for q in cap), 3218.7, delta=0.06)
+        self.assertAlmostEqual(sum(q["usd_million"] for q in cap), 3221.4, delta=0.06)
         self.assertAlmostEqual(sum(q["usd_million"] for q in cap if q["who"].startswith("Fervo")), 2594.9, delta=0.06)
         self.assertEqual((sum(q["mw"] for q in held), sum(q["mw"] for q in held if q["seller"].startswith("Fervo"))), (1204, 1054))
-        for f in ("47.5%", "80.6%", "87.5%", "2,130.2", "1,012.6"):
+        for f in ("54.0%", "80.6%", "87.5%", "1,876.0", "2,210.9", "1,012.6"):
             self.assertIn(f, MD)
-        self.assertEqual((board["of it Fervo Energy"], [v for k, v in board.items() if k.startswith("private rounds")]), (1012.6, [2130.2]))
+        self.assertEqual((board["of the core's money, Fervo Energy"], board["private money of the core companies, all years"]), (1012.6, 1876))
 
     def test_every_company_stands_once_everywhere(self):
-        full, short = re.findall(r"(?m)^\*\*(.+?)\*\* \(.*\)\s*\n\*Product:\*", MD), re.findall(r"(?m)^\*\*(.+?)\.\*\* .*\n+Why at the edge:", MD)
-        self.assertEqual((len(full), len(short)), (20, 13))
+        full, short = re.findall(r"(?m)^\*\*(.+?)\*\* \(.*\)\s*\n\*Product:\*", MD), [q for q in re.findall(r"(?m)^\| (.+?) \|", MD.split("| Company at the edge |")[1].split("**For someone deciding")[0])]
+        self.assertEqual((len(full), len(short)), (15, 21))
+        short = [re.sub(r" \(called .*\)$", "", q) for q in short]
         for table in ("map_segments", "origins_place", "companies_table", "startups_card", "rounds_company"):
             self.assertEqual(sorted(full + short), sorted(q["company"] for q in DATA[table]), table)
         self.assertEqual(set(PAGES["investors"]["kinds"]), {q["investor"] for q in DATA["investors_multi"]})
@@ -86,10 +97,38 @@ class TheDrawings(unittest.TestCase):
         self.assertEqual((place.count("Texas"), place.count("one company in the state")), (9, 7))
         years = [int(q["founded"]) for q in DATA["companies_table"] if re.fullmatch(r"\d{4}", str(q["founded"]))]
         self.assertEqual((len(years), sum(y >= 2017 for y in years)), (20, 16))
-        early = DATA["firstcheck_table"][:14]
-        self.assertEqual((sum(q["private_money_usd_million"] > 0 for q in early), round(sum(q["private_money_usd_million"] for q in early), 1)), (6, 155.5))
+        early = DATA["firstcheck_table"]
+        self.assertEqual((len(early), len(PAGES["first"]["named"]), set(PAGES["first"]["named"]) - {q["company"] for q in early}), (16, 3, set()))
+        for name, k in PAGES["first"]["named"].items():
+            self.assertIn(k.lower(), next(q["to_whom"] for q in early if q["company"] == name).lower())
+        self.assertEqual((sum(q["private_money_usd_million"] > 0 for q in early), round(sum(q["private_money_usd_million"] for q in early), 1)), (6, 108.4))
         year = {q["segment"]: q["usd_all_years"] for q in DATA["segments_year"]}
-        self.assertAlmostEqual(year["Build and run the wells"] / sum(year.values()), 0.679, delta=0.0006)
+        self.assertAlmostEqual(year["Build and run the wells"] / sum(year.values()), 0.692, delta=0.0006)
+
+    def test_the_return_and_the_cover(self):
+        irr = {(q["case"][0] + q["case"][2:].split(", ")[-1][:10], q["years"], q["cost_usd_per_kw"]): q["internal_rate_of_return_percent"] for q in DATA["unit_model"]}
+        self.assertEqual((irr[("1no credit", 15, 7000)], irr[("1production", 15, 7000)], irr[("1production", 15, 5500)]), (4, 7.7, 12.1))
+        self.assertEqual(len(DATA["unit_model"]), 24)
+        for c, *_ in PAGES["return"]["rows"]:
+            self.assertEqual(len([q for q in DATA["unit_model"] if q["case"].startswith(c)]), 4, c)
+        sale, run, credit = PAGES["return"]["year"]["sums"]
+        self.assertIn(f"USD {sale}† per kW a year", MD); self.assertIn(f"USD {run} per kW a year", MD); self.assertIn(f"USD {credit}† per kW a year", MD); self.assertIn(f"USD {sale - run}† a year", MD)
+        self.assertEqual((DATA["unit_cover"][0]["cover_in_year_1"], DATA["unit_cover"][0]["cover_in_year_15_if_revenue_falls_2_percent_a_year"], DATA["unit_cover"][1]["rate_percent"]), (1.47, 1.02, 6.944))
+        self.assertEqual((len(PAGES["return"]["loan"]["rows"]), len(PAGES["compare"]["sales"]["names"])), (len(DATA["unit_cover"]), len(DATA["plant_sales"]) + 2))
+
+    def test_the_heat_and_the_incumbent(self):
+        for kind, words in (("well", "rock"), ("tool", "tools")):
+            rows = [q for q in DATA["tools_wells"] if q["kind"] == kind]
+            said = PAGES["first"]["heat"][words]
+            self.assertEqual(len(rows), len(said))
+            for q, w in zip(rows, said):
+                self.assertTrue(q["company_or_site"].startswith(w[0]), w)
+                self.assertIn(str(q["temperature_high_c"]), w[2])
+        self.assertEqual(len(PAGES["first"]["buys"]["rows"]), len(DATA["supplier_kinds"]))
+        line = {q["line"]: q for q in DATA["ormat_fervo"]}
+        for k, _, _, one, other in PAGES["compare"]["rows"]:
+            self.assertEqual((float(one.replace(",", "")), float(other.replace(",", ""))), (line[k]["fervo_energy"], line[k]["ormat_technologies"]))
+        self.assertAlmostEqual(line["value of all shares"]["fervo_energy"] / line["value of all shares"]["ormat_technologies"], 0.9, delta=0.005)
 
     def test_no_dash_of_that_kind(self):
         for p in [*AT.glob("next-generation-geothermal*"), *(SITE / "components" / "thesis" / "paper" / "geo").glob("*")]:

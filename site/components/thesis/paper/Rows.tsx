@@ -23,7 +23,7 @@ const JOIN = String.fromCharCode(0x2060);   // holds a mark to the word before i
 /** The marks after a claim: a dagger for a figure worked out, one or two sources as links, more as a count that opens them
  * all (PaperShell). */
 function Marks({ ids, base }: { ids: string[]; base?: string }) {
-  const src = ids.filter((i) => /^[ST]\d+$/.test(i)).sort((x, y) => x.charCodeAt(0) - y.charCodeAt(0) || Number(x.slice(1)) - Number(y.slice(1)));
+  const src = ids.filter((i) => /^[STR]\d+$/.test(i)).sort((x, y) => x.charCodeAt(0) - y.charCodeAt(0) || Number(x.slice(1)) - Number(y.slice(1)));
   return (
     <span className="mark" data-marks="1">{JOIN}
       {ids.includes("a") ? <span data-src="a">†<span className="sr"> worked out from cited figures</span></span> : null}

@@ -16,7 +16,7 @@ export type SourceLine = { id: string; x: Inline[]; plain: string };
 export type SourceGroup = { title: string; lines: SourceLine[] };
 export type ReportText = { title: string; geography: string; written: string; count: string; rule: string; sections: Section[]; sources: SourceGroup[] };
 
-const TOKEN = /(\*\*[^*]+\*\*|`[^`]+`|\[(?:a|[ST](?:\d+|\.\.))(?:, (?:a|[ST]\d+))*\]|https?:\/\/[^\s)]*[^\s).,;]|\b[Ss]ections? \d+(?:(?:, | and )\d+)*)/;
+const TOKEN = /(\*\*[^*]+\*\*|`[^`]+`|\[(?:a|[STR](?:\d+|\.\.))(?:, (?:a|[STR]\d+))*\]|https?:\/\/[^\s)]*[^\s).,;]|\b[Ss]ections? \d+(?:(?:, | and )\d+)*)/;
 
 export function inline(s: string): Inline[] {
   const out: Inline[] = [];
@@ -99,20 +99,24 @@ export function readThesis(md: string): ReportText & { cards: Card[]; beliefs: H
   for (const p of parts) {
     const at = p.indexOf("\n"), name = p.slice(0, at).trim(), m = /^Page (\d+)\. (.*)$/.exec(name), lines = p.slice(at + 1).split("\n");
     if (name === "References") {
-      const tables: SourceLine[] = [], pages: SourceLine[] = [];
-      for (const l of lines) { const q = /^- \*\*([ST]\d+)\*\* (.*)$/.exec(l) ?? /^- ([ST]\d+) \| (.*)$/.exec(l); if (q) (q[1][0] === "T" ? tables : pages).push({ id: q[1], x: inline(q[2]), plain: q[2].replace(/`/g, "").replace(/ (https?:\S+)/, " | $1").replace(/, (20\d\d(?:-\d\d){0,2})\. \|/, ", $1 |").split(" | ").filter((w) => !/^https?:|^retrieved /.test(w)).join(". ").replace(/ ; method .*$/, "") }); }
-      sources.push({ title: "Tables of the Energy Research Warehouse", lines: tables }, { title: "Pages read", lines: pages }); continue;
+      const tables: SourceLine[] = [], pages: SourceLine[] = [], press: SourceLine[] = [];
+      for (const l of lines) { const q = /^- \*\*([STR]\d+)\*\* (.*)$/.exec(l) ?? /^- ([ST]\d+) \| (.*)$/.exec(l); if (q) (q[1][0] === "T" ? tables : q[1][0] === "R" ? press : pages).push({ id: q[1], x: inline(q[2]), plain: q[2].replace(/`/g, "").replace(/ (https?:\S+)/, " | $1").replace(/, (20\d\d(?:-\d\d){0,2})\. \|/, ", $1 |").split(" | ").filter((w) => !/^https?:|^retrieved /.test(w)).join(". ").replace(/ ; method .*$/, "") }); }
+      sources.push({ title: "Tables of the Energy Research Warehouse", lines: tables }, { title: "Pages read", lines: pages }); if (press.length) sources.push({ title: "What the press reported", lines: press }); continue;
     }
     const heads = lines.map((l) => l.replace(/^#{3,4} (.*)$/, "**$1**"));
     sections.push({ n: m ? Number(m[1]) : sections.length + 1, title: m ? m[2] : name.replace(/^Appendix\. /, ""), blocks: blocks(heads) });
     // a full card: a bold name with its place and year, then one line of "*Field:* words"; a short one: its product, why it is at the edge, its money
-    for (let i = 0; i < lines.length; i++) {
+    for (let i = 0, edge = false; i < lines.length; i++) {
       const full = /^\*\*(.+?)\*\* \((.*)\)\s*$/.exec(lines[i]), short = /^\*\*(.+?)\.\*\* (.*)$/.exec(lines[i]), next = lines[i + 1] ?? "";
       if (full && next.startsWith("*Product:*")) cards.push({ name: full[1], edge: false, tag: full[2], fields: cut(next) });
       else if (short && next.startsWith("Why at the edge:")) {
         const [why, now] = next.trim().split(/ Status(?=, date:|, \d)/), money = (lines[i + 2] ?? "").trim();
         cards.push({ name: short[1], edge: true, tag: why.replace(/^Why at the edge: /, ""), fields: [{ k: "Product", x: short[2].trim() }, ...(now ? [{ k: "Status", x: now.replace(/^, (date: )?[^:]*?: ?/, "") }] : []), ...(money ? [{ k: "Money", x: money.replace(/^Money: /, "") }] : [])] });
       }
+      // from version 3 on the edge is a table: name, what it does, why it is at the edge, the day of its status line, its marks
+      const side = /^\| (.+?) \| (.+?) \| (.+?) \| ([^|]*?) \| ?([^|]*?) ?\|$/.exec(lines[i]);
+      if (side && edge && !/^(-+|Company at the edge)$/.test(side[1])) cards.push({ name: side[1].replace(/ \(called .*\)$/, ""), edge: true, tag: side[3], fields: [{ k: "Product", x: `${side[2]} ${side[5]}`.trim() }, ...(/^20\d\d/.test(side[4]) ? [{ k: "Day", x: side[4] }] : [])] });
+      if (/^\| Company at the edge \|/.test(lines[i])) edge = true; else if (!lines[i].startsWith("|")) edge = false;
       const row = /^\| ([DV]\d) \| (.+?) \| (.+?) \|$/.exec(lines[i]), two = /^- \*\*([DV]\d),[^*]*?[Ff]or:\*\* (.*?) \*\*Against:\*\* (.*)$/.exec(lines[i]);
       if (row) beliefs.push({ id: row[1], say: row[2], settle: row[3], for: "", against: "" });
       if (two) { const q = beliefs.find((h) => h.id === two[1]); if (q) { q.for = two[2].replace(/ \(page \d+\)/g, ""); q.against = two[3].replace(/ \(page \d+\)/g, ""); } }

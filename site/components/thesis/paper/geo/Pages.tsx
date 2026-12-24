@@ -8,7 +8,7 @@ import data from "@/data/thesis/next-generation-geothermal.data.json";
 import type words from "@/data/thesis/next-generation-geothermal.pages.json";
 import { Band, Opening, Story, Wide } from "../Pages";
 import { Bar, Calendar, curly, Measure, Split, T } from "../Rows";
-import { Contracts, Dates, Flows, Grid, Kilowatt, Lengths, Money, OneKw, OneOf, Prices, Queue, Rounds, Shares, Stack, Tally, Values, Wells, type Well } from "./Drawings";
+import { Beside, Contracts, Cover, Dates, Flows, Grid, Heats, Kilowatt, Lengths, Money, OneKw, OneOf, Prices, Queue, Rounds, Shares, Spans, Stack, Tally, Values, Wells, type Well } from "./Drawings";
 
 export type G = typeof words;
 export type Thesis = ReportText & { cards: Card[]; beliefs: Held[] };
@@ -29,10 +29,12 @@ const headOf = (w: G, k: string) => (w as unknown as Record<string, { head: stri
 /** the three shares of the niche that are one company, for the first page and for the tool's own front page */
 export function OneCompany({ w, slim }: { w: G; slim?: boolean }) {
   const n = w.niche, inYear = data.capital_category.filter((q) => q.in_niche_total === "yes"), held = data.contracts_buyers.filter((q) => q.in_niche_sum === "yes"), fervo = (q: { who?: string; seller?: string }) => (q.who ?? q.seller ?? "").startsWith("Fervo");
-  const nums = [[board("private rounds"), board("of it Fervo")], [sum(inYear.map((q) => q.usd_million)), sum(inYear.filter(fervo).map((q) => q.usd_million))], [sum(held.map((q) => Number(q.mw))), sum(held.filter(fervo).map((q) => Number(q.mw)))]];
+  const nums = [[board("private money of the core"), board("of the core's money")], [sum(inYear.map((q) => q.usd_million)), sum(inYear.filter(fervo).map((q) => q.usd_million))], [sum(held.map((q) => Number(q.mw))), sum(held.filter(fervo).map((q) => Number(q.mw)))]];
   return <OneOf slim={slim} name={n.one.name} rest={n.one.rest} rows={n.one.rows.map(([title, unit], i) => ({ i, title, unit, all: nums[i][0], one: nums[i][1], ...(i === 2 ? { runs: board("in operation"), says: n.one.runs } : {}) })).filter((q) => !slim || q.i > 0)} />;
 }
 /** For the landing page: the expected cost beside the federal estimate of 2023, and the fourteen young companies with the three that name a customer. */
+/** the companies at or before a Series A, and how many of them name a customer or a partner */
+export const early = (w: G): [number, number] => [data.firstcheck_table.length, Object.keys(w.first.named).length];
 export const costPair = (): [number, number] => [data.cost_kw[0].usd_per_kw, data.cost_kw[4].usd_per_kw];
 export function Niche({ w }: P) {
   const n = w.niche;
@@ -78,6 +80,7 @@ export function TheWells({ w }: P) {
       <Plate id="flows" head title={x.title} unit={x.unit} source={<Src s={x.source} />}><Flows of={x.flows} line={x.lines[0] as [number, string]} words={x} /></Plate>
       <p className="says-it">{x.contract}</p>
       <div className="cols ruled c-444 facts3">{x.facts.map(([k, v, t]) => <div key={k}><h2 className="smallhead">{k}</h2><p className="big fig">{v}</p><p className="note"><T s={t} /></p></div>)}</div>
+      <Band><Wide head={x.two.head} text={x.two.text} /><Ledger cap={x.two.head} cols={x.two.cols} say={[1, 2]} rows={x.two.rows.map((q) => q.map((c, i) => (i ? <T key={i} s={c} /> : c)))} /></Band>
       <Band><Wide head={l.head} text={l.text} /><Plate id="wells" title={l.title} unit={l.unit} source={<Src s={l.source} />}><Wells of={of} words={l} /></Plate></Band>
     </>
   );
@@ -95,24 +98,51 @@ export function Trends({ w }: P) {
 }
 
 export function Cost({ w }: P) {
-  const c = w.cost, b = c.one, u = (k: string) => { const q = data.unit_model.find((r) => r.line.startsWith(k))!; return [Number(q.at_usd_7000_per_kw), Number(q.at_usd_5500_per_kw)]; }, at = (i: number) => [u("the same as a yield")[i], u("yield on cost with")[i], u("yield on cost net")[i]];
+  const c = w.cost;
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
       <Plate id="kw" head title={c.title} unit={c.unit} source={<Src s={c.source} />}><Kilowatt of={c.rows.map(([group, rows]) => ({ group: group as string, of: (rows as [number, string, string, string][]).map(([i, name, note, kind]) => ({ name, note, kind: kind as "reported", v: data.cost_kw[i].usd_per_kw })) }))} /></Plate>
-      <Band><Wide head={b.head} text={b.text} /><Plate id="back" title={b.title} unit={b.unit} source={<Src s={b.source} />}><OneKw sale={u("revenue")[0]} run={u("operating")[0]} credit={u("production")[0]} cases={[{ name: b.cases[0], cost: 7000, at: at(0), c: "red" }, { name: b.cases[1], cost: 5500, at: at(1), c: "ink" }]} words={b} /></Plate></Band>
-      <Band><h2 className="head" style={{ marginBottom: 14 }}>{c.none.head}</h2><ul className="plain two-up">{c.none.of.map((q) => <li key={q}>{q}</li>)}</ul></Band>
+      <Band><div className="cols ruled c-444">{c.said.map(([h, t]) => <Story key={h} head={h} text={[t]} />)}</div></Band>
+    </>
+  );
+}
+
+/** what a kilowatt gives back: six cases against the cost of the money, the year behind them, and the federal loan's cover */
+export function Return({ w }: P) {
+  const x = w.return, y = x.year, k = x.loan, irr = (c: string, years: number, cost: number) => { const q = data.unit_model.find((r) => r.case.startsWith(c) && r.years === years && r.cost_usd_per_kw === cost); if (!q) throw new Error(`no return for ${c}`); return q.internal_rate_of_return_percent; };
+  return (
+    <>
+      <Opening head={x.head} deck={x.deck} />
+      <Plate id="returns" head title={x.title} unit={x.unit} source={<Src s={x.source} />}><Spans lo={-5} hi={17} ticks={[-4, 0, 4, 8, 12, 16]} unit="%" ends={["15 years", "30 years"]} marks={[{ v: data.unit_cover[1].rate_percent, say: x.mark }]} of={x.rows.map(([c, name, note]) => ({ name, note, lanes: [{ name: x.lanes[0], c: "red", a: irr(c, 15, 7000), b: irr(c, 30, 7000) }, { name: x.lanes[1], c: "ink", a: irr(c, 15, 5500), b: irr(c, 30, 5500) }] }))} /></Plate>
+      <Band><Wide head={y.head} text={y.text} /><Plate id="back" title={y.title} unit={y.unit} source={<Src s={y.source} />}><OneKw sale={y.sums[0]} run={y.sums[1]} credit={y.sums[2]} cases={[]} words={y} /></Plate></Band>
+      <Band><Wide head={k.head} text={k.text} /><Plate id="cover" title={k.title} unit={k.unit} source={<Src s={k.source} />}><Spans lo={0.6} hi={1.6} ticks={[0.8, 1.2, 1.6]} unit="" ends={k.ends as [string, string]} marks={k.marks.map(([v, say]) => ({ v: Number(v), say: String(say) }))} of={data.unit_cover.map((q, i) => ({ name: k.rows[i][0], note: k.rows[i][1], lanes: [{ name: k.rows[i][0], c: i ? "ink" : "red", a: q.cover_in_year_1, b: q.cover_in_year_15_if_revenue_falls_2_percent_a_year }] }))} /></Plate></Band>
+      <Band><h2 className="head" style={{ marginBottom: 14 }}>{x.none.head}</h2><ul className="plain two-up">{x.none.of.map((q) => <li key={q}>{q}</li>)}</ul></Band>
+    </>
+  );
+}
+
+/** what else the money buys: the listed incumbent, a plant that already runs, a private round */
+export function Compare({ w }: P) {
+  const x = w.compare, line = (k: string) => { const q = data.ormat_fervo.find((r) => r.line === k)!; return { a: Number(q.fervo_energy), b: Number(q.ormat_technologies) }; }, y = x.sales, v = x.ways;
+  return (
+    <>
+      <Opening head={x.head} deck={x.deck} />
+      <Plate id="beside" head title={x.title} unit={x.unit} source={<Src s={x.source} />}><Beside one="Fervo" other="Ormat" of={x.rows.map(([k, name, unit, a, b]) => ({ name, unit, ...line(k), say: [a, b] as [string, string] }))} /></Plate>
+      <Band><Wide head={y.head} text={y.text} /><Plate id="sales" title={y.title} unit={y.unit} source={<Src s={y.source} />}><Kilowatt of={[{ group: y.groups[0], of: data.plant_sales.map((q, i) => ({ name: y.names[i][0], note: y.names[i][1], kind: (q.status === "closed" ? "sold" : "old") as "sold", v: q.usd_per_kw })) }, { group: y.groups[1], of: [{ name: y.names[5][0], note: y.names[5][1], kind: "reported" as const, v: data.cost_kw[0].usd_per_kw }, { name: y.names[6][0], note: y.names[6][1], kind: "target" as const, v: data.cost_kw[1].usd_per_kw }] }]} /></Plate></Band>
+      <Band><h2 className="head" style={{ marginBottom: 18 }}>{v.head}</h2><Ledger cap={v.head} cols={v.cols} say={[1, 2, 3]} rows={v.rows.map((r) => r.map((q, i) => (i ? <T key={i} s={q} /> : q)))} /></Band>
     </>
   );
 }
 
 export function Capital({ w }: P) {
-  const c = w.capital, k = c.stack, by = yearsMoney(), loan = data.capital_category.find((q) => q.category.startsWith("federal"))!.usd_million, layers = k.layers as Record<string, string>;
+  const c = w.capital, k = c.stack, g = c.gap, gap = (x: string) => data.fervo_gap.find((q) => q.line.startsWith(x))!.usd_million, by = yearsMoney(), loan = data.capital_category.find((q) => q.category.startsWith("federal"))!.usd_million, layers = k.layers as Record<string, string>;
   return (
     <>
       <Opening head={c.head} deck={c.deck} />
       <Plate id="money" head title={c.title} unit={c.unit} source={<Src s={c.source} />}><Money parts={by.map((v, i) => ({ name: c.parts[i][0], c: c.parts[i][1], v }))} loan={{ v: loan }} words={c} /></Plate>
       <div className="cols c-66 under">{c.out.map((q) => <p key={q} className="body"><T s={q} /></p>)}</div>
+      <Band><Wide head={g.head} text={g.text} /><Plate id="gap" title={g.title} unit={g.unit} source={<Src s={g.source} />}><Cover cost={gap("the same with 66 MW")} cash={gap("cash")} loan={gap("federal loan")} words={g} /></Plate></Band>
       <Band><Wide head={k.head} text={k.text} /><Plate id="stack" title={k.title} unit={k.unit} source={<Src s={k.source} />}><Stack also={k.also} of={Object.keys(layers).map((l) => ({ layer: layers[l], c: "red", parts: data.fervo_stack.map((q, i) => ({ ...q, name: k.names[i] })).filter((q) => q.layer === l && q.name !== "XRC").map((q) => ({ name: q.name, v: q.usd_million, firm: !/^conditional|no agreement/.test(q.where_it_stands) })) }))} /></Plate></Band>
       <Band><div className="cols c-57"><Story head={c.rounds.head} text={c.rounds.text} /><Plate id="rounds" title={c.rounds.title} unit={c.rounds.unit} source={<Src s={c.rounds.source} />}><Rounds of={data.rounds_year.filter((q) => Number(q.year) >= 2021).map((q) => ({ year: Number(q.year), one: q.of_which_fervo_usd_million, rest: q.without_fervo_usd_million, n: q.rounds_and_offerings_counted }))} words={{ one: c.rounds.one, rest: c.rounds.all }} /></Plate></div></Band>
     </>
@@ -160,26 +190,29 @@ export function Investors({ w }: P) {
   );
 }
 
-/** the first check: who is that early, what they sell and to whom, and how big the market of wells is */
+/** the first check: who is that early, how hot the rock is against what their tools are rated for, whom they could sell to, and how many wells there are */
 export function First({ w }: P) {
-  const f = w.first, g = f.wells, bare = (x: string) => x.replace(/^(none named|not on a page open to us)$/, "").replace(/; none named$/, "").replace(/, as of 2022$/, ""), money = (v: number) => (v ? one(v) : ""), stage = (x: string) => cap(x.replace(/;? ?(series )?not on a page open to us$/, "").replace(/ on a page open to us$/, "").replace(/^no round.*$/, "").replace(/^round, series not named$/, "Round, series not named") || " ").trim(), named = f.named as Record<string, string>, whom = (n: string, x: string): ReactNode => { const k = named[n], i = k ? x.indexOf(k) : -1; return i < 0 ? x : <>{x.slice(0, i)}<b className="lit">{k}</b>{x.slice(i + k.length)}</>; };
-  const rows = data.firstcheck_table.filter((q) => q.core_or_edge === "core" || Number(q.shown_on === "page") || data.firstcheck_table.indexOf(q) < 14).slice(0, 14);
+  const f = w.first, g = f.wells, h = f.heat, u = f.buys, bare = (x: string) => x.replace(/^(none named|not on a page open to us)$/, "").replace(/; none named$/, "").replace(/^reported: /, "Reported: "), named = f.named as Record<string, string>, whom = (n: string, x: string): ReactNode => { const k = named[n], i = k ? x.indexOf(k) : -1; return !x ? "" : i < 0 ? <T s={x} /> : <>{x.slice(0, i)}<b className="lit">{k}</b>{x.slice(i + k.length)}</>; };
+  const last = (q: (typeof data.firstcheck_table)[number]) => (/^none/.test(q.last_round_sum) ? "" : `${/^no sum/.test(q.last_round_sum) ? "No sum given" : q.last_round_sum}, ${dated(String(q.last_round_date)).replace(/ /g, NB)}`), money = (v: number) => (v ? one(v) : "");
+  const heat = (kind: string, names: string[][]) => data.tools_wells.filter((q) => q.kind === kind).map((q, i) => ({ who: names[i][0], what: names[i][1], say: names[i][2], open: names[i][3] === "open", lo: q.temperature_low_c, hi: q.temperature_high_c, c: (kind === "well" && q.company_or_site === "Fervo Energy" ? "red" : "ink") as "red" | "ink" }));
   return (
     <>
       <Opening head={f.head} deck={f.deck} />
-      <Plate id="first" head title={f.title} unit={f.unit} source={<Src s={f.source} />}><Ledger cap={f.title} cols={f.cols} num={[4]} say={[2, 3]} rows={[...rows].sort((a, b) => b.private_money_usd_million - a.private_money_usd_million).map((q) => [<Co key={q.company} n={q.company} />, cap(degrees(bare(q.what_it_sells))), whom(q.company, cap(bare(q.to_whom) || " ").trim()), stage(q.stage), money(q.private_money_usd_million)])} /></Plate>
+      <Plate id="first" head title={f.title} unit={f.unit} source={<Src s={f.source} />}><Ledger cap={f.title} cols={f.cols} num={[4, 5]} say={[2, 3]} rows={[...data.firstcheck_table].sort((a, b) => b.private_money_usd_million - a.private_money_usd_million || b.private_money_with_the_reported_tier_usd_million - a.private_money_with_the_reported_tier_usd_million || Number(b.company in named) - Number(a.company in named)).map((q) => [<Co key={q.company} n={q.company} />, cap(degrees(bare(q.what_it_sells))), whom(q.company, cap(bare(q.to_whom) || " ").trim()), last(q), money(q.private_money_usd_million), q.private_money_with_the_reported_tier_usd_million === q.private_money_usd_million ? "" : one(q.private_money_with_the_reported_tier_usd_million)])} /></Plate>
+      <Band><Wide head={h.head} text={h.text} /><Plate id="heat" title={h.title} unit={h.unit} source={<Src s={h.source} />}><Heats lo={150} hi={820} ticks={[200, 400, 600, 800]} guide={{ v: 210, say: h.guide }} groups={[{ name: h.groups[0], of: heat("well", h.rock) }, { name: h.groups[1], of: heat("tool", h.tools) }]} /></Plate></Band>
+      <Band><Wide head={u.head} text={u.text} /><Ledger cap={u.head} cols={u.cols} say={[2, 3]} rows={data.supplier_kinds.map((q, i) => [u.rows[i][0], q.companies_of_the_thesis.split("; ").map((n, k) => <Fragment key={n}>{k ? ", " : ""}<Co n={n.replace("'s own platform", "")} /></Fragment>), <T key="now" s={u.rows[i][1]} />, <T key="next" s={u.rows[i][2]} />])} /></Band>
       <Band><div className="cols c-57"><Story head={g.head} text={g.text} /><Plate id="tally" title={g.title} unit={g.unit} source={<Src s={g.source} />}><Tally of={g.rows.map(([name, low, high], i) => ({ name: String(name), low: Number(low), high: Number(high), done: !i }))} /></Plate></div></Band>
-      <Band><Wide head={f.buys.head} text={f.buys.text} /></Band>
     </>
   );
 }
 
 const field = (c: Card, k: string) => c.fields.find((f) => f.k === k || (k === "Status" && f.k.startsWith("Status")))?.x;
+const raised = (n: string) => data.companies_table.find((q) => q.company === n)!.first_tier_usd_million;
 const card = (n: string) => data.startups_card.find((q) => q.company === n)!;
 const NOT = /^not (given|on|stated|settled|named)/i, okay = (x?: string) => (x && !NOT.test(x) ? x : undefined);
 const DAY = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], dated = (s?: string) => { const [y, m, d] = (s ?? "").split("-"); return m ? `${d ? `${Number(d)}${NB}` : ""}${DAY[Number(m) - 1]} ${y}` : y; };
 function Profile({ c }: { c: Card }) {
-  const q = card(c.name), t = data.companies_table.find((x) => x.company === c.name)!, now = okay(field(c, "Status")), when = c.fields.find((f) => f.k.startsWith("Status, "))?.k.slice(8), rows: [string, string | undefined][] = [["Problem", okay(q.problem) && !/states no problem/.test(q.problem) ? `${cap(q.problem.replace(/^the (investor's )?page states the problem only by implication: /i, ""))} [${q.problem_source}]` : undefined], ["Product", okay(field(c, "Product"))], ["Founders", okay(field(c, "Founders"))?.replace("; before: ", ". Before: ").replace(/; a later post on the company's site is titled on his stepping down as chief executive/, ", and has since stepped down, by the title of a later post on the company's site").replace(/ \(the pages read[^)]*\)/, "")], ["Raised", okay(field(c, "Money"))?.replace(" in the first tier", "").replace(/^no round with a sum in USD/i, "No sum published")], ["Now", now]];
+  const q = card(c.name), t = data.companies_table.find((x) => x.company === c.name)!, now = okay(field(c, "Status")), when = c.fields.find((f) => f.k.startsWith("Status, "))?.k.slice(8), rows: [string, string | undefined][] = [["Problem", okay(q.problem) && !/states no problem/.test(q.problem) ? `${cap(q.problem.replace(/^the (investor's )?page states the problem only by implication: /i, ""))} [${q.problem_source}]` : undefined], ["Product", okay(field(c, "Product"))], ["Founders", okay(field(c, "Founders"))?.replace("; before: ", ". Before: ").replace(/; a later post on the company's site is titled on his stepping down as chief executive/, ", and has since stepped down, by the title of a later post on the company's site").replace(/ \(the pages read[^)]*\)/, "")], ["Raised", okay(field(c, "Money"))?.replace(" in the first tier", "").replace(/ \(page \d+\)/, "").replace(/^no round with a sum in USD/i, "No sum published")], ["Now", now]];
   const total = okay(field(c, "Total it states"));
   return (
     <article className="co-card" id={slug(c.name)} tabIndex={-1}>
@@ -191,7 +224,7 @@ function Profile({ c }: { c: Card }) {
 }
 export function Startups({ r, w }: P) {
   const s = w.startups, groups = [...new Set(data.origins_place.map((q) => q.place_group))].map((g) => ({ g, of: data.origins_place.filter((q) => q.place_group === g) })).sort((a, b) => b.of.length - a.of.length || a.g.localeCompare(b.g)), big = groups.filter((q) => q.of.length > 1 && !(q.g in s.groups)), late = groups.filter((q) => !big.includes(q));
-  const full = r.cards.filter((c) => !c.edge), core = full.filter((c) => card(c.name).scope === "core"), more = full.filter((c) => card(c.name).scope !== "core"), short = r.cards.filter((c) => c.edge);
+  const full = r.cards.filter((c) => !c.edge), core = full.filter((c) => card(c.name).scope === "core"), short = r.cards.filter((c) => c.edge);
   const Row = ({ g, of }: { g: string; of: typeof data.origins_place }) => <div className="where" data-lead={g === "Texas" ? 1 : undefined}><p><b>{(s.groups as Record<string, string>)[g] ?? g}</b></p><p className="fig">{of.length}</p><div>{[...of].sort((a, b) => a.scope.localeCompare(b.scope)).map((q) => <Tag key={q.company} n={q.company} c={q.scope === "core" ? (g === "Texas" ? "red" : "ink") : undefined} />)}</div></div>;
   const last = (q: (typeof data.companies_table)[number]) => (s.last as Record<string, string>)[q.company] ?? (/^none/.test(q.last_round_sum) ? "" : [/^no sum/.test(q.last_round_sum) ? "No sum given" : q.last_round_sum, okay(q.last_round_lead) ? `led by ${q.last_round_lead}` : "", /undated/.test(q.last_round_date) ? "no date given" : dated(q.last_round_date)].filter(Boolean).join(", "));
   const table = [...data.companies_table].sort((a, b) => (a.core_or_edge === b.core_or_edge ? 0 : a.core_or_edge === "core" ? -1 : 1));
@@ -202,8 +235,7 @@ export function Startups({ r, w }: P) {
         <aside><h2 className="smallhead">{s.from.head}</h2><dl className="came">{s.from.of.map(([k, v]) => <div key={k}><dt><Co n={k} /></dt><dd><T s={v} /></dd></div>)}</dl><p className="note" style={{ marginTop: 10 }}>{s.from.note}</p></aside></div>
       <section className="band"><h2 className="head">{s.tableHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.tableNote} <T s={s.glanceNote} /></p><Ledger cap={s.tableHead} cols={s.cols} num={[4, 5]} say={[3]} group={{ col: 1, of: table.map((q) => (q.core_or_edge === "edge" ? `${q.segment.split(":")[0]}, at the edge` : q.segment.split(":")[0])) }} rows={table.map((q) => [<Co key={q.company} n={q.company} />, <>{q.segment}{q.core_or_edge === "edge" ? <span className="note"> (edge)</span> : null}</>, cap(degrees(q.mw_contracted_or_furthest_project)).replace(/(\d) MW/g, `$1${NB}MW`), last(q), q.first_tier_usd_million ? one(q.first_tier_usd_million) : "", q.founded || ""])} /></section>
       <section className="band"><h2 className="head">{s.coreHead}</h2><p className="body" style={{ margin: "8px 0 20px" }}>{s.coreNote}</p><div className="co-cards">{core.map((c) => <Profile key={c.name} c={c} />)}</div></section>
-      <section className="band"><h2 className="head" style={{ marginBottom: 20 }}>{s.edgeHead}</h2><div className="co-cards">{more.map((c) => <Profile key={c.name} c={c} />)}</div></section>
-      <section className="band"><h2 className="head" style={{ marginBottom: 20 }}>{s.shortHead}</h2><div className="co-edge">{short.map((c) => <article key={c.name} id={slug(c.name)} tabIndex={-1}><p className="co-place">{card(c.name).segment}</p><h3>{c.name}</h3><p className="co-why">At the edge: {c.tag[0].toLowerCase() === "u" || /^[A-Z]{2}/.test(c.tag) ? c.tag : c.tag[0].toLowerCase() + c.tag.slice(1)}</p><p className="co-line"><T s={field(c, "Product")!} /></p>{field(c, "Status") ? <p className="co-line"><b>Now.</b> <T s={field(c, "Status")!} /></p> : null}{field(c, "Money") ? <p className="co-line"><b>Raised.</b> <T s={dagger(cap(field(c, "Money")!.replace(" in the first tier", "").replace(/^no round with a sum in USD/i, "No sum published")))} /></p> : null}</article>)}</div></section>
+      <section className="band"><h2 className="head" style={{ marginBottom: 20 }}>{s.shortHead}</h2><div className="co-edge">{short.map((c) => <article key={c.name} id={slug(c.name)} tabIndex={-1}><p className="co-place">{card(c.name).segment}</p><h3>{c.name}</h3><p className="co-why">At the edge: <T s={c.tag.replace(/reported \[(R\d+), (R\d+)\]/, "reported")} /></p><p className="co-line"><T s={field(c, "Product")!} /></p>{raised(c.name) ? <p className="co-line"><b>Raised.</b> <T s={`USD ${one(raised(c.name))} million [a]`} /></p> : null}{field(c, "Day") ? <p className="note">Last dated page: {dated(field(c, "Day"))}</p> : null}</article>)}</div></section>
     </>
   );
 }
@@ -238,7 +270,7 @@ export function Unknown({ w }: P) {
       <Opening head={u.head} deck={u.deck} />
       <Plate id="calendar" head title={u.title} unit={u.unit}><Calendar of={u.of} open /></Plate>
       <Band><div className="cols c-57"><div><h2 className="head">{u.gave.head}</h2><ul className="plain" style={{ marginTop: 14 }}>{u.gave.none.map((q) => <li key={q}>{q}</li>)}</ul></div>
-        <Plate id="gave" title={u.gave.title}><Measure name="gave" of={20} filled rows={u.gave.rows.map(([k, v]) => ({ name: String(k), v: Number(v), say: `${v} of 20`, color: "ink" }))} /></Plate></div></Band>
+        <Plate id="gave" title={u.gave.title}><Measure name="gave" of={15} filled rows={u.gave.rows.map(([k, v]) => ({ name: String(k), v: Number(v), say: `${v} of 15`, color: "ink" }))} /></Plate></div></Band>
       <Band><Wide head={u.shut.head} text={u.shut.text} /></Band>
     </>
   );

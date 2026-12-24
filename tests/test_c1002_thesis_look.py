@@ -15,7 +15,7 @@ REPORT = SITE / "data" / "thesis" / "us-lng-export-terminals.json"
 PAGES = SITE / "data" / "thesis" / "us-lng-export-terminals.pages.json"
 PAPER = SITE / "components" / "thesis" / "paper"
 FIG = re.compile(r"(?<![\w.,])\d[\d,]*(?:\.\d+)?(?![\w])")
-MARK = re.compile(r"\[((?:a|[ST]\d+)(?:, (?:a|[ST]\d+))*)\]")
+MARK = re.compile(r"\[((?:a|[STR]\d+)(?:, (?:a|[STR]\d+))*)\]")
 
 # figures no line of the report holds as they stand: each is a sum or a remainder of figures the report does hold
 WORKED = {
@@ -57,7 +57,7 @@ def strings(x, at=""):
 
 
 def figures(s: str) -> set[str]:
-    s = re.sub(r"\bT\d+\b|\bS\d+\b", " ", MARK.sub(" ", s))
+    s = re.sub(r"\b[STR]\d+\b", " ", MARK.sub(" ", s))
     return {f.rstrip(",") for f in FIG.findall(re.sub(r"\b2,000\b", "2000", s))}
 
 

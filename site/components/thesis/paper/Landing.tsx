@@ -10,7 +10,7 @@ import { News, Plate } from "@/components/news/News";
 import { type Leg, Gap, Years } from "./Drawings";
 import { Split, T, curlyAll, shown } from "./Rows";
 import { Steps } from "./Teasers";
-import { OneCompany, costPair } from "./geo/Pages";
+import { OneCompany, costPair, early } from "./geo/Pages";
 import kept from "@/data/thesis/us-lng-export-terminals.json";
 import sampleWords from "@/data/thesis/us-lng-export-terminals.pages.json";
 import words from "@/data/thesis/landing.json";
@@ -100,7 +100,7 @@ export function Landing({ children }: { children: ReactNode }) {
           <article className="tale plain-tale"><p className="its-name"><Link href={SECOND}>{x.names.niche}</Link></p><h3><Link href={SECOND}>{x.one}</Link></h3><p className="plate-unit">{x.oneUnit}</p><div className="tale-draw"><OneCompany w={g} slim /></div><p className="plate-src"><T keep s={x.sources.niche} base={SECOND} /></p></article>
           <div>
             <article className="tale plain-tale"><p className="its-name"><Link href={geo("first")}>{x.names.first}</Link></p><h3><Link href={geo("first")}>{g.first.head}</Link></h3>
-              <p className="fourteen" role="img" aria-label={x.fourteen}>{Array.from({ length: 14 }, (_, i) => <i key={i} data-on={i < 3 ? 1 : undefined} />)}</p><p className="plate-src"><T keep s={x.sources.first} base={SECOND} /></p></article>
+              <p className="fourteen" role="img" aria-label={x.fourteen}>{Array.from({ length: early(g)[0] }, (_, i) => <i key={i} data-on={i < early(g)[1] ? 1 : undefined} />)}</p><p className="plate-src"><T keep s={x.sources.first} base={SECOND} /></p></article>
             <article className="tale plain-tale"><p className="its-name"><Link href={geo("cost")}>{x.names.cost}</Link></p><h3><Link href={geo("cost")}>{g.cost.head}</Link></h3>
               <div className="pair">{costPair().map((v, i) => <div key={v}><p>{x.pair[i]}<span className="fig">{v.toLocaleString("en-US")}</span></p><div style={{ width: `${(100 * v) / Math.max(...costPair())}%` }} data-c={i ? "pale" : "red"} /></div>)}</div><p className="plate-src"><T keep s={x.sources.cost} base={SECOND} /></p></article>
             <p style={{ marginTop: 4 }}><Link href={SECOND} className="open second">{x.open}</Link></p>
