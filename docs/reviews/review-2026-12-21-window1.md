@@ -5,7 +5,7 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 ## What waits for you
 
 **Answered on 22 December: 1 yes, 2 yes, 3 yes (the pages say the figure is ERW's own computation), 4 yes, before 4 January.** Recorded in
-[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5, 6 and 7 are still open.**
+[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5, 6, 7 and 8 are still open.**
 
 **1. Answered: yes. Rows of the large-load table are already public. Leave them?**
 
@@ -61,6 +61,15 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - Window 3 says the approved findings ran out on 17 December. Sixteen would carry the page from 4 to 19 January, one a day.
 - Each has its picture, its caution and the marks of three readers. I landed the page; I did not judge the findings again.
 - **Default, as that page advises: 1 to 16. Nothing goes on the site before you write the numbers.**
+
+**8. May the site show the Texas commission's transmission charge?** (USD 8.62 per MWh for a flat load. Needed before Datacenters opens.)
+
+- The commission's site says to ask it before copying its content, so our table of the charge is marked internal. The charge itself is a rate
+  set by a public order, printed in a public filing.
+- It is part of every all-in cost on Datacenters, and of two Research cards. An open demo film has shown it since 30 November.
+- The two cards and their files are now shut to visitors (decision 60). Until then, both files could be downloaded by anyone who knew the address.
+- **My advice: yes, show it with its docket named,** as you ruled on 30 November for tariffs, "which are public filings". One line to the
+  commission would settle it for good. **With no answer it stays held,** the cards stay shut, and Datacenters needs its figures blanked before it opens.
 
 ## Part B: the health gate is open
 
@@ -205,3 +214,6 @@ Each can be undone with one commit, or as said.
 59. **The list of open pages is kept in two places, the site's and the tests', and nowhere else.** About 130 test files each held a copy of today's list, so
     opening a page would have failed them all on the day. A rehearsal with 48 pages open now passes them, and today's list passes them too. The snapshot
     that guards the open pages reads a page from the day it opens. No page's status changes. Undo: revert session 30079.
+60. **Two Research cards are shut, with their files: where a gigawatt pays least in Texas, and what stepping off saves.** Their figures hold the Texas
+    commission's transmission charge, which our record marks as needing permission (question 8). A test kept Home and Research from opening while they
+    waited; now the two cards alone stay shut. Undo: revert session 30080.
