@@ -5,6 +5,7 @@
     run.py audit <work> <run> <transcripts folder>    every step each reader took; exit 1 if any took one the arm does not allow
     run.py sheet <work> <name> <readers> <run>...     marking sheets, blind to the arm: the answers of the runs shuffled under neutral ids
     run.py score <work> <name> <out.json> <run>...    the marks beside the script's own, and the counts
+    run.py combine <out.json> <first.json> <second.json> <run>[+<rerun>]...   a run with the answers of its rerun laid over it, each with the mark it got when it was marked
     run.py cost <transcripts> <out.json> <work>:<run>,<run>...   minutes, steps and tokens of the middle page of each run
 
 <work> is a folder outside the repository. BENCH=<folder> asks another set; KEYS=<file> marks by other keys (round 1 by the keys of its own wording). RULE.md has the rule."""
@@ -178,6 +179,28 @@ def script_mark(a, k):
     try: v = float(str(v).replace(",", ""))
     except ValueError: return "wrong"
     e = 1e-9; return "right" if abs(v - k["key"]) <= k["tolerance"] + e else "old" if "before_revision" in k and abs(v - k["before_revision"]) <= k["tolerance"] + e else "wrong"
+def tally(res, arms, keys):
+    """the counts of each run: all, and by group of question"""
+    T = {}
+    for r in res:
+        c = {}
+        for i, x in res[r].items():
+            z = "right" if x["mark"] == "right" else "declined" if x["mark"] == "declined" else "wrong with confidence" if (x["chance"] or 0) >= 50 else "wrong without confidence"
+            for g in ("all", keys[i]["group"]): d = c.setdefault(g, {}); d[z] = d.get(z, 0) + 1; d["of"] = d.get("of", 0) + 1; d["old figure"] = d.get("old figure", 0) + (x["mark"] == "old")
+        T[r] = {"arm": arms[r], "counts": c}; print(r, json.dumps(c))
+    return T
+def combine(out, first, second, *runs):
+    """a question asked again takes its second answer; one no longer in the set is left out; the script checks that no carried mark has gone stale"""
+    keys = R(KEYF)["keys"]; F = [R(first), R(second)]; res, arms = {}, {}
+    for r in runs:
+        res[r] = {}
+        for part in r.split("+"):
+            f = F[0] if part in F[0]["answers"] else F[1]; arms[r] = f["runs"][part]["arm"]
+            for i, x in f["answers"][part].items():
+                if i in keys: res[r][i] = {**x, "asked_in": part}
+        stale = [i for i, x in res[r].items() if (script_mark({**x, "declined": x["mark"] == "declined"}, keys[i]) == "right") != (x["mark"] == "right")]
+        if stale or set(res[r]) != set(keys): print(r, "marks against the script:", stale, "missing:", sorted(set(keys) - set(res[r])))
+    W(out, {"runs": tally(res, arms, keys), "answers": res}); return 0
 def score(work, name, out, runs):
     keys = R(KEYF)["keys"]; m = R(f"{work}/map/marks_{name}.json"); marks = {}; 
     for p in glob.glob(f"{work}/marks/{name}/s[0-9]*.json"): marks.update(R(p))
@@ -190,14 +213,8 @@ def score(work, name, out, runs):
         res[r][i] = {"mark": f, "answer": a["answer"], "value": a["value"], "chance": a.get("chance"), "basis": a.get("basis"), **({"asked_in": a["run"]} if "run" in a else {})}
     for d in diff: print("DIFFER", json.dumps(d, ensure_ascii=False))
     if any(d["second_marker"] is None for d in diff): print("a second marker is needed: write", p); return 1
-    T = {}
-    for r in runs:
-        c = {}
-        for i, x in res[r].items():
-            z = "right" if x["mark"] == "right" else "declined" if x["mark"] == "declined" else "wrong with confidence" if (x["chance"] or 0) >= 50 else "wrong without confidence"
-            for g in ("all", keys[i]["group"]): d = c.setdefault(g, {}); d[z] = d.get(z, 0) + 1; d["of"] = d.get("of", 0) + 1; d["old figure"] = d.get("old figure", 0) + (x["mark"] == "old")
-        T[r] = {"arm": A[r][0], "counts": c}; print(r, json.dumps(c))
+    T = tally(res, {r: A[r][0] for r in runs}, keys)
     W(out, {"runs": T, "answers": res, "differences": diff}); return 0
 if __name__ == "__main__":
     c, a = sys.argv[1], [x.replace("\\", "/") for x in sys.argv[2:]]
-    sys.exit({"pages": lambda: pages(*a[:4], a[4:]), "audit": lambda: audit(*a), "sheet": lambda: sheet(*a[:3], a[3:]), "score": lambda: score(*a[:3], a[3:]), "cost": lambda: cost(*a)}[c]() or 0)
+    sys.exit({"pages": lambda: pages(*a[:4], a[4:]), "audit": lambda: audit(*a), "sheet": lambda: sheet(*a[:3], a[3:]), "score": lambda: score(*a[:3], a[3:]), "cost": lambda: cost(*a), "combine": lambda: combine(*a)}[c]() or 0)
