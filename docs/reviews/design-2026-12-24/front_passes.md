@@ -119,3 +119,31 @@ the price key is six equal steps; the mascot stands under the confession; "thirt
 
 Departure from the spec: the fuels use greys and a yellow that the spec's palette does not have, since sand, orange and ink are the price scale beside them.
 Not taken: small charts per fuel in place of the stack (the spec asks for stacked areas beside a table).
+
+## Pass 5
+
+Before: `stills/p4_1440.jpg`, `stills/p4_390.jpg`. After: `stills/p5_1440.jpg`, `stills/p5_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | The map draws states but reports on regions it never shows | No: "Fix that and I would run it" |
+| Venture partner | A story about datacenters should lead; the page names no user | Yes, to an energy partner |
+| Designer | The colophon is a hole with a mascot in it; the index's rules fall out of step | (not asked) |
+| Impeccable critique | A finger on a line froze the week for good, and Play did not free it. 24 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+Mended:
+
+1. **The map shows the regions.** The areas of 66 balancing authorities, joined by the region EIA gives each, in place of the state lines
+   (`docs/state/c1001/tools/region_shapes.py`, from the site's own `ba_boundaries.json`; HIFLD, public, as of 2021, said in note 2). All of a region's
+   ground now answers the pointer and opens its page, where before only a mark did.
+2. **The day's generation is readable.** The bands carry their names, and gas and the sun stand beside each other, each from zero on one scale:
+   the dent and the hill are the same hours. The price headline says "wholesale", and the marked hour prints its day.
+3. **The colophon is one group**, and the four columns of the index share their rules.
+
+Faults found by reading and by trial, and mended: a tapped line froze the week; a tapped line cleared itself if a region had been tapped before it; Play did
+nothing for a reader who asks for less motion; for one try the phone's band names stood on the wrong bands. `touch.mjs` now tries a line under a finger, a
+region's empty ground, and Play after a tap.
+
+Not taken: datacenters as the lead (the spec sets the lead; for Samuel); removing the figure under each index entry (the chain asks for it).
+Departure from the spec: figures in the board and the tables are in the text face, tabular; mono is kept for the clock, the ranking and table names.

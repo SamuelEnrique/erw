@@ -24,21 +24,16 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
       <p className="b-value">{fig(r.last.v, whole)}<time dateTime={r.last.t}>{short(r.last.t)}</time></p><p className="b-unit">{UNIT[r.unit] ?? r.unit}</p>
       <div className="b-line">
       <svg viewBox="0 0 140 36" preserveAspectRatio="xMinYMid meet" className="f-spark" aria-hidden="true">
-        {open && <rect x={x(k0)} y="0" width={x(v.length - 1) - x(k0)} height="36" />}
         <path d={path(0, v.length)} className={open ? "b-far" : undefined} />
         {open && <><path d={path(k0, v.length)} /><circle cx={x(kl)} cy={y(v[kl])} r="2.6" className="b-end" /><circle cx={x(kh)} cy={y(v[kh])} r="2.6" className="b-end" /></>}
         <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />
       </svg>
-        <p className="b-ends"><span>{fig(hi, whole)}</span><span>{fig(lo, whole)}</span></p>
-        <p className="b-span"><span>since {span(days[0])}</span></p>
+        <p className="b-ends"><span><i>high</i>{fig(hi, whole)}</span><span><i>low</i>{fig(lo, whole)}</span></p>
+        <p className="b-span" role={open ? "status" : undefined}>{open ? <span>60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></span> : <span>since {span(days[0])}</span>}</p>
       </div>
-      {open ? (
-        <p className="b-range" role="status"><span>60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></span></p>
-      ) : (
         <p className="b-range">
           <span className="b-move">{r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`} in a week</>}</span>
         </p>
-      )}
     </li>
   );
 }

@@ -10,6 +10,10 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
    `site/.env.local` must be there. The page is in review, so the tools open the internal view themselves.
 3. Stills: `node docs/state/c1001/tools/see.mjs runs/c1001/<name>`. Answers tried: `node docs/state/c1001/tools/touch.mjs runs/c1001/<name>`
    (exit 1 is a trial with no answer). Films: `bash docs/state/c1001/tools/film.sh <name>`.
+4. A pass: mend, `bash docs/state/c1001/tools/pass.sh <N>` (pictures and every check, 30 s), look at the pictures, add "Pass N" to `front_passes.md`,
+   `bash docs/state/c1001/tools/ship.sh <N> "<what changed>"` (film, held_public, commit, push). Then four fresh readers on `runs/c1001/p<N>/`.
+5. The next pass is the number after the last "## Pass" in `front_passes.md`. At least eight; stop when two running change nothing a reader names.
+   Then the final films, `docs/reviews/review-2026-12-24-front.md` for Samuel, and stop.
 4. Go on with the next pass in the pass log. The page's data is rebuilt with `docs/state/c1001/tools/front_data.mjs` (its header says how).
 5. Before a push: `held_public.py --tables <main copy>/warehouse/output --only docs/,design1001`, exit code read. The dev server rewrites
    `site/AGENTS.md`: put it back (`git checkout -- site/AGENTS.md`) before a commit.
@@ -23,6 +27,7 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 - Type check of the whole site: **not done here**. It ran out of memory (exit 134, 1.8 GB heap beside the dev server); an earlier version of
   this file said it had passed, which was wrong. The page's own files and all they import: exit 0
   (`npx tsc -p docs/state/c1001/tools/tsconfig.front.json`). Lint of the page's folder: exit 0. A landing must run the whole check.
+- C: passes 1 to 5 done, each logged in `front_passes.md` with its stills.
 
 ## Choices made without a person
 
@@ -30,3 +35,6 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
   themselves are newer; the landing row for window 1 says so.
 - On a phone the picture follows the deck, and the two small charts of the lead follow the picture.
 - A finger's first tap on a region reads it; the second opens its grid page.
+- The map draws EIA's regions from the 2021 balancing authority areas the site already held; what changed since (the Southwest Power Pool's western
+  authority of April 2026) is not drawn, and note 2 gives the year.
+- From pass 4 the graphics editor and the venture partner are told that the two late feeds are with window 1.

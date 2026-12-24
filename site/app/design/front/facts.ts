@@ -4,13 +4,14 @@ import home from "@/data/design985/home.json";
 import board from "@/data/design985/board.json";
 import tables from "@/data/design985/tables.json";
 import extra from "@/data/design1001/front.json";
+import ground from "@/data/design1001/regions.json";
 
 export const HOURS = home.flows.hours.length;
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const WEEK = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 export const n0 = (v: number) => Math.round(v).toLocaleString("en-US");
 export const n1 = (v: number) => (Math.round(v * 10) / 10).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-export const day = (iso: string) => `${Number(iso.slice(8, 10))} ${MON[Number(iso.slice(5, 7)) - 1]}`;
+export const day = (iso: string) => `${Number(iso.slice(8, 10))}\u00a0${MON[Number(iso.slice(5, 7)) - 1]}`;
 export const dayYear = (iso: string) => `${day(iso)} ${iso.slice(0, 4)}`;
 export const month = (ym: string) => `${MON[Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
 export const weekday = (iso: string) => WEEK[new Date(`${iso.slice(0, 10)}T12:00:00Z`).getUTCDay()];
@@ -20,12 +21,12 @@ const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
 
 // ---- the map and its week
 export type Link = { a: string; b: string; mw: (number | null)[]; abroad: boolean; from: number[]; to: number[] };
-export type Region = { id: string; name: string; x: number; y: number; demand: (number | null)[]; net: number[]; href: string };
+export type Region = { id: string; name: string; x: number; y: number; demand: (number | null)[]; net: number[]; href: string; ground: string };
 const LINKS = (home.flows.links as Link[]).filter((l) => l.mw.some((v) => v));   // a pair that carried nothing all week is no exchange
 const demand = extra.demand as Record<string, (number | null)[]>;
 // the grid page that shows a region: an operator's own page where one runs the region, else the Lower 48's
 const PAGE: Record<string, string> = { CAL: "/grid?grid=caiso", TEX: "/grid?grid=ercot", CENT: "/grid?grid=spp", MIDW: "/grid?grid=miso", MIDA: "/grid?grid=pjm", NY: "/grid?grid=nyiso", NE: "/grid?grid=isone" };
-export const regions: Region[] = home.regions.map((r) => ({ ...r, demand: demand[r.id], href: PAGE[r.id] ?? "/grid?grid=us48",
+export const regions: Region[] = home.regions.map((r) => ({ ...r, demand: demand[r.id], href: PAGE[r.id] ?? "/grid?grid=us48", ground: (ground.regions as Record<string, string>)[r.id],
   net: home.flows.hours.map((_, h) => LINKS.reduce((s, l) => s + (l.a === r.id ? l.mw[h] ?? 0 : l.b === r.id ? -(l.mw[h] ?? 0) : 0), 0)) }));
 const NAME: Record<string, string> = { ...Object.fromEntries(home.regions.map((r) => [r.id, r.name])), CAN: "Canada", MEX: "Mexico" };
 export const nameOf = (id: string) => NAME[id];
