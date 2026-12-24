@@ -20,7 +20,9 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 - A: the page drawn from `site/data/design985`; films `front-a-1440.mp4` and `front-a-390.mp4`.
 - B1 to B4 (one commit, because they share one mechanism; each tried on its own by `touch.mjs`): a region, a line, a region's grid page,
   the arrow keys. B5: a price cell's sixty-day range. B6: one dated figure in each index entry.
-- Type check of the whole site: exit 0. Lint of the page's folder: exit 0.
+- Type check of the whole site: **not done here**. It ran out of memory (exit 134, 1.8 GB heap beside the dev server); an earlier version of
+  this file said it had passed, which was wrong. The page's own files and all they import: exit 0
+  (`npx tsc -p docs/state/c1001/tools/tsconfig.front.json`). Lint of the page's folder: exit 0. A landing must run the whole check.
 
 ## Choices made without a person
 
