@@ -8,10 +8,10 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 0. Live, each with 0 differences in 29 pages: landings 1 to 27 (the last at 02:45 UTC, 23 December).
 0a. **The driver** (`runs/c970/drive.sh <in flight> <gate running> <last>`, log `runs/c970/drive.log`) does steps 1 by itself since 20:19 UTC on
    22 December and stops, with the reason, at the first thing not clean. It pushes nothing from 13:10 to 16:15 UTC. Start it again after a stop.
-0b. **In order: 28 to 71,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land71` holds the
+0b. **In order: 28 to 72,** the launch audit's mends and small older rows, each stacked on the one before. `wip/c970-land72` holds the
    commits of all. A gate reads one tree, and GitHub's daily push changes main's, so a gate made before the push of a day is made again after
    it (18 to 27 were clean at midday on 22 December, on the tree before that day's push). One is gated while the one before it lands. Each is
-   gated from its own branch (`task/c970-land-28` to `-71` on the data machine; the session numbers are below).
+   gated from its own branch (`task/c970-land-28` to `-72` on the data machine; the session numbers are below).
 1. The steps are scripts (`runs/c970/` on the data machine): `cycle.sh <gated N>` lands N; `both.sh <N> - 560` waits, takes the after snapshot and
    compares; `next_gate.sh <gated N> <next X>` merges N into X, pushes X and starts its gate. Each stops at the first thing not clean.
 2. After it, on the main that holds the daily run's push: the lines of `energy_projects` in `coverage.csv`, `docs/coverage.md`,
@@ -320,3 +320,6 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   Texas commission's transmission table (`tests/test_session4109_public_site.py`).
 - 03:26 30080, landing 71: those two cards, their pictures and their two CSV files are shut to a visitor, so the rule no longer holds Home and Research.
   The files answered anyone by address until this lands. Question 8 asks whether the charge may be shown.
+- 03:39 Landing 72: row C985-1, one finished report as a page for the internal view (`wip/c985-report` merged; two lines changed for the type check).
+- The opening of Batteries and Generators (session 30081, row C990-2) is on `wip/c970-opening`, built on landing 71. **HELD: it lands only on Samuel's
+  word on the day.** The day before: merge main into it, gate it. Question 9 asks which other pages open with them.

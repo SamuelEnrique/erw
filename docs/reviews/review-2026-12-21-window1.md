@@ -5,7 +5,7 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 ## What waits for you
 
 **Answered on 22 December: 1 yes, 2 yes, 3 yes (the pages say the figure is ERW's own computation), 4 yes, before 4 January.** Recorded in
-[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5, 6, 7 and 8 are still open.**
+[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5, 6, 7, 8 and 9 are still open.** 9 decides what a visitor finds on 4 January.
 
 **1. Answered: yes. Rows of the large-load table are already public. Leave them?**
 
@@ -70,6 +70,21 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - The two cards and their files are now shut to visitors (decision 60). Until then, both files could be downloaded by anyone who knew the address.
 - **My advice: yes, show it with its docket named,** as you ruled on 30 November for tariffs, "which are public filings". One line to the
   commission would settle it for good. **With no answer it stays held,** the cards stay shut, and Datacenters needs its figures blanked before it opens.
+
+**9. Which pages open on 4 January besides Batteries and Generators?** You have said yes to those two only, so the front page itself would still say "in review".
+
+- **My advice: yes to these 38,** the ones the launch audit calls ready. Each row it wrote for them is built, and landed or in line to land:
+  - Home, Terms, Privacy, the Tour, Data, Data faults.
+  - Grid (the Lower 48, ERCOT, California), Prices, Price board, Where power is cheap, Supply, Demand, Congestion, Conditions, Forecast, Curtailment, Queues,
+    and the three explorers.
+  - Storage, what Texas's batteries were awarded, what a battery saves a customer.
+  - Map, Companies, Policy, Events, States, Industry, Energy per AI query, Severance tax, Local impact.
+  - The bill, the problem sets, the two games.
+- **Four wait for something of yours:** Research (question 7), Datacenters (question 8), Ask (its ceiling), About (your paragraph).
+- **The rest stay shut,** as the audit advises: Thesis Builder, the datacenter tracker, Deals, Equities, Contracts, the shoulder hours, Digest, Roundup, Email,
+  the method notes, Licenses and Data standard.
+- I tried it: with 48 pages set open every test passes. A page opens or shuts again with two lines.
+- **With no answer: only Batteries and Generators open, on your word that day.**
 
 ## Part B: the health gate is open
 
@@ -217,3 +232,5 @@ Each can be undone with one commit, or as said.
 60. **Two Research cards are shut, with their files: where a gigawatt pays least in Texas, and what stepping off saves.** Their figures hold the Texas
     commission's transmission charge, which our record marks as needing permission (question 8). A test kept Home and Research from opening while they
     waited; now the two cards alone stay shut. Undo: revert session 30080.
+61. **The LNG export report has a page, for your internal view only** (window 3's row C985-1): `/thesis/us-lng-export-terminals`. A visitor is told it does not
+    exist, and nothing links to it. Whether visitors see it is still yours to say. I changed two lines so that the site builds. Undo: revert landing 72.
