@@ -127,9 +127,11 @@ export type Mix = typeof mix;
 
 // ---- the index's four small pictures
 const tx = home.years.ercot.price as (number | null)[];
+/** The strips run on standard time all year; the index's two Texas pictures go by the clock on the wall, an hour ahead while daylight time holds. */
+const wall = (() => { const f = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23" }), [y, m] = home.years.ercot.from.split("-").map(Number), t0 = Date.UTC(y, m - 1, 1, 6); return tx.map((_, i) => Number(f.format(new Date(t0 + i * 36e5)))); })();
 export const pictures = {
   /** north Texas's average price in each hour of the day, over the year */
-  hours: Array.from({ length: 24 }, (_, h) => mean(tx.filter((v, i): v is number => i % 24 === h && v !== null))),
+  hours: Array.from({ length: 24 }, (_, h) => mean(tx.filter((v, i): v is number => wall[i] === h && v !== null))),
   /** each region's demand in the week's highest hour, largest first */
   peak: (() => { const k = usDemand.indexOf(Math.max(...usDemand)); return regions.some((r) => r.demand[k] === null) ? [] : regions.map((r) => ({ name: r.name, gw: r.demand[k]! / 1000 })).sort((a, b) => b.gw - a.gw); })(),
   batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), peakHour: extra.peak_hour as { from: number; to: number; then: number[]; now: number[]; median_then: number; median_now: number },

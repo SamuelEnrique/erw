@@ -714,3 +714,25 @@ the list runs to twelve and fills the column.
 Not changed: the small gas and sun charts (the designer would cut them, the editor keeps them). For Samuel: the names, the lead's stake, the character.
 
 Before: `stills/p24_1440.jpg`, `stills/p24_390.jpg`. After: `stills/p25_1440.jpg`, `stills/p25_390.jpg`.
+
+## Pass 26 (sessions 43000)
+
+Three fresh readers on pass 25. Verdicts. Graphics editor: yes, "nothing stops the page", six refinements. Venture partner: yes, "better presented than most of what we pay for"; every item is one of Samuel's
+choices. Designer: seven faults. Both the editor and the designer put the power cells first.
+
+What a reader sees:
+
+1. A power cell reads in the order of the sum: "7-day mean 34.45", and under it "8.4% in a week". The change now stands under the figure it belongs to.
+2. The price board opens with three plain clauses: Brent's fall, how far it ended above US oil, and the gap a week earlier. It had six prices in one sentence.
+3. "Midwest" and "New England" are off the lines and the coast, and two of the eastern figures stand in the sea.
+4. "Storage, filling" is beside its shape and the hours are directly under the chart. On the phone the blue band has its name, "Water".
+5. The two Texas charts of the index both go by the clock on the wall. One was on standard time, which moved its peak by an hour: 7 pm, from 6 pm. Both rows of the Research chart have a base line.
+6. The caption under the yearly bars says what the percentages are, in place of "Below: share of its use". "These figures do not say why" replaces a sentence two designers called a disclaimer.
+
+A fault of mine that the editor caught in a corner of the picture: the development badge counted two issues, not one. A list item had no key, since pass 24 or 25. It is mended, and
+`docs/state/c1001/tools/errors.mjs` now fails on any console error but React's own development message.
+
+Not changed. The Southwest is a lighter red on the map than on the page, because the page's red cannot be read on ink. The table beside the day's chart keeps its rows, which match the chart's height. The
+board opens on oil, the week's largest move. For Samuel: the names, the lead's stake, 24 tools, the missing prices of four regions, the character.
+
+Before: `stills/p25_1440.jpg`, `stills/p25_390.jpg`. After: `stills/p26_1440.jpg`, `stills/p26_390.jpg`.

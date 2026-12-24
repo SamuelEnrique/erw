@@ -47,7 +47,7 @@ const dots = (color: string) => <svg viewBox="0 0 22 6" width="22" height="6" ar
 const KEY_MW = [1000, 3000, 6000];
 
 /** Where the eastern lines' figures stand, clear of the names and of each other, on the map's own scale. */
-const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [648, 256], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [748, 430], "CAR-MIDA": [820, 318] };
+const BESIDE: Record<string, [number, number]> = { "MIDW-TEN": [648, 256], "MIDA-NY": [826, 218], "MIDA-MIDW": [676, 192], "CAR-SE": [792, 420], "CAR-MIDA": [872, 316] };
 export function Lead({ outline, states, regions, links, hours, demand, start, first, home, title, story, other, listed }: { other: string | null; listed: string[]; story: string | null; outline: string; states: string; regions: Region[]; links: Link[]; hours: string[]; demand: number[]; start: number; first: [string, string]; home: string; title: string }) {
   const n = hours.length;
   const [h, setH] = useState(start), [playing, setPlaying] = useState(false), [on, setOnState] = useState<On>(null);

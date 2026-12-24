@@ -94,7 +94,7 @@ export function OneDay({ mix }: { mix: Mix }) {
           {at !== null && <line x1={X(at)} x2={X(at)} y1="0" y2="260" className="s-at" />}
         </svg>
         {names.map((q) => <b key={q.s.id} aria-hidden="true" className={`s-name s-${q.s.id}${q.h === 2 ? " s-in" : ""}`} style={{ left: q.h === 2 ? "12px" : `${(100 * q.h) / (n - 1)}%`, top: `calc(${(q.y / 100).toFixed(4)} * var(--tall))` }}>{q.s.name}</b>)}
-        {low < 0 && <b aria-hidden="true" className="s-name s-fills" style={{ left: `${(100 * fill.mw.indexOf(Math.min(...fill.mw))) / (n - 1)}%`, top: "calc(var(--tall) + 3px)" }}>Storage, filling</b>}
+        {low < 0 && <b aria-hidden="true" className="s-name s-fills" >Storage, filling</b>}
         {out > 0 && <b aria-hidden="true" className="s-name s-gives" style={{ left: `${(100 * out) / (n - 1)}%`, top: 0 }}>Storage, emptying<i style={{ height: `calc(${(Y(lift) / 260).toFixed(4)} * var(--tall) - 15px)` }} /></b>}
         <b aria-hidden="true" className="s-name s-gives" style={{ left: `${(100 * odd) / (n - 1)}%`, top: 0 }}>Everything else<i style={{ height: `calc(${(Y(up[odd] - rest.mw[odd] / 2) / 260).toFixed(4)} * var(--tall) - 15px)` }} /></b>
         <ul aria-hidden="true">{marks.map((v, i) => <li key={v} style={{ top: `${(100 * Y(v)) / 260}%` }}>{i === marks.length - 1 && <em>GW</em>}{v / 1000}</li>)}</ul>
