@@ -21,7 +21,8 @@ FIRST = 201
 # Hosts whose terms of use bar automated readers, as the gatherers read them on 24 December 2026 (their notes hold
 # the words). A robots file may allow what terms forbid, and a host's first page is read before its terms are seen:
 # a cell that rests on such a page is not kept.
-BARRED = ("dandelionenergy.com", "cthermal.com", "elementalimpact.com", "primary.vc", "bvp.com", "collabfund.com")
+BARRED = ("dandelionenergy.com", "cthermal.com", "elementalimpact.com", "primary.vc", "bvp.com", "collabfund.com",
+          "quaise.com", "mazamaenergy.com", "thinkgeoenergy.com", "substack.com", "prnewswire.com")
 
 
 def barred(url):
