@@ -520,7 +520,8 @@ LEFT_OUT = [  # company, one line of why
     ("HyperSciences", "its address now leads to a company for rocketless launch; no geothermal drilling product"),
     ("Particle Drilling", "its site does not answer and no primary page shows the company exists today"),
     ("Foro Energy", "its site today is about laser tools for well decommissioning"),
-    ("Petrolern and Transitional Energy", "not separate companies: the first is Teverra's former name, the second was folded into Gradient Geothermal"),
+    ("Petrolern", "not a separate company: Teverra's former name"),
+    ("Transitional Energy", "not a separate company: folded into Gradient Geothermal"),
 ]
 FIRST = collections.OrderedDict([  # the first-check table: what it sells, to whom, on the page or in the file
     ("Ignis Energy", ("proven geothermal sites, picked by its prospecting software", "developers and power buyers; none named", "page")),

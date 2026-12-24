@@ -78,7 +78,7 @@ A sum of 0.0 means no round with a sum in US dollars on an open page, not no mon
 
 **Who buys.** Power: Google (from Fervo and Quaise); Shell, Southern California Edison, NV Energy, Clean Power Alliance, Desert Community Energy and Calchoice (from Fervo); Amazon through NV Energy (from Zanskar). Meta's agreements with XGS Energy and Sage Geosystems are not power contracts (page 14). Tools and services: the developers, of whom one has blocks under construction (page 10).
 
-**Looked at and left out, 18 names.** Their pages could not be read or do not answer: EarthBridge Energy, Mantle Energy, Endurance Energy, Brightcore Energy, Strada Global. On the Department of Energy's list of 21 projects with no private money on a page read: Oriah Geothermal, GeoAlaska, DAVINCI EP (a hydrothermal reservoir). No round or investor on a page read: Exceed Geo Energy, Geothermal Strategy Partners. No work in the United States on its site: Celsius Energy, Canopus Drilling Solutions, Borobotics. No longer in geothermal drilling, or no longer found: HyperSciences, Particle Drilling, Foro Energy. An investor, not a startup: Baseload Capital. Earlier names of companies that are in: Petrolern (now Teverra) and Transitional Energy (folded into Gradient Geothermal).
+**Looked at and left out, 19 names.** Their pages could not be read or do not answer: EarthBridge Energy, Mantle Energy, Endurance Energy, Brightcore Energy, Strada Global. On the Department of Energy's list of 21 projects with no private money on a page read: Oriah Geothermal, GeoAlaska, DAVINCI EP (a hydrothermal reservoir). No round or investor on a page read: Exceed Geo Energy, Geothermal Strategy Partners. No work in the United States on its site: Celsius Energy, Canopus Drilling Solutions, Borobotics. No longer in geothermal drilling, or no longer found: HyperSciences, Particle Drilling, Foro Energy. An investor, not a startup: Baseload Capital. Earlier names of companies that are in: Petrolern (now Teverra) and Transitional Energy (folded into Gradient Geothermal).
 
 Data: `charts/geothermal_2026_companies_leftout.csv`
 
@@ -362,7 +362,7 @@ Nine companies give a Texas address and six of those Houston; three are in Calif
 
 For 13 companies a page says what the founders did before or what the company came out of. Five came from oil and gas: Fervo's chief executive was a drilling engineer at BHP Billiton [S201], Rodatherm's founder built a Canadian shale oil company [S229], Teverra's held posts at Shell and Weatherford among others [S251], and Ignis's two senior officers came from Geolog and Baker Hughes [S341]. Three came out of universities (Quaise and Eden GeoPower from MIT, Darcy Solutions from the University of Minnesota) [S218, S245, S277], and one each from a venture firm (Mazama) [S215], a corporate laboratory (Dandelion) [S270] and aerospace (Critical Energy) [S291]. For the other 20 no page read says.
 
-**For someone deciding.** The trade the founders know is drilling, as do the investors on page 9. A founder's earlier work is absent for more than half the companies: a question to ask, not a fact to assume.
+**For someone deciding.** The trade the founders know is drilling, and it is the investors' trade too (page 9). A founder's earlier work is absent for more than half the companies: a question to ask, not a fact to assume.
 
 Sources: [S201, S215, S218, S229, S245, S251, S270, S277, S291, S341].
 
