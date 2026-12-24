@@ -1,4 +1,4 @@
-# Place and year founded of the 33 companies, and what a page says its founders did before or what it came out of.
+# Place and year founded of the companies, and what a page says its founders did before or what it came out of.
 # From the checked startup records and the checked facts of 24 December 2026; an empty year is not given on the pages read.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 company,scope,place,place_group,founded,earlier_work_or_origin,origin_group,source_of_origin
@@ -12,10 +12,13 @@ TerraFerno,edge,"Calgary, Alberta, Canada",outside the US,2024,not given on the 
 TerraWave Energy,edge,not given; its terms name an Israeli company,not given,2024,not given on the pages read,not given,
 Ozark Integrated Circuits,edge,"Fayetteville, Arkansas",one company in the state,2011,not given on the pages read,not given,
 Teverra,edge,Atlanta,one company in the state,,"oil and gas: Hamed Soroush held positions at Dong Energy, Shell, Weatherford, Senergy, GMI and CSIRO; the company was formerly named Petrolern",oil and gas,"S251, S252"
+GTO Technologies,core,not given; a startup of the Colorado School of Mines,not given,,a university: founded by faculty of the Colorado School of Mines,university,"S347, S348"
 Fervo Energy,core,"Houston, Texas",Texas,2017,"oil and gas, and the national laboratories: Tim Latimer was a drilling engineer at BHP Billiton; Jack Norbeck worked at Lawrence Berkeley National Laboratory, the U.S. Geological Survey and Idaho National Laboratory",oil and gas; national laboratory,S201
 400C Energy,edge,"Denver, Colorado",Colorado,,not given on the pages read,not given,
 AlterG Resources,edge,"Salt Lake City, Utah",Utah,,"a team drawn from oil and gas, geothermal development and capital formation",oil and gas,S308
+Birch Geothermal,edge,Colorado (no city on its site),Colorado,,not given on the pages read,not given,
 Criterion Energy Partners,edge,not given,not given,,not given on the pages read,not given,
+Endurance Energy,edge,not given on a page open to us,not given,,not given on the pages read,not given,
 Mazama Energy,core,not settled by the pages read,not given,,a venture firm: incubated by Khosla Ventures,venture firm,S215
 Quaise Energy,core,"Houston, Texas",Texas,2018,a university: spun out of the MIT Plasma Science and Fusion Center,university,S218
 XGS Energy,core,"Palo Alto, California",California,,not given on the pages read,not given,
@@ -33,5 +36,5 @@ Controlled Thermal Resources,edge,"Imperial, California",California,,not given o
 EnergySource Minerals,edge,"Carlsbad, California",California,,not given on the pages read,not given,
 Bedrock Energy,edge,"Austin, Texas",Texas,2022,not given on the pages read,not given,
 Dandelion Energy,edge,"Mount Kisco, New York",one company in the state,2017,"a corporate laboratory: left X, Alphabet's laboratory, as an independent company",corporate laboratory,S270
-Darcy Solutions,edge,"New Brighton, Minnesota",one company in the state,2018,"a university: a University of Minnesota spin-out, established by geologists",university,"S277, S278"
+Darcy Geothermal,edge,"New Brighton, Minnesota",one company in the state,2018,"a university: a University of Minnesota spin-out, established by geologists",university,"S277, S278"
 Dig Energy,edge,not given,not given,,not given on the pages read,not given,

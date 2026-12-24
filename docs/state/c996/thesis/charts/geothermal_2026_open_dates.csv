@@ -1,9 +1,10 @@
 # The open questions of the niche that carry a date, in order of date.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 date,question,source
-2027-01-01,Do GeoBlocks 2 and 3 of Cape Station reach commercial operation by the date in their contract?,"S14, S201"
+2027-01-01,"Do GeoBlocks 2 and 3 of Cape Station reach commercial operation by the date in their contract? The EIA's list of November 2026 has two Cape Station units as construction complete, not yet in commercial operation, planned for January 2027","S14, S201, T5"
+2027-01-07,Does Ormat's purchase of the rest of the Puna plant close by the date set?,S51
 2027-01-16,Does Plum Acquisition Corp. IV merge with Controlled Thermal Resources or extend its deadline?,S138
-2027-03-31,Does Rodatherm's pilot near Milford make power in the first quarter of 2027?,S230
+2027-03-31,"Does Rodatherm's pilot near Milford make power in the first quarter of 2027, as its release says? The EIA's list of planned units carries Rodatherm Milford 1 for January 2028","S230, T5"
 2027-03-31,What does Nevada's commission decide on the agreements behind Zanskar's 100 MW and Ormat's up to 150 MW?,"S42, S51"
 2027-03-31,"Does Ormat's purchase of Coso close, and at what final price?",S7
 2027-09-30,"Does Fervo elect the expansion's part of the federal loan by the date set, and does the loan close?",S148

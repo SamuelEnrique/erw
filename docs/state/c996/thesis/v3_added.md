@@ -1,0 +1,9 @@
+# Facts added in version 3 that are not rows of the checked files
+
+Version 3 adds one fact that is not a row of `facts_checked.md`, `reported_checked.md` or `startups_checked.md`. It comes from an ERW table, not from a page opened for this thesis; no page on the web was opened by the editor of version 3.
+
+| Id | The sentence in the thesis | The address | The source's own words |
+|---|---|---|---|
+| A1 | Page 17: "The 10-year Treasury yield was 5.02% on 2026-12-21 [T6]." It is the base to which the federal loan's margin of about 52.5 basis points is added, for the rate of 5.545% and the cover of the loan's payment. | ERW table `frb_treasury_yields` (`warehouse/output/frb_treasury_yields.csv`), whose header names its source as the Board of Governors of the Federal Reserve System, H.15 Selected Interest Rates, https://www.federalreserve.gov/releases/h15/ , retrieved 20261223T154618Z by `warehouse/connectors/frb_treasury.py` | The table's row, as written: `frb:tcm_10y,yield,2026-12-21T00:00:00Z,5.02,pct,P1D,US,,H15/H15/RIFLGFCY10_N.B,frb:h15_treasury_yields`. The table's header: "US Treasury yields at 2, 10 and 30 years, constant maturity, daily from 2019 ... yield: the market yield on U.S. Treasury securities at constant maturity, quoted on an investment basis, percent a year (unit pct)". The row of 21 December 2026 is the latest day of the 10-year series in the table. |
+
+Everything else that version 3 adds to version 2 stands on rows of the three checked files: J2 to J50 less the rows refused (J1 is used only in the corrected wording, that the Division's geothermal page links to its open data site), K1 to K15, X3, H70, the rows P and Q of the reported file, and the round of Zanskar recorded in `startups_checked.md` from Munich Re Ventures' news list. Rows J34, J45, J46 and J47, which were refused, are not used.

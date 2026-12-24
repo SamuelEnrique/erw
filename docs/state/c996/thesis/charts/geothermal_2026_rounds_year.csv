@@ -1,18 +1,18 @@
-# The first tier by year: venture equity rounds and Form D offerings with a sum in USD on an open page, each dollar once.
-# The 33 companies of the thesis; from geothermal_2026_rounds_class.csv. 'undated' holds rounds whose page gives a sum and no date; years before 2017 hold only rounds with no sum.
-# A Form D is placed in the year of its first sale.
+# The first tier by year, and the same with the reported tier: venture equity rounds and Form D offerings with a sum in USD, each dollar once.
+# A Form D is placed in the year of its first sale. Fervo Energy's Series B and C are placed in 2021 and 2022 for the sums and first-sale dates of its two Form D filings (S203, S204); the rest of their carrying value is undated.
+# with_the_reported_tier adds what named papers reported (geothermal_2026_rounds_reported.csv): it is not a figure of the first tier and nothing in the thesis is built on it.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-year,first_tier_usd_million,rounds_and_offerings_counted,of_which_fervo_usd_million,without_fervo_usd_million,of_which_venture_equity,of_which_form_d,venture_rounds_with_no_usd_sum
-2012,0.0,0,0.0,0.0,0.0,0.0,1
-2016,0.0,0,0.0,0.0,0.0,0.0,1
-2017,1.0,1,0.0,1.0,0.0,1.0,0
-2018,3.6,1,0.0,3.6,0.0,3.6,0
-2019,16.1,1,0.0,16.1,0.0,16.1,0
-2020,22.0,2,0.0,22.0,10.0,12.0,0
-2021,83.0,3,0.0,83.0,52.0,31.0,1
-2022,77.7,2,0.0,77.7,8.0,69.7,4
-2023,120.5,3,0.0,120.5,120.5,0.0,1
-2024,455.6,6,368.3,87.3,449.3,6.3,0
-2025,525.6,4,462.0,63.6,525.6,0.0,1
-2026,583.8,7,0.0,583.8,393.0,190.8,1
-undated,241.4,5,182.3,59.1,241.4,0.0,0
+year,first_tier_usd_million,rounds_and_offerings_counted,of_which_fervo_usd_million,without_fervo_usd_million,of_which_venture_equity,of_which_form_d,venture_rounds_with_no_usd_sum,with_the_reported_tier_usd_million
+2012,0.0,0,0.0,0.0,0.0,0.0,1,0.0
+2016,0.0,0,0.0,0.0,0.0,0.0,1,0.0
+2017,1.0,1,0.0,1.0,0.0,1.0,0,1.0
+2018,3.6,1,0.0,3.6,0.0,3.6,0,3.6
+2019,16.1,1,0.0,16.1,0.0,16.1,0,16.1
+2020,28.0,3,0.0,28.0,10.0,18.0,0,28.0
+2021,121.3,4,26.3,95.0,78.3,43.0,1,121.3
+2022,279.9,4,138.2,141.7,158.2,121.7,3,280.0
+2023,120.5,3,0.0,120.5,120.5,0.0,1,134.5
+2024,457.3,7,368.3,89.0,451.0,6.3,0,494.7
+2025,538.6,5,462.0,76.6,538.6,0.0,1,538.6
+2026,586.5,8,0.0,586.5,395.7,190.8,1,687.9
+undated,58.0,6,17.7,40.3,58.0,0.0,0,39.7

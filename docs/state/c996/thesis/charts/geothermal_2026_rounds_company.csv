@@ -2,23 +2,26 @@
 # From geothermal_2026_rounds_class.csv. A company with 0 has no such round on a page read, which is not the same as no money.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
 company,segment,scope,first_tier_usd_million,rounds_and_offerings_counted,venture_rounds_with_no_usd_sum,of_which_venture_equity,of_which_form_d,public_awards_usd_million
-Zanskar,Find the resource,core,145.0,2,1,145.0,0.0,0.0
+Zanskar,Find the resource,core,157.0,3,0,157.0,0.0,0.0
 Ignis Energy,Find the resource,core,13.6,1,0,13.6,0.0,0.0
 TLS Geothermics,Find the resource,edge,0.0,0,3,0.0,0.0,0.0
-GA Drilling,"Drill, complete and measure",core,52.1,2,0,52.1,0.0,0.0
+GA Drilling,"Drill, complete and measure",core,32.7,2,0,32.7,0.0,0.0
 Hephae Energy Technology,"Drill, complete and measure",core,17.8,2,0,0.0,17.8,0.0
 Eden GeoPower,"Drill, complete and measure",core,12.0,1,0,12.0,0.0,8.7
 TerraFerno,"Drill, complete and measure",edge,0.0,0,0,0.0,0.0,0.0
 TerraWave Energy,"Drill, complete and measure",edge,22.0,1,0,22.0,0.0,0.0
 Ozark Integrated Circuits,"Drill, complete and measure",edge,0.0,0,0,0.0,0.0,1.1
 Teverra,"Drill, complete and measure",edge,0.0,0,0,0.0,0.0,0.0
+GTO Technologies,"Drill, complete and measure",core,5.0,3,0,5.0,0.0,0.0
 Fervo Energy,Build and run the wells: enhanced,core,1012.6,5,0,1012.6,0.0,0.0
 400C Energy,Build and run the wells: enhanced,edge,0.0,0,0,0.0,0.0,7.8
 AlterG Resources,Build and run the wells: enhanced,edge,0.0,0,0,0.0,0.0,0.0
+Birch Geothermal,Build and run the wells: enhanced,edge,0.0,0,0,0.0,0.0,0.0
 Criterion Energy Partners,Build and run the wells: design not stated,edge,0.0,0,0,0.0,0.0,0.0
+Endurance Energy,Build and run the wells: design not stated,edge,0.0,0,0,0.0,0.0,0.0
 Mazama Energy,Build and run the wells: superhot,core,135.0,1,0,135.0,0.0,0.0
-Quaise Energy,Build and run the wells: superhot,core,200.3,2,0,21.0,179.3,0.0
-XGS Energy,Build and run the wells: closed loop,core,20.0,1,2,20.0,0.0,0.0
+Quaise Energy,Build and run the wells: superhot,core,270.3,5,0,21.0,249.3,0.0
+XGS Energy,Build and run the wells: closed loop,core,33.0,2,2,33.0,0.0,0.0
 Eavor Technologies,Build and run the wells: closed loop,core,40.0,1,1,40.0,0.0,0.0
 Rodatherm Energy,Build and run the wells: closed loop,core,38.0,1,0,38.0,0.0,0.0
 GreenFire Energy,Build and run the wells: closed loop,core,0.0,0,1,0.0,0.0,0.0
@@ -33,5 +36,5 @@ Controlled Thermal Resources,Minerals beside power,edge,100.0,1,0,100.0,0.0,0.0
 EnergySource Minerals,Minerals beside power,edge,0.0,0,0,0.0,0.0,0.0
 Bedrock Energy,Heat for buildings,edge,44.5,3,0,44.5,0.0,0.0
 Dandelion Energy,Heat for buildings,edge,133.4,6,0,0.0,133.4,0.0
-Darcy Solutions,Heat for buildings,edge,15.0,1,0,15.0,0.0,5.0
+Darcy Geothermal,Heat for buildings,edge,15.0,1,0,15.0,0.0,5.0
 Dig Energy,Heat for buildings,edge,0.0,0,0,0.0,0.0,0.0

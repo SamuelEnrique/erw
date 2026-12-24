@@ -1,0 +1,14 @@
+# Ormat Technologies, the listed incumbent, beside Fervo Energy, on what each one's filings give. The dates differ and are in each row.
+# Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
+line,ormat_technologies,fervo_energy,unit,basis
+megawatts operating,1358.0,36,MW,"Ormat: geothermal and solar generation, 4 November 2026 [S21], with 495 MW of storage beside them; Fervo: 30 September 2026 [S202]"
+megawatts under contract and not yet built,,1021,MW,"Fervo: 1,054 MW contracted less the one block in commercial operation [S14]"
+revenue,705.0,0.116,USD million,"Ormat: Electricity segment, middle of its guidance for 2026 [S21]; Fervo: the quarter to 30 September 2026 [S202]"
+revenue a megawatt operating,0.519,,USD million a MW a year,worked out here
+gross margin of the electricity business,25.7,,per cent,Ormat: nine months of 2026 [S21]
+value of all shares,5784.7,5204.2,USD million,"Ormat: 61,502,991 shares on 1 November 2026 plus the 7,117,438 sold in December, at that sale's USD 84.30 [S51, S3]; Fervo: 23 December 2026 [S202, S106]"
+debt and project preferred interests,,536.9,USD million,Fervo: 30 September 2026 [S202]; Ormat's debt lines are not given here: the figures gathered for them did not pass the check of this thesis
+cash,948.0,1916.5,USD million,"Ormat: 30 September 2026 plus the December sale's gross proceeds [S51, S3]; Fervo: 30 September 2026 [S202]"
+value of the business,,3824.6,USD million,"shares plus debt and preferred interests less cash, worked out here; not worked for Ormat, for want of its debt"
+value of all shares a megawatt operating,4.26,144.56,USD million a MW,"worked out here; Ormat's shares also hold 495 MW of storage and a products business, and its debt stands ahead of them"
+value of all shares over a year's adjusted EBITDA,9.0,,times,"Ormat: middle of its guidance for 2026, USD 640 to 650 million [S21]; before debt, so a floor for the business"
