@@ -34,6 +34,15 @@ function Marks({ ids, base }: { ids: string[]; base?: string }) {
 export function Marked({ x: all, base }: { x: Inline[]; base?: string }) {
   // "(section 5)" points about the report's own text: on a composed page it is left out, the full text keeps it
   const x = all.map((p, i) => (p.t === "text" ? { ...p, s: (all[i + 1]?.t === "sections" ? p.s.replace(/ \($/, "") : p.s).replace(/^\)/, () => (all[i - 1]?.t === "sections" ? "" : ")")) } : p)).filter((p, i) => !(p.t === "sections" && all[i - 1]?.t === "text" && / \($/.test((all[i - 1] as { s: string }).s) && all[i + 1]?.t === "text" && (all[i + 1] as { s: string }).s.startsWith(")")));
+  // a mark stands after the comma or the full stop, as a printer sets it, not between the word and its stop
+  for (let i = 1; i < x.length; i++) {
+    const stop = x[i].t === "text" && x[i - 1].t === "mark" ? /^[.,;:]/.exec((x[i] as { s: string }).s)?.[0] : undefined;
+    if (!stop) continue;
+    const before = x[i - 2];
+    if (before?.t === "text") x[i - 2] = { t: "text", s: before.s.trimEnd() + stop };
+    else { x.splice(i - 1, 0, { t: "text", s: stop }); i += 1; }
+    x[i] = { t: "text", s: (x[i] as { s: string }).s.slice(1) };
+  }
   return x.map((p, i) => {
     if (p.t === "mark") return <Marks key={i} ids={p.ids} base={base} />;
     if (p.t === "bold") return <strong key={i}>{curly(p.s)}</strong>;

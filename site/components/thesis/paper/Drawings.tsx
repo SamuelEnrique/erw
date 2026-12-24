@@ -50,7 +50,7 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
               {i ? <line x1={cols[i - 1].x + bw} x2={q.x} y1={y0} y2={y0} stroke={INK} /> : null}
               {q.of.map((b) => <rect key={b.project} x={q.x} y={Y(b.y2)} width={bw} height={Math.max(2, b.v * S - 1.5)} fill={RED} />)}
               <text x={q.x} y={Y(q.to) - 9} className="b" style={{ fontSize: 15 }}>{q.year}<tspan className="n" dx="8" style={{ fontSize: 18, fontWeight: 400, fill: RED }}>{f(q.to - q.from)}</tspan></text>
-              {q.of.slice().reverse().map((b, m) => { const y = i ? (end ? Math.max(y0 + 17, Y(cols[3].from) + 17) : y0 + 17) + 17 * m : apart(q.of.map((c) => (Y(c.y1) + Y(c.y2)) / 2 + 4.5), 17, 0, y0 - 6)[q.of.length - 1 - m]; return <text key={b.project} x={i ? (end ? q.x + bw : q.x) : q.x - 12} y={y} textAnchor={!i || end ? "end" : "start"}>{end ? short(b.project).replace(" phase ", " ") : short(b.project)} <tspan dx="5" className="n">{f(b.v)}</tspan></text>; })}
+              {q.of.slice().reverse().map((b, m) => { const y = i ? y0 + 17 + 17 * m : apart(q.of.map((c) => (Y(c.y1) + Y(c.y2)) / 2 + 4.5), 17, 0, y0 - 6)[q.of.length - 1 - m]; return <text key={b.project} x={i ? (end ? q.x + bw : q.x) : q.x - 12} y={y} textAnchor={!i || end ? "end" : "start"}>{end ? short(b.project).replace(" phase ", " ") : short(b.project)} <tspan dx="5" className="n">{f(b.v)}</tspan></text>; })}
             </g>); })}
           <text x={W} y={Y(at) - 34} textAnchor="end" className="b">{words.top}</text>
           <path d={`M${cols[1].x},${Y(today) - 46}v7H${W}v-7`} fill="none" stroke={INK} /><text x={cols[1].x} y={Y(today) - 20} ><tspan className="n" style={{ fontSize: 18, fill: RED }}>{f(late)}</tspan><tspan dx="8">{words.after}, {Math.round((100 * late) / all)}% of what is being built</tspan></text>
@@ -71,7 +71,7 @@ export function Fleet({ running, starting, due, words, lead, foot, caption }: { 
     rows.forEach((q, i) => {
       const head = q.year !== last; last = q.year;
       const x = q.from * S;
-      items.push(<g key={q.project}><line x1={x + 0.5} x2={x + 0.5} y1={i ? y - (rows[i - 1].year !== q.year ? 27 : 17) : 67} y2={y + 7} stroke={INK} />{head ? <><line x1={0} x2={W} y1={y - 14} y2={y - 14} stroke={HAIR} /><text x={0} y={y + 5} className="b">{q.year}</text></> : null}
+      items.push(<g key={q.project}><line x1={x + 0.5} x2={x + 0.5} y1={i ? y - (rows[i - 1].year !== q.year ? 27 : 17) : 92} y2={y + 7} stroke={INK} />{head ? <><line x1={0} x2={W} y1={y - 14} y2={y - 14} stroke={HAIR} /><text x={0} y={y + 5} className="b">{q.year}</text></> : null}
         <rect x={x} y={y - 6} width={Math.max(3, q.v * S)} height={13} fill={RED} />
         <text x={x - 8} y={y + 5} textAnchor="end" style={HALO}>{short(q.project)} <tspan dx="5" className="n">{f(q.v)}</tspan></text></g>);
       y += rows[i + 1]?.year !== q.year ? 34 : 24;

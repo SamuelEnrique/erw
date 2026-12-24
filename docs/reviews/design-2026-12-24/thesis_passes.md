@@ -35,3 +35,25 @@ January to September 2026 shows the claim over it; the calendar says where its s
 to are drawn; runs of three or more marks open one card; Escape closes it; the focus follows a page turned from its foot; every
 drawing says its values to a screen reader; the apostrophes are curly; the phone has a menu of the nine pages in place of a strip
 cut at both ends.
+
+## Pass 2
+
+Stills read: `stills/pass2/`. Scores: venture partner 6 of 10; design director 7.5 at the desk and 7 on a phone; machine-made
+reader 7 of 10; Impeccable 25 of 36, its audit 14 of 20, with no fault of the first rank.
+
+The three worst, and what was done (stills after: `stills/pass3/`):
+
+1. **Marks that read as database keys.** A mark is now a plain number after the full stop, three or more are "4 sources", and a
+   T is kept for a table of data. Pointers to the report's own sections are gone from the composed pages (the full text keeps
+   them).
+2. **The first page showed its best drawing small, beside a column of words.** The stair now holds the page: the line of today's
+   21.06 runs its whole width, each year's plants stand on it, the 9.83 that opens after 2027 is bracketed, next year's forecast
+   rise is an outline on the same scale, and the investor's four lines fill the corner under the stair.
+3. **Pages whose headline and lead drawing were not about the same thing.** The trends open with the price gap and its 18.78;
+   what a plant earns opens with twenty yearly fees against the cost, crossing in the eleventh year; the fee is a wall and a
+   needle, as wide as the cargoes it was earned on; the capital opens with who paid; the companies open with who ships.
+
+Also mended: belief 4 is on one basis (what a tonne costs against what a tonne's contracts pay); Golden Pass is on the companies'
+scale; what Venture Global and Cheniere raised is the sum of the report's own rows; the agreements are one row a buyer; the
+eight projects the four firms share stand apart from the rest; the calendar has its key, and a phone keeps the calendar; the
+year's events are in the order they happened.
