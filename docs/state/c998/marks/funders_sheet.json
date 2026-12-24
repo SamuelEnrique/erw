@@ -1,0 +1,281 @@
+{
+ "part": "funders",
+ "cells": [
+  {
+   "id": "e11",
+   "claim": "on 2026-09-15: Branch Energy raised a USD 33 million Series B led by Piva Capital and Clean Energy Ventures, for batteries placed at shops, hotels and warehouses whose stored power it sells to the grid or to buyers such as hyperscalers.",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures, with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital. ... Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... dispatching the battery's stored capacity to the grid or to contracted offtakers such as hyperscalers"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Branch Energy raised a USD 33 million Series B led by Piva Capital and Clean Energy Ventures, for batteries placed at shops, hotels and warehouses whose stored power it sells to the grid or to buyers such as hyperscalers.\" is done, and nothing later changed it: The round was raised when it was announced.",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "Branch Energy today announced a $33 million Series B funding round led by Piva Capital and Clean Energy Ventures"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-06-01: Gigascale Capital announced its first institutional fund, USD 250 million for founders in energy and other physical industries; it calls speed to power the defining demand, and names Heron Power, Radiant and Arbor Energy in its portfolio.",
+   "url": "https://gigascale.com/insights/gigascale-fund-i-physical-economy/",
+   "said": "Today, we're announcing Gigascale Capital Fund I, a $250 million fund to back founders rebuilding the physical economy for climate impact. ... Speed to Power Is the Defining Demand ... AI is a major part of this story: creating pressure on the energy system ... The portfolio reflects that bet. ... Now he's building them for the grid at Heron Power. ... Radiant is working toward commercial deployment of nuclear microreactors. ... Arbor Energy signed for up to 5 GW of zero-emission baseload power for U.S. data centers."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Gigascale Capital announced its first institutional fund, USD 250 million for founders in energy and other physical industries; it calls speed to power the defining demand, and names Heron Power, Radiant and Arbor Energy in its portfolio.\" is done, and nothing later changed it: The fund was raised when it was announced.",
+   "url": "https://gigascale.com/insights/gigascale-fund-i-physical-economy/",
+   "said": "Fund I is Gigascale's first institutional raise focused on early-stage companies, and it came together quickly."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-08-17: NVIDIA said it will invest USD 1.5 billion in SB Energy, joining SoftBank and OpenAI, as it backs SB Energy's datacenter campus in Pike County, Ohio.",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Guarantees-SB-Energys-PORTS-Pike-Technology-Campus-in-Ohio-to-Exclusively-Host-NVIDIA-AI-Compute/default.aspx",
+   "said": "NVIDIA announced that it has secured land, power and shell (LPS) capacity through a partnership with SB Energy at the PORTS-Pike Technology Campus in Pike County, Ohio, to host NVIDIA compute. ... NVIDIA will invest $1.5 billion in SB Energy, joining existing investors SoftBank Group and OpenAI."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-12-17: Reverion added the utility company RWE Generation, Aviva Investors and De Hoge Dennen to its Series B, and gave no new total.",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "Reverion has completed its Series B funding round, which was closed in September, with additional investors. Aviva Investors, RWE Generation and De Hoge Dennen join as three new investors. ... \"The trust of established players and utilities shows that we are ready to deliver large-scale projects.\""
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Reverion added the utility company RWE Generation, Aviva Investors and De Hoge Dennen to its Series B, and gave no new total.\" is done, and nothing later changed it: The Series B is complete.",
+   "url": "https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/",
+   "said": "Reverion has completed its Series B funding round"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-07-27: Antares raised a USD 470 million Series C co-led by Paradigm and Caffeinated Capital, USD 370 million of it equity and USD 100 million debt, for microreactors that go first to US military bases.",
+   "url": "https://www.antaresindustries.com/updates/antares-raises-470m-series-c-to-deploy-nuclear-microreactors-for-critical-missions",
+   "said": "Antares has raised $470 million in Series C funding, co-led by Paradigm and Caffeinated Capital, with participation from Point72 Ventures, Shine Capital, Industrious Ventures, and others. ... with initial deployments to U.S. military installations beginning by 2028. ... The capital, which includes $370 million in equity and $100 million in debt"
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Antares raised a USD 470 million Series C co-led by Paradigm and Caffeinated Capital, USD 370 million of it equity and USD 100 million debt, for microreactors that go first to US military bases.\" was followed on 2026-12-14: Antares raised a USD 465 million Series D less than five months later.",
+   "url": "https://www.antaresindustries.com/updates/series-d",
+   "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation to build and deploy nuclear reactors on Earth and in space."
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-12-14: Antares raised a USD 465 million Series D led by Paradigm, a mix of equity and debt, at a valuation of USD 4 billion after the money.",
+   "url": "https://www.antaresindustries.com/updates/series-d",
+   "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation to build and deploy nuclear reactors on Earth and in space. ... Paradigm led the equity round. ... the round, which included a mix of equity and debt"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Antares raised a USD 465 million Series D led by Paradigm, a mix of equity and debt, at a valuation of USD 4 billion after the money.\" is done, and nothing later changed it: The round was raised when it was announced.",
+   "url": "https://www.antaresindustries.com/updates/series-d",
+   "said": "Antares raised a $465 million Series D at a $4 billion post-money valuation"
+  },
+  {
+   "id": "k2.founders",
+   "claim": "Antora Energy: its founders: Justin Briggs, Andrew Ponec and David Bierman",
+   "url": "https://www.antora.com/company",
+   "said": "Founders Justin Briggs, Andrew Ponec, & David Bierman"
+  },
+  {
+   "id": "k2.founded",
+   "claim": "Antora Energy: the year it was founded: 2018",
+   "url": "https://www.antora.com/company",
+   "said": "Antora Energy, which he co-founded in 2018 with Andrew Ponec and Dr. Justin Briggs"
+  },
+  {
+   "id": "c2.role",
+   "claim": "Antora Energy: what it does in the niche: Makes batteries that store electricity as heat in carbon blocks and give back heat or power around the clock; it sells to industry, data centers and the grid, and says it has signed agreements with hyperscalers, which it does not name (as of 2026-07-30)",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "with a growing pipeline of signed agreements with hyperscalers and industrial leaders. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power. ... Antora Energy delivers affordable, reliable energy to industry, data centers, and the grid."
+  },
+  {
+   "id": "c2.status",
+   "claim": "Antora Energy: is Private, today",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Antora Energy: its named investors include G2 Venture Partners, Eclipse, Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr, Westly Group, StepStone Group, Liberty Mutual Strategic Ventures, Decarbonization Partners, Impact Science Ventures, Trust Ventures, Breakthrough Energy Ventures and Lowercarbon Capital",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse, with participation from new investors including Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr, Westly Group, StepStone Group, and Liberty Mutual Strategic Ventures. Existing investors also contributed to the round, including Decarbonization Partners, Impact Science Ventures, Trust Ventures, Breakthrough Energy Ventures, and Lowercarbon Capital."
+  },
+  {
+   "id": "c2.round",
+   "claim": "Antora Energy: its latest funding round is Series C, USD 550 million, 2026-07-30, from co-led by G2 Venture Partners and Eclipse",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse, with participation from new investors including Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr, Westly Group, StepStone Group, and Liberty Mutual Strategic Ventures. Existing investors also contributed to the round, including Decarbonization Partners, Impact Science Ventures, Trust Ventures, Breakthrough Energy Ventures, and Lowercarbon Capital."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-07-30: Antora Energy closed a USD 550 million Series C co-led by G2 Venture Partners and Eclipse, for batteries that store electricity as heat and give industry and datacenters power around the clock.",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse, with participation from new investors including Ribbit Capital, Salesforce Ventures, Activate Capital, John Doerr ... Existing investors also contributed to the round, including ... Breakthrough Energy Ventures, and Lowercarbon Capital. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power. ... Antora Energy delivers affordable, reliable energy to industry, data centers, and the grid."
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"Antora Energy closed a USD 550 million Series C co-led by G2 Venture Partners and Eclipse, for batteries that store electricity as heat and give industry and datacenters power around the clock.\" is done, and nothing later changed it: The round was closed when it was announced.",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "today announced its closing on $550 million in Series C funding"
+  },
+  {
+   "id": "k2.problem",
+   "claim": "Antora Energy: the problem it says it solves: Factories and data centers cannot get enough energy fast enough to grow.",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "\"From factories to data centers, energy is the bottleneck to industrial growth,\""
+  },
+  {
+   "id": "k2.solution",
+   "claim": "Antora Energy: what it sells or builds: Factory-built batteries that charge on cheap electricity, hold it for days as heat in solid carbon, and give it back as heat or power; its first large project is 5 GWh, in South Dakota.",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "a 5 gigawatt-hour system in South Dakota that advanced from initial construction to delivering energy in under 12 months. ... Antora's thermal batteries store low-cost electricity as heat in insulated blocks of solid carbon and deliver it around the clock as heat or power. The same factory-built modules ... Antora's energy storage systems store energy for multiple days"
+  },
+  {
+   "id": "k2.raised",
+   "claim": "Antora Energy: the money it says it has raised: Latest round: USD 550 million Series C, co-led by G2 Venture Partners and Eclipse (as of 2026-07-30)",
+   "url": "https://www.antora.com/insights/series-c",
+   "said": "today announced its closing on $550 million in Series C funding. The oversubscribed round was co-led by G2 Venture Partners and Eclipse"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-07-16: Constellation's venture arm bought equity in Blue Energy, its first investment in a US developer of small reactors; the sum was not given.",
+   "url": "https://www.blueenergy.co/news/blue-energy-receives-strategic-investment-from-constellation-to-accelerate-commercialization-of-novel-shipyard-manufacturing-and-project-financing-model-for-new-nuclear",
+   "said": "today announced a strategic equity investment from Constellation Technology Ventures, the venture arm of Constellation (Nasdaq: CEG) ... It also marks the first investment by Constellation Technology Ventures in a U.S. nuclear developer advancing small modular reactors."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Constellation's venture arm bought equity in Blue Energy, its first investment in a US developer of small reactors; the sum was not given.\" is done, and nothing later changed it: The investment was made when it was announced.",
+   "url": "https://www.blueenergy.co/news/blue-energy-receives-strategic-investment-from-constellation-to-accelerate-commercialization-of-novel-shipyard-manufacturing-and-project-financing-model-for-new-nuclear",
+   "said": "today announced a strategic equity investment from Constellation Technology Ventures, the venture arm of Constellation"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-08-06: Solaris Energy Infrastructure, a supplier of on-site power, bought equity in the microreactor maker Deployable Energy and will work with it on bringing its reactors to market; the sum was not given.",
+   "url": "https://www.deployable.energy/blog/post/deployable-energy-welcomes-strategic-investment-and-commercialization-collaboration-with-solaris-ene",
+   "said": "Deployable Energy today announced that Solaris Energy Infrastructure, Inc. (NYSE: SEI) (\"Solaris\") has made an equity investment in the company and intends to collaborate with Deployable Energy on the commercialization of its deployable microreactor technology. ... it \"will work with Deployable on commercialization of their SMR technology, complementing our existing generation capabilities.\" ... Solaris' experience deploying, operating, and maintaining distributed energy infrastructure"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Solaris Energy Infrastructure, a supplier of on-site power, bought equity in the microreactor maker Deployable Energy and will work with it on bringing its reactors to market; the sum was not given.\" is done, and nothing later changed it: The investment was made when it was announced.",
+   "url": "https://www.deployable.energy/blog/post/deployable-energy-welcomes-strategic-investment-and-commercialization-collaboration-with-solaris-ene",
+   "said": "has made an equity investment in the company"
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-09-21: Samsung C&T signed a binding term sheet to put up to USD 100 million into Kairos Power, part of it in engineering work rather than cash, for the Hermes 2 plant in Tennessee.",
+   "url": "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment",
+   "said": "today announced the signing of a binding term sheet for Samsung C&T to make a strategic investment in Kairos Power ... Samsung C&T has agreed to provide up to $100 million through a combination of direct investment and in-kind engineering services, subject to regulatory approvals, to enable the successful delivery of the Hermes 2 Demonstration Plant in Oak Ridge, Tennessee."
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Samsung C&T signed a binding term sheet to put up to USD 100 million into Kairos Power, part of it in engineering work rather than cash, for the Hermes 2 plant in Tennessee.\" is still open as of 2026-09-21: The investment waits on regulatory approvals.",
+   "url": "https://www.kairospower.com/updates/kairos-power-and-samsung-c-t-agree-to-pursue-strategic-investment-and-collaboration-for-kp-fhr-deployment",
+   "said": "Samsung C&T has agreed to provide up to $100 million through a combination of direct investment and in-kind engineering services, subject to regulatory approvals"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-10-25: NVIDIA's guarantees for other firms' sites and power stood at a maximum of USD 118.0 billion, USD 105.0 billion of it for SB Energy and USD 9.5 billion for power and systems.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "said": "The following table summarizes the maximum gross exposure related to our guarantees: Oct 25, 2026 (In billions) Land, power, and shell guarantees for neoclouds $ 3.5 SB Energy Corp. credit support guarantees 105.0 Power and systems credit support guarantees 9.5 Total $ 118.0"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"NVIDIA's guarantees for other firms' sites and power stood at a maximum of USD 118.0 billion, USD 105.0 billion of it for SB Energy and USD 9.5 billion for power and systems.\" is still open as of 2026-12-09: NVIDIA had paid nothing under the guarantees when it filed the report.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "said": "To date, we have not made any payments related to our guarantees."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-05-27: DigitalBridge agreed to buy ArcLight, a power plant investor, for USD 650 million plus up to USD 400 million more, to join power and datacenter investing under one owner.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679688/000110465926066617/tm2615653d1_ex99-1.htm",
+   "said": "today announced that it has entered into a definitive agreement to acquire ArcLight Capital Partners, LLC (\"ArcLight\"), one of North America's leading specialist investors in power and electric infrastructure, for a total transaction value of up to $1.05 billion. The consideration includes a base purchase price of $650 million, plus up to an additional $400 million of contingent consideration. ... The transaction is conditioned upon completion of the previously announced acquisition of DigitalBridge by an affiliate of SoftBank Group Corp."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"DigitalBridge agreed to buy ArcLight, a power plant investor, for USD 650 million plus up to USD 400 million more, to join power and datacenter investing under one owner.\" was followed on 2026-09-30: SoftBank's purchase of DigitalBridge, on which the ArcLight purchase was conditioned, closed.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679688/000110465926112148/tm2626145d9_8k.htm",
+   "said": "In connection with the closing of the Mergers, on September 30, 2026"
+  },
+  {
+   "id": "e1",
+   "claim": "on 2025-11-19: Brookfield launched an AI infrastructure fund with a target of USD 10 billion of equity and USD 5 billion already committed by Brookfield, NVIDIA, the Kuwait Investment Authority and others; power behind the meter is one of its four uses, and its seed deal was Bloom Energy's fuel cells.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184325007425/exh_991.htm",
+   "said": "which launches today with a target of $10 billion of equity commitments to invest in the backbone of artificial intelligence (\"AI\"). BAIIF has already received $5 billion of capital commitments from a select group of institutional and industry partners, including Brookfield, NVIDIA and KIA. ... across four verticals: ... dedicated behind-the-meter power solutions ... a $5 billion framework agreement with Bloom Energy to install up to 1 GW of behind the meter power solutions for data centers and AI factories."
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Brookfield launched an AI infrastructure fund with a target of USD 10 billion of equity and USD 5 billion already committed by Brookfield, NVIDIA, the Kuwait Investment Authority and others; power behind the meter is one of its four uses, and its seed deal was Bloom Energy's fuel cells.\" was followed on 2026-11-06: Brookfield said the AI fund and its infrastructure debt strategy together received USD 10 billion of commitments in the past year; it did not split the sum between them.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326007210/exh_991.htm",
+   "said": "our AI infrastructure fund and infrastructure debt strategy have received $10 billion in commitments during the past year"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"NVIDIA said it will invest USD 1.5 billion in SB Energy, joining SoftBank and OpenAI, as it backs SB Energy's datacenter campus in Pike County, Ohio.\" was followed on 2026-11-19: SB Energy's draft prospectus says NVIDIA has prepaid USD 1.5 billion and agreed to buy another USD 1.5 billion of shares if the public offering closes, USD 3.0 billion in all.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+   "said": "NVIDIA Corporation (\"NVIDIA\") has contractually committed to purchase $1.5 billion of a new class of our non ... voting Class N common stock in a private placement ... This commitment is contingent upon, and is expected to close simultaneously with or immediately prior to, the closing of this offering ... Separately, NVIDIA has also prepaid $1.5 billion to purchase shares of our Class N common stock ... In total, NVIDIA will invest $3.0 billion in our Company in connection with this offering."
+  },
+  {
+   "id": "c1.status",
+   "claim": "TAR: is Private, today",
+   "url": "https://www.tar.com/",
+   "said": "Announcing our $120M Series A led by Spark Capital"
+  },
+  {
+   "id": "c1.owner",
+   "claim": "TAR: its named investors include Spark Capital, Buckley Ventures, Align Fund and Charlie Songhurst",
+   "url": "https://www.tar.com/",
+   "said": "Investors Spark CapitalSeries A lead Buckley VenturesInvestor Align FundInvestor Charlie SonghurstInvestor Angels from Neuralink, Mercor and Anduril"
+  },
+  {
+   "id": "c1.round",
+   "claim": "TAR: its latest funding round is Series A, USD 120 million, 2026-09, from led by Spark Capital",
+   "url": "https://www.tar.com/",
+   "said": "Announcing our $120M Series A led by Spark Capital"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-09: TAR said Spark Capital led its USD 120 million Series A, for solar and battery plants that power AI with no grid connection.",
+   "url": "https://www.tar.com/",
+   "said": "TAR manufactures, deploys, and operates solar-first, off-grid energy systems to power AI in months, not years. ... Announcing our $120M Series A led by Spark Capital ... solar and batteries are cheap enough to deliver 24/7 power to a gigawatt campus without the grid"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"TAR said Spark Capital led its USD 120 million Series A, for solar and battery plants that power AI with no grid connection.\" is done, and nothing later changed it: The round is raised; TAR's home page still announces it.",
+   "url": "https://www.tar.com/",
+   "said": "Announcing our $120M Series A led by Spark Capital"
+  },
+  {
+   "id": "k1.problem",
+   "claim": "TAR: the problem it says it solves: AI needs new power, and TAR says the grid takes four years or more to give it.",
+   "url": "https://www.tar.com/",
+   "said": "AI needs new power. We build it. ... Grid 4+ years average wait"
+  },
+  {
+   "id": "k1.solution",
+   "claim": "TAR: what it sells or builds: Solar and battery plants built off the grid by its own robots, sold as powered land, a powered shell or a finished data center; it claims 26 weeks for 1 GW, and names only a pilot plant so far.",
+   "url": "https://www.tar.com/",
+   "said": "Start with powered land, add a shell, or build a turnkey data center with our partners. ... solar and batteries are cheap enough to deliver 24/7 power to a gigawatt campus without the grid that homes rely on. Our robots build these plants in modular blocks ... TAR 26 weeks for 1 GW ... Terminal One Our pilot facility in West Texas."
+  },
+  {
+   "id": "k1.raised",
+   "claim": "TAR: the money it says it has raised: Latest round: USD 120 million Series A, led by Spark Capital (as of 2026-09)",
+   "url": "https://www.tar.com/",
+   "said": "Announcing our $120M Series A led by Spark Capital"
+  },
+  {
+   "id": "c1.role",
+   "claim": "TAR: what it does in the niche: Develops, builds and runs solar and battery plants that power AI data centers with no grid connection; it names a pilot in West Texas and no running plant for a customer, and says it works with one large compute provider toward 5 GW by 2028 (as of 2026-12-24)",
+   "url": "https://www.tar.com/roles/db6ea1fb-c3ad-436f-9ebc-66f83d05db41",
+   "said": "TAR is working directly with one of the largest compute providers to scale and deploy 5GWs by 2028. ... TAR develops, builds, owns, and operates fully islanded solar and storage campuses that deliver firm power to AI data centers, with no utility interconnection and no gas generation."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-01-20: Korea Hydro & Nuclear Power, a utility, joined SK as an investor in TerraPower, its first investment in an advanced nuclear company; the sum was not given.",
+   "url": "https://www.terrapower.com/KHNP-Joins-TerraPower-Investor-Base",
+   "said": "TerraPower announced today that Korea Hydro & Nuclear Power (KHNP) has joined SK as part of the company's visionary investor base, marking KHNP's first investment into an advanced nuclear company."
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Korea Hydro & Nuclear Power, a utility, joined SK as an investor in TerraPower, its first investment in an advanced nuclear company; the sum was not given.\" is done, and nothing later changed it: The utility had joined the investors when it was announced.",
+   "url": "https://www.terrapower.com/KHNP-Joins-TerraPower-Investor-Base",
+   "said": "Korea Hydro & Nuclear Power (KHNP) has joined SK as part of the company's visionary investor base"
+  }
+ ]
+}
