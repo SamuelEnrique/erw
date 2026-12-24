@@ -344,26 +344,6 @@
    }
   },
   {
-   "name": "sept_n",
-   "figure": "158",
-   "what": "projects in the three classes on 3 September 2026",
-   "how": "a + b + c",
-   "in": {
-    "a": [
-     18,
-     "S11"
-    ],
-    "b": [
-     11,
-     "S11"
-    ],
-    "c": [
-     129,
-     "S11"
-    ]
-   }
-  },
-  {
    "name": "left_base",
    "figure": "48,258",
    "what": "megawatts of the 98 base loads still to be energized",
@@ -688,6 +668,42 @@
    }
   },
   {
+   "name": "c_both",
+   "figure": "1.87",
+   "what": "both Atlas Energy orders together, taken as one plant, USD million a megawatt",
+   "how": "(a + b) / m",
+   "in": {
+    "a": [
+     273.0,
+     "S116"
+    ],
+    "b": [
+     340.5,
+     "S116"
+    ],
+    "m": [
+     328,
+     "S116"
+    ]
+   }
+  },
+  {
+   "name": "both",
+   "figure": "613.5",
+   "what": "both Atlas Energy orders, USD million",
+   "how": "a + b",
+   "in": {
+    "a": [
+     273.0,
+     "S116"
+    ],
+    "b": [
+     340.5,
+     "S116"
+    ]
+   }
+  },
+  {
    "name": "c_neo",
    "figure": "3.37",
    "what": "Neo, pipelines included, USD million a megawatt",
@@ -930,38 +946,44 @@
    }
   },
   {
-   "name": "ratio",
-   "figure": "1.4",
-   "what": "megawatts a site draws at its peak for each megawatt of critical IT, from the whole portfolio of Applied Digital",
+   "name": "e_cip",
+   "figure": "1.23",
+   "what": "Cipher Digital, its projected yearly income after site costs for each gross megawatt contracted, USD million",
    "how": "a / b",
    "in": {
     "a": [
-     2.2,
-     "GW of grid-connected peak load, the text of the Applied Digital release of 23 November 2026, whole page of S40"
+     864,
+     "S66"
     ],
     "b": [
-     1.6,
-     "GW of contracted critical IT load, the same sentence of the same page"
+     700,
+     "S66"
     ]
    }
   },
   {
-   "name": "plant_it",
-   "figure": "2",
-   "what": "gas plant for one megawatt of critical IT at the McCloud price, USD million, to the nearest million",
-   "how": "a * q",
+   "name": "abil",
+   "figure": "1.34",
+   "what": "megawatts of plant for each of critical IT at Abilene",
+   "how": "a / (n * b)",
    "in": {
     "a": [
-     "c_mcc"
+     900,
+     "S220"
     ],
-    "q": [
-     "ratio"
+    "n": [
+     2,
+     "buildings, as the same sentence of S220 says"
+    ],
+    "b": [
+     336,
+     "S220"
     ]
    }
   },
   {
-   "name": "p1",
-   "figure": "9.8",
+   "name": "hi0",
+   "figure": "9.7",
    "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at USD 1.4 million a megawatt, highest rent",
    "how": "m * q * a / r",
    "in": {
@@ -970,7 +992,8 @@
      "S73"
     ],
     "q": [
-     "ratio"
+     1.37,
+     "S48"
     ],
     "r": [
      "r_high"
@@ -982,29 +1005,8 @@
    }
   },
   {
-   "name": "p2",
-   "figure": "10.5",
-   "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at the McCloud price, highest rent",
-   "how": "m * q * a / r",
-   "in": {
-    "a": [
-     "c_mcc"
-    ],
-    "q": [
-     "ratio"
-    ],
-    "r": [
-     "r_high"
-    ],
-    "m": [
-     12,
-     "months in a year"
-    ]
-   }
-  },
-  {
-   "name": "p3",
-   "figure": "14.0",
+   "name": "lo0",
+   "figure": "13.9",
    "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at USD 1.4 million a megawatt, lowest rent",
    "how": "m * q * a / r",
    "in": {
@@ -1013,7 +1015,8 @@
      "S73"
     ],
     "q": [
-     "ratio"
+     1.37,
+     "S48"
     ],
     "r": [
      "r_low"
@@ -1025,8 +1028,30 @@
    }
   },
   {
-   "name": "p4",
-   "figure": "15.1",
+   "name": "hi1",
+   "figure": "10.5",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at the McCloud price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_mcc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo1",
+   "figure": "15.0",
    "what": "months of rent that pay for the plant behind one megawatt of critical IT: gas plant at the McCloud price, lowest rent",
    "how": "m * q * a / r",
    "in": {
@@ -1034,7 +1059,8 @@
      "c_mcc"
     ],
     "q": [
-     "ratio"
+     1.37,
+     "S48"
     ],
     "r": [
      "r_low"
@@ -1046,8 +1072,52 @@
    }
   },
   {
-   "name": "p5",
-   "figure": "23.5",
+   "name": "hi2",
+   "figure": "13.9",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: Solaris' sample price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo2",
+   "figure": "19.9",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: Solaris' sample price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi3",
+   "figure": "23.4",
    "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Neo price, highest rent",
    "how": "m * q * a / r",
    "in": {
@@ -1055,7 +1125,8 @@
      "c_neo"
     ],
     "q": [
-     "ratio"
+     1.37,
+     "S48"
     ],
     "r": [
      "r_high"
@@ -1067,29 +1138,8 @@
    }
   },
   {
-   "name": "p6",
-   "figure": "25.1",
-   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Socrates price, highest rent",
-   "how": "m * q * a / r",
-   "in": {
-    "a": [
-     "c_soc"
-    ],
-    "q": [
-     "ratio"
-    ],
-    "r": [
-     "r_high"
-    ],
-    "m": [
-     12,
-     "months in a year"
-    ]
-   }
-  },
-  {
-   "name": "p7",
-   "figure": "33.7",
+   "name": "lo3",
+   "figure": "33.6",
    "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Neo price, lowest rent",
    "how": "m * q * a / r",
    "in": {
@@ -1097,7 +1147,8 @@
      "c_neo"
     ],
     "q": [
-     "ratio"
+     1.37,
+     "S48"
     ],
     "r": [
      "r_low"
@@ -1109,37 +1160,17 @@
    }
   },
   {
-   "name": "p8",
-   "figure": "36.0",
-   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Socrates price, lowest rent",
+   "name": "hi4",
+   "figure": "25.0",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Socrates price, highest rent",
    "how": "m * q * a / r",
    "in": {
     "a": [
      "c_soc"
     ],
     "q": [
-     "ratio"
-    ],
-    "r": [
-     "r_low"
-    ],
-    "m": [
-     12,
-     "months in a year"
-    ]
-   }
-  },
-  {
-   "name": "p9",
-   "figure": "39.7",
-   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Cheyenne price, highest rent",
-   "how": "m * q * a / r",
-   "in": {
-    "a": [
-     "c_che"
-    ],
-    "q": [
-     "ratio"
+     1.37,
+     "S48"
     ],
     "r": [
      "r_high"
@@ -1151,8 +1182,96 @@
    }
   },
   {
-   "name": "p10",
-   "figure": "57.0",
+   "name": "lo4",
+   "figure": "35.8",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Socrates price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_soc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi5",
+   "figure": "32.8",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Bryant Ranch price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo5",
+   "figure": "47.1",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Bryant Ranch price, lowest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_bry"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "hi6",
+   "figure": "39.5",
+   "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Cheyenne price, highest rent",
+   "how": "m * q * a / r",
+   "in": {
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "lo6",
+   "figure": "56.7",
    "what": "months of rent that pay for the plant behind one megawatt of critical IT: the Cheyenne price, lowest rent",
    "how": "m * q * a / r",
    "in": {
@@ -1160,10 +1279,115 @@
      "c_che"
     ],
     "q": [
-     "ratio"
+     1.37,
+     "S48"
     ],
     "r": [
      "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "fl_lo",
+   "figure": "10",
+   "what": "the low end of the range in the title, months, to the nearest month",
+   "how": "a + z",
+   "in": {
+    "a": [
+     "hi0"
+    ],
+    "z": [
+     0,
+     "nothing added"
+    ]
+   }
+  },
+  {
+   "name": "fl_hi",
+   "figure": "20",
+   "what": "the high end of the range in the title, months, to the nearest month",
+   "how": "a + z",
+   "in": {
+    "a": [
+     "lo2"
+    ],
+    "z": [
+     0,
+     "nothing added"
+    ]
+   }
+  },
+  {
+   "name": "one_lo",
+   "figure": "7",
+   "what": "the same at one megawatt of plant for one of computing, low end, months",
+   "how": "m * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "r": [
+     "r_high"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "one_hi",
+   "figure": "15",
+   "what": "the same at one megawatt of plant for one of computing, high end, months",
+   "how": "m * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "r": [
+     "r_low"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "noi_lo",
+   "figure": "14",
+   "what": "months of Cipher's projected income after site costs that pay for a gas plant at USD 1.4 million",
+   "how": "m * a / r",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "r": [
+     "e_cip"
+    ],
+    "m": [
+     12,
+     "months in a year"
+    ]
+   }
+  },
+  {
+   "name": "noi_hi",
+   "figure": "19",
+   "what": "months of Cipher's projected income after site costs that pay for a gas plant at Solaris' sample price",
+   "how": "m * a / r",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "r": [
+     "e_cip"
     ],
     "m": [
      12,
@@ -1174,7 +1398,7 @@
   {
    "name": "be_low",
    "figure": "22",
-   "what": "months until the grid at which a gas plant breaks even on rent: shortest build and highest rent",
+   "what": "months until the grid at which a gas plant breaks even on rent: shortest build, cheapest plant, highest rent",
    "how": "a + b",
    "in": {
     "a": [
@@ -1182,14 +1406,14 @@
      "S190"
     ],
     "b": [
-     "p1"
+     "hi0"
     ]
    }
   },
   {
    "name": "be_high",
-   "figure": "33",
-   "what": "months until the grid at which a gas plant breaks even on rent: longest build and lowest rent",
+   "figure": "38",
+   "what": "months until the grid at which a gas plant breaks even on rent: longest build, dearest bare plant, lowest rent",
    "how": "a + b",
    "in": {
     "a": [
@@ -1197,7 +1421,145 @@
      "S190"
     ],
     "b": [
-     "p4"
+     "lo2"
+    ]
+   }
+  },
+  {
+   "name": "br_gain1",
+   "figure": "15",
+   "what": "months from 1 October 2027 to 1 January 2029: the most the Bryant Ranch plant gains if the grid comes at the first day of 2029",
+   "how": "a / c",
+   "in": {
+    "a": [
+     458,
+     "days from 1 October 2027 to 1 January 2029"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "br_gain2",
+   "figure": "6",
+   "what": "months from 30 June 2028 to 1 January 2029: the same from full power",
+   "how": "a / c",
+   "in": {
+    "a": [
+     185,
+     "days from 30 June 2028 to 1 January 2029"
+    ],
+    "c": [
+     30.4375,
+     "days in an average month"
+    ]
+   }
+  },
+  {
+   "name": "it_lo",
+   "figure": "1.9",
+   "what": "plant behind one megawatt of critical IT, USD million: cheapest bare gas plant",
+   "how": "a * q",
+   "in": {
+    "a": [
+     1.4,
+     "S73"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "it_hi",
+   "figure": "2.7",
+   "what": "plant behind one megawatt of critical IT, USD million: dearest bare gas plant",
+   "how": "a * q",
+   "in": {
+    "a": [
+     "c_samp"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "it_neo",
+   "figure": "4.6",
+   "what": "plant behind one megawatt of critical IT, USD million: plant with pipelines, Neo",
+   "how": "a * q",
+   "in": {
+    "a": [
+     "c_neo"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "it_soc",
+   "figure": "4.9",
+   "what": "plant behind one megawatt of critical IT, USD million: plant with pipelines, Socrates",
+   "how": "a * q",
+   "in": {
+    "a": [
+     "c_soc"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "it_fc",
+   "figure": "7.8",
+   "what": "plant behind one megawatt of critical IT, USD million: fuel cell plant, Cheyenne",
+   "how": "a * q",
+   "in": {
+    "a": [
+     "c_che"
+    ],
+    "q": [
+     1.37,
+     "S48"
+    ]
+   }
+  },
+  {
+   "name": "sh_lo",
+   "figure": "19",
+   "what": "cheapest bare plant as a share of TeraWulf's dearer building, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "it_lo"
+    ],
+    "b": [
+     10,
+     "USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW"
+    ]
+   }
+  },
+  {
+   "name": "sh_hi",
+   "figure": "34",
+   "what": "dearest bare plant as a share of TeraWulf's cheaper building, percent",
+   "how": "100 * a / b",
+   "in": {
+    "a": [
+     "it_hi"
+    ],
+    "b": [
+     8,
+     "USD million a megawatt of critical IT, the text of TeraWulf release, whole page of S179: cost guidance of $8 million to $10 million per critical IT MW"
     ]
    }
   },
@@ -1414,6 +1776,56 @@
     "teragen": [
      6,
      "S128"
+    ]
+   }
+  },
+  {
+   "name": "leftout",
+   "figure": "5,790",
+   "what": "rounds left out of the fifteen, USD million",
+   "how": "k * (a + b) + c + d",
+   "in": {
+    "a": [
+     3.9,
+     "S117"
+    ],
+    "b": [
+     1,
+     "S205"
+    ],
+    "c": [
+     465,
+     "S24"
+    ],
+    "d": [
+     425,
+     "S13"
+    ],
+    "k": [
+     1000,
+     "millions in a billion"
+    ]
+   }
+  },
+  {
+   "name": "crusoe",
+   "figure": "41",
+   "what": "Crusoe's round as a share of all nineteen, percent",
+   "how": "100 * k * a / (b + c)",
+   "in": {
+    "a": [
+     3.9,
+     "S117"
+    ],
+    "k": [
+     1000,
+     "millions in a billion"
+    ],
+    "b": [
+     "rounds"
+    ],
+    "c": [
+     "leftout"
     ]
    }
   },

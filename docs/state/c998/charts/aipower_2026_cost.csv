@@ -21,11 +21,12 @@ Machine,ERock to a regional utility,366,290,0.79,0.79,worked out: sum over size,
 "Machine, with tariffs and engineering",Caterpillar to Atlas Energy,328,273.0,0.83,0.83,worked out: sum over size,S116
 "Turbines from another owner, for 2027",to Solaris,66,114.0,1.73,1.73,at most,S112
 Running rental fleet,Distributed Power Solutions to Kodiak,384,675,1.76,1.76,worked out: sum over size,S245
+"Both Atlas orders, if for one plant, before labor",Caterpillar; WMC,328,613.5,1.87,1.87,worked out: sum over size,S116
 Gas plant,ProPetro's own cost,,,1.4,1.5,its own guidance,S73
 Gas plant,"El Paso Electric, McCloud, for Meta",366,551.8,1.51,1.51,worked out: sum over size,S187
-Gas plant with batteries,"Solaris, a sample project",300,600,2.00,2.00,worked out: sum over size,S38
-Gas plant with pipelines,"Williams, Neo",682,2300,3.37,3.37,worked out: sum over size,S208
+Gas plant with batteries,"Solaris, a hypothetical sample",300,600,2.00,2.00,worked out: sum over size,S38
+Gas plant with pipelines,"Williams, Neo, in Ohio",682,2300,3.37,3.37,worked out: sum over size,S208
 Gas plant with pipelines,"Williams, Socrates",556,2000,3.60,3.60,worked out: sum over size,"S273, S65"
-"First phase with storage, all partners' money","Vistra and partners, Bryant Ranch",486,2300,4.73,4.73,worked out: sum over size,S35
+"Expected cost of a first phase, storage in it and not split","Vistra and partners, Bryant Ranch",486,2300,4.73,4.73,worked out: sum over size,S35
 Fuel cell equipment only,FuelCell Energy to Fit Energy,30,90.8,3.03,3.03,worked out: sum over size,S125
 Fuel cell plant,"AEP, Cheyenne",702,4000,5.70,5.70,worked out: sum over size,S98

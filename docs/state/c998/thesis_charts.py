@@ -53,21 +53,21 @@ def write(word, what, head, rows):
 
 
 # 2.2 the classes of ERCOT's first joint study
-_, t = table("Loads waiting for ERCOT's first joint study")
+_, t = table("Loads to go through ERCOT's first joint study")
 rows = []
 for name, a, b in t:
     for day, cell in (("2026-09-03", a), ("2026-12-10", b)):
         m = re.match(r"([\d,]+) \((\d+)\)", cell)
         rows.append([clean(name), day, m.group(1).replace(",", ""), m.group(2), "worked out" if "[a]" in cell else "as published", "S11"])
-write("batchzero", "Load waiting for ERCOT's first joint study, Batch Zero, by class and day (MW of load, projects)",
+write("batchzero", "Load to go through ERCOT's first joint study, Batch Zero, by class and day (MW of load, projects); the September total is the slide's own, 125.4 GW, and its classes add to more",
       ["class", "day", "mw", "projects", "basis", "source"], rows)
 
 # 2.4 the waits, in months, low and high, with the clock of each
 DAYS = 30.4375
 MONTHS = {"55 days": (55 / DAYS, 55 / DAYS), "122 days": (122 / DAYS, 122 / DAYS), "under four months": (None, 4), "under 14 months": (None, 14),
           "8 months": (8, 8), "22 months": (22, 22), "12 to 18 months": (12, 18), "about 10 to 19 months": (10, 19), "about two years": (24, 24),
-          "about three years": (36, 36), "687 days median (22.6 months), 825 average": (687 / DAYS, 825 / DAYS), "about 220 days late": (220 / DAYS, 220 / DAYS),
-          "1 to 5 years": (12, 60), "24 to 48 months": (24, 48), "3 to 5 years": (36, 60), "8 years or more": (96, None)}
+          "about three years": (36, 36), "687 days median (22.6 months), 825 average": (687 / DAYS, 825 / DAYS), "about 220 days late, on average": (220 / DAYS, 220 / DAYS),
+          "1 to 5 years": (12, 60), "24 to 48 months": (24, 48), "3 to 5 years": (36, 60), "2 to 4, 4 to 8, 8 years or more": (24, None)}
 _, t = table("How long power took, or is meant to take")
 rows, side = [], ""
 for who, size, how, clock, basis, src in t:
@@ -83,7 +83,7 @@ write("waits", "How long power took or is meant to take, on site and from the gr
 _, t = table("What a megawatt costs")
 rows = []
 for buys, who, size, per, src in t:
-    m = re.match(r"(?:over )?([\d,]+) MW, ([\d,.]+)$", size)
+    m = re.match(r"(?:over )?([\d,]+) MW, ([\d,.]+)$", clean(size))
     mw, usd = (m.group(1).replace(",", ""), m.group(2).replace(",", "")) if m else ("", "")
     lo, _, hi = clean(per).replace("at most ", "").partition(" to ")
     rows.append([buys, who, mw, usd, lo, hi or lo, "its own guidance" if not m else "at most" if "most" in per else "worked out: sum over size", src])
@@ -97,10 +97,11 @@ _, t = table("Months of rent from one megawatt of computing")
 for plant, high, low in t:
     for rent, cell in (("highest rent, 2.37", high), ("lowest rent, 1.65", low)):
         vals = re.findall(r"[\d.]+", clean(cell))
-        ids = "S73, S187" if plant.startswith("Gas plant,") else "S208, S273, S65" if plant.startswith("Gas") else "S98"
+        ids = next(v for k, v in (("Bare gas plant, Solaris", "S38"), ("Bare gas plant,", "S73, S187"), ("Gas plant with pipelines", "S208, S273, S65"),
+                                  ("Bryant Ranch", "S35"), ("Fuel cell plant", "S98")) if plant.startswith(k))
         for part, v in zip(("low price", "high price") if len(vals) == 2 else ("one price",), vals):
-            rows.append(["months of rent that pay for the plant", plant + "; " + part, rent, v, "months", "1.4 MW of plant for each megawatt of computing",
-                         ids + ", S40, " + ("S179" if high == cell else "S191")])
+            rows.append(["months of rent that pay for the plant", plant + "; " + part, rent, v, "months", "1.37 MW of plant for each megawatt of computing",
+                         ids + ", S48, " + ("S179" if high == cell else "S191")])
 write("earns", "What one megawatt brings in a year, and the months of a datacenter's rent that pay for the plant behind a megawatt of computing; all worked out in the report",
       ["measure", "who_or_plant", "rent", "value", "unit", "basis", "source"], rows)
 

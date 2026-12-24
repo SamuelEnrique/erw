@@ -22,11 +22,11 @@ on site,"Fermi, three small turbines",116 MW,8 months,8,8,investment decision to
 on site,"Fermi, three large turbines",728 MW,22 months,22,22,investment decision to power,estimate,S48
 on site,"ERock, a typical project",any,12 to 18 months,12,18,contract to full commissioning,its own account,S190
 on site,"Vistra and partners, Bryant Ranch",486 MW,about 10 to 19 months,10,19,December 2026 to first and full power,target,S35
-on site,"Williams, Argo","2,500 MW",about two years,24,24,December 2026 to first power,target,S34
+on site,"Williams, Argo, in Texas","2,500 MW",about two years,24,24,December 2026 to first power,target,S34
 on site,"AEP, Cheyenne",702 MW,about three years,36,36,January 2026 order to full operation,target,"S259, S98"
-from the grid,"Oncor, Texas",79 connections,"687 days median (22.6 months), 825 average",22.6,27.1,first submission to power,"measured, 2022 to 2024",T5
-from the grid,"ERCOT, Texas",new large loads,about 220 days late,7.2,7.2,against the planned date,"measured, 2022 to 2024",T5
-from the grid,Omaha Public Power District,contracted loads,1 to 5 years,12,60,contract to power,expected,T5
+from the grid,"Oncor, Texas",79 connections of every kind,"687 days median (22.6 months), 825 average",22.6,27.1,first submission to power,"measured, 2022 to 2024",T5
+from the grid,"ERCOT, Texas",new large loads,"about 220 days late, on average",7.2,7.2,against the load's own planned date; no cause told,"measured, 2022 to 2024",T5
+from the grid,Omaha Public Power District,"loads under contract, or under 20 MW",1 to 5 years,12,60,from August 2026 to power,expected,T5
 from the grid,Dominion Energy Virginia,last stage only,24 to 48 months,24,48,final design to power,expected,T5
-from the grid,California Energy Commission,loads without a contract,3 to 5 years,36,60,to first service,planning assumption,T5
-from the grid,"National Grid, New York",full load,8 years or more,96,,to the last upgrades,the utility's example,T5
+from the grid,California Energy Commission,loads without a contract,3 to 5 years,36,60,"to first service, their own permits and building included",planning assumption,T5
+from the grid,"National Grid, New York","part of the load, more of it, all of it","2 to 4, 4 to 8, 8 years or more",24,,to each stage of upgrades,the utility's example,T5

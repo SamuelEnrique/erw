@@ -2,6 +2,7 @@
 # written 2026-12-24 by docs/state/c998/thesis_charts.py from docs/state/c998/agent/aipower/aipower_v1.md
 # figures as in the report; a figure worked out there is named so in its column or its note
 # S9: https://reverion.com/en/reverion-completes-second-closing-of-its-series-b-aviva-investors-rwe-generation-and-de-hoge-dennen-come-on-board/
+# S13: https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/
 # S24: https://www.gigaenergy.com/news/giga-energy-raises-465m
 # S39: https://peakenergy.com/news/latest/peak-energy-expands-series-b-total-financing-to-157-million
 # S97: https://www.skeletontech.com/news/skeleton-technologies-secures-strategic-investment-led-by-siemens-to-expand-us-manufacturing
@@ -24,11 +25,14 @@
 # S264: https://radiantnuclear.com/news/series-d-announcement
 # S270: https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers
 # S288: https://www.mainspringenergy.com/news/mainspring-secures-258-million-in-financing-to-scale-linear-generator-business-adds-energy-and-tech-leaders-to-board
+# S289: https://www.mainspringenergy.com/company
 # S290: https://lowercarbon.com/company/arbor/
 # S306: https://www.bvp.com/news/powering-the-ai-energy-revolution-with-verse
 # S308: https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development
 # S314: https://www.tpg.com/news-and-insights/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations
+# S322: https://www.terrapower.com/terrapower-announces-650-million-fundraise
 # S329: https://vantage-dc.com/news/vantage-data-centers-secures-1-6b-investment-in-apac-platform-from-gic-and-adia/
+# S372: https://thinklabs.ai/about
 # S374: https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-e-funding
 # S375: https://www.aalo.com/post/aalo-closes-100m-series-b
 # S376: https://radiantnuclear.com/news/series-c-announcement
@@ -39,14 +43,14 @@
 # S383: https://peakenergy.com/news/latest/xora-innovation-leads-55m-series-a-funding-round-in-us-battery-maker-peak-energy
 # S384: https://www.antora.com/insights/series-b
 investor,kind,companies,which_with_round_and_date,source
-NVIDIA,chip maker,6,"Cloverleaf, August 2026; Crusoe F, September 2026; Emerald A, August 2026; Lancium, August 2026; SB Energy, August 2026; Verse B, June 2026","S132, S117, S130, S131, S134, S306"
+NVIDIA and its arm NVentures,chip maker,9,"Cloverleaf, Emerald A, Lancium and SB Energy, August 2026; Crusoe F, September 2026; Redwood E, 2026; TerraPower, June 2025; ThinkLabs A, day not told; Verse B, June 2026","S132, S130, S131, S134, S117, S13, S322, S372, S306"
 Lowercarbon Capital,climate fund,5,"Antora C, July 2026; Arbor, round not told; Crusoe E, October 2025; Emerald A; Giga, December 2026","S151, S290, S374, S130, S24"
 Valor Equity Partners,growth investor,5,"Aalo B, August 2025; Crusoe E and F; Valar B, August 2026; Heron and Redwood, on its list of January 2026","S375, S374, S117, S147, S382"
 Gigascale Capital,climate fund,4,"Form F, October 2024; Arbor, Heron and Radiant, on its page of June 2026","S314, S194"
+Energy Impact Partners,utilities' fund,4,"Emerald A; Form F; Reverion B, September 2026; ThinkLabs A, which it led","S130, S314, S110, S372"
 Breakthrough Energy Ventures,climate fund,3,"Antora C; Form F; Heron B, February 2026","S151, S314, S121"
 DCVC,venture firm,3,"Emerald A; Mainspring F, April 2025; Radiant C and D, November 2024 and December 2025","S130, S288, S376, S377"
 Emerson Collective,family investor,3,"Antora B, February 2024; Emerald A; GridCARE A, May 2026","S384, S130, S201"
-Energy Impact Partners,utilities' fund,3,"Emerald A; Form F; Reverion B, September 2026","S130, S314, S110"
 Engine Ventures,deep technology fund,3,"Blue Energy, April 2026; DG Matrix A, February 2026; Form F","S214, S246, S314"
 GIC,Singapore state fund,3,"Crusoe F; Form F; Vantage, round not told","S117, S314, S329"
 John Doerr,private person,3,Antora C; Emerald A; GridCARE A,"S151, S130, S201"
@@ -63,6 +67,7 @@ Atreides Management,,2,Crusoe F; Valar B,"S117, S147"
 Bessemer,,2,Boom B; Verse B,"S270, S306"
 Blackstone funds,,2,"Lancium; VoltaGrid, signed May 2026","S131, S205"
 Capricorn,,2,"Form F; Redwood E, January 2026","S314, S248"
+Chevron and its venture arm,,2,"Mainspring, round not told; Radiant C and D","S289, S376, S264"
 Coatue,,2,Form F; Verse B,"S314, S306"
 Eclipse,,2,"Antora C; Peak, seed and B, November 2026","S151, S379, S39"
 Founders Fund,,2,Crusoe D and F; Radiant D,"S380, S117, S264"

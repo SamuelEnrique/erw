@@ -25,7 +25,7 @@
 # S309: https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm
 # T4: ERW table `eia860m_planned_generators`: EIA-860M, inventory of planned generators as of November 2026; retrieved 23 December 2026. https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx
 firm,state,as_told,mw,sources_of_the_firm
-Bloom Energy,announced or optioned,"Jupiter, up to 2,450",2450,"S212, S219, S60, S98, S202, S37, S203"
+Bloom Energy,announced or optioned,"Oracle's Jupiter campus in New Mexico, up to 2,450",2450,"S212, S219, S60, S98, S202, S37, S203"
 Bloom Energy,announced or optioned,"Oracle, up to 2,800",2800,"S212, S219, S60, S98, S202, S37, S203"
 Bloom Energy,announced or optioned,"NTT DATA, 900 worldwide",900,"S212, S219, S60, S98, S202, S37, S203"
 Bloom Energy,announced or optioned,these may overlap,,"S212, S219, S60, S98, S202, S37, S203"
