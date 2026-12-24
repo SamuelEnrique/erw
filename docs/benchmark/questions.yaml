@@ -1067,7 +1067,7 @@ questions:
 - id: j28
   group: join
   asker: developer
-  question: "How many megawatts of solar were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of solar there on EIA's October 2026 list of operating generators, units out of service included?"
+  question: "How many megawatts of solar were active in ERCOT's interconnection queue on 21 December 2026, projects already approved for synchronization left out, for each megawatt of solar there on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [4.15946]
   text: []
   unit: "ratio"
@@ -1081,7 +1081,7 @@ questions:
 - id: j29
   group: join
   asker: developer
-  question: "How many megawatts of batteries were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of batteries there on EIA's October 2026 list of operating generators, units out of service included?"
+  question: "How many megawatts of batteries were active in ERCOT's interconnection queue on 21 December 2026, projects already approved for synchronization left out, for each megawatt of batteries there on EIA's October 2026 list of operating generators, units out of service included?"
   expected: [7.773]
   text: []
   unit: "ratio"

@@ -38,8 +38,8 @@ export default function Labs() {
     <Brand>
       <div className="mx-auto max-w-[1040px]">
         <h1 className="mb-3 text-3xl">What a model gets right about US energy</h1>
-        <p className="mb-2 max-w-[68ch] text-base">On questions written from the ERW&apos;s own tables, Claude with the ERW&apos;s tools got {rights(of(ours, ERW))} of {n} right. With the open web and its own code it got {rights(of(ours, CODE))}.</p>
-        <p className="mb-8 max-w-[68ch] text-base">On {m} questions from a writer who never saw the ERW, the order turns round: {rights(of(outside, ERW))} with the ERW&apos;s tools, {rights(of(outside, CODE))} with the web and code.</p>
+        <p className="mb-2 max-w-[68ch] text-base">On questions written from the ERW&apos;s own tables, Claude with the ERW&apos;s tools got {rights(of(ours, ERW))} of {n} right. With the open web and its own code it got {rights(of(ours, CODE))}, or {data.web_and_code_if_wording_allowed} if four answers that count differently are allowed: a tie.</p>
+        <p className="mb-8 max-w-[68ch] text-base">On {m} questions an outsider wrote from publishers&apos; files, the ERW&apos;s tools fall far behind: {rights(of(outside, ERW))} right, against {rights(of(outside, CODE))} with the web and code.</p>
 
         <figure className="m-0">
           <figcaption><h2 className="mb-1 text-xl">How many questions Claude got right, by what it could use</h2></figcaption>
@@ -61,7 +61,7 @@ export default function Labs() {
         </div>
 
         <h2 className="mb-1 mt-12 text-xl">Ten questions that show the gap</h2>
-        <p className="mb-4 max-w-[68ch] text-sm">Chosen from our own {n} because the ERW&apos;s tools got them right and web search did not. On the first six, web search with code was right too. No run without tools got any of the ten.</p>
+        <p className="mb-4 max-w-[68ch] text-sm">Chosen from our own {n} because the ERW&apos;s tools got them right and web search did not. On the first eight, web search with code was right too. No run without tools got any of the ten.</p>
         <div className="hidden md:block">
           <CostTable caption="Ten questions, the answer, and what each run said"
             columns={[{ key: "q", label: "Question" }, { key: "key", label: "Answer" }, ...SAID.map(([k, label]) => ({ key: k, label }))]}

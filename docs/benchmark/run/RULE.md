@@ -84,3 +84,7 @@ What cannot be mended here: every reader is a subagent of Claude Code, so it sta
 - **The marker and the script agreed on all 200 answers,** and on all 294 of round 2.
 - **One reader** sent one request to a path zenodo.org's robots file disallows, which returned nothing, and opened one page of usnuclearpowerplants.com whose robots file may bar it. It said so itself.
 - **Do not ask these 40 again after mending the connector.** Where it failed is now known, so a second score would be tuned to the set. Have a new outsider write new ones.
+
+## Four misses that are our wording (found by a cold reader, after round 2)
+
+Web and code missed j28, j29, j30 and j38, and the connector got them. The misses are about what is counted. ERCOT's projects approved for synchronization are not "active" in our table, and web and code counted them. It counted SPP's suspended agreements, and left out New York's units out of service. The questions as asked did not say. The marks stand by the keys: 134. With those four allowed it is 138, and the connector's 139 is no lead. The words were added to all four afterwards, and no key moved.

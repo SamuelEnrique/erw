@@ -7,12 +7,12 @@ lab-desktop, window 3. Branch `wip/c997-labs` from `wip/c980-map-load`. Lands no
 - **A, done.** Round 1, 145 questions (`docs/benchmark/run/round1.json`, rule in `RULE.md`). Right, by the mended keys: no tools 1 and 1; web search 69; connector 137 and 139.
 - **B, done.** Every miss of the connector explained: j30 (no tool listed how a column is spelled: `list_values` added), r42 (the question fitted two battery schedules: reworded), j25 (the warehouse repeats a price on Labor Day: key mended, row not mended here), j39 (the question named October's list, the table holds November's: reworded). `keys_changed.csv` has both keys.
 - **C, done.** The hostile reader's thirteen charges are answered in `RULE.md`. Round 2, 144 questions (`round2.json`), right: no tools 1 and 1; web search 71; web and code 134; connector 139 and 139. The outsider's 40 (`fresh.json`): no tools 0; web and code 33 and 37; connector 12 and 12.
-- **D and E, written:** `docs/reviews/review-2026-12-24-labs.md`, `docs/reviews/labs-brief-2026-12-24.md`.
-- **F, under way:** `site/app/design/labs`, its figures in `site/data/labs.json` (`docs/benchmark/run/page_data.py`, `--check`).
+- **D and E, done:** `docs/reviews/review-2026-12-24-labs.md`, `docs/reviews/labs-brief-2026-12-24.md`. A cold reader checked every figure in both against its file; 20 charges, all answered. The largest: four of web and code's eight misses on our own set are our wording, so 139 against 134 is a tie.
+- **F, done:** `site/app/design/labs`, its figures in `site/data/labs.json` (`docs/benchmark/run/page_data.py`, `--check`). In review, as every new page. Drawn at 1,280 and 390 pixels without a build; the hover card was not tried in a browser. `wip/c1001-front` did not exist, so the look is `docs/brand.md`'s.
 
 ## If this window stops here
 
-Look at the preview page drawn at 1,280 and 390 pixels (no build in this window), run the tests that walk the site, then `held_public` over `docs/` and `runs/`, and push. Nothing else is open. The private set is in `runs/c997/held_out` in this worktree and in the main checkout, ignored by git.
+The chain is finished; nothing is open in this window. What waits is Samuel's: the three rulings at the end of the review, and the faults below. The private set is in `runs/c997/held_out` in this worktree and in the main checkout, ignored by git.
 
 ## For the data chain
 

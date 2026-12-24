@@ -1,6 +1,6 @@
 # The benchmark, asked for the first time: review for Samuel, 24 December 2026
 
-**Do not show a lab the 139 of 144 on its own.** On our own questions the ERW's tools win narrowly. On questions from a writer who never saw the ERW they lose badly, and mostly because the connector cannot reach tables the warehouse already holds.
+**Do not show a lab the 139 of 144 on its own.** On our own questions the ERW's tools tie with a model that has the web and its own code. On an outsider's questions they lose badly: 12 of 40 against 33 and 37. The largest single cause, nine questions of the 27 missed, is tables the warehouse holds and the connector cannot reach.
 
 | What Claude could use | Our own 144 questions, right | An outsider's 40, right |
 |---|---|---|
@@ -21,10 +21,11 @@ Neither is mended: this window reads the warehouse and does not write it. Both a
 ## The gap, honestly
 
 - **Most of the first gap was a handicap.** Round 1 set the connector against web search with no code: 137 and 139 against 69, of 145. The hostile reader called that unfair, and it was. Given code, the same model went to 134 of 144.
-- **5 questions of 144 is not a proven lead.** Web and code missed eight that the connector got; the connector missed three that web and code got. A split like that comes up by chance about one time in four.
-- **The connector never declined on our questions, and its five misses were all the warehouse's own faults**: the double count four times, Labor Day once. It gave all five with confidence.
-- **It is not faster.** The middle page of ten questions took it 8.5 and 8.0 minutes, against 4.4 for web and code.
-- **What it alone could do:** figures the publisher overwrites (ERCOT's and SPP's queues as they stood on 21 December), an ERCOT wind report whose week had left the public page, and our own battery model.
+- **139 against 134 is a tie.** Web and code missed eight that the connector got. Four of those turn on how we count, not on data only we hold: j28 and j29 (it counted ERCOT projects approved for synchronization, which we leave out), j30 (it counted suspended agreements) and j38 (it left out units out of service). As asked, the questions did not settle it. Allow those four and it has 138.
+- **What the connector alone could do is small:** an ERCOT wind report whose week had left the public page (r26), and our own battery model (r42 to r44).
+- **What it does do:** give a model with no code the same score as one with the web and code, with the table, publisher and license beside each figure.
+- **It never declined on our questions, and its five misses were all the warehouse's own faults**: the double count four times, Labor Day once. It gave all five with confidence.
+- **It is not clearly faster.** The middle page of ten questions took 4.2 to 8.5 minutes with the connector, and 4.4 to 5.7 with web and code.
 
 ## Why it lost on the outsider's set
 
@@ -38,34 +39,34 @@ Neither is mended: this window reads the warehouse and does not write it. Both a
 | The warehouse is behind the publisher | 5 |
 | Held only in part, so it approximated | 1 |
 
-The connector lists 164 of the warehouse's 732 tables, and refuses 39 of those for a license. **Loading the tables behind those nine questions is the cheapest gain there is.** Five would do it: ERCOT load by zone, weekly gas storage, reactor status, product spot prices, and delivered fuel cost.
+The connector lists 164 of the warehouse's 732 tables, and refuses 39 of those for a license. **Loading the tables behind those nine questions is the cheapest gain there is.** It takes five, and nobody has yet tried whether they give the nine answers: ERCOT load by zone, weekly gas storage, reactor status, product spot prices, and delivered fuel cost.
 
 This set leans the other way from ours. Its writer and its checker both had the web and code, so every question can be answered that way.
 
 ## Ten questions that show the gap best
 
-All ten are from our own 144. The ERW's tools got each right in both runs; web search alone got none. On the first six, web and code was right too.
+The gap here is over web search with no code. All ten are from our own 144; the ERW's tools got each right in both runs, and web search got none. Web and code was right on the first eight.
 
 | Question, in short | Answer | Web search | Web and code |
 |---|---|---|---|
 | r35. The grid with the least carbon per unit used, 15 December | New England | **California** | right |
 | j34. Capacity factor of Pennsylvania's reactors, September | 98.96% | **90.9%**, 80% sure | right |
 | v35. Ohio's power from gas, July 2025 | 7.95 TWh | **8.41**, the figure before revision | right |
-| j08. California's batteries against its highest hour, 6 to 12 December | 55.1% | **60.3%** | right |
-| v49. Alabama's power from gas, January 2025 | 6.40 TWh | **6.14**, the figure before revision | right |
+| v37. Indiana's power from gas, July 2025 | 4.07 TWh | **4.40**, the figure before revision | right |
+| v49. Alabama's power from gas, January 2025 | 6.40 TWh | **6.14**, close to the figure before revision (6.11) | right |
+| r50. California's highest hour of demand, 6 to 12 December | 31.3 GW | **28.6** | right |
+| j08. California's batteries against that hour | 55.1% | **60.3%** | right |
 | j45. CO2 for each dollar an industrial buyer in Texas spends | 4.87 kg | **4.72** | right |
 | r26. How far ERCOT's wind fell short of its limits, 1 to 7 December | 7.73% | declined | declined |
-| j28. Solar in ERCOT's queue for each MW running | 4.16 | **4.43** | **4.51** |
-| j30. Wind in SPP's queue against wind running | 62.8% | declined | **66.7%** |
 | r42. What a 4-hour battery at SP15 would have earned in November | 5,943 USD/MW | declined | declined |
 
 Without tools, Claude declined nine and got r35 wrong. r42 is our own model, so nobody else can be expected to match it.
 
 ## What changed after the hostile read
 
-He made 13 charges. The two he called fatal cannot be mended in our set: **the keys and the tool are one database, and we wrote the questions from the tables the connector serves.** The outsider's set is the answer to both.
+He made 13 charges. Two he called fatal: **the keys and the tool are one database, and we wrote the questions from the tables the connector serves.** The first can only be mended by working every key at the publishers. He reworked 63 of our keys from EIA's own interface, and 62 agreed; a second reader did 43 more. The second cannot be mended in our set at all. The outsider's set is the answer to both.
 
-- **Added:** the web-and-code arm; the outsider's 40 questions, with the connector frozen before they were asked and the set's hash committed first; a second reader who worked 43 of our keys from the publishers' own files.
+- **Added:** the web-and-code arm; the outsider's 40 questions, with the connector frozen before they were asked and the set's hash committed first; the 43 keys worked from the publishers' own files.
 - **Keys changed, six, each with a second reader** (`docs/benchmark/run/keys_changed.csv`):
 
 | Key | From | To | Why |
@@ -77,20 +78,21 @@ He made 13 charges. The two he called fatal cannot be mended in our set: **the k
 | j25 | 5.00 | 5.21 USD | Labor Day |
 | j39 | 6.34 | 6.29 | round 1 only: the key used November's list, the question named October's. The question now names November, and the key is 6.34 |
 
-- **Questions:** one dropped (r49), 14 reworded before round 2, seven given a few words more after it. No key moved for a rewording.
-- **The connector:** one tool added (`list_values`, with tests), of the eight allowed, and a wrong entity name is now answered with near ones. Both came from misses in round 1, so round 2's 139 is a score on questions the connector was tuned on.
+- Two more keys (j21, j22) moved inside their tolerance when they were rebuilt.
+- **Questions:** one dropped (r49), and 23 given new words: 17 before round 2 and nine after it, three of them in both. The nine say what is counted and in whose time zone. For j28, j29, j30 and j38 the words were added **after** web and code had missed them, so its answers stand against the older words.
+- **The connector:** one tool added (`list_values`, with tests), of the eight allowed, and a wrong entity name is now answered with near ones. The tool came from a miss in round 1. So round 2's 139 is a score on questions the connector was tuned on, and 114 of its 144 answers are carried over from round 1.
 - **Of the 43 keys checked at the publishers,** 34 agreed, three did not (r23 to r25), and six could not be reached, since ERCOT's robots file bars the path.
 
 ## What this does not show
 
 - **One model family, asked through this tool.** No other lab's model was run, and Claude was run inside Claude Code, not through the API.
-- **It does not show the ERW is right.** Our own keys come from the ERW. The publishers' check found one table wrong.
+- **It does not show the ERW is right.** Our own keys come from the ERW. The checks at the publishers found one table wrong, and one repeated price.
 - **Few runs.** Two runs of most arms, one of web search and one of web and code on our own set. The spread seen is not the spread there is.
-- **The readers saw this repository's `CLAUDE.md`,** which says what the ERW is. No reader opened the keys: every step was checked by script.
+- **Every reader started with this project's instructions and list of memories in view,** the outsider who wrote the 40 included. They say what the ERW is; the outsider was told to ignore it. No reader opened the keys: every step was checked by script.
 - **Our questions and keys are public on GitHub,** so any later model may have read them. The outsider's 40 are not: only their counts and hashes are published.
 - **Fewer facts than questions.** Several of our 144 turn on one correction.
 
-**The sentence that holds:** Claude reading the ERW gets back what the ERW holds nearly every time, with its source; on US energy at large, the open web with code still answers far more.
+**The sentence that holds:** with the ERW's tools and no code, Claude gets back what the ERW serves nearly every time, with its source; on US energy at large, the open web with code still answers far more.
 
 ## Slips to know about
 

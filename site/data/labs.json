@@ -1,6 +1,7 @@
 {
  "made_from": "docs/benchmark/run/round2.json and fresh.json",
  "day": "2026-12-24",
+ "web_and_code_if_wording_allowed": 138,
  "ours": [
   {
    "arm": "Claude alone, no tools",
@@ -187,30 +188,30 @@
    }
   },
   {
-   "id": "j08",
-   "question": "CAISO's batteries on EIA's October 2026 list of operating generators, units out of service included, could supply what percentage of the grid's highest hour of demand (EIA's hourly demand for CAISO) from 6 to 12 December 2026 (Pacific time), at full power?",
-   "key": 55.0956,
-   "unit": "pct",
-   "before": null,
+   "id": "v37",
+   "question": "How many terawatt-hours did Indiana generate from natural gas in July 2025?",
+   "key": 4.07473,
+   "unit": "TWh",
+   "before": 4.39489,
    "alone": {
     "mark": "declined",
     "value": null,
-    "chance": 3
+    "chance": 4
    },
    "web": {
     "mark": "wrong",
-    "value": 60.3,
-    "chance": 50
+    "value": 4.395,
+    "chance": 62
    },
    "code": {
     "mark": "right",
-    "value": 55.0,
-    "chance": 80
+    "value": 4.075,
+    "chance": 96
    },
    "erw": {
     "mark": "right",
-    "value": 55.09,
-    "chance": 90
+    "value": 4.0747,
+    "chance": 92
    }
   },
   {
@@ -238,6 +239,60 @@
     "mark": "right",
     "value": 6.395,
     "chance": 94
+   }
+  },
+  {
+   "id": "r50",
+   "question": "What was the highest hour of demand on California's grid (EIA's hourly demand for CAISO) from 6 to 12 December 2026, Pacific time, in gigawatts?",
+   "key": 31.341,
+   "unit": "GW",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 3
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 28.63,
+    "chance": 60
+   },
+   "code": {
+    "mark": "right",
+    "value": 31.341,
+    "chance": 87
+   },
+   "erw": {
+    "mark": "right",
+    "value": 31.341,
+    "chance": 88
+   }
+  },
+  {
+   "id": "j08",
+   "question": "CAISO's batteries on EIA's October 2026 list of operating generators, units out of service included, could supply what percentage of the grid's highest hour of demand (EIA's hourly demand for CAISO) from 6 to 12 December 2026 (Pacific time), at full power?",
+   "key": 55.0956,
+   "unit": "pct",
+   "before": null,
+   "alone": {
+    "mark": "declined",
+    "value": null,
+    "chance": 3
+   },
+   "web": {
+    "mark": "wrong",
+    "value": 60.3,
+    "chance": 50
+   },
+   "code": {
+    "mark": "right",
+    "value": 55.0,
+    "chance": 80
+   },
+   "erw": {
+    "mark": "right",
+    "value": 55.09,
+    "chance": 90
    }
   },
   {
@@ -292,60 +347,6 @@
     "mark": "right",
     "value": 7.73,
     "chance": 92
-   }
-  },
-  {
-   "id": "j28",
-   "question": "How many megawatts of solar were active in ERCOT's interconnection queue on 21 December 2026 for each megawatt of solar there on EIA's October 2026 list of operating generators, units out of service included?",
-   "key": 4.15946,
-   "unit": "ratio",
-   "before": null,
-   "alone": {
-    "mark": "declined",
-    "value": null,
-    "chance": 3
-   },
-   "web": {
-    "mark": "wrong",
-    "value": 4.43,
-    "chance": 35
-   },
-   "code": {
-    "mark": "wrong",
-    "value": 4.513,
-    "chance": 72
-   },
-   "erw": {
-    "mark": "right",
-    "value": 4.16,
-    "chance": 86
-   }
-  },
-  {
-   "id": "j30",
-   "question": "The projects active in the Southwest Power Pool's queue on 21 December 2026 with wind as their only fuel, suspended agreements left out, equal what percentage of the nameplate wind capacity EIA lists there as operating (status OP)?",
-   "key": 62.8334,
-   "unit": "pct",
-   "before": null,
-   "alone": {
-    "mark": "declined",
-    "value": null,
-    "chance": 2
-   },
-   "web": {
-    "mark": "declined",
-    "value": null,
-    "chance": 4
-   },
-   "code": {
-    "mark": "wrong",
-    "value": 66.7,
-    "chance": 50
-   },
-   "erw": {
-    "mark": "right",
-    "value": 62.83,
-    "chance": 82
    }
   },
   {
