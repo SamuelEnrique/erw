@@ -21,7 +21,7 @@ Read or searched on 24 December 2026. Figures that only the press or a tracker g
 
 - A missing plant is not proof that nothing runs: Williams' filing says Socrates South has run since late July 2026 and the list has no such unit in its county.
 - EIA's readable words do not say why. That the plant has no tie to the grid is a possible reason, not one that EIA gives for it.
-- Vantage VA2 (Loudoun County, Virginia) is missing from the ERW's table of operating units too, under any name with Vantage and as any gas turbine but those of Potomac Energy Center.
+- Vantage VA2 (Loudoun County, Virginia) is missing from the ERW's table of operating units too, where the only gas units in that county are those of Potomac Energy Center.
 
 ## County names, by the sites' own pages
 

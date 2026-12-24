@@ -130,7 +130,7 @@
  {
   "name": "Branch Energy",
   "rung": "sold, not yet running",
-  "why": "The page tells how its batteries are placed at shops and hotels and what the host is promised; it gives no site and no count of batteries that run. Batteries running in Texas are likely but not said, so the lower rung is taken.",
+  "why": "The page tells how its batteries are placed at shops and hotels and what the host is promised; it gives no site and no count of batteries. It says neither that any runs nor that none does, so the lower rung is taken.",
   "source": "S120",
   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
   "said": "Branch installs Arc on-site at commercial buildings (warehouses, hotels, factories, retail, etc.). ... The company is now expanding its services from Texas to Illinois, among other markets.",
@@ -189,7 +189,7 @@
  {
   "name": "Heron Power",
   "rung": "reserved or intended",
-  "why": "Both agreements reserve output of a factory not yet making the product in volume; the first deliveries are planned for 2028.",
+  "why": "Both agreements reserve a share of a factory's output; deliveries to Intersect are planned from 2028.",
   "source": "S88",
   "url": "https://heronpower.com/news-stories/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar",
   "said": "Intersect has reserved 1.5 GW of Heron Link production under a manufacturing capacity agreement.",
@@ -226,7 +226,7 @@
  {
   "name": "Skeleton Technologies",
   "rung": "sold, not yet running",
-  "why": "Its chief executive says its products are being delivered to AI datacenter customers in Europe and Asia; no page read says that one runs, and none names a customer. Its older capacitors run in vehicles and cranes, which is not what is sold here.",
+  "why": "Its chief executive says its products are being delivered to AI datacenter customers in Europe and Asia; no page read says that one runs, and none names a customer.",
   "source": "S315",
   "url": "https://www.skeletontech.com/news/skeleton-announces-first-close-of-pre-ipo-funding-round",
   "said": "our solutions are being delivered to AI data center customers in Europe and Asia, as well",
@@ -248,7 +248,7 @@
  {
   "name": "ZincFive",
   "rung": "runs at a datacenter",
-  "why": "Its filing says its batteries are deployed at datacenters, among other places. They are backup, not the site's own supply.",
+  "why": "Its filing says its batteries are deployed at datacenters, among other places. They are backup, not the site's own supply. A datacenter owner in Virginia sues over fires it lays to them [S28], which the firm disputes.",
   "source": "S27",
   "url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926135580/tm2617742-32_424b3.htm",
   "said": "are deployed across a variety of operating environments, including data centers, industrial facilities and outdoor installations",
@@ -331,7 +331,7 @@
  {
   "name": "GridCARE",
   "rung": "prototype or test",
-  "why": "A joint project with a utility validated its model and found capacity; no page read says that the first 80 MW reached a datacenter. The utility's use could be called real use, so the lower rung is taken.",
+  "why": "A joint project with a utility validated its model and found capacity; no page read says that the first 80 MW reached a datacenter. A finished project with a utility could also be read as use elsewhere; the page calls it a validation, so the lower rung is taken.",
   "source": "S201",
   "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
   "said": "a joint project with Portland General Electric validated the model in a top U.S. data center market – unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026.",
@@ -381,7 +381,7 @@
  {
   "name": "ThinkLabs AI",
   "rung": "sold, not yet running",
-  "why": "It names a utility among its first customers; the one use told in detail is a first phase of screening for another utility, with engineers to sign off studies only in the second.",
+  "why": "It names a utility among its first customers; the one use told in detail is a first phase of screening for another utility. A first phase could also be called a test and a named customer a sale; no page says that the software is in daily use.",
   "source": "S372",
   "url": "https://thinklabs.ai/about",
   "said": "with Southern California Edison among our first customers",

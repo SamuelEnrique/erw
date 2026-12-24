@@ -1,0 +1,179 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower p4_startups",
+ "day": "2026-12-24",
+ "companies": [
+  {
+   "name": "Beebop",
+   "role": {
+    "value": "Software that pools spare power at industrial sites near a datacenter, so that the grid operator can connect it without waiting for a new line.",
+    "url": "https://beebop.ai/solutions/data-centers",
+    "said": "Spare capacity at neighboring sites lets your grid operator approve your connection without waiting for new transmission lines. ... Beebop pools the spare capacity from these sites and shapes it into one bankable asset",
+    "publisher": "Beebop",
+    "as_of": "2026-12-24",
+    "part": "Site finders and grid connection"
+   },
+   "status": {
+    "value": "Private",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "has raised $20 million in Series A funding led by Left Lane Capital.",
+    "publisher": "Beebop"
+   },
+   "owner": {
+    "value": "Left Lane Capital, Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures, Contrarian Ventures",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down.",
+    "publisher": "Beebop",
+    "as": "investors"
+   },
+   "round": {
+    "date": "2026-12-10",
+    "kind": "Series A",
+    "amount": "USD 20 million",
+    "investors": "Left Lane Capital led, with Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures and Contrarian Ventures",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down.",
+    "publisher": "Beebop"
+   }
+  },
+  {
+   "name": "PowerChampions",
+   "role": {
+    "value": "A group that brings independent generator service firms and electrical contractors under one name, and gives them national expertise, capital and support. It serves backup power. It is not a maker of machines, and its page tells of no plant that powers a datacenter.",
+    "url": "https://www.power-champions.com/",
+    "said": "We unite independent generator service providers and electrical contractors under one trusted banner ... plays a critical role in delivering backup power ... Our partnership model preserves your brand and leadership, while providing access to national expertise, capital and operational support.",
+    "publisher": "PowerChampions",
+    "as_of": "2026-12-24",
+    "part": "On-site gas generation"
+   },
+   "not_found": {
+    "status": "home and news pages do not say who owns it or whether it is listed",
+    "owner": "home and news pages name no investor",
+    "round": "home and news pages tell of none"
+   }
+  }
+ ],
+ "plants": [],
+ "events": [
+  {
+   "date": "2026-04-02",
+   "what": "Mainspring's co-founder said that its first project with EdgeConneX, a datacenter operator, was operational. The page gives neither its place nor its megawatts. The day is that of the article, not of the start.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Mainspring Energy; EdgeConneX",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.mainspringenergy.com/news/linear-gas-generation-adds-flexibility-for-big-us-power-users",
+   "title": "'Linear' Gas Generation Adds Flexibility for Big US Power Users",
+   "said": "This article was originally published by Energy Intelligence Group on April 2, 2026. ... \"We have our first project with [data center operator] EdgeConneX that's operational, and we're looking at powering more data centers this year.\"",
+   "publisher": "Mainspring Energy, carrying an article of Energy Intelligence Group",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "Mainspring's datacenter page, read on this day, shows EdgeConneX as a customer that got power independent of the grid for a growing datacenter; it gives no megawatts.",
+    "url": "https://www.mainspringenergy.com/solutions/data-center",
+    "said": "Dispatchable onsite power at expanding data center. ... EdgeConneX secured grid-independent power to accelerate its data center’s time to market.",
+    "publisher": "Mainspring Energy"
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "what": "Torus said that thousands of AI chips already run in its small datacenter units for its first customers, Hydra Host and an AI cloud provider it does not name. The page gives no site and no megawatts.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Torus; Hydra Host",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+   "title": "Introducing Torus Foundry: AI Compute Where the Power Already Is",
+   "said": "Hydra Host and another AI Cloud provider are our first customers, with thousands of GPUs already running.",
+   "publisher": "Torus",
+   "state": {
+    "is": "still open",
+    "date": "2026-11-11",
+    "what": "It aims at 47,000 AI chips by the end of 2027, a target and not an order.",
+    "url": "https://www.torus.co/news/introducing-torus-foundry-ai-compute-where-the-power-already-is",
+    "said": "Next stop: 47,000 GPUs by the end of 2027.",
+    "publisher": "Torus"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Beebop raised a USD 20 million Series A led by Left Lane Capital, for software that pools the spare power of batteries and industrial sites so that utilities and datacenters can use it.",
+   "kind": "private round or project finance",
+   "parties": "Beebop; Left Lane Capital; Acclimate Ventures; Susquehanna Sustainable Investments; Angular Ventures; Contrarian Ventures",
+   "law": false,
+   "rank": 2,
+   "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+   "title": "Beebop Raises $20M Led by Left Lane Capital to Speed Up Grid Connections and Lower Energy Bills",
+   "said": "has raised $20 million in Series A funding led by Left Lane Capital. Acclimate Ventures and Susquehanna Sustainable Investments joined the round, while existing investors Angular Ventures and Contrarian Ventures doubled down. ... millions of batteries, EVs, and solar systems sit idle in homes, commercial and industrial sites. ... Beebop is trusted by leading utilities, including Engie and Exelon Group, traders such as Axpo, and by data center operators",
+   "publisher": "Beebop",
+   "state": {
+    "is": "final",
+    "date": "2026-12-10",
+    "what": "The round is announced, with its use: growth in Europe, the United States and Australia, and more for AI firms.",
+    "url": "https://beebop.ai/blog/beebop-raises-20m-series-a",
+    "said": "The proceeds from this round will accelerate growth across Europe, the US, and Australia, and expand Beebop’s offering to the AI economy.",
+    "publisher": "Beebop"
+   }
+  },
+  {
+   "date": "2026-05-29",
+   "what": "Portland General Electric told Oregon's Data Center Advisory Committee that, with the startup GridCARE, it had found more than 80 MW of capacity in its existing grid. The slide does not say that a datacenter draws it yet.",
+   "kind": "record or published count",
+   "parties": "Portland General Electric; GridCARE; Oregon Data Center Advisory Committee",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "title": "Data Center Advisory Committee, slides of Portland General Electric, 29 May 2026",
+   "said": "PGE partnered with GridCARE to uncover more than 80MW of capacity in our existing grid by better understanding how data center flexibility impacts the system – with no need for infrastructure.",
+   "publisher": "Portland General Electric, on the State of Oregon's site",
+   "state": {
+    "is": "still open",
+    "date": "2026-05-29",
+    "what": "An investor's page of two weeks before expected the first 80 MW during 2026; no page read says that it arrived.",
+    "url": "https://fev.vc/fev-participates-in-gridcares-64m-series-a-led-by-sutter-hill-ventures-and-john-doerr/",
+    "said": "unlocking a path to over 400 MW of capacity in Hillsboro, Oregon, with the first 80 MW arriving in 2026.",
+    "publisher": "Future Energy Ventures, an investor in GridCARE"
+   }
+  },
+  {
+   "date": "2026-05-29",
+   "what": "Portland General Electric told Oregon's Data Center Advisory Committee of a battery of 31 MW and 62 MWh at a site of Aligned Data Centers, which owns and pays for it, tied into the utility's grid. The slide does not say that it runs.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Portland General Electric; Aligned Data Centers; Calibrant Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+   "title": "Data Center Advisory Committee, slides of Portland General Electric, 29 May 2026",
+   "said": "PGE is partnering with Aligned Data Centers and Calibrant Energy on a first-of-its-kind 31MW/62MWh on-site battery system – owned and paid for by Aligned – that is fully integrated into PGE’s grid to maximize grid support and operational flexibility.",
+   "publisher": "Portland General Electric, on the State of Oregon's site",
+   "state": {
+    "is": "still open",
+    "date": "2026-05-29",
+    "what": "On that day the slide called it a partnership under way and gave no date for the start.",
+    "url": "https://www.oregon.gov/energy/get-involved/Documents/06-John-McFarland-PGE-DCAC-05-29-2026.pdf",
+    "said": "PGE is partnering with Aligned Data Centers and Calibrant Energy on a first-of-its-kind 31MW/62MWh on-site battery system",
+    "publisher": "Portland General Electric, on the State of Oregon's site"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://www.utilitydive.com",
+   "why": "refuses our reader (403): the article of October 2026 in which Mainspring's spokeswoman tells its Series G"
+  },
+  {
+   "url": "https://efts.sec.gov",
+   "why": "robots file refuses: Forms D of Arbor, Mechademy, Rune, Mainspring and PowerLattice could not be looked for; www.sec.gov/cgi-bin is shut to us too"
+  },
+  {
+   "url": "https://www.mercurycomputing.com",
+   "why": "gives our reader no text: Mercury Computing's seed round of December 2026"
+  },
+  {
+   "url": "https://www.cslventures.com",
+   "why": "robots file cannot be read: the page of Mechademy's seed investor"
+  }
+ ]
+}
