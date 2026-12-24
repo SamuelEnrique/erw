@@ -33,7 +33,7 @@ const NAME: Record<string, string> = { ...Object.fromEntries(home.regions.map((r
 export const nameOf = (id: string) => NAME[id];
 const THE = new Set(["Northwest", "Southwest", "Midwest", "Southeast", "Carolinas", "Mid-Atlantic"]);
 /** How far a region reaches, where its name would mislead: EIA counts Seattle, Nevada Power and Public Service Company of Colorado in one Northwest (site/data/eia930_ba_names.json). */
-export const REACH: Record<string, string> = { NW: "EIA\u2019s Northwest runs from Washington to Nevada and Colorado." };
+export const REACH: Record<string, string> = { NW: "which EIA counts from Washington to Nevada and Colorado" };
 export const the = (n: string) => (THE.has(n) ? `the ${n}` : n === "Central" ? "the central Plains" : n);
 
 export const map = home.map, links = LINKS, hours = home.flows.hours, usDemand = home.flows.us_demand;
@@ -72,7 +72,7 @@ export const lead = (() => {
 })();
 
 // ---- the board
-const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "low-carbon standard, weekly", "3-2-1 crack spread, Gulf Coast": "3-2-1 crack, Gulf Coast", "ERCOT hub average, day-ahead": "ERCOT average, day-ahead" };
+const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "Low-carbon standard, weekly", "3-2-1 crack spread, Gulf Coast": "3-2-1 crack, Gulf Coast", "ERCOT hub average, day-ahead": "ERCOT average, day-ahead" };
 /** A power price moves by the day, so its week is the average of its last seven days against the seven before; null unless all fourteen are held. */
 const byWeek = (days: string[], v: number[]) => { const end = Date.parse(days[days.length - 1]), of = (a: number, b: number) => v.filter((_, i) => { const k = Math.round((end - Date.parse(days[i])) / 864e5); return k >= a && k < b; }), now = of(0, 7), was = of(7, 14); if (now.length < 7 || was.length < 7 || mean(was) <= 0) return null; const ch = mean(now) - mean(was); return { t: days[days.length - 8], v: mean(was), ch, pct: (100 * ch) / mean(was) }; };
 export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.unit === "USD/MWh" ? byWeek(r.days, r.v as number[]) : r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late) || b.last.t.localeCompare(a.last.t));   // the newest first; a late price does not lead

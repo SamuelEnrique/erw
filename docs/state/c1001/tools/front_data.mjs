@@ -1,6 +1,6 @@
 // Energy Research Warehouse (ERW), chain 1001 (session 43000): what the front page needs beside home.json, board.json and tables.json.
 //
-//   node docs/state/c1001/tools/front_data.mjs [--predict <folder of site/data/predict>]
+//   node docs/state/c1001/tools/front_data.mjs [--predict <folder of site/data/predict>] [--main <folder of main's site/data files>]
 //
 // Writes site/data/design1001/front.json. Nothing is typed in or filled:
 //   demand  each EIA region's demand, hour by hour, for the week the map plays, from the ERW forecast's own page files
@@ -13,7 +13,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url)), DATA = path.resolve(here, "..", "..", "..", "..", "site", "data");
-const read = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), "utf-8"));
+// with --main, a tool's file is main's own newest copy (git show origin/main:site/data/<file>) where that folder holds it
+const m0 = process.argv.indexOf("--main"), MAIN = m0 > 0 ? process.argv[m0 + 1] : null;
+const read = (f) => JSON.parse(fs.readFileSync(MAIN && fs.existsSync(path.join(MAIN, f)) ? path.join(MAIN, f) : path.join(DATA, f), "utf-8"));
 const i = process.argv.indexOf("--predict"), PRED = i > 0 ? process.argv[i + 1] : path.join(DATA, "predict");
 const home = read("design985/home.json"), hours = home.flows.hours;
 
@@ -36,7 +38,7 @@ const index = {};
 const put = (href, figure, what, when, file) => { index[href] = { figure, what, when, file }; };
 
 { const b = read("board.json"), rows = Object.values(b.rows).filter((r) => r.status === "ok"); put("/board", n0(rows.length), "prices, rates and spreads, each with its date", day(rows.map((r) => r.last.t.slice(0, 10)).sort().at(-1)), "site/data/board.json"); }
-{ const y = home.years.ercot, m = Math.max(...y.price.filter((v) => v !== null)), k = y.price.indexOf(m); const d = new Date(Date.UTC(2025, 11, 1) + k * 3600e3).toISOString();
+{ const y = home.years.ercot, m = Math.max(...y.price.filter((v) => v !== null)), k = y.price.indexOf(m); const d = new Date(Date.parse(`${y.from}-01T00:00:00Z`) + k * 3600e3).toISOString();
   put("/prices", `$${n0(m)}`, "a MWh, the year's dearest hour in north Texas", day(d.slice(0, 10)), "site/data/design985/home.json (site/data/datacenter/ercot_2026.json)"); }
 { const s = read("supply.json").rows.find((r) => r.id === "eia-wcestus1"); put("/supply", `${n0(s.last.v)} million`, "barrels of crude oil in commercial tanks", day(s.last.t), "site/data/supply.json"); }
 { const y = home.years.ercot; put("/cost-of-power", `$${mean(y.price.filter((v) => v !== null)).toFixed(2)}`, "a MWh for a load that never switches off, north Texas", `${month(y.from)} to ${month(y.to)}`, "site/data/datacenter/ercot_2025.json, ercot_2026.json"); }
@@ -55,7 +57,8 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 { const c = read("curtailment/shares.json").grids.caiso, m = Array.isArray(c.months) ? c.months.at(-1) : last(c.months); console.log("curtailment month", JSON.stringify(m).slice(0, 200), JSON.stringify(c.months[m] ?? null).slice(0, 300)); }
 { const s = read("design985/infra.json").waste.share.caiso, y = "2026"; const ms = Object.keys(s).filter((m) => m.startsWith(y)).sort(); const cut = ms.reduce((a, m) => a + s[m][1], 0);
   put("/curtailment", `${n1(cut / 1e6)} million MWh`, "of California's sun and wind switched off this year", `${month(ms[0])} to ${month(ms.at(-1))}`, "site/data/design985/infra.json (iso_curtailment_monthly)"); }
-{ const m = read("industry.json").monthly, k = m.by_source.total?.length ? m.by_source.total.at(-1) : null; console.log("industry", JSON.stringify(k)); if (typeof k === "number") put("/industry", `${n0(k)} TBtu`, "of energy used by American industry in a month", month(m.months.at(-1)), "site/data/industry.json"); }
+{ const m = read("industry.json").monthly, k = m.by_source.end_use_total?.length ? m.by_source.end_use_total.at(-1) : null;   // what industry itself used; the losses of making its electricity are apart
+  console.log("industry", JSON.stringify(k)); if (typeof k === "number") put("/industry", `${n0(k)} trillion Btu`, "of energy used by American industry in a month", month(m.months.at(-1)), "site/data/industry.json"); }
 
 { const m = read("map_v2.json"); put("/map", n0(m.counts.operating), "generators and batteries running, each at its own place", month(m.vintage), "site/data/map_v2.json"); }
 { const s = read("storage/places.json"); put("/storage", `${n1(s.us.operating_mw / 1000)} GW`, "of batteries running", month(s.vintage), "site/data/storage/places.json");
@@ -70,7 +73,7 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 { const a = read("ai_energy.json").rows; const ds = a.map((r) => r.event_date).sort(); put("/ai-energy", n0(a.length), "published figures of what AI uses, side by side", `newest ${day(ds.at(-1))}`, "site/data/ai_energy.json"); }
 { const l = read("battery_levels.json").levels, u = l.find((x) => x.slug === "uri"); put("/play/battery", n0(l.length), "famous days to play, Winter Storm Uri among them", `from ${day(u.date)}`, "site/data/battery_levels.json"); }
 { const g = read("ev_prices.json").us.gas; put("/play/ev", `$${g.value.toFixed(2)}`, "a gallon, the country's average, against your own outlet", day(g.ts), "site/data/ev_prices.json"); }
-{ const b = read("bill_rules.json"); put("/learn/bill", n0(Object.keys(b.bills).length), "real bills taken apart, line by line", `rules of ${day(b.version.slice(0, 10))}`, "site/data/bill_rules.json"); }
+{ const b = read("bill_rules.json"); put("/learn/bill", n0(Object.keys(b.bills).length), "sample bills, worked out from published tariffs", `rules of ${day(b.version.slice(0, 10))}`, "site/data/bill_rules.json"); }
 
 { const f = read("data_faults.json"); index["/data/faults"] = { figure: n0(f.faults), what: "faults in published data", when: day(f.built.slice(0, 10)), file: "site/data/data_faults.json", fixed: f.by_resolution.fixed, held: f.by_resolution.held_for_approval, open: f.by_resolution.open }; }
 

@@ -30,14 +30,14 @@ function Cell({ r, open, setOpen }: { r: Row; open: boolean; setOpen: (o: boolea
         <rect x={wk} y="0" width={100 - wk} height="50" />
         <path d={path(0, v.length)} className={open ? "b-far" : undefined} />
         {open && <><path d={path(k0, v.length)} /><circle cx={x(kl)} cy={y(v[kl])} r="2.6" className="b-end" /><circle cx={x(kh)} cy={y(v[kh])} r="2.6" className="b-end" /></>}
-        {pick !== null && <line x1={x(pick)} x2={x(pick)} y1="0" y2="50" />}
-        <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />
+        {pick !== null && <><line x1={x(pick)} x2={x(pick)} y1="0" y2="50" /><circle cx={x(pick)} cy={y(v[pick])} r="3" /></>}
+        {pick === null && <circle cx={x(v.length - 1)} cy={y(v[v.length - 1])} r="3" />}
       </svg>
         <p className="b-ends"><span><i>high</i>{fig(hi, whole)}</span><span><i>low</i>{fig(lo, whole)}</span></p>
-        <p className="b-span"><span>{open ? <>60 days: <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></> : span}</span></p>
+        <p className="b-span"><span>{open ? <>60-day range <b>{fig(v[kl], whole)}</b> to <b>{fig(v[kh], whole)}</b></> : span}</span></p>
       </div>
         <p className="b-range">
-          <span className="b-move" data-off={pick !== null || undefined}>{r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{r.unit === "USD/MWh" ? " in 7-day mean" : " in a week"}</>}</span>
+          <span className="b-move">{pick !== null ? <>Newest: {fig(r.last.v, whole)}, {short(r.last.t)}</> : r.week && Math.abs(r.week.pct) < 0.05 ? "unchanged in a week" : r.week && <><svg viewBox="0 0 10 9" width="10" height="9" aria-label={r.week.ch >= 0 ? "up" : "down"} role="img"><path d={r.week.ch >= 0 ? "M5 0 10 9H0z" : "M5 9 0 0h10z"} /></svg>{r.unit === "percent" ? `${Math.abs(r.week.ch).toFixed(2)} points` : `${Math.abs(r.week.pct).toFixed(1)}%`}{r.unit === "USD/MWh" ? " in 7-day mean" : " in a week"}</>}</span>
         </p>
     </li>
   );

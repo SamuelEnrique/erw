@@ -361,3 +361,33 @@ Not done, and why: the editor's headline ("fell to 19% from 32% a year ago") com
 the highest of the seven; "live", the makers' names under the masthead, another lead story, Plex Mono for figures: for Samuel.
 
 Before: `stills/p11_1440.jpg`, `stills/p11_390.jpg`. After: `stills/p12_1440.jpg`, `stills/p12_390.jpg`.
+
+## Pass 13 (sessions 43000)
+
+Readers' verdicts on pass 12. From this pass the readers are told nothing about late prices, since none is late. Graphics editor: no, because the
+study's chart added in pass 12 did not say what its bars measure and seemed to contradict its sentence. Venture partner: yes. Designer: the ink panel's
+empty bands. Impeccable review: 29 of 40.
+
+What a reader sees:
+
+1. The study's chart says what it measures (the share of days on which each hour was the dearest) and prints each year's tallest bar: 15% at 4 pm in
+   2019, 22% at 7 pm in 2025. The sentence says it speaks of the median day (3 pm, then 7 pm), which is why the two differ.
+2. The map stands close under its title, and the week's demand line takes the height that was empty, with its own lines at 450, 500 and 550 GW.
+3. A region under the mouse says who it sends to and takes from, in gigawatts. Northwest to California stands under the six largest exchanges, in the
+   story's colour.
+4. A price under the mouse moves the red dot to its day, says "60-day range", and keeps the newest price in the line below.
+5. The deck says "rises and falls with" and "changes less" in place of a list of ranges. The board says how far power and how far oil reach.
+6. The index is read from main's newest files: 58.0 GW of batteries to November, 422 million barrels on 11 December, 28,927 generators in November.
+
+What was untrue, all since the index was first written: "five real bills" (the file says "an estimate, not a bill"; now "sample bills"); industry's
+2,722 trillion Btu held the losses of making its electricity (now 2,246, what industry itself used); the queue's 592 GW did not say it leaves out the
+seven big grids; crude "in tanks" is crude in commercial tanks. The bill tool's own page makes the "real bills" claim too: for Samuel, below.
+
+Faults in use: leaving the day's chart by keyboard lost the hour chosen (Escape or a button now gives the whole day back, and the hour is read out with
+every source); "Pause motion" no longer shows while the week plays, which has its own pause; a screen reader has the whole list of exchanges. The date
+of the year's dearest hour is counted from the file's own first month, not from a typed one.
+
+Left as it is: at 1280 the Midwest's note still touches the edge of "Central" by a few pixels; the other 110 regions and lines tried are clear. Chain
+985's `design_home_data.mjs` names its year by hand and will need a mend when December's prices are whole.
+
+Before: `stills/p12_1440.jpg`, `stills/p12_390.jpg`. After: `stills/p13_1440.jpg`, `stills/p13_390.jpg`.

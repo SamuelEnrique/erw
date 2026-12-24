@@ -65,6 +65,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   // ---- the demand line's own drawing, 1000 by 100
   const lo = Math.floor(Math.min(...demand) / 50000) * 50000, hi = Math.ceil(Math.max(...demand) / 50000) * 50000;
   const X = useCallback((i: number) => (i / (n - 1)) * 1000, [n]), Y = useCallback((v: number) => 100 - ((v - lo) / (hi - lo)) * 100, [lo, hi]);
+  const levels: number[] = []; for (let v = lo + 50000; v < hi; v += 50000) levels.push(v / 1000);
+  const level = (v: number) => Y(v * 1000);
   const line = useMemo(() => demand.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(""), [demand, X, Y]);
   const midnights = useMemo(() => hours.map((t, i) => ({ i, c: clock(t) })).filter((x) => x.c.h === 0), [hours]);
 
@@ -137,6 +139,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
 
   // ---- what the pointer, the finger or the keyboard is on
   const name = (id: string) => regions.find((r) => r.id === id)?.name ?? (id === "CAN" ? "Canada" : "Mexico");
+  /** Who a region trades with, largest first: what it sends and what it takes, each at least 100 megawatts. */
+  const trade = (id: string) => { const all = links.flatMap((l, i) => { if (!touches(l, id)) return []; const v = flow(i) * (l.a === id ? 1 : -1); return Math.abs(v) < 100 ? [] : [{ who: name(l.a === id ? l.b : l.a), v }]; }).sort((p, q) => Math.abs(q.v) - Math.abs(p.v)), list = (s: typeof all) => s.slice(0, 3).map((q) => `${q.who.replace(/ /g, "\u00a0")}\u00a0${gw(q.v)}`).join(", "); const out = all.filter((q) => q.v > 0), into = all.filter((q) => q.v < 0); return [out.length ? `To ${list(out)}` : "", into.length ? `From ${list(into)}` : ""].filter(Boolean); };
   const tell = (on: On) => {
     if (!on) return null;
     if ("r" in on) {
@@ -155,8 +159,8 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     const el = tip.current, what = note ? JSON.stringify(on) + avg : ""; if (!el || !note) { told.current = ""; return; }
     if (told.current === what) return; told.current = what;
     const room = el.parentElement!, B = room.getBoundingClientRect(), w = el.offsetWidth, t = el.offsetHeight, x = B.left + (note.x / W) * B.width, y = B.top + ((note.y - TOP) / H) * B.height;
-    const drawn = [...room.querySelectorAll(".f-name, .m-say, .m-land, .m-key text, .m-gives, .m-takes, .m-even")].map((q) => { const b = q.getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom, much: /m-(gives|takes|even)/.test(q.getAttribute("class") ?? "") ? 1 : 12 }; }).filter((q) => q.right > q.left);
-    const places: number[][] = []; for (let p = -w - 150; p <= 150; p += 8) for (let q = -t - 150; q <= 150; q += 8) { const d = Math.hypot(Math.max(0, p, -p - w), Math.max(0, q, -q - t)); if (d >= 16) places.push([p, q, d]); }   // never on the point itself
+    const drawn = [...room.querySelectorAll(".f-name, .m-say, .m-land, .m-key text, .m-gives, .m-takes, .m-even")].map((q) => { const b = q.getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom, much: /m-(gives|takes|even)/.test(q.getAttribute("class") ?? "") ? 1 : 60 }; }).filter((q) => q.right > q.left);
+    const places: number[][] = []; for (let p = -w - 300; p <= 300; p += 6) for (let q = -t - 260; q <= 260; q += 6) { const d = Math.hypot(Math.max(0, p, -p - w), Math.max(0, q, -q - t)); if (d >= 16) places.push([p, q, d]); }   // never on the point itself
     const cost = ([p, q, d]: number[]) => { const l = x + p, u = y + q, out = Math.max(0, B.left - l) + Math.max(0, l + w - B.right) + Math.max(0, B.top - u) + Math.max(0, u + t - B.bottom);
       return out * 400 + d + drawn.reduce((m, r) => m + r.much * Math.max(0, Math.min(l + w, r.right + 4) - Math.max(l, r.left - 4)) * Math.max(0, Math.min(u + t, r.bottom + 3) - Math.max(u, r.top - 3)), 0); };
     const best = places.reduce((m, p) => (cost(p) < cost(m) ? p : m));
@@ -198,9 +202,10 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         </svg>
         {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(net(r)) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: ${tell({ r: r.id })!.lines.join(", ")}. Open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
         {!note && <p className="f-hint"><b>{idle.head}</b>{idle.lines.map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em></p>}
-        {note && <p className="f-tip" ref={tip} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} aria-hidden="true"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><span className="t-tap">Tap again for its page</span></em>}</p>}
+        {note && <p className="f-tip" ref={tip} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} aria-hidden="true"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && trade(on.r).map((t) => <span key={t} className="t-more">{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><span className="t-tap">Tap again for its page</span></em>}</p>}
       </div>
       <p className="sr-only" role="status">{note ? (playing ? note.head : `${note.head}: ${note.lines.join(", ")}`) : ""}</p>
+      <ul className="sr-only" aria-label={avg ? "Every exchange, the week's average" : "Every exchange, this hour"}>{playing ? null : links.map((l, i) => { const v = flow(i); return <li key={i}>{v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`}, {gw(v)} gigawatts</li>; })}</ul>
       <ul className="f-key">
         <li><i className="k-gives" />Sends out more</li>
         <li><i className="k-takes" />Takes in more</li>
@@ -208,7 +213,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <li>{dots("#F39A1F")}{story ? `${name(story)} to ${name(home)}` : "Largest exchange"}</li>
         <li>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-tap">Tap any region</li>
-        {(avg || playing) && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
+        {avg && <li className="k-rest"><button type="button" onClick={() => { rest.current = !rest.current; setResting(rest.current); }}>{resting ? "Start motion" : "Pause motion"}</button></li>}
         <li className="k-small">Wider line, more power crossing. Larger mark, more net.</li>
       </ul>
       <div className="f-scrub">
@@ -219,9 +224,11 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
             onPointerDown={(e) => { drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); if (e.pointerType !== "touch") at(e); }} onPointerMove={(e) => { if (drag.current) at(e); }} onPointerUp={(e) => { if (drag.current && e.pointerType === "touch") at(e); drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
             <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
               {midnights.map((m) => <line key={m.i} x1={X(m.i)} x2={X(m.i)} y1="0" y2="100" className="d-day" />)}
+              {levels.map((v) => <line key={v} x1="0" x2="1000" y1={level(v)} y2={level(v)} className="d-level" />)}
               <path d={line} className="d-line" />
               <g ref={head} transform={`translate(${X(start)} 0)`} style={{ opacity: avg ? 0 : 1 }}><line y1="-4" y2="104" className="d-head" /></g>
             </svg>
+            {levels.map((v, i) => <i key={v} className={i === Math.floor(levels.length / 2) ? "d-say" : "d-say d-more"} style={{ top: `calc((100% - 20px) * ${level(v) / 100})` }}>{v} GW</i>)}
             {midnights.slice(0, 7).map((m) => <span key={m.i} style={{ left: `${X(m.i) / 10}%` }}>{m.c.day.slice(0, 3)}<em> {m.c.day.slice(4)}</em></span>)}
           </div>
         </div>
