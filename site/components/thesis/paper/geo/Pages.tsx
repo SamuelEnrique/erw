@@ -82,7 +82,9 @@ export function TheWells({ w }: P) {
     <>
       <Front head={x.head} />
       <Plate id="flows" head title={x.title} unit={x.unit} source={<Src s={x.source} />}><Flows of={x.flows} line={x.lines[0] as [number, string]} words={x} /></Plate>
-      <p className="says-it">{x.contract}</p><p className="body under-it"><T s={x.deck} /></p>
+      <p className="says-it">{x.contract}</p>
+      <div className="span15" data-plate="contract" role="img" aria-label={`${x.strip.years} years drawn as one line. ${x.strip.test}.`}><div>{Array.from({ length: x.strip.years }, (_, i) => <i key={i} />)}<b style={{ width: `${(x.flows[0].days / (x.strip.years * 365.25)) * 100}%` }} /></div><p><span>{x.strip.test}</span><span>{x.strip.end}</span></p></div>
+      <p className="body under-it"><T s={x.deck} /></p>
       <div className="cols ruled c-444 facts3">{x.facts.map(([k, v, t]) => <div key={k}><h2 className="smallhead">{k}</h2><p className="big fig">{v}</p><p className="note"><T s={t} /></p></div>)}</div>
       <Band><Wide head={x.two.head} text={x.two.text} /><Ledger cap={x.two.head} cols={x.two.cols} say={[1, 2]} rows={x.two.rows.map((q) => q.map((c, i) => (i ? <T key={i} s={c} /> : c)))} /></Band>
       <Band><Wide head={l.head} text={l.text} /><Plate id="wells" title={l.title} unit={l.unit} source={<Src s={l.source} />}><Wells of={of} words={l} /></Plate></Band>

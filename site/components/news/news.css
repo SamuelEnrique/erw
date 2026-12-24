@@ -631,3 +631,6 @@ body:has(.np) > main { max-width: none; padding: 0; }
 @media (max-width: 899px) { .np .split[data-inside] .part > p { display: none; } .np .split[data-inside] .part { height: 62px; } }
 .np .split[data-inside] .part > p * { color: inherit; }
 @media (max-width: 899px) { .np .flag .turn-here { display: block; } }
+/* fifteen years of a contract as one line, a cut at each year, and the longest test at its true width */
+.np .span15 { margin: 20px 0 22px; } .np .span15 > div { border: 1px solid var(--ink); display: grid; grid-auto-columns: 1fr; grid-auto-flow: column; height: 34px; position: relative; } .np .span15 i + i { border-left: 1px solid var(--rule); }
+.np .span15 b { background: var(--cardinal); inset: 0 auto 0 0; min-width: 2px; position: absolute; } .np .span15 p { color: var(--ink); display: flex; font-size: 13px; justify-content: space-between; margin-top: 6px; } .np .span15 p > :first-child { color: var(--cardinal); }

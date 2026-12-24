@@ -264,7 +264,12 @@
     ],
     "peak": "120 at the start",
     "days": "days",
-    "contract": "A contract runs for fifteen years. At this scale that is 148 times the width of the longest test.",
+    "contract": "A contract runs for fifteen years, 148 times as long as the longest test.",
+    "strip": {
+      "years": 15,
+      "test": "The longest test, 37 days",
+      "end": "A contract, fifteen years"
+    },
     "source": "Sources: Fervo's papers [S320, S323]; the University of Utah's paper on the federal site [S317]; the laboratory's baseline [S327]. Project Red's flow is given in liters, and a liter of water that hot weighs a little under a kilogram. The first block of Cape Station entered commercial operation on 30 September 2026 [S14], and its output is not published yet.",
     "facts": [
       [
