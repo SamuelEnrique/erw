@@ -174,7 +174,7 @@
    "unit": "USD per MMBtu, monthly averages. EIA's declared prices end in September.",
    "gap": "The gap in September",
    "source": "Sources: EIA declared export prices [T4], divided by 1.036 MMBtu per Mcf [T8]; EIA Henry Hub [T5]; IMF [T6].",
-   "closes": "28 February: the Strait closes"
+   "closes": "28 February: the Strait of Hormuz closes"
   },
   "terminals": {
    "kicker": "Trend 3: who ships",
@@ -371,7 +371,7 @@
      "color": "cardinal"
     },
     {
-     "name": "Owners, not published",
+     "name": "The rest, payer not published",
      "value": 5.34,
      "says": "5.34 [a]",
      "color": "open-cardinal"
@@ -1158,7 +1158,7 @@
      "name": "Venture Global",
      "value": 29.1,
      "says": "29.1%",
-     "color": "cardinal"
+     "color": "ink"
     },
     {
      "name": "Everyone else",
@@ -1323,7 +1323,7 @@
        "color": "cardinal"
       },
       {
-       "name": "Owners, not published",
+       "name": "The rest, payer not published",
        "v": 5.34,
        "say": "5.34",
        "color": "open-cardinal"

@@ -55,7 +55,7 @@ export const T = ({ s, base }: { s: string; base?: string }) => <Marked x={inlin
 /** Words with figures in them: the figures in the figures' face, the words in the text's. */
 export const Fig = ({ s }: { s: string }) => <>{s.split(/((?:USD )?\d[\d.,]*%?)/).map((q, i) => (i % 2 ? <span key={i} className="fig">{q}</span> : q))}</>;
 /** The same for a line that ends in its marks. */
-const FigT = ({ s }: { s: string }) => <>{s.replace(/( \[[^\]]+\])([.,;:])/g, "$2$1").split(/( \[[^\]]+\])/).map((q, i) => (i % 2 ? <T key={i} s={q} /> : <Fig key={i} s={curly(q)} />))}</>;
+const FigT = ({ s, base }: { s: string; base?: string }) => <>{s.replace(/( \[[^\]]+\])([.,;:])/g, "$2$1").split(/( \[[^\]]+\])/).map((q, i) => (i % 2 ? <T key={i} s={q} base={base} /> : <Fig key={i} s={curly(q)} />))}</>;
 
 /** One bar on its drawing's scale: v of top, in the track it stands in. */
 export const Bar = ({ v, top, c = "ink", h = 14, end = false }: { v: number; top: number; c?: string; h?: number; end?: boolean }) =>
@@ -94,13 +94,13 @@ export function Income({ rows }: { rows: { name: string; v: number; say: string 
 
 const PART: Record<string, CSSProperties> = { ink: { background: "var(--ink)" }, cardinal: { background: "var(--cardinal)" }, quiet: { background: "var(--pale)" }, "open-cardinal": { background: "#FFFFFF", border: "1.5px solid var(--cardinal)", borderLeft: 0 } };
 /** One bar cut in parts, each named under itself; on a phone, in a list under the bar. */
-export function Split({ parts, name = "split" }: { parts: { name: string; value: number; says: string; color: string }[]; name?: string }) {
+export function Split({ parts, name = "split", base }: { base?: string; parts: { name: string; value: number; says: string; color: string }[]; name?: string }) {
   const all = parts.reduce((a, p) => a + p.value, 0), w = (v: number) => `${(100 * v) / all}%`;
   return (
     <div>
       <div className="split" data-scale={name}>{parts.map((p, i) => <div key={p.name} className="part" data-bar={p.value} style={{ width: w(p.value), ...PART[p.color], boxShadow: undefined, ...(i && !p.color.startsWith("open") ? { borderLeft: "2px solid #FFFFFF" } : null) }} />)}</div>
-      <div className="split-under">{parts.map((p) => <p key={p.name} style={{ width: w(p.value) }}><b style={{ display: "block" }}>{p.name}</b><FigT s={p.says} /></p>)}</div>
-      <div className="split-list">{parts.map((p) => <p key={p.name}><span className="swatch" style={{ ...PART[p.color], borderLeft: p.color.startsWith("open") ? "1.5px solid var(--cardinal)" : undefined }} /><b>{p.name}</b><span><FigT s={p.says} /></span></p>)}</div>
+      <div className="split-under">{parts.map((p) => <p key={p.name} style={{ width: w(p.value) }}><b style={{ display: "block" }}>{p.name}</b><FigT s={p.says} base={base} /></p>)}</div>
+      <div className="split-list">{parts.map((p) => <p key={p.name}><span className="swatch" style={{ ...PART[p.color], borderLeft: p.color.startsWith("open") ? "1.5px solid var(--cardinal)" : undefined }} /><b>{p.name}</b><span><FigT s={p.says} base={base} /></span></p>)}</div>
     </div>
   );
 }

@@ -397,3 +397,27 @@ body:has(.np) > main { max-width: none; padding: 0; }
 .np .cap-bars .bar + .bar:not([data-c^="open"]), .np .sale .bar + .bar:not([data-c^="open"]) { border-left: 2px solid #FFFFFF; }
 .np .src [data-lit], .np li[data-lit] { box-shadow: inset 3px 0 0 var(--cardinal); }
 @media (max-width: 899px) { .np .mark > * + * { margin-left: 8px; } .np .mark button { padding: 8px 0; margin-block: -8px; } }
+
+/* ---- session 44011: the landing page's trail and its front page of stories */
+.np .trail-v { font-family: var(--font-mono); font-weight: 400; color: var(--cardinal); letter-spacing: -0.04em; }
+.np .trail { margin-top: 26px; border-left: 2px solid var(--cardinal); }
+.np .trail-sum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 22px; padding: 0 0 20px 24px; position: relative; font-size: 15px; } .np .trail-sum b { font-size: 64px; line-height: 0.9; font-weight: 400; color: var(--cardinal); letter-spacing: -0.05em; } .np .trail-sum .fig { font-size: 21px; } .np .trail-sum b.fig { font-size: 64px; }
+.np .leg { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 40px; padding: 18px 0 20px 24px; border-top: 1px solid var(--hair); position: relative; }
+.np .leg::before { content: ""; position: absolute; left: 0; top: 40px; width: 16px; border-top: 2px solid var(--cardinal); }
+.np .leg > :first-child { grid-column: span 3; } .np .leg > :nth-child(2) { grid-column: span 4; } .np .leg > :nth-child(3) { grid-column: span 5; }
+.np .leg-v { font-size: 38px; line-height: 1.1; } .np .leg-name { font-size: 15px; line-height: 1.4; margin-top: 4px; } .np .leg .note { margin-bottom: 6px; }
+.np .its-row { width: 100%; border-collapse: collapse; border: 1px solid var(--ink); } .np .its-row caption { text-align: left; font-weight: 600; font-size: 14px; padding-bottom: 6px; } .np .its-row caption span { display: block; font-weight: 400; font-size: 13px; color: var(--grey); }
+.np .its-row th { font-size: 13px; font-weight: 400; color: var(--grey); padding: 6px 10px 2px; text-align: right; border: 0; } .np .its-row td { font-size: 17px; padding: 2px 10px 8px; text-align: right; border: 0; } .np .its-row [data-ring] { color: var(--cardinal); outline: 2px solid var(--cardinal); outline-offset: -3px; }
+.np .tales { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 40px; border-top: 3px solid var(--ink); }
+.np .tale { grid-column: span 4; border-top: 1px solid var(--ink); padding: 14px 0 34px; position: relative; } .np .tale[data-lead], .np .tale:nth-child(2) { border-top: 0; }
+.np .tale[data-lead] { grid-column: span 7; } .np .tale:nth-child(2) { grid-column: span 5; } .np .tale:nth-child(6) { grid-column: span 7; } .np .tale:nth-child(7) { grid-column: span 5; }
+.np .tale:not([data-lead], :nth-child(3), :nth-child(6))::before { content: ""; position: absolute; left: -20px; top: 14px; bottom: 34px; border-left: 1px solid var(--hair); }
+.np .tale h3 { font-size: 24px; font-weight: 640; line-height: 1.17; margin: 5px 0 6px; } .np .tale[data-lead] h3 { font-size: 34px; line-height: 1.1; letter-spacing: -0.012em; } .np .tale h3 a { text-decoration: none; } .np .tale h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.np .tale .its-name { font-size: 14px; font-weight: 600; } .np .tale .its-name a { color: var(--cardinal); text-decoration: none; } .np .tale-draw { margin-top: 14px; }
+.np .tale .six { list-style: none; counter-reset: six; columns: 2; column-gap: 40px; font-family: var(--font-serif); font-size: 17px; line-height: 1.32; } .np .tale .six li { counter-increment: six; display: grid; grid-template-columns: 22px minmax(0, 1fr); padding: 7px 0; border-top: 1px solid var(--hair); } .np .tale .six li::before { content: counter(six); color: var(--cardinal); }
+.np .two { margin-bottom: 12px; font-size: 14px; } .np .two p { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.np .end { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 30px; }
+@media (max-width: 899px) {
+  .np .trail-band .trail { padding-left: 0; } .np .leg { display: block; padding: 16px 0 18px 18px; } .np .leg > * + * { margin-top: 14px; } .np .trail-sum { padding-left: 18px; } .np .leg::before { width: 11px; }
+  .np .tales { display: block; } .np .tale { padding: 12px 0 28px; } .np .tale::before { display: none; } .np .tale[data-lead] h3 { font-size: 28px; } .np .tale .six { columns: 1; } .np .its-row th, .np .its-row td { padding-left: 4px; padding-right: 8px; }
+}

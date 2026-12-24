@@ -1,105 +1,90 @@
 {
- "about": "Chain 1002 (session 44005): the words of the Thesis Builder landing page (components/thesis/paper/Landing.tsx). No figure is typed here that the sample report does not hold: tests/test_c1002_thesis_look.py reads this file with the report's pages. The counts on the page (sources, publishers, niches) are worked out from the files when the page is drawn.",
+ "about": "Chain 1002 (sessions 44005 and 44011): the words of the Thesis Builder landing page (components/thesis/paper/Landing.tsx). No figure is typed here that the sample or the record of its readers does not hold: tests/test_c1002_thesis_look.py reads this file with the report's pages. The readers' counts are from docs/reviews/review-2026-12-22-thesis-judgment.md. The counts of sources and niches are worked out from the files when the page is drawn.",
  "head": "An investment thesis on one energy niche, with a source under every figure",
- "deck": "Thesis Builder reads what companies file, what agencies publish and what the trade press reports on one product for one customer. It writes what moved, what it costs, who paid, who is building, what an investor would have to believe, and what nobody can say yet.",
+ "deck": "Thesis Builder is an AI agent. It reads company filings, government data and the trade press on one niche, and writes what an investor would have to believe: what moved, what it costs, who paid, and what nobody has published. It does not tell you to invest.",
  "sample": {
   "open": "Open the thesis",
-  "from": "From the sample's page on the trends",
-  "says": "It opens here, to read. It is not a file to download."
+  "from": "From the thesis's page on the trends",
+  "says": "Read here, in the browser."
  },
  "contents": {
-  "kicker": "What is in the sample",
-  "head": "Seven pages, one argument each",
-  "deck": "Each strip is the argument of its page, drawn to scale from the figures the page cites.",
-  "strips": {
-   "niche": {
-    "page": "The niche",
-    "parts": [
-     "Bcf/d runs or is starting up",
-     "is being built"
-    ]
-   },
-   "trends": {
-    "parts": [
-     "USD for a cargo at Sabine Pass's dock in September",
-     "more for gas in Europe"
-    ]
-   },
-   "unit": {
-    "parts": [
-     "USD of contract fees a year",
-     "USD to build, both for a tonne of yearly capacity"
-    ]
-   },
-   "capital": {
-    "parts": [
-     "USD billion of loans",
-     "from owners, published",
-     "from owners, not published"
-    ]
-   },
-   "unknown": {
-    "parts": [
-     "questions are due an answer in 2027",
-     "later"
-    ]
-   }
+  "kicker": "What is in the thesis",
+  "head": "What the first one found",
+  "open": "All seven pages",
+  "niche": {
+   "page": "The niche",
+   "unit": "Bcf/d the US can make at peak, if all that is being built is built",
+   "today": "Running or starting up",
+   "built": "Being built"
+  },
+  "capital": {
+   "unit": "USD billion, three projects"
+  },
+  "unit": {
+   "unit": "Rio Grande, USD billion"
+  },
+  "trends": {
+   "unit": "USD per MMBtu, September 2026",
+   "parts": [
+    "Gas in Europe",
+    "A cargo at Sabine Pass"
+   ]
+  },
+  "unknown": {
+   "unit": "A bar is a question, over the months its answer is due"
   }
- },
- "trace": {
-  "kicker": "How every figure is traced",
-  "head": "Every figure leads back to the page it was read on",
-  "cols": [
-   "The sentence",
-   "Its line in the sources",
-   "The page it was read on"
-  ],
-  "read": {
-   "sentence": "EIA expects the plants being built to lift US exports by only",
-   "figure": "1.5",
-   "after": "Bcf/d in 2027",
-   "mark": "S6"
-  },
-  "worked": {
-   "head": "A figure the report worked out shows its sum",
-   "sentence": "Europe paid",
-   "figure": "2.5 times",
-   "after": "as much for gas in November as in February",
-   "mark": "T6"
-  },
-  "missing": "A figure nobody publishes is not estimated. The report says that it is not published, and lists it on a page of its own."
- },
- "from": {
-  "kicker": "Where the sources are",
-  "title": "Who published the sources the sample cites",
-  "unit": "Sources, by the publisher's web address. Publishers with one or two are counted together.",
-  "head": "Half of the sample's sources are filings and government pages"
  },
  "niches": {
   "kicker": "The niches",
-  "head": "One thesis is written. These are the niches to choose from",
-  "deck": "A niche is one product for one customer. A whole sector is refused, because a thesis on all of solar says nothing about any part of it.",
+  "head": "One thesis is written. These are the niches it is set up to take",
+  "deck": "A niche is one product for one customer. A whole sector is refused, because a thesis on all of solar says nothing about any part of it. The tool is not open to visitors yet.",
   "written": "Written"
  },
  "not": {
   "kicker": "Before you rely on it",
   "of": [
    [
-    "It picks no winner",
-    "A thesis sets out what an investor would have to believe, with the record for and against. It recommends nothing and ranks no company."
+    "Where the facts come from",
+    null
    ],
    [
-    "It can be wrong where a source is wrong",
-    "It finds what is written down. Every claim keeps its link, so the page behind it can be read."
+    "Who checked them",
+    "Agents that had no part in writing the thesis read it alone. On its third version one put about 45 facts against their pages and another opened 44 pages; neither found a figure wrong. Two more read the fourth, which is this one, and found no row wrong. That is not every line."
    ],
    [
-    "It is written by an AI agent",
-    "Two other agents, each alone, checked the sample against the pages it cites. Neither found a wrong row among its companies and financings; some rows could not be checked."
+    "What it does not do",
+    "It recommends nothing and ranks no company. Where a source is wrong the thesis is wrong with it, so every claim keeps its link."
+   ],
+   [
+    "Who is behind it",
+    "The Energy Research Warehouse, a public record of US energy prices, flows, projects, deals and policy. The tables a thesis draws on are the warehouse's own."
    ]
   ]
  },
  "desk": {
   "kicker": "For the internal view",
   "head": "Ask for a report"
- }
+ },
+ "front": {
+  "title": "In September gas cost 25.49 in Europe. A cargo left Sabine Pass at 6.71",
+  "unit": "USD per MMBtu, monthly averages of 2026. The gap is before the cost of the voyage and is not a plant's profit. EIA's declared prices end in September."
+ },
+ "trail": {
+  "kicker": "How every figure is traced",
+  "head": "followed back to the two rows it came from",
+  "deck": "The gap on the chart is a subtraction. A figure in a thesis is read on a page, and keeps that page's address, or is worked out, and keeps its sum.",
+  "is": "USD per MMBtu, the gap in September",
+  "europe": {
+   "name": "Gas in Europe, September 2026",
+   "read": "Read as published"
+  },
+  "dock": {
+   "name": "A cargo at Sabine Pass's dock, September 2026",
+   "read": "Read per thousand cubic feet, then divided by the heat in them"
+  },
+  "row": "The row it was read from",
+  "line": "Its line in the sources",
+  "missing": "A figure nobody publishes is not estimated. The thesis says so, and lists it on a page of its own."
+ },
+ "end": "US LNG export terminals"
 }

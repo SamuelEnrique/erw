@@ -1,0 +1,5 @@
+{
+ "about": "Chain 1002 (session 44011): the rows the landing page's trail ends on. EIA's are the warehouse's own (eia_lng_exports_monthly, export_price, series NGM_EPG0_PNG_YSPL-Z00_DMCF, USD per thousand cubic feet), read from the live set on 24 December 2026; September's was retrieved from EIA on 3 December 2026. The IMF's months are the sample report's own series 2, which prints them as the IMF gives them. The page works out 6.95 / 1.036 = 6.71 and 25.49 - 6.71 = 18.78, and tests/test_c1002_thesis_look.py checks both.",
+ "dock": { "series": "Sabine Pass, LA: price of LNG exports", "unit": "USD per thousand cubic feet", "heat": 1.036, "heatSource": "T8", "months": [["June", 6.78], ["July", 7.05], ["August", 6.69], ["September", 6.95]] },
+ "europe": { "series": "Natural gas, EU", "unit": "USD per MMBtu, monthly average", "months": ["June", "July", "August", "September"] }
+}

@@ -167,7 +167,7 @@ export function Gap({ dock, home, europe, asia, gapWord, closes }: { dock: Point
       <svg width={W} height={H} aria-hidden="true">
         {[0, 10, 20, 30].map((t) => <g key={t}><line x1={L} x2={W - R} y1={Y(t)} y2={Y(t)} stroke={t ? HAIR : INK} /><text x={L - 7} y={Y(t) + 4} textAnchor="end" className="n g">{t}</text></g>)}
         <path d={area} fill={FOG} />
-        <line x1={X(1.5)} x2={X(1.5)} y1={T} y2={H - B} stroke={INK} strokeDasharray="2 3" /><text x={X(1.5) + 7} y={T + 9} className="b" style={HALO}>{closes}</text>
+        <line x1={X(1.5)} x2={X(1.5)} y1={T} y2={H - B} stroke={INK} strokeDasharray="2 3" /><text x={X(1.5) + 7} y={T + 9} className="b" style={HALO}>{small ? closes.replace(" of Hormuz", "") : closes}</text>
         {europe.map((q, i) => (small && i % 2 ? null : <text key={q.x} x={X(i)} y={H - 7} textAnchor="middle" className={i === at ? "b" : "g"}>{q.x.slice(0, 3)}</text>))}
         {at !== null ? <line x1={X(at)} x2={X(at)} y1={T} y2={H - B} stroke={INK} /> : null}
         {S.slice().reverse().map((s) => <path key={s.name} d={line(s.p)} fill="none" stroke={s.c} strokeWidth={s.w} strokeLinejoin="round" />)}
