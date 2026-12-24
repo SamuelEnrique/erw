@@ -1,0 +1,266 @@
+{
+ "by": "second reader, aipower p3_startups 1",
+ "day": "2026-12-24",
+ "marks": {
+  "c4.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.round": {
+   "mark": "wrong",
+   "why": "USD 130 million is the total over two rounds, not the latest round, whose size the page does not give, and 24 December 2026 is the day of reading, not of the round. Write: seed; the size of the round is not told (USD 130 million is the total raised); the page bears no day, and the news was out by 9 November 2026."
+  },
+  "e2": {
+   "mark": "wrong",
+   "why": "The event did not happen on 24 December 2026, the day of reading: the news was out on 9 November 2026 (RuntimeWire of that day, citing the Wall Street Journal; SuperbCrew, 11 November). Write it without a day, or as 'by 9 November 2026'; the words on the total and the value are right."
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founders": {
+   "mark": "right",
+   "why": "Right; the page calls Blake co-founder, and Poradek and Cohen are introduced as his co-founders ('My co-founders and I', 'the rest of our founding team')."
+  },
+  "k4.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.priced": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.stage": {
+   "mark": "right",
+   "why": "Right by order: the page says 'pre-seed and seed rounds' and then 'our latest round'; it does not itself name the latest."
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.round": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": "Right; Building Ventures, a co-lead of the round, is missing (JLL Spark's page, 18 June 2026)."
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The round has a stage, on an investor's own page: JLL Spark (18 June 2026, https://spark.jllt.com/resources/blog/jll-sparks-investment-in-aston-firm-power-infrastructure-for-the-ai-era/) calls it Aston's Series A, co-led by Building Ventures and TDK Ventures, with JLL Spark taking part. Write: Series A, USD 20 million, 2026-06-16, from Building Ventures and TDK Ventures co-led, with JLL Spark."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "Right; 'private grids' is on the firm's home page ('Industrial Private Grids'), not on the page cited. The round is a Series A by JLL Spark's page."
+  },
+  "k2.raised": {
+   "mark": "right",
+   "why": "Right; JLL Spark's page calls it the Series A."
+  },
+  "k2.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.background": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.role": {
+   "mark": "wrong",
+   "why": "The page does not say the units are container-sized: they are plants 'shipped in standard containers' and built from factory-assembled modules, and the 2.5 MW model covers 0.3 acres with its condensers. 'That heat' also has nothing before it to point to in this cell. Write: factory-built plants, shipped in standard containers, that make power from the waste heat of turbines, engines and fuel cells, those of data centers among them, and from geothermal heat."
+  },
+  "k7.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.solution": {
+   "mark": "wrong",
+   "why": "The page does not say the units are container-sized: they are plants 'shipped in standard containers' and built from factory-assembled modules, and the 2.5 MW model covers 0.3 acres with its condensers. 'That heat' has nothing before it in this cell, and geothermal, the firm's other market, is left out. Write as for the role."
+  },
+  "e5": {
+   "mark": "right",
+   "why": "Right by two pages: the page cited is dated 7 August 2026 and does not name iron-air; the day of the announcement and iron-air are on the Engine Ventures page."
+  },
+  "k10.raised": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "k10.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.status": {
+   "mark": "right",
+   "why": ""
+  },
+  "c7.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k6.background": {
+   "mark": "right",
+   "why": "Right; the page says enterprise sales at both firms, and that Todd Krause, the third founder, led sales teams at Voltus, Blue Pillar and EnerNOC."
+  },
+  "k28.buys": {
+   "mark": "right",
+   "why": "Right, but it is an agreed strategic investment of up to USD 100 million, partly in services, not a closed round."
+  },
+  "k28.stage": {
+   "mark": "wrong",
+   "why": "No page calls it a corporate round. The page tells of a binding term sheet for a 'strategic investment' of up to USD 100 million, part of it engineering services in kind, subject to approvals. Write: no stage named; a strategic investment by Samsung C&T, agreed and not closed."
+  },
+  "k35.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k35.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k12.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k7.now": {
+   "mark": "right",
+   "why": ""
+  },
+  "k34.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k22.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k16.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k36.buys": {
+   "mark": "right",
+   "why": ""
+  },
+  "k18.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "k37.stage": {
+   "mark": "wrong",
+   "why": "Series B is right, the day is not: the page is dated 16 June 2026, and 18 June is nowhere on it. Write: Series B (as of 2026-06-16)."
+  },
+  "k9.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k20.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k17.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k29.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k15.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k23.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k24.stage": {
+   "mark": "right",
+   "why": ""
+  },
+  "k31.stage": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

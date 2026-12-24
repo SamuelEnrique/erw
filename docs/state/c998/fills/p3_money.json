@@ -213,30 +213,30 @@
    "state": {
     "is": "final",
     "date": "2026-04",
-    "what": "The figures count the power a plant can give to the grid, so spare machines for a datacenter come on top.",
+    "what": "The cost is an overnight cost: it leaves out interest during building and any regional factor.",
     "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
-    "said": "Costs and capacities are expressed in terms of net AC (alternating current) power available to the grid for the installed capacity",
+    "said": "d Overnight capital cost includes contingency factors and excludes regional multipliers (except as noted for wind and solar PV) and learning effects. Interest charges are also excluded.",
     "publisher": "U.S. Energy Information Administration"
    }
   },
   {
    "gap": "",
    "date": "2023-03",
-   "what": "The U.S. energy statistics agency put a new 21 MW plant of gas engines at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.",
+   "what": "The U.S. energy statistics agency, in its 2023 edition, put a new 21 MW internal combustion engine plant at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.",
    "kind": "record or published count",
    "parties": "U.S. Energy Information Administration",
    "law": false,
    "rank": 1,
    "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf",
    "title": "Cost and Performance Characteristics of New Generating Technologies, Annual Energy Outlook 2023",
-   "said": "available Size time (2022$/ optimism costd,e (2022$/ (2022$/ Heat rateg ... Internal combustion engine 2024 21 2 $2,240 1.00 $2,240 $6.40 $39.57 8,295",
+   "said": "Annual Energy Outlook 2023 ... available Size time (2022$/ optimism costd,e (2022$/ (2022$/ Heat rateg ... Internal combustion engine 2024 21 2 $2,240 1.00 $2,240 $6.40 $39.57 8,295 ... Data source: Sargent & Lundy, Cost and Performance Estimates for New Utility-Scale Electric Power Generating Technologies, December 2019",
    "publisher": "U.S. Energy Information Administration",
    "state": {
     "is": "final",
     "date": "2023-03",
-    "what": "The cost leaves out interest during building.",
-    "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf",
-    "said": "Overnight costs exclude interest accrued during plant construction and development.",
+    "what": "The study by Sargent & Lundy behind the row has the plant burn natural gas, in four engines of 5.6 MW, and counts its 8,295 Btu on the higher heating value.",
+    "url": "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_AEO2020.pdf",
+    "said": "This case is a reciprocating internal combustion engine (RICE) power plant based on four large-scale natural-gas-fired engines. Each engine is rated nominally at 5.6 MW with a net capacity of 21.4 MW. ... Fuel Type Natural Gas Units Plant Characteristics Net Plant Capacity (60 deg F, 60% RH) MW 21.4 Net Plant Heat Rate, HHV Basis Btu/kWh 8295",
     "publisher": "U.S. Energy Information Administration"
    }
   },
@@ -264,21 +264,21 @@
   {
    "gap": "",
    "date": "2026-12-24",
-   "what": "Jenbacher lists its Type 6 gas engines, of up to 4,499 kW, at an electrical efficiency of up to 47.0%, for a plant that runs at full load.",
+   "what": "Jenbacher lists its Type 6 gas engines at full load at up to 4,477 kW and up to 46.8% electrical efficiency at 60 Hz, the American grid's frequency, and at up to 4,499 kW and 47.1% at 50 Hz.",
    "kind": "record or published count",
    "parties": "INNIO Jenbacher",
    "law": false,
    "rank": 1,
    "url": "https://www.jenbacher.com/en/gas-engines/type-6",
    "title": "Jenbacher Type 6 gas engines",
-   "said": "All data according to full load and subject to technical development and modification. ... 50 Hz 60 Hz Electrical Output up to 4,499 kW Thermal Output up to 4,706 kW Voltage 400V, 6.3kV, 10.5kV Electrical Efficiency up to 47.0 %",
+   "said": "All data according to full load and subject to technical development and modification. ... 50 Hz 60 Hz ... Electrical Output up to 4,499 kW Thermal Output up to 4,706 kW Voltage 400V, 6.3kV, 10.5kV Electrical Efficiency up to 47.1 % ... Electrical Output up to 4,477 kW Thermal Output up to 4,706 kW Voltage 480V - 13.8kV Electrical Efficiency up to 46.8 %",
    "publisher": "INNIO Jenbacher",
    "state": {
     "is": "final",
     "date": "2026-12-24",
-    "what": "The best case of a table for several versions and fuels, with an allowance of 5% on the fuel used.",
+    "what": "Upper limits for each of several versions and fuels, at full load, with a tolerance of +5% on energy input.",
     "url": "https://www.jenbacher.com/en/gas-engines/type-6",
-    "said": "Energy input is according to DIN ISO 3046 and DIN 6271, respectively, with a tolerance of + 5%.",
+    "said": "Energy input is according to DIN ISO 3046 and DIN 6271, respectively, with a tolerance of + 5%. All data according to full load and subject to technical development and modification. ... Base for biogas and sewage gas versions",
     "publisher": "INNIO Jenbacher"
    }
   },
@@ -461,19 +461,19 @@
   },
   {
    "gap": "",
-   "date": "2026-06-10",
+   "date": "2026-06-09",
    "what": "ERock told investors that its small gas generators can run without a break at full capacity with 99.999% reliability, and that larger engines and small turbines often need more spare machines to match that at a datacenter.",
    "kind": "record or published count",
    "parties": "ERock",
    "law": false,
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
-   "title": "ERock prospectus, Form 424B4, 10 June 2026",
+   "title": "ERock prospectus, Form 424B4, 9 June 2026",
    "said": "are capable of continuously operating at their designed capacity with 99.999% reliability. ... Larger engines typically require greater oversizing for N+1 reliability ... Such turbines also often require greater equipment redundancy to achieve comparable availability for large data-center and other mission-critical customers.",
    "publisher": "ERock",
    "state": {
     "is": "final",
-    "date": "2026-06-10",
+    "date": "2026-06-09",
     "what": "The maker's claim about its own machines and its rivals'; for McCloud it gives 366 MW from 163 of its generators and calls the plant one that can be serviced while it runs.",
     "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
     "said": "to provide 366 MW of onsite generating capacity (the \"McCloud Generation Facility\") ... The McCloud Generation Facility will comprise 163 modular RockBlocks with an initial commercial operation date targeted for mid-2027 to provide multiple years of concurrently maintainable, high reliability bridge power",
@@ -483,7 +483,7 @@
   {
    "gap": "",
    "date": "2026-02-06",
-   "what": "Meta stands behind the buyer of Williams' Aquila plant: the contract filed in Utah names a parent guaranty of 8 October 2025 with Meta Platforms as guarantor, and one by Williams for the seller.",
+   "what": "The contract for Williams' Aquila plant filed in Utah names a parent guaranty of 8 October 2025, given with the original contract, with Meta Platforms as guarantor for the buyer, and one of 9 October 2025 by Williams for the seller; the filed copy does not show how much they cover.",
    "kind": "agreement with a buyer or a supplier",
    "parties": "Meta Platforms; Williams",
    "law": false,
@@ -495,9 +495,9 @@
    "state": {
     "is": "still open",
     "date": "2026-02-06",
-    "what": "Credit support may be cash, a letter of credit or a guaranty.",
+    "what": "Credit support may be a letter of credit or a guaranty, or, from the buyer only, cash.",
     "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
-    "said": "\"Credit Support\" means Cash, a Letter of Credit, or a Guaranty",
+    "said": "\"Credit Support\" means Cash, a Letter of Credit, or a Guaranty; provided, that Seller shall not be permitted to use Cash as a form of Credit Support.",
     "publisher": "Public Service Commission of Utah"
    }
   },
@@ -594,7 +594,7 @@
   {
    "gap": "Solaris showed the loan on its Stateline plant, a USD 550 million facility",
    "date": "2025-05-23",
-   "what": "Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.",
+   "what": "Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, subject to a one-time adjustment to market rates on that day, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.",
    "kind": "private round or project finance",
    "parties": "Solaris Energy Infrastructure; Stateline Power; Stonebriar Commercial Finance",
    "law": false,
@@ -684,12 +684,12 @@
    "law": false,
    "rank": 1,
    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
-   "title": "ERock prospectus, Form 424B4, 10 June 2026",
+   "title": "ERock prospectus, Form 424B4, 9 June 2026",
    "said": "The 2025 Term Loan has a maturity date of November 29, 2030. Interest on the 2025 Term Loan is payable monthly and accrues at a rate equal to the greater of (i) the prime rate plus 2.25% and (ii) 9.50% ... On December 22, 2025, we entered into a loan and security agreement (the \"2025 Credit Agreement\"), which provides for a senior secured term loan in the initial principal amount of $30.0 million",
    "publisher": "ERock",
    "state": {
     "is": "followed",
-    "date": "2026-06-10",
+    "date": "2026-06-09",
     "what": "The prospectus planned to repay it from the share sale, with a fee of USD 3.0 million.",
     "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
     "said": "to repay approximately $30.0 million of the outstanding indebtedness under the 2025 Term Loan and a $3.0 million prepayment fee.",

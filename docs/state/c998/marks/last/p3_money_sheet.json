@@ -1,0 +1,71 @@
+{
+ "part": "p3_money",
+ "cells": [
+  {
+   "id": "e8.state",
+   "claim": "the event \"The U.S. energy statistics agency put a new 211 MW aeroderivative gas turbine plant at USD 2,275 a kilowatt, USD 5.97 a megawatt-hour of variable upkeep, USD 9.99 a kilowatt a year of fixed upkeep and 9,447 Btu a kilowatt-hour, in dollars of 2025.\" is done, and nothing later changed it: The cost is an overnight cost: it leaves out interest during building and any regional factor.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+   "said": "d Overnight capital cost includes contingency factors and excludes regional multipliers (except as noted for wind and solar PV) and learning effects. Interest charges are also excluded."
+  },
+  {
+   "id": "e9",
+   "claim": "on 2023-03: The U.S. energy statistics agency, in its 2023 edition, put a new 21 MW internal combustion engine plant at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf",
+   "said": "Annual Energy Outlook 2023 ... available Size time (2022$/ optimism costd,e (2022$/ (2022$/ Heat rateg ... Internal combustion engine 2024 21 2 $2,240 1.00 $2,240 $6.40 $39.57 8,295 ... Data source: Sargent & Lundy, Cost and Performance Estimates for New Utility-Scale Electric Power Generating Technologies, December 2019"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The U.S. energy statistics agency, in its 2023 edition, put a new 21 MW internal combustion engine plant at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.\" is done, and nothing later changed it: The study by Sargent & Lundy behind the row has the plant burn natural gas, in four engines of 5.6 MW, and counts its 8,295 Btu on the higher heating value.",
+   "url": "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_AEO2020.pdf",
+   "said": "This case is a reciprocating internal combustion engine (RICE) power plant based on four large-scale natural-gas-fired engines. Each engine is rated nominally at 5.6 MW with a net capacity of 21.4 MW. ... Fuel Type Natural Gas Units Plant Characteristics Net Plant Capacity (60 deg F, 60% RH) MW 21.4 Net Plant Heat Rate, HHV Basis Btu/kWh 8295"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-12-24: Jenbacher lists its Type 6 gas engines at full load at up to 4,477 kW and up to 46.8% electrical efficiency at 60 Hz, the American grid's frequency, and at up to 4,499 kW and 47.1% at 50 Hz.",
+   "url": "https://www.jenbacher.com/en/gas-engines/type-6",
+   "said": "All data according to full load and subject to technical development and modification. ... 50 Hz 60 Hz ... Electrical Output up to 4,499 kW Thermal Output up to 4,706 kW Voltage 400V, 6.3kV, 10.5kV Electrical Efficiency up to 47.1 % ... Electrical Output up to 4,477 kW Thermal Output up to 4,706 kW Voltage 480V - 13.8kV Electrical Efficiency up to 46.8 %"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Jenbacher lists its Type 6 gas engines at full load at up to 4,477 kW and up to 46.8% electrical efficiency at 60 Hz, the American grid's frequency, and at up to 4,499 kW and 47.1% at 50 Hz.\" is done, and nothing later changed it: Upper limits for each of several versions and fuels, at full load, with a tolerance of +5% on energy input.",
+   "url": "https://www.jenbacher.com/en/gas-engines/type-6",
+   "said": "Energy input is according to DIN ISO 3046 and DIN 6271, respectively, with a tolerance of + 5%. All data according to full load and subject to technical development and modification. ... Base for biogas and sewage gas versions"
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-06-09: ERock told investors that its small gas generators can run without a break at full capacity with 99.999% reliability, and that larger engines and small turbines often need more spare machines to match that at a datacenter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "are capable of continuously operating at their designed capacity with 99.999% reliability. ... Larger engines typically require greater oversizing for N+1 reliability ... Such turbines also often require greater equipment redundancy to achieve comparable availability for large data-center and other mission-critical customers."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-02-06: The contract for Williams' Aquila plant filed in Utah names a parent guaranty of 8 October 2025, given with the original contract, with Meta Platforms as guarantor for the buyer, and one of 9 October 2025 by Williams for the seller; the filed copy does not show how much they cover.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "dated as of February 6, 2026 ... \"Existing Buyer Guaranty\" means that certain Parent Guaranty dated October 8, 2025, with Meta Platforms, Inc., as Guarantor, issued in connection with the Original PPA. ... \"Existing Seller Guaranty\" means that certain Parent Guaranty dated October 9, 2025, with The Williams Companies, Inc., as Guarantor"
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"The contract for Williams' Aquila plant filed in Utah names a parent guaranty of 8 October 2025, given with the original contract, with Meta Platforms as guarantor for the buyer, and one of 9 October 2025 by Williams for the seller; the filed copy does not show how much they cover.\" is still open as of 2026-02-06: Credit support may be a letter of credit or a guaranty, or, from the buyer only, cash.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "\"Credit Support\" means Cash, a Letter of Credit, or a Guaranty; provided, that Seller shall not be permitted to use Cash as a form of Credit Support."
+  },
+  {
+   "id": "e25",
+   "claim": "on 2025-05-23: Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, subject to a one-time adjustment to market rates on that day, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "On May 23, 2025, Stateline entered into a Loan and Security Agreement (the \"Stateline Term Loan\") with Stonebriar Commercial Finance LLC ... equal to the lesser of $550.0 million or 80% of the total cost of the equipment collateral ... the advance bears interest at a fixed rate of 9.85% per annum, subject to a one-time adjustment based on market rates at that date, and is repaid over a 72-month term, with 80% amortized in equal monthly installments and the remaining 20% due as a balloon payment at maturity. The Stateline Term Loan is secured solely by Stateline's equipment collateral and related contracts and is non-recourse to the Company."
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, subject to a one-time adjustment to market rates on that day, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.\" was followed on 2026-09-30: USD 408.2 million was drawn at 30 September 2026; from the first quarter of 2027 the venture must earn at least 1.35 times its fixed charges.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "beginning in the quarter ending March 31, 2027, requires Stateline to maintain a fixed charge coverage ratio of at least 1.35 to 1.00 ... As of September 30, 2026, outstanding advances totaled $408.2 million"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"ERock took a secured loan of USD 30.0 million, due on 29 November 2030, at the prime rate plus 2.25% or 9.50%, whichever is greater.\" was followed on 2026-06-09: The prospectus planned to repay it from the share sale, with a fee of USD 3.0 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "to repay approximately $30.0 million of the outstanding indebtedness under the 2025 Term Loan and a $3.0 million prepayment fee."
+  }
+ ]
+}
