@@ -33,12 +33,13 @@ class TheFactsLineWraps(unittest.TestCase):
         self.assertIn("[overflow-wrap:anywhere]", cls.group(1).split(), "a table name or a file path in mono is one word: without this the page is wider than a 360 px phone")
 
     def test_the_line_still_holds_the_names_that_were_too_wide(self):
-        # what made the page wide: the tables and the page files, each in mono, inside the line of facts
+        # what made the page wide: the tables (and, until session 30069, the page files), each in mono, inside the line of facts
         text = src()
         at = text.index("data-set-facts={s.slug}")
         line = text[at:text.index("</div>", at)]
         self.assertIn('className="font-mono">{t}</Link>', line)
-        self.assertIn('<span className="font-mono">site/data/{f}</span>', line)
+        # session 30069: the page files' paths are no longer told on the page (tests/test_session30069_learn_words.py)
+        self.assertNotIn("site/data/", line)
 
 
 if __name__ == "__main__":
