@@ -53,7 +53,7 @@ export const lead = (() => {
 })();
 
 // ---- the board
-const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "low-carbon standard, weekly" };
+const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "low-carbon standard, weekly", "3-2-1 crack spread, Gulf Coast": "3-2-1 crack, Gulf Coast", "ERCOT hub average, day-ahead": "ERCOT average, day-ahead" };
 export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late));   // a late price does not lead
 export type Row = (typeof board14)[number];
 /** The board's largest move over a week, in percent, among the daily figures that are neither power nor late. */
@@ -73,13 +73,13 @@ export type Year = (typeof years)[number];
 /** The three hubs, the one with the most hours below zero first: the feature's headline is about it. */
 export const cheapFirst = [...years].sort((a, b) => b.below - a.below);
 
-// ---- one day's generation, by source, in the order it is stacked
+// ---- one day's generation, by source, in the order it is stacked: the steady ones first, so wind has a flat base and gas shows the sun's dent
 const g = home.day.by as Record<string, (number | null)[]>;
 const add = (...k: string[]) => home.day.hours.map((_, h) => k.reduce((a, x) => a + (g[x]?.[h] ?? 0), 0));
 export const mix = (() => {
   const named = [
-    { id: "nuclear", name: "Nuclear", mw: add("nuclear") }, { id: "coal", name: "Coal", mw: add("coal") }, { id: "gas", name: "Natural gas", mw: add("natural_gas") },
-    { id: "hydro", name: "Water", mw: add("hydro") }, { id: "wind", name: "Wind", mw: add("wind", "wind_with_battery") }, { id: "solar", name: "Sun", mw: add("solar", "solar_with_battery") },
+    { id: "nuclear", name: "Nuclear", mw: add("nuclear") }, { id: "wind", name: "Wind", mw: add("wind", "wind_with_battery") }, { id: "hydro", name: "Water", mw: add("hydro") },
+    { id: "coal", name: "Coal", mw: add("coal") }, { id: "gas", name: "Natural gas", mw: add("natural_gas") }, { id: "solar", name: "Sun", mw: add("solar", "solar_with_battery") },
   ];
   // what is left of EIA's own total: oil, geothermal, storage and what the authorities call "other"
   const total = add("mw"), rest = total.map((t, h) => t - named.reduce((a, s) => a + s.mw[h], 0));

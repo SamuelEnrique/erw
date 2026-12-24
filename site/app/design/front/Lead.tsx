@@ -8,9 +8,10 @@ import type { Link, Region } from "./facts";
 const W = 975, TOP = -14, H = 632, HOUR_MS = 420, GAP = 15, SPEED = 30;   // the map's own units; 0.42 s an hour; dots 15 units apart, 30 units a second
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const gw = (mw: number) => (Math.abs(mw) / 1000).toFixed(1);
-/** EIA's hour, told on the Eastern standard clock (five hours behind UTC; the week is in December). */
+const NY = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", timeZoneName: "longOffset" });
+/** EIA's hour, told on New York's clock, summer or winter. */
 function clock(iso: string) {
-  const d = new Date(Date.parse(iso) - 5 * 3600e3), h = d.getUTCHours();
+  const t = new Date(iso), off = Number(/GMT([+-]\d\d)/.exec(NY.formatToParts(t).find((p) => p.type === "timeZoneName")!.value)?.[1] ?? -5), d = new Date(t.getTime() + off * 3600e3), h = d.getUTCHours();
   return { day: `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}`, hour: `${h % 12 === 0 ? 12 : h % 12} ${h < 12 ? "am" : "pm"}`, h };
 }
 // where a region's name stands beside its mark: the side with room
@@ -69,7 +70,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     const size = () => { const b = c.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); c.width = Math.round(b.width * k); c.height = Math.round(b.height * k); };
     const draw = (now: number) => {
       const dt = last ? Math.min(80, now - last) : 0; last = now;
-      if (play.current) { let p = pos.current + dt / HOUR_MS; if (p >= n - 1) p = 0; place(p); }
+      if (play.current && !lit.current) { let p = pos.current + dt / HOUR_MS; if (p >= n - 1) p = 0; place(p); }
       const s = c.width / W, i0 = Math.floor(pos.current), i1 = Math.min(n - 1, i0 + 1), f = pos.current - i0, small = c.getBoundingClientRect().width < 560 ? 1.7 : 1;
       g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.width, c.height); g.setTransform(s, 0, 0, s, 0, -TOP * s);
       links.forEach((l, i) => {
@@ -126,7 +127,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         </button></div>
       </figcaption>
       <div className="f-map">
-        <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of the thirteen EIA regions of the Lower 48 and the power crossing between them, ${c.day}, ${c.hour} Eastern`}>
+        <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of EIA's ${regions.length} regions of the Lower 48 and the power crossing between them, ${c.day}, ${c.hour} Eastern`}>
           <path d={states} className="m-states" /><path d={outline} className="m-outline" />
           {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 40 ? null : <path key={`${l.a}${l.b}`} d={arcs[i].d} className={isFirst(l) ? "m-arc m-first" : l.abroad ? "m-arc m-abroad" : "m-arc"} style={{ strokeWidth: width(v), opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }} />; })}
         </svg>
@@ -134,31 +135,31 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         <svg viewBox={`0 ${TOP} ${W} ${H}`} aria-hidden="true" className="f-marks" onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }}>
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={() => setOn({ l: i })} onPointerDown={() => setOn({ l: i })} />)}
           {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 250 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
-          {(() => { const i = links.findIndex(isFirst), a = arcs[i], k = 2 * Math.floor(a.len * 0.5), v = links[i].mw.reduce<number>((s, q) => s + Math.abs(q ?? 0), 0) / n; return <text x={a.pts[k] - 22} y={a.pts[k + 1] + 34} textAnchor="end" className="m-say">{gw(v)} GW on average</text>; })()}
-          <g className="m-key" transform="translate(6 492)">
+          {(() => { const i = links.findIndex(isFirst), a = arcs[i], k = 2 * Math.floor(a.len * 0.5), v = links[i].mw[h] ?? 0; return <text x={a.pts[k] - 26} y={a.pts[k + 1] + 36} textAnchor="end" className="m-say">{gw(v)} GW</text>; })()}
+          <g className="m-key" transform="translate(6 488)">
             <text y="0">Gigawatts crossing</text>
-            {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="24">{v / 1000}</text></g>)}
-            <text y="70">Net, in or out</text>
-            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="90" r={rad} />; })}
-            {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="117" className="k-n">{v / 1000}</text>)}
+            {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="27">{v / 1000}</text></g>)}
+            <text y="73">Net, in or out</text>
+            {KEY_MW.map((v, i) => { const rad = 4 + Math.sqrt(v / 1000) * 4.2; return <circle key={v} cx={20 + i * 58} cy="94" r={rad} />; })}
+            {KEY_MW.map((v, i) => <text key={v} x={20 + i * 58} y="122" className="k-n">{v / 1000}</text>)}
           </g>
           {regions.map((r) => { const v = r.net[h], rad = 4 + Math.sqrt(Math.abs(v) / 1000) * 4.2; return <circle key={r.id} cx={r.x} cy={r.y} r={rad} className={Math.abs(v) < 50 ? "m-even" : v >= 0 ? "m-gives" : "m-takes"} />; })}
         </svg>
         {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(r.net[h]) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => setOn(null)} aria-label={`${r.name}: open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
         {!note && <p className="f-hint"><b>{idle.head}</b>{idle.lines.map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em></p>}
-        {note && <p className={`f-tip${note.x > W * 0.62 ? " t-left" : ""}${note.y < 170 ? " t-under" : ""}`} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} role="status"><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}</p>}
+        {note && <p className={`f-tip${note.x > W * 0.62 ? " t-left" : ""}${note.y < 170 ? " t-under" : ""}`} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} role={playing ? undefined : "status"}><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}</p>}
       </div>
       <ul className="f-key">
-        <li><i className="k-gives" />Sends out more than it takes in</li>
-        <li><i className="k-takes" />Takes in more than it sends out</li>
+        <li><i className="k-gives" />Sends out more</li>
+        <li><i className="k-takes" />Takes in more</li>
         <li><i className="k-even" />In balance</li>
-        <li>{dots("#F39A1F")}The week&rsquo;s largest exchange</li>
+        <li>{dots("#F39A1F")}Largest exchange of the week</li>
         <li>{dots("#6FB1C9")}Canada and Mexico</li>
         <li className="k-small">Wider line, more power crossing. Larger mark, more net.</li>
       </ul>
       <div className="f-scrub">
         <div className="f-demand">
-          <p><b>{Math.round(demand[h] / 1000)} GW</b> in use across the Lower&nbsp;48<span>The week ran from {Math.round(Math.min(...demand) / 1000)} to {Math.round(Math.max(...demand) / 1000)}</span></p>
+          <p><b>{Math.round(demand[h] / 1000)} GW</b> in use across the Lower&nbsp;48<span>Low {Math.round(Math.min(...demand) / 1000)}, high {Math.round(Math.max(...demand) / 1000)}. The line starts at {lo / 1000}, not zero</span></p>
           <div ref={track} className="f-track" role="slider" tabIndex={0} aria-label="Hour of the week" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={h} aria-valuetext={`${c.day}, ${c.hour} Eastern: ${Math.round(demand[h] / 1000)} gigawatts in use`}
             onPointerDown={(e) => { drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); at(e); }} onPointerMove={(e) => { if (drag.current) at(e); }} onPointerUp={() => { drag.current = false; }} onPointerCancel={() => { drag.current = false; }}>
             <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">

@@ -53,7 +53,7 @@ export function YearStrips({ years }: { years: Year[] }) {
   );
 }
 
-const FILL: Record<string, string> = { nuclear: "#620059", coal: "#2E2D29", gas: "#C9B48A", hydro: "#3F7C93", wind: "#6FB1C9", solar: "#E98300", other: "#D9D3C5" };
+const FILL: Record<string, string> = { nuclear: "#620059", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#5C5850", gas: "#B3AC9E", solar: "#F4C542", other: "#E4DFD3" };
 export function OneDay({ mix }: { mix: Mix }) {
   const [at, setAt] = useState<number | null>(null);
   const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0)), top = Math.ceil(Math.max(...tot) / 2e4) * 2e4;

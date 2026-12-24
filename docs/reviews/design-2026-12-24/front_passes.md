@@ -89,3 +89,33 @@ phone's strip has its rows and its promise back; wind and water have their own b
 
 Not taken: taking the late prices off the board (the chain asks for each row's date, and window 1 has the row about the two feeds); dropping the mascot.
 Read and set aside: the "1 Issue" badge in the mouse pictures is React's development mode meeting the site's own security policy, no fault of the page.
+
+## Pass 4
+
+Before: `stills/p3_1440.jpg`, `stills/p3_390.jpg`. After: `stills/p4_1440.jpg`, `stills/p4_390.jpg`.
+
+From this pass on, the graphics editor and the venture partner were told that the two late feeds are with window 1 and to spend no item on them. Their
+verdicts from here are therefore easier than pass 3's: the editor's "No" there was for the late prices, and that reason still stands until the feeds are mended.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | "In a week" with no word of which week; an average printed on a line that moves by the hour; one palette with two meanings in neighboring charts | No, for the undated weeks |
+| Venture partner | No reason to care at the top; the datacenter figure is buried; the index's figures do not explain the tools | Yes, to an energy partner |
+| Designer | The index is a filled template; the mascot floats in an empty corner; three kinds of numeral in one price cell | (not asked) |
+| Impeccable critique | The index does not say what a tool does; the map changes while it is being read; the map's key is under 10 pixels. 25 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+Mended:
+
+1. **The index says what each tool does**, in a line drawn from the site's own list (`site/lib/pages.ts`), with one figure and its date under it as
+   evidence. All four readers named this, and pass 3's leaders, which I had thought the answer, are gone.
+2. **Every price has its day beside it, and its move in percent**, so gasoline and Brent can be compared. The end dots stand in one column, the cell's
+   figures are one face, and only one cell is open at a time.
+3. **The charts no longer mislead.** The map prints the hour's own figure and holds the hour while a region is read. In the day's generation wind and
+   water stand on nuclear's flat base, and gas shows the dent the sun makes. Fuels have their own colors, so orange, sand and black now mean a price only.
+
+Also: the map's key is half as large again and fits one line; the demand line says it does not start at zero; the clock follows New York in summer too;
+the price key is six equal steps; the mascot stands under the confession; "thirteen", "2019" and "2024" are computed.
+
+Departure from the spec: the fuels use greys and a yellow that the spec's palette does not have, since sand, orange and ink are the price scale beside them.
+Not taken: small charts per fuel in place of the stack (the spec asks for stacked areas beside a table).
