@@ -11,6 +11,8 @@ import { type Leg, Gap, Years } from "./Drawings";
 import { Split, T, curlyAll, shown } from "./Rows";
 import { Steps } from "./Teasers";
 import { OneCompany, costPair, early } from "./geo/Pages";
+import { TermsOf, type TermsWords } from "./geo/Terms";
+import geoData from "@/data/thesis/next-generation-geothermal.data.json";
 import kept from "@/data/thesis/us-lng-export-terminals.json";
 import sampleWords from "@/data/thesis/us-lng-export-terminals.pages.json";
 import words from "@/data/thesis/landing.json";
@@ -91,7 +93,7 @@ export function Landing({ children }: { children: ReactNode }) {
           <Tale wide={4} to={to("unit")} name={name.unit} head={c.unit.head} unit={c.unit.unit} src={s.unit.years.source}><Years {...s.unit.years.v} words={s.unit.years} /></Tale>
           <Tale wide={4} to={to("companies")} name={name.companies} head={s.companies.head} unit={c.companies.unit} src={s.companies.strip.source}><Split name="tale companies" parts={s.companies.strip.parts} base={SAMPLE} within /></Tale>
           <Tale wide={4} to={to("unknown")} name={name.unknown} head={s.unknown.head}><ul className="due">{s.unknown.calendar.of.filter((q) => c.unknown.first.includes(q.when)).map((q) => <li key={q.text}><b>{q.when}</b><T s={q.text} base={SAMPLE} /></li>)}</ul><p className="note" style={{ marginTop: 10 }}><Link href={to("unknown")}>{c.unknown.rest}</Link></p></Tale>
-          <Tale wide={12} to={to("believe")} name={name.believe} head={s.believe.head}><ol className="six three">{s.believe.of.map((q, i) => ({ ...q, i })).filter((q) => c.believe.show.includes(q.i)).sort((q, z) => c.believe.show.indexOf(q.i) - c.believe.show.indexOf(z.i)).map(({ i, ...q }) => <li key={q.claim}><p className="claim">{q.claim}</p><dl><div><dt>{c.believe.for}</dt><dd><T s={q.for[0]} base={SAMPLE} /></dd></div><div><dt>{c.believe.against}</dt><dd><T s={q.against[c.believe.which[i]]} base={SAMPLE} /></dd></div><div><dt>{c.believe.due}</dt><dd><T s={q.due} base={SAMPLE} /></dd></div></dl></li>)}</ol><p className="note" style={{ marginTop: 8 }}><Link href={to("believe")}>{c.believe.rest}</Link></p></Tale>
+          <Tale wide={12} to={to("believe")} name={name.believe} head={s.believe.head}><ol className="six three">{s.believe.of.map((q, i) => ({ ...q, i })).filter((q) => c.believe.show.includes(q.i)).sort((q, z) => c.believe.show.indexOf(q.i) - c.believe.show.indexOf(z.i)).map(({ i, ...q }) => <li key={q.claim}><p className="claim">{q.claim}</p><dl><div><dt>{c.believe.for}</dt><dd><T s={q.for[0]} base={SAMPLE} /></dd></div><div><dt>{c.believe.against}</dt><dd><T s={q.against[c.believe.which[i]]} base={SAMPLE} /></dd></div><div><dt>{c.believe.due}</dt><dd><T s={q.due[0].toUpperCase() + q.due.slice(1)} base={SAMPLE} /></dd></div></dl></li>)}</ol><p className="note" style={{ marginTop: 8 }}><Link href={to("believe")}>{c.believe.rest}</Link></p></Tale>
         </div>
       </section>
       <section className="band flagged" aria-label={g.title}>
@@ -103,9 +105,11 @@ export function Landing({ children }: { children: ReactNode }) {
               <p className="fourteen" role="img" aria-label={x.fourteen}>{Array.from({ length: early(g)[0] }, (_, i) => <i key={i} data-on={i < early(g)[1] ? 1 : undefined} />)}</p><p className="plate-src"><T keep s={x.sources.first} base={SECOND} /></p></article>
             <article className="tale plain-tale"><p className="its-name"><Link href={geo("cost")}>{x.names.cost}</Link></p><h3><Link href={geo("cost")}>{g.cost.head}</Link></h3>
               <div className="pair">{costPair().map((v, i) => <div key={v}><p>{x.pair[i]}<span className="fig">{v.toLocaleString("en-US")}</span></p><div style={{ width: `${(100 * v) / Math.max(...costPair())}%` }} data-c={i ? "pale" : "red"} /></div>)}</div><p className="plate-src"><T keep s={x.sources.cost} base={SECOND} /></p></article>
-            <p style={{ marginTop: 4 }}><Link href={SECOND} className="open second">{x.open}</Link></p>
           </div>
         </div>
+        <article className="tale plain-tale try-it"><p className="its-name"><Link href={geo("return")}>{x.names.return}</Link></p><h3><Link href={geo("return")}>{g.return.head}</Link></h3><p className="body">{x.try}</p>
+          <TermsOf slim words={g.return.terms.words as TermsWords} loan={geoData.unit_cover[1].rate_percent} /><p className="plate-src"><T keep s={x.sources.return} base={SECOND} /></p></article>
+        <p style={{ marginTop: 18 }}><Link href={SECOND} className="open second">{x.open}</Link></p>
       </section>
       <section className="band" id="niches" aria-label={w.niches.kicker}>
         <div className="cols c-75" style={{ marginBottom: 22 }}><h2 className="head">{w.niches.head}</h2><p className="body beside">{w.niches.deck}</p></div>
