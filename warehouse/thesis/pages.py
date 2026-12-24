@@ -234,7 +234,9 @@ def never(url, paused=None):
 # ---------------------------------------------------------------------------------------------
 
 def robots_rules(text):
-    """(rules, crawl delay) of the groups that address all agents ("User-agent: *"). rules: [[allow, pattern]]."""
+    """(rules, crawl delay) of the groups that address all agents ("User-agent: *"). rules: [[allow, pattern]].
+    A crawl delay above the first user-agent line belongs to no group, so it is read as said to everyone (chain 997, session
+    41201); of two delays the longer one holds."""
     rules, delay, agents, in_rules = [], None, [], False
     for raw in (text or "").splitlines():
         line = raw.split("#", 1)[0].strip()
@@ -251,10 +253,10 @@ def robots_rules(text):
             if "*" in agents and v:               # an empty Disallow allows everything: no rule
                 rules.append([k == "allow", v])
         elif k == "crawl-delay":
-            in_rules = True
-            if "*" in agents:
+            in_rules = bool(agents)
+            if "*" in agents or not agents:
                 try:
-                    delay = float(v)
+                    delay = max(delay or 0.0, float(v))
                 except ValueError:
                     pass
     return rules, delay
