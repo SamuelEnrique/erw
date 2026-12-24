@@ -40,7 +40,7 @@ Files: `geothermal_thesis_v3.md` (19 pages, references with S, T and R ids, the 
 
 ## Checks, with results
 
-- Words before the references: 14,496 (limit 14,500), by `runs/c996/editor3/assemble3.py` and `check3.py`.
+- Words before the references: 14,496 at hand-over, 14,491 after the chart maker's six (limit 14,500), by `runs/c996/editor3/assemble3.py` and `check3.py`.
 - `sums.py --write`: exit 0, 48 files. Plain `sums.py`: exit 0, every worked figure printed. `assemble3.py`: exit 0, no id unresolved, no card over 140 words.
 - `check3.py`: exit 0. Ids cited and listed 153 and 153, R ids 21 and 21, both as lines 2 and 3 say; 48 data files load and every id in them resolves; 206 † figures in the body, all in the appendix; no em dash, no barred word, no figure of a barred grid; no reported figure outside a marked column, row or sentence; 19 pages, each with one "Data:" line; the table's 36 names, the map's 36, the 15 cards and 21 edge rows agree; the first tier's totals are those `sums.py` prints (43 rows; core 1,876.0; edge 334.9; all 2,210.9); the 14 † figures of page 1 all stand below.
 - Not checked by a script: that each sentence says what its cited row says. That rests on the editor's reading.
@@ -50,5 +50,10 @@ Files: `geothermal_thesis_v3.md` (19 pages, references with S, T and R ids, the 
 No lapse: no page on the web was opened in this run, by the reader or otherwise, and no search was made. The one added fact is a row of an ERW table (`v3_added.md`, A1).
 
 ## What only the press or a closed host tells, and what no page gives
+
+## After the chart maker (six places where a file and its page disagreed; 13:20 to 13:25 UTC, no web)
+- Files, all through `sums.py`, columns added and none renamed: `investors_multi` holds page 9's 16 rows in its order (`two_or_more_in_the_first_tier` yes for the headline's 12; `companies_with_the_reported_tier`, `added_by_report`, `reported_sources`, `oil_and_gas_name`); `capital_category` gains `in_the_page_table` (12 yes, 4 no); `rounds_year` gains `first_tier_usd_million_to_three_decimals` (adds to 2,210.865) and `in_the_page_table` (no for 2012 and 2016); `wells_tests` gains `one_of_the_five_flow_tests`; `tools_wells` gains `rating_the_headline_reads_c` (210 to 800 for the four tools); `additions_annual` gains `under_contract_to_named_buyers_mw` (1,204 on every row) and `under_contract_sources`.
+- The page: page 7 names the four rows outside its table, page 8 says two rounds of 2012 and 2016 are in the file only and labels its last row "rows rounded apart"; to pay for the words, Coso's financing agreement of 2020 left page 15. The 16 figure lines are kept exactly. Words: 14,491.
+- Rerun: `sums.py --write` exit 0, plain `sums.py` exit 0, `assemble3.py` exit 0, `check3.py` exit 0 (FAILS 0), no em dash in 52 files. `figures.py` was not run or changed: its check of 12 rows in `investors_multi` must now read the new column.
 
 Only the press (marked reported): the names, leads and investors of Quaise's rounds; the investors of Hephae's, GA Drilling's, TerraFerno's and TerraWave's; the leads of Fervo's rounds before its Series E; Sage's Series A; two rounds of XGS Energy; Critical Energy's raise; all of Endurance Energy; Fervo's first day of trading. Mazama's and Critical Energy's earlier rounds are on papers closed to our reader, and are named without a figure. No page gives: a reservoir's output over years, a contract's price, a private round's valuation, what has been spent on the megawatts under construction, Fervo's measured output after December 2025.

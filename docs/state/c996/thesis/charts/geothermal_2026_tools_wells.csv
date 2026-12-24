@@ -1,15 +1,16 @@
+# rating_the_headline_reads_c, for a tool only: the temperature its page names for work in a hot well today, from which the headline of page 11 takes 210 to 800 C. Hephae: its tools work above 210 C (300 C is a roadmap); TerraFerno: the hotter of its two designs; 400C Energy: rated to 600 C; Ozark: the upper limit of its range, whose lower limit of -180 C is a cold rating and not one against a well.
 # Well temperatures of the developers (kind = well) against the temperature ratings toolmakers give (kind = tool), in degrees Celsius, wells coolest first.
 # Fahrenheit figures are converted here: (F - 32) x 5 / 9. A tool with no rating on a page read is left out: GA Drilling (NexTitan); GTO Technologies (frac sleeves); Eden GeoPower (electrical stimulation); TerraWave Energy (laser drilling); Teverra.
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-kind,company_or_site,item,temperature_low_c,temperature_high_c,as_the_page_gives_it,depth_feet,days_to_drill,source
-well,Utah FORGE,the federal test site's circulation test of 2024,196,196,385 F (196 C),8559,,"S316, S317"
-well,Fervo Energy,"Project Red, Nevada",177,177,about 350 F,7500,71 and 58,"S201, S323"
-well,Fervo Energy,"Cape Station, Phase I",204,204,about 400 F,9000,"35, then under 20","S201, S323"
-well,GreenFire Energy,"Sierra Army Depot, to be drilled",204,204,target 204 C,,,S217
-well,Fervo Energy,"Sawtooth 7, its newest design",238,238,460 F,19500,21,S38
-well,Quaise Energy,"Project Obsidian, Oregon, drilling",265,365,265 to 365 C at the bottom of the hole,,,"S217, S220"
-well,Mazama Energy,"Newberry, Oregon",331,400,629 F (331 C) reached; target 750 F (400 C),10350,15,S216
-tool,Hephae Energy Technology,measurement while drilling,210,300,works above 210 C; roadmap toward 300 C,,,S241
-tool,TerraFerno,completion and production tools,300,500,designed for 300 C and 500 C,,,S310
-tool,400C Energy,"calidus, a fracturing system",600,600,rated to 600 C,,,S261
-tool,Ozark Integrated Circuits,XNode electronics,-180,800,from -180 to 800 C,,,S256
+kind,company_or_site,item,temperature_low_c,temperature_high_c,as_the_page_gives_it,depth_feet,days_to_drill,source,rating_the_headline_reads_c
+well,Utah FORGE,the federal test site's circulation test of 2024,196,196,385 F (196 C),8559,,"S316, S317",
+well,Fervo Energy,"Project Red, Nevada",177,177,about 350 F,7500,71 and 58,"S201, S323",
+well,Fervo Energy,"Cape Station, Phase I",204,204,about 400 F,9000,"35, then under 20","S201, S323",
+well,GreenFire Energy,"Sierra Army Depot, to be drilled",204,204,target 204 C,,,S217,
+well,Fervo Energy,"Sawtooth 7, its newest design",238,238,460 F,19500,21,S38,
+well,Quaise Energy,"Project Obsidian, Oregon, drilling",265,365,265 to 365 C at the bottom of the hole,,,"S217, S220",
+well,Mazama Energy,"Newberry, Oregon",331,400,629 F (331 C) reached; target 750 F (400 C),10350,15,S216,
+tool,Hephae Energy Technology,measurement while drilling,210,300,works above 210 C; roadmap toward 300 C,,,S241,210
+tool,TerraFerno,completion and production tools,300,500,designed for 300 C and 500 C,,,S310,500
+tool,400C Energy,"calidus, a fracturing system",600,600,rated to 600 C,,,S261,600
+tool,Ozark Integrated Circuits,XNode electronics,-180,800,from -180 to 800 C,,,S256,800

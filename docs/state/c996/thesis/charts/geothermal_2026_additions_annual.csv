@@ -1,31 +1,32 @@
+# under_contract_to_named_buyers_mw is one sum and not a year's figure, the same on every row: the megawatts under contract to named buyers on 24 December 2026 (the rows of geothermal_2026_contracts_buyers.csv with in_niche_sum yes), which page 4's headline sets against the megawatts started in 2001 to 2025; under_contract_sources holds its source ids.
 # Geothermal generating units started in the United States by year, nameplate MW, 2001 to 2025, and the year under way.
 # Sources: ERW table geothermal_additions_annual (T1), built from EIA-860M; 2026 from eia860m_operating_generators (T4), the list as of November 2026.
 # https://www.eia.gov/electricity/data/eia860m/
 # Written 2026-12-24 by docs/state/c996/thesis/sums.py --write
-year,added_nameplate_mw,units,table
-2001,0.0,0,T1
-2002,7.3,2,T1
-2003,24.0,2,T1
-2004,0.0,0,T1
-2005,26.0,2,T1
-2006,52.5,5,T1
-2007,51.0,5,T1
-2008,64.0,4,T1
-2009,209.8,15,T1
-2010,23.5,2,T1
-2011,6.8,5,T1
-2012,206.0,13,T1
-2013,91.0,10,T1
-2014,20.0,1,T1
-2015,71.7,5,T1
-2016,0.0,0,T1
-2017,37.0,1,T1
-2018,161.2,11,T1
-2019,26.0,1,T1
-2020,47.6,3,T1
-2021,24.8,1,T1
-2022,134.3,9,T1
-2023,116.5,5,T1
-2024,29.2,2,T1
-2025,23.0,2,T1
-2026 to November,43.0,1,T4
+year,added_nameplate_mw,units,table,under_contract_to_named_buyers_mw,under_contract_sources
+2001,0.0,0,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2002,7.3,2,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2003,24.0,2,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2004,0.0,0,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2005,26.0,2,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2006,52.5,5,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2007,51.0,5,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2008,64.0,4,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2009,209.8,15,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2010,23.5,2,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2011,6.8,5,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2012,206.0,13,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2013,91.0,10,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2014,20.0,1,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2015,71.7,5,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2016,0.0,0,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2017,37.0,1,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2018,161.2,11,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2019,26.0,1,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2020,47.6,3,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2021,24.8,1,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2022,134.3,9,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2023,116.5,5,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2024,29.2,2,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2025,23.0,2,T1,1204,"S14, S42, S144, S201, S202, S220, S238"
+2026 to November,43.0,1,T4,1204,"S14, S42, S144, S201, S202, S220, S238"

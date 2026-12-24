@@ -903,10 +903,10 @@ def build():
     for y in sorted(years, key=lambda k: (k == "undated", k)):
         v = years[y]
         rows.append([y, round(v["usd"], 1), v["n"], round(v["fervo"], 1), round(v["usd"] - v["fervo"], 1),
-                     round(v["ve"], 1), round(v["fd"], 1), v["nosum"]])
+                     round(v["ve"], 1), round(v["fd"], 1), v["nosum"], round(v["usd"], 3)])
     write("rounds_year", ["year", "first_tier_usd_million", "rounds_and_offerings_counted", "of_which_fervo_usd_million",
                           "without_fervo_usd_million", "of_which_venture_equity", "of_which_form_d",
-                          "venture_rounds_with_no_usd_sum"], rows,
+                          "venture_rounds_with_no_usd_sum", "first_tier_usd_million_to_three_decimals"], rows,
           ["The first tier by year: venture equity rounds and Form D offerings with a sum in USD on an open page, each dollar once.",
            "The companies of the thesis; from geothermal_2026_rounds_class.csv. 'undated' holds rounds whose page gives a sum and no date; years before 2017 hold only rounds with no sum.",
            "A Form D is placed in the year of its first sale. Fervo Energy's Series B and Series C, which the prospectus's table does not date, are placed in 2021 and 2022 for the sums and first-sale dates of its two Form D filings (USD 26.3 million, S203; USD 138.2 million, S204); the rest of their carrying value stays undated. That reading is this thesis's, not the filings'."])
@@ -1043,8 +1043,13 @@ def build():
     geo = [r for r in t4 if r["energy_source"] == "GEO"]
     new26 = [r for r in geo if r["operating_year"] == "2026"]
     rows.append(["2026 to November", round(sum(float(r["nameplate_mw"]) for r in new26), 1), len(new26), "T4"])
-    write("additions_annual", ["year", "added_nameplate_mw", "units", "table"], rows,
-          ["Geothermal generating units started in the United States by year, nameplate MW, 2001 to 2025, and the year under way.",
+    con_mw = sum(c[2] for c in CONTRACTS if c[7] == "yes")
+    con_src = ", ".join(sorted(set(x.strip() for c in CONTRACTS if c[7] == "yes" for x in c[6].split(",")), key=lambda x: int(x[1:])))
+    assert con_mw == 1204, con_mw
+    rows = [r + [con_mw, con_src] for r in rows]
+    write("additions_annual", ["year", "added_nameplate_mw", "units", "table", "under_contract_to_named_buyers_mw", "under_contract_sources"], rows,
+          ["under_contract_to_named_buyers_mw is one sum and not a year's figure, the same on every row: the megawatts under contract to named buyers on 24 December 2026 (the rows of geothermal_2026_contracts_buyers.csv with in_niche_sum yes), which page 4's headline sets against the megawatts started in 2001 to 2025; under_contract_sources holds its source ids.",
+           "Geothermal generating units started in the United States by year, nameplate MW, 2001 to 2025, and the year under way.",
            "Sources: ERW table geothermal_additions_annual (T1), built from EIA-860M; 2026 from eia860m_operating_generators (T4), the list as of November 2026.",
            "https://www.eia.gov/electricity/data/eia860m/"])
     ops = collections.defaultdict(lambda: [0.0, 0])
@@ -1118,9 +1123,12 @@ def build():
           [list(w) for w in WELLS],
           ["Depth, temperature and drilling days that companies of the niche, the Department of Energy and the federal test site give for their wells.",
            "Each company figure is the company's own, on the page of its source id."])
-    write("wells_tests", ["site", "who_ran_and_reports_it", "when", "days", "flow", "temperature", "result", "source"],
-          [list(t) for t in TESTS],
-          ["Published flow tests of engineered geothermal wells in the United States: the federal test site in Utah and Fervo Energy's two projects.",
+    five = ["yes" if (t[4] and t[4] != "not given") else "no" for t in TESTS]
+    assert five.count("yes") == 5, five
+    write("wells_tests", ["site", "who_ran_and_reports_it", "when", "days", "flow", "temperature", "result", "source", "one_of_the_five_flow_tests"],
+          [list(t) + [f] for t, f in zip(TESTS, five)],
+          ["one_of_the_five_flow_tests is yes for the five rows whose page gives a flow, the five the headline of page 5 counts; it is no for the circulation test begun in August 2026, which has no result on its page, and for Project Red in operation, which is a plant running and not a test.",
+           "Published flow tests of engineered geothermal wells in the United States: the federal test site in Utah and Fervo Energy's two projects.",
            "Each row is what its page gives; the company's rows are its founders' own papers, not peer reviewed."])
     rows = []
     for name, when, price, carry, shares in FERVO_SERIES:
@@ -1146,9 +1154,10 @@ def build():
     write("fervo_stack", ["layer", "item", "usd_million", "where_it_stands", "source"], [list(x) for x in STACK],
           ["Fervo Energy's capital in one table: corporate equity by series, corporate debt, project equity, project debt, public money and the federal loan that is not closed.",
            "Carrying values are the prospectus's, net of issue costs. The federal loan is a conditional commitment and is not money raised."])
-    write("capital_category", ["category", "who", "usd_million", "date", "where_it_stands", "source", "in_niche_total"],
-          [list(c) for c in CAPITAL],
-          ["Money raised or committed in the twelve months from 24 December 2025 to 24 December 2026, by category.",
+    write("capital_category", ["category", "who", "usd_million", "date", "where_it_stands", "source", "in_niche_total", "in_the_page_table"],
+          [list(c) + ["yes" if (c[6] == "yes" or c[0].startswith("federal")) else "no"] for c in CAPITAL],
+          ["in_the_page_table is yes for the 12 rows of page 7's table: the rows in the total and the federal commitment; it is no for four rows the file holds beside them, which the page names in a sentence: the Department of Energy's selections, Controlled Thermal Resources' notes and the incumbent's two issues.",
+           "Money raised or committed in the twelve months from 24 December 2025 to 24 December 2026, by category.",
            "in_niche_total is yes for money raised or committed by one of the companies with a sum in USD on an open page; a commitment not closed, a selection and the incumbent's issues are shown and not added."])
     write("contracts_buyers", ["seller", "buyer", "mw", "term", "what_it_is", "where_it_stands", "source", "in_niche_sum"],
           [list(c) for c in CONTRACTS],
@@ -1329,7 +1338,7 @@ def sums(quiet=False):
     tools = [r for r in read("segments_year") if r["segment"] == TOOL][0]
     p("  toolmakers without Fervo's part of the whole", "%.1f%% of %.1f" % (100 * float(tools["usd_all_years"]) / (out["tier_total"] - out["tier_fervo"]), out["tier_total"] - out["tier_fervo"]))
 
-    inv = read("investors_multi")
+    inv = [r for r in read("investors_multi") if r.get("two_or_more_in_the_first_tier", "yes") == "yes"]
     p("investors and funders in two or more companies", len(inv))
     for r in inv:
         p("  " + r["investor"], "%s companies (%s by a round page, %s by its own list): %s" % (r["companies"], r["of_them_by_a_round_page"], r["of_them_by_its_own_list"], r["which_companies"]))
@@ -2068,13 +2077,52 @@ def build_v3():
            ["Quaise Energy with the toolmakers"] + [round(x, 1) for x in F["share_q"]],
            ["all three moved"] + [round(x, 1) for x in F["share_all3"]]],
           ["How far the developers' share and the toolmakers' share of the first tier move when three companies are put in their secondary box."])
+    # the investors' file holds what page 9's table holds: both tiers, the flag, and the names that reach two companies only by report
+    im = read("investors_multi")
+    ri = read("rounds_investor")
+    keys = list(im[0].keys())
+
+    def _ids(xs):
+        return sorted(set(x.strip() for v in xs for x in v.split(",") if x.strip()), key=lambda x: (x[0], int(x[1:])))
+
+    def _both(inv):
+        a, b = F["inv_first"].get(inv, set()), F["inv_both"][inv]
+        order = [r["company"] for r in ri if r["investor"] == inv]
+        added = [c for i, c in enumerate(order) if c in b - a and c not in order[:i]]
+        rids = _ids(r["source"] for r in ri if r["investor"] == inv and r["tier"] == "reported" and r["company"] in added)
+        return [len(b), "; ".join(added), ", ".join(rids), "yes" if inv in OILGAS else "no"]
+    im_rows = [[r[k] for k in keys] + ["yes"] + _both(r["investor"]) for r in im]
+    have = set(r["investor"] for r in im)
+    for inv in sorted(F["inv_both"]):
+        if inv in have or len(F["inv_both"][inv]) < 2:
+            continue
+        ls = [r for r in ri if r["investor"] == inv and r["tier"] == "first"]
+        cos = []
+        for l in ls:
+            if l["company"] not in cos:
+                cos.append(l["company"])
+        by_round = [c for c in cos if any(l["company"] == c and l["basis"] == "round page" for l in ls)]
+        k = KIND.get(inv, ("not stated on the pages read", ""))
+        im_rows.append([inv, len(cos), len(by_round), len(cos) - len(by_round), "; ".join(cos),
+                        "; ".join("%s %s (%s; %s)" % (l["company"], l["date"], l["class_or_what"], l["basis"]) for l in ls), k[0],
+                        ", ".join(_ids([l["source"] for l in ls] + ([k[1]] if k[1] else []))), "no"] + _both(inv))
+    im_rows.sort(key=lambda r: (-int(r[1]), -int(r[len(keys) + 1]), r[0]))
+    assert sum(1 for r in im_rows if r[len(keys)] == "yes") == len(im)
+    write("investors_multi", keys + ["two_or_more_in_the_first_tier", "companies_with_the_reported_tier", "added_by_report", "reported_sources", "oil_and_gas_name"], im_rows,
+          ["Investors and funders in two or more of the companies, in the order of page 9's table. companies, of_them_by_a_round_page, of_them_by_its_own_list, which_companies and which_rounds are the first tier alone: a round's page names the investor, or its own portfolio page (for a public funder its own list, or the company's filing) names the company.",
+           "two_or_more_in_the_first_tier is yes for the %d names the headline counts; it is no for the %d names that reach two companies only when what named papers reported is added." % (len(im), len(im_rows) - len(im)),
+           "companies_with_the_reported_tier, added_by_report and reported_sources (R ids) are the reported tier: not figures of the first tier, and nothing in the thesis is built on them.",
+           "oil_and_gas_name is yes for the names this thesis classes as oil and gas companies or their venture arms, as in geothermal_2026_rounds_investor.csv.",
+           "From geothermal_2026_rounds_investor.csv. A round on a closed host is not counted, so the list is a floor."])
     # the years, with the reported tier beside the first
     ry = read("rounds_year")
-    head = list(ry[0].keys()) + ["with_the_reported_tier_usd_million"]
-    write("rounds_year", head, [[r[k] for k in ry[0].keys()] + [round(F["years_rep"][r["year"]], 1)] for r in ry],
+    head = list(ry[0].keys()) + ["with_the_reported_tier_usd_million", "in_the_page_table"]
+    write("rounds_year", head, [[r[k] for k in ry[0].keys()] + [round(F["years_rep"][r["year"]], 1), "yes" if (r["year"] == "undated" or int(r["year"]) >= 2017) else "no"] for r in ry],
           ["The first tier by year, and the same with the reported tier: venture equity rounds and Form D offerings with a sum in USD, each dollar once.",
            "A Form D is placed in the year of its first sale. Fervo Energy's Series B and C are placed in 2021 and 2022 for the sums and first-sale dates of its two Form D filings (S203, S204); the rest of their carrying value is undated.",
-           "with_the_reported_tier adds what named papers reported (geothermal_2026_rounds_reported.csv): it is not a figure of the first tier and nothing in the thesis is built on it."])
+           "with_the_reported_tier adds what named papers reported (geothermal_2026_rounds_reported.csv): it is not a figure of the first tier and nothing in the thesis is built on it.",
+           "Rounding: each row of first_tier_usd_million is rounded apart, so the rows add to %.1f; first_tier_usd_million_to_three_decimals adds to %.3f, the total of %.1f." % (sum(float(r["first_tier_usd_million"]) for r in ry), sum(float(r["first_tier_usd_million_to_three_decimals"]) for r in ry), sum(float(r["first_tier_usd_million_to_three_decimals"]) for r in ry)),
+           "in_the_page_table is no for 2012 and 2016: each holds one venture round with no sum in USD and no money, and page 8's table starts at 2017 and counts the two in its last row."])
     st_rows = []
     order = ["seed", "Series A", "Series B", "Series C", "Series D and later", "not stated (Form D)", "not stated"]
     for s in order:
@@ -2135,9 +2183,11 @@ def build_v3():
           ["Companies whose first dated round or offering on a page open to the reader fell in 2020 to 2023: whether a later one followed, and after how many months.",
            "From geothermal_2026_rounds_class.csv, venture equity and Form D rows with a date; a round on a closed page is not seen."])
     # tools against wells
-    write("tools_wells", ["kind", "company_or_site", "item", "temperature_low_c", "temperature_high_c", "as_the_page_gives_it", "depth_feet", "days_to_drill", "source"],
-          [list(x) for x in TOOLS_WELLS],
-          ["Well temperatures of the developers (kind = well) against the temperature ratings toolmakers give (kind = tool), in degrees Celsius, wells coolest first.",
+    rated = {"Hephae Energy Technology": 210, "TerraFerno": 500, "400C Energy": 600, "Ozark Integrated Circuits": 800}
+    write("tools_wells", ["kind", "company_or_site", "item", "temperature_low_c", "temperature_high_c", "as_the_page_gives_it", "depth_feet", "days_to_drill", "source", "rating_the_headline_reads_c"],
+          [list(x) + [rated[x[1]] if x[0] == "tool" else ""] for x in TOOLS_WELLS],
+          ["rating_the_headline_reads_c, for a tool only: the temperature its page names for work in a hot well today, from which the headline of page 11 takes 210 to 800 C. Hephae: its tools work above 210 C (300 C is a roadmap); TerraFerno: the hotter of its two designs; 400C Energy: rated to 600 C; Ozark: the upper limit of its range, whose lower limit of -180 C is a cold rating and not one against a well.",
+           "Well temperatures of the developers (kind = well) against the temperature ratings toolmakers give (kind = tool), in degrees Celsius, wells coolest first.",
            "Fahrenheit figures are converted here: (F - 32) x 5 / 9. A tool with no rating on a page read is left out: " + "; ".join(NO_RATING) + "."])
     write("supplier_kinds", ["kind_of_supplier", "companies_of_the_thesis", "beliefs_it_rests_on", "what_fervos_filings_say_of_the_line", "who_a_second_customer_would_be"],
           [list(x) for x in SUPPLIER_KINDS],
