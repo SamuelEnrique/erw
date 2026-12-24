@@ -462,5 +462,39 @@
    "date": "2026-02-23",
    "event": "Owners planned to retire 6.4 GW of coal plants in 2026"
   }
+ ],
+ "aipower": [
+  {
+   "date": "2026-06-12",
+   "event": "SpaceX said the first 130 MW of COLOSSUS came online"
+  },
+  {
+   "date": "2026-11-23",
+   "event": "Applied Digital leased 150 MW of critical IT capacity"
+  },
+  {
+   "date": "2026-05-14",
+   "event": "Nebius agreed to pay up to USD 2.6 billion over 10 years"
+  },
+  {
+   "date": "2026-02",
+   "event": "Bloom lists the heat rate of its 325 kW Energy Server"
+  },
+  {
+   "date": "2026-07-13",
+   "event": "Williams sold 49% of its five power projects"
+  },
+  {
+   "date": "2026-10-28",
+   "event": "ProPetro said its on-site gas power costs about USD 1.4"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "Williams' five power projects add up to 2,588 MW"
+  },
+  {
+   "date": "2026-10-28",
+   "event": "GE Vernova said it sold several turbine slots for delivery in 2032"
+  }
  ]
 }
