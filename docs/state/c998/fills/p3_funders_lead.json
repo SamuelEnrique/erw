@@ -1,0 +1,122 @@
+{
+ "part": "p3_funders",
+ "cells": [
+  {
+   "id": "f1",
+   "investor": "CIV",
+   "company": "Giga Energy",
+   "round": "equity in a USD 465 million financing, 2026-12-09",
+   "part": "led (the equity)",
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "said": "The funding includes an equity round led by CIV"
+  },
+  {
+   "id": "f2",
+   "investor": "CIV",
+   "company": "AGent Energy",
+   "round": "Series Seed, 2026-08-13",
+   "part": "took part",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)"
+  },
+  {
+   "id": "f3",
+   "investor": "Magnetar",
+   "company": "Giga Energy",
+   "round": "equity in a USD 465 million financing, 2026-12-09",
+   "part": "took part",
+   "url": "https://www.gigaenergy.com/news/giga-energy-raises-465m",
+   "said": "with participation from Spark, Lowercarbon Capital, Westly Group, Magnetar Capital"
+  },
+  {
+   "id": "f4",
+   "investor": "Magnetar",
+   "company": "Torus",
+   "round": "USD 500 million of growth capital, 2026-11-11",
+   "part": "led",
+   "url": "https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry",
+   "said": "Torus announced $500 million in growth capital led by Magnetar"
+  },
+  {
+   "id": "f5",
+   "investor": "Zero Infinity Partners",
+   "company": "Branch Energy",
+   "round": "Series B, 2026-09-15",
+   "part": "took part",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital"
+  },
+  {
+   "id": "f6",
+   "investor": "Zero Infinity Partners",
+   "company": "AGent Energy",
+   "round": "Series Seed, 2026-08-13",
+   "part": "took part",
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "said": "with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)"
+  },
+  {
+   "id": "f7",
+   "investor": "Prelude Ventures",
+   "company": "Branch Energy",
+   "round": "Series B, 2026-09-15",
+   "part": "took part",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital"
+  },
+  {
+   "id": "f8",
+   "investor": "Prelude Ventures",
+   "company": "Form Energy",
+   "round": "Series F, 2024-10-09",
+   "part": "took part",
+   "url": "https://www.tpg.com/news-and-insights/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations",
+   "said": "Temasek, GIC, Prelude Ventures, Claure Group"
+  },
+  {
+   "id": "f9",
+   "investor": "Active Impact Investments",
+   "company": "Branch Energy",
+   "round": "Series B, 2026-09-15",
+   "part": "took part",
+   "url": "https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years",
+   "said": "with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital"
+  },
+  {
+   "id": "f10",
+   "investor": "Active Impact Investments",
+   "company": "ThinkLabs AI",
+   "round": "not said (list read 2026-12-24)",
+   "part": "backer, round not said",
+   "url": "https://www.activeimpactinvestments.com/portfolio",
+   "said": "thinklabs AI co-pilot for grid operators"
+  },
+  {
+   "id": "f11",
+   "investor": "Dream Ventures",
+   "company": "Mavria",
+   "round": "latest round, value USD 1 billion; its page gives no day",
+   "part": "took part",
+   "url": "https://mavria.com/introducing",
+   "said": "with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures"
+  },
+  {
+   "id": "f12",
+   "investor": "Dream Ventures",
+   "company": "Valar Atomics",
+   "round": "Series B, 2026-08-04",
+   "part": "took part",
+   "url": "https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia",
+   "said": "Sequoia was joined in this round by Apandion, Atreides Management, Conviction, Dream Ventures"
+  },
+  {
+   "id": "f13",
+   "investor": "Paradigm",
+   "company": "Mavria",
+   "round": "latest round, value USD 1 billion; its page gives no day",
+   "part": "led",
+   "url": "https://mavria.com/introducing",
+   "said": "Our latest round values Mavria at $1 billion and was led by Paradigm"
+  }
+ ]
+}

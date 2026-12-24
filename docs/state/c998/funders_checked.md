@@ -51,8 +51,8 @@ with two rounds has two rows. "Took part" also covers an investor the page calls
 | Gigascale Capital | Heron Power | not said (page of 2026-06-01) | backer, round not said | https://gigascale.com/insights/gigascale-fund-i-physical-economy/ | "Now he’s building them for the grid at Heron Power" |
 | Gigascale Capital | Radiant | not said (page of 2026-06-01) | backer, round not said | https://gigascale.com/insights/gigascale-fund-i-physical-economy/ | "Radiant is working toward commercial deployment of nuclear microreactors" |
 | Gigascale Capital | Arbor | Series A, 2025-10 | took part | https://labusinessjournal.com/technology/turbine-tech-firm-arbor-lands-55-million-series-a/ | "additional participation from Marathon Petroleum Corp. and Gigascale Capital" |
-| Paradigm (one company only) | Antares | Series C, 2026-07-27 | co-led | https://www.antaresindustries.com/updates/antares-raises-470m-series-c-to-deploy-nuclear-microreactors-for-critical-missions | "co-led by Paradigm and Caffeinated Capital" |
-| Paradigm (one company only) | Antares | Series D, 2026-12-14 | led (the equity) | https://www.antaresindustries.com/updates/series-d | "Paradigm led the equity round" |
+| Paradigm | Antares | Series C, 2026-07-27 | co-led | https://www.antaresindustries.com/updates/antares-raises-470m-series-c-to-deploy-nuclear-microreactors-for-critical-missions | "co-led by Paradigm and Caffeinated Capital" |
+| Paradigm | Antares | Series D, 2026-12-14 | led (the equity) | https://www.antaresindustries.com/updates/series-d | "Paradigm led the equity round" |
 
 ## Pairs met on the way (not in the lead; each borne by its page)
 
@@ -114,11 +114,29 @@ The search for these was not exhaustive: they come from the pages opened for the
 | Y Combinator | Boom | Series B, 2025-12-09 | took part | https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers | "Robinhood Ventures and Y Combinator" |
 | Y Combinator | Paces | Series A, 2024-07-24 | took part | https://www.paces.com/news/paces-raises-11-million-to-accelerate-clean-energy-development | "existing investors Resolute Ventures, Soma Capital, and Y Combinator" |
 
+## Pairs of pass 3 (second reader, aipower p3_funders, 2026-12-24)
+
+| Investor | Company | Round and date | Part | Page | The page's words |
+|---|---|---|---|---|---|
+| CIV | Giga Energy | equity in a USD 465 million financing, 2026-12-09 | led (the equity) | https://www.gigaenergy.com/news/giga-energy-raises-465m | "The funding includes an equity round led by CIV" |
+| CIV | AGent Energy | Series Seed, 2026-08-13 | took part | https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors | "with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)" |
+| Magnetar | Giga Energy | equity in a USD 465 million financing, 2026-12-09 | took part | https://www.gigaenergy.com/news/giga-energy-raises-465m | "with participation from Spark, Lowercarbon Capital, Westly Group, Magnetar Capital" |
+| Magnetar | Torus | USD 500 million of growth capital, 2026-11-11 | led | https://www.torus.co/news/torus-launches-modular-ai-infrastructure-foundry | "Torus announced $500 million in growth capital led by Magnetar" |
+| Zero Infinity Partners | Branch Energy | Series B, 2026-09-15 | took part | https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years | "with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital" |
+| Zero Infinity Partners | AGent Energy | Series Seed, 2026-08-13 | took part | https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors | "with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP)" |
+| Prelude Ventures | Branch Energy | Series B, 2026-09-15 | took part | https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years | "with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital" |
+| Prelude Ventures | Form Energy | Series F, 2024-10-09 | took part | https://www.tpg.com/news-and-insights/form-energy-secures-405m-in-series-f-financing-to-expand-iron-air-battery-business-and-operations | "Temasek, GIC, Prelude Ventures, Claure Group" |
+| Active Impact Investments | Branch Energy | Series B, 2026-09-15 | took part | https://cleanenergyventures.com/news/branch-energy-raises-33m-to-deliver-ai-power-in-weeks-not-years | "with participation from Active Impact Investments and Whitecap Venture Partners, and existing investors Prelude Ventures, Zero Infinity Partners and Inovia Capital" |
+| Active Impact Investments | ThinkLabs AI | not said (list read 2026-12-24) | backer, round not said | https://www.activeimpactinvestments.com/portfolio | "thinklabs AI co-pilot for grid operators" |
+| Dream Ventures | Mavria | latest round, value USD 1 billion; its page gives no day | took part | https://mavria.com/introducing | "with participation from AMP PBC, Liquid 2, Critical Frontier, and Dream Ventures" |
+| Dream Ventures | Valar Atomics | Series B, 2026-08-04 | took part | https://www.valaratomics.com/docs/Announcing-our-1B-Series-B-Led-By-Sequoia | "Sequoia was joined in this round by Apandion, Atreides Management, Conviction, Dream Ventures" |
+| Paradigm | Mavria | latest round, value USD 1 billion; its page gives no day | led | https://mavria.com/introducing | "Our latest round values Mavria at $1 billion and was led by Paradigm" |
+
 ## Struck out
 
 **Pairs no page bears: none.** All pairs of the lead stand. What does not stand in the lead is this:
 
-- **Paradigm** is in one company only on the pages read (Antares, two rounds), so it does not belong in a list of investors in two or more companies.
+- **Paradigm** stood in one company only (Antares, two rounds) until pass 3 added Mavria.
 - **"Led" that the lead lacks or denies:** Valor also led Aalo's Series B and co-led Crusoe's Series E; DCVC also led Radiant's Series C; Eclipse also led Peak Energy's seed; Founders Fund ("neither")
   led Crusoe's Series D; Lowercarbon ("neither") co-led Arbor's Series A. NVIDIA: no page read calls it a lead, as the lead says.
 - **John Doerr as a lead of GridCARE's round:** the page's headline says so, its body says "The round was led by Sutter Hill Ventures" and "The round also includes John Doerr". Say "with John Doerr".
