@@ -1,0 +1,8 @@
+# p3_money: what only the press tells
+
+Without figures, by the rule of pass3.md. None of this is in the fill.
+
+- COLOSSUS II joined the grid of the Tennessee Valley Authority at the end of November 2026, by the television station WSMV. https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/ (30 November 2026). The authority's own site cannot be read (robots.txt answers 403), the page of Memphis Light, Gas and Water names no such link, and no SpaceX filing read tells it.
+- VoltaGrid closed its equity investment led by Blackstone and Halliburton on 5 October 2026, at a larger sum than first announced, by copies of its wire release. https://www.citybiz.co/?p=913699 (title seen in a search only; the site shuts the reader out). VoltaGrid's own news page lists no closing, and Halliburton's report for the third quarter does not tell of it. How much is new money and how much went to earlier holders after the closing stands on no page that may be read; the split of May 2026 is in the store.
+- The lead banks on the financing of EdgeConneX's datacenter and gas plants in New Albany, Ohio, include MUFG, Natixis and Societe Generale, by Infralogic, from unnamed sources, while the deal was still being shaped. https://ionanalytics.com/insights/infralogic/mufg-natixis-socgen-finance-edgeconnex-projects/ (February 2026).
+- The trade database Proximo lists that New Albany financing, under the name Walleye, as closed. https://www.proximoinfra.com/data/Deals/39133/Walleye-Gas-Fired-Data-Center-Project-in-New-Albany-Financing (undated; the closing was seen in a search's text only, the page itself keeps it for subscribers). No page of EdgeConneX or of a bank was found that gives the lenders, the sum, the term or the rate.

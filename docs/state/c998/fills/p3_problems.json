@@ -1,0 +1,603 @@
+{
+ "key": "aipower",
+ "niche": "On-site power for AI datacenters",
+ "geography": "United States",
+ "by": "filler, aipower p3_problems",
+ "day": "2026-12-24",
+ "companies": [],
+ "plants": [],
+ "events": [
+  {
+   "gap": "",
+   "date": "2026-11-17",
+   "what": "Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
+   "kind": "record or published count",
+   "parties": "Anthropic",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "title": "Anthropic, PBC, Form S-1/A, Amendment No. 3, risk factors",
+   "said": "certain of our planned data center facilities rely on dedicated on-site natural gas-fired generation ... We may be unable to secure firm gas supply and transportation during the development of a facility, causing a planned site to be delayed or abandoned; we may face fuel supply or delivery disruptions once a facility is operating; and because our arrangements generally provide for fuel and related costs to be borne by us on a pass-through basis without cost caps, we remain exposed to increases in the cost of natural gas and its transportation.",
+   "publisher": "Anthropic, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-17",
+    "what": "Anthropic told its investors that some of its planned datacenters rely on their own gas-fired plants, that it bears the fuel cost without a cap, and that a site may be delayed or given up if firm gas supply and transport cannot be secured.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+    "said": "certain of our planned data center facilities rely on dedicated on-site natural gas-fired generation ... We may be unable to secure firm gas supply and transportation during the development of a facility, causing a planned site to be delayed or abandoned; we may face fuel supply or delivery disruptions once a facility is operating; and because our arrangements generally provide for fuel and related costs to be borne by us on a pass-through basis without cost caps, we remain exposed to increases in the cost of natural gas and its transportation.",
+    "publisher": "Anthropic, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-17",
+   "what": "Anthropic told its investors that how reliable off-grid power is differs by the technology, the equipment and the operator, site by site.",
+   "kind": "record or published count",
+   "parties": "Anthropic",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "title": "Anthropic, PBC, Form S-1/A, Amendment No. 3, risk factors",
+   "said": "The reliability of such off-grid power generation solutions varies by the underlying technology, the equipment used, and the operator and will reflect site-by-site operational and environmental profiles.",
+   "publisher": "Anthropic, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-17",
+    "what": "Anthropic told its investors that how reliable off-grid power is differs by the technology, the equipment and the operator, site by site.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+    "said": "The reliability of such off-grid power generation solutions varies by the underlying technology, the equipment used, and the operator and will reflect site-by-site operational and environmental profiles.",
+    "publisher": "Anthropic, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-17",
+   "what": "Anthropic told its investors that when a supplier of computing misses an agreed delivery date it can in general end all or part of its obligations, or under certain agreements take service credits or a new timetable instead.",
+   "kind": "record or published count",
+   "parties": "Anthropic",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+   "title": "Anthropic, PBC, Form S-1/A, Amendment No. 3, contractual obligations",
+   "said": "In general, to the extent counterparties do not fulfill obligations, such as meeting agreed upon delivery dates, we have the ability to terminate all or a portion of our obligations under such arrangements, or, under certain agreements, to obtain other specified remedies, such as service credits or adjustments to the timing of our commitments, rather than terminate.",
+   "publisher": "Anthropic, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-17",
+    "what": "Anthropic told its investors that when a supplier of computing misses an agreed delivery date it can in general end all or part of its obligations, or under certain agreements take service credits or a new timetable instead.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+    "said": "In general, to the extent counterparties do not fulfill obligations, such as meeting agreed upon delivery dates, we have the ability to terminate all or a portion of our obligations under such arrangements, or, under certain agreements, to obtain other specified remedies, such as service credits or adjustments to the timing of our commitments, rather than terminate.",
+    "publisher": "Anthropic, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-11-12",
+   "what": "Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.",
+   "kind": "record or published count",
+   "parties": "Nscale; Anthropic",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+   "title": "Nscale, Form S-1/A, risk factors",
+   "said": "the Anthropic Services Agreements include delivery milestones, as well as stringent uptime and availability requirements, together with termination rights and other contractual remedies in the event of delay or sustained underperformance. ... Failure to meet contractual requirements-whether due to supply chain disruptions, construction delays, equipment availability, regulatory approvals, or other operational factors-could trigger substantial penalty payments, liquidated damages, or customer remedies. Such penalties could result in significant and immediate cash outflows",
+   "publisher": "Nscale, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-11-12",
+    "what": "Nscale told its investors that its contracts with Anthropic for the Monarch campus carry delivery milestones, uptime requirements and termination rights, and that delays from equipment, building or approvals could bring penalty payments large enough to strain its cash.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "said": "the Anthropic Services Agreements include delivery milestones, as well as stringent uptime and availability requirements, together with termination rights and other contractual remedies in the event of delay or sustained underperformance. ... Failure to meet contractual requirements-whether due to supply chain disruptions, construction delays, equipment availability, regulatory approvals, or other operational factors-could trigger substantial penalty payments, liquidated damages, or customer remedies. Such penalties could result in significant and immediate cash outflows",
+    "publisher": "Nscale, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-01-22",
+   "what": "Descartes Underwriting launched insurance of up to USD 140 million for datacenters that pays when a natural disaster delays construction, even without damage; it says it can also cover plants behind the meter.",
+   "kind": "other",
+   "parties": "Descartes Underwriting",
+   "law": false,
+   "rank": 2,
+   "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
+   "title": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers",
+   "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Product suite protects against natural perils that threaten timely completion of construction ... including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage",
+   "publisher": "Descartes Underwriting",
+   "state": {
+    "is": "final",
+    "date": "2026-01-22",
+    "what": "Descartes Underwriting launched insurance of up to USD 140 million for datacenters that pays when a natural disaster delays construction, even without damage; it says it can also cover plants behind the meter.",
+    "url": "https://descartesunderwriting.com/newsroom/descartes-launches-parametric-insurance-protection-140m-data-centers",
+    "said": "Descartes Launches Parametric Insurance Protection of Up to $140M for Data Centers ... Product suite protects against natural perils that threaten timely completion of construction ... including behind-the-meter power plants ... triggers when data center construction is delayed by a natural disaster-even without damage",
+    "publisher": "Descartes Underwriting"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-10",
+   "what": "The insurer Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period.",
+   "kind": "other",
+   "parties": "Arbol",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.arbol.io/ai-infrastructure",
+   "title": "AI and digital infrastructure",
+   "said": "Moratorium cover Pays when a government action halts construction ... Source: Arbol releases, October and November 2026. ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period.",
+   "publisher": "Arbol",
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "The insurer Arbol sells a cover, launched in October 2026, that pays a set amount when a government action halts the building of a datacenter past a waiting period.",
+    "url": "https://www.arbol.io/ai-infrastructure",
+    "said": "Moratorium cover Pays when a government action halts construction ... Source: Arbol releases, October and November 2026. ... A set amount when a covered government action halts or suspends construction and stays in force past a waiting period.",
+    "publisher": "Arbol"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "The insurance broker Howden expects US datacenters to run around 10 GW of their own generation by 2030, about a quarter of their power demand, and says such plants bring new risks of damage and interruption.",
+   "kind": "record or published count",
+   "parties": "Howden",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
+   "title": "Insuring the data centre supercycle",
+   "said": "Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand.",
+   "publisher": "Howden",
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "The insurance broker Howden expects US datacenters to run around 10 GW of their own generation by 2030, about a quarter of their power demand, and says such plants bring new risks of damage and interruption.",
+    "url": "https://www.howdengroup.com/ph-en/insuring-data-centre-supercycle",
+    "said": "Constrained electricity grids and the rapid deployment of behind-the-meter generation are creating new physical damage and business interruption exposures. By 2030, US data centres are expected to operate around 10GW of behind-the-meter generation, representing roughly one-quarter of sector power demand.",
+    "publisher": "Howden"
+   }
+  },
+  {
+   "gap": "SpaceX agreed to buy mobile gas turbines and related equipment for about",
+   "date": "2026-04-30",
+   "what": "SpaceX agreed to buy mobile gas turbines and related equipment for about USD 2,000 million to help power its datacenters, and the seller agreed to enter into a contract to support their running afterwards.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "SpaceX; the seller is not named",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+   "title": "SpaceX prospectus, notes to the accounts",
+   "said": "On April 30, 2026, the Company entered into an asset purchase agreement with an unaffiliated third party to purchase certain mobile gas turbines and related packages for approximately $2,000 million (the \"Turbine Acquisition\"). ... The seller has also agreed to enter into a post-closing services agreement to support the Company's turbine operations. The Turbine Acquisition will help provide power to the Company's data centers.",
+   "publisher": "SpaceX, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-06-12",
+    "what": "The prospectus of June 2026 expected the purchase to close in May 2026.",
+    "said": "The closing of the Turbine Acquisition is expected to occur in May 2026 and is subject to customary closing conditions.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "publisher": "SpaceX, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "ReflowX, a marketplace for used energy equipment, showed 34 gas turbine listings; it asked USD 50.88 million for a used mobile GE TM2500 of 2025 rated 31 to 34 MW: USD 1.50 to 1.64 million a megawatt (computed), an asking price and not a sale.",
+   "kind": "record or published count",
+   "parties": "ReflowX",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.reflowx.com/gas-turbine",
+   "title": "Gas Turbines",
+   "said": "34 listings ... GE TM2500 Gen 8 Mobile Gas Turbine Generator Set - 31 to 34 MW - 50/60 Hz - 2025 Used Per unit$ 50,880,000.00",
+   "publisher": "ReflowX",
+   "computed": [
+    {
+     "figure": "50.88",
+     "how": "50,880,000.00 / 1000000"
+    },
+    {
+     "figure": "1.50",
+     "how": "50,880,000.00 / 34 / 1000000"
+    },
+    {
+     "figure": "1.64",
+     "how": "50,880,000.00 / 31 / 1000000"
+    }
+   ],
+   "state": {
+    "is": "final",
+    "date": "2026-12-24",
+    "what": "ReflowX, a marketplace for used energy equipment, showed 34 gas turbine listings; it asked USD 50.88 million for a used mobile GE TM2500 of 2025 rated 31 to 34 MW: USD 1.50 to 1.64 million a megawatt (computed), an asking price and not a sale.",
+    "url": "https://www.reflowx.com/gas-turbine",
+    "said": "34 listings ... GE TM2500 Gen 8 Mobile Gas Turbine Generator Set - 31 to 34 MW - 50/60 Hz - 2025 Used Per unit$ 50,880,000.00",
+    "publisher": "ReflowX",
+    "computed": [
+     {
+      "figure": "50.88",
+      "how": "50,880,000.00 / 1000000"
+     },
+     {
+      "figure": "1.50",
+      "how": "50,880,000.00 / 34 / 1000000"
+     },
+     {
+      "figure": "1.64",
+      "how": "50,880,000.00 / 31 / 1000000"
+     }
+    ]
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-04-13",
+   "what": "Fermi put off the pick-up of seven leased GE TM2500 mobile turbines to July through September 2027; until then their owner may lease them to others, and Fermi may not end the lease for convenience.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Fermi America; Mobile Power Solutions",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "title": "Fermi Inc. Form 10-Q for the quarter to 30 September 2026",
+   "said": "for seven GE TM2500 Gen 4 mobile power generation units, with monthly base rent payments extending through 2045. ... Pick-up dates for all seven units will commence July 1, 2027, and end September 30, 2027 ... During the extension period, MPS may lease, sublease, or otherwise make the units available to third parties. ... the absence of termination rights for convenience, remain unchanged.",
+   "publisher": "Fermi America, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "still open",
+    "date": "2026-09-30",
+    "what": "The lease had not begun by the end of September 2026; it is expected to begin in the third quarter of 2027.",
+    "said": "Leases Not Yet Commenced ... with lease commencement now expected in the third quarter of 2027.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+    "publisher": "Fermi America, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-27",
+   "what": "Solaris told its investors that it may struggle to place the turbines dedicated to its Stateline plant elsewhere if that rental ends early, and that a customer's failure could leave it unable to re-market its equipment.",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "title": "Solaris Energy Infrastructure, Form 10-K for 2025, risk factors",
+   "said": "we may experience difficulties in finding alternative lessors for our power generation equipment dedicated to Stateline in the event of an early termination of the related rental agreement ... any resulting bankruptcy or increase in nonpayment or nonperformance by them and our inability to re-market or otherwise use our equipment could have a material adverse effect on our business",
+   "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-27",
+    "what": "Solaris told its investors that it may struggle to place the turbines dedicated to its Stateline plant elsewhere if that rental ends early, and that a customer's failure could leave it unable to re-market its equipment.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+    "said": "we may experience difficulties in finding alternative lessors for our power generation equipment dedicated to Stateline in the event of an early termination of the related rental agreement ... any resulting bankruptcy or increase in nonpayment or nonperformance by them and our inability to re-market or otherwise use our equipment could have a material adverse effect on our business",
+    "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-10",
+   "what": "ERock told its investors that parts for its generators may not be there when a machine fails, and that it guarantees performance to customers, with damages to pay when it falls short.",
+   "kind": "record or published count",
+   "parties": "ERock",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "title": "ERock prospectus, Form 424B4, risk factors",
+   "said": "We also provide performance guarantees to our customers covering the performance of our power systems, and failure to meet such performance requirements could result in liquidated damages or penalties ... the components of our power systems suffer unexpected malfunctions from time to time and require repairs and spare parts to resume operations, which may not be available when needed.",
+   "publisher": "ERock, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-06-10",
+    "what": "ERock told its investors that parts for its generators may not be there when a machine fails, and that it guarantees performance to customers, with damages to pay when it falls short.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+    "said": "We also provide performance guarantees to our customers covering the performance of our power systems, and failure to meet such performance requirements could result in liquidated damages or penalties ... the components of our power systems suffer unexpected malfunctions from time to time and require repairs and spare parts to resume operations, which may not be available when needed.",
+    "publisher": "ERock, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-07-01",
+   "what": "Solaris bought Global Energy Services Alliance, which installs, runs and repairs power plants, for USD 263.1 million, mostly in shares, to do that work in-house.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure; Global Energy Services Alliance",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "said": "GESA is a full cycle power generation service provider formed through the combination of Baseload Power, a U.S. provider of power generation aftermarket solutions, and Pro-Per Energy Services, a global provider of power plant installation and operations and maintenance services. This acquisition scales the Company's in-house capabilities across the full life of a generation asset ... The fair value of the total purchase consideration transferred was $263.1 million ... Issuance of 2,880,682 Class A common stock (the \"GESA equity consideration\") 211.5",
+   "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-07-01",
+    "what": "Solaris bought Global Energy Services Alliance, which installs, runs and repairs power plants, for USD 263.1 million, mostly in shares, to do that work in-house.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+    "said": "GESA is a full cycle power generation service provider formed through the combination of Baseload Power, a U.S. provider of power generation aftermarket solutions, and Pro-Per Energy Services, a global provider of power plant installation and operations and maintenance services. This acquisition scales the Company's in-house capabilities across the full life of a generation asset ... The fair value of the total purchase consideration transferred was $263.1 million ... Issuance of 2,880,682 Class A common stock (the \"GESA equity consideration\") 211.5",
+    "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-03",
+   "what": "INNIO, maker of Jenbacher and Waukesha engines, told its investors that a shortage of field service technicians, electricians and mechanics could delay the commissioning and delivery of its equipment.",
+   "kind": "record or published count",
+   "parties": "INNIO",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+   "title": "INNIO N.V. prospectus, Form 424B4, risk factors",
+   "said": "This potential labor shortage and higher employee attrition, particularly for field service technicians, electricians and mechanics, could result in delays in commissioning and delivering our equipment and services.",
+   "publisher": "INNIO, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-06-03",
+    "what": "INNIO, maker of Jenbacher and Waukesha engines, told its investors that a shortage of field service technicians, electricians and mechanics could delay the commissioning and delivery of its equipment.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+    "said": "This potential labor shortage and higher employee attrition, particularly for field service technicians, electricians and mechanics, could result in delays in commissioning and delivering our equipment and services.",
+    "publisher": "INNIO, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-27",
+   "what": "Solaris told its investors that its capacity and profit could shrink if it cannot get enough skilled workers or must pay much more to keep them.",
+   "kind": "record or published count",
+   "parties": "Solaris Energy Infrastructure",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+   "title": "Solaris Energy Infrastructure, Form 10-K for 2025, risk factors",
+   "said": "If we are unable to access the services of a sufficient number of skilled and qualified workers, or are required to significantly increase wages to attract or retain such workers, our capacity and profitability could be diminished and our growth potential could be impaired.",
+   "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-27",
+    "what": "Solaris told its investors that its capacity and profit could shrink if it cannot get enough skilled workers or must pay much more to keep them.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026012501/sei-20251231.htm",
+    "said": "If we are unable to access the services of a sufficient number of skilled and qualified workers, or are required to significantly increase wages to attract or retain such workers, our capacity and profitability could be diminished and our growth potential could be impaired.",
+    "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-11",
+   "what": "Mitsubishi Power broke ground on a service and training center in Houston to train field staff on gas turbines, and expects to more than double its workforce in the region.",
+   "kind": "construction, first operation or restart step",
+   "parties": "Mitsubishi Power Americas",
+   "law": false,
+   "rank": 2,
+   "url": "https://power.mhi.com/regions/amer/news/261211",
+   "title": "Mitsubishi Power Breaks Ground on New Houston Service & Training Center",
+   "said": "today broke ground on its new Houston Service & Training Center ... equipping field personnel with the skills they need to service gas turbines, steam turbines, and generators for customers. ... Mitsubishi Power expects to more than double its workforce in the region to meet increased demand.",
+   "publisher": "Mitsubishi Power Americas",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-11",
+    "what": "Ground was broken on 11 December 2026; the center is not yet built.",
+    "said": "Mitsubishi Power Americas, Inc. today broke ground on its new Houston Service & Training Center",
+    "url": "https://power.mhi.com/regions/amer/news/261211",
+    "publisher": "Mitsubishi Power Americas"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-28",
+   "what": "NAES, which runs power plants for their owners, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
+   "kind": "record or published count",
+   "parties": "NAES",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.naes.com/microgrid-testing-for-gw-scale-data-centers/",
+   "title": "Five Nines Without a Grid: Rethinking Microgrid Testing for GW-Scale Data Centers",
+   "said": "At GW scale, traditional data center commissioning methods begin to break down. Full-load rejection tests cannot be performed casually at this magnitude. ... The test program must prove the integrated behavior of turbines, reciprocating engines, battery energy storage systems, converters, protection systems, controllers, and IT loads as one coordinated system. That requires a simulation-first approach.",
+   "publisher": "NAES",
+   "state": {
+    "is": "final",
+    "date": "2026-05-28",
+    "what": "NAES, which runs power plants for their owners, wrote that at a gigawatt plant with no grid the full-load trip tests used for datacenters cannot be done casually, and that turbines, engines, batteries, controls and computers must be proven as one system, first by simulation.",
+    "url": "https://www.naes.com/microgrid-testing-for-gw-scale-data-centers/",
+    "said": "At GW scale, traditional data center commissioning methods begin to break down. Full-load rejection tests cannot be performed casually at this magnitude. ... The test program must prove the integrated behavior of turbines, reciprocating engines, battery energy storage systems, converters, protection systems, controllers, and IT loads as one coordinated system. That requires a simulation-first approach.",
+    "publisher": "NAES"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-12-24",
+   "what": "Emerson says a global technology company chose its Ovation controls for the on-site plant of a datacenter designed for more than a gigawatt, mostly gas turbines, to run generation, plant systems and switchyard on one platform.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Emerson; the customer is not named",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.emerson.com/en/automation-systems/ovation/data-center-energy-management/hyperscale-data-center-power-generation-control",
+   "title": "Integrated Generation and Electrical Control for a Gigawatt-Scale Hyperscale Data Center",
+   "said": "A global technology company is developing a hyperscale data center supported by a dedicated on-site power plant designed for more than a gigawatt of generating capacity, powered primarily by gas turbines. ... the project team selected the Ovation™ Automation Platform to provide unified supervisory control across generation, balance-of-plant systems, and electrical infrastructure.",
+   "publisher": "Emerson",
+   "state": {
+    "is": "still open",
+    "date": "2026-12-24",
+    "what": "Emerson's page, read that day, tells the outcomes as still to come.",
+    "said": "The Ovation-based solution will establish a control foundation capable of supporting the plant from commissioning through sustained operation at full load.",
+    "url": "https://www.emerson.com/en/automation-systems/ovation/data-center-energy-management/hyperscale-data-center-power-generation-control",
+    "publisher": "Emerson"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2025-08-15",
+   "what": "Solaris bought HVMVLV, which supplies power controls and distribution equipment, for USD 59.7 million.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Solaris Energy Infrastructure; HVMVLV",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "title": "Solaris Energy Infrastructure Form 10-Q for the third quarter of 2026",
+   "said": "On August 15, 2025, the Company completed the acquisition of 100% of the outstanding equity interests in HVMVLV, LLC (\"HVMVLV\"), a specialty provider of power control and distribution solutions, for total purchase consideration of $59.7 million",
+   "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2025-08-15",
+    "what": "Solaris bought HVMVLV, which supplies power controls and distribution equipment, for USD 59.7 million.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+    "said": "On August 15, 2025, the Company completed the acquisition of 100% of the outstanding equity interests in HVMVLV, LLC (\"HVMVLV\"), a specialty provider of power control and distribution solutions, for total purchase consideration of $59.7 million",
+    "publisher": "Solaris Energy Infrastructure, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-02",
+   "what": "Liberty Energy told its investors that its planned on-site power may not manage AI loads well, and that unplanned outages can bring damages or the end of a long contract.",
+   "kind": "record or published count",
+   "parties": "Liberty Energy",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "title": "Liberty Energy, Form 10-K for 2025, risk factors",
+   "said": "Unplanned outages typically can result in lost revenues, inability to perform and potential recognition of liquidated damages owed and/or termination of existing long-term power purchase agreements ... the possibility exists that our planned offerings may not be able to effectively manage related power loads, resulting in potential downtimes and disruptions for our customers.",
+   "publisher": "Liberty Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-02",
+    "what": "Liberty Energy told its investors that its planned on-site power may not manage AI loads well, and that unplanned outages can bring damages or the end of a long contract.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+    "said": "Unplanned outages typically can result in lost revenues, inability to perform and potential recognition of liquidated damages owed and/or termination of existing long-term power purchase agreements ... the possibility exists that our planned offerings may not be able to effectively manage related power loads, resulting in potential downtimes and disruptions for our customers.",
+    "publisher": "Liberty Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-03",
+   "what": "INNIO says its Jenbacher engines can take load swings of 25 to 40% without large batteries.",
+   "kind": "record or published count",
+   "parties": "INNIO",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+   "title": "INNIO N.V. prospectus, Form 424B4",
+   "said": "These engines achieve start-to-first-load in approximately 15 seconds for backup operation and can manage dynamic load swings of 25-40% without requiring extensive battery buffering",
+   "publisher": "INNIO, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-06-03",
+    "what": "INNIO says its Jenbacher engines can take load swings of 25 to 40% without large batteries.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109150/000119312526256992/liberty_-_424b4.htm",
+    "said": "These engines achieve start-to-first-load in approximately 15 seconds for backup operation and can manage dynamic load swings of 25-40% without requiring extensive battery buffering",
+    "publisher": "INNIO, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-06-10",
+   "what": "ERock told its investors that in most places that ask air and land permits for larger plants, the wait has grown and the outcome has become less certain.",
+   "kind": "record or published count",
+   "parties": "ERock",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "title": "ERock prospectus, Form 424B4, risk factors",
+   "said": "In most jurisdictions where air permits and various land use permits are required for installation of larger power system installations, the length of time to obtain these permits has increased. ... certainty around the issuance of such permits has decreased and where issued, the cost of compliance has been and can be prohibitive.",
+   "publisher": "ERock, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-06-10",
+    "what": "ERock told its investors that in most places that ask air and land permits for larger plants, the wait has grown and the outcome has become less certain.",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+    "said": "In most jurisdictions where air permits and various land use permits are required for installation of larger power system installations, the length of time to obtain these permits has increased. ... certainty around the issuance of such permits has decreased and where issued, the cost of compliance has been and can be prohibitive.",
+    "publisher": "ERock, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-09-01",
+   "what": "AirComply launched software that reads air permits and drafts renewals, reports and control-technology reviews for consultants, plants and agencies.",
+   "kind": "other",
+   "parties": "AirComply",
+   "law": false,
+   "rank": 2,
+   "url": "https://www.einpresswire.com/article/938728722",
+   "title": "AirComply Launches World's First AI Platform for Air Quality Permitting and Compliance",
+   "said": "AirComply, Inc. today announced the launch of AirComply ... The platform automates the most time-intensive tasks in air quality consulting and facility compliance management, from permit deconstruction and renewal applications to periodic reporting, BACT analysis, and agency correspondence.",
+   "publisher": "AirComply, by its own release",
+   "state": {
+    "is": "final",
+    "date": "2026-09-01",
+    "what": "AirComply launched software that reads air permits and drafts renewals, reports and control-technology reviews for consultants, plants and agencies.",
+    "url": "https://www.einpresswire.com/article/938728722",
+    "said": "AirComply, Inc. today announced the launch of AirComply ... The platform automates the most time-intensive tasks in air quality consulting and facility compliance management, from permit deconstruction and renewal applications to periodic reporting, BACT analysis, and agency correspondence.",
+    "publisher": "AirComply, by its own release"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-05-14",
+   "what": "Certarus, which hauls compressed natural gas by trailer, won a contract to be the primary gas supplier of a 60 MW datacenter near Salt Lake City and opened a supply hub there.",
+   "kind": "agreement with a buyer or a supplier",
+   "parties": "Certarus (Superior Plus); the datacenter is not named",
+   "law": false,
+   "rank": 1,
+   "url": "https://certarus.com/certarus-utah-expansion-and-data-center-project",
+   "title": "Certarus Expands into Utah with New CNG Supply Hub, Secures 60 MW Data Center Contract",
+   "said": "it is commissioning a new compressed natural gas (CNG) supply hub southeast of Salt Lake City, Utah, and has also been awarded a contract to serve as the primary natural gas supplier for a 60 MW hyperscale data center project in the area. The CNG hub will come online this month, with the data center expected to commence operations in the early summer of 2026.",
+   "publisher": "Certarus",
+   "state": {
+    "is": "still open",
+    "date": "2026-05-14",
+    "what": "The datacenter was to begin operations in the early summer of 2026; no later page of the company was found.",
+    "said": "The CNG hub will come online this month, with the data center expected to commence operations in the early summer of 2026.",
+    "url": "https://certarus.com/certarus-utah-expansion-and-data-center-project",
+    "publisher": "Certarus"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-02-02",
+   "what": "Liberty Energy told its investors that customers may drop its on-site power, or keep it only until the grid arrives or as backup after, and that it might then miss its expected returns.",
+   "kind": "record or published count",
+   "parties": "Liberty Energy",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+   "title": "Liberty Energy, Form 10-K for 2025, risk factors",
+   "said": "customers may decide not to use our service offering or use it only until interconnected to the grid or as backup power thereafter. If this occurs, we may not be able to achieve our expected returns and our results of operations and cash flow may be adversely impacted.",
+   "publisher": "Liberty Energy, in a filing with the Securities and Exchange Commission",
+   "state": {
+    "is": "final",
+    "date": "2026-02-02",
+    "what": "Liberty Energy told its investors that customers may drop its on-site power, or keep it only until the grid arrives or as backup after, and that it might then miss its expected returns.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
+    "said": "customers may decide not to use our service offering or use it only until interconnected to the grid or as backup power thereafter. If this occurs, we may not be able to achieve our expected returns and our results of operations and cash flow may be adversely impacted.",
+    "publisher": "Liberty Energy, in a filing with the Securities and Exchange Commission"
+   }
+  },
+  {
+   "gap": "",
+   "date": "2026-08-13",
+   "what": "AGent Energy closed a USD 11 million seed round led by Spero Ventures and MassMutual Ventures, USD 17 million in all, for software that sells the output of customers' backup generators to the grid.",
+   "kind": "private round or project finance",
+   "parties": "AGent Energy; Spero Ventures; MassMutual Ventures; CIV; Zero Infinity Partners; Intrepid Investment Management",
+   "law": false,
+   "rank": 1,
+   "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+   "title": "AGent Energy Closes Series Seed to Unlock 200+ GW of Behind-the-Meter Generation",
+   "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP). ... bringing AGent's total funding to $17 million in its first 12 months. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets",
+   "publisher": "AGent Energy",
+   "state": {
+    "is": "final",
+    "date": "2026-08-13",
+    "what": "AGent Energy closed a USD 11 million seed round led by Spero Ventures and MassMutual Ventures, USD 17 million in all, for software that sells the output of customers' backup generators to the grid.",
+    "url": "https://www.agentenergy.com/news/agent-energy-closes-series-seed-to-unlock-200-gw-of-behind-the-meter-generation-across-commercial-industrial-and-institutional-sectors",
+    "said": "today announced it has closed an $11 million Series Seed financing co-led by Spero Ventures and MassMutual Ventures, with participation from Intrepid Investment Management and existing investors CIV and Zero Infinity Partners (ZIP). ... bringing AGent's total funding to $17 million in its first 12 months. ... the backup generation that already sits at commercial, industrial, and mission-critical facilities, including AI data centers. AGent's AI-based platform aggregates, orchestrates, and monetizes these assets",
+    "publisher": "AGent Energy"
+   }
+  }
+ ],
+ "permission": [
+  {
+   "url": "https://philippines.howdenprod.com/",
+   "why": "robots.txt disallows it: Howden's full report on insuring datacenters"
+  },
+  {
+   "url": "https://www.eesi.org/articles/view/communities-are-raising-noise-pollution-concernsabout-data-centers",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.ajg.com/news-and-insights/data-center-construction-delay-risks/",
+   "why": "no text on the page: a broker's account of what delay cover pays for"
+  },
+  {
+   "url": "https://www.voyaenergy.com/",
+   "why": "no text on the page"
+  }
+ ]
+}

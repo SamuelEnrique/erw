@@ -1,0 +1,433 @@
+{
+ "part": "p3_money",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2026-11-30: Solaris showed the return it aims for on a sample 300 MW project, a target on hypothetical terms: about USD 600 million at the start, USD 2.0 million a megawatt (computed), and USD 850 million over its life, USD 2.83 million a megawatt (computed), for a yearly return of about 18 to 20% before any debt, on a 10-year contract with a 5-year option used.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Sample Project Scope: ▪ ~$600 million project including 300MW of generation with enhanced scope ... ▪ 10-year term, with 5-year option exercised ... Total Project Capex: ($850mm) ▪ ~18 - 20% unlevered IRR Total Project EBITDA: $2,025mm Total Lifetime Net EBITDA: -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 $1,175mm Project Life in Years Note: Representative of hypothetical project terms and economics.",
+   "computed": [
+    {
+     "figure": "2.0",
+     "how": "600 / 300"
+    },
+    {
+     "figure": "2.83",
+     "how": "850 / 300"
+    }
+   ]
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Solaris showed the return it aims for on a sample 300 MW project, a target on hypothetical terms: about USD 600 million at the start, USD 2.0 million a megawatt (computed), and USD 850 million over its life, USD 2.83 million a megawatt (computed), for a yearly return of about 18 to 20% before any debt, on a 10-year contract with a 5-year option used.\" is done, and nothing later changed it: A sample, not a plant: the slide calls its terms hypothetical, has the overhaul cycles on a normal schedule and has the project break even about five years or more after it starts.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "breakeven is reached Illustrative Example around T+5+, with strong free cash flow profile in outer years. Maintenance overhaul cycles begin on a normalized schedule, representing ongoing but predictable capital requirements. ... Note: Representative of hypothetical project terms and economics."
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-30: On Solaris's sample 300 MW project, operating profit before depreciation (EBITDA) adds up to USD 2,025 million over 15 years, USD 450 thousand a megawatt a year or about USD 51 a megawatt-hour if every megawatt ran every hour (both computed); USD 1,175 million is left after all spending of USD 850 million, before tax and interest.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "Sample Project Scope: ▪ ~$600 million project including 300MW of generation with enhanced scope ... ▪ 10-year term, with 5-year option exercised ... Total Project Capex: ($850mm) ▪ ~18 - 20% unlevered IRR Total Project EBITDA: $2,025mm Total Lifetime Net EBITDA: -2 -1 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 $1,175mm Project Life in Years Note: Representative of hypothetical project terms and economics.",
+   "computed": [
+    {
+     "figure": "450",
+     "how": "2,025 / 300 / 15 * 1000"
+    },
+    {
+     "figure": "51",
+     "how": "2,025 * 1000000 / (300 * 15 * 8760)"
+    }
+   ]
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"On Solaris's sample 300 MW project, operating profit before depreciation (EBITDA) adds up to USD 2,025 million over 15 years, USD 450 thousand a megawatt a year or about USD 51 a megawatt-hour if every megawatt ran every hour (both computed); USD 1,175 million is left after all spending of USD 850 million, before tax and interest.\" is done, and nothing later changed it: A sample, not a plant: the slide calls its terms hypothetical, has the overhaul cycles on a normal schedule and has the project break even about five years or more after it starts.",
+   "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
+   "said": "breakeven is reached Illustrative Example around T+5+, with strong free cash flow profile in outer years. Maintenance overhaul cycles begin on a normalized schedule, representing ongoing but predictable capital requirements. ... Note: Representative of hypothetical project terms and economics."
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-02-06: Meta stands behind the buyer of Williams' Aquila plant: the contract filed in Utah names a parent guaranty of 8 October 2025 with Meta Platforms as guarantor, and one by Williams for the seller.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "dated as of February 6, 2026 ... \"Existing Buyer Guaranty\" means that certain Parent Guaranty dated October 8, 2025, with Meta Platforms, Inc., as Guarantor, issued in connection with the Original PPA. ... \"Existing Seller Guaranty\" means that certain Parent Guaranty dated October 9, 2025, with The Williams Companies, Inc., as Guarantor"
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"Meta stands behind the buyer of Williams' Aquila plant: the contract filed in Utah names a parent guaranty of 8 October 2025 with Meta Platforms as guarantor, and one by Williams for the seller.\" is still open as of 2026-02-06: Credit support may be cash, a letter of credit or a guaranty.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "\"Credit Support\" means Cash, a Letter of Credit, or a Guaranty"
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-02-06: Williams' contract for the Aquila plant in Utah has it designed to deliver the promised capacity 99.9% of the time.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "The project is a dedicated electrical generating facility designed and capable of delivering the Committed Capacity with an availability of 99.9%."
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"Williams' contract for the Aquila plant in Utah has it designed to deliver the promised capacity 99.9% of the time.\" is still open as of 2026-02-06: The seller may change the plant's machines and their makers as far as its duties under the contract reasonably need.",
+   "url": "https://pscdocs.utah.gov/electric/25docs/25266001/344513RdctdExhbtAPPA3-24-2026.pdf",
+   "said": "the Seller shall be entitled to change the project equipment configuration and manufacturers to the extent reasonably required to satisfy its obligations"
+  },
+  {
+   "id": "e28",
+   "claim": "on 2025-11-10: VoltaGrid closed USD 5.0 billion of debt: USD 2.0 billion of secured second lien notes due 2030 and a USD 3.0 billion revolving loan against its assets, to pay for growth, replace older debt and build a plan of over 4.3 GW through 2028.",
+   "url": "https://voltagrid.com/voltagrid-closes-5-0-billion-comprehensive-financing-package-consisting-of-2-0-billion-of-senior-secured-second-lien-notes-and-3-0-billion-asset-based-loan-facility",
+   "said": "successfully closed a $5.0 billion comprehensive financing package, consisting of $2.0 billion of senior secured second lien notes due 2030 (the \"Notes\") and a $3.0 billion asset-based revolving credit facility (\"ABL\"). ... execution of its 4.3+ GW fully contracted power deployment plan through 2028. Proceeds from the transactions will be used to fund VoltaGrid's ongoing growth initiatives, refinance existing debt"
+  },
+  {
+   "id": "e28.state",
+   "claim": "the event \"VoltaGrid closed USD 5.0 billion of debt: USD 2.0 billion of secured second lien notes due 2030 and a USD 3.0 billion revolving loan against its assets, to pay for growth, replace older debt and build a plan of over 4.3 GW through 2028.\" is done, and nothing later changed it: The page gives no interest rate; it is a loan to the company, not to one plant.",
+   "url": "https://voltagrid.com/voltagrid-closes-5-0-billion-comprehensive-financing-package-consisting-of-2-0-billion-of-senior-secured-second-lien-notes-and-3-0-billion-asset-based-loan-facility",
+   "said": "The Notes offering was led by Goldman Sachs & Co. LLC as left lead joint bookrunner."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-12-24: Baker Hughes lists its NovaLT16 gas turbine for power, 16.9 MW, at an efficiency of 36.4%, with a hot gas path inspection at 35,000 hours and a major inspection at 70,000 hours.",
+   "url": "https://www.bakerhughes.com/gas-turbines/novalt-technology/novalt16",
+   "said": "Specification Power generation (50/60 Hz) Power (MW) 16.9 Efficiency (%) 36.4 ... Hot gas path inspection (hours) 35,000 Major inspection (hours) 70,000"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Baker Hughes lists its NovaLT16 gas turbine for power, 16.9 MW, at an efficiency of 36.4%, with a hot gas path inspection at 35,000 hours and a major inspection at 70,000 hours.\" is done, and nothing later changed it: The rating is at 15 degrees Celsius and sea level, without inlet or exhaust losses.",
+   "url": "https://www.bakerhughes.com/gas-turbines/novalt-technology/novalt16",
+   "said": "At ISO conditions with natural gas fuel, ambient temperature 15ºC, no inlet or exhaust losses, sea level, 60% relative humidity."
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-12-24: Clarke Energy, which sells Jenbacher engines, says that one 3.3 MW engine is available about 97.5 to 98.5% of the time; a 50 MW datacenter needs 16, and 17 (56.1 MW) for 99.9% or 20 (66.0 MW) for 99.999%, so 1.12 or 1.32 megawatts installed for each one served (computed).",
+   "url": "https://www.clarke-energy.com/2026/engineering-data-center-reliability-with-prime-running-gas-engines/",
+   "said": "single-unit availability in the ~97.5-98.5% range, including planned maintenance. ... Critical IT load: 50 MW Engine rating: 3.3 MW electrical ... -> 16 engines (N) Configuration 1: 99.9% Availability (3×9s) ... Total installed: 17 × 3.3 MW = 56.1 MW ... Configuration 2: 99.999% Availability (5×9s) ... Total installed: 20 × 3.3 MW = 66.0 MW",
+   "computed": [
+    {
+     "figure": "1.12",
+     "how": "56.1 / 50"
+    },
+    {
+     "figure": "1.32",
+     "how": "66.0 / 50"
+    }
+   ]
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"Clarke Energy, which sells Jenbacher engines, says that one 3.3 MW engine is available about 97.5 to 98.5% of the time; a 50 MW datacenter needs 16, and 17 (56.1 MW) for 99.9% or 20 (66.0 MW) for 99.999%, so 1.12 or 1.32 megawatts installed for each one served (computed).\" is done, and nothing later changed it: A dealer's worked example for a computing load of 50 MW, not a plant in service.",
+   "url": "https://www.clarke-energy.com/2026/engineering-data-center-reliability-with-prime-running-gas-engines/",
+   "said": "Clarke Energy is the authorised distributor and service provider for INNIO Group's Jenbacher gas engines. ... Critical IT load: 50 MW"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-04: The U.S. energy statistics agency put a new 211 MW aeroderivative gas turbine plant at USD 2,275 a kilowatt, USD 5.97 a megawatt-hour of variable upkeep, USD 9.99 a kilowatt a year of fixed upkeep and 9,447 Btu a kilowatt-hour, in dollars of 2025.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+   "said": "available Size time (2025$/ optimism costd,e (2025$/ (2025$/ Heat rateg ... Combustion turbine-aeroderivativeh 2027 211 2 $2,275 1.00 $2,275 $5.97 $9.99 9,447"
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"The U.S. energy statistics agency put a new 211 MW aeroderivative gas turbine plant at USD 2,275 a kilowatt, USD 5.97 a megawatt-hour of variable upkeep, USD 9.99 a kilowatt a year of fixed upkeep and 9,447 Btu a kilowatt-hour, in dollars of 2025.\" is done, and nothing later changed it: The figures count the power a plant can give to the grid, so spare machines for a datacenter come on top.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/EMM_Assumptions.pdf",
+   "said": "Costs and capacities are expressed in terms of net AC (alternating current) power available to the grid for the installed capacity"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2023-03: The U.S. energy statistics agency put a new 21 MW plant of gas engines at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf",
+   "said": "available Size time (2022$/ optimism costd,e (2022$/ (2022$/ Heat rateg ... Internal combustion engine 2024 21 2 $2,240 1.00 $2,240 $6.40 $39.57 8,295"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"The U.S. energy statistics agency put a new 21 MW plant of gas engines at USD 2,240 a kilowatt, USD 6.40 a megawatt-hour of variable upkeep, USD 39.57 a kilowatt a year of fixed upkeep and 8,295 Btu a kilowatt-hour, in dollars of 2022.\" is done, and nothing later changed it: The cost leaves out interest during building.",
+   "url": "https://www.eia.gov/outlooks/aeo/assumptions/pdf/elec_cost_perf.pdf",
+   "said": "Overnight costs exclude interest accrued during plant construction and development."
+  },
+  {
+   "id": "e13",
+   "claim": "on 2026-12-24: GE Vernova says one LM6000 aeroderivative gas turbine, about 57 MW, is available over 98 percent of the time, with an efficiency of 41%.",
+   "url": "https://www.gevernova.com/gas-power/products/gas-turbines/lm6000",
+   "said": "~57 MW SC output 41% SC efficiency ... The LM6000 offers greater than 99 percent start and operational reliability and over 98 percent availability."
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"GE Vernova says one LM6000 aeroderivative gas turbine, about 57 MW, is available over 98 percent of the time, with an efficiency of 41%.\" is done, and nothing later changed it: The maker's figure for one machine; it does not say what a plant with spares reaches.",
+   "url": "https://www.gevernova.com/gas-power/products/gas-turbines/lm6000",
+   "said": "The LM6000 offers greater than 99 percent start and operational reliability and over 98 percent availability."
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-12-24: Jenbacher lists its Type 6 gas engines, of up to 4,499 kW, at an electrical efficiency of up to 47.0%, for a plant that runs at full load.",
+   "url": "https://www.jenbacher.com/en/gas-engines/type-6",
+   "said": "All data according to full load and subject to technical development and modification. ... 50 Hz 60 Hz Electrical Output up to 4,499 kW Thermal Output up to 4,706 kW Voltage 400V, 6.3kV, 10.5kV Electrical Efficiency up to 47.0 %"
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"Jenbacher lists its Type 6 gas engines, of up to 4,499 kW, at an electrical efficiency of up to 47.0%, for a plant that runs at full load.\" is done, and nothing later changed it: The best case of a table for several versions and fuels, with an allowance of 5% on the fuel used.",
+   "url": "https://www.jenbacher.com/en/gas-engines/type-6",
+   "said": "Energy input is according to DIN ISO 3046 and DIN 6271, respectively, with a tolerance of + 5%."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2025-09-30: Williams agreed to invest about USD 3.1 billion in two more power projects, at about 5 times their yearly operating profit before depreciation (EBITDA), so about USD 620 million a year from the two (computed), under 10-year contracts at mostly fixed prices, to be done in the first half of 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000138/wmb-20251001.htm",
+   "said": "has agreed to invest approximately $3.1 billion in two additional power innovation projects ... The projects are anticipated to be completed in the first half of 2027, assuming timely receipt of permits. The projects are backed by 10-year, primarily fixed-price power purchase agreements with an unnamed large, investment-grade counterparty with an option for the customer to extend. The Company's build multiple for the projects is approximately 5x EBITDA.",
+   "computed": [
+    {
+     "figure": "620",
+     "how": "3.1 * 1000 / 5"
+    }
+   ]
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion: USD 4.4 billion is that group's 49% of the growth spending, about USD 9.0 billion for all owners (computed), and about USD 0.9 billion is further payment to Williams.\" was followed on 2026-11-02: Williams had USD 3.74 billion of it in July and USD 1 billion more in October 2026, the rest due through the first quarter of 2027; its quarterly report calls the money dedicated to building the projects.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The remaining committed capital is expected to be received through the first quarter of 2027, including $1 billion received in October 2026. These capital contributions are dedicated for funding the construction of the power projects. ... The initial contribution of $3.74 billion was received in July 2026"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Williams agreed to invest about USD 3.1 billion in two more power projects, at about 5 times their yearly operating profit before depreciation (EBITDA), so about USD 620 million a year from the two (computed), under 10-year contracts at mostly fixed prices, to be done in the first half of 2027.\" was followed on 2026-11-02: Williams' later report gives Apollo in Ohio, 490 MW, and Aquila in Utah, 520 MW, terms of 12.5 years each and starts in the second half of 2027, Aquila's into the first half of 2028.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm",
+   "said": "The Apollo project, in Ohio, has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and to provide 490 MW of capacity. The Aquila project, in Utah, also has a term of 12.5 years, and Williams expects the project to be placed into service in the second half of 2027 and the first half of 2028 and to provide 520 MW of capacity."
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-07-13: Williams sold 49% of its five power projects to a group led by Blackstone for USD 5.34 billion: USD 4.4 billion is that group's 49% of the growth spending, about USD 9.0 billion for all owners (computed), and about USD 0.9 billion is further payment to Williams.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "said": "Blackstone and its partners will provide Williams with $5.34 billion of committed capital in exchange for a 49% noncontrolling equity interest in the five Power Innovation projects. The commitment includes $4.4 billion, representing 49% of expected total growth capital expenditures, and approximately $0.9 billion of additional consideration to Williams.",
+   "computed": [
+    {
+     "figure": "9.0",
+     "how": "4.4 / 49 * 100"
+    }
+   ]
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"Williams put the cost of its partners' equity in the five power projects at about 6.35%, which is also the partners' target return, with no share for them in the long-term gain; Williams may start to buy them out after the seventh year, expected in July 2033.\" is done, and nothing later changed it: The release says cash above the target return lowers the partners' balance, and that Williams may buy them out for that balance between years 7 and 14.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex991.htm",
+   "said": "distributions that exceed Blackstone's targeted return will serve to reduce their investment balance. In addition, Williams has a buyout right between years 7 and 14 valued at the Blackstone outstanding investment balance amount"
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-07-13: Williams put the cost of its partners' equity in the five power projects at about 6.35%, which is also the partners' target return, with no share for them in the long-term gain; Williams may start to buy them out after the seventh year, expected in July 2033.",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312526301533/d152507dex992.htm",
+   "said": "$5.34B1 raised at ~6.35% cost of equity while preserving upside ... Partner has a target return of 6.35% with no participation in long-term upside ... Buyout Option LTM EBITDA Multiple1 Partner Investment Balance ... WMB's buyout right commences after the 7th anniversary of closing, expected to be July 2033."
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-11-04: Solaris earned on about 820 MW on average in the third quarter of 2026, down from about 950 MW in the second as it gave back rented machines; its 3.2 GW under long-term contracts is a separate count that takes in 900 MW signed the week before.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+   "said": "Last week, we signed our largest and longest power contract to date, a 15-year, 900 MW contract with a leading industrial and technology investment-grade customer. It is our third long-term contract with an investment-grade counterparty this year, bringing total capacity under long-term contracts to 3.2 GW. ... Third quarter 2026 averaged approximately 820 MW of capacity earning revenue, which decreased 14% compared to approximately 950 MW in second quarter 2026 primarily due to the planned release of temporary third-party generation"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"Solaris earned on about 820 MW on average in the third quarter of 2026, down from about 950 MW in the second as it gave back rented machines; its 3.2 GW under long-term contracts is a separate count that takes in 900 MW signed the week before.\" is done, and nothing later changed it: The 820 MW and the 3.2 GW are not part and whole: the first has held rented machines on the way out as the company moves to its own under long-term contracts.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+   "said": "bringing total capacity under long-term contracts to 3.2 GW. ... Third quarter 2026 averaged approximately 820 MW of capacity earning revenue ... primarily due to the planned release of temporary third-party generation as we transition to owned capacity under long-term contracts."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-09-30: Solaris said none of the leases from its Stateline venture to MZX Tech, its customer, which also owns 49.9% of the venture, had begun by 30 September 2026, so no lease revenue was booked.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "The Company holds a 50.1% equity interest in Stateline Power, LLC (\"Stateline\") ... Stateline was formed to provide off-grid power generation pursuant to a long-term equipment lease arrangement with MZX Tech LLC (\"MZX\"). The remaining 49.9% equity interest in Stateline is held by MZX and is presented as a non-controlling interest. ... Each lease with MZX commences on the date the underlying equipment is made available for use by MZX. As of September 30, 2026, no leases had commenced, and therefore no lease revenue was recognized"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"Solaris said none of the leases from its Stateline venture to MZX Tech, its customer, which also owns 49.9% of the venture, had begun by 30 September 2026, so no lease revenue was booked.\" is still open as of 2026-09-30: Solaris put the most it could lose from the venture at its own investment of USD 86.4 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "maximum exposure to loss from its involvement with Stateline is limited to its equity investment of $86.4 million"
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-09-30: Solaris held about USD 217 million of lease payments made in advance by those who lease its equipment at 30 September 2026 (computed).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Deferred revenue, current portion 14,467 5,777 ... Deferred revenue, net of current portion 202,413 - ... Deferred revenue consists of advance lease payments received from lessees under ASC 842 and is recognized as leasing revenue over the lease term.",
+   "computed": [
+    {
+     "figure": "217",
+     "how": "(14,467 + 202,413) / 1000"
+    }
+   ]
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Solaris held about USD 217 million of lease payments made in advance by those who lease its equipment at 30 September 2026 (computed).\" is done, and nothing later changed it: The report names no customer for the sum; the Stateline venture's own part was USD 6.9 million due within a year and USD 37.6 million later.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "Deferred revenue, current portion 6.9 - ... Deferred revenue, net of current portion 37.6"
+  },
+  {
+   "id": "e25",
+   "claim": "on 2025-05-23: Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "On May 23, 2025, Stateline entered into a Loan and Security Agreement (the \"Stateline Term Loan\") with Stonebriar Commercial Finance LLC ... equal to the lesser of $550.0 million or 80% of the total cost of the equipment collateral ... the advance bears interest at a fixed rate of 9.85% per annum, subject to a one-time adjustment based on market rates at that date, and is repaid over a 72-month term, with 80% amortized in equal monthly installments and the remaining 20% due as a balloon payment at maturity. The Stateline Term Loan is secured solely by Stateline's equipment collateral and related contracts and is non-recourse to the Company."
+  },
+  {
+   "id": "e25.state",
+   "claim": "the event \"Solaris's Stateline venture borrowed on its gas machines from Stonebriar Commercial Finance: up to USD 550.0 million or 80% of their cost, whichever is less, at 9.85% a year once fixed, repaid over 72 months with a last payment of 20%, and with no claim on Solaris itself.\" was followed on 2026-09-30: USD 408.2 million was drawn at 30 September 2026; from the first quarter of 2027 the venture must earn at least 1.35 times its fixed charges.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+   "said": "beginning in the quarter ending March 31, 2027, requires Stateline to maintain a fixed charge coverage ratio of at least 1.35 to 1.00 ... As of September 30, 2026, outstanding advances totaled $408.2 million"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2026-11-09: Kodiak spent USD 10,404 thousand in the third quarter of 2026 to run a rented power fleet with 382 MW earning or contracted, about USD 27 thousand a megawatt for the quarter (computed), before depreciation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm",
+   "said": "Three Months Ended September 30, 2026 Revenue $ 318,434 $ 41,955 $ 41,403 $ 401,792 Cost of operations (exclusive of depreciation and amortization) 95,614 10,404 36,731 142,749 ... Fleet capacity (hp / MW) (1) 4,592,143 hp 4,456,492 hp 3.0 % 413 MW - n/m Revenue-generating (hp / MW) (2) 4,515,584 hp 4,350,576 hp 3.8 % 382 MW",
+   "computed": [
+    {
+     "figure": "27",
+     "how": "10,404 / 382"
+    }
+   ]
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Kodiak spent USD 10,404 thousand in the third quarter of 2026 to run a rented power fleet with 382 MW earning or contracted, about USD 27 thousand a megawatt for the quarter (computed), before depreciation.\" is done, and nothing later changed it: The count of megawatts takes in units signed for but not yet at work, so the cost for each megawatt at work is higher.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767042/000176704226000079/kgs-20260930.htm",
+   "said": "Revenue-generating horsepower and megawatts include units that are operating under contract and generating revenue and units which are available to be deployed and for which we have a signed contract"
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-11-10: CoreWeave earned USD 3,661 million of revenue in the third quarter of 2026 with over 1.7 GW of active power, at most about USD 2.15 million for each megawatt active at its end (computed); its adjusted EBITDA was USD 2,256 million, its adjusted operating income USD 379 million, its operating income USD 207 million, 6% of revenue, and its net loss USD 709 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+   "said": "(In millions, except percentages and per share amounts) Three Months Ended September 30, 2026 2025 Revenue $ 3,661 $ 1,365 Operating expenses 3,454 1,313 Operating income $ 207 $ 52 Operating income margin 6 % 4 % Interest expense, net $ (846) $ (310) Net loss $ (709) $ (110) ... Adjusted EBITDA $ 2,256 $ 838 Adjusted EBITDA margin 62 % 61 % Adjusted operating income $ 379 $ 217 ... Added more than 200 MWs of active power to reach over 1.7 GW, doubling our active footprint since the start of the year",
+   "computed": [
+    {
+     "figure": "2.15",
+     "how": "3,661 / (1.7 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"CoreWeave earned USD 3,661 million of revenue in the third quarter of 2026 with over 1.7 GW of active power, at most about USD 2.15 million for each megawatt active at its end (computed); its adjusted EBITDA was USD 2,256 million, its adjusted operating income USD 379 million, its operating income USD 207 million, 6% of revenue, and its net loss USD 709 million.\" is done, and nothing later changed it: Active power doubled since the start of the year, so the megawatts at the end of the quarter are more than earned the revenue; the release uses the term active power without defining it.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+   "said": "Added more than 200 MWs of active power to reach over 1.7 GW, doubling our active footprint since the start of the year ... We continue to expect more than 1.85 gigawatts of active power at year-end."
+  },
+  {
+   "id": "e27",
+   "claim": "on 2025-12-26: Atlas Energy's Socorro unit agreed to lease about 240 MW of generators from Stonebriar, which would advance up to USD 385.0 million, at the overnight rate SOFR plus 635 basis points until delivery, with Atlas as guarantor.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526445547/aesi-20260930.htm",
+   "said": "for the manufacture of approximately 240 MW of power generation equipment (the \"Equipment\") to Stonebriar ... Stonebriar will make periodic advances up to $385.0 million ... equal to the sum of one-month Secured Overnight Financing Rate (\"SOFR\") plus 635 basis points ... The obligations under the Lease Agreement are guaranteed on an unsecured basis by the Company."
+  },
+  {
+   "id": "e27.state",
+   "claim": "the event \"Atlas Energy's Socorro unit agreed to lease about 240 MW of generators from Stonebriar, which would advance up to USD 385.0 million, at the overnight rate SOFR plus 635 basis points until delivery, with Atlas as guarantor.\" was followed on 2026-08-28: Atlas and Stonebriar ended the lease by agreement on 28 August 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526445547/aesi-20260930.htm",
+   "said": "On August 28, 2026, the Company and Stonebriar mutually terminated the Lease Documents."
+  },
+  {
+   "id": "e26",
+   "claim": "on 2026-02-10: Fermi America borrowed on its gas turbines from MUFG Bank: up to USD 500,000 thousand, at the overnight rate SOFR plus 4.0% a year, due on 10 August 2027, for Project Matador in Texas.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "On February 10, 2026 (the \"Closing Date\"), Fermi Turbine Warehouse LLC entered into an Equipment Supply Loan Financing Agreement with MUFG Bank, Ltd. (\"MUFG\") providing for a senior secured equipment loan warehouse facility with a total commitment of up to $500,000 (the \"Turbine Warehouse Equipment Financing\"). The facility matures on August 10, 2027. ... (\"SOFR\"), in each case plus 4.0% per annum. As of September 30, 2026, $444,862 was outstanding under the facility."
+  },
+  {
+   "id": "e26.state",
+   "claim": "the event \"Fermi America borrowed on its gas turbines from MUFG Bank: up to USD 500,000 thousand, at the overnight rate SOFR plus 4.0% a year, due on 10 August 2027, for Project Matador in Texas.\" was followed on 2026-10-09: MUFG passed all of its loans to a group of new lenders in October 2026; it is a default if financing for at least 400 MW of generation is not in place by 10 February 2027.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
+   "said": "an event of default will occur if the Company or one of its affiliates has not consummated, by February 10, 2027, a fully committed financing facility for the first phase of Project Matador sufficient, together with any equity, to fund at least 400 MW of power generation capacity. ... MUFG assigned all of its loans and commitments under the Turbine Warehouse Equipment Financing to a syndicate of new lenders."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-07-16: Yesil Global Enerji, a Turkish operator of landfill gas plants that seeks a listing in the United States, assumes about USD 90 a megawatt-hour, fuel left out and passed on to the customer, for on-site gas power it would own under contracts of 10 to 15 years.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087162/000149315226033580/formf-1a.htm",
+   "said": "on a 10-to-15-year long-term Power Purchase Agreement. ... total approximately $0.09 per kWh, or approximately $90 per MWh, excluding the cost of the natural-gas fuel commodity, which is indexed and passed through to the customer."
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Yesil Global Enerji, a Turkish operator of landfill gas plants that seeks a listing in the United States, assumes about USD 90 a megawatt-hour, fuel left out and passed on to the customer, for on-site gas power it would own under contracts of 10 to 15 years.\" is still open as of 2026-07-16: A plan's assumption, not a signed price: the filing gives no assurance that it will reach these rates.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087162/000149315226033580/formf-1a.htm",
+   "said": "there can be no assurance that we will achieve these rates."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-06-10: ERock told investors that its small gas generators can run without a break at full capacity with 99.999% reliability, and that larger engines and small turbines often need more spare machines to match that at a datacenter.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "are capable of continuously operating at their designed capacity with 99.999% reliability. ... Larger engines typically require greater oversizing for N+1 reliability ... Such turbines also often require greater equipment redundancy to achieve comparable availability for large data-center and other mission-critical customers."
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"ERock told investors that its small gas generators can run without a break at full capacity with 99.999% reliability, and that larger engines and small turbines often need more spare machines to match that at a datacenter.\" is done, and nothing later changed it: The maker's claim about its own machines and its rivals'; for McCloud it gives 366 MW from 163 of its generators and calls the plant one that can be serviced while it runs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "to provide 366 MW of onsite generating capacity (the \"McCloud Generation Facility\") ... The McCloud Generation Facility will comprise 163 modular RockBlocks with an initial commercial operation date targeted for mid-2027 to provide multiple years of concurrently maintainable, high reliability bridge power"
+  },
+  {
+   "id": "e29",
+   "claim": "on 2025-12-22: ERock took a secured loan of USD 30.0 million, due on 29 November 2030, at the prime rate plus 2.25% or 9.50%, whichever is greater.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "The 2025 Term Loan has a maturity date of November 29, 2030. Interest on the 2025 Term Loan is payable monthly and accrues at a rate equal to the greater of (i) the prime rate plus 2.25% and (ii) 9.50% ... On December 22, 2025, we entered into a loan and security agreement (the \"2025 Credit Agreement\"), which provides for a senior secured term loan in the initial principal amount of $30.0 million"
+  },
+  {
+   "id": "e29.state",
+   "claim": "the event \"ERock took a secured loan of USD 30.0 million, due on 29 November 2030, at the prime rate plus 2.25% or 9.50%, whichever is greater.\" was followed on 2026-06-10: The prospectus planned to repay it from the share sale, with a fee of USD 3.0 million.",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526265898/d12401d424b4.htm",
+   "said": "to repay approximately $30.0 million of the outstanding indebtedness under the 2025 Term Loan and a $3.0 million prepayment fee."
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-03-18: Wärtsilä, which sells engines, worked out that a 300 MW off-grid datacenter in Texas needs 358 MW of its engines for 99.9% uptime, 465 MW of aeroderivative turbines or 510 MW of combined-cycle plant: 1.19, 1.55 and 1.70 megawatts installed for each one served (computed).",
+   "url": "https://www.wartsila.com/docs/default-source/investors/financial-materials/other-ir-presentations/data-centre-seminar-presentation.pdf?sfvrsn=fff81242_1",
+   "said": "Case example: 300 MW off-grid data centre, Texas ... solution must meet 99.9% uptime and availability requirements ▪ To reach 300 MW with these uptime and availability requirements, you 210 MW need the following installed capacity: 400 165 MW W34 engine: 358 MW 57 MW Aero 465 MW 300 CCGT 510 MW",
+   "computed": [
+    {
+     "figure": "1.19",
+     "how": "358 / 300"
+    },
+    {
+     "figure": "1.55",
+     "how": "465 / 300"
+    },
+    {
+     "figure": "1.70",
+     "how": "510 / 300"
+    }
+   ]
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Wärtsilä, which sells engines, worked out that a 300 MW off-grid datacenter in Texas needs 358 MW of its engines for 99.9% uptime, 465 MW of aeroderivative turbines or 510 MW of combined-cycle plant: 1.19, 1.55 and 1.70 megawatts installed for each one served (computed).\" is done, and nothing later changed it: The maker's own calculation, comparing its engine with the turbines of others.",
+   "url": "https://www.wartsila.com/docs/default-source/investors/financial-materials/other-ir-presentations/data-centre-seminar-presentation.pdf?sfvrsn=fff81242_1",
+   "said": "Source: Wärtsilä calculations from internal and external sources *Calculations for 358 MW: (33 x 9.2 MW + 6 x 9.2 MW) , W34SG engine Assumptions: SGT-800 (CCGT), LM2500 (Aero) vs. W34SG (engine)"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-12-24: Wärtsilä lists its 50SG gas engine, 18 875 kW at the American grid's frequency, at 7 207 kilojoules a kilowatt-hour, an electrical efficiency of 50.0%.",
+   "url": "https://www.wartsila.com/energy/solutions/engine-power-plants/wartsila-50sg-gas-engine",
+   "said": "Rated electrical power (kW) 18 434 (50Hz) 18 875 (60Hz) Electrical efficiency (%) 50.2 (50Hz) 50.0 (60Hz) Heat rate (kJ/kWh) 7 165 (50Hz) 7 207 (60Hz)"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"Wärtsilä lists its 50SG gas engine, 18 875 kW at the American grid's frequency, at 7 207 kilojoules a kilowatt-hour, an electrical efficiency of 50.0%.\" is done, and nothing later changed it: The maker's rating at the generator, not a plant's yearly average.",
+   "url": "https://www.wartsila.com/energy/solutions/engine-power-plants/wartsila-50sg-gas-engine",
+   "said": "Rated electrical power (kW) 18 434 (50Hz) 18 875 (60Hz)"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-12: Wärtsilä's study says engine plants need spare capacity of about 20 to 30% of a datacenter's peak demand, and combined-cycle turbines 85 to 95%, to serve it off the grid.",
+   "url": "https://www.wartsila.com/energy/unlock-power-unleash-growth/power-solutions-for-ai",
+   "said": "engine-based solutions require the lowest total installed capacity, with thermal redundancy requirements equivalent to approximately 20-30% of peak data centre demand. ... Combined-cycle gas turbines (CCGTs) therefore have the highest oversizing requirement of the technologies assessed, ranging from approximately 85-95% of data centre capacity across the three case studies."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"Wärtsilä's study says engine plants need spare capacity of about 20 to 30% of a datacenter's peak demand, and combined-cycle turbines 85 to 95%, to serve it off the grid.\" is done, and nothing later changed it: The study, by a maker of engines, also puts grid power for Texas industry in 2025 at about EUR 59 a megawatt-hour and says that on-site power's case there rests more on speed.",
+   "url": "https://www.wartsila.com/energy/unlock-power-unleash-growth/power-solutions-for-ai",
+   "said": "In Texas, the average industrial electricity price in 2025 was approximately EUR 59/MWh [5]. ... while in Texas its economic case is more strongly supported by the value of speed-to-power and avoiding costly grid connection delays."
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-12-02: Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler: first power is expected in the fourth quarter of 2028, the last phase in 2030, and the 20-year term runs from the completion of that last phase. It now counts about USD 17 billion for over 5 GW of projects, at most about USD 3.4 million a megawatt (computed).",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "definitive agreements with an investment-grade hyperscaler to develop Project Argo, a 2.5-gigawatt power generation project in Texas. ... first power expected in fourth quarter 2028 and ramping in phases through 2030. ... Project Argo is supported by a 20-year contractual term upon completion of the final phase in 2030 and has an attractive build multiple consistent with prior Williams' power projects and targeted return on invested capital. With Project Argo, Williams is now investing approximately $17 billion to execute over 5 gigawatts of projects across its power business.",
+   "computed": [
+    {
+     "figure": "3.4",
+     "how": "17 * 1000 / (5 * 1000)"
+    }
+   ]
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Williams signed Project Argo, 2.5 GW of on-site gas power in Texas for an investment-grade hyperscaler: first power is expected in the fourth quarter of 2028, the last phase in 2030, and the 20-year term runs from the completion of that last phase. It now counts about USD 17 billion for over 5 GW of projects, at most about USD 3.4 million a megawatt (computed).\" is still open as of 2026-12-02: Not yet built; the release gives no separate cost for Argo, calling its cost against yearly earnings consistent with the earlier projects.",
+   "url": "https://www.williams.com/2026/12/02/williams-expands-power-platform-with-2-5-gigawatt-project-2/",
+   "said": "has an attractive build multiple consistent with prior Williams' power projects and targeted return on invested capital."
+  }
+ ]
+}

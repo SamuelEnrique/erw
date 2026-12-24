@@ -1,0 +1,293 @@
+{
+ "part": "p3_rules",
+ "cells": [
+  {
+   "id": "e1",
+   "claim": "on 2025-06-20: Texas Senate Bill 6 lets ERCOT, once it has used all its other market services but the frequency ones, have an interconnected large load switch to its on-site backup or cut its use. It reaches plant that cannot send power to the grid and can serve at least half of the site's demand; no emissions limit may be broken for it.",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm",
+   "said": "\"on-site backup generating facilities\" means generation that is not capable of exporting energy to the ERCOT transmission grid and that, in the aggregate, can serve at least 50 percent of on-site demand. ... After the independent organization deploys all available market services, except for frequency responsive services, the independent organization may direct the applicable electric utility or municipally owned utility to require the large load customer to either deploy the customer's on-site backup generating facilities or curtail load. ... This subsection does not: (1) authorize or require a violation of any emissions limitation"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2025-06-20: Senate Bill 6 also makes the utilities able to cut large loads in a firm load shed, the forced cuts of an emergency: it covers customers at transmission voltage interconnected after 31 December 2025, critical industrial loads and critical gas facilities apart. Their utility must have a protocol for it, with any equipment needed put in before the customer is connected.",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.htm",
+   "said": "transmission-voltage customer develops a protocol, including the installation of any necessary equipment or technology before the customer is interconnected, to allow the load to be curtailed during firm load shed. ... This subsection applies only to a load interconnected after December 31, 2025, that is not: (1) load operated by a critical load industrial customer, as defined by Section 17.002; or (2) designated as a critical natural gas facility"
+  },
+  {
+   "id": "e10",
+   "claim": "on 2026-11: A bill before the 2027 Texas legislature, Senate Bill 296, would bar state and local permits for new or larger data centers for two years, and bar utilities from switching on new service to them. It covers sites of 20 megawatts or more, or 50,000 square feet; a project would also need a local vote and a state permit.",
+   "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00296I.htm",
+   "said": "S.B. No. 296 ... have a designed aggregate maximum electric demand of 20 megawatts or more; or (B) contain or are proposed to contain 50,000 square feet or more ... TWO-YEAR MORATORIUM. (a) Before the second anniversary of the effective date of the Act adding this chapter, a state agency or political subdivision may not issue a permit, approval, authorization, or certificate for the construction or expansion of a project, and a utility may not energize a new or expanded electric service connection for a project. ... LOCAL ELECTION REQUIRED. ... without a data center impact permit issued by the commission"
+  },
+  {
+   "id": "e10.state",
+   "claim": "the event \"A bill before the 2027 Texas legislature, Senate Bill 296, would bar state and local permits for new or larger data centers for two years, and bar utilities from switching on new service to them. It covers sites of 20 megawatts or more, or 50,000 square feet; a project would also need a local vote and a state permit.\" is still open as of 2026-12-24: The text on the legislature's site is the bill as introduced. If passed it would take effect at once with two-thirds of each house, and otherwise on 1 September 2027.",
+   "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00296I.htm",
+   "said": "This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house ... does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2027."
+  },
+  {
+   "id": "e11.state",
+   "claim": "the event \"The Sierra Club and Public Citizen gave Vantage and VoltaGrid 60 days' notice of a suit under the Clean Air Act over 423 megawatts of gas plant at two San Antonio data center campuses. They allege that the companies took minor source permits by counting each data center and its power plant as separate sources.\" was followed on 2026-09-21: The groups filed the suit in federal court on 21 September 2026.",
+   "url": "https://environmentalintegrity.org/news/environmental-groups-sue-illegal-data-center-power-plant-projects-in-san-antonio/",
+   "said": "September 21, 2026 ... Three environmental groups today filed a federal lawsuit against the developers of a pair of data center campuses with gas-fired power plants"
+  },
+  {
+   "id": "e12.state",
+   "claim": "the event \"Public Citizen and the Sierra Club sued Vantage and VoltaGrid in the federal court in San Antonio over approximately 405 MW of gas plant at two data center campuses. The complaint alleges that they split each campus into two sources, plant and backup diesels, to pass as minor ones under the state's standard permits.\" is still open as of 2026-09-21: By the groups' account, they ask the court to stop building and running at the data centers and their power plants until the stricter permitting is done.",
+   "url": "https://environmentalintegrity.org/news/environmental-groups-sue-illegal-data-center-power-plant-projects-in-san-antonio/",
+   "said": "make the companies stop all construction and operation activities at the data centers and their power plants until they undergo the rigorous permitting"
+  },
+  {
+   "id": "e11",
+   "claim": "on 2026-07-22: The Sierra Club and Public Citizen gave Vantage and VoltaGrid 60 days' notice of a suit under the Clean Air Act over 423 megawatts of gas plant at two San Antonio data center campuses. They allege that the companies took minor source permits by counting each data center and its power plant as separate sources.",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/07/2026-07-22-Vantage-Voltagrid-NOI_final.pdf",
+   "said": "July 22, 2026 ... submitted by the Sierra Club and Public Citizen ... If Vantage and VoltaGrid do not resolve the noticed violations within 60-days of issuance of this letter ... Citizens will file suit ... 423 megawatts of behind-the-meter electricity to power two San Antonio data center campuses ... they obtained “minor” source permits ... They did this by claiming each data center, and each co- located power plant at each location are separate sources of pollutants that purportedly fall below major-source thresholds."
+  },
+  {
+   "id": "e12",
+   "claim": "on 2026-09-21: Public Citizen and the Sierra Club sued Vantage and VoltaGrid in the federal court in San Antonio over approximately 405 MW of gas plant at two data center campuses. The complaint alleges that they split each campus into two sources, plant and backup diesels, to pass as minor ones under the state's standard permits.",
+   "url": "https://environmentalintegrity.org/wp-content/uploads/2026/09/Lawsuit-against-Vantage-Voltagrid-data-centers-9.21.26.pdf",
+   "said": "UNITED STATES DISTRICT COURT FOR THE WESTERN DISTRICT OF TEXAS SAN ANTONIO DIVISION PUBLIC CITIZEN and SIERRA CLUB Plaintiffs, v. ... is approximately 405 MW ... masking their true potential to emit by: (1) splitting the power generating capacity of each data center campus nominally into two sources ... a gas-fired power plant and a suite of industrial scale diesel-powered backup generators; and (2) by seeking minor source standard permits and registrations without federally enforceable limits or controls."
+  },
+  {
+   "id": "e4",
+   "claim": "on 2026-10-08: A Texas rule makes a customer asking for 75 MW or more tell the utility of any backup plant it has or plans: its capacity, its fuel, the limits its environmental permits set on hours of running, and how fast it can take the load.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "customer’s total expected non-coincident peak demand at a single site is equal to or exceeds 75 MW ... must also disclose the following information: (i) the nameplate capacity of each of the backup generating facilities and on-site backup generating facilities, as applicable; (ii) the fuel source and operational characteristics of each of the backup generating facilities and on-site backup generating facilities, as applicable, including run hour limitations and fuel storage limitations under the existing environmental permits; and (iii) how quickly each of the backup generating facilities and on-site backup generating facilities, as applicable, can reach their full capacity to serve the load."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"A Texas rule makes a customer asking for 75 MW or more tell the utility of any backup plant it has or plans: its capacity, its fuel, the limits its environmental permits set on hours of running, and how fast it can take the load.\" is done, and nothing later changed it: The rule has been in effect since 8 October 2026.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.194/25.194.pdf",
+   "said": "effective 10/08/2026 (P-58481)"
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-04-15: The Texas rule on a large load that shares a power plant's connection covers plants registered with ERCOT as stand-alone on 1 September 2025. The state commission may approve with conditions, among them that the load behind the meter cut its use during certain events. A plant that had the load beside it when it first ran is outside the rule.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.205/25.205.pdf",
+   "said": "This section does not apply to a generation resource or energy storage resource that meets the following criteria: (1) the modeled generation resource or energy storage resource facility included a co- located large load customer at the time of the generation resource or energy storage resource’s energization ... A generation resource registered with ERCOT as a stand-alone generation resource as of September 1, 2025 ... The commission may impose conditions on a net metering arrangement, including requiring one or more of the following: (A) the retail customer(s) served behind-the-meter to reduce load during certain events"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The Texas rule on a large load that shares a power plant's connection covers plants registered with ERCOT as stand-alone on 1 September 2025. The state commission may approve with conditions, among them that the load behind the meter cut its use during certain events. A plant that had the load beside it when it first ran is outside the rule.\" is done, and nothing later changed it: The rule has been in effect since 15 April 2026.",
+   "url": "https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.205/25.205.pdf",
+   "said": "effective 4/15/2026 (P-58479)"
+  },
+  {
+   "id": "e6",
+   "claim": "on 2026-07-24: The Texas commission let a second Crusoe data center, of 260 MW, share the connection of the 265.5 MW Goodnight wind plant in Armstrong County, on the condition that it cut its use in full within 30 minutes of ERCOT's instruction. The applicants had objected that both centers together would then give up 525.5 MW, against a plant of 265.5.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_69_1668205.PDF",
+   "said": "Ensign and Crusoe contend that if the Crusoe Two Load (which is 260 MW) is also obligated to curtail, it would result in a total curtailment of 525.5 MW even though the underlying generation facility at issue in the net metering arrangement call generate only up to 265.5 MW. ... 3. Goodnight owns and operates GOODNIT1, a stand-alone 265.5-MW wind generation resource in Armstrong County. ... within 30 minutes of ERCOT's instruction ... Crusoe and Ensign must ensure that the Crusoe Two Load fully curtails its consumption in the manner directed by ERCOT ... The Commission approves the proposed net metering arrangement in this proceeding, with the following conditions."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"The Texas commission let a second Crusoe data center, of 260 MW, share the connection of the 265.5 MW Goodnight wind plant in Armstrong County, on the condition that it cut its use in full within 30 minutes of ERCOT's instruction. The applicants had objected that both centers together would then give up 525.5 MW, against a plant of 265.5.\" is still open as of 2026-10-19: Ensign, which is to run the data center, told the commission that it has asked a Travis County court to reverse or send back parts of the order, the duty to cut in full among them.",
+   "url": "https://interchange.puc.texas.gov/Documents/59220_75_1694610.PDF",
+   "said": "October 19, 2026 ... Ensign Infrastructure LLC (Ensign) is seeking judicial review of the order issued by the Public Utility Commission of Texas on July 24,2026 ... TRAVIS COUNTY, TEXAS ... Ensign requests that the Court reverse or remand the Commission' s findings, conclusions, and ordering paragraphs relating to Condition 1 (imposing a full curtailment obligation on Crusoe Two"
+  },
+  {
+   "id": "e8",
+   "claim": "on 2026-11-09: Texas legislators could file bills for their next session from 9 November 2026. The 90th Legislature's regular session opens at noon on 12 January 2027.",
+   "url": "https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf",
+   "said": "Monday, November 9, 2026 First day legislators and legislators-elect may file bills for the 90th Legislature ... Tuesday, January 12, 2027 First day of 90th Regular Session; Legislature convenes at noon"
+  },
+  {
+   "id": "e14",
+   "claim": "on 2025-08-19: Vantage announced Frontier, a planned data center campus of 1.4 GW in Shackelford County, Texas, costing over USD 25 billion. Building had begun, it said, and the first of 10 data centers was scheduled for the second half of 2026.",
+   "url": "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/",
+   "said": "announced its largest investment to date of over $25 billion to develop a mega-scale 1.4GW data center campus in Shackelford County, Texas. ... The campus will be home to 10 data centers ... Construction on the campus has already begun, with the first building scheduled for delivery in the second half of 2026."
+  },
+  {
+   "id": "e15",
+   "claim": "on 2026-09-28: Crusoe said it is building Google's data center campus in Armstrong County, Texas, on ground broken in June 2025. The campus is tied directly to two wind farms next door of 265.5 MW each, one running and one being built, and wind power it does not need goes to the grid.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+   "said": "CLAUDE, TX - September 28, 2026 - Crusoe, the AI factory company, today announced it is the developer of Google’s data center campus under construction in Armstrong County outside of Amarillo. ... We broke ground in June 2025 ... direct connection to Serena's adjacent Goodnight 1 (265.5 MW) wind farm, which is operational, and Goodnight 2 (265.5 MW) wind farm, which is currently under construction ... When wind generation exceeds campus demand, surplus power is supplied back to the grid"
+  },
+  {
+   "id": "e15.state",
+   "claim": "the event \"Crusoe said it is building Google's data center campus in Armstrong County, Texas, on ground broken in June 2025. The campus is tied directly to two wind farms next door of 265.5 MW each, one running and one being built, and wind power it does not need goes to the grid.\" is still open as of 2026-09-28: The campus and the second wind farm were under construction; the release names no gas plant and no day for first computing.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
+   "said": "Construction broke ground in June 2025 and is underway, with more than 5,500 skilled laborers on-site daily"
+  },
+  {
+   "id": "e23",
+   "claim": "on 2026-08-05: The hearing officer on Project Jupiter's New Mexico air permit ordered the parties to say whether the campus can still get its 400 million cubic feet of gas a day after the state denied the pipeline's right-of-way.",
+   "url": "https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-08-04-AQB-26-57-Order-Briefing-Dismissal-filed.pdf",
+   "said": "Whether any legally obtainable alternative source of natural gas exists capable of supplying the approximately 400 million cubic feet of natural gas per day required by Project Jupiter; ... Whether Applicants intend to administratively appeal the Commissioner of Public Lands' denial of the Green Chili Lateral rights-of-way and business lease;"
+  },
+  {
+   "id": "e17",
+   "claim": "on 2026-05-10: The Environmental Protection Agency proposed to let builders of power plants, data centers and factories start on parts that emit nothing, such as certain cement pads, wiring and piping, before they hold a federal major source air permit.",
+   "url": "https://www.epa.gov/newsreleases/epa-proposes-redefining-begin-actual-construction-remove-unnecessary-impediments",
+   "said": "non-emitting components or structures, such as certain cement pads and wiring, piping, and associated support structures. ... If finalized as proposed, Americans will be able to start building non-emitting components or structures for essential power generation, data centers, and manufacturing prior to obtaining a major New Source Review (NSR) permit."
+  },
+  {
+   "id": "e17.state",
+   "claim": "the event \"The Environmental Protection Agency proposed to let builders of power plants, data centers and factories start on parts that emit nothing, such as certain cement pads, wiring and piping, before they hold a federal major source air permit.\" is still open as of 2026-12-07: The agency's page, last updated on 7 December 2026, still lists it as a proposed rule.",
+   "url": "https://www.epa.gov/nsr",
+   "said": "May 11, 2026 - Revision to “Begin Actual Construction” in the New Source Review (NSR) Preconstruction Permitting Program; Proposed Rule ... Last updated on December 7, 2026"
+  },
+  {
+   "id": "e20.state",
+   "claim": "the event \"The Environmental Protection Agency proposed to give state and local agencies more say over how much public participation their permits for minor sources need.\" is still open as of 2026-12-07: The agency's page, last updated on 7 December 2026, still lists it as a proposed rule.",
+   "url": "https://www.epa.gov/nsr",
+   "said": "July 1, 2026 - Minor New Source Review Program Public Participation Requirements for State Implementation Plans; Proposed Rule ... Last updated on December 7, 2026"
+  },
+  {
+   "id": "e20",
+   "claim": "on 2026-07-07: The Environmental Protection Agency proposed to give state and local agencies more say over how much public participation their permits for minor sources need.",
+   "url": "https://www.epa.gov/nsr/nsr-regulatory-actions",
+   "said": "The changes described in this proposed rulemaking would provide state and local air pollution control agencies with greater discretion to identify the requisite level of public participation that is appropriate in their minor NSR programs. Proposed Rule - Federal Register - July 7, 2026 (91 FR 41591)"
+  },
+  {
+   "id": "e18",
+   "claim": "on 2026-09-22: A final federal rule says that most decisions made in a permit to build a plant will not be second-guessed later, when it seeks its Title V permit to operate.",
+   "url": "https://www.epa.gov/title-v-operating-permits/current-regulations-and-regulatory-actions",
+   "said": "September 22, 2026 - EPA issued a final rule ... That most preconstruction permitting decisions in NSR permits will not be subject to later second-guessing through the CAA title V permitting process."
+  },
+  {
+   "id": "e7",
+   "claim": "on 2026-12-17: A load in ERCOT's first joint study has until 5 p.m. on 29 January 2027, with no extension, to withdraw, to ask for fewer megawatts, to take its power later, or to change its end use, all by notice from its utility to ERCOT. Security is given back for the megawatts dropped, less what is owed; a sale of the whole load has no deadline.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "TSP/DSP Deadline: Jan. 29, 2027 TSP/DSP Deadline: Jan. 29, 2027 Ongoing 5:00 p.m. CPT, no extensions ... Withdraw, reduce requested MW, Change end use, such as data Whole-load transfers accepted on or move energization later. ... Financial security is returned for the only change. ... withdrawn or reduced MW, less ... amounts owed. ... Deadline for TSP/DSP to inform ERCOT a Large Load is"
+  },
+  {
+   "id": "e7.state",
+   "claim": "the event \"A load in ERCOT's first joint study has until 5 p.m. on 29 January 2027, with no extension, to withdraw, to ask for fewer megawatts, to take its power later, or to change its end use, all by notice from its utility to ERCOT. Security is given back for the megawatts dropped, less what is owed; a sale of the whole load has no deadline.\" is still open as of 2026-12-17: After that day ERCOT means to run the study from April to October 2027 and to post its report on 8 October 2027.",
+   "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+   "said": "Apr.-Oct. 2027 ERCOT performs Batch Zero studies ... Oct. 8, 2027 Batch Zero study report posted"
+  },
+  {
+   "id": "e1.state",
+   "claim": "the event \"Texas Senate Bill 6 lets ERCOT, once it has used all its other market services but the frequency ones, have an interconnected large load switch to its on-site backup or cut its use. It reaches plant that cannot send power to the grid and can serve at least half of the site's demand; no emissions limit may be broken for it.\" was followed on 2026-12-22: ERCOT published an interim plan for using this power, and said it had not yet identified any load that meets the test.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "ERCOT has not yet identified any Large Load customers that meet the backup generation criteria for curtailment under section 37.0561(e)"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Senate Bill 6 also makes the utilities able to cut large loads in a firm load shed, the forced cuts of an emergency: it covers customers at transmission voltage interconnected after 31 December 2025, critical industrial loads and critical gas facilities apart. Their utility must have a protocol for it, with any equipment needed put in before the customer is connected.\" is still open as of 2026-12-22: ERCOT is still holding workshops on how this and other cuts to large loads should work in the longer term, and means to file rules after them.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "ERCOT is conducting a series of workshops to gather stakeholder input on how this and other curtailment processes should be implemented for a larger volume of Large Loads in the longer term. ERCOT intends to file Protocol revisions"
+  },
+  {
+   "id": "e3",
+   "claim": "on 2026-12-22: ERCOT set an interim plan for cutting off large loads whose backup can serve at least 50% of their load: at the second level of a grid emergency, once other services are used, it may order all of them at once to curtail in full, within 30 minutes of its call to their transmission operator.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "any Large Load customer with backup generation sufficient to serve at least 50% of the customer's load ... When ERCOT has declared an EEA Level 2, and available market services other than frequency responsive services have been deployed, ERCOT may direct Transmission Operators (TO) with BSCLs via hotline call to curtail those BSCLs within 30 minutes of the instruction to the TO. At this time, all BSCLs will be simultaneously deployed if ERCOT issues such a directive. ... to achieve full curtailment no later than 30 minutes from the time of ERCOT's instruction to the TO."
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"ERCOT set an interim plan for cutting off large loads whose backup can serve at least 50% of their load: at the second level of a grid emergency, once other services are used, it may order all of them at once to curtail in full, within 30 minutes of its call to their transmission operator.\" is still open as of 2026-12-22: It holds until ERCOT's rules are revised. The list of loads, which only transmission operators see, is renewed every Wednesday, each load on it must be told, and ERCOT takes the plan up at a workshop on 13 January 2027.",
+   "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+   "said": "available only to TOs on the ERCOT Market Information System (MIS). The BSCL Curtailment Plan will be updated every Wednesday ... TOs must notify each BSCL identified ... intended to be only used until those Protocol revisions are implemented. ERCOT will provide more information about this interim BSCL curtailment procedure at the January 13, 2027 SB6 Large Load Curtailment Workshop."
+  },
+  {
+   "id": "e21",
+   "claim": "on 2026-12-17: The federal energy commission authorized the 17.77-mile pipeline that is to bring gas to Project Jupiter, almost 11 months after it was asked. With no protest the approval would have been automatic after 60 days; the commission's own staff and others protested.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "(Issued December 17, 2026) On January 29, 2026, Transwestern Pipeline Company, LLC (Transwestern) filed a prior notice request ... approximately 17.77-mile-long ... Commission staff, Public Citizen, Inc. (Public Citizen), and the Center for Biological Diversity, the Sierra Club, and Food & Water Watch (collectively, Sierra Club) filed timely protests ... is automatic so long as no protests are filed within 60 days of the date the notice is issued by the Commission"
+  },
+  {
+   "id": "e21.state",
+   "claim": "the event \"The federal energy commission authorized the 17.77-mile pipeline that is to bring gas to Project Jupiter, almost 11 months after it was asked. With no protest the approval would have been automatic after 60 days; the commission's own staff and others protested.\" is still open as of 2026-12-17: The line is approved, not built: it must be done and ready for service within a year of the order, and the shipper's firm contract must be signed before building starts.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "completion of construction of the proposed facilities and making them available for service within one year of the date of this order ... Transwestern shall file a written statement affirming that it has executed firm contracts for the capacity level and terms of service represented in its filed precedent agreement prior to commencing construction."
+  },
+  {
+   "id": "e22",
+   "claim": "on 2026-09-01: After New Mexico's State Land Office denied it a right-of-way, the company building Project Jupiter's gas line moved the route off state trust land, in filings of 13 August to 1 September 2026. About 94% of the land now needed is run by the federal Bureau of Land Management.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "concerns about the New Mexico State Land Office denying Transwestern a right-of-way to cross states land.27 ... in supplemental filings dated August 13, 2026, August 18, 2026, and September 1, 2026, Transwestern revised the proposed route of the project to avoid New Mexico state trust land. ... Approximately 94% of lands required for the project are managed by the U.S. Bureau of ... Land Management (BLM)"
+  },
+  {
+   "id": "e22.state",
+   "claim": "the event \"After New Mexico's State Land Office denied it a right-of-way, the company building Project Jupiter's gas line moved the route off state trust land, in filings of 13 August to 1 September 2026. About 94% of the land now needed is run by the federal Bureau of Land Management.\" was followed on 2026-12-17: The federal commission found the concern over state land moot and authorized the line.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "The protesters’ concerns regarding the project crossing state land are moot because Transwestern revised its proposed pipeline route such that it would not cross New Mexico state land. ... A certificate of public convenience and necessity is issued to Transwestern"
+  },
+  {
+   "id": "e23.state",
+   "claim": "the event \"The hearing officer on Project Jupiter's New Mexico air permit ordered the parties to say whether the campus can still get its 400 million cubic feet of gas a day after the state denied the pipeline's right-of-way.\" was followed on 2026-12-17: The federal energy commission authorized the gas line on a revised route that does not cross state land.",
+   "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+   "said": "(Issued December 17, 2026) ... we will authorize Transwestern’s proposal, subject to certain conditions. ... Transwestern revised its proposed pipeline route such that it would not cross New Mexico state land."
+  },
+  {
+   "id": "e8.state",
+   "claim": "the event \"Texas legislators could file bills for their next session from 9 November 2026. The 90th Legislature's regular session opens at noon on 12 January 2027.\" is still open as of 2026-11-18: A law firm's calendar puts the last day to file bills at 12 March 2027 and the last day of the session at 31 May 2027; after 19 January the governor may call a special session of up to 30 days.",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "March 12, 2027 Last day to file bills ... May 31, 2027 Sine die (end of legislative session) ... Any time after January 19, 2027 Special session (governor’s call only; up to 30 days)"
+  },
+  {
+   "id": "e9",
+   "claim": "on 2026-11-18: Texas Governor-elect Gina Hinojosa takes office on 19 January 2027. A law firm reports that she has said she will issue a moratorium on all data center approvals until the legislature passes new protections, and that data centers can still come to Texas subject to them.",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "Governor-elect Hinojosa takes office on January 19, 2027 ... Governor-elect Hinojosa has said she will issue a moratorium on all data center approvals until the Legislature passes new protections. ... The incoming governor has said data centers can still come to Texas subject to new protections for Texans"
+  },
+  {
+   "id": "e9.state",
+   "claim": "the event \"Texas Governor-elect Gina Hinojosa takes office on 19 January 2027. A law firm reports that she has said she will issue a moratorium on all data center approvals until the legislature passes new protections, and that data centers can still come to Texas subject to them.\" is still open as of 2026-11-18: The form, the scope, the length and the agencies such an order would reach will not be known until she acts, the firm says.",
+   "url": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
+   "said": "so the form, scope, and duration of her order, and which agencies it reaches, will not be known until she acts"
+  },
+  {
+   "id": "e18.state",
+   "claim": "the event \"A final federal rule says that most decisions made in a permit to build a plant will not be second-guessed later, when it seeks its Title V permit to operate.\" is done, and nothing later changed it: The rule took effect on 26 October 2026.",
+   "url": "https://www.govinfo.gov/link/fr/91/61026",
+   "said": "ACTION: Final rule. ... DATES: This final rule is effective on ... October 26, 2026."
+  },
+  {
+   "id": "e19",
+   "claim": "on 2026-09-25: The new federal Title V rule shelters a permit to build that was issued after public notice, with a chance to comment and to go to court. Enforcement, the agency adds, can still reach a source that failed to obtain a major source permit it needed, even if it holds a minor one.",
+   "url": "https://www.govinfo.gov/link/fr/91/61026",
+   "said": "the enforcement tools can compliance with the terms and issuing title I permits under SIP be used to address situations in which conditions of the source-specific programs for sources within their a source failed to obtain a required preconstruction permits. jurisdiction.190 major NSR permit (even if it obtained a There is no indication that, in In summary, as the Fifth Circuit minor source permit).185 ... preamble, if an NSR permit is issued requirements of the SIP remain fully applicable requirements established in following public notice and the enforceable, and the independent NSR permitting actions. Instead, the opportunity for comment and judicial enforceability of any NSR permit issued EPA’s consideration of those issues was review, the terms and conditions of without an opportunity for comment based either on unique requirements of such a permit establish the NSR-related"
+  },
+  {
+   "id": "e19.state",
+   "claim": "the event \"The new federal Title V rule shelters a permit to build that was issued after public notice, with a chance to comment and to go to court. Enforcement, the agency adds, can still reach a source that failed to obtain a major source permit it needed, even if it holds a minor one.\" is done, and nothing later changed it: The rule took effect on 26 October 2026.",
+   "url": "https://www.govinfo.gov/link/fr/91/61026",
+   "said": "ACTION: Final rule. ... DATES: This final rule is effective on ... October 26, 2026."
+  },
+  {
+   "id": "e24",
+   "claim": "on 2026-12-24: Pacifico's GW Ranch page plans first power in the first quarter of 2027, 1 GW online in 2028 and over 5 GW in 2031. The same undated page still says that building can start in the first quarter of 2026, and makes the growth depend on customers' needs.",
+   "url": "https://www.pacificoenergy.com/gw-ranch",
+   "said": "construction for the power generation and data center campus can start in Q1 2026, with first power delivered in Q1 2027. Dependent on customer needs, the project can scale seamlessly to 5+GW by 2031. ... Q1 2027 first power. 1GW online in 2028 and 5+GW capacity in 2031"
+  },
+  {
+   "id": "e24.state",
+   "claim": "the event \"Pacifico's GW Ranch page plans first power in the first quarter of 2027, 1 GW online in 2028 and over 5 GW in 2031. The same undated page still says that building can start in the first quarter of 2026, and makes the growth depend on customers' needs.\" is still open as of 2026-12-24: All three dates are plans; the page names no customer.",
+   "url": "https://www.pacificoenergy.com/gw-ranch",
+   "said": "with first power delivered in Q1 2027. Dependent on customer needs"
+  },
+  {
+   "id": "e13",
+   "claim": "on 2025-12-12: Texas received VoltaGrid's application for the ABI-1 Electric Generating Unit on 12 December 2025, under permit numbers 182467 and PSDTX1692. The list gives no megawatts.",
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+   "said": "VOLTAGRID LLC Plain Language Notice ABI-1 ELECTRIC GENERATING UNIT 182467, GHGPSDTX266, PSDTX1692 12/12/2025 Administrative Complete Application"
+  },
+  {
+   "id": "e13.state",
+   "claim": "the event \"Texas received VoltaGrid's application for the ABI-1 Electric Generating Unit on 12 December 2025, under permit numbers 182467 and PSDTX1692. The list gives no megawatts.\" is still open as of 2026-08-28: The application was still pending in the agency's list, whose data were last updated on 28 August 2026.",
+   "url": "https://www.tceq.texas.gov/assets/public/permitting/air/reports/applications/nsr-pending-permits.html",
+   "said": "Pending Applications: New Source Review Permits ... Data Updated: 8/28/2026 ... VOLTAGRID LLC Plain Language Notice ABI-1 ELECTRIC GENERATING UNIT 182467"
+  },
+  {
+   "id": "e16",
+   "claim": "on 2026-01-30: Crusoe Energy Systems applied to Texas on 30 January 2026 for air permits for the Goodnight Data Center at Claude, Armstrong County, one of them a federal Prevention of Significant Deterioration permit; the state is handling it as an expedited case. The notice gives no megawatts.",
+   "url": "https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182880-nori-english.pdf",
+   "said": "PROPOSED AIR QUALITY PERMIT NUMBER 182880, GHGPSDTX268, AND PSDTX1698 APPLICATION Crusoe Energy Systems LLC, has applied to the Texas Commission on Environmental Quality ... Issuance of Prevention of Significant Deterioration (PSD) Permit PSDTX1698 ... This application would authorize construction of the Goodnight Data Center located at 10001 Lima Road, Claude, Armstrong County, Texas 79019 This application is being processed in an expedited manner ... This application was submitted to the TCEQ on January 30, 2026."
+  },
+  {
+   "id": "e16.state",
+   "claim": "the event \"Crusoe Energy Systems applied to Texas on 30 January 2026 for air permits for the Goodnight Data Center at Claude, Armstrong County, one of them a federal Prevention of Significant Deterioration permit; the state is handling it as an expedited case. The notice gives no megawatts.\" is still open as of 2026-12-24: The agency's page of pending applications still carried it when read on 24 December 2026.",
+   "url": "https://www.tceq.texas.gov/permitting/air/newsourcereview/airpermits-pendingpermit-apps",
+   "said": "Summaries and Public Notices for Pending New Source Review Permit Applications ... CRUSOE ENERGY SYSTEMS LLC GOODNIGHT DATA CENTER 182880"
+  },
+  {
+   "id": "e14.state",
+   "claim": "the event \"Vantage announced Frontier, a planned data center campus of 1.4 GW in Shackelford County, Texas, costing over USD 25 billion. Building had begun, it said, and the first of 10 data centers was scheduled for the second half of 2026.\" was followed on 2026-06-29: A state building record registered on 29 June 2026 gives one Frontier data center, building 1 at its address, a start on 16 February 2026 and completion on 11 August 2027.",
+   "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026024068",
+   "said": "Registration Date: 6/29/2026 ... Vantage DC Abilene - TX3 - Project Frontier ... 246 PR 1604 BLDG 1 ... Shackelford Start Date: 2/16/2026 Completion Date: 8/11/2027 ... New Data Center Building"
+  }
+ ]
+}
