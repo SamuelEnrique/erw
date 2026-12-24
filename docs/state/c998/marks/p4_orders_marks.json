@@ -72,7 +72,7 @@
   },
   "e11.state": {
    "mark": "wrong",
-   "why": "The step of 16 March 2026 is right but is no longer the latest: on 9 December 2026 Nscale began a managed ramp-down of work at Monarch because full financing is not secured. It should read: was followed on 2026-12-09: Nscale, which bought the campus in March 2026 and then set two gigawatts for the first half of 2028, paused work there until it has project financing, which it expects in the first quarter of 2027; the reports read do not say what becomes of the Caterpillar order. Pages: https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/ and https://interestingengineering.com/innovation/anthropic-data-center-construction-paused"
+   "why": "The step of 16 March 2026 is as Nscale's release gives it, but it is not the latest: on 9 December 2026 Nscale began a managed ramp-down of work at Monarch because project financing is not secured. It should read: was followed on 2026-12-09: Nscale, which bought the campus in March 2026 and then set two gigawatts for the first half of 2028, began pausing work there until it has project financing, which it expects in the first quarter of 2027. Page, which quotes Nscale's statement: https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/"
   },
   "e17.state": {
    "mark": "right",
@@ -87,8 +87,8 @@
    "why": "Every sum is in the 10-Q signed 2 November 2026; 51 + 5 x 205 + 942 = 2,018 and 205 / 1,000 = 20.5%, and the USD 1 billion is plant and gas pipeline together. Note: Williams owns 51% of the company that holds the plant; it sold 49% in July 2026."
   },
   "e1.state": {
-   "mark": "wrong",
-   "why": "USD 35 million and 5 million are for July to September, but the same 10-Q says Socrates South went into service in late July 2026, so this is about two months of service, not a first quarter of it. It should read: From late July 2026, when Socrates South went into service, to 30 September Williams booked USD 35 million of fixed and USD 5 million of variable lease income; the contract runs 10 years with no right to cancel, and the customer may add five."
+   "mark": "right",
+   "why": "The 10-Q gives USD 35 million and 5 million, service from late July 2026, a noncancellable 10 years and a five-year option for the customer."
   },
   "e2": {
    "mark": "right",
@@ -127,8 +127,8 @@
    "why": "The signing, the amendment of 9 October 2026, the passed closing date and the end on 10 November 2026 are as Fermi's 10-Q gives them. Note: the lease was also amended on 22 September 2026."
   },
   "e9.state": {
-   "mark": "wrong",
-   "why": "The facts are right but the day is not: INNIO announced the 620 MW and the service agreement in its own release of 22 October 2026, and 27 October is only the day of its quarterly results. It should read: was followed on 2026-10-22: The customer added 620 MW, booked in September 2026, and signed a long service agreement for the first 500 MW. Page: https://www.innio.com/en/news-media/press-releases/innio-secures-620-mw-data-center-follow-on-order/"
+   "mark": "right",
+   "why": "INNIO's release of 22 October 2026 gives the 620 MW, booked in September 2026, and the full maintenance agreement for the first 500 MW."
   },
   "e10": {
    "mark": "right",
@@ -169,6 +169,14 @@
   "e8.state": {
    "mark": "right",
    "why": "Delivery is still ahead and one look found no later change."
+  },
+  "e22": {
+   "mark": "right",
+   "why": "The bulletin of 26 June 2026 says so: a 250 MW gas plant in Licking County, 116 MW of batteries given in a separate sentence, Will-Power OH, LLC as builder, no connection to the grid, and Sidecat, LLC, an affiliate of Meta, as user."
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": "The 10-Q of 2 November 2026 gives 340 MW, the second half of 2028 and the permit condition, and does not say what the 340 MW counts."
   }
  }
 }

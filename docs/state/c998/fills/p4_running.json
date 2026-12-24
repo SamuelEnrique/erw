@@ -62,18 +62,18 @@
    "said": "While the EIA–860 typically ... includes backup generators exceeding ... the 1 MW threshold, many are ... inconsistently reported or omitted due ... to capacity limitations or intermittent ... operation, resulting in significant data ... gaps.",
    "publisher": "U.S. Energy Information Administration, in the Federal Register",
    "state": {
-    "is": "still open",
-    "date": "2026-03-06",
-    "what": "It asked for comments by 5 May 2026 on carrying on a new form that takes its inventory of generators from the states' air permits. The notice speaks of backup generators, not of plants that run all day.",
-    "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-06/pdf/2026-04458.pdf",
-    "said": "860S: State Level Generator Air Permit ... no later than May 5, 2026.",
-    "publisher": "U.S. Energy Information Administration, in the Federal Register"
+    "is": "final",
+    "date": "2026-11-13",
+    "what": "The White House budget office approved the new form on 13 November 2026, to run to 30 November 2029. It is a voluntary form kept on standby, by which EIA may take lists of generators from the states' air permit offices.",
+    "url": "https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202607-1905-002",
+    "said": "EIA-860S: Voluntary State Level Generator Air Permit Inventory Report ... Approved without change ... 11/13/2026 ... 11/30/2029 ... The EIA-860S is an annual voluntary standby form. This form will enable the acquisition of power generator data from all 50 states",
+    "publisher": "Office of Management and Budget, reginfo.gov"
    }
   },
   {
    "gap": "",
    "date": "2025-07-02",
-   "what": "Memphis' chamber of commerce said the 15 permanent gas turbines that Shelby County's health department permitted for xAI are a second backup, behind its batteries, and not its main power.",
+   "what": "By the word of Memphis' chamber of commerce, the 15 permanent gas turbines that Shelby County's health department permitted for xAI are only a second backup, behind its batteries.",
    "kind": "licence or permit",
    "parties": "Shelby County Health Department; xAI",
    "law": true,
@@ -84,32 +84,32 @@
    "publisher": "Greater Memphis Chamber",
    "state": {
     "is": "followed",
-    "date": "2026-08-17",
-    "what": "SpaceXAI said every temporary turbine in Tennessee had been removed or turned into a permanent one under the county's permit. The fact sheet gives neither their number nor their megawatts.",
-    "url": "https://memphistn.gov/wp-content/uploads/2026/10/SpaceXAI-Memphis-Fact-Sheet-8.17.pdf",
-    "said": "All temporary turbines in Tennessee have been removed or converted to permanent turbines under a permit issued by the Shelby County Health Department.",
-    "publisher": "SpaceXAI, on the City of Memphis' site"
+    "date": "2026-10",
+    "what": "A report that Earthjustice published gives the turbines another use: it says Colossus 1 has since been connected to the grid, and that the turbines left there now supplement grid power and serve demand response.",
+    "url": "https://earthjustice.org/wp-content/uploads/2026/10/the-ai-gas-rush-risks-of-byop_full-report-with-cover.pdf",
+    "said": "Colossus 1 was originally powered by on -site mobile turbines, but has since received grid interconnection, a nd its remaining turbines are now used to supplement grid power and for demand response.",
+    "publisher": "Better Data Center Project and Earthjustice"
    }
   },
   {
    "gap": "Mississippi's environmental agency issued xAI an air permit for the gas turbine",
-   "date": "2026-03-10",
-   "what": "Mississippi's environmental agency issued xAI an air permit for the gas turbine plant at Southaven that feeds its Colossus 2 data center.",
+   "date": "2026-03-11",
+   "what": "Mississippi issued the air permit for xAI's permanent gas plant at Southaven, of about 1.2 GW, on 11 March 2026, by the company's own fact sheet. The undated sheet says the plant is still being built.",
    "kind": "licence or permit",
    "parties": "Mississippi Department of Environmental Quality; xAI",
    "law": true,
    "rank": 1,
-   "url": "https://naacp.org/articles/naacp-selc-condemns-mississippi-approval-xai-power-plant-regulators-ignore-public",
-   "title": "NAACP, SELC condemn Mississippi approval of xAI power plant",
-   "said": "On Tuesday, the Mississippi Department of Environmental Quality (MDEQ) issued an air permit to xAI, allowing the company to operate dozens of polluting methane gas turbines at its facility in Southaven, Mississippi.",
-   "publisher": "NAACP and Southern Environmental Law Center",
+   "url": "https://memphistn.gov/wp-content/uploads/2026/10/SpaceXAI-Memphis-Fact-Sheet-8.17.pdf",
+   "title": "SpaceXAI in Memphis, fact sheet",
+   "said": "In Southaven, permanent generation is being built ... The permanent electrical plant, generating about 1.2 gigawatts, received its Prevention of Significant Deterioration permit from Mississippi on March 11, 2026",
+   "publisher": "SpaceXAI, on the City of Memphis' site",
    "state": {
-    "is": "still open",
-    "date": "2026-12-24",
-    "what": "The agency's record of the site, read that day, lists the construction permit as issued on 11 March 2026 and among its active permits; it does not tell of the groups' appeal.",
-    "url": "https://opc.deq.state.ms.us/ai_info.aspx?ai=12592",
-    "said": "MZX Tech LLC ... Active Permits Available Online ... Air - Air-Construction PSD 0680-00119 03/11/2026",
-    "publisher": "Mississippi Department of Environmental Quality"
+    "is": "followed",
+    "date": "2026-04-09",
+    "what": "The NAACP and two other groups appealed the permit, which went to xAI's affiliate MZX Tech. They say it allows 41 turbines, in a plant that would power the Colossus 2 data center.",
+    "url": "https://www.selc.org/press-release/groups-appeal-air-permit-for-xais-personal-power-plant-in-north-mississippi/",
+    "said": "on behalf of the NAACP, Young Gifted & Green, and the Safe and Sound Coalition, filed an appeal challenging the Mississippi Department of Environmental Quality’s decision to issue an air permit to xAI’s affiliate company, MZX Tech. ... The permit allows xAI to operate 41 polluting methane gas turbines ... The power plant would provide electricity to the tech company’s massive Colossus 2 data center",
+    "publisher": "Southern Environmental Law Center"
    }
   },
   {
@@ -190,9 +190,9 @@
    "state": {
     "is": "still open",
     "date": "2026-11-30",
-    "what": "Solaris' slides count power that it runs and does not own as a service of its own, with the date in service given as ongoing.",
+    "what": "Solaris' slides list the agreement among its news as signed. They give no day on which the work starts.",
     "url": "https://ir.solaris-energy.com/~/media/Files/S/Solaris-IR/reports-and-presentations/sei-investor-presentation-november-30-2026.pdf",
-    "said": "Power Services (Operated but Non- Owned) ... Ongoing",
+    "said": "New Operating & Maintenance Contract Signed - Executed a 7-year agreement to manage approximately 400 MW of generation owned by an existing customer",
     "publisher": "Solaris Energy Infrastructure"
    }
   },
@@ -211,10 +211,10 @@
    "state": {
     "is": "still open",
     "date": "2026-12-24",
-    "what": "Pacifico's page on GW Ranch, its plant for data centers in the same county, still plans first power for the first quarter of 2027. The undated page does not name Amazon.",
-    "url": "https://www.pacificoenergy.com/gw-ranch",
-    "said": "hyperscale data centers with first power starting in Q1 2027 ... Endorsed by Pecos County leadership",
-    "publisher": "Pacifico Energy"
+    "what": "Texas' register of building projects, read that day, lists a new data center building in Pecos County owned by Amazon Data Services, with a start on 1 August and completion on 1 December 2026. It says nothing about power.",
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026026954",
+    "said": "PECOS COUNTY DATA CENTER ... Start Date: 8/1/2026 Completion Date: 12/1/2026 ... New data center building. ... AMAZON DATA SERVICES, INC",
+    "publisher": "Texas Department of Licensing and Regulation"
    }
   },
   {
@@ -279,32 +279,32 @@
    "publisher": "South Carolina Department of Environmental Services",
    "state": {
     "is": "still open",
-    "date": "2026-10-14",
-    "what": "The Southern Environmental Law Center asked on 1 October for more public comment; the state said it would hold no second round.",
-    "url": "https://des.sc.gov/community/community-engagement/environmental-sites-projects/valara-holdings-high-performance-compute-center",
-    "said": "Updated Oct. 14, 2026 ... On Oct.1, 2026, SCDES received a letter from Southern Environmental Law Center requesting additional notice and comment ... Therefore, a second notice and comment period is not being held for the September 2026 Valara permit.",
-    "publisher": "South Carolina Department of Environmental Services"
+    "date": "2026-10-16",
+    "what": "The Southern Environmental Law Center, for two groups, asked South Carolina's administrative court to review the permit. The filing asks that Valara be kept from going on with its turbines unless the state issues a corrected permit.",
+    "url": "https://www.selc.org/press-release/selc-appeals-valara-air-permit-approval/",
+    "said": "October 16, 2026 ... filed a Request for Contested Case Hearing in the South Carolina Administrative Law Court ... Sent on behalf of Concerned Citizens of Spartanburg County and the Southern Alliance for Clean Energy ... The filing requests an order remanding the permit to DES and prohibiting Valara from continuing construction on its gas turbines unless DES issues a corrected permit following lawful public comment.",
+    "publisher": "Southern Environmental Law Center"
    }
   },
   {
    "gap": "",
    "date": "2025-10-15",
-   "what": "The Texas agency set out the grounds for a first federal operating permit for the gas turbines and backup diesels of the Longhorn Data Center at Abilene, Taylor County. It describes the site as fully built and does not say how much of it runs.",
+   "what": "The Texas agency set out the grounds for a draft of the first federal operating permit for the gas turbines and backup diesels of the Longhorn Data Center at Abilene, Taylor County. It describes the site as it will be at full buildout, and does not say how much is built or runs.",
    "kind": "licence or permit",
    "parties": "Texas Commission on Environmental Quality; Abilene Data Center Campus Master Association",
    "law": true,
    "rank": 1,
    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sob.pdf",
    "title": "Statement of Basis of the Federal Operating Permit, Longhorn Data Center, O4721",
-   "said": "Site Name: Longhorn Data Center ... Nearest City: Abilene County: Taylor Permit Number: O4721 Project Type: Initial Issuance ... Prepared on: October 15, 2025 ... The process description provided below is based on the full buildout of the facility. The simple-cycle turbines will be fueled by pipeline-quality natural gas. ... Additionally, the diesel backup generators, floating roof diesel tank, and belly tanks will be located onsite for emergency purposes.",
+   "said": "Site Name: Longhorn Data Center ... Nearest City: Abilene County: Taylor Permit Number: O4721 Project Type: Initial Issuance ... the legal and factual basis for the draft permit conditions ... Prepared on: October 15, 2025 ... The process description provided below is based on the full buildout of the facility. The simple-cycle turbines will be fueled by pipeline-quality natural gas. ... Additionally, the diesel backup generators, floating roof diesel tank, and belly tanks will be located onsite for emergency purposes.",
    "publisher": "Texas Commission on Environmental Quality",
    "state": {
-    "is": "still open",
-    "date": "2026-12-24",
-    "what": "Oracle's page on its Abilene data center, read that day, says that the campus draws from the grid and uses its gas turbines for backup.",
-    "url": "https://www.oracle.com/data-centers/abilene/",
-    "said": "The Abilene AI data center connects directly to the ERCOT grid ... the Abilene campus uses GE Vernova’s modern natural gas turbines for backup power.",
-    "publisher": "Oracle"
+    "is": "followed",
+    "date": "2026-01-16",
+    "what": "The agency issued the permit to the Abilene Data Center Campus Master Association on 16 January 2026. It allows the site to operate, and does not tell what runs.",
+    "url": "https://www.tceq.texas.gov/assets/public/permitting/air/publicnotice/37589sop.pdf",
+    "said": "A FEDERAL OPERATING PERMIT IS HEREBY ISSUED TO Abilene Data Center Campus Master Association AUTHORIZING THE OPERATION OF Longhorn Data Center ... Permit No: O4721 Issuance Date: January 16, 2026",
+    "publisher": "Texas Commission on Environmental Quality"
    }
   },
   {

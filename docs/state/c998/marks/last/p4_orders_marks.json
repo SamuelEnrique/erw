@@ -1,0 +1,26 @@
+{
+ "by": "second reader, aipower p4_orders",
+ "day": "2026-12-24",
+ "marks": {
+  "e22": {
+   "mark": "right",
+   "why": "The bulletin of 26 June 2026 says so: a 250 MW gas plant in Licking County, 116 MW of batteries given in a separate sentence, Will-Power OH, LLC as builder, no connection to the grid, and Sidecat, LLC, an affiliate of Meta, as user."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": "INNIO's release of 22 October 2026 gives the 620 MW, booked in September 2026, and the full maintenance agreement for the first 500 MW."
+  },
+  "e11.state": {
+   "mark": "wrong",
+   "why": "The step of 16 March 2026 is as Nscale's release gives it, but it is not the latest: on 9 December 2026 Nscale began a managed ramp-down of work at Monarch because project financing is not secured. It should read: was followed on 2026-12-09: Nscale, which bought the campus in March 2026 and then set two gigawatts for the first half of 2028, began pausing work there until it has project financing, which it expects in the first quarter of 2027. Page, which quotes Nscale's statement: https://constructionreviewonline.com/nscale-monarch-data-center-pauses-build-on-45bn-dea/"
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The 10-Q gives USD 35 million and 5 million, service from late July 2026, a noncancellable 10 years and a five-year option for the customer."
+  },
+  "e22.state": {
+   "mark": "right",
+   "why": "The 10-Q of 2 November 2026 gives 340 MW, the second half of 2028 and the permit condition, and does not say what the 340 MW counts."
+  }
+ }
+}
