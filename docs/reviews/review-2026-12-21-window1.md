@@ -34,7 +34,8 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 - They would name the open pages only, read from the one list (`site/lib/release.ts`), so opening a tool adds it by itself.
   Search engines find a new site faster with them; without them nothing breaks.
 - The launch audit found the other half (row C990-4): 38 pages, the four open demos among them, carry a tag that tells search engines
-  to stay away, and opening a page does not take it off. The same landing would tie the tag to the one list.
+  to stay away, and opening a page does not take it off. The same landing would tie the tag to the one list; that
+  half is written, on `wip/c970-search-tag`, and waits.
 - **My default: yes, built and gated before 4 January, after your word.** It is one landing.
 
 **5. Change the four open demo pages?** (The launch audit's row C990-39; built on `wip/c970-demos`.)
@@ -156,3 +157,11 @@ Each can be undone with one commit, or as said.
 41. **The queue owners' names on `/queues/places` are paired with their codes by the ERW,** by the letters, from Berkeley Lab's sheet of balancing areas,
     which does not print the pairs itself. The method note says so. Undo: revert session 30052.
 42. **A datacenter outside the US names its country in the tracker's table** (16 rows) and stays out of every US total. Undo: revert session 30056.
+43. **Megawatts and megawatt-hours are written whole from 100 up** on the home, storage, grid and battery game pages. Undo: revert session 30057.
+44. **The resource map links to its method note** and no longer prints it whole. Undo: revert session 30058.
+45. **`/congestion` says what each constraint is, in words unpacked from the operator's own name for it.** The code stays beside them. Undo: revert
+    session 30059.
+46. **The seven big grids are named in the network picture;** the smaller ones are named when pointed at. Undo: revert session 30060.
+47. **`/companies` draws no "Policy actions" column while that table is held,** since every cell was 0, and the deals tracker draws no form while
+    its table is held. Both return by themselves. Undo: revert sessions 30061 and 30063.
+48. **The car game opens with "Yes" or "No",** from its own net present value, and says what it does not count. Undo: revert session 30065.
