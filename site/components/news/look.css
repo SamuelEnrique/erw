@@ -118,3 +118,11 @@
   .np.look .brand-a [data-choices="open"] { position: fixed; z-index: 55; inset: 0 0 52px; overflow-y: auto; background: #FFFFFF; padding: 20px 18px 40px; outline: none; }
   .np.look:has(.choices-bar) { padding-bottom: 84px; }
 }
+@media (max-width: 899px) { .np.look .brand-a header:has(> h1 + p.max-w-3xl) { border-bottom: 0; padding-bottom: 0; margin-bottom: 26px; } .np.look .brand-a h1 + p.max-w-3xl { font-size: 17px; margin: 12px 0 26px; } .np.look .brand-a header > h1 + p.max-w-3xl { margin-bottom: 0; }
+  /* the family's EV: the verdict first, the ten sliders under it */
+  .np.look [data-ev-results] { order: -1; } }
+/* ---- the home battery game: a section's name stands in the margin, its text beside it, so the page is used to its width */
+@media (min-width: 900px) {
+  .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); column-gap: 40px; border-top: 1px solid var(--ink); padding-top: 14px; }
+  .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) > * { grid-column: 2; max-width: 74ch; } .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) > :is(.grid, figure, table, form, [data-game]) { max-width: none; } .np[data-design="look-home-battery"] .brand-a section.mb-10:has(> h2:first-child, > div:first-child > h2) > :first-child { grid-column: 1; grid-row: 1 / span 30; align-self: start; border: 0; padding-top: 0; margin-top: 0; }
+}

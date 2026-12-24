@@ -4,5 +4,6 @@ import { Look } from "@/components/news/Look";
 import Tool from "@/app/policy/page";
 
 export const metadata: Metadata = { title: "Look: Policy", robots: { index: false, follow: false } };
+// the real page opens on the one view whose license is held; this preview opens on the next one, which may be shown (session 44046)
 export const dynamic = "force-dynamic";
-export default function Page({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) { return <Look at="policy"><Tool searchParams={searchParams} /></Look>; }
+export default function Page({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) { return <Look at="policy"><Tool searchParams={searchParams.then((q) => (q.view ? q : { ...q, view: "week" }))} /></Look>; }

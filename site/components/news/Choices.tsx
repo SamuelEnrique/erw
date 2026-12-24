@@ -8,7 +8,9 @@ const PANEL = '.brand-a [class*="lg:grid-cols-["]:not([data-ev-one-screen]) > :f
 export function Choices() {
   const [panel, setPanel] = useState<HTMLElement | null>(null), [open, setOpen] = useState(false), bar = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    const found = [...document.querySelectorAll<HTMLElement>(PANEL)].find((q) => q.querySelector("input, select, a, button") && /^(choose|your |inputs|filter)/i.test(q.textContent?.trim() ?? ""));
+    const found = [...document.querySelectorAll<HTMLElement>(PANEL)].find((q) => q.querySelector("input, select, a, button") && /^(choose|your |inputs|filter|assumptions)/i.test(q.textContent?.trim() ?? ""));
+    const here = document.querySelector<HTMLElement>('.paper-mast nav a[aria-current="page"]'), line = here?.parentElement;
+    if (here && line) line.scrollLeft = here.offsetLeft - line.offsetLeft - 40;
     if (found) { found.id ||= "choices"; setPanel(found); }
   }, []);
   useEffect(() => {
