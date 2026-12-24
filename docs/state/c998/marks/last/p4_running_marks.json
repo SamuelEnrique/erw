@@ -1,0 +1,46 @@
+{
+ "by": "second reader, aipower p4_running",
+ "day": "2026-12-24",
+ "marks": {
+  "e4.state": {
+   "mark": "right",
+   "why": "The report does not say that the turbines left at Colossus 1 are the 15 the county permitted; SpaceXAI's undated fact sheet, which says every temporary turbine in Tennessee was removed or turned into a permanent one under the county's permit, makes it likely."
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": ""
+  },
+  "e5": {
+   "mark": "right",
+   "why": ""
+  },
+  "e3.state": {
+   "mark": "right",
+   "why": "The approval is of a revision of the form first approved on 12 February 2026."
+  },
+  "e5.state": {
+   "mark": "right",
+   "why": "Right as of 9 April 2026. The press tells of a later step: the state's permit board upheld the permit 6 to 1 at a hearing of 9 and 10 November 2026 (Mississippi Free Press, 16 November 2026)."
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": "Right as of 16 October 2026. I found no ruling by the court, in the press or elsewhere."
+  },
+  "e14": {
+   "mark": "right",
+   "why": ""
+  },
+  "e14.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": "The two days are those the owner filed; the record's status is 'Review Complete', which does not say that the building is finished. The press and trackers tell of a further step: that Amazon bought the GW Ranch site from Pacifico, which would sell it the power (seen in search results only, not opened)."
+  }
+ }
+}
