@@ -16,9 +16,9 @@ const hourWords = (h: number) => `${h % 12 === 0 ? 12 : h % 12}\u00a0${h < 12 ? 
 const usd = (v: number) => `${v < 0 ? "\u2212" : ""}$${Math.abs(Math.round(v)).toLocaleString("en-US")}`;
 
 /** A finger that moves down the page is scrolling it; only one that moves along the picture reads it. */
-export const useAlong = () => { const from = useRef<[number, number] | null>(null); return {
-  down: (e: PointerEvent) => { from.current = e.pointerType === "touch" ? [e.clientX, e.clientY] : null; },
-  along: (e: PointerEvent) => { if (e.pointerType !== "touch") return true; const a = from.current; if (!a) return false; const dx = Math.abs(e.clientX - a[0]), dy = Math.abs(e.clientY - a[1]); return dx > 8 && dx > dy; } }; };
+export const useAlong = () => { const from = useRef<[number, number] | null>(null), along = useRef(false); return {
+  down: (e: PointerEvent) => { along.current = false; from.current = e.pointerType === "touch" ? [e.clientX, e.clientY] : null; },
+  along: (e: PointerEvent) => { if (e.pointerType !== "touch") return true; const a = from.current; if (!a) return false; const dx = Math.abs(e.clientX - a[0]), dy = Math.abs(e.clientY - a[1]); if (dx > 8 && dx > dy) along.current = true; return along.current; } }; };   // once along, it may go up and down too
 
 export function YearStrips({ years, cold }: { years: Year[]; cold: { from: string; to: string; on: string[] } }) {
   const finger = useAlong();

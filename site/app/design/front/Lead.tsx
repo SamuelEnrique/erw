@@ -37,7 +37,7 @@ const touches = (l: Link, id: string) => l.a === id || l.b === id;
 const width = (mw: number) => 0.6 + (Math.abs(mw) / 1000) * 1.9;
 
 // a region's name on a phone, where the east is crowded
-const SHORT: Record<string, string> = { NE: "New Eng.", NY: "N.Y.", MIDA: "Mid-Atl.", CAR: "Carol.", TEN: "Tenn." };
+const SHORT: Record<string, string> = { NE: "New Eng.", NY: "N.Y.", MIDA: "Mid-Atl.", CAR: "Carolinas", TEN: "Tenn." };
 /** An arrowhead halfway along an arc, pointing the way the power runs. */
 function headOf(a: Arc, v: number) {
   const k = Math.floor(a.len / 2), p = a.pts, turn = (Math.atan2(p[2 * k + 9] - p[2 * k - 7], p[2 * k + 8] - p[2 * k - 8]) * 180) / Math.PI + (v < 0 ? 180 : 0), s = 0.62 + Math.min(1, Math.sqrt(Math.abs(v) / 5000)) * 0.9;
@@ -75,7 +75,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
   const stop = useCallback(() => { play.current = false; setPlaying(false); }, []);
   const go = useCallback(() => { if (!(finger.current && lit.current && "r" in lit.current)) setOn(null); play.current = true; setPlaying(true); rest.current = false; setResting(false); if (whole.current) { whole.current = false; setAvg(false); place(0); } if (pos.current >= n - 1.5) pos.current = 0; rouse.current(); }, [setOn, n, place]);   // a region a finger chose is followed through the week
 
-  const back = useCallback(() => { stop(); setOn(null); whole.current = true; setAvg(true); rouse.current(); }, [stop, setOn]);   // the week's average again
+  const back = useCallback(() => { const at = document.activeElement; if (at?.classList.contains("f-avg")) (at.nextElementSibling as HTMLElement | null)?.focus({ preventScroll: true }); stop(); setOn(null); whole.current = true; setAvg(true); rouse.current(); }, [stop, setOn]);   // the week's average again
 
   // ---- the dots, and the hour while it plays
   useEffect(() => {
@@ -170,9 +170,9 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
     const best = places.reduce((m, p) => (cost(p) < cost(m) ? p : m));
     el.style.setProperty("--tx", `${Math.round(best[0])}px`); el.style.setProperty("--ty", `${Math.round(best[1])}px`);
   });
-  // a finger's first tap reads the region, its second opens the page; a mouse has read it already
+  // a finger's first tap reads the region, its second closes the note, whose link opens the page; a mouse has read it already
   const open = (id: string) => (e: MouseEvent) => { if (performance.now() - wired.current < 700) { e.preventDefault(); return; }   // a phone aims a tap on a line at the nearest link: the line keeps it
-    if (finger.current && !(on && "r" in on && on.r === id)) { e.preventDefault(); stop(); setOn({ r: id }); } };
+    if (finger.current && e.detail !== 0) { e.preventDefault(); stop(); setOn(on && "r" in on && on.r === id ? null : { r: id }); } };
   const c = clock(hours[h]);
   return (
     <figure className="f-lead-fig" aria-labelledby="lead-title" onKeyDown={keys} onPointerDownCapture={(e) => { finger.current = e.pointerType === "touch"; }}>
@@ -191,7 +191,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
         </svg>
         <canvas ref={canvas} aria-hidden="true" />
         <svg viewBox={`0 ${TOP} ${W} ${H}`} aria-hidden="true" className="f-marks" onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }}>
-          {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" data-g={r.id} className="m-field" onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onClick={() => { if (performance.now() - wired.current < 700) return; if (finger.current && !(on && "r" in on && on.r === r.id)) { stop(); setOn({ r: r.id }); } else window.location.assign(r.href); }} />)}
+          {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" data-g={r.id} className="m-field" onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onClick={() => { if (performance.now() - wired.current < 700) return; if (finger.current) { stop(); setOn(on && "r" in on && on.r === r.id ? null : { r: r.id }); } else window.location.assign(r.href); }} />)}
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ l: i }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onPointerUp={(e) => { if (e.pointerType === "touch") { wired.current = performance.now(); stop(); setOn({ l: i }); } }} />)}
           {links.map((l, i) => { const v = flow(i); return Math.abs(v) < 40 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
           {links.map((l, i) => { const v = flow(i), top = isFirst(l), [x, y] = wordAt(l, i); return !top && (l.abroad || !(touches(l, home) || (story && touches(l, story))) || Math.abs(v) < 500) ? null : <text key={`s${i}`} x={x} y={y} textAnchor="end" className={top ? "m-say" : touches(l, home) ? "m-say m-also" : "m-say m-also m-past"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }}>{gw(v)} GW</text>; })}
@@ -233,6 +233,7 @@ export function Lead({ outline, states, regions, links, hours, demand, start, fi
               <path d={line} className="d-line" />
               <g ref={head} transform={`translate(${X(start)} 0)`} style={{ opacity: avg ? 0 : 1 }}><line y1="-4" y2="104" className="d-head" /></g>
             </svg>
+            {avg && <i className="d-grip" aria-hidden="true" />}
             {levels.map((v, i) => <i key={v} className={i === Math.floor(levels.length / 2) ? "d-say" : "d-say d-more"} style={{ top: `calc((100% - 20px) * ${level(v) / 100})` }}>{v} GW</i>)}
             <i className="d-say" style={{ top: "calc(100% - 20px)" }}>{lo / 1000} GW</i>
             {[Math.max(...demand), Math.min(...demand)].map((v, i) => { const k = demand.indexOf(v); return <i key={i} aria-hidden="true" className={i ? "d-end d-low" : "d-end"} style={{ left: `${X(k) / 10}%`, top: `calc((100% - 20px) * ${Y(v) / 100})` }}>{i ? "low" : "high"} {Math.round(v / 1000)}</i>; })}

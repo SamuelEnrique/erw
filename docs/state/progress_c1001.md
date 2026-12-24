@@ -27,7 +27,7 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
 - Type check of the whole site: **not done here**. It ran out of memory (exit 134, 1.8 GB heap beside the dev server); an earlier version of
   this file said it had passed, which was wrong. The page's own files and all they import: exit 0
   (`npx tsc -p docs/state/c1001/tools/tsconfig.front.json`). Lint of the page's folder: exit 0. A landing must run the whole check.
-- C: passes 1 to 21 done, each logged in `front_passes.md` with its stills.
+- C: passes 1 to 22 done, each logged in `front_passes.md` with its stills.
 - D: every row shows its date; a daily row more than 14 days behind is named under the board by itself. Row C1001-1 in
   `docs/state/landing_request_window1.md` asks window 1 to check the two feeds. Its answer is not in yet.
 
@@ -37,7 +37,7 @@ Nothing lands: a design waits for Samuel's pick. Model spend USD 0. The spec is 
   read from main's own `site/data/board.json` of 23 December (Texas to 23 December, Henry Hub to 15 December) by `board_data.py`. This departs from
   part A, which names design985's file. Since pass 13 the index is read from main's newest tool files too (`front_data.mjs --main`).
 - On a phone the picture follows the deck, and the two small charts of the lead follow the picture.
-- A finger's first tap on a region reads it; the second opens its grid page.
+- A finger's first tap on a region reads it, the second closes the note; the note's link opens its grid page (since pass 22).
 - The map draws EIA's regions from the 2021 balancing authority areas the site already held; what changed since (the Southwest Power Pool's western
   authority of April 2026) is not drawn, and note 2 gives the year.
 - In passes 4 to 12 the graphics editor and the venture partner were told that the two late feeds were with window 1. From pass 13 they are told nothing.

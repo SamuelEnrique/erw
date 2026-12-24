@@ -618,7 +618,33 @@ is shown are eight, not six, and two have no code; two of the five bills rest on
 "The six largest between US regions" could have let Canada in next week, and now cannot. Note 2 says the demand line is EIA's own total, held for every hour: the Northwest's seven missing hours
 do not touch it.
 
-Not changed, for Samuel: the makers' names in the foot (a fourth venture partner running would put them under the masthead); the 60 days under the mouse, which are the spec's; this week in UTC days
+Not changed, for Samuel: the makers' names in the foot (the venture partners of passes 20 and 21 would put them under the masthead); the 60 days under the mouse, which are the spec's; this week in UTC days
 beside earlier years in Eastern, now said in a line under the list.
 
 Before: `stills/p20_1440.jpg`, `stills/p20_390.jpg`. After: `stills/p21_1440.jpg`, `stills/p21_390.jpg`.
+
+## Pass 22 (sessions 43000)
+
+Five fresh readers on pass 21. Verdicts. Graphics editor: yes, "nothing stops the page", four refinements; the phone page is "properly re-edited, not just shrunk". Venture partner: yes, "a serious
+institution, not a template". Designer: six faults, one of taste. Impeccable review: 30 of 40. Fact checker: four lines.
+
+What a reader sees:
+
+1. All eight yearly bars are counted in Eastern days. This year's was in UTC days beside seven in Eastern, which three editors running had marked. The line under them says how the map's week differs.
+2. The week's demand line has a handle, so it looks like something to drag. Its "high" and "low" no longer have rules running through them.
+3. The two small price charts of the index name their clocks, "standard time" and "clock time". They stand in one row and peak an hour apart.
+4. The hours missing from the price strips have a swatch beside the words. "Carolinas" is written out on the phone.
+5. The index's lines break where they fall; pass 21's joined words had left short ones.
+
+With a finger: a drag along the year's strips may go up and down once it has started; a second tap on a region closes its note, where it used to leave the page (the note's link opens it); the lines
+of the map take a wider tap; nothing below the map moves when a note opens. The bars are now read aloud where they are drawn. The first two were tried
+(`docs/state/c1001/tools/try22.mjs`, two of two); the rest are from the code and the pictures.
+
+What the fact checker found: $1,392 is north Texas's dearest hour, not its highest price (a quarter hour that day reached $1,611.92); two of the 23 AI figures are neither a query, a training run nor
+a company; three of the map's 71 source areas are older than 2021; one table stood under the wrong note. "The fall, not its cause" would have been false in a week that rose, and is now "the change".
+
+Not a fault: the white strip a reader saw under the foot is the screenshot's; the page ends at the foot.
+
+Not changed, for Samuel: the makers' names; "live"; 24 tools at one weight; the character; the order of the fourteen prices.
+
+Before: `stills/p21_1440.jpg`, `stills/p21_390.jpg`. After: `stills/p22_1440.jpg`, `stills/p22_390.jpg`.
