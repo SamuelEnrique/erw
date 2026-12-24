@@ -1,5 +1,5 @@
 {
- "computed": "2026-12-22T22:00Z",
+ "computed": "2026-12-24T10:20Z",
  "keys": {
   "r01": {
    "group": "recent",
@@ -18,7 +18,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -41,7 +41,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -64,7 +64,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -87,7 +87,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -110,7 +110,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -133,7 +133,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -156,7 +156,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -183,7 +183,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-14"
+   "stands_until": "2071-04-02"
   },
   "r09": {
    "group": "recent",
@@ -206,7 +206,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-21"
+   "stands_until": "2071-04-09"
   },
   "r10": {
    "group": "recent",
@@ -229,7 +229,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-10-24"
+   "stands_until": "2071-03-12"
   },
   "r11": {
    "group": "recent",
@@ -252,7 +252,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-21"
+   "stands_until": "2071-04-09"
   },
   "r12": {
    "group": "recent",
@@ -275,7 +275,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-10-17"
+   "stands_until": "2071-03-05"
   },
   "r13": {
    "group": "recent",
@@ -294,11 +294,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-16T08:28",
+     "retrieved": "2026-12-22T15:18",
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-27"
+   "stands_until": "2063-04-17"
   },
   "r14": {
    "group": "recent",
@@ -317,11 +317,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-16T08:28",
+     "retrieved": "2026-12-22T15:18",
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-27"
+   "stands_until": "2063-04-17"
   },
   "r15": {
    "group": "recent",
@@ -340,11 +340,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-16T08:28",
+     "retrieved": "2026-12-22T15:18",
      "vintage": null
     }
    ],
-   "stands_until": "2030-10-09"
+   "stands_until": "2063-02-27"
   },
   "r16": {
    "group": "recent",
@@ -367,7 +367,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-14"
+   "stands_until": "2067-11-15"
   },
   "r17": {
    "group": "recent",
@@ -390,7 +390,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-10-15"
+   "stands_until": "2067-10-16"
   },
   "r18": {
    "group": "recent",
@@ -413,7 +413,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-10-06"
+   "stands_until": "2067-10-07"
   },
   "r19": {
    "group": "recent",
@@ -436,7 +436,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-10-15"
+   "stands_until": "2067-10-16"
   },
   "r20": {
    "group": "recent",
@@ -455,7 +455,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
@@ -478,7 +478,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
@@ -500,7 +500,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
@@ -508,9 +508,9 @@
   },
   "r23": {
    "group": "recent",
-   "key": 630.241,
+   "key": 526.958,
    "unit": "GWh",
-   "tolerance": 3.15,
+   "tolerance": 2.63,
    "sources": [
     {
      "table": "spp_curtailment_daily",
@@ -523,7 +523,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:21",
      "vintage": null
     }
    ],
@@ -531,9 +531,9 @@
   },
   "r24": {
    "group": "recent",
-   "key": 155.804,
+   "key": 115.016,
    "unit": "GWh",
-   "tolerance": 0.779,
+   "tolerance": 0.575,
    "sources": [
     {
      "table": "spp_curtailment_daily",
@@ -546,7 +546,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:21",
      "vintage": null
     }
    ],
@@ -554,9 +554,9 @@
   },
   "r25": {
    "group": "recent",
-   "key": 10.2273,
+   "key": 8.89607,
    "unit": "pct",
-   "tolerance": 0.0511,
+   "tolerance": 0.05,
    "sources": [
     {
      "table": "iso_curtailment_monthly",
@@ -581,11 +581,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:21",
      "vintage": null
     }
    ],
-   "stands_until": "2039-08-23"
+   "stands_until": "2039-08-25"
   },
   "r26": {
    "group": "recent",
@@ -604,11 +604,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-04"
+   "stands_until": "2027-03-06"
   },
   "r27": {
    "group": "recent",
@@ -627,11 +627,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-15"
+   "stands_until": "2027-03-17"
   },
   "r28": {
    "group": "recent",
@@ -650,11 +650,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-13"
+   "stands_until": "2027-03-15"
   },
   "r29": {
    "group": "recent",
@@ -679,11 +679,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     }
    ],
-   "stands_until": "2027-04-22"
+   "stands_until": "2029-01-21"
   },
   "r30": {
    "group": "recent",
@@ -708,11 +708,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     }
    ],
-   "stands_until": "2027-04-22"
+   "stands_until": "2029-01-21"
   },
   "r31": {
    "group": "recent",
@@ -737,11 +737,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     }
    ],
-   "stands_until": "2027-04-22"
+   "stands_until": "2029-01-21"
   },
   "r32": {
    "group": "recent",
@@ -766,11 +766,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     }
    ],
-   "stands_until": "2027-04-22"
+   "stands_until": "2029-01-21"
   },
   "r33": {
    "group": "recent",
@@ -789,11 +789,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     }
    ],
-   "stands_until": "2027-02-20"
+   "stands_until": "2027-03-10"
   },
   "r34": {
    "group": "recent",
@@ -812,11 +812,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-01"
+   "stands_until": "2027-03-19"
   },
   "r35": {
    "group": "recent",
@@ -834,15 +834,15 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-06"
+   "stands_until": "2027-03-24"
   },
   "r36": {
    "group": "recent",
-   "key": 323.984,
+   "key": 323.983,
    "unit": "kgCO2/MWh",
    "tolerance": 1.62,
    "sources": [
@@ -857,15 +857,15 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     }
    ],
-   "stands_until": "2035-04-23"
+   "stands_until": "2035-04-25"
   },
   "r37": {
    "group": "recent",
-   "key": -3.75902,
+   "key": -3.7592,
    "unit": "pct",
    "tolerance": 0.2,
    "sources": [
@@ -880,11 +880,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     }
    ],
-   "stands_until": "2034-04-23"
+   "stands_until": "2034-04-25"
   },
   "r38": {
    "group": "recent",
@@ -903,11 +903,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-20T17:55",
+     "retrieved": "2026-12-23T19:33",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-19"
+   "stands_until": "2038-10-23"
   },
   "r39": {
    "group": "recent",
@@ -926,11 +926,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-20T17:55",
+     "retrieved": "2026-12-23T19:33",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-19"
+   "stands_until": "2038-10-23"
   },
   "r40": {
    "group": "recent",
@@ -949,11 +949,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-20T17:55",
+     "retrieved": "2026-12-23T19:33",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-19"
+   "stands_until": "2038-10-23"
   },
   "r41": {
    "group": "recent",
@@ -972,11 +972,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-20T17:55",
+     "retrieved": "2026-12-23T19:33",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-19"
+   "stands_until": "2038-10-23"
   },
   "r42": {
    "group": "recent",
@@ -1001,11 +1001,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T16:03",
+     "retrieved": "2026-12-23T15:44",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-20"
+   "stands_until": "2035-10-23"
   },
   "r43": {
    "group": "recent",
@@ -1030,11 +1030,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T16:03",
+     "retrieved": "2026-12-23T15:44",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-20"
+   "stands_until": "2035-10-23"
   },
   "r44": {
    "group": "recent",
@@ -1059,11 +1059,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T16:03",
+     "retrieved": "2026-12-23T15:44",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-20"
+   "stands_until": "2035-10-23"
   },
   "r45": {
    "group": "recent",
@@ -1157,40 +1157,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T19:12",
+     "retrieved": "2026-12-23T19:20",
      "vintage": null
     }
    ],
-   "stands_until": "2028-02-17"
-  },
-  "r49": {
-   "group": "recent",
-   "key": 2.03467,
-   "unit": "GW",
-   "tolerance": 0.0102,
-   "sources": [
-    {
-     "table": "caiso_reliability_daily",
-     "publishers": [
-      {
-       "publisher": "CAISO",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.caiso.com/privacy-terms-of-use"
-      },
-      {
-       "publisher": "EIA",
-       "verdict": "may be public",
-       "read": "2026-10-12",
-       "terms": "https://www.eia.gov/about/copyrights_reuse.php"
-      }
-     ],
-     "license": "public",
-     "retrieved": "2026-12-18T19:12",
-     "vintage": null
-    }
-   ],
-   "stands_until": "2028-02-17"
+   "stands_until": "2055-06-26"
   },
   "r50": {
    "group": "recent",
@@ -1209,7 +1180,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -1238,7 +1209,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     },
     {
@@ -1252,7 +1223,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
@@ -1281,7 +1252,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     },
     {
@@ -1295,7 +1266,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -1324,7 +1295,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     },
     {
@@ -1338,7 +1309,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -1367,7 +1338,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     },
     {
@@ -1381,15 +1352,15 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-23"
+   "stands_until": "2028-12-22"
   },
   "j05": {
    "group": "join",
-   "key": 0.769151,
+   "key": 0.76905,
    "unit": "cycles/day",
    "tolerance": 0.00385,
    "sources": [
@@ -1410,7 +1381,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:40",
+     "retrieved": "2026-12-23T15:23",
      "vintage": null
     },
     {
@@ -1424,11 +1395,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     }
    ],
-   "stands_until": "2027-04-22"
+   "stands_until": "2029-01-21"
   },
   "j06": {
    "group": "join",
@@ -1447,7 +1418,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     },
     {
@@ -1461,7 +1432,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -1484,7 +1455,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     },
     {
@@ -1498,7 +1469,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -1506,7 +1477,7 @@
   },
   "j08": {
    "group": "join",
-   "key": 55.0892,
+   "key": 55.0956,
    "unit": "pct",
    "tolerance": 0.275,
    "sources": [
@@ -1521,7 +1492,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     },
     {
@@ -1535,7 +1506,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -1558,7 +1529,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     },
     {
@@ -1572,7 +1543,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -1595,7 +1566,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     },
     {
@@ -1609,11 +1580,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-11-27"
+   "stands_until": "2028-12-22"
   },
   "j11": {
    "group": "join",
@@ -1632,7 +1603,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     },
     {
@@ -1646,11 +1617,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-09-26"
+   "stands_until": "2028-10-21"
   },
   "j12": {
    "group": "join",
@@ -1669,7 +1640,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     },
     {
@@ -1683,11 +1654,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-03-29"
+   "stands_until": "2028-04-23"
   },
   "j13": {
    "group": "join",
@@ -1706,7 +1677,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     },
     {
@@ -1720,11 +1691,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2027-12-28"
+   "stands_until": "2028-01-22"
   },
   "j14": {
    "group": "join",
@@ -1743,7 +1714,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -1757,11 +1728,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-30"
+   "stands_until": "2027-04-24"
   },
   "j15": {
    "group": "join",
@@ -1780,7 +1751,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -1794,11 +1765,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-11-27"
+   "stands_until": "2028-12-22"
   },
   "j16": {
    "group": "join",
@@ -1817,7 +1788,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -1831,11 +1802,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-27"
+   "stands_until": "2028-11-21"
   },
   "j17": {
    "group": "join",
@@ -1854,7 +1825,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -1868,11 +1839,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-05-27"
+   "stands_until": "2028-06-21"
   },
   "j18": {
    "group": "join",
@@ -1891,7 +1862,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -1905,11 +1876,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-03-29"
+   "stands_until": "2028-04-23"
   },
   "j19": {
    "group": "join",
@@ -1928,7 +1899,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -1942,11 +1913,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-03-29"
+   "stands_until": "2028-04-23"
   },
   "j20": {
    "group": "join",
@@ -1965,7 +1936,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -1979,15 +1950,15 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-30"
+   "stands_until": "2027-04-24"
   },
   "j21": {
    "group": "join",
-   "key": 4.00136,
+   "key": 4.0,
    "unit": "USD/MMBtu",
    "tolerance": 0.02,
    "sources": [
@@ -2020,11 +1991,11 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-08-15"
+   "stands_until": "2039-10-14"
   },
   "j22": {
    "group": "join",
-   "key": 2.63512,
+   "key": 2.6339,
    "unit": "ratio",
    "tolerance": 0.0132,
    "sources": [
@@ -2057,7 +2028,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-08-15"
+   "stands_until": "2039-10-14"
   },
   "j23": {
    "group": "join",
@@ -2094,7 +2065,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-08-03"
+   "stands_until": "2071-01-22"
   },
   "j24": {
    "group": "join",
@@ -2131,13 +2102,13 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-08-03"
+   "stands_until": "2071-01-22"
   },
   "j25": {
    "group": "join",
-   "key": 4.99818,
+   "key": 5.2081,
    "unit": "USD/bbl",
-   "tolerance": 0.025,
+   "tolerance": 0.026,
    "sources": [
     {
      "table": "eia_crude_first_purchase_prices",
@@ -2168,7 +2139,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-08-03"
+   "stands_until": "2067-08-16"
   },
   "j26": {
    "group": "join",
@@ -2187,7 +2158,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-16T08:28",
+     "retrieved": "2026-12-22T15:18",
      "vintage": null
     },
     {
@@ -2205,7 +2176,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-27"
+   "stands_until": "2063-04-17"
   },
   "j27": {
    "group": "join",
@@ -2224,7 +2195,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-16T08:28",
+     "retrieved": "2026-12-22T15:18",
      "vintage": null
     },
     {
@@ -2242,7 +2213,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-11-20"
+   "stands_until": "2063-04-10"
   },
   "j28": {
    "group": "join",
@@ -2275,11 +2246,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     }
    ],
-   "stands_until": "2028-09-02"
+   "stands_until": "2038-09-22"
   },
   "j29": {
    "group": "join",
@@ -2312,11 +2283,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     }
    ],
-   "stands_until": "2028-09-02"
+   "stands_until": "2038-09-22"
   },
   "j30": {
    "group": "join",
@@ -2349,15 +2320,15 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     }
    ],
    "stands_until": null
   },
   "j31": {
    "group": "join",
-   "key": 128.929,
+   "key": 128.91,
    "unit": "pct",
    "tolerance": 0.645,
    "sources": [
@@ -2386,17 +2357,17 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     }
    ],
    "stands_until": null
   },
   "j32": {
    "group": "join",
-   "key": 36.8688,
+   "key": 39.3652,
    "unit": "pct",
-   "tolerance": 0.184,
+   "tolerance": 0.197,
    "sources": [
     {
      "table": "storage_capacity",
@@ -2409,8 +2380,8 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:31",
+     "vintage": "2026-11"
     },
     {
      "table": "storage_buildout_monthly",
@@ -2423,11 +2394,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     }
    ],
-   "stands_until": "2028-09-02"
+   "stands_until": "2038-09-22"
   },
   "j33": {
    "group": "join",
@@ -2446,7 +2417,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -2460,11 +2431,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     }
    ],
-   "stands_until": "2029-06-28"
+   "stands_until": "2052-07-22"
   },
   "j34": {
    "group": "join",
@@ -2483,7 +2454,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -2497,11 +2468,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     }
    ],
-   "stands_until": "2029-07-29"
+   "stands_until": "2052-08-22"
   },
   "j35": {
    "group": "join",
@@ -2520,7 +2491,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -2534,11 +2505,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     }
    ],
-   "stands_until": "2029-01-26"
+   "stands_until": "2052-02-20"
   },
   "j36": {
    "group": "join",
@@ -2557,7 +2528,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     },
     {
@@ -2571,11 +2542,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     }
    ],
-   "stands_until": "2029-06-28"
+   "stands_until": "2052-07-22"
   },
   "j37": {
    "group": "join",
@@ -2594,8 +2565,8 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T15:07",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     },
     {
      "table": "eia860m_operating_generators",
@@ -2608,8 +2579,8 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     }
    ],
    "stands_until": null
@@ -2631,8 +2602,8 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:31",
+     "vintage": "2026-11"
     },
     {
      "table": "eia930_all_demand",
@@ -2645,7 +2616,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -2653,7 +2624,7 @@
   },
   "j39": {
    "group": "join",
-   "key": 6.28787,
+   "key": 6.34257,
    "unit": "pct",
    "tolerance": 0.05,
    "sources": [
@@ -2668,8 +2639,8 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     },
     {
      "table": "eia930_all_demand",
@@ -2682,7 +2653,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -2690,7 +2661,7 @@
   },
   "j40": {
    "group": "join",
-   "key": 5.51427,
+   "key": 4.88837,
    "unit": "pct",
    "tolerance": 0.05,
    "sources": [
@@ -2705,7 +2676,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:21",
      "vintage": null
     },
     {
@@ -2719,7 +2690,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -2742,7 +2713,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     },
     {
@@ -2756,7 +2727,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -2779,7 +2750,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     },
     {
@@ -2793,7 +2764,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:19",
+     "retrieved": "2026-12-23T15:03",
      "vintage": null
     }
    ],
@@ -2816,7 +2787,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     },
     {
@@ -2830,11 +2801,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2029-07-26"
+   "stands_until": "2035-02-23"
   },
   "j46": {
    "group": "join",
@@ -2853,7 +2824,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:24",
+     "retrieved": "2026-12-23T15:08",
      "vintage": null
     },
     {
@@ -2867,15 +2838,15 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2029-07-26"
+   "stands_until": "2035-02-23"
   },
   "j48": {
    "group": "join",
-   "key": 10.7486,
+   "key": 10.7472,
    "unit": "pct",
    "tolerance": 0.0537,
    "sources": [
@@ -2890,7 +2861,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-04T15:12",
+     "retrieved": "2026-12-23T15:31",
      "vintage": null
     },
     {
@@ -2904,7 +2875,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-21T15:38",
+     "retrieved": "2026-12-23T15:20",
      "vintage": null
     }
    ],
@@ -2927,8 +2898,8 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-18T15:37",
-     "vintage": "2026-10"
+     "retrieved": "2026-12-23T15:23",
+     "vintage": "2026-11"
     },
     {
      "table": "eia_retail_sales_monthly",
@@ -2941,11 +2912,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-11-27"
+   "stands_until": "2028-12-22"
   },
   "j50": {
    "group": "join",
@@ -2964,7 +2935,7 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     },
     {
@@ -2978,11 +2949,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-20T17:55",
+     "retrieved": "2026-12-23T19:33",
      "vintage": null
     }
    ],
-   "stands_until": "2028-07-19"
+   "stands_until": "2038-07-23"
   },
   "v01": {
    "group": "revised",
@@ -3002,11 +2973,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-02-27"
+   "stands_until": "2028-03-23"
   },
   "v02": {
    "group": "revised",
@@ -3026,11 +2997,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-02-27"
+   "stands_until": "2028-03-23"
   },
   "v03": {
    "group": "revised",
@@ -3050,11 +3021,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-01-28"
+   "stands_until": "2028-02-22"
   },
   "v04": {
    "group": "revised",
@@ -3074,11 +3045,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2027-08-28"
+   "stands_until": "2027-09-22"
   },
   "v05": {
    "group": "revised",
@@ -3098,11 +3069,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-06-27"
+   "stands_until": "2028-07-22"
   },
   "v06": {
    "group": "revised",
@@ -3122,11 +3093,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-02-27"
+   "stands_until": "2028-03-23"
   },
   "v07": {
    "group": "revised",
@@ -3146,11 +3117,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-30"
+   "stands_until": "2027-04-24"
   },
   "v08": {
    "group": "revised",
@@ -3170,11 +3141,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2027-03-30"
+   "stands_until": "2027-04-24"
   },
   "v09": {
    "group": "revised",
@@ -3194,11 +3165,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2027-02-27"
+   "stands_until": "2027-03-24"
   },
   "v10": {
    "group": "revised",
@@ -3218,11 +3189,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2027-02-27"
+   "stands_until": "2027-03-24"
   },
   "v11": {
    "group": "revised",
@@ -3242,11 +3213,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T14:54",
+     "retrieved": "2026-12-23T15:15",
      "vintage": null
     }
    ],
-   "stands_until": "2028-02-27"
+   "stands_until": "2028-03-23"
   },
   "v12": {
    "group": "revised",
@@ -3266,11 +3237,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-04-25"
+   "stands_until": "2051-05-23"
   },
   "v13": {
    "group": "revised",
@@ -3290,11 +3261,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-25"
+   "stands_until": "2051-11-22"
   },
   "v14": {
    "group": "revised",
@@ -3314,11 +3285,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2029-01-23"
+   "stands_until": "2052-02-20"
   },
   "v15": {
    "group": "revised",
@@ -3338,11 +3309,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2029-01-23"
+   "stands_until": "2052-02-20"
   },
   "v16": {
    "group": "revised",
@@ -3362,11 +3333,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-06-25"
+   "stands_until": "2051-07-23"
   },
   "v17": {
    "group": "revised",
@@ -3386,11 +3357,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-01-24"
+   "stands_until": "2051-02-20"
   },
   "v18": {
    "group": "revised",
@@ -3410,11 +3381,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2029-02-23"
+   "stands_until": "2052-03-22"
   },
   "v19": {
    "group": "revised",
@@ -3434,11 +3405,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-04-25"
+   "stands_until": "2051-05-23"
   },
   "v20": {
    "group": "revised",
@@ -3458,11 +3429,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-25"
+   "stands_until": "2051-11-22"
   },
   "v21": {
    "group": "revised",
@@ -3482,11 +3453,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2029-01-23"
+   "stands_until": "2052-02-20"
   },
   "v22": {
    "group": "revised",
@@ -3506,11 +3477,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-12-26"
+   "stands_until": "2052-01-23"
   },
   "v23": {
    "group": "revised",
@@ -3530,11 +3501,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-07-26"
+   "stands_until": "2051-08-23"
   },
   "v25": {
    "group": "revised",
@@ -3554,11 +3525,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2028-01-24"
+   "stands_until": "2051-02-20"
   },
   "v26": {
    "group": "revised",
@@ -3577,11 +3548,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-25T14:59",
+     "retrieved": "2026-12-23T15:14",
      "vintage": null
     }
    ],
-   "stands_until": "2029-01-23"
+   "stands_until": "2052-02-20"
   },
   "v28": {
    "group": "revised",
@@ -3601,11 +3572,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-06-28"
+   "stands_until": "2051-07-23"
   },
   "v29": {
    "group": "revised",
@@ -3625,11 +3596,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2029-04-28"
+   "stands_until": "2052-05-22"
   },
   "v30": {
    "group": "revised",
@@ -3649,11 +3620,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-10-28"
+   "stands_until": "2051-11-22"
   },
   "v31": {
    "group": "revised",
@@ -3673,11 +3644,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-09-28"
+   "stands_until": "2051-10-23"
   },
   "v32": {
    "group": "revised",
@@ -3697,11 +3668,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-01-27"
+   "stands_until": "2051-02-20"
   },
   "v33": {
    "group": "revised",
@@ -3721,11 +3692,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-06-28"
+   "stands_until": "2051-07-23"
   },
   "v34": {
    "group": "revised",
@@ -3745,11 +3716,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-05-28"
+   "stands_until": "2051-06-22"
   },
   "v35": {
    "group": "revised",
@@ -3769,11 +3740,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-05-28"
+   "stands_until": "2051-06-22"
   },
   "v36": {
    "group": "revised",
@@ -3793,11 +3764,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-08-28"
+   "stands_until": "2051-09-22"
   },
   "v37": {
    "group": "revised",
@@ -3817,11 +3788,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-05-28"
+   "stands_until": "2051-06-22"
   },
   "v38": {
    "group": "revised",
@@ -3841,11 +3812,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2027-12-30"
+   "stands_until": "2051-01-23"
   },
   "v39": {
    "group": "revised",
@@ -3865,11 +3836,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-01-27"
+   "stands_until": "2051-02-20"
   },
   "v40": {
    "group": "revised",
@@ -3889,11 +3860,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2027-11-29"
+   "stands_until": "2050-12-23"
   },
   "v41": {
    "group": "revised",
@@ -3913,11 +3884,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2029-01-26"
+   "stands_until": "2052-02-20"
   },
   "v42": {
    "group": "revised",
@@ -3937,11 +3908,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2029-02-26"
+   "stands_until": "2052-03-22"
   },
   "v43": {
    "group": "revised",
@@ -3961,11 +3932,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2027-11-29"
+   "stands_until": "2050-12-23"
   },
   "v44": {
    "group": "revised",
@@ -3985,11 +3956,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2027-06-29"
+   "stands_until": "2050-07-23"
   },
   "v45": {
    "group": "revised",
@@ -4009,11 +3980,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2027-10-29"
+   "stands_until": "2050-11-22"
   },
   "v46": {
    "group": "revised",
@@ -4033,11 +4004,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2028-04-28"
+   "stands_until": "2051-05-23"
   },
   "v47": {
    "group": "revised",
@@ -4061,7 +4032,7 @@
      "vintage": null
     }
    ],
-   "stands_until": "2030-09-27"
+   "stands_until": "2067-09-28"
   },
   "v48": {
    "group": "revised",
@@ -4105,15 +4076,15 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-11-28T15:00",
+     "retrieved": "2026-12-23T15:19",
      "vintage": null
     }
    ],
-   "stands_until": "2027-11-29"
+   "stands_until": "2050-12-23"
   },
   "v50": {
    "group": "revised",
-   "key": 713.491,
+   "key": 713.289,
    "unit": "TBtu",
    "tolerance": 3.57,
    "before_revision": 690.582,
@@ -4129,11 +4100,11 @@
       }
      ],
      "license": "public",
-     "retrieved": "2026-12-03T15:13",
+     "retrieved": "2026-12-23T15:16",
      "vintage": null
     }
    ],
-   "stands_until": "2028-02-02"
+   "stands_until": "2028-02-22"
   }
  }
 }
