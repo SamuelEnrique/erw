@@ -23,3 +23,6 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - [ ] `docs/reviews/review-2026-12-24-thesis-look.md`
 
 ## Log
+- 09:39 UTC. s44000 to s44003: the report rebuilt as nine composed pages; the figure test; pass 1 filmed and read by four.
+- 09:39 UTC. s44004: pass 1's mends; `docs/state/c1002/tools/paper_check.mjs` passes at 1440 and 390 (bars true, marks, Back, menu, full text letter for letter); pass 2 filmed. To see it: start the site's dev server on port 3902 with INTERNAL_COSTS_TOKEN set, unlock the internal view, open /thesis/us-lng-export-terminals. Next: pass 2's readers, in `readers/p2_*.md`.
+- 09:39 UTC. Seen: neither `origin/wip/c1001-front` nor a geothermal version on `origin/wip/c996-thesis-best` yet, so the look is built from the prompt's own words of the spec and the content is the LNG report.

@@ -88,6 +88,16 @@ export function deals(r: ReportText) {
   const t = tableOf(r, 7, "Kind", "Who", "Amount", "Date");
   return t.rows.map((q, i) => ({ n: i + 1, kind: plain(q[0]), who: plain(q[1]), amount: plain(q[2]), v: billions(q[2]), date: plain(q[3]), source: q[4] }));
 }
+/** The fixed rates of the notes and loans, by borrower: "5.25% to 6.15%" is a range, a rate that was replaced is left out. */
+export function rates(r: ReportText): { name: string; of: { lo: number; hi: number; say: string }[] }[] {
+  const out: { name: string; of: { lo: number; hi: number; say: string }[] }[] = [];
+  for (const d of deals(r)) {
+    const words = d.kind.replace(/, replacing .*$/, "").replace(/SOFR plus [\d.]+%/g, "");
+    const of = [...words.matchAll(/([\d.]+)%(?: to ([\d.]+)%)?/g)].map((m) => ({ lo: Number(m[1]), hi: Number(m[2] ?? m[1]), say: m[2] ? `${m[1]} to ${m[2]}` : m[1] }));
+    if (of.length && /^(Notes|Term loan)/.test(d.kind)) out.push({ name: d.who, of });
+  }
+  return out.sort((a, b) => Math.min(...a.of.map((q) => q.lo)) - Math.min(...b.of.map((q) => q.lo)));
+}
 export const rules = (r: ReportText) => tableOf(r, 8, "Date", "Measure", "What it does", "Where it stands").rows;
 
 export const listOf = (r: ReportText, section: number, kind: "ol" | "ul") => {

@@ -6,6 +6,7 @@ import { News } from "@/components/news/News";
 import { BlockView } from "@/components/thesis/reportview/Blocks";
 import { PaperShell, type PaperPage } from "@/components/thesis/paper/PaperShell";
 import { Believe, Capital, Companies, Niche, Sources, Trends, Unit, Unknown } from "@/components/thesis/paper/Pages";
+import { curlyAll } from "@/components/thesis/paper/Rows";
 import kept from "@/data/thesis/us-lng-export-terminals.json";
 import words from "@/data/thesis/us-lng-export-terminals.pages.json";
 import { COOKIE } from "@/lib/release";
@@ -40,19 +41,19 @@ function Text({ s }: { s: Section }) {
 
 export default async function ReportPage() {
   if (!(await internalOk((await cookies()).get(COOKIE)?.value))) notFound();
-  const r = readReport(kept.md), p = { r, w: words };
+  const r = readReport(kept.md), p = { r, w: curlyAll(words) };
   const pages: PaperPage[] = [
     { key: "niche", label: "The niche", body: <Niche {...p} /> },
+    { key: "believe", label: "What you would have to believe", body: <Believe {...p} /> },
     { key: "trends", label: "The trends", body: <Trends {...p} /> },
     { key: "unit", label: "What a plant earns", body: <Unit {...p} /> },
     { key: "capital", label: "The capital", body: <Capital {...p} /> },
     { key: "companies", label: "The companies", body: <Companies {...p} /> },
-    { key: "believe", label: "What you would have to believe", body: <Believe {...p} /> },
     { key: "unknown", label: "Not known", body: <Unknown {...p} /> },
     { key: "sources", label: "Sources", body: <Sources {...p} /> },
     { key: "full", label: "Full text", body: (
       <>
-        <header className="opening"><div><p className="kicker">{words.full.kicker}</p><h1 className="banner" style={{ marginTop: 8 }}>{words.full.head}</h1></div><div><p className="body">{READ}</p></div></header>
+        <header className="opening cols c-84"><h1 className="banner" tabIndex={-1}>{words.full.head}</h1><p className="body">{READ}</p></header>
         {r.sections.filter((s) => FULL[0].of.includes(s.n)).map((s) => <Text key={s.n} s={s} />)}
       </>
     ) },
@@ -60,11 +61,11 @@ export default async function ReportPage() {
   const lines = Object.fromEntries(r.sources.flatMap((g) => g.lines.map((l) => [l.id, l.plain])));
   return (
     <News name="thesis-report">
-      <div className="mast">
-        <Link href="/thesis" className="name">Thesis Builder</Link>
+      <header className="mast">
+        <div><Link href="/thesis" className="name">Thesis Builder</Link><p className="says">Investment theses on one energy niche at a time, with a source under every figure. From the Energy Research Warehouse.</p></div>
         <p className="folio"><span style={{ fontWeight: 600 }}>{plain(r.title)}</span><span>{r.geography}</span><span>{r.written}</span><span><a href="#sources">{r.count} sources</a></span></p>
-      </div>
-      <PaperShell pages={pages} lines={lines} dagger="† A figure worked out in the report from the figures it cites. A raised number is a source: it opens the line it stands for." />
+      </header>
+      <PaperShell pages={pages} lines={lines} dagger="Raised marks are sources: S a document, T a table of data. Press one to read its line. † is a figure worked out in the report from the figures it cites." />
     </News>
   );
 }
