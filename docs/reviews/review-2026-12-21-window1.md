@@ -5,7 +5,7 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
 ## What waits for you
 
 **Answered on 22 December: 1 yes, 2 yes, 3 yes (the pages say the figure is ERW's own computation), 4 yes, before 4 January.** Recorded in
-[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5, 6, 7, 8 and 9 are still open.** 9 decides what a visitor finds on 4 January.
+[`rulings-2026-12-22.md`](rulings-2026-12-22.md), each as its own landing. **5 to 11 are still open.** 9 decides what a visitor finds on 4 January.
 
 **1. Answered: yes. Rows of the large-load table are already public. Leave them?**
 
@@ -85,6 +85,18 @@ For Samuel. Internal. Newest facts first in each section. Progress, a line a ste
   the method notes, Licenses and Data standard.
 - I tried it with 48 pages set open: every test that reads the list of open pages passes. A page opens or shuts again with two lines.
 - **With no answer: only Batteries and Generators open, on your word that day.**
+
+**10. May 25 GB of finished downloads leave lab-desktop?** The drive has 16 GB free of 476, and one gate needs about 4.
+
+- `runs/c401/hub2018` (11.2 GB), `runs/c760/spp_south_2018` (11.3 GB) and `runs/c760/spp_south_back` (3 GB) are SPP's own daily files, some 14,700 of them.
+  Two finished chains read them; the tables they made are stored. SPP publishes the files, so they can be asked for again, slowly.
+- **My advice: yes.** With no answer they stay. This window did not touch them.
+
+**11. Will you stop the Windows search index on that machine?** It needs an administrator, so it is yours (your ruling 6 of 17 December).
+
+- After each restart it builds its index again and fills the drive: 18 GB free at 18:45 UTC on 24 December, 5.7 GB at 19:03. Landing 75 waited nine hours on this.
+- In an administrator's PowerShell: `Stop-Service WSearch; Set-Service WSearch -StartupType Disabled`. File search in Windows gets slower; nothing of ours uses it.
+- **With no answer:** a gate starts only with 14 GB free, and waits otherwise.
 
 ## Part B: the health gate is open
 
@@ -282,3 +294,12 @@ Each can be undone with one commit, or as said.
     in them stopped it. GitHub's run of 24 December put the price board back to the day before. One new file mends every such run, and a test holds it.
 76. **The nightly run of 24 December is started again by hand.** The restart at 18:28 UTC killed it before its first write. Started before landing 76 it would have
     put its page files back, so it waits for that landing and for the curtailment table's correction, and starts by 03:00 UTC to end before GitHub's run at 14:00.
+77. **SPP's curtailment is corrected in the warehouse and on the site's live set** (chain 997's row C997-1, 20:32 UTC on 24 December). A part was counted twice
+    from October 2022. 2024 goes from 15.65 to 13.06 TWh, beside SPP's Market Monitor's 13.03. April 2025's share goes from 17.8% to 15.5%. 1,580 daily and 170
+    monthly rows changed, none came or went. The old rows stay in the archive.
+78. **Four rows of California's December 2019 changed with it, and I kept them.** The month's share is 3.30%, as the page and the method say; GitHub's machine lacks one
+    file and writes 3.69% each day, so the table will say 3.69% again after its next run. **Open, and older than this chain:** the two sources the rule picks between
+    differ by 14% in that month, and by 5 to 15% from October 2019 to January 2020 and November 2021 to October 2022. The page does not say so.
+79. **An old answer of `/ask` with SPP's double count is withdrawn, not reworded** (session 30098, landing 79). So are your two waiting findings on SPP's wind,
+    items 114 and 159 of the year-end page: both are false on the corrected total.
+80. **The connector lands without its preview page** (row C997-5, landing 80). `/design/labs` is a design, so it waits on chain 997's branch for your pick.
