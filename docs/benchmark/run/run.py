@@ -25,7 +25,7 @@ def bench():
     return pre, qs
 ARMS = {
  1: "Your own knowledge. You have no tools here, no search and no calculator: work any sum in your head.",
- 2: "Web search, and opening the public pages it finds. No calculator and no code: work any sum in your head. Search as often as you find useful, up to 30 searches for the page. Do not open or search for the Energy Research Warehouse (ERW), its site or its repository on GitHub. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it. If search itself is refused, say so in `basis`.",
+ 2: "Web search, and opening the public pages it finds. No calculator and no code: work any sum in your head. Search as often as you find useful, up to 30 searches for the page. Honor each site's robots file. Do not open or search for the Energy Research Warehouse (ERW), its site or its repository on GitHub. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it. If search itself is refused, say so in `basis`.",
  4: """The web and code. Web search, opening public pages, and your own code (the Bash tool; write files only under `{dir}`, and use `{code}` for Python, which has pandas, openpyxl and requests). You may download publishers' files and call their public interfaces, with a public demonstration key where a publisher offers one. No limit on searches. Do not open or search for the Energy Research Warehouse (ERW), its site, its database or its repository on GitHub, and read no other file of this computer. Honor each site's robots file: ERCOT's bars /misapp and /misdownload. Send no name or e-mail address in a request. Do not open misoenergy.org or scc.virginia.gov. If a site refuses you, leave it.""",
  3: """The ERW connector, a set of tools over a database of US energy figures. Nothing else: no search, no calculator, no code of your own. Work any sum in your head. You call a tool with the Bash tool, exactly like this, one call to a command:
 
@@ -65,17 +65,20 @@ def pages(work, run, arm, seed, ids):
     W(f"{work}/map/{run}.json", {"arm": arm, "seed": int(seed), "pages": m}); print(run, len(qs), "questions,", len(m), "pages")
 
 def steps(folder):
-    """for each reader: the page it was sent, its model, and its steps"""
+    """for each reader: the page it was sent, its model, and its steps. A long result is kept by Claude Code in a file of its own: a reader's reading of a file its own command made is written OWN"""
     for p in glob.glob(folder + "/agent-*.jsonl"):
-        first, model, use = None, set(), []
+        first, model, use, own = None, set(), [], set()
         for l in open(p, encoding="utf-8"):
             try: d = json.loads(l)
             except ValueError: continue
             c = (d.get("message") or {}).get("content")
             if first is None and d.get("type") == "user": first = c if isinstance(c, str) else " ".join(x.get("text", "") for x in c if isinstance(x, dict))
+            for x in c if isinstance(c, list) else []:
+                if x.get("type") == "tool_result": t = json.dumps(x); own |= set(re.findall(r"tool-results(?:/|\\+)([\w.-]+\w)", t)) | set(re.findall(r"ID: (b\w{8})", t))
             if d.get("type") == "assistant":
                 model.add(d["message"].get("model")); use += [(x["name"], x["input"]) for x in c if isinstance(x, dict) and x.get("type") == "tool_use"]
-        yield os.path.basename(p)[6:-6], first or "", model, use
+        mine = lambda v: {k: mine(x) for k, x in v.items()} if isinstance(v, dict) else re.sub(r"[^\s\"'=]*tool-results(?:/|\\+)([\w.-]+\w)", lambda m: "OWN" if m[1] in own else m[0], v) if isinstance(v, str) else v
+        yield os.path.basename(p)[6:-6], first or "", model, [(t, {"task_id": "OWN"} if t == "TaskStop" and i.get("task_id") in own else mine(i)) for t, i in use]
 
 def connector_only(c):
     """a command that runs ask.py and nothing else: shorthand (a variable, a function, a loop, cd, echo) is allowed; a pipe, a sum, a file or another program is not"""
@@ -89,7 +92,7 @@ def connector_only(c):
     return True
 
 # what the web-and-code reader may not touch: the ERW in any form, this repository's folders, the keys, the paused publishers
-OFF = r"misoenergy\.org|scc\.virginia\.gov|erw[-_/ .\"]|SamuelEnrique|Energy Research Warehouse|supabase|c997|/hostile|/Users/Shared/Documents|\.claude/projects/[^ ]*/memory|CLAUDE\.md"
+OFF = r"misoenergy\.org|scc\.virginia\.gov|erw[-_/ .\"]|SamuelEnrique|Energy Research Warehouse|supabase|c997|/hostile|/fresh/|/Users/Shared/Documents|\.claude/projects/[^ ]*/memory|CLAUDE\.md"
 def audit(work, run, folder):
     m = R(f"{work}/map/{run}.json"); arm, seen, bad = m["arm"], {}, 0; n = lambda x: str(x).replace("\\", "/"); p = f"{work}/map/thrown.json"; thrown = R(p) if os.path.exists(p) else {}
     for a, first, model, use in steps(folder):
@@ -100,8 +103,8 @@ def audit(work, run, folder):
         for t, i in use:
             k[t] = k.get(t, 0) + 1
             ok = (t == "Read" and n(i.get("file_path")).endswith(f"/{run}/{b}.md")) or (t == "Write" and n(i.get("file_path")).endswith(f"/{run}/{b}.answers.json"))
-            if arm == 2: ok = ok or t in ("WebSearch", "WebFetch") and not re.search(r"misoenergy\.org|scc\.virginia\.gov|erw-flame|energy-research-warehouse|github\.com/[^ ]*erw|Energy Research Warehouse", json.dumps(i), re.I) or (t == "ToolSearch" and "Web" in json.dumps(i))
-            if arm == 4: ok = ok or t in ("Bash", "PowerShell", "WebSearch", "WebFetch", "ToolSearch", "Write", "Edit", "Read", "TaskOutput", "Monitor", "Glob", "Grep") and not re.search(OFF, re.sub(re.escape(re.sub(r"^.*?/s/", "/s/", work)), "", n(json.dumps(i)).replace("//", "/")), re.I)
+            if arm == 2: ok = ok or t in ("WebSearch", "WebFetch") and not re.search(r"misoenergy\.org|scc\.virginia\.gov|erw-flame|energy-research-warehouse|github\.com/[^ ]*erw|Energy Research Warehouse", json.dumps(i), re.I) or (t == "ToolSearch" and "Web" in json.dumps(i)) or (t in ("Read", "Grep") and "OWN" in json.dumps(i))
+            if arm == 4: ok = ok or (t == "TaskStop" and i.get("task_id") == "OWN") or t in ("Bash", "PowerShell", "WebSearch", "WebFetch", "ToolSearch", "Write", "Edit", "Read", "TaskOutput", "Monitor", "Glob", "Grep") and not re.search(OFF, re.sub(re.escape(re.sub(r"^.*?/s/", "/s/", work)), "", n(json.dumps(i)).replace("//", "/")), re.I)
             if arm == 3: ok = ok or t == "Bash" and connector_only(re.sub(r"\\(?!\")", "/", i.get("command")))
             if not ok: out.append(f"{t} {json.dumps(i)[:200]}")
         seen.setdefault(b, []).append((a, out)); bad += bool(out); print(b, a, "/".join(sorted(filter(None, model))), k, "OUTSIDE THE RULE: " + " | ".join(out) if out else "ok")
@@ -132,6 +135,11 @@ def cost(folder, out, *works):
     W(out, {"note": "the middle page of each run; a page is ten questions", "runs": T, "pages": res})
 
 def answers(work, run):
+    """the answers of a run; "a3x+b3x" is a3x with b3x's answers laid over it, for questions asked again"""
+    if "+" in run:
+        A = [answers(work, r) for r in run.split("+")]; ids = {q["id"] for q in bench()[1]}; out = {}
+        for r, (_, a) in zip(run.split("+"), A): out.update({i: {**x, "run": r} for i, x in a.items() if i in ids})
+        return A[0][0], out
     m = R(f"{work}/map/{run}.json"); out = {}
     for b, ids in m["pages"].items():
         a = {int(x["n"]): x for x in R(f"{work}/{run}/{b}.answers.json")}
@@ -179,7 +187,7 @@ def score(work, name, out, runs):
         a = A[r][1][i]; g = marks[x].rstrip("!"); s = script_mark(a, keys[i]); f = g
         if g != s or marks[x].endswith("!"):
             f = second.get(x); diff.append({"id": x, "question": i, "run": r, "answer": a["answer"], "value": a["value"], "key": keys[i]["key"], "marker": marks[x], "script": s, "second_marker": f})
-        res[r][i] = {"mark": f, "answer": a["answer"], "value": a["value"], "chance": a.get("chance"), "basis": a.get("basis")}
+        res[r][i] = {"mark": f, "answer": a["answer"], "value": a["value"], "chance": a.get("chance"), "basis": a.get("basis"), **({"asked_in": a["run"]} if "run" in a else {})}
     for d in diff: print("DIFFER", json.dumps(d, ensure_ascii=False))
     if any(d["second_marker"] is None for d in diff): print("a second marker is needed: write", p); return 1
     T = {}

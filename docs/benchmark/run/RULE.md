@@ -60,7 +60,12 @@ A hostile reader, an evaluation researcher's part played by a fresh subagent, re
 5. **The connector.** `list_values` was added after the connector missed j30. A second round on this set is therefore tuned on the test, and proves only that the mend works.
 6. **A fourth arm: the web and code.** It searches, downloads publishers' files, runs its own Python, and has no cap on searches. This is the connector's real rival.
    ERCOT's robots file bars `/misapp` and `/misdownload`, where its price reports are. Fourteen of the fifteen pages were given before a reader pointed that out, and some used those paths. Every page since says to honor robots files.
+   The step check of this arm lets a reader open the file in which Claude Code kept a long result of its own command, and stop its own download. Three pages had done one or the other.
 7. **A fresh set.** A reader told to know nothing of the ERW writes new questions and works each key from the publisher's own files. The connector is frozen at the commit named in the result before the set is opened. The questions and keys are not published, only their counts and the file's SHA-256, so that they can be used again.
+
+   The set as fixed at 09:51 UTC on 24 December, before anyone was asked: 40 questions, 13 of them on two datasets. A second reader worked every key again with its own code: 39 agreed, and one question was open to a second reading and was closed in words. Three tolerances were tightened, and one question that could be guessed was changed. SHA-256 of `questions.yaml`: `f65a7393fae4e146dd972b2c058003cf7be0a571811b10d2f26a05ebda09f5e4`; of `keys.json`: `fe2d615cab333dbbf37671af57d2c59727ae24307ff1ac6d25cc1eef99fb5a3a`. The connector is the one of commit `ed4efddc0a`. The arms: no tools once, connector twice, web and code twice.
+
+   Two things to hold in mind. The writer and the checker had the web and code, so every question can be answered that way: the set favors that arm. And some questions ask for figures the ERW does not hold or may not publish; there the right thing for the connector is to decline.
 
 What cannot be mended here: every reader is a subagent of Claude Code, so it starts with this project's instructions and the list of its memory in view (no key is in either). The bare API would be cleaner, and was not used because this work had no budget for it.
 
