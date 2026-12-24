@@ -19,6 +19,8 @@ from unittest import mock
 
 import numpy as np
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 FINDINGS = os.path.join(ROOT, "warehouse", "analysis", "findings")
 if FINDINGS not in sys.path:
@@ -793,7 +795,7 @@ class TheSite(unittest.TestCase):
             self.assertIn(k, form)
         self.assertIn('finding: entry.id', form)
         release = src("site", "lib", "release.ts")
-        self.assertRegex(release, r'"/analysis": "review"')
+        self.assertRegex(release, release_line("/analysis"))
         self.assertIn('path.startsWith("/internal/")', release)
 
     def test_a_requests_card_is_read_where_it_was_asked(self):

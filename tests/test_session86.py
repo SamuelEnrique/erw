@@ -18,6 +18,8 @@ import unittest
 
 import numpy as np
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 for p in ("warehouse", "warehouse/connectors", "warehouse/derived", "warehouse/supabase"):
@@ -230,8 +232,8 @@ console.log(JSON.stringify({
         self.assertIn("disabled={!open}", form)
         # session 166 (the owner's instruction of 8 October 2026): the battery page is in review too; no page is live
         release = src("site", "lib", "release.ts")
-        self.assertRegex(release, r'"/cost-of-power/battery":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+        self.assertRegex(release, release_line("/cost-of-power/battery", r"\s*"))
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
 
     def test_held_out_of_the_live_catalogue(self):
         import load

@@ -17,6 +17,8 @@ import unittest
 import numpy as np
 import pandas as pd
 
+from open_pages import OPEN, status as page_status, status_of  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 for p in ("warehouse", "warehouse/connectors", "warehouse/derived"):
     sys.path.insert(0, os.path.join(ROOT, p))
@@ -261,7 +263,7 @@ class Site(unittest.TestCase):
     # session 126 (the owner's instruction, 5 October 2026): the home page, About, Terms, the seller's tab and the four
     # methods notes went to review; three pages stayed open. Session 166 (the owner's instruction of 8 October 2026):
     # those three went to review too; no page is live
-    LIVE = ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"]   # the owner's instruction of 30 November 2026 (session 11808)
+    LIVE = OPEN   # the owner's instruction of 30 November 2026 (session 11808)
     # chain 795: the menu pages in review by default, with no line of their own: site/lib/release.ts is changed on
     # Samuel's word only. statusOf answers "review" for a path with no entry
     BY_DEFAULT = ("/ai-energy", "/conditions", "/congestion", "/equities", "/forecast", "/industry", "/states")
@@ -274,7 +276,7 @@ class Site(unittest.TestCase):
         rel = self.release()
         self.assertEqual(sorted(k for k, v in rel.items() if v == "live"), sorted(self.LIVE))
         for path in self.LOCKED:
-            self.assertEqual(rel[path], "review", path)
+            self.assertEqual(rel[path], page_status(path), path)
         hrefs = set(re.findall(r'\{ href: "(/[^"]*)", label:', read("site", "lib", "pages.ts")))
         self.assertGreater(len(hrefs), 30)
 
@@ -287,14 +289,14 @@ class Site(unittest.TestCase):
                     return "review"
                 path = path[:i]
         for h in sorted(hrefs):
-            self.assertEqual(status(h), "live" if h in self.LIVE else "review", h)
-            if h in self.BY_DEFAULT:
+            self.assertEqual(status(h), status_of(h), h)
+            if h in self.BY_DEFAULT and h not in self.LIVE:
                 self.assertFalse(any(h == k or h.startswith(k + "/") for k in rel), h)
                 continue
             self.assertTrue(any(h == k or h.startswith(k + "/") for k in rel), f"{h} has no line in the release list")
-        self.assertEqual(rel["/board"], "review")  # the price board included
+        self.assertEqual(rel["/board"], page_status("/board"))  # the price board included
         for g in ("ercot", "caiso", "pjm", "nyiso", "isone", "miso", "spp"):
-            self.assertEqual(rel[f"/grid/{g}"], "review")
+            self.assertEqual(rel[f"/grid/{g}"], page_status(f"/grid/{g}"))
 
     def test_the_gate_leaves_the_api_and_the_internal_routes_alone(self):
         proxy = read("site", "proxy.ts")

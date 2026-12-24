@@ -13,7 +13,8 @@ SITE = os.path.join(ROOT, "site")
 CODE = """
 const { RELEASE } = await import('./lib/release.ts'); const o = await import('./lib/openpages.ts');
 const at = () => ({ pages: o.openPages(), rules: o.robotsRules(), address: o.siteAddress() });
-const now = at(); for (const p of ['/', '/data', '/cost-of-power/battery', '/events']) RELEASE[p] = 'live'; const later = at();
+const now = at(); for (const p of Object.keys(RELEASE)) if (!p.startsWith('/demos')) RELEASE[p] = 'review';
+for (const p of ['/', '/data', '/cost-of-power/battery', '/events']) RELEASE[p] = 'live'; const later = at();
 for (const p of Object.keys(RELEASE)) RELEASE[p] = 'review'; console.log(JSON.stringify([now, later, at()]));
 """
 

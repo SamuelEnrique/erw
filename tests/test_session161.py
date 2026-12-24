@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DASH = chr(0x2014)
 
@@ -45,7 +47,7 @@ class TheSharedChart(unittest.TestCase):
 
     def test_the_pages_changed_stay_in_review(self):
         release = src("site", "lib", "release.ts")
-        self.assertIn('"/ask/ercot": "review"', release)
+        self.assertIn(release_line("/ask/ercot"), release)
 
 
 class TheTwoShapes(unittest.TestCase):

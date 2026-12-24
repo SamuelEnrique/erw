@@ -14,6 +14,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -168,7 +170,7 @@ class Repository(unittest.TestCase):
 
     def test_the_page_is_in_review_and_the_other_boards_are_untouched(self):
         rel = self.src("site", "lib", "release.ts")
-        for line in ('"/board/v4": "review"', '"/board/v3": "review"', '"/board": "review"'):
+        for line in (release_line("/board/v4"), release_line("/board/v3"), release_line("/board")):
             self.assertIn(line, rel)
         page = self.src("site", "app", "_retired", "board-v4", "page.tsx")   # session 132: retired, kept unrouted; /board/v4 redirects to /board
         for words in ("@/data/board_v4.json", "data-summary", "Named in the plan, and not on the board", "robots: { index: false", "Formula:", "indicative"):

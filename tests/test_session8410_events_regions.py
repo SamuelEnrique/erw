@@ -18,6 +18,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -106,7 +108,7 @@ class TheSource(unittest.TestCase):
         self.assertIn('"fixture" in v && v.fixture && !process.env.ERW_REGIONS_DIR', src("site", "lib", "countryfiles.ts"))
 
     def test_the_pages_stay_in_review(self):
-        self.assertIn('"/events": "review"', src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/events"), src("site", "lib", "release.ts"))
 
     def test_the_build_is_told_to_carry_the_files(self):
         """The files are read by names built at request time; the config names their folders for each page that reads them."""

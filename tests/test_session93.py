@@ -17,6 +17,8 @@ import unittest
 
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -188,8 +190,8 @@ class TheLivePageIsAsItWas(unittest.TestCase):
         d = node("import { statusOf } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/network'), statusOf('/network/v3')]));")
         # session 166 (the owner's instruction of 8 October 2026): the network page is in review; no page is live
         self.assertEqual(d, ["review", "review"])
-        self.assertIn('"/network": "review"', src("site", "lib", "release.ts"))
-        self.assertIn('"/network/v3": "review"', src("site", "lib", "release.ts"))   # its line stays: an address typed by hand never reads as a page with no status
+        self.assertIn(release_line("/network"), src("site", "lib", "release.ts"))
+        self.assertIn(release_line("/network/v3"), src("site", "lib", "release.ts"))   # its line stays: an address typed by hand never reads as a page with no status
 
     def test_everything_new_in_the_component_is_behind_the_prop(self):
         c = src("site", "app", "network", "Network.tsx")

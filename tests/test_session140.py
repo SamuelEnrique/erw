@@ -13,6 +13,8 @@ import unittest
 import numpy as np
 import pandas as pd
 
+from open_pages import OPEN, release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
@@ -232,13 +234,13 @@ class Page(unittest.TestCase):
 
     def test_the_page_is_locked_and_the_three_live_pages_are_untouched(self):
         release = src("site", "lib", "release.ts")
-        self.assertRegex(release, r'"/cost-of-power":\s*"review"')
+        self.assertRegex(release, release_line("/cost-of-power", r"\s*"))
         # session 166 (the owner's instruction of 8 October 2026): the three pages that were open while this session ran
         # are in review too, and no page is live. Until then this test read `git diff origin/main` over the three pages'
         # files; a test asserts on file contents, never on what a branch changed, so it now pins their status instead.
         for path in ("/cost-of-power/battery", "/network", "/storage"):
-            self.assertRegex(release, rf'"{path}":\s*"review"')
-        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])  # the owner's four of 30 November 2026 (session 11808), none this page
+            self.assertRegex(release, release_line(path, r"\s*"))
+        self.assertEqual(re.findall(r'"(/[^"]*)":\s*"live"', release), OPEN)  # the owner's four of 30 November 2026 (session 11808), none this page
         imports = "\n".join(l for l in src("site", "app", "cost-of-power", "page.tsx").splitlines() if l.startswith("import "))
         for other in ("app/network", "app/storage", "cost-of-power/battery"):
             self.assertNotIn(other, imports)   # the datacenter tab imports nothing from the three pages' files

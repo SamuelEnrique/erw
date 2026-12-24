@@ -25,6 +25,8 @@ import subprocess
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 EM = chr(0x2014)
 KEYS = ["run", "gpu", "pue", "adder", "growth", "upfront", "life", "hurdle"]
@@ -514,7 +516,7 @@ class ThePage(unittest.TestCase):
         self.assertLess(self.page.index("<LoadScenarios "), self.page.index('<ToolSection title="What matters most" id="matters">'))
         self.assertLess(self.page.index('<ToolSection title="What matters most" id="matters">'), self.page.index("<LoadSensitivity "))
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/cost-of-power": "review",', rel)
+        self.assertIn(release_line("/cost-of-power") + ",", rel)
         self.assertNotIn("scenarios", re.sub(r"(?m)^\s*//.*$", "", rel).lower())           # no new address
         self.assertIn('action="/cost-of-power"', self.form)
 

@@ -15,6 +15,8 @@ import os
 import re
 import unittest
 
+from open_pages import OPEN  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DASH = chr(0x2014)
 APP = ("site", "app")
@@ -171,7 +173,7 @@ class TheAddresses(unittest.TestCase):
     def test_every_page_is_still_in_review(self):
         r = src("site", "lib", "release.ts")
         # but the owner's four of 30 November 2026 (session 11808)
-        self.assertEqual(re.findall(r'"(/[^"]*)"\s*:\s*"live"', code(r).split("export function exempt")[0]), ["/demos", "/demos/battery", "/demos/network", "/demos/datacenter"])
+        self.assertEqual(re.findall(r'"(/[^"]*)"\s*:\s*"live"', code(r).split("export function exempt")[0]), OPEN)
         for old in MERGED:
             self.assertRegex(r, r'"%s":\s*"review"' % re.escape(old), f"{old}: an address typed by hand still has a status")
 

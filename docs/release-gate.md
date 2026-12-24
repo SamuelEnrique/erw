@@ -11,7 +11,7 @@ Energy Research Warehouse (ERW), session 67. From this session a tool on the pub
 - `live`: open to every visitor.
 - `review`: listed in the menu, greyed and not clickable; its address answers the in-review page.
 
-To open or lock a tool, change its one line and push. A path takes the status of the longest entry that is the path itself or a parent of it (`/grid/ercot` reads `/grid/ercot`, else `/grid`); `/` matches only the home page. A path with no entry is in review, so a new page is closed until someone opens it.
+To open or lock a tool, change its one line, and the same page in `tests/open_pages.py` (the one list the tests compare with, session 30079), and push. A path takes the status of the longest entry that is the path itself or a parent of it (`/grid/ercot` reads `/grid/ercot`, else `/grid`); `/` matches only the home page. A path with no entry is in review, so a new page is closed until someone opens it.
 
 **Live at launch (session 67):** the home page `/`, `/cost-of-power/battery`, `/cost-of-power/seller`, `/network`, `/storage`, `/about`, `/terms`, and the methods pages those tools link to (`/data/methods/battery_stack`, `/data/methods/cost_of_power`, `/data/methods/grid_network`, `/data/methods/storage`).
 

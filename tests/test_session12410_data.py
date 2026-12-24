@@ -10,6 +10,7 @@ import os
 import shutil
 import subprocess
 import unittest
+from open_pages import status_of  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
@@ -93,7 +94,8 @@ class DataPage(unittest.TestCase):
         self.assertEqual(got["shut"], [])
         self.assertTrue(got["hrefs"])
         for gone in ("/cost-of-power/battery", "/cost-of-power/seller", "/storage", "/board", "/deals", "/play/ev"):
-            self.assertNotIn(gone, got["hrefs"])
+            if status_of(gone) == "review":
+                self.assertNotIn(gone, got["hrefs"])
 
     def test_no_em_dash_in_what_this_session_wrote(self):
         for f in ("site/app/data/page.tsx", "site/lib/datasources.ts", "tests/test_session12410_data.py"):

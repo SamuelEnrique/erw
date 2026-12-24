@@ -20,6 +20,8 @@ import zipfile
 import numpy as np
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
@@ -383,7 +385,7 @@ class ThePage(unittest.TestCase):
             self.assertFalse(os.path.exists(os.path.join(SITE, "app", "mix", gone)), gone)
         for kept in ("mix-original", "mix-v2", "mix-clean", "mix-stress"):
             self.assertTrue(os.path.exists(os.path.join(SITE, "app", "_retired", kept, "page.tsx")), kept)       # nothing was deleted
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/mix":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/mix", r"\s*"))
 
     def test_the_original_view_keeps_its_filters_and_its_three_sections(self):
         page = src("site", "components", "grid", "MixView.tsx")  # session 237: the page is a view of the Grid tool (/grid); its file moved to site/components/grid

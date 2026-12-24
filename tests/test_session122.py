@@ -17,6 +17,8 @@ import unittest
 import numpy as np
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 os.environ.setdefault("ERW_LOCK_EXEMPT", "1")
 for p in ("warehouse/connectors", "warehouse/derived"):
@@ -255,7 +257,7 @@ def node(js):
 class ThePage(unittest.TestCase):
     def test_it_is_in_review_with_its_method_and_no_live_page_knows_of_it(self):
         rel = src("site", "lib", "release.ts")
-        self.assertIn('"/mix/clean": "review"', rel)
+        self.assertIn(release_line("/mix/clean"), rel)
         routes = src("site", "scripts", "check-routes.mjs")
         self.assertIn('"/mix/clean"', routes)
         self.assertIn('"/data/methods/clean_energy"', routes)

@@ -16,6 +16,7 @@ import re
 import shutil
 import subprocess
 import unittest
+from open_pages import visitor_gets  # noqa: E402  (session 30079: the one list)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -184,8 +185,8 @@ class TheClosedFiles(unittest.TestCase):
             self.assertEqual(visitor, "open", p)
             self.assertFalse(runs, f"the proxy now runs at {p}")
         # a page under /battery keeps the curtain, not a 404
-        self.assertEqual(out["customer"], "curtain")
-        self.assertEqual(out["seller"], "curtain")
+        self.assertEqual(out["customer"], visitor_gets("/battery/customer"))
+        self.assertEqual(out["seller"], visitor_gets("/cost-of-power/seller"))
 
     def test_m10_the_internal_cookie_still_opens_the_file(self):
         p = src("site", "proxy.ts")

@@ -40,7 +40,7 @@ class TagFollowsRelease(unittest.TestCase):
         if not exe:
             self.skipTest("node is not here")
         js = ("import('./site/lib/release.ts').then((r) => { const m = { title: 'T', robots: { index: false } };"
-              "const before = r.untilLive('/board', m); r.RELEASE['/board'] = 'live'; const after = r.untilLive('/board', m);"
+              "r.RELEASE['/board'] = 'review'; const before = r.untilLive('/board', m); r.RELEASE['/board'] = 'live'; const after = r.untilLive('/board', m);"
               "console.log(JSON.stringify([before, after, m])); })")
         r = subprocess.run([exe, "--no-warnings", "-e", js], capture_output=True, text=True, timeout=60, cwd=ROOT)
         self.assertEqual(r.returncode, 0, r.stderr)

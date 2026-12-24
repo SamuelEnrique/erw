@@ -14,6 +14,8 @@ import unittest
 import numpy as np
 import pandas as pd
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 for p in ("warehouse/derived", "warehouse/connectors", "warehouse"):
     sys.path.insert(0, os.path.join(ROOT, *p.split("/")))
@@ -309,9 +311,9 @@ class TheMonthsThePagesLeaveOut(unittest.TestCase):
     def test_the_pages_stay_in_review(self):
         rel = src("site", "lib", "release.ts")
         for page in ("/emissions", "/mix", "/grid", "/grid/caiso"):
-            self.assertIn(f'"{page}": "review"', rel, page)
-        self.assertNotIn('"/data/faults": "live"', rel)
-        self.assertNotIn('"/data/methods/impossible_hours": "live"', rel)
+            self.assertIn(release_line(page), rel, page)
+        self.assertIn(release_line("/data/faults"), rel)
+        self.assertNotIn('"/data/methods/impossible_hours": "live"', rel)   # no line of its own: it takes /data/methods's
 
 
 class TheRegister(unittest.TestCase):

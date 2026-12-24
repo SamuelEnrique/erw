@@ -22,6 +22,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 import mix_profile as mp  # noqa: E402
+from open_pages import status_of  # noqa: E402  (session 30079: the one list)
 
 OUT = os.path.join(ROOT, "warehouse", "output")
 MIX = os.path.join(SITE, "data", "mix")
@@ -305,7 +306,7 @@ class ThePage(unittest.TestCase):
 
     def test_the_page_is_in_review_and_the_old_page_is_as_it_was(self):
         d = node("import { statusOf } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/mix'), statusOf('/mix/v2'), statusOf('/data/methods/generation_mix_hourly')]));")
-        self.assertEqual(d, ["review", "review", "review"])
+        self.assertEqual(d, [status_of("/mix"), "review", status_of("/data/methods/generation_mix_hourly")])
         page = src("site", "app", "_retired", "mix-v2", "page.tsx")   # session 133: retired, kept unrouted; its address redirects to /mix
         self.assertNotIn("supabase", page)                                 # the page reads the site's own copy, not the database
         self.assertIn("robots: { index: false, follow: false }", page)

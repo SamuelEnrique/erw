@@ -23,6 +23,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line, status_of  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE = os.path.join(ROOT, "site")
 NODE = shutil.which("node")
@@ -224,13 +226,14 @@ class ThePageAroundTheMap(unittest.TestCase):
         self.assertIn("JSON.stringify({ held: false,", r)
         self.assertIn('path.join(process.cwd(), "data", "regions", rel)', src("site", "lib", "regionsdata.ts"))
         rel = src("site", "lib", "release.ts")
-        self.assertIn('  "/grid": "review",', rel)
+        self.assertIn(release_line("/grid") + ",", rel)
         self.assertNotIn("/grid/boundaries", rel)      # no line of its own: an address under a page takes the page's status
 
     @unittest.skipUnless(NODE, "node is not installed")
     def test_the_address_is_in_review_as_the_page_is(self):
         got = node("import { statusOf, exempt } from './lib/release.ts'; console.log(JSON.stringify([statusOf('/grid/boundaries'), statusOf('/grid'), exempt('/grid/boundaries')]));")
-        self.assertEqual(got, ["review", "review", False])
+        self.assertEqual(got, [status_of("/grid/boundaries"), status_of("/grid"), False])
+        self.assertEqual(got[0], got[1])
 
     def test_a_switch_that_is_on_can_be_read(self):
         css = src("site", "app", "tokens.css")

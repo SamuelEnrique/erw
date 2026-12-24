@@ -24,6 +24,8 @@ import sys
 import tempfile
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
 import resource_layers as rl  # noqa: E402
@@ -513,7 +515,7 @@ class TheQueueGridByGrid(unittest.TestCase):
 class ThePage(unittest.TestCase):
     def test_it_stays_in_review(self):
         release = read("site", "lib", "release.ts")
-        self.assertRegex(release, r'"/resources":\s*"review"')
+        self.assertRegex(release, release_line("/resources", r"\s*"))
         self.assertNotRegex(release, r'"/resources[^"]*":\s*"live"')
 
     def test_the_hover_lists_the_fields_the_manifest_names(self):

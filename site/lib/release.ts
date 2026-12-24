@@ -1,5 +1,5 @@
 // Session 67: the release gate. One list: every page of the site and its status. A tool is open to visitors only once
-// Samuel has approved it. To open or lock a tool, change its one line here.
+// Samuel has approved it. To open or lock a tool, change its one line here. The tests hold this list to tests/open_pages.py (session 30079).
 //
 //   live    open to every visitor
 //   review  listed in the menu, greyed and not clickable; its address answers the short "in review" page

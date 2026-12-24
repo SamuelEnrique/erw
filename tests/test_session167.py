@@ -15,6 +15,8 @@ import subprocess
 import sys
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "derived"))
 sys.path.insert(0, os.path.join(ROOT, "warehouse", "connectors"))
@@ -196,8 +198,8 @@ class ThePage(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(ROOT, "site", "app", *rel.split("/"))), rel)
         self.assertIn('{ source: "/map/v2", destination: "/map", permanent: true }', src("site", "next.config.ts"))
         release = src("site", "lib", "release.ts")
-        self.assertRegex(release, r'"/map":\s*"review"')
-        self.assertRegex(release, r'"/map/v2":\s*"review"')       # its line stays
+        self.assertRegex(release, release_line("/map", r"\s*"))
+        self.assertRegex(release, release_line("/map/v2", r"\s*"))       # its line stays
 
     def test_what_the_owner_kept_and_deleted(self):
         page, client = src("site", "app", "map", "page.tsx"), src("site", "app", "map", "ProjectMap.tsx")

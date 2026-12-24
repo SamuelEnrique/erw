@@ -202,3 +202,6 @@ Each can be undone with one commit, or as said.
     figure (7 before); all but two or three of those have one over the hours held. The load tool's figure for a year now counts such months. Undo: revert session 30078.
 58. **EIA's own California rows are not corrected:** its CO2 in tons and its gas generation stay as EIA prints them, and Research says they read too high
     in those days.
+59. **The list of open pages is kept in two places, the site's and the tests', and nowhere else.** About 130 test files each held a copy of today's list, so
+    opening a page would have failed them all on the day. A rehearsal with 48 pages open now passes them, and today's list passes them too. The snapshot
+    that guards the open pages reads a page from the day it opens. No page's status changes. Undo: revert session 30079.

@@ -10,6 +10,8 @@ import shutil
 import subprocess
 import unittest
 
+from open_pages import release_line  # noqa: E402  (session 30079: the one list)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -97,7 +99,7 @@ class TheGame(unittest.TestCase):
         # session 290: the end table in place of the three lines
         for word in ("phone", "laptop", "[data-end-table]", "Emulation.setDeviceMetricsOverride", "Input.dispatchTouchEvent", "Input.dispatchKeyEvent"):
             self.assertIn(word, check)
-        self.assertRegex(src("site", "lib", "release.ts"), r'"/play/battery":\s*"review"')
+        self.assertRegex(src("site", "lib", "release.ts"), release_line("/play/battery", r"\s*"))
 
     def test_a_frame_stamped_before_the_press_does_not_stop_the_game(self):
         # found on production: the fifth play at a laptop's width stopped on its first frame (TypeError in draw())
