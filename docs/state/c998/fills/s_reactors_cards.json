@@ -6,7 +6,7 @@
    "name": "Radiant",
    "part": "Small reactors",
    "problem": {
-    "value": "Diesel generators, and the costly and dangerous chain of logistics that keeps them in fuel",
+    "value": "Diesel generators, and the costly and dangerous chain of logistics that keeps them in fuel, in the words of its investor Andreessen Horowitz",
     "url": "https://a16z.com/announcement/investing-in-radiant/",
     "said": "retire a global reliance on diesel generators and the extraordinarily expensive, dangerous, and complex network of logistics that keeps diesel generators around the world fueled and operational.",
     "publisher": "Andreessen Horowitz"
@@ -45,7 +45,7 @@
    "name": "Aalo Atomics",
    "part": "Small reactors",
    "problem": {
-    "value": "Datacenters need steady power that can be added quickly, and supply has not kept up",
+    "value": "Datacenters need steady power that can be added quickly, and supply has not kept up, in the words of its investor Fine Structure",
     "url": "https://finestructure.vc/portfolio",
     "said": "the need for baseload, modular, and rapidly dispatchable electrical power has outpaced current supply.",
     "publisher": "Fine Structure Ventures"
@@ -83,7 +83,7 @@
    "name": "Last Energy",
    "part": "Small reactors",
    "problem": {
-    "value": "The world's growing need for energy, met without adding to climate change",
+    "value": "The world's growing demand for energy, met with clean, low-cost nuclear power, in the words of its investor Gigafund",
     "url": "https://www.gigafund.com",
     "said": "Last Energy is creating clean, low-cost nuclear power to meet the world's growing energy demands and reverse the effects of climate change.",
     "publisher": "Gigafund"
@@ -109,8 +109,13 @@
    },
    "not_found": {
     "raised": "its own site is closed; Gigafund, Texas A&M, NRC and DOE pages; the lead of its last round and the release wires are closed",
-    "people": "its own site is closed; Texas A&M, NRC and Gigafund pages",
-    "founded": "its own site is closed; Texas A&M, NRC and Gigafund pages; the GAIN directory does not list it"
+    "people": "its own site is closed; Texas A&M, NRC and Gigafund pages"
+   },
+   "founded": {
+    "value": "2018",
+    "url": "https://www.nrc.gov/docs/ML2621/ML26217A115.pdf",
+    "said": "Last Energy is a privately held Delaware corporation established in 2018.",
+    "publisher": "Last Energy, paper filed with the U.S. Nuclear Regulatory Commission"
    }
   },
   {
@@ -123,7 +128,7 @@
     "publisher": "MIT News"
    },
    "solution": {
-    "value": "Nuclear plants made in large blocks at shipyards, shipped by barge and run on gas first; the first is planned at 2.5 GW in Victoria, Texas",
+    "value": "Nuclear plants made in large blocks at shipyards, shipped by barge and run on gas first; the first is planned in Victoria, Texas, as a hybrid of gas and nuclear power of 2.5 GW together",
     "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
     "said": "The company plans to prefabricate huge blocks of its nuclear plants at shipyards ... then ship the blocks on barges to the site of the plant for final assembly. ... designing its early plants to run on gas initially before adding nuclear reactors ... a 2.5 gigawatt hybrid nuclear power plant in Victoria, Texas",
     "publisher": "MIT News"

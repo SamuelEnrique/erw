@@ -1,0 +1,210 @@
+{
+ "by": "second reader, aipower s_reactors",
+ "day": "2026-12-24",
+ "marks": {
+  "k4.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.status": {
+   "mark": "right",
+   "why": "The directory is of April 2026 and says venture-backed, not private; one search showed no listing since."
+  },
+  "c1.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founded": {
+   "mark": "right",
+   "why": "The directory only says 'Founded: 2022' and the cell says so."
+  },
+  "e1.state": {
+   "mark": "right",
+   "why": "The same dates were already told on 13 August 2026 in GE Vernova's release (e2); MIT's page was updated on 26 October."
+  },
+  "k4.problem": {
+   "mark": "right",
+   "why": ""
+  },
+  "e6": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7": {
+   "mark": "right",
+   "why": ""
+  },
+  "e7.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e1": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e4": {
+   "mark": "right",
+   "why": "DCVC's page also gives 16 December as the day."
+  },
+  "e13": {
+   "mark": "right",
+   "why": "The page is of 6 August and says 'last night'; Oklo's 10-Q gives 5 August."
+  },
+  "k2.place": {
+   "mark": "right",
+   "why": "The page is of December 2024; the directory of April 2026 also gives Austin, TX."
+  },
+  "k1.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c4.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.founded": {
+   "mark": "right",
+   "why": ""
+  },
+  "k4.place": {
+   "mark": "right",
+   "why": "Only a dateline, as the cell says; the joint release with Crusoe of October 2025 was dated from North Bethesda, Maryland."
+  },
+  "c4.status": {
+   "mark": "right",
+   "why": "The page names backers and no listing; it does not use the word private."
+  },
+  "c4.owner": {
+   "mark": "right",
+   "why": ""
+  },
+  "k2.founders": {
+   "mark": "right",
+   "why": ""
+  },
+  "c1.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "e8": {
+   "mark": "right",
+   "why": "The slides are the Department of Energy's."
+  },
+  "e8.state": {
+   "mark": "right",
+   "why": "The slides are undated (NRC number of July 2026); one search on 2026-12-24 showed no later step of the reactor."
+  },
+  "k3.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e2.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c3.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "k3.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.solution": {
+   "mark": "right",
+   "why": ""
+  },
+  "k1.place": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10": {
+   "mark": "right",
+   "why": ""
+  },
+  "c2.status": {
+   "mark": "right",
+   "why": "The page is of December 2025 and does not say private; DCVC's page of 22 December 2026 still has it as a portfolio company with no exit, and one search showed no listing."
+  },
+  "c2.owner": {
+   "mark": "right",
+   "why": "True of the page; DCVC, Andreessen Horowitz, Felicis and Lockheed Martin Ventures stand on other open pages."
+  },
+  "c2.round": {
+   "mark": "wrong",
+   "why": "The round took more money after that day: Radiant's own release of 17 February 2026 (https://www.accessnewswire.com/newsroom/en/clean-technology/radiant-adds-lockheed-martin-as-strategic-investor-to-oversubscribed-funding-round-1138063) tells of an investment by Lockheed Martin Ventures, 'further oversubscribing Radiant's current financing round', sum not given. Write: Series D, more than USD 300 million told closed on 2025-12-17, led by Draper Associates and Boost VC; Lockheed Martin Ventures joined on 2026-02-17, sum not told. The press (Axios, 7 January 2026, headline linked on DCVC's page) puts it at USD 350 million."
+  },
+  "e3": {
+   "mark": "right",
+   "why": "The day is that of the announcement; the page does not give the day of closing."
+  },
+  "k1.raised": {
+   "mark": "right",
+   "why": "Right as one round; the same page also lists the rounds before it in a lawyer's profile: USD 12.6 million Series A, 40 million Series B, 160 million Series C."
+  },
+  "e12": {
+   "mark": "right",
+   "why": ""
+  },
+  "e12.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e13.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "c6.role": {
+   "mark": "right",
+   "why": "The filing itself is of 4 November 2026; a separate first deployment of up to 5 MW is targeted as early as 2027."
+  },
+  "c6.status": {
+   "mark": "right",
+   "why": "Confirmed by the 8-K of 18 December 2026."
+  },
+  "e11": {
+   "mark": "right",
+   "why": ""
+  },
+  "e11.state": {
+   "mark": "right",
+   "why": "The filing says 'We have not yet constructed or operated a nuclear power facility'; the prospectus of 18 December 2026 repeats the same target."
+  },
+  "c5.role": {
+   "mark": "right",
+   "why": ""
+  },
+  "c5.status": {
+   "mark": "right",
+   "why": "Confirmed by the 8-K of 15 December 2026."
+  },
+  "e9": {
+   "mark": "right",
+   "why": ""
+  },
+  "e9.state": {
+   "mark": "right",
+   "why": ""
+  },
+  "e10.state": {
+   "mark": "right",
+   "why": ""
+  }
+ }
+}

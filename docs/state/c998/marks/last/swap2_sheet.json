@@ -1,0 +1,89 @@
+{
+ "part": "reactors and pairs, mended",
+ "cells": [
+  {
+   "id": "k1.problem",
+   "claim": "Radiant: the problem it says it solves: Diesel generators, and the costly and dangerous chain of logistics that keeps them in fuel, in the words of its investor Andreessen Horowitz",
+   "url": "https://a16z.com/announcement/investing-in-radiant/",
+   "said": "retire a global reliance on diesel generators and the extraordinarily expensive, dangerous, and complex network of logistics that keeps diesel generators around the world fueled and operational."
+  },
+  {
+   "id": "k2.problem",
+   "claim": "Aalo Atomics: the problem it says it solves: Datacenters need steady power that can be added quickly, and supply has not kept up, in the words of its investor Fine Structure",
+   "url": "https://finestructure.vc/portfolio",
+   "said": "the need for baseload, modular, and rapidly dispatchable electrical power has outpaced current supply."
+  },
+  {
+   "id": "k4.solution",
+   "claim": "Blue Energy: what it sells or builds: Nuclear plants made in large blocks at shipyards, shipped by barge and run on gas first; the first is planned in Victoria, Texas, as a hybrid of gas and nuclear power of 2.5 GW together",
+   "url": "https://news.mit.edu/2026/startup-rejuvenates-nuclear-power-industry-new-manufacturing-approach-1022",
+   "said": "The company plans to prefabricate huge blocks of its nuclear plants at shipyards ... then ship the blocks on barges to the site of the plant for final assembly. ... designing its early plants to run on gas initially before adding nuclear reactors ... a 2.5 gigawatt hybrid nuclear power plant in Victoria, Texas"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"Radiant closed a Series D of more than USD 300 million led by Draper Associates and Boost VC, by its law firm's account.\" was followed on 2026-02-17: Lockheed Martin Ventures joined the same round, by Radiant's own release; the sum is not told.",
+   "url": "https://www.accessnewswire.com/newsroom/en/clean-technology/radiant-adds-lockheed-martin-as-strategic-investor-to-oversubscribed-funding-round-1138063",
+   "said": "today announced a strategic investment from Lockheed Martin through their investment arm, Lockheed Martin Ventures, further oversubscribing Radiant's current financing round."
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"The US Army chose Radiant as one of its vendors of microreactors for its bases. By its investor DCVC's account the award is USD 750 million for 15 reactors, with first delivery in 2028.\" is still open as of 2026-08-26: The Army calls its sums ceilings, up to USD 2.2 billion for five vendors together, and pays only when a milestone is met.",
+   "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
+   "said": "the Army is awarding up to a combined $2.2 billion to own, construct, and operate nuclear microreactors on military installations. ... The five selected vendors ... Using a milestone-based payment model, vendors will receive government funding only after successfully hitting specific technical goals."
+  },
+  {
+   "id": "e6.state",
+   "claim": "the event \"Equinix announced a preorder agreement to buy 20 of Radiant's Kaleidos microreactors.\" is still open as of 2026-12-22: A preorder. Radiant's first deployment is planned for 2028, by its investor DCVC.",
+   "url": "https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2/",
+   "said": "used to refine and perfect their commercial design for first deployment in 2028."
+  },
+  {
+   "id": "e5",
+   "claim": "on 2026-08-26: The US Army chose Radiant as one of its vendors of microreactors for its bases. By its investor DCVC's account the award is USD 750 million for 15 reactors, with first delivery in 2028.",
+   "url": "https://www.dcvc.com/news-insights/radiant-receives-750-million-army-award/",
+   "said": "Radiant was just awarded $750 million to provide 15 microreactors to the U.S. Army, with first delivery in 2028."
+  },
+  {
+   "id": "c3.owner",
+   "claim": "Last Energy: its named investors include Gigafund, whose co-founder Luke Nosek sits on its board",
+   "url": "https://www.gigafund.com",
+   "said": "Luke also sits on the boards of Last Energy"
+  },
+  {
+   "id": "k3.problem",
+   "claim": "Last Energy: the problem it says it solves: The world's growing demand for energy, met with clean, low-cost nuclear power, in the words of its investor Gigafund",
+   "url": "https://www.gigafund.com",
+   "said": "Last Energy is creating clean, low-cost nuclear power to meet the world's growing energy demands and reverse the effects of climate change."
+  },
+  {
+   "id": "c3.status",
+   "claim": "Last Energy: is Private, today",
+   "url": "https://www.nrc.gov/docs/ML2621/ML26217A115.pdf",
+   "said": "Last Energy is a privately held Delaware corporation established in 2018."
+  },
+  {
+   "id": "k3.founded",
+   "claim": "Last Energy: the year it was founded: 2018",
+   "url": "https://www.nrc.gov/docs/ML2621/ML26217A115.pdf",
+   "said": "Last Energy is a privately held Delaware corporation established in 2018."
+  },
+  {
+   "id": "c2.role",
+   "claim": "Radiant: what it does in the niche: Develops Kaleidos, a microreactor of about 1 MW in one shipping container; NRC pre-application talks since October 2022 (as of 2026-10-21)",
+   "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
+   "said": "pre-application activities with Radiant Industries, Inc. (Radiant), starting in October 2022. ... a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container."
+  },
+  {
+   "id": "g28",
+   "claim": "DCVC in Radiant: Series C, told 2025-12-17; led",
+   "url": "https://www.dcvc.com/news-insights/radiant-raises-300-million-series-d-toward-portable-nuclear-energy-at-scale/",
+   "said": "portfolio company Radiant, whose Series C we led."
+  },
+  {
+   "id": "g29",
+   "claim": "Felicis in Radiant: round not said; its list gives the stage as Series C; backer",
+   "url": "https://www.felicis.com/portfolio",
+   "said": "Radiant Nuclear Global Resilience Series C"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "part": "ladder, mended",
+ "cells": [
+  {
+   "id": "L17.rung",
+   "claim": "Heron Power: how far it has got: reserved or intended. Its investor says it is to install its transformers at a battery site of RWE in West Texas; no day is given. No primary page that may be read tells of a datacenter's order; the press tells of a reservation by one datacenter company.",
+   "url": "https://a16z.com/why-texas-is-making-data-centers-wait/",
+   "said": "Heron Power, which is set to install its solid-state transformers at a West Texas battery site with RWE.",
+   "as_of": "2026-10-07"
+  },
+  {
+   "id": "L17.customer",
+   "claim": "Heron Power: customers its pages name: RWE (intended)",
+   "url": "https://a16z.com/why-texas-is-making-data-centers-wait/",
+   "said": "Heron Power, which is set to install its solid-state transformers at a West Texas battery site with RWE."
+  },
+  {
+   "id": "L5.rung",
+   "claim": "Mainspring Energy: how far it has got: runs elsewhere. Its investor DCVC tells of units that power a charging site for electric trucks at the ports of Los Angeles and Long Beach, and of hundreds of field deployments. It speaks of what units could give at a datacenter and names none where one runs.",
+   "url": "https://www.dcvc.com/news-insights/flexible-power-for-an-inflexible-grid-why-dcvc-backed-mainspring-energy/",
+   "said": "When Prologis needed to power EV chargers for 96 electric trucks at the Los Angeles and Long Beach ports, the utility timeline stretched three years. Mainspring delivered power in nine months. The generators run on natural gas today",
+   "as_of": "2025-11-04"
+  },
+  {
+   "id": "L33.rung",
+   "claim": "ThinkLabs AI: how far it has got: prototype or test. Microsoft tells how the firm's chief executive showed its simulations. No primary page that may be read names a utility that uses the software; the press tells of a first phase with one.",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/energy-and-resources/2025/07/28/driving-the-grid-of-the-future-how-microsoft-and-our-partners-are-reenvisioning-energy-with-ai/",
+   "said": "Josh Wong, CEO of ThinkLabs AI, showcased how his team is pushing the boundaries of grid planning through physics-informed, AI-powered grid simulations.",
+   "as_of": "2025-07-28"
+  }
+ ]
+}

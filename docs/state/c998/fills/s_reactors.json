@@ -39,7 +39,7 @@
     "url": "https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/radiant-kaleidos",
     "said": "pre-application activities with Radiant Industries, Inc. (Radiant), starting in October 2022. ... a transportable micro-reactor designed to generate 3MWth and approximately 1MWe. ... Each micro-reactor will be fully contained in a single shipping container.",
     "publisher": "U.S. Nuclear Regulatory Commission",
-    "as_of": "2026-12-24",
+    "as_of": "2026-10-21",
     "part": "Small reactors"
    },
    "status": {
@@ -77,12 +77,12 @@
    },
    "status": {
     "value": "Private",
-    "url": "https://www.gigafund.com",
-    "said": "a board observer at Last Energy",
-    "publisher": "Gigafund"
+    "url": "https://www.nrc.gov/docs/ML2621/ML26217A115.pdf",
+    "said": "Last Energy is a privately held Delaware corporation established in 2018.",
+    "publisher": "Last Energy, paper filed with the U.S. Nuclear Regulatory Commission"
    },
    "owner": {
-    "value": "Gigafund, which sits on its board, among others the page does not name",
+    "value": "Gigafund, whose co-founder Luke Nosek sits on its board",
     "url": "https://www.gigafund.com",
     "said": "Luke also sits on the boards of Last Energy",
     "publisher": "Gigafund",
@@ -229,12 +229,12 @@
    "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors.",
    "publisher": "Orrick",
    "state": {
-    "is": "final",
-    "date": "2025-12-17",
-    "what": "The round has closed; no open page read tells more of it.",
-    "url": "https://www.orrick.com/en/News/2025/12/Radiant-Closes-Over-300-Million-in-Series-D-Funding",
-    "said": "has successfully closed a Series D financing raising more than $300 million ... The round was led by Draper Associates and Boost VC and also includes financial commitments from current investors.",
-    "publisher": "Orrick"
+    "is": "followed",
+    "date": "2026-02-17",
+    "what": "Lockheed Martin Ventures joined the same round, by Radiant's own release; the sum is not told.",
+    "url": "https://www.accessnewswire.com/newsroom/en/clean-technology/radiant-adds-lockheed-martin-as-strategic-investor-to-oversubscribed-funding-round-1138063",
+    "said": "today announced a strategic investment from Lockheed Martin through their investment arm, Lockheed Martin Ventures, further oversubscribing Radiant's current financing round.",
+    "publisher": "Radiant"
    }
   },
   {
@@ -261,7 +261,7 @@
   {
    "gap": "The US Army signed a binding agreement of up to",
    "date": "2026-08-26",
-   "what": "The US Army awarded Radiant USD 750 million to provide 15 microreactors, first delivery in 2028, by its investor DCVC's account: USD 50 million a reactor (computed).",
+   "what": "The US Army chose Radiant as one of its vendors of microreactors for its bases. By its investor DCVC's account the award is USD 750 million for 15 reactors, with first delivery in 2028.",
    "kind": "loan, guarantee, award or programme",
    "parties": "U.S. Army; Radiant",
    "law": false,
@@ -271,19 +271,13 @@
    "said": "Radiant was just awarded $750 million to provide 15 microreactors to the U.S. Army, with first delivery in 2028.",
    "publisher": "DCVC",
    "state": {
-    "is": "followed",
-    "date": "2026-12-22",
-    "what": "DCVC puts Radiant's contracts to deliver reactors to the Air Force, Army and Navy at USD 950 million together.",
-    "url": "https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2",
-    "said": "They secured $950 million in contracts to deliver microreactors to the Air Force, Army, and Navy",
-    "publisher": "DCVC"
-   },
-   "computed": [
-    {
-     "figure": "50",
-     "how": "750 / 15"
-    }
-   ]
+    "is": "still open",
+    "date": "2026-08-26",
+    "what": "The Army calls its sums ceilings, up to USD 2.2 billion for five vendors together, and pays only when a milestone is met.",
+    "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
+    "said": "the Army is awarding up to a combined $2.2 billion to own, construct, and operate nuclear microreactors on military installations. ... The five selected vendors ... Using a milestone-based payment model, vendors will receive government funding only after successfully hitting specific technical goals.",
+    "publisher": "U.S. Army"
+   }
   },
   {
    "gap": "",
@@ -299,11 +293,11 @@
    "publisher": "Equinix",
    "state": {
     "is": "still open",
-    "date": "2025-08-14",
-    "what": "A preorder; no open page read tells of a unit delivered.",
-    "url": "https://newsroom.equinix.com/2025-08-14-Equinix-Collaborates-with-Leading-Alternative-Energy-Providers-to-Power-AI-Ready-Data-Center-Growth",
-    "said": "Today Equinix announced a preorder agreement for the purchase of 20 of Radiant's Kaleidos microreactors.",
-    "publisher": "Equinix"
+    "date": "2026-12-22",
+    "what": "A preorder. Radiant's first deployment is planned for 2028, by its investor DCVC.",
+    "url": "https://www.dcvc.com/news-insights/a-great-day-for-energy-x-2/",
+    "said": "used to refine and perfect their commercial design for first deployment in 2028.",
+    "publisher": "DCVC"
    }
   },
   {

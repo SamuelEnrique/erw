@@ -30,14 +30,6 @@
    "mark": "right",
    "why": ""
   },
-  "L17.rung": {
-   "mark": "right",
-   "why": "Right; the second agreement, with Vantage, is in Heron's release of 2026-10-21."
-  },
-  "L17.customer": {
-   "mark": "wrong",
-   "why": "This page, the state's staff report, does not name RWE; the investor's page does. And Vantage is missing. It should read: \"Vantage (reserved); RWE (intended)\". Pages: https://baxtel.com/news/vantage-secures-1gw-of-heron-solid-state-transformers-for-ai-campuses for Vantage and https://a16z.com/why-texas-is-making-data-centers-wait/ for RWE."
-  },
   "L30.rung": {
    "mark": "right",
    "why": ""
@@ -57,10 +49,6 @@
   "L24.rung": {
    "mark": "right",
    "why": "As the page says. Note: the host is an address of JLL, and jll.com is on the closed list; its own terms should be read before the page is cited."
-  },
-  "L33.rung": {
-   "mark": "right",
-   "why": ""
   },
   "L10.rung": {
    "mark": "right",
@@ -125,10 +113,6 @@
   "L28.rung": {
    "mark": "right",
    "why": "Right, and it corrects my earlier 'runs elsewhere', which rested on the fact page alone. This page says 'data center sites online' and counts among them a 40 MW site that Giga says it built itself in 60 days. It does not say in so many words that its own modules run there."
-  },
-  "L5.rung": {
-   "mark": "right",
-   "why": ""
   },
   "L5.customer": {
    "mark": "right",
