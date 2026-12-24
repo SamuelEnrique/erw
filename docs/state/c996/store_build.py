@@ -119,7 +119,7 @@ def main(paths):
         L.append("")
     L += ["## Sources", ""]
     L += [f"- {i} | {pub} | {u}" for i, pub, u in order]
-    L += ["", "## Cells the second reader refused (not to be used)", ""]
+    L += ["", "## Cells a second reader refused", "", "A cell refused and then written again and marked right stands above under its company, in its mended words. What is listed here and is not above was not kept: the thesis may not state it.", ""]
     L += [f"- {r['id']}: {r.get('mark')}: {r.get('reason', '')}" for r in refused] or ["- none"]
     L += ["", "## Candidates dropped by the gatherers", ""]
     L += [f"- {d.get('name')}: {d.get('why', '')}" for d in dropped] or ["- none"]

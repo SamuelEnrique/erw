@@ -1,0 +1,192 @@
+{
+ "by": "r5",
+ "day": "2026-12-24",
+ "marks": [
+  {
+   "id": "Fervo Energy|raised_total",
+   "mark": "right",
+   "reason": "note: the prospectus gives the project-level figure twice, $320.0 million in the passage quoted and $320.6 million ($175.0 million equity and $145.6 million debt) in its summary",
+   "found": "As of December 31, 2025, we have raised approximately $1.2 billion in corporate-level capital, while also raising $320.0 million in connection with project- level debt and equity. Subsequently, on March 6, 2026 we closed an approximately $421.4 million project finance credit facility"
+  },
+  {
+   "id": "Fervo Energy|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "Date of First Sale 2021-03-18. Total Offering Amount $ 28250000 USD. Total Amount Sold $ 26323996 USD. Total Remaining to be Sold $ 1926004 USD. Issuer Fervo Energy Co."
+  },
+  {
+   "id": "Fervo Energy|round2",
+   "mark": "right",
+   "reason": "",
+   "found": "Date of First Sale 2022-08-08. Total Offering Amount $ 138220593 USD. Total Amount Sold $ 138220593 USD. Total Remaining to be Sold $ 0 USD. Issuer Fervo Energy Co."
+  },
+  {
+   "id": "XGS Energy|place",
+   "mark": "right",
+   "reason": "",
+   "found": "XGS Energy Palo Alto, CA"
+  },
+  {
+   "id": "XGS Energy|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "XGS Energy Palo Alto, CA [...] Initial Investment: February 2025"
+  },
+  {
+   "id": "Quaise Energy|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "is designed to reach geothermal resources at temperatures of 300°C to 500°C, at depths that are not economically accessible with conventional drilling"
+  },
+  {
+   "id": "Quaise Energy|raised_total",
+   "mark": "right",
+   "reason": "stale: the total is of the release's day, as the value says; JERA's page of 2026/07/14 (another line of this sheet) tells of a later investment in Quaise and gives no sum",
+   "found": "03.12.24 INVESTMENTS Quaise Energy Raises $21 Million [...] Quaise Energy spun out of the MIT Plasma Science and Fusion Center in 2018. The company has raised over $95M to date."
+  },
+  {
+   "id": "Eavor Technologies|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "said John Redfern, Co-founder and CEO of Eavor. [...] June 3, 2025 [...] NextEavor Announces Leadership Transition: John Redfern to Step Down as CEONext"
+  },
+  {
+   "id": "Eavor Technologies|round1",
+   "mark": "wrong",
+   "reason": "The date, the sum, the lead, every investor and the words on Chubu are on the page, and it calls the round 'the equity round' and '$182 million in financing'. It nowhere says Series B or preferred. Those words are on another page, the company's release of 3 June 2025 (eavor.com/press-releases/canada-growth-fund-announces-additional-investment-in-eavor-technologies-a-calgary-based-advanced-geothermal-technology-company/: 'CGF first invested C$90 million in Eavor in October 2023, through a direct commitment in its Series B preferred equity fundraise'), which this line does not name as a second page. Name it, or drop the parenthesis.",
+   "found": "Oct 25, 2023 [...] the successful completion of $182 million in financing. [...] The equity round was led by OMV AG, with participation from Canada Growth Fund, Japan Energy Fund, Monaco Asset Management and Microsoft’s Climate Innovation Fund. Existing investors BDC, bp Ventures"
+  },
+  {
+   "id": "Rodatherm Energy|round1",
+   "mark": "right",
+   "reason": "note: the release ends its list of investors with 'and others'; the two pages carry the same title, so they speak of one round",
+   "found": "Media page: 'Rodatherm Secures USD 38 Million Oversubscribed Series A Funding [...] September 17, 2025'. Release: 'The financing was led by Evok Innovations and included participation from TDK Ventures, Toyota Ventures, TechEnergy Ventures, MCJ, Active Impact Investments, Renewal Funds, Grantham'"
+  },
+  {
+   "id": "Rodatherm Energy|round2",
+   "mark": "right",
+   "reason": "",
+   "found": "Alberta Invests $8 Million to Advance Rodatherm’s Waterless Geothermal System July 8, 2026 Calgary, AB [...] Emissions Reduction Alberta (ERA) today announced $8 million in funding for Rodatherm to adapt oil & gas drilling solutions and novel wellbore architectures"
+  },
+  {
+   "id": "GA Drilling|status",
+   "mark": "right",
+   "reason": "",
+   "found": "November 11, 2026 GA Drilling is a partner on Project Salt Cove, a geothermal project led by 400C Energy that the U.S. Department of Energy (DOE) has selected for up to $7.8 million in funding. [...] In 2026 field tests in Norway, NexTitan generated 32,000 lbf of downhole thrust and drilled 66 ft"
+  },
+  {
+   "id": "GA Drilling|round1",
+   "mark": "wrong",
+   "reason": "The three sums are on the page ($44.1 million, $24.7m fresh money, $19.4m SAFE conversion) and it names no investor. The year is not: the page gives the round no date. Its words 'this round ranks among the largest European funding rounds of 2025' are a ranking, and the same page tells of a field deployment 'in late February 2026' as 'now behind them' before the investment's use, and says '2026 is the year NexTitan moves from validated technology to operating asset'. Whether the round is of 2025 or of 2026 cannot be told from this page, so 2025 as its date is more than the page says.",
+   "found": "At $44.1 million, this round ranks among the largest European funding rounds of 2025 in hardware and industrial technology. [...] In late February 2026, GA Drilling completed a successful field deployment of NexTitan [...] With that validation now behind them"
+  },
+  {
+   "id": "Eden GeoPower|raised_total",
+   "mark": "right",
+   "reason": "",
+   "found": "October 2023 [...] today announced that it has closed an oversubscribed $12M seed funding round. The company has raised $21.3M to date, including $9.2M in non-dilutive grants."
+  },
+  {
+   "id": "Eden GeoPower|status",
+   "mark": "right",
+   "reason": "",
+   "found": "October 2023 [...] After successfully validating its technology through a recent pilot test in Oman, the company is gearing up for additional pilots."
+  },
+  {
+   "id": "Ozark Integrated Circuits|us_work",
+   "mark": "right",
+   "reason": "",
+   "found": "September 3, 2024 [...] the Geothermal Technologies Office (GTO) chose Ozark Integrated Circuits, Inc. (Fayetteville, AR) to receive $1.1 million to advance their high-temperature flow rate instrument for geothermal reservoir monitoring. [...] Selection for award negotiations is not a commitment"
+  },
+  {
+   "id": "Hephae Energy Technology|problem",
+   "mark": "wrong",
+   "reason": "The page's one line on the company bears the problem as written: 'Hephae: Commercializing technologies to push the temperature limits of electronics and sensors.' But the value calls the page 'its investor's page', and the page does not say that Nabors invested: its words are 'Nabors has partnered with four leading edge geothermal venture companies'. A partner's page is not one of the primary kinds, and investor is a stronger word than the page has. Write 'the page of Nabors, which says it has partnered with the company', or rest the cell on a page that says Nabors invested.",
+   "found": "To date, Nabors has partnered with four leading edge geothermal venture companies [...] Hephae Commercializing technologies to push the temperature limits of electronics and sensors."
+  },
+  {
+   "id": "Bedrock Energy|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "Geothermal has long been the most energy efficient, resilient form of heating & cooling for buildings. Now, Bedrock's novel technology is finally making geothermal borehole fields affordable, fast, and space-efficient to install, with predictable performance you can rely on."
+  },
+  {
+   "id": "Bedrock Energy|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "November 16, 2026 [...] raised $24 million led by Clean Energy Ventures and Clearvision Ventures with participation from GVP Climate, Susquehanna Sustainable Investments, Catalytic Capital for Climate and Health (C3H) by Temasek Trust, MUUS, Great Wave Ventures, Autodesk Foundation, and returning"
+  },
+  {
+   "id": "Dandelion Energy|place",
+   "mark": "right",
+   "reason": "",
+   "found": "2. Principal Place of Business [...] Dandelion Energy, Inc. 333 N Bedford Rd, Suite 220 Mt Kisco NEW YORK 10549 [...] /s/ Michael Sachse Michael Sachse Chief Executive Officer 2022-11-17"
+  },
+  {
+   "id": "Dandelion Energy|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "Date of First Sale 2022-07-20 [...] X Equity [...] Total Offering Amount $69,703,810 USD or Indefinite Total Amount Sold $69,703,810 USD Total Remaining to be Sold $0 USD"
+  },
+  {
+   "id": "Darcy Solutions|round1",
+   "mark": "wrong",
+   "reason": "The kind, the sum and the two leads are on the company's release ('an approximately $15 million Series B funding round. Co-led by Aligned Climate Capital and Büetigen'), which carries no date. The second page says only 'Initial Investment: August 2026' of Aligned in Darcy: it names no round and no Series B, and the release does not say that Aligned is a new investor, so the two pages do not plainly speak of the same round and August as the round's month is an inference. What the two pages do bear together is the year: a round that Aligned co-led cannot be earlier than Aligned's first investment of August 2026, and both pages were read in December 2026.",
+   "found": "Release: 'today announced the close of an approximately $15 million Series B funding round. Co-led by Aligned Climate Capital and Büetigen'. Aligned's page: 'Darcy Solutions New Brighton, MN [...] Initial Investment: August 2026'."
+  },
+  {
+   "id": "Gradient Geothermal|founders",
+   "mark": "right",
+   "reason": "",
+   "found": "Talal Debs, PhD Founder, Chief Strategic Officer, Director [...] Gradient Geothermal Inc, formed by the combined expertise of Transitional Energy LLC and X Machina Sustainable Technologies Inc. [...] was initially created by parent company X Machina Sustainable Technologies"
+  },
+  {
+   "id": "Gradient Geothermal|us_work",
+   "mark": "right",
+   "reason": "",
+   "found": "On Jan. 12, 2022, the U.S. Department of Energy (DOE) announced the selections [...] Award and cost share amounts are subject to change pending negotiations. [...] Gradient Geothermal: Geothermal Coproduction at Blackburn Oil Field, Nevada [...] DOE Award: $2.5 million [...] at least 1 megawatt"
+  },
+  {
+   "id": "Controlled Thermal Resources|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "August 17, 2023 [...] Stellantis N.V. and Controlled Thermal Resources Holdings Inc. (CTR) today announced a major investment of over $100 million from Stellantis to advance the development of CTR’s Hell’s Kitchen project"
+  },
+  {
+   "id": "Controlled Thermal Resources|round2",
+   "mark": "right",
+   "reason": "note: the release gives no sum for the transaction itself, which is how I read 'no sum raised'; it does give a total to date ('CTR has raised more than US$285 million in private capital to date') and a pro forma enterprise value of approximately $4.7 billion. The release of 1 October 2026 (another line of this sheet) expects the close in the fourth quarter of 2026.",
+   "found": "March 9, 2026 [...] Plum Acquisition Corp. IV [...], a publicly traded special purpose acquisition company, today announced [...] a definitive business combination agreement [...] that will result in CTR becoming a publicly traded company [...] expected to close during the second half of 2026"
+  },
+  {
+   "id": "Controlled Thermal Resources|round3",
+   "mark": "right",
+   "reason": "",
+   "found": "Oct. 01, 2026 [...] outstanding convertible notes, expected to total approximately $245 million at closing, are currently held by strategic investors. [...] at closing approximately $205 million is expected to convert to equity and approximately $40 million [...] into the new planned PIPE"
+  },
+  {
+   "id": "CeraPhi Energy|problem",
+   "mark": "right",
+   "reason": "",
+   "found": "Our Purpose To promote the use of geothermal energy for direct space heating to reduce the use of fossil fuels and create a step change in decarbonisation."
+  },
+  {
+   "id": "Geothermix|us_work",
+   "mark": "right",
+   "reason": "",
+   "found": "On Jan. 12, 2022, the U.S. Department of Energy (DOE) announced the selections [...] GEOTHERMIX, LLC: Thermoelectric Power Generation from Hot Oilfield Fluids: A Field Demonstration in the Austin Chalk in Texas [...] DOE Award: $2.5 million [...] The project will conduct a field demonstration"
+  },
+  {
+   "id": "ICE Thermal Harvesting|us_work",
+   "mark": "right",
+   "reason": "",
+   "found": "ICE THERMAL HARVESTING [...] DOE Award: $1.7 million [...] The project will characterize 11 wells to evaluate thermal energy available for harvesting from produced fluids from the Elk Hills field near Bakersfield, California. The project team will [...] install, and commission ICE’s heat-to-power"
+  },
+  {
+   "id": "ICE Thermal Harvesting|round1",
+   "mark": "right",
+   "reason": "",
+   "found": "ICE Thermal Harvesting Closes Financing Agreement Aug 2, 2023 ICE Thermal Harvesting, LLC (\"ICE\") announced today the closing of a large project finance facility with Gardner Capital Specialty Capital (\"Gardner\"). The committed facility of $150 million can be expanded [...] over the next 5..."
+  }
+ ]
+}
