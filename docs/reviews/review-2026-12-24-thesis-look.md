@@ -7,10 +7,20 @@ what lands. Kept current while the chain runs; the last lines say when it was la
 
 | Page | Address on a local build, with the internal cookie | Still |
 |---|---|---|
-| The landing page | `/thesis` | `design-2026-12-24/stills/landing/` |
-| US LNG export terminals, nine pages | `/thesis/us-lng-export-terminals` | `design-2026-12-24/stills/pass5/` |
-| Next-generation geothermal, seventeen pages, in draft | `/thesis/next-generation-geothermal` | `design-2026-12-24/stills/geothermal/` |
-| Fifteen tool pages in the same look | `/design/look/ev` and fourteen more | `design-2026-12-24/look_pages.md` |
+| The landing page | `/thesis` | `design-2026-12-24/stills/landing/pass7.jpg` |
+| US LNG export terminals, nine pages | `/thesis/us-lng-export-terminals` | `design-2026-12-24/stills/pass7-desk.jpg`, `pass7-phone.jpg` |
+| Next-generation geothermal, seventeen pages, in draft | `/thesis/next-generation-geothermal` | `design-2026-12-24/stills/geothermal/pass8-*.jpg` |
+| Fifteen tool pages in the same look | `/design/look/ev` and fourteen more | `design-2026-12-24/stills/look-latest/`, one a page, real page beside the look; the account is `design-2026-12-24/look_pages.md` |
+
+What the last readers gave each, out of ten, every one a fresh reader who saw only the stills:
+
+| | Venture partner | Design director, desk and phone | "What looks machine-made" |
+|---|---|---|---|
+| LNG report | 7.5 | 8.0 and 7.5 | 7.5 |
+| Landing page | 7.5 | 8.4 and 7.3 | 7.5 |
+| Geothermal | 7 | 8 and 7.8 | 7.5 |
+| Tool pages, first read | 6.5 | 7 and 5.5 | 6 |
+| Tool pages, second read, mended again since | 7 | 7 and 6 | 6.5 |
 
 How it got there, pass by pass, with what the readers said and what was mended: `design-2026-12-24/thesis_passes.md`.
 
