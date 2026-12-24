@@ -11,15 +11,19 @@ import { Gap, Years } from "./Drawings";
 import { Fold } from "./Fold";
 import { Bar, Split, T, curlyAll, shown } from "./Rows";
 import { Dates, Steps } from "./Teasers";
+import { OneCompany, cap, coreOf, costs, nabors, slug, yearsMoney } from "./geo/Pages";
 import kept from "@/data/thesis/us-lng-export-terminals.json";
 import sampleWords from "@/data/thesis/us-lng-export-terminals.pages.json";
 import words from "@/data/thesis/landing.json";
+import geoKept from "@/data/thesis/next-generation-geothermal.json";
+import geoWords from "@/data/thesis/next-generation-geothermal.pages.json";
 import rows from "@/data/thesis/trace_rows.json";
 import { TABLE } from "@/lib/thesis/niche";
 import * as D from "@/lib/thesis/paper";
-import { plain, readReport, type ReportText } from "@/lib/thesis/reportmd";
+import { plain, readReport, readThesis, type ReportText } from "@/lib/thesis/reportmd";
 
-const SAMPLE = "/thesis/us-lng-export-terminals", WRITTEN = { topic: "oil_gas", niche: "US LNG export terminals" };
+const SAMPLE = "/thesis/us-lng-export-terminals", SECOND = "/thesis/next-generation-geothermal";
+const WRITTEN: Record<string, { to: string; niche: string }> = { oil_gas: { to: SAMPLE, niche: "US LNG export terminals" }, geothermal: { to: SECOND, niche: "Next-generation geothermal" } };
 const GOV: [string, string][] = [["sec.gov", "are company filings at the Securities and Exchange Commission"], ["energy.gov", "are the Department of Energy's"], ["eia.gov", "the Energy Information Administration's"]];
 /** the publisher and the series behind a table's line, in words */
 const SAYS: Record<string, string> = { T4: "Energy Information Administration, US exports by point of exit", T6: "International Monetary Fund, Primary Commodity Price System", T8: "Energy Information Administration, heat content of natural gas, US average of 2025" };
@@ -67,6 +71,7 @@ export function Landing({ children }: { children: ReactNode }) {
   const r = readReport(kept.md), w = curlyAll(words), s = curlyAll(sampleWords), b = D.build(r), p = publishers(r), P = D.prices(r);
   const name = Object.fromEntries(s.niche.inside.map((i) => [i.to, i.name])), to = (page: string) => `${SAMPLE}#${page}`, sep = P.europe.findIndex((q) => q.x === "September"), c = w.contents;
   const years = [2027, 2028, 2029, 2030, 2031].map((year) => ({ year, v: b.due.filter((q) => q.year === year).reduce((a, q) => a + q.v, 0) })), seen = new Set<string>();
+  const g = curlyAll(geoWords), two = readThesis(geoKept.md), geo = (page: string) => `${SECOND}#${page}`, money = yearsMoney(), kw = costs(), x = w.second;
   const facts = `${p.gov} of the ${p.all} sources stand at addresses of the US government: ${GOV.map(([site, says]) => `${p.at(site)} ${says}`).join(", ")}. A company's own filing comes before a news story about it.`.replace(/'/g, String.fromCharCode(0x2019));
   return (
     <News name="thesis-front">
@@ -81,13 +86,14 @@ export function Landing({ children }: { children: ReactNode }) {
             <p className="deck">{w.deck}</p>
             <p style={{ marginTop: 24 }}><Link href={SAMPLE} className="open">{w.sample.open}</Link></p>
             <p className="note" style={{ marginTop: 14 }}>{plain(r.title)}, {r.written}, {r.count} sources. {w.sample.says}</p>
+            <p className="also"><Link href={SECOND}>{g.title}</Link><span className="note">{w.sample.second}, {two.count} sources</span></p>
           </div>
           <Plate id="front-gap" head title={w.front.title} unit={w.front.unit} source={<><Link href={to("trends")}>{w.sample.from}</Link>. <T keep s={s.trends.price.source.replace(" The events: the year’s list below.", "")} base={SAMPLE} /></>}><Gap {...D.prices(r)} gapWord={s.trends.price.gap} closes={s.trends.price.closes} /></Plate>
         </div>
       </div>
       <div id="traced"><Trail w={w} r={r} /></div>
       <section className="band" aria-label={c.kicker}>
-        <h2 className="head" style={{ marginBottom: 22 }}>{c.head}</h2>
+        <div className="tales-head"><h2 className="head">{c.head}</h2><p className="note">{plain(r.title)}, {r.written}</p></div>
         <div className="tales">
           <Tale lead to={to("niche")} name={c.niche.page} head={s.niche.head} unit={c.niche.unit}><Steps today={b.running + b.starting} years={years} words={c.niche} /></Tale>
           <Tale to={to("capital")} name={name.capital} head={s.capital.head} unit={c.capital.unit}><Split name="tale capital" parts={s.capital.split.parts} base={SAMPLE} /></Tale>
@@ -98,11 +104,21 @@ export function Landing({ children }: { children: ReactNode }) {
           <Tale to={to("unknown")} name={name.unknown} head={s.unknown.head} unit={c.unknown.unit}><Dates of={s.unknown.calendar.of} /></Tale>
         </div>
       </section>
+      <section className="band" aria-label={g.title}>
+        <div className="tales-head"><h2 className="head">{x.head}</h2><p className="note">{g.title}, {two.written}. {x.state}</p></div>
+        <div className="tales">
+          <Tale lead to={geo("niche")} name={x.names.niche} head={g.niche.head} unit={g.niche.one.title}><OneCompany w={g} /></Tale>
+          <Tale to={geo("startups")} name={x.names.startups} head={x.startups}><dl className="who">{coreOf().map((q) => <div key={q.place}><dt>{cap(q.place)}</dt><dd>{q.of.map((n, i) => <span key={n}>{i ? ", " : ""}<Link href={geo(slug(n))}>{n}</Link></span>)}</dd></div>)}</dl></Tale>
+          <Tale to={geo("cost")} name={x.names.cost} head={g.cost.head} unit={x.costUnit}><div data-scale="tale cost">{x.costs.map((n, i) => <div key={n} className="two"><p>{n}<span className="fig">{kw[i].toLocaleString("en-US")}</span></p><Bar v={kw[i]} top={kw[0]} h={18} c={i ? "open-cardinal" : "cardinal"} /></div>)}</div></Tale>
+          <Tale to={geo("capital")} name={x.names.capital} head={g.capital.head} unit={x.capitalUnit}><Split name="tale year" base={SECOND} parts={g.capital.parts.map(([n, color], i) => ({ name: n, value: money[i], says: money[i].toLocaleString("en-US", { minimumFractionDigits: 1 }), color: ({ red: "cardinal", ink: "ink" } as Record<string, string>)[color] ?? "quiet" }))} /></Tale>
+          <Tale to={geo("investors")} name={x.names.investors} head={g.investors.head} unit={x.investorsUnit}><ul className="four">{nabors().map((n) => <li key={n}><Link href={geo(slug(n))}>{n}</Link></li>)}</ul></Tale>
+        </div>
+      </section>
       <section className="band" id="niches" aria-label={w.niches.kicker}>
         <div className="cols c-57" style={{ marginBottom: 22 }}><h2 className="head">{w.niches.head}</h2><p className="body beside">{w.niches.deck}</p></div>
-        <Fold n={TABLE.length} className="offer" what="sectors">{[...TABLE].sort((x, y) => Number(y.id === WRITTEN.topic) - Number(x.id === WRITTEN.topic)).map((t) => (
+        <Fold n={TABLE.length} className="offer" what="sectors">{[...TABLE].sort((x, y) => Number(y.id in WRITTEN) - Number(x.id in WRITTEN)).map((t) => (
           <section key={t.id} aria-label={t.label}><h3 className="smallhead">{t.label.charAt(0).toUpperCase() + t.label.slice(1)}</h3>
-            <ul>{t.id === WRITTEN.topic ? <li className="written"><Link href={SAMPLE}>{WRITTEN.niche}</Link> <span>{w.niches.written}</span></li> : null}{t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q))).map((q) => <li key={q}>{q}</li>)}</ul></section>))}</Fold>
+            <ul>{WRITTEN[t.id] ? <li className="written"><Link href={WRITTEN[t.id].to}>{WRITTEN[t.id].niche}</Link> <span>{w.niches.written}</span></li> : null}{t.suggestions.filter((q) => !seen.has(q) && Boolean(seen.add(q))).map((q) => <li key={q}>{q}</li>)}</ul></section>))}</Fold>
       </section>
       <section className="band" aria-label={w.not.kicker}>
         <h2 className="head" style={{ marginBottom: 20 }}>{w.not.kicker}</h2>

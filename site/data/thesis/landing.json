@@ -5,11 +5,12 @@
  "sample": {
   "open": "Open the thesis",
   "from": "From the thesis's page on the trends",
-  "says": "Read here, in the browser."
+  "says": "Read here, in the browser.",
+  "second": "A first draft, being checked, 24 December 2026"
  },
  "contents": {
   "kicker": "What is in the thesis",
-  "head": "What the first one found",
+  "head": "What the first thesis found",
   "open": "All seven pages",
   "niche": {
    "page": "The niche",
@@ -36,7 +37,7 @@
  },
  "niches": {
   "kicker": "The niches",
-  "head": "One thesis is written. These are the niches it is set up to take",
+  "head": "Two theses are written. These are the niches it is set up to take",
   "deck": "A niche is one product for one customer. A whole sector is refused, because a thesis on all of solar says nothing about any part of it. The tool is not open to visitors yet.",
   "written": "Written"
  },
@@ -49,7 +50,7 @@
    ],
    [
     "Who checked them",
-    "Agents that had no part in writing the thesis read it alone. On its third version one put about 45 facts against their pages and another opened 44 pages; neither found a figure wrong. Two more read the fourth, which is this one, and found no row wrong. That is not every line."
+    "The first thesis was read by agents that had no part in writing it, each alone. On its third version one put about 45 facts against their pages and another opened 44 pages; neither found a figure wrong. Two more read the fourth, which is this one, and found no row wrong. That is not every line. The second thesis is a first draft, and its reading is not finished."
    ],
    [
     "What it does not do",
@@ -86,5 +87,25 @@
   "line": "Its line in the sources",
   "missing": "A figure nobody publishes is not estimated. The thesis says so, and lists it on a page of its own."
  },
- "end": "US LNG export terminals"
+ "end": "US LNG export terminals",
+ "second": {
+  "head": "What the second is finding",
+  "state": "A first draft: its facts are still being checked.",
+  "names": {
+   "niche": "The niche",
+   "startups": "The startups",
+   "cost": "The cost",
+   "capital": "The capital",
+   "investors": "The investors"
+  },
+  "startups": "Fourteen companies in the core, each on one profile",
+  "costUnit": "USD per kW. The outlines are targets",
+  "costs": [
+   "Fervo's first three blocks",
+   "Its blocks for Google",
+   "Its long term"
+  ],
+  "capitalUnit": "USD million, twelve months to 24 December 2026",
+  "investorsUnit": "Nabors Industries is named in the rounds of"
+ }
 }

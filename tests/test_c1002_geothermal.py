@@ -34,7 +34,8 @@ class TheWords(unittest.TestCase):
 
     def test_a_marked_figure_stands_in_a_line_with_its_mark(self):
         body, lines = MD.split("## References")[0], []
-        ids_of = lambda q: {i for m in MARK.findall(q) for i in m.split(", ")}
+        # a page's own "Sources: S201, S38." line speaks for the rows of its tables that carry no mark
+        ids_of = lambda q: {i for m in MARK.findall(q) for i in m.split(", ")} | {i for l in re.findall(r"(?m)^Sources: (.+)$", q) for i in re.findall(r"[ST]\d+", l)}
         for part in re.split(r"(?m)^(?=## )", body):
             for q in part.split("\n"):
                 if q.strip():

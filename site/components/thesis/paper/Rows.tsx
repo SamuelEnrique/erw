@@ -7,7 +7,9 @@ import { inline, type Inline } from "@/lib/thesis/reportmd";
 import { Fold } from "./Fold";
 
 /** The apostrophes and quotation marks a page is set with. The full text keeps the report's own characters. */
-export const curly = (s: string) => s.replace(/(^|[\s(])"/g, "$1“").replace(/"/g, "”").replace(/(^|[\s(])'(?=\D)/g, "$1‘").replace(/'/g, "’");
+/** a number is not parted from its unit, its month or its currency at the end of a line */
+const BIND = /(USD|\d(?= (?:MW|GW|ft|per|million|billion|January|February|March|April|May|June|July|August|September|October|November|December)\b)) /g;
+export const curly = (s: string) => s.replace(/(^|[\s(])"/g, "$1“").replace(/"/g, "”").replace(/(^|[\s(])'(?=\D)/g, "$1‘").replace(/'/g, "’").replace(BIND, `$1${String.fromCharCode(160)}`);
 export function curlyAll<V>(v: V): V {
   if (typeof v === "string") return curly(v) as V;
   if (Array.isArray(v)) return v.map(curlyAll) as V;
@@ -224,11 +226,11 @@ export function CompanyTable({ name, of }: { name: string; of: Company[] }) {
 }
 
 type Bars = { name: string; v: number; say: string; color: string; more?: { v: number; color: string }[] }[];
-export function Measure({ rows, of, name }: { rows: Bars; of?: number; name: string }) {
+export function Measure({ rows, of, name, filled }: { rows: Bars; of?: number; name: string; filled?: boolean }) {
   const top = of ?? Math.max(...rows.map((r) => r.v));
   return <div data-scale={name}>{rows.map((r) => <div key={r.name} style={{ paddingBottom: 9 }}>
     <p style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 10, fontSize: 13, lineHeight: 1.35, paddingBottom: 3 }}><span>{r.name}</span><span style={{ whiteSpace: "nowrap" }}><Fig s={r.say} /></span></p>
-    <div className={`track${of ? " whole" : ""}`}><Bar v={r.v} top={top} c={r.color} h={16} />{r.more?.map((q) => <Bar key={q.v} v={q.v} top={top} c={q.color} h={16} end />)}</div>
+    <div className={`track${of ? " whole" : ""}`} data-filled={filled ? 1 : undefined}><Bar v={r.v} top={top} c={r.color} h={16} />{r.more?.map((q) => <Bar key={q.v} v={q.v} top={top} c={q.color} h={16} end />)}</div>
   </div>)}</div>;
 }
 export type Belief = { claim: string; for: string[]; against: string[]; due: string; draw: { title: string; of?: number; rows: Bars } };
@@ -255,14 +257,14 @@ const OPENS: [string, string] = ["var(--ink)", "A plant opens, or returns"], DEC
 const WHAT: Record<string, [string, string]> = { plant: OPENS, world: OPENS, decision: DECIDES, court: DECIDES };
 /** The calendar of answers: the question at the left, its months at the right. 2027 and the years after it are two panels, each
  * with its own scale and its own head. On a phone the months stand under the question, with the same heads once above. */
-export function Calendar({ of }: { of: Due[] }) {
+export function Calendar({ of, kinds }: { of: Due[]; kinds?: [string, string] }) {
   const A = 66, B0 = 70, day = (s: string) => Date.parse(`${s}T00:00:00Z`) / 864e5, a = day("2027-01-01"), b = day("2028-01-01"), z = day("2032-01-01");
   const X = (s: string, last = false) => { const d = day(s) + (last ? 1 : 0); return d <= b ? (A * (d - a)) / (b - a) : B0 + ((100 - B0) * (d - b)) / (z - b); };
   const quarters: [string, number][] = [["January", 0], ["April", X("2027-04-01")], ["July", X("2027-07-01")], ["October", X("2027-10-01")]], years: [number, number][] = [2028, 2029, 2030, 2031].map((y) => [y, y === 2028 ? B0 : X(`${y}-01-01`)]);
   const lines = [...quarters.slice(1), ...years.slice(1)].map((q) => q[1]);
   return (
     <div className="cal">
-      <p className="key">{[OPENS, DECIDES].map(([c, name]) => <span key={name}><span className="swatch" style={{ background: c }} />{name}</span>)}</p>
+      <p className="key">{[OPENS, DECIDES].map(([c, name], i) => <span key={name}><span className="swatch" style={{ background: c }} />{kinds?.[i] ?? name}</span>)}</p>
       <div className="cal-row cal-heads" aria-hidden="true"><span /><div>
         <b style={{ left: 0 }}>2027</b><b className="wide-only" style={{ left: `${B0}%` }}>2028 to 2031</b>
         {quarters.map(([m, x]) => <span key={m} style={{ left: `${x}%` }}>{m.slice(0, 3)}<span className="wide-only">{m.slice(3)}</span></span>)}{years.map(([y, x]) => <span key={y} style={{ left: `${x}%` }}><span className="wide-only">{y}</span><span className="narrow-only">’{String(y).slice(2)}</span></span>)}
