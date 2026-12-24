@@ -16,7 +16,7 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
   const page = pageOf(hash), source = SOURCE.test(hash) ? hash : null;
   const bar = useRef<HTMLDivElement>(null), root = useRef<HTMLDivElement>(null), left = useRef(new Map<string, number>()), asked = useRef(false);
   const [from, setFrom] = useState<string | null>(null);
-  const [card, setCard] = useState<{ id: string; x: number; y: number; up: boolean; pin?: boolean } | null>(null);
+  const [card, setCard] = useState<{ id: string; x: number; y: number; up: boolean; room: number; pin?: boolean } | null>(null);
   const [menu, setMenu] = useState(false), closing = useRef<ReturnType<typeof setTimeout> | null>(null), opener = useRef<HTMLElement | null>(null), inPanel = useRef(false), title = useRef("");
 
   useEffect(() => {
@@ -49,9 +49,9 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
   const show = (m: HTMLElement, pin = false) => {
     if (closing.current) clearTimeout(closing.current);
     root.current?.querySelectorAll('[aria-describedby="source-card"]').forEach((q) => q.removeAttribute("aria-describedby"));
-    const r = m.getBoundingClientRect(), up = r.bottom + 60 + 44 * m.dataset.src!.split(" ").length > innerHeight && r.top > innerHeight / 2;
+    const r = m.getBoundingClientRect(), up = r.bottom + 60 + 44 * m.dataset.src!.split(" ").length > innerHeight && r.top > innerHeight - r.bottom;
     m.setAttribute("aria-describedby", "source-card");
-    setCard({ id: m.dataset.src!, x: Math.max(12, Math.min(r.left - 12, document.documentElement.clientWidth - 372)), y: up ? innerHeight - r.top + 6 : r.bottom + 6, up, pin });
+    setCard({ id: m.dataset.src!, x: Math.max(12, Math.min(r.left - 12, document.documentElement.clientWidth - 372)), y: up ? innerHeight - r.top + 6 : r.bottom + 6, up, room: Math.max(120, (up ? r.top : innerHeight - r.bottom) - 18), pin });
   };
   const drop = () => { root.current?.querySelectorAll('[aria-describedby="source-card"]').forEach((m) => m.removeAttribute("aria-describedby")); setCard(null); };
   const near = (t: EventTarget) => {
@@ -98,7 +98,7 @@ export function PaperShell({ pages, lines, dagger }: { pages: PaperPage[]; lines
         </div>
       ))}
       {page === "sources" && source && from ? <button type="button" onClick={() => history.back()} className="goback">Back to {from.toLowerCase()}</button> : null}
-      {card ? <div role={card.pin ? "dialog" : "tooltip"} aria-label={card.pin ? "The sources of this claim" : undefined} id="source-card" className="card-src" style={{ left: card.x, ...(card.up ? { bottom: card.y } : { top: card.y }) }} data-source-card={card.id}
+      {card ? <div role={card.pin ? "dialog" : "tooltip"} aria-label={card.pin ? "The sources of this claim" : undefined} id="source-card" className="card-src" style={{ left: card.x, maxHeight: `min(46vh, ${Math.round(card.room)}px)`, ...(card.up ? { bottom: card.y } : { top: card.y }) }} data-source-card={card.id}
         onKeyDown={(e) => { if (e.key !== "Tab") return; const all = [...e.currentTarget.querySelectorAll("a")], end = e.shiftKey ? all[0] : all[all.length - 1]; if (document.activeElement === end && opener.current) { opener.current.focus(); setCard(null); if (e.shiftKey) e.preventDefault(); } }}>
         {card.id === "a" ? <p>Our own sum, from the figures cited beside it.</p> : card.id.split(" ").map((id) => <p key={id}><a href={`#${id}`} data-line={id}><span className="fig">{id.replace(/^S/, "")}</span>{lines[id]}</a></p>)}
       </div> : null}

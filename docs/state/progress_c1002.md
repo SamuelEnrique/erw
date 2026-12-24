@@ -18,7 +18,7 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 
 - [x] A. The report view as composed pages
 - [ ] B. The landing page
-- [ ] C. Four passes or more on each, in `docs/reviews/design-2026-12-24/thesis_passes.md`
+- [x] C. Four passes or more on each, in `docs/reviews/design-2026-12-24/thesis_passes.md`
 - [x] D. The look on the ready tool pages, as preview routes, in `docs/reviews/design-2026-12-24/look_pages.md`
 - [ ] `docs/reviews/review-2026-12-24-thesis-look.md`
 
@@ -33,3 +33,4 @@ Sessions 44000 to 44999: no session report, prompt or branch carries one of thes
 - 12:10 UTC. s44025 (12:12): the geothermal pages rebuilt on version 2 of c996's thesis (33 companies, 144 sources): new pages The exit and First check, new drawings of the flow tests, one kilowatt, Fervo's layers and value, the money by year, the wells to drill, prices; two chains of beliefs. Version 3 is being written there with a second tier of press figures that waits on Samuel's ruling, so these pages stay on version 2.
 - 12:36 UTC. s44028: geothermal pass 4 read by three fresh readers (partner 7.5, director 8.3/7.6, machine-made 7.5) and mended; stills pass5
 - 12:39 UTC. s44029: look_pages.md with fifteen before and after stills; a chosen button is white on ink everywhere
+- 12:46 UTC. s44030: the browser check passes for both theses at both widths; a long card of sources stays on the screen

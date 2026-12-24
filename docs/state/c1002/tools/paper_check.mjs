@@ -42,7 +42,7 @@ await withBrowser(async (h) => {
   };
   const key = async (k, code) => { for (const type of ["rawKeyDown", "keyUp"]) await h.send("Input.dispatchKeyEvent", { type, key: k, code: k, windowsVirtualKeyCode: code }); await sleep(250); };
   const tabs = await h.evaluate("[...document.querySelectorAll('[role=tab]')].map((t) => t.id.slice(4))");
-  say(tabs.length === (/geothermal/.test(PAGE) ? 13 : 9), `${tabs.length} pages: ${tabs.join(", ")}`);
+  say(tabs.length === (/geothermal/.test(PAGE) ? 15 : 9), `${tabs.length} pages: ${tabs.join(", ")}`);
   for (const t of tabs) {
     await h.evaluate(`location.hash = '${t}'; scrollTo(0, 0); 1`); await sleep(260);
     const r = await h.evaluate(`(() => { const p = document.getElementById('panel-${t}'), W = document.documentElement.clientWidth, N = document.querySelector('.np'), cs = getComputedStyle(N), nb = N.getBoundingClientRect(), lo = nb.left + parseFloat(cs.paddingLeft), hi = nb.right - parseFloat(cs.paddingRight), vis = (e) => e.getClientRects().length > 0;
@@ -73,7 +73,7 @@ await withBrowser(async (h) => {
   say(back.page === "trends" && back.y > 0 && back.y < 900, `Back returns to the sentence: ${JSON.stringify(back)}`);
   // a run of marks opens a card whose lines are links
   await h.evaluate("location.hash = 'capital'; 1"); await sleep(300);
-  await press("#panel-capital button[data-src]"); const card = await h.evaluate("(() => { const c = document.querySelector('.card-src'); if (!c) return null; const b = c.getBoundingClientRect(); return { n: c.querySelectorAll('a').length, inside: b.left >= 0 && b.right <= innerWidth && b.top >= 0 && b.bottom <= innerHeight }; })()");
+  await press("#panel-capital button[data-src]"); const card = await h.evaluate("(() => { const c = document.querySelector('.card-src'); if (!c) return null; const b = c.getBoundingClientRect(); return { n: c.querySelectorAll('a').length, inside: b.left >= 0 && b.right <= innerWidth && b.top >= 0 && b.bottom <= innerHeight, at: [Math.round(b.top), Math.round(b.bottom), innerHeight] }; })()");
   say(card && card.n > 2 && card.inside, `a run of marks opens a card: ${JSON.stringify(card)}`);
   await key("Escape", 27); say(!(await h.evaluate("Boolean(document.querySelector('.card-src'))")), "Escape closes it");
   await press("#panel-capital button[data-src]"); await press(".card-src a"); say((await h.evaluate("document.querySelector('[data-report-tab]').dataset.reportTab")) === "sources", "a line of the card opens it in Sources");
@@ -82,7 +82,7 @@ await withBrowser(async (h) => {
   await press("#panel-niche .turn .next"); const turned = await h.evaluate("({ page: document.querySelector('[data-report-tab]').dataset.reportTab, focus: document.activeElement?.tagName, top: scrollY })");
   say(turned.page === tabs[1] && turned.focus === "H1" && turned.top < 260, `the page's foot turns the page: ${JSON.stringify(turned)}`);
   if (phone) {
-    await press(".pages-open"); const n = await h.evaluate("[...document.querySelectorAll('[role=tab]')].filter((e) => e.getClientRects().length).length"); say(n === (geo ? 13 : 9), `the menu shows ${n} pages`);
+    await press(".pages-open"); const n = await h.evaluate("[...document.querySelectorAll('[role=tab]')].filter((e) => e.getClientRects().length).length"); say(n === (geo ? 15 : 9), `the menu shows ${n} pages`);
     await press(geo ? "#tab-startups" : "#tab-companies"); say(await h.evaluate(`document.querySelector('[data-report-tab]').dataset.reportTab === '${geo ? "startups" : "companies"}' && ![...document.querySelectorAll('[role=tab]')].some((e) => e.getClientRects().length)`), "a page of the menu opens, and the menu shuts");
     if (!geo) { await h.evaluate("location.hash = 'unit'; 1"); await sleep(300);
     const b = await h.evaluate("[...document.querySelectorAll('#panel-unit .sale')].filter((e) => e.getClientRects().length).length"); await press("#panel-unit .more"); const a = await h.evaluate("[...document.querySelectorAll('#panel-unit .sale')].filter((e) => e.getClientRects().length).length"); say(b === 5 && a > 12, `the buyers open from ${b} to ${a}`); }

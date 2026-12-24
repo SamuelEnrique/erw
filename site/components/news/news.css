@@ -518,7 +518,6 @@ body:has(.np) > main { max-width: none; padding: 0; }
   .np .values > div { grid-template-columns: minmax(0, 1fr) auto; } .np .values .track { grid-row: 2; grid-column: 1 / -1; margin-top: 5px; } .np .values > div > .track > .bar { height: 14px !important; } }
 /* ---- geothermal, after its third three readers: source lines as wide as a paragraph needs, the index in ink, the named ones in red */
 @media (min-width: 900px) { .np .plate-src { max-width: 92ch; } }
-.np .plate-src .mark { font-size: 11px; line-height: 0; }
 .np .inside.by-two a .to { color: var(--ink); } .np .ledger .lit { color: var(--cardinal); font-weight: 600; }
 .np .co-card dl.facts dd .mark:first-child, .np .co-src .mark { margin-left: 0; }
 @media (max-width: 899px) { .np .ledger tr { border-top-color: var(--hair); } }
