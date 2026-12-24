@@ -17,6 +17,9 @@ function clock(iso: string) {
 // where a region's name stands beside its mark: the side with room
 const SIDE: Record<string, "l" | "r" | "t" | "b"> = { CAL: "b", NW: "t", SW: "b", TEX: "b", CENT: "t", MIDW: "t", TEN: "l", SE: "b", FLA: "r", CAR: "r", MIDA: "r", NY: "t", NE: "r" };
 
+// three greys, so that no region shares one with a neighbor
+const SHADE: Record<string, string> = { CAL: "b", NW: "a", SW: "c", CENT: "b", TEX: "a", MIDW: "c", TEN: "a", SE: "b", FLA: "a", CAR: "c", MIDA: "b", NY: "a", NE: "c" };
+
 type Arc = { d: string; pts: Float32Array; len: number };
 /** A pair's arc: a quadratic curve bowed to one side, and points along it at equal steps for the dots to ride. */
 function arcOf(l: Link): Arc {
@@ -96,11 +99,22 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
     return () => { cancelAnimationFrame(frame); clearTimeout(t); ro.disconnect(); io.disconnect(); still.removeEventListener("change", wake); redraw.current = () => {}; rouse.current = () => {}; };
   }, [arcs, links, n, place, go, isFirst]);
 
+  // the ranked list beside the map lights its own lines: under the mouse, under the keyboard, and with a click or a finger for good
+  useEffect(() => {
+    const list = document.querySelector(".f-rank"); if (!list) return;
+    const of = (e: Event) => { const b = (e.target as Element).closest?.("[data-pair]"); const i = b ? links.findIndex((l) => `${l.a}-${l.b}` === b.getAttribute("data-pair")) : -1; return i < 0 ? null : { l: i }; };
+    const show = (e: Event) => { if ((e as globalThis.PointerEvent).pointerType !== "touch") { const o = of(e); if (o) setOn(o); } }, hide = () => setOn(null), press = (e: Event) => { const o = of(e); if (o) { stop(); setOn(o); } };
+    list.addEventListener("pointerover", show); list.addEventListener("focusin", show); list.addEventListener("pointerleave", hide); list.addEventListener("focusout", hide); list.addEventListener("click", press);
+    return () => { list.removeEventListener("pointerover", show); list.removeEventListener("focusin", show); list.removeEventListener("pointerleave", hide); list.removeEventListener("focusout", hide); list.removeEventListener("click", press); };
+  }, [links, setOn, stop]);
+
   const set = (p: number) => { stop(); place(Math.max(0, Math.min(n - 1, p))); redraw.current(); };
   const at = (e: PointerEvent<HTMLDivElement>) => { const b = track.current!.getBoundingClientRect(); set(Math.round(((e.clientX - b.left) / b.width) * (n - 1))); };
   const keys = (e: KeyboardEvent) => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;   // the browser's own keys stay the browser's
+    const slider = (e.target as HTMLElement).getAttribute("role") === "slider";
     const step: Record<string, number> = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 24, PageDown: -24 };
-    if (e.key in step) { e.preventDefault(); set(h + step[e.key]); } else if (e.key === "Home") { e.preventDefault(); set(0); } else if (e.key === "End") { e.preventDefault(); set(n - 1); }
+    if (e.key in step && (slider || Math.abs(step[e.key]) === 1)) { e.preventDefault(); set(h + step[e.key]); } else if (slider && e.key === "Home") { e.preventDefault(); set(0); } else if (slider && e.key === "End") { e.preventDefault(); set(n - 1); }
   };
 
   // ---- what the pointer, the finger or the keyboard is on
@@ -114,7 +128,15 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
     const l = links[on.l], v = l.mw[h] ?? 0, a = arcs[on.l], k = 2 * Math.floor(a.len / 2), most = l.mw.reduce<number>((m, q) => Math.max(m, Math.abs(q ?? 0)), 0);
     return { x: a.pts[k], y: a.pts[k + 1], head: v >= 0 ? `${name(l.a)} to ${name(l.b)}` : `${name(l.b)} to ${name(l.a)}`, lines: [`${Math.abs(Math.round(v)).toLocaleString("en-US")} MW this hour`, `${Math.round(most).toLocaleString("en-US")} MW at the week\u2019s most`] };
   };
-  const note = tell(on), idle = tell({ r: first.includes(home) ? home : first[0] })!;   // with nothing touched, a phone's row reads the lead's own region
+  // the note stands where it covers the fewest other marks and names, and stays inside the panel
+  const spot = (x: number, y: number, own: string | null) => {
+    const w = 350, t = 116, at = [[18, -t - 16], [-w - 18, -t - 16], [18, 16], [-w - 18, 16], [-w / 2, -t - 34], [-w / 2, 36], [70, -t / 2], [-w - 70, -t / 2]];
+    const cost = ([dx, dy]: number[]) => { const l = x + dx, u = y + dy, out = Math.max(0, -l) + Math.max(0, l + w - W) + Math.max(0, TOP - 30 - u) + Math.max(0, u + t - (TOP + H));
+      return out * 400 + regions.reduce((a, r) => (r.id === own ? a : a + Math.max(0, Math.min(l + w, r.x + 48) - Math.max(l, r.x - 48)) * Math.max(0, Math.min(u + t, r.y + 28) - Math.max(u, r.y - 28))), 0); };
+    const i = at.map(cost).reduce((b, c, k, all) => (c < all[b] ? k : b), 0);
+    return [["18px", "calc(-100% - 16px)"], ["calc(-100% - 18px)", "calc(-100% - 16px)"], ["18px", "16px"], ["calc(-100% - 18px)", "16px"], ["-50%", "calc(-100% - 30px)"], ["-50%", "32px"], ["60px", "-50%"], ["calc(-100% - 60px)", "-50%"]][i];
+  };
+  const note = tell(on), side = note ? spot(note.x, note.y, on && "r" in on ? on.r : null) : ["0", "0"], idle = tell({ r: first.includes(home) ? home : first[0] })!;   // with nothing touched, a phone's row reads the lead's own region
   // a finger's first tap reads the region, its second opens the page; a mouse has read it already
   const open = (id: string) => (e: MouseEvent) => { if (finger.current && !(on && "r" in on && on.r === id)) { e.preventDefault(); stop(); setOn({ r: id }); } };
   const c = clock(hours[h]);
@@ -129,7 +151,7 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
       </figcaption>
       <div className="f-map">
         <svg viewBox={`0 ${TOP} ${W} ${H}`} role="img" aria-label={`Map of EIA's ${regions.length} regions of the Lower 48 and the power crossing between them, ${c.day}, ${c.hour} Eastern`}>
-          {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className={on && "r" in on && on.r === r.id ? "m-ground g-on" : "m-ground"} />)}<path d={outline} className="m-outline" />
+          {regions.map((r) => <path key={r.id} d={r.ground} fillRule="evenodd" className={`m-ground g-${SHADE[r.id]}${on && "r" in on && on.r === r.id ? " g-on" : ""}`} />)}<path d={outline} className="m-outline" />
           {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 40 ? null : <path key={`${l.a}${l.b}`} d={arcs[i].d} className={isFirst(l) ? "m-arc m-first" : l.abroad ? "m-arc m-abroad" : "m-arc"} style={{ strokeWidth: width(v), opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.3 }} />; })}
         </svg>
         <canvas ref={canvas} aria-hidden="true" />
@@ -138,6 +160,7 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
           {links.map((l, i) => <path key={i} d={arcs[i].d} className="m-hit" data-l={`${l.a}-${l.b}`} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ l: i }); }} onPointerDown={(e) => { if (e.pointerType === "touch") { stop(); setOn({ l: i }); } }} />)}
           {links.map((l, i) => { const v = l.mw[h] ?? 0; return Math.abs(v) < 250 ? null : <path key={`h${i}`} d="M-6,-6.500 7,0 -6,6.500z" transform={headOf(arcs[i], v)} className={isFirst(l) ? "m-head h-first" : l.abroad ? "m-head h-abroad" : "m-head"} style={{ opacity: !on || ("r" in on ? touches(l, on.r) : on.l === i) ? 1 : 0.2 }} />; })}
           {(() => { const i = links.findIndex(isFirst), a = arcs[i], k = 2 * Math.floor(a.len * 0.5), v = links[i].mw[h] ?? 0; return <text x={a.pts[k] - 26} y={a.pts[k + 1] + 36} textAnchor="end" className="m-say">{gw(v)} GW</text>; })()}
+          {links.filter((l) => l.abroad).map((l) => { const p = l.a === "CAN" || l.a === "MEX" ? l.from : l.to, id = l.a === "CAN" || l.b === "CAN" ? "CAN" : "MEX", south = id === "MEX"; return ["CAN-MIDW", "CAN-NW", "MEX-TEX"].includes(`${l.a}-${l.b}`) ? <text key={`${l.a}${l.b}`} x={p[0] + (south ? -8 : 10)} y={p[1] + (south ? 16 : 4)} textAnchor={south ? "end" : "start"} className="m-land">{name(id)}</text> : null; })}
           <g className="m-key" transform="translate(6 488)">
             <text y="0">Gigawatts crossing</text>
             {KEY_MW.map((v, i) => <g key={v} transform={`translate(${i * 58} 20)`}><line x1="0" x2="40" style={{ strokeWidth: width(v) }} /><text x="20" y="27">{v / 1000}</text></g>)}
@@ -149,7 +172,7 @@ export function Lead({ outline, regions, links, hours, demand, start, first, hom
         </svg>
         {regions.map((r) => { const rad = 4 + Math.sqrt(Math.abs(r.net[h]) / 1000) * 4.2; return <a key={r.id} href={r.href} onClick={open(r.id)} onPointerEnter={(e) => { if (e.pointerType !== "touch") setOn({ r: r.id }); }} onPointerLeave={(e) => { if (e.pointerType !== "touch") setOn(null); }} onFocus={(e) => { if (e.currentTarget.matches(":focus-visible")) setOn({ r: r.id }); }} onBlur={() => { const o = lit.current; if (o && "r" in o && o.r === r.id) setOn(null); }} aria-label={`${r.name}: open its grid page`} className="f-hit" style={{ left: `${(100 * r.x) / W}%`, top: `${(100 * (r.y - TOP)) / H}%` }}><span data-r={r.id} className={`f-name f-${SIDE[r.id]}`} style={{ ["--r" as string]: `${(100 * rad) / W}cqw` }}>{SHORT[r.id] ? <><em>{r.name}</em><i>{SHORT[r.id]}</i></> : r.name}</span></a>; })}
         {!note && <p className="f-hint"><b>{idle.head}</b>{idle.lines.map((t) => <span key={t}>{t}</span>)}<em>Tap any region</em></p>}
-        {note && <p className={`f-tip${note.x > W * 0.62 ? " t-left" : ""}${note.y < 170 ? " t-under" : ""}`} style={{ ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} role={playing ? undefined : "status"}><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}</p>}
+        {note && <p className="f-tip" style={{ ["--tx" as string]: side[0], ["--ty" as string]: side[1], ["--x" as string]: `${(100 * note.x) / W}%`, ["--y" as string]: `${(100 * (note.y - TOP)) / H}%` }} role={playing ? undefined : "status"}><b>{note.head}</b>{note.lines.map((t) => <span key={t}>{t}</span>)}{on && "r" in on && <em><span className="t-click">Click for its page</span><span className="t-tap">Tap again for its page</span></em>}</p>}
       </div>
       <ul className="f-key">
         <li><i className="k-gives" />Sends out more</li>

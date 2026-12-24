@@ -24,9 +24,7 @@ export type Link = { a: string; b: string; mw: (number | null)[]; abroad: boolea
 export type Region = { id: string; name: string; x: number; y: number; demand: (number | null)[]; net: number[]; href: string; ground: string };
 const LINKS = (home.flows.links as Link[]).filter((l) => l.mw.some((v) => v));   // a pair that carried nothing all week is no exchange
 const demand = extra.demand as Record<string, (number | null)[]>;
-// the grid page that shows a region: an operator's own page where one runs the region, else the Lower 48's
-const PAGE: Record<string, string> = { CAL: "/grid?grid=caiso", TEX: "/grid?grid=ercot", CENT: "/grid?grid=spp", MIDW: "/grid?grid=miso", MIDA: "/grid?grid=pjm", NY: "/grid?grid=nyiso", NE: "/grid?grid=isone" };
-export const regions: Region[] = home.regions.map((r) => ({ ...r, demand: demand[r.id], href: PAGE[r.id] ?? "/grid?grid=us48", ground: (ground.regions as Record<string, string>)[r.id],
+export const regions: Region[] = home.regions.map((r) => ({ ...r, demand: demand[r.id], href: `/grid?region=${r.id}`, ground: (ground.regions as Record<string, string>)[r.id],
   net: home.flows.hours.map((_, h) => LINKS.reduce((s, l) => s + (l.a === r.id ? l.mw[h] ?? 0 : l.b === r.id ? -(l.mw[h] ?? 0) : 0), 0)) }));
 const NAME: Record<string, string> = { ...Object.fromEntries(home.regions.map((r) => [r.id, r.name])), CAN: "Canada", MEX: "Mexico" };
 export const nameOf = (id: string) => NAME[id];
@@ -36,26 +34,35 @@ export const the = (n: string) => (THE.has(n) ? `the ${n}` : n === "Central" ? "
 export const map = home.map, links = LINKS, hours = home.flows.hours, usDemand = home.flows.us_demand;
 export const week = { from: hours[0], to: hours[HOURS - 1] };
 
-export type Exchange = { from: string; to: string; gw: number; turned: number };
+export type Exchange = { id: string; from: string; to: string; gw: number; turned: number };
 /** The week's exchanges, largest first, by the average power that crossed in the direction it mostly went. */
 export const exchanges: Exchange[] = LINKS.map((l) => {
   const v = l.mw.filter((x): x is number => x !== null), m = mean(v), out = m >= 0;
-  return { from: nameOf(out ? l.a : l.b), to: nameOf(out ? l.b : l.a), gw: Math.abs(m) / 1000, turned: v.filter((x) => (out ? x < 0 : x > 0)).length };
+  return { id: `${l.a}-${l.b}`, from: nameOf(out ? l.a : l.b), to: nameOf(out ? l.b : l.a), gw: Math.abs(m) / 1000, turned: v.filter((x) => (out ? x < 0 : x > 0)).length };
 }).sort((p, q) => q.gw - p.gw);
 
+const ZONE: Record<string, [string, string]> = { CAL: ["America/Los_Angeles", "Pacific"], NW: ["America/Los_Angeles", "Pacific"], SW: ["America/Phoenix", "Arizona time"], TEX: ["America/Chicago", "Central"], CENT: ["America/Chicago", "Central"], MIDW: ["America/Chicago", "Central"] };
+export const hourWord = (h: number) => (h === 0 ? "midnight" : h === 12 ? "noon" : `${h % 12}\u00a0${h < 12 ? "am" : "pm"}`);
 /** The lead's finding: the region that leaned hardest on the others, by the share of its own demand that came in over its borders. */
 export const lead = (() => {
   const lean = regions.filter((r) => r.demand.every((v) => v !== null)).map((r) => {
     const used = r.demand.reduce<number>((a, v) => a + (v ?? 0), 0), net = r.net.reduce((a, v) => a + v, 0);
     return { id: r.id, name: r.name, share: -net / used, hoursIn: r.net.filter((v) => v < 0).length, gw: -net / HOURS / 1000, least: -Math.max(...r.net) / 1000, most: -Math.min(...r.net) / 1000 };
   });
-  const taker = [...lean].sort((p, q) => q.share - p.share)[0], giver = [...lean].sort((p, q) => p.share - q.share)[0];
-  return { taker, giver };
+  const taker = [...lean].sort((p, q) => q.share - p.share)[0];
+  // its largest source: the neighbor that sent it the most on average, the part of the whole that was, and what that neighbor sent away of its own use
+  const from = LINKS.filter((l) => l.a === taker.id || l.b === taker.id).map((l) => ({ id: l.a === taker.id ? l.b : l.a, gw: ((l.a === taker.id ? -1 : 1) * mean(l.mw.filter((v): v is number => v !== null))) / 1000 })).sort((p, q) => q.gw - p.gw)[0];
+  const source = { name: nameOf(from.id), part: from.gw / taker.gw, sent: -(lean.find((r) => r.id === from.id)?.share ?? 0) };
+  // the hour of its own day it leaned hardest and least, by the week's average
+  const zone = ZONE[taker.id] ?? ["America/New_York", "Eastern"], fmt = new Intl.DateTimeFormat("en-US", { timeZone: zone[0], hour: "numeric", hourCycle: "h23" });
+  const local = home.flows.hours.map((t) => Number(fmt.format(new Date(t)))), net = regions.find((r) => r.id === taker.id)!.net;
+  const by = Array.from({ length: 24 }, (_, h) => mean(net.filter((_, i) => local[i] === h).map((v) => -v)));
+  return { taker, source, clock: zone[1], noons: local.flatMap((h, i) => (h === 12 ? [i] : [])), hard: by.indexOf(Math.max(...by)), soft: by.indexOf(Math.min(...by)) };
 })();
 
 // ---- the board
 const BRIEF: Record<string, string> = { "Power, Southern California": "Power, S. California", "low-carbon fuel standard, weekly": "low-carbon standard, weekly", "3-2-1 crack spread, Gulf Coast": "3-2-1 crack, Gulf Coast", "ERCOT hub average, day-ahead": "ERCOT average, day-ahead" };
-export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late));   // a late price does not lead
+export const board14 = board.rows.map((r) => ({ id: r.id, name: BRIEF[r.name] ?? r.name, late: r.freq === "D" && Date.parse(board.built) - Date.parse(r.last.t) > 14 * 864e5, where: BRIEF[r.where] ?? r.where, unit: r.unit, last: r.last, week: r.moves.w ?? null, days: r.days, v: r.v as number[], source: r.source })).sort((a, b) => Number(a.late) - Number(b.late) || b.last.t.localeCompare(a.last.t));   // the newest first; a late price does not lead
 export type Row = (typeof board14)[number];
 /** The board's largest move over a week, in percent, among the daily figures that are neither power nor late. */
 export const mover = board14.filter((r) => r.unit !== "USD/MWh" && !r.late && r.week).sort((a, b) => Math.abs(b.week!.pct) - Math.abs(a.week!.pct))[0];
@@ -89,6 +96,15 @@ export const mix = (() => {
 })();
 export type Mix = typeof mix;
 
+// ---- the index's four small pictures
+const tx = home.years.ercot.price as (number | null)[];
+export const pictures = {
+  /** north Texas's average price in each hour of the day, over the year */
+  hours: Array.from({ length: 24 }, (_, h) => mean(tx.filter((v, i): v is number => i % 24 === h && v !== null))),
+  /** each region's demand in the week's highest hour, largest first */
+  peak: (() => { const k = usDemand.indexOf(Math.max(...usDemand)); return regions.map((r) => ({ name: r.name, gw: (r.demand[k] ?? 0) / 1000 })).sort((a, b) => b.gw - a.gw); })(),
+  batteries: (extra.batteries as [number, number][]).filter(([y]) => y >= 2015), studies: extra.studies as string[],
+};
 export const counts = { tables: tables.listed, rows: tables.rows };
 export const index = extra.index as Record<string, { figure: string; what: string; when: string; file: string }>;
 export const faults = extra.index["/data/faults"] as { figure: string; when: string; fixed: number; open: number };

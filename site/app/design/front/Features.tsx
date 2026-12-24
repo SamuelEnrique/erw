@@ -29,7 +29,7 @@ export function YearStrips({ years }: { years: Year[] }) {
     g.putImageData(img, 0, 0);
   }); }, [data]);
   const read = (s: number) => (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); const d = Math.max(0, Math.min(364, Math.floor(((e.clientX - b.left) / b.width) * 365))), h = Math.max(0, Math.min(23, Math.floor(((e.clientY - b.top) / b.height) * 24))); setAt({ s, k: d * 24 + h }); setTouched(true); };
-  const keys = (s: number) => (e: KeyboardEvent) => { const step: Record<string, number> = { ArrowRight: 24, ArrowLeft: -24, ArrowDown: 1, ArrowUp: -1 }; if (!(e.key in step)) return; e.preventDefault(); setTouched(true); setAt((a) => ({ s, k: Math.max(0, Math.min(8759, (a.s === s ? a.k : years[s].topAt) + step[e.key])) })); };
+  const keys = (s: number) => (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; const step: Record<string, number> = { ArrowRight: 24, ArrowLeft: -24, ArrowDown: 1, ArrowUp: -1 }; if (!(e.key in step)) return; e.preventDefault(); setTouched(true); setAt((a) => ({ s, k: Math.max(0, Math.min(8759, (a.s === s ? a.k : years[s].topAt) + step[e.key])) })); };
   const months = Array.from({ length: 12 }, (_, i) => { const d = new Date(Date.UTC(y0, m0 + i, 1)); return { at: Math.round((d.getTime() - Date.UTC(y0, m0, 1)) / 864e5), name: MON[d.getUTCMonth()] }; });
   const v = data[at.s][at.k], d = dateOf(Math.floor(at.k / 24)), h = at.k % 24, y = years[at.s];
   return (
@@ -53,7 +53,7 @@ export function YearStrips({ years }: { years: Year[] }) {
   );
 }
 
-const FILL: Record<string, string> = { nuclear: "#620059", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#5C5850", gas: "#B3AC9E", solar: "#F4C542", other: "#E4DFD3" };
+const FILL: Record<string, string> = { nuclear: "#7B4A78", wind: "#6FB1C9", hydro: "#3F7C93", coal: "#4A463E", gas: "#9C9484", solar: "#F4C542", other: "#E4DFD3" };
 export function OneDay({ mix }: { mix: Mix }) {
   const [at, setAt] = useState<number | null>(null);
   const n = mix.hours.length, tot = mix.hours.map((_, h) => mix.sources.reduce((a, s) => a + s.mw[h], 0)), top = Math.ceil(Math.max(...tot) / 2e4) * 2e4;
@@ -62,15 +62,15 @@ export function OneDay({ mix }: { mix: Mix }) {
   const base = tot.map(() => 0);
   const bands = mix.sources.map((s) => { const under = [...base]; s.mw.forEach((v, h) => { base[h] += v; }); return { s, d: `M${under.map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).join("L")}L${[...base].map((v, h) => `${X(h).toFixed(1)},${Y(v).toFixed(1)}`).reverse().join("L")}Z` }; });
   const pick = (e: PointerEvent<HTMLElement>) => { const b = e.currentTarget.getBoundingClientRect(); setAt(Math.max(0, Math.min(n - 1, Math.round(((e.clientX - b.left) / b.width) * (n - 1))))); };
-  const keys = (e: KeyboardEvent) => { const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); setAt((a) => Math.max(0, Math.min(n - 1, (a ?? 12) + d))); };
+  const keys = (e: KeyboardEvent) => { if (e.altKey || e.ctrlKey || e.metaKey) return; const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); setAt((a) => Math.max(0, Math.min(n - 1, (a ?? 12) + d))); };
   const all = at === null ? mix.gwh : tot[at] / 1000;
   // a band's name stands on it where it is thick enough to hold one: the sun's at its own noon, the others' at two in the morning
-  const names = mix.sources.map((s, i) => { const h = s.id === "solar" ? s.mw.indexOf(Math.max(...s.mw)) : 2, low = mix.sources.slice(0, i).reduce((a, q) => a + q.mw[h], 0); return { s, h, y: (100 * Y(low + s.mw[h] / 2)) / 260, tall: (s.mw[h] / top) * 460 }; }).filter((q) => q.tall > 19);
+  const names = mix.sources.map((s, i) => { const h = s.id === "solar" ? s.mw.indexOf(Math.max(...s.mw)) : s.id === "hydro" ? s.mw.indexOf(Math.max(...s.mw.slice(3, n - 3))) : 2, low = mix.sources.slice(0, i).reduce((a, q) => a + q.mw[h], 0); return { s, h, y: (100 * Y(low + s.mw[h] / 2)) / 260, tall: (s.mw[h] / top) * 460 }; }).filter((q) => q.tall > 15);
   // the two that trade places, each from zero on one scale
   const two = ["gas", "solar"].map((id) => mix.sources.find((s) => s.id === id)!), high = Math.max(...two.flatMap((s) => s.mw));
   return (<>
     <div className="f-day">
-      <div className="f-stack" role="application" tabIndex={0} aria-label="Generation by source through the day. Left and right arrows move the hour; the table beside it gives the figures." onPointerMove={pick} onPointerDown={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys} onBlur={() => setAt(null)}>
+      <div className="f-stack" role="slider" tabIndex={0} aria-label="Hour of the day's generation; the table beside it gives every source" aria-valuemin={0} aria-valuemax={n - 1} aria-valuenow={at ?? 0} aria-valuetext={at === null ? `The whole day, ${Math.round(mix.gwh).toLocaleString("en-US")} gigawatt-hours` : `${hourWords(at)}: ${[...mix.sources].sort((a, b) => b.mw[at] - a.mw[at]).slice(0, 3).map((s) => `${s.name} ${Math.round(s.mw[at] / 1000)}`).join(", ")} gigawatts`} onPointerMove={pick} onPointerDown={pick} onPointerLeave={(e) => { if (e.pointerType !== "touch") setAt(null); }} onKeyDown={keys} onBlur={() => setAt(null)}>
         <svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
           {bands.map((b) => <path key={b.s.id} d={b.d} fill={FILL[b.s.id]} />)}
           {marks.map((v) => <line key={v} x1="0" x2="400" y1={Y(v)} y2={Y(v)} className="s-grid" />)}

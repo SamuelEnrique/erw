@@ -147,3 +147,33 @@ region's empty ground, and Play after a tap.
 
 Not taken: datacenters as the lead (the spec sets the lead; for Samuel); removing the figure under each index entry (the chain asks for it).
 Departure from the spec: figures in the board and the tables are in the text face, tabular; mono is kept for the clock, the ranking and table names.
+
+## Pass 6
+
+Before: `stills/p5_1440.jpg`, `stills/p5_390.jpg`. After: `stills/p6_1440.jpg`, `stills/p6_390.jpg`.
+
+| Who | What they named first | Would they run it, or send it |
+|---|---|---|
+| Graphics editor | The board calls a move that ended on 15 December "the week's", on a page dated the 24th | No: "Fix that standfirst and I would run it today" |
+| Venture partner | California importing power is a fact without a consequence | Yes, to an energy or AI infrastructure colleague |
+| Designer | The index: twenty entries from one mould | (not asked) |
+| Impeccable critique | Four regions opened pages of held grids. 23 of 36 | |
+| Detectors | Impeccable: nothing. Hallmark: as in pass 1 | |
+
+Mended:
+
+1. **The index has a hierarchy.** Each group is led by one tool with a small picture drawn from its own file (the average price by hour, the peak hour by
+   region, the battery fleet by year, three studies by name). The other twenty run as short briefs, name first, with their figure in the sentence.
+2. **The board says which week it means** ("In the week to 15 December Brent fell"), and the newest prices come first.
+3. **The regions can be told apart** without the mouse, in three greys, no two alike side by side. Canada and Mexico are named. The ranked list beside the
+   map lights its line there. The lead says when California leaned hardest and least, computed on Pacific time, with a tick at each noon.
+
+Faults found by reading and mended: **from pass B1 to pass 5, a click on the Midwest, the Mid-Atlantic, New York or New England led to a held grid's address**.
+The site's own guard answers a visitor "not found" there, and nothing landed, but the links were wrong; every region now opens `/grid?region=`, and
+`touch.mjs` fails if any link on the page names a held grid. The deck joined three rankings that agreed this week by luck; it now follows one chain
+of reasoning in any week. Alt and the left arrow is the browser's Back again. New England's touch target covered New York's mark on a phone. The day's
+generation is a slider a screen reader can read. The map's note picks the side where it covers the fewest names. At 1280 and at 820, never looked at before
+this pass, the day's chart was a sliver and the board had two wide columns.
+
+Changed with it: "Forecast" stands in the sections in place of "Games". Not taken: a named audience in the masthead, the mascot's removal, cutting the pair
+of gas and sun (pass 5 added it for a reader who could not see the dent).

@@ -25,10 +25,12 @@ await withBrowser(async (h) => {
 
   await load(1440, 900);
   { const [x, y] = await mid('a[aria-label^="California"]'); await mouse(x, y); const t = await text(".f-tip"); say("hover California", /GW in use/.test(t) && /net/.test(t), t); await shot("hover_region.png");
-    say("its page", (await h.evaluate(`document.querySelector('a[aria-label^="California"]').getAttribute('href')`)) === "/grid?grid=caiso", await h.evaluate(`document.querySelector('a[aria-label^="California"]').href`)); }
+    say("its page", (await h.evaluate(`document.querySelector('a[aria-label^="California"]').getAttribute('href')`)) === "/grid?region=CAL", await h.evaluate(`document.querySelector('a[aria-label^="California"]').href`)); }
   { const p = await h.evaluate(`(() => { const e = document.querySelector('[data-l="CAL-SW"]'), q = e.getPointAtLength(e.getTotalLength() / 2), m = e.getScreenCTM(); return [q.x * m.a + m.e, q.y * m.d + m.f]; })()`); await mouse(p[0], p[1]); const t = await text(".f-tip"); say("hover the line", / to /.test(t) && /MW this hour/.test(t), t); await shot("hover_line.png"); }
   { await mouse(5, 5); const p = await h.evaluate("(() => { const m = document.querySelector('[data-g=\"NW\"]').getScreenCTM(); return [260 * m.a + m.e, 70 * m.d + m.f]; })()"); await mouse(p[0], p[1]); const t = await text(".f-tip"); say("hover a region's empty ground", /Northwest/.test(t), t); await shot("hover_ground.png"); }
   { await mouse(5, 5); const a = await text(".f-now"); await h.evaluate("document.querySelector('.f-lead-top button').focus()"); await key("ArrowRight"); const b = await text(".f-now"); say("arrow key on the panel", a !== b, `${a} then ${b}`); }
+  { const [x, y] = await mid('[data-pair]'); await mouse(x, y); const t = await text(".f-tip"); say("hover a ranked exchange", /MW this hour/.test(t), t); await mouse(5, 5); }
+  { const held = await h.evaluate("[...document.querySelectorAll('.front a[href]')].map((e) => e.getAttribute('href')).filter((u) => /miso|pjm|nyiso|isone/i.test(u)).join(' ')"); say("no link to a held grid", held === "", held || "none"); }
   { const [x, y] = await mid(".f-board li:nth-child(3)"); await mouse(x, y); const t = await text(".f-board li:nth-child(3) .b-span"); say("hover a price", /60 days:[\s\S]*to/.test(t), t); await shot("hover_price.png"); }
   { const [x, y] = await mid(".f-strip:nth-of-type(2) .f-cells"); const a = await text(".f-read"); await mouse(x + 40, y); const b = await text(".f-read"); say("hover the year", a !== b, b); await shot("hover_year.png"); }
   { const [x, y] = await mid(".f-stack"); await mouse(x, y); const t = await text(".f-day table caption"); say("hover the day", /to/.test(t), t); }

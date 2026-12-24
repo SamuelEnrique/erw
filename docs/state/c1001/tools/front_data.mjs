@@ -74,6 +74,9 @@ const put = (href, figure, what, when, file) => { index[href] = { figure, what, 
 
 const out = { about: "Chain 1001's front page: each region's demand in the week the map plays, and one figure from each tool's own file. Written by docs/state/c1001/tools/front_data.mjs; no figure is typed.",
   built: new Date().toISOString().slice(0, 19) + "Z", demand_source: { table: "eia930_ba_demand_hourly", file: "site/data/predict/region-<code>.json, the column actual", built }, demand, index };
+// two of the index's small pictures: the battery fleet of today by the year each unit started (MW, added up), and the studies' names
+{ let sum = 0; out.batteries = Object.entries(read("storage/places.json").us.by_year_of_start).map(([y, v]) => { sum += v.mw; return [Number(y), Math.round(sum)]; }); }
+out.studies = read("findings/catalogue.json").map((c) => c.title[0] + c.title.slice(1).toLowerCase());
 fs.mkdirSync(path.join(DATA, "design1001"), { recursive: true });
 fs.writeFileSync(path.join(DATA, "design1001", "front.json"), JSON.stringify(out) + "\n");
 
